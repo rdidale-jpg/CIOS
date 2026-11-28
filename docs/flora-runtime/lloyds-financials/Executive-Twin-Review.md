@@ -51,3 +51,23 @@ The independent check was against the issuer statements and existing browser con
 ## Reproduction
 
 Run `python docs/flora-runtime/lloyds-financials/browser.py CAPTURES` with Chromium installed. Run the same script with `--before` from a checkout of the baseline to capture identical top-level destinations before integration. Run the existing Financial, Main Canvas, Source and strict regression suites. A reverse application of the exact PR diff in a temporary index verifies rollback without altering runtime data or authorised research.
+
+## Lloyds primary composition correction
+
+The reported production baseline was the #753 merge, `bd551d29aaeaf27342f422838c5038ef9de2c844`. The comparison runs that exact tree and the candidate in separate isolated HTTP sessions with the same browser harness, ordinary Lloyds routes and viewport dimensions. The captures use Chromium at 1440×1000, 1366×1024, 1024×1366 and 390×844. The iPad captures emulate touch and display dimensions. They do not certify physical Safari or an authenticated production session.
+
+### Why the primary experience stayed the same
+
+The #753 canonical opening branches still delegated to the legacy `experience_*` diagrams. More detailed evidence could be reached from the diagrams, but the diagrams did not expose the comparison or the meaning of the relationships. Several acceptance checks required historical composition classes, labels or geometry. The interaction contract listed example diagram forms alongside real preservation boundaries. Taken together, those choices encouraged extending detail pages while leaving the main models intact. The canonical default compositions now have their own renderers. Existing compatibility views and detail routes retain their existing rendering.
+
+| Perspective | What the deployed opening shows | What the replacement makes visible | Executive question and remaining gap |
+| --- | --- | --- | --- |
+| Landscape, `/enterprises/lloyds` | Business regions and routes to economics | A business-by-business view of H1 2026 income and underlying pretax profit, comparable prior movement, customer economics and the central reporting perimeter. A separate Group panel distinguishes nine-month statutory profit, underlying net interest income and the dated deposit stock. Regions lead to the existing Group and H1 reconciliations. | Which businesses generated profit and how has that changed? Separate business finance by product, Group levy allocations and the causes of all cost movements remain unproven. |
+| Inside, `?stream=inside&focus=operations` | A general capabilities and operating-layer diagram | Retail lending, business banking, institutional banking, insurance and wealth, and finance/shared services each connect work, reported outcomes and accountable people or capacity. Shared service rows connect evidenced technology, workforce, channel and supplier examples to their actual scope. | Which teams and tools contribute to work or customer outcomes, and where can an executive examine delivery? BCB/CIB workforce split, installed supplier coverage and business-level process costs are unreported in the retained evidence. |
+| Forces, `?stream=forces&focus=markets` | An issue and topic map leading to strategy details | A decision ledger brings observed results, published direction and questions into one view for efficiency, renewal, payments, AI and access. Reported cost/income and returns sit beside separately labelled guidance and targets. Like-period peer earnings remain accessible with basis qualifications. | Which strategic choices depend on further proof, and what would make the answer change? Gross savings targets are not realised savings, and the disclosed material cannot establish supplier demand or delivered AI ROI. |
+
+### Product critique
+
+The first matrix pass visually stacked the cells even on desktop because the shared region styling overrode the new grid. Chromium inspection exposed the mismatch and the corrected browser test now checks the desktop cell positions. The models answer distinct questions and put measured relationships directly in the opening Main. Narrow layouts preserve whole-region touch and introduce inline labels when comparisons stack. Forces is the densest opening because it needs to preserve the distinction between a reported result and a published target. Its executive questions identify the next inquiry without recommending an opportunity. Scope-qualified claims and incomplete dependencies remain visible through evidence and specialist views.
+
+The correction preserves Source lifecycle and financial ownership. Visual acceptance of Lloyds Gold Standard remains outstanding until owner review.

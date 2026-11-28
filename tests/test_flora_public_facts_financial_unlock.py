@@ -31,7 +31,8 @@ def test_real_lei_group_and_division_financials_are_now_presented():
     assert q['comparisons']['remediation-movement']['value']=='851'
     assert q['comparisons']['customer_deposits-movement']['value']=='6320'
     assert {k:v['value']for k,v in h['comparisons'].items()if k.endswith('underlying_profit_before_tax-movement')}=={'retail-underlying_profit_before_tax-movement':'282','commercial-underlying_profit_before_tax-movement':'231','retirement-underlying_profit_before_tax-movement':'101','central-underlying_profit_before_tax-movement':'40','group-underlying_profit_before_tax-movement':'654'}
-    root=view();assert all(x in root for x in ('£6.625bn','£11.084bn','£14.819bn','£2.256bn','£1.425bn','£245m'))
+    root=view();assert all(x in root for x in ('£6.625bn','£11.084bn','£2,256m','£1,425m','£245m'))
+    assert '£14.819bn' in view('economics','income')
     for focus,value in [('retail','£2.256bn'),('commercial','£1.425bn'),('retirement','£245m')]:assert value in view(focus)
     assert len(f.public_factual_projection()['facts'])==3
 
@@ -55,7 +56,7 @@ def test_actual_restrictions_remain_effective(records,change):
     edit(records,'PFI-Lloyds-Q326.json',lambda s:s['rights'].update(change))
     assert ps.economic_projection('lloyds-q3')=={} and f.public_factual_projection()=={}
     assert ps.economic_projection('lloyds-h1')
-    assert '£6.625bn'not in view() and '£2.256bn'in view()
+    assert '£6.625bn' not in view() and '£2.256bn' in view('retail')
 
 
 @pytest.mark.parametrize('flag',['withdrawn','revoked','denied','stale','owner_only','superseded'])

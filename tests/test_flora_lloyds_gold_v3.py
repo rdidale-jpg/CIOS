@@ -70,8 +70,8 @@ def test_actual_expectation_and_target_never_become_progress_or_divisional_retur
     assert 'not a measured accounting bridge' in body
     assert 'no Group amount is attributed to Envoy, Copilot, CIB or a supplier' in body
     assert all(x not in body for x in ('100% achieved','50% delivered','£11.084bn','3.21%','£477.5bn','.pdf'))
-    targets=page('landscape','group')
-    assert 'Below 45%' in targets and 'About £2bn' in targets and 'Management target' in targets
+    targets=page('forces','markets')
+    assert 'Below 45%' in targets and 'About £2bn' in targets and 'Published direction' in targets
     assert len(public_factual_projection()['facts']) == 3
 
 

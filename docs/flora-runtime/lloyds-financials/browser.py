@@ -11,6 +11,8 @@ from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 
+expect.set_options(timeout=15000)
+
 sys.path.insert(0, str(Path.cwd()))
 from cios.applications.flora.web.app import FloraWebHandler
 
@@ -43,9 +45,9 @@ def capture_top_level(page, output, phase):
 def check_executive_story(page, output, device):
     assert page.goto(ENTERPRISE).status == 200
     main = page.locator('main')
-    opening = main.locator('.gold-executive-opening')
-    for text in ('households, businesses and long-term savers', 'cash, trade and payments',
-                 '£6.625bn', '+1,947m', '+851m', 'Below 45% cost/income', 'About £2bn gross savings'):
+    opening = main.locator('.lp-landscape')
+    for text in ('Where Lloyds earns its profit', '2,256', '1,425', '245', '289',
+                 '£6.625bn', '+1,947m', '+851m', 'Central reporting perimeter'):
         expect(opening).to_contain_text(text)
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
     page.screenshot(path=output / f'after-{device}-opening.jpg', quality=82)
@@ -56,8 +58,8 @@ def check_executive_story(page, output, device):
     expect(main).to_contain_text('separate nine-month bridge')
 
     for business, label, first, follow, check in (
-        ('retail', 'Retail mortgages', 'Lending & credit', 'Verify income and underwrite', 'Vertex AI'),
-        ('commercial', 'Commercial transaction banking', 'Payments', 'Manage cash, trade and payments', 'Natasha Condon'),
+        ('retail', 'Retail mortgages', 'Retail lending', 'Verify income and underwrite', 'Vertex AI'),
+        ('commercial', 'Commercial transaction banking', 'Corporate & Institutional Banking', 'Manage cash, trade and payments', 'Natasha Condon'),
         ('retirement', 'Insurance, pensions and wealth', 'Insurance, pensions & wealth',
          'Administer policies and investments', '84,000'),
     ):
@@ -74,6 +76,10 @@ def check_executive_story(page, output, device):
         expect(rail).to_be_visible()
 
     page.goto(ENTERPRISE + TOP_LEVEL['agenda'])
+    choices = main.locator('.lp-forces')
+    for label in ('49.3%', '17.9%', 'below 50%', 'Below 45%', 'Curve', 'What would change the decision'):
+        if label != 'What would change the decision':
+            expect(choices).to_contain_text(label)
     main.get_by_role('link', name='Prepare for the executive decision', exact=True).click()
     for label in ('CFO · Sustainable earnings and capital', 'COO · Deliver change while protecting service',
                   'CEO · Grow customer activity and earn the investment'):
@@ -85,7 +91,7 @@ def check_executive_story(page, output, device):
 def check_integration(page, output, device):
     assert page.goto(ENTERPRISE).status == 200
     main = page.locator('main')
-    opening = main.locator('.gold-executive-opening')
+    opening = main.locator('.lp-landscape')
     for amount in ('3,926', '+289', '−34', '+112', '4,293', '2,332', '6,625',
                    '+1,262', '+851', '−70', '−312', '−35', '+251'):
         expect(opening).to_contain_text(amount.replace('−', '-'))
@@ -170,6 +176,25 @@ def check_business_questions(page, output, device):
     page.screenshot(path=output / f'after-{device}-returns.jpg', quality=82)
 
 
+def capture_primary(page, output, phase, name):
+    for view in ('opening', 'operating', 'agenda'):
+        assert page.goto(ENTERPRISE + TOP_LEVEL[view]).status == 200
+        page.evaluate('document.fonts.ready')
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
+        if phase == 'after':
+            canvas = page.locator('main .lloyds-primary')
+            expect(canvas).to_be_visible()
+            assert canvas.locator('.ce-map').count() == 0
+            first_row = canvas.locator(':scope > a.lp-row').first
+            assert first_row.evaluate('row => getComputedStyle(row).display === "grid"')
+            if name == 'desktop':
+                assert first_row.evaluate('row => row.children[1].offsetLeft > row.children[0].offsetLeft')
+            if view == 'operating':
+                for term in ('27,574', '7,955', '84,000', '18,507', 'Natasha Condon', 'Visa settlement pilot'):
+                    expect(canvas).to_contain_text(term)
+        page.screenshot(path=output / f'{phase}-{name}-{view}.jpg', quality=82)
+
+
 def check(base_url, output, browser, phase):
     for name, width, height in (('desktop', 1440, 1000), ('ipad-landscape', 1366, 1024),
                                 ('ipad-portrait', 1024, 1366), ('mobile', 390, 844)):
@@ -177,6 +202,7 @@ def check(base_url, output, browser, phase):
                                 has_touch=name != 'desktop')
         if name == 'desktop':
             capture_top_level(page, output, phase)
+        capture_primary(page, output, phase, name)
         if phase == 'before':
             for view in ('opening', 'strategy', 'swot'):
                 assert page.goto(ENTERPRISE + TOP_LEVEL[view]).status == 200

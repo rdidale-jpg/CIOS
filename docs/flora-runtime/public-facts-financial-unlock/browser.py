@@ -18,7 +18,7 @@ def check_executive_value(page, device):
     """Use the ordinary enterprise route and follow the reported figures into context."""
     assert page.goto(url({})).status == 200
     main = page.locator('main')
-    earnings = main.get_by_role('link', name='Reported earnings', exact=True)
+    earnings = main.get_by_role('link', name='Where earnings came from', exact=True)
     if device == 'desktop':
         earnings.focus()
         page.keyboard.press('Enter')
@@ -96,13 +96,13 @@ def run(out,phase):
                     assert not bad,(device,name,bad)
                     if phase=='after':
                         text=page.locator('main').inner_text()
-                        expected={'landscape':['£6.625bn','£11.084bn','£2.256bn'],'income':['£6.625bn','£14.819bn','£6.582bn'],'costs':['£7.246bn','£61m'],'funding':['£502.777bn','3.21%'],'capital':['£247.4bn','13.3%'],'divisions':['£2.256bn','£1.425bn','£245m','£289m'],'retail':['£2.256bn'],'commercial':['£1.425bn'],'retirement':['£245m']}
+                        expected={'landscape':['£6.625bn','£11.084bn','H1 2026'],'income':['£6.625bn','£14.819bn','£6.582bn'],'costs':['£7.246bn','£61m'],'funding':['£502.777bn','3.21%'],'capital':['£247.4bn','13.3%'],'divisions':['£2.256bn','£1.425bn','£245m','£289m'],'retail':['£2.256bn'],'commercial':['£1.425bn'],'retirement':['£245m']}
                         assert all(x in text for x in expected[name]),(device,name,text[:300])
                         assert '.pdf' not in page.locator('main').inner_html()
                     file=f'{phase}-{device}-{name}.jpg';page.screenshot(path=out/file,full_page=True,quality=68);proof['captures'][file]=sha256((out/file).read_bytes()).hexdigest()
                 if phase=='after':
                     check_executive_value(page, device)
-                    page.goto(url({}));control=page.locator('main .ce-node[aria-label="Retail"]');control.scroll_into_view_if_needed();box=control.bounding_box()
+                    page.goto(url({}));control=page.locator('main .lp-landscape [aria-label="Retail"]');control.scroll_into_view_if_needed();box=control.bounding_box()
                     if device=='desktop':page.mouse.click(box['x']+box['width']*.7,box['y']+box['height']*.75)
                     else:page.touchscreen.tap(box['x']+box['width']*.7,box['y']+box['height']*.75)
                     page.wait_for_url('**focus=retail**');assert '£2.256bn' in page.locator('main').inner_text()
@@ -113,11 +113,16 @@ def run(out,phase):
                 assert not errors,errors;page.close();proof['devices'].append(device)
             if phase=='after':
                 page=browser.new_page(base_url=f'http://127.0.0.1:{server.server_port}')
-                for file,q,removed,unrelated in [('PFI-Lloyds-Q326.json',VIEWS['income'],'£6.625bn','£2.256bn'),('LEI-Lloyds-H126.json',VIEWS['retail'],'£2.256bn','£11.084bn')]:
+                for file,q,removed,unrelated_view,unrelated in [
+                    ('PFI-Lloyds-Q326.json',VIEWS['income'],'£6.625bn',VIEWS['retail'],'£2.256bn'),
+                    ('LEI-Lloyds-H126.json',VIEWS['retail'],'£2.256bn',VIEWS['landscape'],'£11.084bn'),
+                ]:
                     path=repo/'enterprise-knowledge/banking/research-model/source-snapshots'/file;original=path.read_text();record=json.loads(original)
                     page.goto(url(q));assert removed in page.locator('main').inner_text();page.goto('/enterprises/easyjet');record['withdrawn']=True;path.write_text(json.dumps(record));page.go_back();page.reload()
                     assert removed not in page.locator('main').inner_html();page.emulate_media(media='print');assert removed not in page.locator('main').aria_snapshot()
-                    page.goto(url({}));assert unrelated in page.locator('main').inner_text();path.write_text(original);page.emulate_media(media='screen')
+                    page.goto(url(VIEWS['landscape']));assert removed not in page.locator('main').aria_snapshot()
+                    page.goto(url(unrelated_view));assert unrelated in page.locator('main').inner_text()
+                    path.write_text(original);page.emulate_media(media='screen')
                 original=model.DATA.read_text();data=json.loads(original)
                 page.goto(url(VIEWS['income']));assert '£6.625bn' in page.locator('main').inner_text();page.goto('/enterprises/easyjet')
                 next(s for s in data['sources']if s['id']=='PR-LBG-Q326')['withdrawn']=True;model.DATA.write_text(json.dumps(data))

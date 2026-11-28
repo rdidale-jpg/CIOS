@@ -36,8 +36,8 @@ def test_original_research_and_permissions_are_preserved_with_only_additive_clai
 
 
 def test_whole_group_arrival_and_distinct_business_models():
-    body=view();assert 'Group overview' in body and 'One Group, different economic engines' in body
-    assert '28 million' in body and 'ce-economy' in body and '£502.8bn' in body and '£6.625bn' in body
+    body=view();assert 'Group overview' in body and 'Where Lloyds earns its profit' in body
+    assert '28 million' in body and 'lp-landscape' in body and '£502.8bn' in body and '£6.625bn' in body
     assert '115,687' not in body and '97.4%' not in body
     assert 'BCB' not in body  # No unexplained acronym-first overview.
     commercial=view(focus='commercial')
@@ -96,7 +96,7 @@ def test_each_goal_connects_to_evidence_role_dependencies_risk_and_decision(key)
 def test_forces_is_a_cohesive_agenda_with_distinct_horizons_and_no_claimed_pressures():
     body=view('forces','markets')
     assert 'Executive agenda' in body
-    for t in ('2026','2027','2030','Strategic change and executive choices','AI value beyond deployment','Resilience through change','ranked Material Pressures'):assert t in body
+    for t in ('2026','2027','2030','What management must decide','AI and productivity','Renewal and service continuity','What would change the decision'):assert t in body
     assert '115,687' not in body and 'data-semantic-type="calculated"' not in body
 
 

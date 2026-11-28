@@ -50,7 +50,7 @@ def run(out,phase):
                     page.goto('/enterprises/lloyds?stream=inside');activate('Risk & controls');page.wait_for_url('**detail=journey-risk**');assert 'Tom Martin' in page.locator('main').inner_text()
                     page.goto('/enterprises/lloyds?focus=economics');activate('Funding');page.wait_for_url('**detail=funding**');assert all(x in page.locator('main').inner_text() for x in ('£502.777bn','£496.457bn','6320m'))
                     page.goto('/enterprises/lloyds'+VIEWS['leadership']);target=page.get_by_role('link',name='William Chalmers',exact=True);target.focus();page.keyboard.press('Enter');page.wait_for_url('**detail=leader-chalmers**');assert 'Group finance chief' in page.locator('main').inner_text()
-                    page.goto('/enterprises/lloyds'+VIEWS['forces']);activate('Create lasting operating leverage');page.wait_for_url('**detail=objective-efficiency**');assert 'Next decision' in page.locator('main').inner_text()
+                    page.goto('/enterprises/lloyds'+VIEWS['forces']);activate('Earnings and efficiency');page.wait_for_url('**detail=objective-efficiency**');assert 'Next decision' in page.locator('main').inner_text()
                     for q in DEEP.values():
                         assert page.goto('/enterprises/lloyds'+q).status==200
                         assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+2')

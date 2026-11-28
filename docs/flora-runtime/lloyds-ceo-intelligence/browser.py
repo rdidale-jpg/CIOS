@@ -70,7 +70,7 @@ def run(out,phase):
                             assert (q['stream'][0],q['focus'][0],q['detail'][0])==target and q['subject']==[subject]
                             current=page.url;page.reload();page.go_back();page.go_forward();assert page.url==current
                             proof['navigation'].append({'device':device,'topic':key,'from':stream,'to':target[0]})
-                    page.goto(url({'stream':'inside'}));control=page.get_by_role('link',name='Employee operating system',exact=True);control.scroll_into_view_if_needed();box=control.bounding_box()
+                    page.goto(url({'stream':'inside'}));control=page.get_by_role('link',name='Workforce distribution',exact=True);control.scroll_into_view_if_needed();box=control.bounding_box()
                     if device=='desktop':page.mouse.click(box['x']+box['width']*.65,box['y']+box['height']*.75)
                     else:page.touchscreen.tap(box['x']+box['width']*.65,box['y']+box['height']*.75)
                     page.wait_for_url('**detail=employees**');assert '60,061' in page.locator('main').inner_text()
@@ -92,7 +92,7 @@ def run(out,phase):
                     page.go_back();assert removed not in page.locator('main').inner_text();page.reload();page.emulate_media(media='print');assert removed not in page.locator('main').inner_text() and removed not in page.locator('main').aria_snapshot()
                     page.goto('/enterprises/lloyds');assert '£502.8bn' in page.locator('main').inner_text();model.DATA.write_text(original);page.emulate_media(media='screen')
                 context=browser.new_context(base_url=f'http://127.0.0.1:{server.server_port}',java_script_enabled=False);p=context.new_page();p.goto(url(VIEWS['employees']));p.get_by_role('link',name='Board and management',exact=True).click();assert 'Sarah Legg' in p.locator('main').inner_text();context.close()
-                proof['checks']={'whole_region_pointer_touch':True,'keyboard':True,'no_javascript':True,'history_reload_direct_links':True,'new_source_withdrawal_history_print_accessibility':True,'unrelated_funding_survives':True,'banking_easyjet_legacy_preserved':True,'original_compositions_and_artwork_preserved':True,'responsive_zoom':True};page.close()
+                proof['checks']={'whole_region_pointer_touch':True,'keyboard':True,'no_javascript':True,'history_reload_direct_links':True,'new_source_withdrawal_history_print_accessibility':True,'unrelated_funding_survives':True,'banking_easyjet_legacy_preserved':True,'original_artwork_and_context_preserved':True,'responsive_zoom':True};page.close()
         finally:browser.close();server.shutdown();server.server_close()
     (out/(phase+'-browser.json')).write_text(json.dumps(proof,indent=2)+'\n');print(json.dumps({'phase':phase,'captures':len(proof['captures']),'devices':len(proof['devices']),'navigation':len(proof['navigation']),'passed':True}))
 
