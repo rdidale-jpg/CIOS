@@ -947,11 +947,13 @@ def living_business_links(state):
             ('Digital business servicing', 'inside', 'operations', 'digital-business'),
             ('Transaction Banking delivery', 'inside', 'operations', 'journey-payments'),
             ('Commercial strategy', 'forces', 'competition', 'commercial-direction'),
+            ('Business banking digital strategy', 'forces', 'strategy', 'objective-business-digital'),
+            ('Institutional transaction strategy', 'forces', 'competition', 'transaction-direction'),
         ),
         'retirement': (
             ('Business economics', 'landscape', 'retirement', ''),
             ('Insurance operations', 'inside', 'operations', 'journey-insurance'),
-            ('Customer access strategy', 'forces', 'strategy', 'objective-access'),
+            ('Group customer access context', 'forces', 'strategy', 'objective-access'),
         ),
     }.get(scope, ())
     selection = (state.stream, state.focus, state.detail)

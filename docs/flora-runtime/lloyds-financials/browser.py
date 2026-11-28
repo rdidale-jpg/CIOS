@@ -178,13 +178,18 @@ def check_business_questions(page, output, device):
 
 def capture_business_context(page, output, phase, device):
     views = (
-        ('retail-scope', '?focus=retail', '£2.256bn', 'Mortgage delivery', 'journey-credit'),
-        ('business-banking-scope', '?focus=commercial&detail=business-banking', '28.7', 'Digital business servicing', 'digital-business'),
-        ('institutional-scope', '?focus=commercial&detail=institutional-banking', '67.5', 'Transaction Banking delivery', 'journey-payments'),
-        ('insurance-scope', '?focus=retirement', '£245m', 'Insurance operations', 'journey-insurance'),
-        ('group-functions', '?focus=economics&detail=central', '£289m', 'Finance and shared services', 'journey-finance'),
+        ('retail-scope', '?focus=retail', '£2.256bn', 'Mortgage delivery', 'journey-credit',
+         'Mortgage decision', 'objective-mortgage'),
+        ('business-banking-scope', '?focus=commercial&detail=business-banking', '28.7', 'Digital business servicing',
+         'digital-business', 'Business banking digital strategy', 'objective-business-digital'),
+        ('institutional-scope', '?focus=commercial&detail=institutional-banking', '67.5', 'Transaction Banking delivery',
+         'journey-payments', 'Institutional transaction strategy', 'transaction-direction'),
+        ('insurance-scope', '?focus=retirement', '£245m', 'Insurance operations', 'journey-insurance',
+         'Group customer access context', 'objective-access'),
+        ('group-functions', '?focus=economics&detail=central', '£289m', 'Finance and shared services', 'journey-finance',
+         'Capital and investment', 'objective-investment'),
     )
-    for name, route, amount, label, detail in views:
+    for name, route, amount, label, detail, decision, decision_detail in views:
         assert page.goto(ENTERPRISE + route).status == 200
         page.evaluate('document.fonts.ready')
         expect(page.locator('main')).to_contain_text(amount)
@@ -195,6 +200,14 @@ def capture_business_context(page, output, phase, device):
             target.click()
             assert parse_qs(urlsplit(page.url).query)['detail'] == [detail]
             expect(nav).to_be_visible()
+            subject = parse_qs(urlsplit(page.url).query)['subject']
+            nav.get_by_role('link', name=decision, exact=False).click()
+            selection = parse_qs(urlsplit(page.url).query)
+            assert selection['stream'] == ['forces']
+            assert selection['detail'] == [decision_detail]
+            assert selection['subject'] == subject
+            expect(page.locator('main').get_by_role('link', name='Evidence & boundaries')).to_be_visible()
+            page.go_back()
             page.go_back()
             assert page.url.endswith(route)
 
