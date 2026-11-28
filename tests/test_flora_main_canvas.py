@@ -48,14 +48,16 @@ def test_all_default_executive_navigation_is_semantic_region_or_inspection(strea
 
 def test_primary_business_compositions_wrap_customer_and_economic_context():
  html=main(v.render(g.CANONICAL,{}))
+ dom=Links(html)
  for title,_,_,_,key in g.twin.DIVISIONS:
-  link=next(a for a,_ in Links(v.render(g.CANONICAL,{})).links if a.get('aria-label')==title)
+  link=next(a for a,_ in dom.links if a.get('aria-label')==title)
   assert link['data-canvas-region']=='business'
   assert 'focus='+key in link['href']
   start=html.index('aria-label="'+title.replace('&','&amp;')+'"');body=html[start:html.index('</a>',start)]
   assert {'retail':'Households','commercial':'Businesses and institutions','retirement':'retirement and investment customers'}[key] in body
   assert {'retail':'£2,256m','commercial':'£1,425m','retirement':'£245m'}[key] in body
- assert 'Reporting businesses · not financial shares'in html
+ assert 'income after lease depreciation and underlying pretax profit · GBP million' in html
+ assert 'Bars compare profit on this basis' in html
 
 
 def test_financial_flows_and_bars_are_full_native_targets_with_reported_measurements():
