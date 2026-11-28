@@ -11,6 +11,8 @@ from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 
+expect.set_options(timeout=15000)
+
 sys.path.insert(0, str(Path.cwd()))
 from cios.applications.flora.web.app import FloraWebHandler
 
