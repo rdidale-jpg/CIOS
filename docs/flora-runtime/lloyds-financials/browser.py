@@ -128,6 +128,48 @@ def check_integration(page, output, device):
     expect(peer).to_contain_text('118,762')
 
 
+def check_business_questions(page, output, device):
+    main = page.locator('main')
+    for route, profit, movement, explanation in (
+        ('?focus=retail', '2,256', '+282m', ('+430', '-223')),
+        ('?focus=commercial', '1,425', '+231m', ('Business and Commercial Banking', '67.5', '28.7')),
+        ('?focus=retirement', '245', '+101m', ('225', '61%', 'different stages')),
+        ('?focus=economics&detail=central', '289', '+40m', ('Signed movement',)),
+    ):
+        assert page.goto(ENTERPRISE + route).status == 200
+        result = main.locator('.gold-business-result')
+        for value in (profit, movement, *explanation):
+            expect(result).to_contain_text(value)
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
+        target = result.get_by_role('link', name='Signed movement in underlying pretax profit', exact=False)
+        target.click()
+        expect(page.locator('#financial-evidence')).to_contain_text('Remediation')
+        page.go_back()
+        expect(result).to_contain_text(movement)
+
+    for label, detail, values in (
+        ('Business and Commercial Banking', 'business-banking', ('28.7', 'digitally', 'net savings')),
+        ('Corporate and Institutional Banking', 'institutional-banking', ('67.5', 'Transaction Banking', 'settlement pilot')),
+    ):
+        assert page.goto(ENTERPRISE + '?focus=commercial').status == 200
+        main.get_by_role('link', name=label, exact=True).click()
+        assert parse_qs(urlsplit(page.url).query)['detail'] == [detail]
+        for value in values:
+            expect(main).to_contain_text(value)
+    page.goto(ENTERPRISE + TOP_LEVEL['competition'])
+    matched = main.get_by_role('link', name='Lloyds and NatWest statutory profit before tax', exact=False)
+    for value in ('4,293', '4,318', '3,504', '3,585', 'separately consolidated'):
+        expect(matched).to_contain_text(value)
+    matched.click()
+    expect(page.locator('#financial-evidence')).to_contain_text('NatWest Group plc')
+    page.go_back()
+    expect(matched).to_contain_text('4,318')
+    page.goto(ENTERPRISE + '?stream=forces&focus=strategy&detail=objective-efficiency')
+    for value in ('Returns through the strategy cycle', '12.9%', '14.8%', '17.9%', 'checkpoint'):
+        expect(main).to_contain_text(value)
+    page.screenshot(path=output / f'after-{device}-returns.jpg', quality=82)
+
+
 def check(base_url, output, browser, phase):
     for name, width, height in (('desktop', 1440, 1000), ('ipad-landscape', 1366, 1024),
                                 ('ipad-portrait', 1024, 1366), ('mobile', 390, 844)):
@@ -144,6 +186,7 @@ def check(base_url, output, browser, phase):
             continue
         check_executive_story(page, output, name)
         check_integration(page, output, name)
+        check_business_questions(page, output, name)
         income = '/enterprises/lloyds?focus=economics&detail=income'
         assert page.goto(income).status == 200
         expect(page.locator('main')).to_contain_text('1,947')

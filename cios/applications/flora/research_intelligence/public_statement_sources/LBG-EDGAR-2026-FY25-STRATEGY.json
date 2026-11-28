@@ -1,0 +1,124 @@
+{
+  "id": "LBG-EDGAR-2026-FY25-STRATEGY",
+  "authority": "analytical_working_research",
+  "canonical_mutation": false,
+  "title": "Lloyds Banking Group Form 20-F, annual accounts · FY2025",
+  "publisher": "Lloyds Banking Group plc",
+  "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000010/lyg-20251231.htm",
+  "retrieval_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000010/lyg-20251231.htm",
+  "publication_date": "2026-02-13",
+  "publication_date_evidence": "Official SEC submissions index · accession 000116010626000010",
+  "retrieved_at": "2026-11-28T18:07:27+00:00",
+  "retrieval_method": "approved_web_research_tool",
+  "retrieval_reference": "Original public SEC Form 20-F, annual accounts; CIK 1160106; accession 000116010626000010",
+  "verification": "primary_retrieved",
+  "content_kind": "minimal_verified_numerical_facts",
+  "primary_content_sha256": null,
+  "reporting_period": "To 31 December 2026 and disclosed comparatives",
+  "reviewed_by": "CIOS financial sprint repository verification",
+  "review_notes": "Filing tables checked in original EDGAR HTML. Retain numerical facts and locators only.",
+  "source_category": "issuer_results",
+  "third_party_material": false,
+  "retained_form": "minimal_facts_and_provenance",
+  "purpose": "attributed_analytical_working_views",
+  "audience": "flora_research_views",
+  "retention": "minimal_facts_and_provenance",
+  "rights": {
+    "basis": "ordinary_public_factual_analysis",
+    "policy_reference": "https://github.com/rdidale-jpg/CIOS/pull/698/commits/9a7181fbcc43c23188c3f4ce7b7b1dea9d41977e",
+    "expression_reuse": false,
+    "contract_restriction_found": false,
+    "method_review": "Independently retrieved regulator-filed EDGAR record. Existing EDGAR access practice and ordinary independent factual analysis; no investor-host material or copied tables.",
+    "operations": [
+      "read_public",
+      "independent_facts",
+      "minimal_numerical_retention",
+      "public_read_only"
+    ],
+    "material_exceptions": [],
+    "attribution_url": "https://www.sec.gov/",
+    "homepage_conditions_met": true
+  },
+  "facts_sha256": "a1bf09444f68372520b9813f28be6f7e5bc2782c23c59fd1c7e9357b0e4db401",
+  "document_identity": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000010/lyg-20251231.htm",
+    "publisher": "Lloyds Banking Group plc",
+    "title": "Lloyds Banking Group Form 20-F, annual accounts · FY2025",
+    "published": "2026-02-13",
+    "version": "sha256:5ce3c6fbab7d8d621ee25f18f74b85bba08cf17789aa4679642c4db0c36861a5"
+  },
+  "fact_bindings": [
+    {
+      "key": "lbg-fy25-strategy-fy25_rote-2025-12-31-consolidated-group",
+      "kind": "financial_measurement",
+      "locator": "Group Chief Executive review · Financial performance · Return on tangible equity",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "fy25_rote",
+        "definition": "Return on tangible equity",
+        "accounting_basis": "Issuer performance measure",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "12.9",
+          "unit": "percentage",
+          "currency": null,
+          "scale": "units"
+        },
+        "original_display": "12.9",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2025,
+        "reported_label": "Return on tangible equity",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-fy25-strategy-fy25_rote_ex_motor-2025-12-31-consolidated-group",
+      "kind": "financial_measurement",
+      "locator": "Group Chief Executive review · Financial performance · Return on tangible equity excluding the motor finance charge",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "fy25_rote_ex_motor",
+        "definition": "Return on tangible equity excluding the motor finance charge",
+        "accounting_basis": "Issuer performance measure",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "14.8",
+          "unit": "percentage",
+          "currency": null,
+          "scale": "units"
+        },
+        "original_display": "14.8",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2025,
+        "reported_label": "Return on tangible equity excluding the motor finance charge",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,1696 @@
+{
+  "id": "LBG-EDGAR-2026-H1-BUSINESS",
+  "authority": "analytical_working_research",
+  "canonical_mutation": false,
+  "title": "Lloyds Banking Group Form 6-K · H1-BUSINESS 2026",
+  "publisher": "Lloyds Banking Group plc",
+  "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+  "retrieval_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+  "publication_date": "2026-07-30",
+  "publication_date_evidence": "Official SEC submissions index · accession 000116010626000022",
+  "retrieved_at": "2026-11-28T18:05:31+00:00",
+  "retrieval_method": "approved_web_research_tool",
+  "retrieval_reference": "Original public SEC Form 6-K; CIK 1160106; accession 000116010626000022",
+  "verification": "primary_retrieved",
+  "content_kind": "minimal_verified_numerical_facts",
+  "primary_content_sha256": null,
+  "reporting_period": "To 30 June 2026 and disclosed comparatives",
+  "reviewed_by": "CIOS financial sprint repository verification",
+  "review_notes": "Filing tables checked in original EDGAR HTML. Retain numerical facts and locators only.",
+  "source_category": "issuer_results",
+  "third_party_material": false,
+  "retained_form": "minimal_facts_and_provenance",
+  "purpose": "attributed_analytical_working_views",
+  "audience": "flora_research_views",
+  "retention": "minimal_facts_and_provenance",
+  "rights": {
+    "basis": "ordinary_public_factual_analysis",
+    "policy_reference": "https://github.com/rdidale-jpg/CIOS/pull/698/commits/9a7181fbcc43c23188c3f4ce7b7b1dea9d41977e",
+    "expression_reuse": false,
+    "contract_restriction_found": false,
+    "method_review": "Independently retrieved regulator-filed EDGAR record. Existing EDGAR access practice and ordinary independent factual analysis; no investor-host material or copied tables.",
+    "operations": [
+      "read_public",
+      "independent_facts",
+      "minimal_numerical_retention",
+      "public_read_only"
+    ],
+    "material_exceptions": [],
+    "attribution_url": "https://www.sec.gov/",
+    "homepage_conditions_met": true
+  },
+  "facts_sha256": "ccb3d951f8995c3188d0acac694ee5448570c6360acf49d6ee9ab8e21979cde7",
+  "document_identity": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+    "publisher": "Lloyds Banking Group plc",
+    "title": "Lloyds Banking Group Form 6-K · H1-BUSINESS 2026",
+    "published": "2026-07-30",
+    "version": "sha256:80d9af3de7478f9a43b0154d1b563e577fc2436a434027cdd02ea0dcf1efcf97"
+  },
+  "fact_bindings": [
+    {
+      "key": "lbg-h1-business-business_interest-2026-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2026 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "5139",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "5,139",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2026-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2026 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "1406",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "1,406",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_lease-2026-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2026 · Underlying operating lease depreciation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_lease",
+        "definition": "Underlying operating lease depreciation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-835",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(835)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying operating lease depreciation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2026-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2026 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-17",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(17)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2026-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2026 · Underlying impairment charge",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-565",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(565)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2025-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2025 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "4709",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "4,709",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2025-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2025 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "1276",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "1,276",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_lease-2025-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2025 · Underlying operating lease depreciation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_lease",
+        "definition": "Underlying operating lease depreciation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-706",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(706)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying operating lease depreciation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2025-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2025 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-41",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(41)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2025-06-30-retail",
+      "kind": "financial_measurement",
+      "locator": "Retail performance summary · H1 2025 · Underlying impairment charge",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Retail",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-342",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(342)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2026-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2026 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "2014",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "2,014",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2026-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2026 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "889",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "889",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_lease-2026-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2026 · Underlying operating lease depreciation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_lease",
+        "definition": "Underlying operating lease depreciation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-6",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(6)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying operating lease depreciation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2026-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2026 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-12",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(12)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2026-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2026 · Underlying impairment (charge) credit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-51",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(51)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2025-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2025 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "1766",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "1,766",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2025-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2025 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "926",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "926",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_lease-2025-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2025 · Underlying operating lease depreciation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_lease",
+        "definition": "Underlying operating lease depreciation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-4",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(4)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying operating lease depreciation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2025-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2025 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "0",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "–",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2025-06-30-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking performance summary · H1 2025 · Underlying impairment (charge) credit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Commercial Banking",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-100",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(100)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2026 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-71",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(71)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2026 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "818",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "818",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2026 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-7",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(7)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2026 · Underlying impairment (charge) credit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-1",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(1)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2025-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2025 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-78",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(78)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2025-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2025 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "689",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "689",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2025-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2025 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-2",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(2)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2025-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance Pensions and Investments performance summary · H1 2025 · Underlying impairment (charge) credit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "1",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "1",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2026-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2026 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "196",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "196",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2026-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2026 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "197",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "197",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2026-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2026 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-3",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(3)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2026-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2026 · Underlying impairment credit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "0",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "–",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2026,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_interest-2025-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2025 · Underlying net interest income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_interest",
+        "definition": "Underlying net interest income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "258",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "258",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying net interest income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_other-2025-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2025 · Underlying other income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_other",
+        "definition": "Underlying other income",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "78",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "78",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying other income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_remediation-2025-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2025 · Remediation",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_remediation",
+        "definition": "Remediation",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "6",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "6",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Remediation",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_credit-2025-06-30-other",
+      "kind": "financial_measurement",
+      "locator": "Other performance summary · H1 2025 · Underlying impairment credit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Other",
+        "metric": "business_credit",
+        "definition": "Underlying impairment",
+        "accounting_basis": "Underlying segment reporting",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-1",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(1)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "segment",
+        "fiscal_year": 2025,
+        "reported_label": "Underlying impairment",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_net_loans-2026-06-30-business-and-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking balance sheet · 2026-06-30 · Business and Commercial Banking",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Business and Commercial Banking",
+        "metric": "business_net_loans",
+        "definition": "Loans and advances to customers",
+        "accounting_basis": "Reported management business balances",
+        "accounting_standard": "",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-06-30"
+        },
+        "value": {
+          "amount": "28.7",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "billions"
+        },
+        "original_display": "28.7",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Loans and advances to customers",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_net_loans-2026-06-30-corporate-and-institutional-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking balance sheet · 2026-06-30 · Corporate and Institutional Banking",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Corporate and Institutional Banking",
+        "metric": "business_net_loans",
+        "definition": "Loans and advances to customers",
+        "accounting_basis": "Reported management business balances",
+        "accounting_standard": "",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-06-30"
+        },
+        "value": {
+          "amount": "67.5",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "billions"
+        },
+        "original_display": "67.5",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Loans and advances to customers",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_net_loans-2026-03-31-business-and-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking balance sheet · 2026-03-31 · Business and Commercial Banking",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Business and Commercial Banking",
+        "metric": "business_net_loans",
+        "definition": "Loans and advances to customers",
+        "accounting_basis": "Reported management business balances",
+        "accounting_standard": "",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-03-31"
+        },
+        "value": {
+          "amount": "28.7",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "billions"
+        },
+        "original_display": "28.7",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Loans and advances to customers",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_net_loans-2026-03-31-corporate-and-institutional-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking balance sheet · 2026-03-31 · Corporate and Institutional Banking",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Corporate and Institutional Banking",
+        "metric": "business_net_loans",
+        "definition": "Loans and advances to customers",
+        "accounting_basis": "Reported management business balances",
+        "accounting_standard": "",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-03-31"
+        },
+        "value": {
+          "amount": "64.4",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "billions"
+        },
+        "original_display": "64.4",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Loans and advances to customers",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_net_loans-2025-12-31-business-and-commercial-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking balance sheet · 2025-12-31 · Business and Commercial Banking",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Business and Commercial Banking",
+        "metric": "business_net_loans",
+        "definition": "Loans and advances to customers",
+        "accounting_basis": "Reported management business balances",
+        "accounting_standard": "",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "value": {
+          "amount": "1",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "billions"
+        },
+        "original_display": "1",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2025,
+        "reported_label": "Loans and advances to customers",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-business_net_loans-2025-12-31-corporate-and-institutional-banking",
+      "kind": "financial_measurement",
+      "locator": "Commercial Banking balance sheet · 2025-12-31 · Corporate and Institutional Banking",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Corporate and Institutional Banking",
+        "metric": "business_net_loans",
+        "definition": "Loans and advances to customers",
+        "accounting_basis": "Reported management business balances",
+        "accounting_standard": "",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "value": {
+          "amount": "62.0",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "billions"
+        },
+        "original_display": "62.0",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2025,
+        "reported_label": "Loans and advances to customers",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-life_pensions_sales_change-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance, Pensions and Investments business review · Life and pensions sales growth on a present-value premium basis",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "life_pensions_sales_change",
+        "definition": "Life and pensions sales growth on a present-value premium basis",
+        "accounting_basis": "Issuer reported supplementary measure",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "61",
+          "unit": "percentage",
+          "currency": null,
+          "scale": "units"
+        },
+        "original_display": "61",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Life and pensions sales growth on a present-value premium basis",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-insurance_deferred_release-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance, Pensions and Investments business review · Deferred profit released to income",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "insurance_deferred_release",
+        "definition": "Deferred profit released to income",
+        "accounting_basis": "Issuer reported supplementary measure",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "225",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "225",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Deferred profit released to income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-insurance_new_deferred_profit-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance, Pensions and Investments business review · New business contribution to deferred profit",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "insurance_new_deferred_profit",
+        "definition": "New business contribution to deferred profit",
+        "accounting_basis": "Issuer reported supplementary measure",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "60",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "60",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "New business contribution to deferred profit",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-insurance_dividend_paid-2026-06-30-insurance-pensions-and-investments",
+      "kind": "financial_measurement",
+      "locator": "Insurance, Pensions and Investments business review · Interim dividend paid to Lloyds Banking Group plc",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Insurance Pensions and Investments",
+        "metric": "insurance_dividend_paid",
+        "definition": "Interim dividend paid to Lloyds Banking Group plc",
+        "accounting_basis": "Issuer reported supplementary measure",
+        "accounting_standard": "",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "100",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "100",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Interim dividend paid to Lloyds Banking Group plc",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    }
+  ]
+}
