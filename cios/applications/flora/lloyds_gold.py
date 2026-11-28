@@ -9,7 +9,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import urlencode
 
-from . import lloyds_connections, lloyds_financials
+from . import lloyds_connections, lloyds_financials, lloyds_primary
 from . import design_system as ds, intelligence_presentation as p
 from . import visual_streams as v, visual_panels as panels, leadership_agenda as agenda
 from . import lloyds_flagship as flagship, lloyds_recovery as recovery
@@ -894,6 +894,43 @@ def business_swot(state, facts):
     return '<section class="gold-evidence-paths"><h2>Business SWOT in evidence</h2>'+body+'</section>' if body else ''
 
 
+def primary_composition(state, facts):
+    if state.route != CANONICAL or state.detail:
+        return ''
+    destination = lambda **target: href(state, **target)
+    if (state.stream, state.focus) == ('inside', 'operations'):
+        return lloyds_primary.inside(destination, facts)
+    if (state.stream, state.focus) == ('forces', 'markets'):
+        return lloyds_primary.forces(destination, facts, lloyds_financials.current())
+    if (state.stream, state.focus) != ('landscape', 'group'):
+        return ''
+    data = lloyds_financials.current()
+    group = '<h3>How the Group result reconciles</h3>'
+    earnings = executive_earnings(data)
+    if earnings:
+        group += region(state, 'Where earnings came from', earnings, kind='money', focus='economics', detail='income')
+    bridge = executive_period_bridge(data)
+    if bridge:
+        group += region(state, 'Reconcile H1 business profit and Group results', bridge,
+                        kind='money', focus='economics', detail='divisions')
+    for title, focus, detail in (('Funding and liquidity', 'economics', 'funding'),
+                                  ('Capital and returns', 'economics', 'capital')):
+        group += region(state, title, kind='money', focus=focus, detail=detail)
+    group += region(state, 'Funding comparison', kind='money', focus='economics', detail='comparison')
+    group += region(state, 'Customer operations', kind='operating', stream='inside',
+                    focus='operations', detail='service')
+    group += region(state, 'Strategy and reported progress', kind='timeline',
+                    stream='forces', focus='strategy', detail='goals')
+    projection = economic_lines(economic_research('lloyds-q3'))
+    group_readings = []
+    for key, label in (('profit_before_tax-2026', '9M Group statutory pretax profit'),
+                       ('group_underlying_nii', '9M Group underlying net interest income')):
+        if line := projection.get(key):
+            economic_source_note((line,))
+            group_readings.append((economic_money(line), label))
+    return lloyds_primary.landscape(destination, facts, data, group, group_readings)
+
+
 def main(state,data,facts,issues=()):
     facts=ceo_facts(data,executive_facts(data,facts))
     title=SUBJECTS[state.focus]
@@ -911,7 +948,7 @@ def main(state,data,facts,issues=()):
         body+='<h2>Evidence, dates & boundaries</h2>'+flagship._source_rows(item for item in items if item.semantic_type!='calculated')
         for item in items:
             if item.semantic_type=='calculated':body+='<h3>Calculated · method</h3>'+p.render(item,compact=True)+'<p>'+e(item.method)+'</p>'
-        if state.focus in {'economics', 'retail', 'commercial', 'retirement', 'strategy', 'competition'}:
+        if state.focus in {'group', 'economics', 'retail', 'commercial', 'retirement', 'strategy', 'competition', 'markets'}:
             financial_evidence = lloyds_financials.current()
             if state.focus == 'competition':
                 for row, fact in lloyds_financials.peer_profit_rows():
@@ -920,6 +957,8 @@ def main(state,data,facts,issues=()):
         if state.focus in {'operations','economics'}:body+=service_workload(state,inspection=True,data=data)
         body+='<p class="le-limit">Issuer-hosted attribution links to the issuer homepage. Regulatory evidence identifies SEC EDGAR. Direct PDF links remain deferred. These statements remain analytical public research, not canonical acceptance.</p>'
         return body+'</section>'
+    if primary := primary_composition(state, facts):
+        return body + primary + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
     if state.stream == 'forces' and state.focus == 'strategy' and state.detail == 'goals':
         body += connected_evidence(state, facts)
     selected=ceo_selected(state,facts)

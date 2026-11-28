@@ -95,7 +95,7 @@ def test_public_document_withdrawal_also_removes_report_equivalents(monkeypatch)
 
     monkeypatch.setattr(source_import, 'current_source_records', restricted)
     opening = gold.render({}, canonical=True)
-    assert 'Lloyds in one minute' in opening
+    assert 'Where Lloyds earns its profit' in opening
     assert 'Where earnings came from' not in opening
     assert '+1,947m' not in opening
     dataset = f.current()

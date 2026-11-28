@@ -28,15 +28,13 @@ class Links(HTMLParser):
 
 def test_three_first_views_have_different_connected_business_compositions():
     economy=view();operating=view('inside','operations');strategy=view('forces','markets')
-    assert 'ce-economy' in economy and 'ce-operating' in operating and 'ce-strategy' in strategy
-    assert 'ce-connections' in economy and 'ce-connections' in operating and 'ce-connections' in strategy
-    assert 'gold-economic-map' not in economy and 'canvas-operating-band' not in operating and 'v2-choice-map' not in strategy
-    assert 'not financial shares' in economy and 'not reporting lines' in operating
-    assert 'not proven causes' in strategy and 'ranked Material Pressures' in strategy
-    assert '£502.8bn' in economy and '£6.625bn' in economy
+    assert 'lp-landscape' in economy and 'lp-inside' in operating and 'lp-forces' in strategy
+    assert all('ce-connections' not in body for body in (economy, operating, strategy))
+    assert all(value in economy for value in ('£502.8bn', '£6.625bn', '2,256', '1,425', '245', '289'))
     assert all(name in economy for name in ('Retail','Commercial Banking','Insurance, Pensions &amp; Investments'))
-    assert all(name in operating for name in ('Lending &amp; credit','Data &amp; AI','Envoy in fraud operations','Microsoft in colleague work'))
-    assert all(year in strategy for year in ('2026','2027','2030'))
+    assert all(term in operating for term in ('27,574', '7,955', '84,000', '18,507', 'Natasha Condon'))
+    assert all(term in strategy for term in ('49.3%', '17.9%', 'FY2026 guidance', 'Below 45%', '2030', 'Curve'))
+
 
 
 @pytest.mark.parametrize('focus,terms',[

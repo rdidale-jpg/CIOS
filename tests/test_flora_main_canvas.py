@@ -54,7 +54,7 @@ def test_primary_business_compositions_wrap_customer_and_economic_context():
   assert 'focus='+key in link['href']
   start=html.index('aria-label="'+title.replace('&','&amp;')+'"');body=html[start:html.index('</a>',start)]
   assert customer in body
-  assert {'retail':'£2.256bn','commercial':'£1.425bn','retirement':'£245m'}[key] in body
+  assert {'retail':'£2,256m','commercial':'£1,425m','retirement':'£245m'}[key] in body
  assert 'Reporting businesses · not financial shares'in html
 
 
@@ -71,9 +71,13 @@ def test_financial_flows_and_bars_are_full_native_targets_with_reported_measurem
 
 def test_operating_value_system_layers_have_distinct_existing_destinations():
  html=v.render(g.CANONICAL,query('inside','operations'))
+ assert 'detail=service#' in html and 'focus=capabilities' in html
+ for key in ('credit', 'payments', 'insurance', 'finance'):
+  assert 'detail=journey-'+key in html
+ capabilities = v.render(g.CANONICAL, query('inside', 'capabilities'))
  for key in g.JOURNEYS:
-  assert ('detail=service#' if key=='service' else 'detail=journey-'+key) in html
- assert 'Connected enterprise operating model' in html and 'ce-connections' in html
+  assert ('detail=service#' if key=='service' else 'detail=journey-'+key) in capabilities
+ assert 'How the businesses deliver' in html and 'lp-inside' in html
  assert 'canvas-operating-band' not in html
  html=v.render(g.CANONICAL,query('inside','operations','journey-credit'))
  for label in ('Business / value stream','Durable capabilities','Organisation / accountable role','Applications / data','Technology / infrastructure','Suppliers / contracts'):
