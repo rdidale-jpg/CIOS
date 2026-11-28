@@ -230,6 +230,9 @@ def capture_primary(page, output, phase, name):
                 expect(canvas.locator('.ll-business-branches')).to_contain_text('£67.5bn')
             if view == 'operating':
                 assert canvas.locator(':scope > a .ll-stage').count() == 10
+                if name == 'desktop':
+                    assert first_row.evaluate('row => row.offsetTop === row.nextElementSibling.offsetTop')
+                    assert first_row.evaluate('row => row.offsetLeft < row.parentElement.children[6].offsetLeft')
             if view == 'agenda':
                 assert canvas.locator('.ll-threshold').count() == 2
                 assert canvas.locator('.ll-question').count() >= 5

@@ -156,13 +156,15 @@ def inside(href, facts):
     )
     commercial_employees = fte('LBG-CE-FTECOMMERCIAL')
     body = '<section class="lloyds-primary lp-inside" aria-label="Business operating evidence"><h2>How the businesses deliver</h2>'
-    body += ('<p class="lp-basis">Solid connections identify an outcome in the same disclosed operating scope. '
-             'Dotted connections give role or technology context. Whole-process effects may be undisclosed.</p>')
+    body += ('<p class="lp-basis ll-map-note">Select a business to follow its work and evidence. '
+             'Dotted lines lead to Group context. Business-level dependencies and costs may be undisclosed.</p>')
     for title, activity, detail, subject, outcome, people, label, gate in rows:
         leadership = evidence(gate, lambda _: label)
         body += row(href, title, (f'<strong>{escape(title)}</strong><span>{escape(activity)}</span>',
-                                  stage('Reported outcome', outcome, 'observed'),
-                                  stage('Reported people or enabler', '<br>'.join(filter(None, (people, leadership))), 'context')),
+                                  stage('Reported outcome' if subject != 'operations' else 'Group workforce',
+                                        outcome, 'observed'),
+                                  stage('People or technology' if subject != 'operations' else 'Group functions',
+                                        '<br>'.join(filter(None, (people, leadership))), 'context')),
                     kind='operating', focus='operations', detail=detail, subject=subject)
     if commercial_employees:
         body += '<p class="lp-basis">Commercial Banking: '+commercial_employees+' across BCB and CIB. No management-business staff split.</p>'
