@@ -113,11 +113,16 @@ def run(out,phase):
                 assert not errors,errors;page.close();proof['devices'].append(device)
             if phase=='after':
                 page=browser.new_page(base_url=f'http://127.0.0.1:{server.server_port}')
-                for file,q,removed,unrelated in [('PFI-Lloyds-Q326.json',VIEWS['income'],'£6.625bn','£2.256bn'),('LEI-Lloyds-H126.json',VIEWS['retail'],'£2.256bn','£11.084bn')]:
+                for file,q,removed,unrelated_view,unrelated in [
+                    ('PFI-Lloyds-Q326.json',VIEWS['income'],'£6.625bn',VIEWS['retail'],'£2.256bn'),
+                    ('LEI-Lloyds-H126.json',VIEWS['retail'],'£2.256bn',VIEWS['landscape'],'£11.084bn'),
+                ]:
                     path=repo/'enterprise-knowledge/banking/research-model/source-snapshots'/file;original=path.read_text();record=json.loads(original)
                     page.goto(url(q));assert removed in page.locator('main').inner_text();page.goto('/enterprises/easyjet');record['withdrawn']=True;path.write_text(json.dumps(record));page.go_back();page.reload()
                     assert removed not in page.locator('main').inner_html();page.emulate_media(media='print');assert removed not in page.locator('main').aria_snapshot()
-                    page.goto(url({}));assert unrelated in page.locator('main').inner_text();path.write_text(original);page.emulate_media(media='screen')
+                    page.goto(url(VIEWS['landscape']));assert removed not in page.locator('main').aria_snapshot()
+                    page.goto(url(unrelated_view));assert unrelated in page.locator('main').inner_text()
+                    path.write_text(original);page.emulate_media(media='screen')
                 original=model.DATA.read_text();data=json.loads(original)
                 page.goto(url(VIEWS['income']));assert '£6.625bn' in page.locator('main').inner_text();page.goto('/enterprises/easyjet')
                 next(s for s in data['sources']if s['id']=='PR-LBG-Q326')['withdrawn']=True;model.DATA.write_text(json.dumps(data))
