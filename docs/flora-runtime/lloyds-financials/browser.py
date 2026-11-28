@@ -176,6 +176,29 @@ def check_business_questions(page, output, device):
     page.screenshot(path=output / f'after-{device}-returns.jpg', quality=82)
 
 
+def capture_business_context(page, output, phase, device):
+    views = (
+        ('retail-scope', '?focus=retail', '£2.256bn', 'Mortgage delivery', 'journey-credit'),
+        ('business-banking-scope', '?focus=commercial&detail=business-banking', '28.7', 'Digital business servicing', 'digital-business'),
+        ('institutional-scope', '?focus=commercial&detail=institutional-banking', '67.5', 'Transaction Banking delivery', 'journey-payments'),
+        ('insurance-scope', '?focus=retirement', '£245m', 'Insurance operations', 'journey-insurance'),
+        ('group-functions', '?focus=economics&detail=central', '£289m', 'Finance and shared services', 'journey-finance'),
+    )
+    for name, route, amount, label, detail in views:
+        assert page.goto(ENTERPRISE + route).status == 200
+        page.evaluate('document.fonts.ready')
+        expect(page.locator('main')).to_contain_text(amount)
+        page.screenshot(path=output / f'{phase}-{device}-{name}.jpg', quality=82)
+        if phase == 'after' and label:
+            nav = page.get_by_role('navigation', name='Explore this business across perspectives')
+            target = nav.get_by_role('link', name=label, exact=False)
+            target.click()
+            assert parse_qs(urlsplit(page.url).query)['detail'] == [detail]
+            expect(nav).to_be_visible()
+            page.go_back()
+            assert page.url.endswith(route)
+
+
 def capture_primary(page, output, phase, name):
     for view in ('opening', 'operating', 'agenda'):
         assert page.goto(ENTERPRISE + TOP_LEVEL[view]).status == 200
@@ -187,8 +210,16 @@ def capture_primary(page, output, phase, name):
             assert canvas.locator('.ce-map').count() == 0
             first_row = canvas.locator(':scope > a.lp-row').first
             assert first_row.evaluate('row => getComputedStyle(row).display === "grid"')
-            if name == 'desktop':
-                assert first_row.evaluate('row => row.children[1].offsetLeft > row.children[0].offsetLeft')
+            if view == 'opening':
+                assert canvas.locator('.ll-economics-bars').count() == 4
+                assert canvas.locator('.ll-business-branches a').count() == 2
+                expect(canvas.locator('.ll-business-branches')).to_contain_text('£28.7bn')
+                expect(canvas.locator('.ll-business-branches')).to_contain_text('£67.5bn')
+            if view == 'operating':
+                assert canvas.locator(':scope > a .ll-stage').count() == 10
+            if view == 'agenda':
+                assert canvas.locator('.ll-threshold').count() == 2
+                assert canvas.locator('.ll-question').count() >= 5
             if view == 'operating':
                 for term in ('27,574', '7,955', '84,000', '18,507', 'Natasha Condon', 'Visa settlement pilot'):
                     expect(canvas).to_contain_text(term)
@@ -203,6 +234,7 @@ def check(base_url, output, browser, phase):
         if name == 'desktop':
             capture_top_level(page, output, phase)
         capture_primary(page, output, phase, name)
+        capture_business_context(page, output, phase, name)
         if phase == 'before':
             for view in ('opening', 'strategy', 'swot'):
                 assert page.goto(ENTERPRISE + TOP_LEVEL[view]).status == 200

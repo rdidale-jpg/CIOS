@@ -931,6 +931,48 @@ def primary_composition(state, facts):
     return lloyds_primary.landscape(destination, facts, data, group, group_readings)
 
 
+def living_business_links(state):
+    """Navigation over an established business scope and existing specialist views."""
+    scope = state.subject if state.subject in ('retail', 'commercial', 'retirement') else state.focus
+    routes = {
+        'retail': (
+            ('Business economics', 'landscape', 'retail', ''),
+            ('Mortgage delivery', 'inside', 'operations', 'journey-credit'),
+            ('Mortgage decision', 'forces', 'strategy', 'objective-mortgage'),
+        ),
+        'commercial': (
+            ('Combined Commercial Banking economics', 'landscape', 'commercial', ''),
+            ('Business banking economics', 'landscape', 'commercial', 'business-banking'),
+            ('Institutional banking economics', 'landscape', 'commercial', 'institutional-banking'),
+            ('Digital business servicing', 'inside', 'operations', 'digital-business'),
+            ('Transaction Banking delivery', 'inside', 'operations', 'journey-payments'),
+            ('Commercial strategy', 'forces', 'competition', 'commercial-direction'),
+        ),
+        'retirement': (
+            ('Business economics', 'landscape', 'retirement', ''),
+            ('Insurance operations', 'inside', 'operations', 'journey-insurance'),
+            ('Customer access strategy', 'forces', 'strategy', 'objective-access'),
+        ),
+    }.get(scope, ())
+    selection = (state.stream, state.focus, state.detail)
+    group_functions = (
+        ('Group contribution', 'landscape', 'economics', 'central'),
+        ('Finance and shared services', 'inside', 'operations', 'journey-finance'),
+        ('Capital and investment', 'forces', 'strategy', 'objective-investment'),
+    )
+    if not routes and any(selection == route[1:] for route in group_functions):
+        scope = 'group'
+        routes = group_functions
+    if not routes:
+        return ''
+    return ('<nav class="ll-business-links" aria-label="Explore this business across perspectives">'
+            + ''.join(region(state, label, kind='business', stream=stream, focus=focus, detail=detail,
+                             subject=scope, caption=stream.title()) for label, stream, focus, detail in routes
+                      if (stream, focus, detail) != (state.stream, state.focus, state.detail))
+            + '</nav>')
+
+
+
 def main(state,data,facts,issues=()):
     facts=ceo_facts(data,executive_facts(data,facts))
     title=SUBJECTS[state.focus]
@@ -1008,6 +1050,8 @@ def main(state,data,facts,issues=()):
     if (state.stream, state.focus, state.detail) != ('forces', 'strategy', 'goals'):
         body += connected_evidence(state, facts)
     body+=ceo_context(state,facts)
+    if state.route == CANONICAL:
+        body += living_business_links(state)
     body += measured_economics(state)
     owns_inspection=(state.focus=='applications' and (state.detail=='envoy' or state.detail.startswith('envoy-'))
                      and all(k in facts for k in APPS['envoy'][2]))
