@@ -1678,8 +1678,16 @@ def experience_inside(state,data,facts):
         item = facts.get(outcome_keys[i])
         outcome = ''
         if item:
-            p.note_editorial_sources(item.sources)
-            outcome = '<span class="ce-operating-result">' + e(item.text) + '</span>'
+            label = ''
+            if key == 'insurance' and item.value is not None:
+                label = f'{item.value:,.0f} investment accounts opened · FY2025'
+            elif key == 'credit' and 'from days to seconds' in item.text:
+                label = 'Income checks: days to seconds'
+            elif key == 'payments' and 'Over half' in item.text and '2025' in item.text:
+                label = 'Over half of BCB products digitally fulfilled · 2025'
+            if label:
+                p.note_editorial_sources(item.sources)
+                outcome = '<span class="ce-operating-result">' + e(label) + '</span>'
         nodes.append(experience_node(state,title,'<span class="ce-customer">'+customer+'</span>'
                                      '<strong>'+mechanism+'</strong>'+outcome,
                                      (i*34,0,32,23),shape='value',focus='operations',detail='journey-'+key,
