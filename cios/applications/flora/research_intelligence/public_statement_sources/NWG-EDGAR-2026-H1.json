@@ -1,0 +1,124 @@
+{
+  "id": "NWG-EDGAR-2026-H1",
+  "authority": "analytical_working_research",
+  "canonical_mutation": false,
+  "title": "NatWest Group plc Form 6-K · NWG-H1 2026",
+  "publisher": "NatWest Group plc",
+  "url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm",
+  "retrieval_url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm",
+  "publication_date": "2026-07-31",
+  "publication_date_evidence": "Official SEC submissions index · accession 000110465926088997",
+  "retrieved_at": "2026-11-28T18:09:59+00:00",
+  "retrieval_method": "approved_web_research_tool",
+  "retrieval_reference": "Original public SEC Form 6-K; CIK 844150; accession 000110465926088997",
+  "verification": "primary_retrieved",
+  "content_kind": "minimal_verified_numerical_facts",
+  "primary_content_sha256": null,
+  "reporting_period": "To 30 June 2026 and disclosed comparatives",
+  "reviewed_by": "CIOS financial sprint repository verification",
+  "review_notes": "Filing tables checked in original EDGAR HTML. Retain numerical facts and locators only.",
+  "source_category": "issuer_results",
+  "third_party_material": false,
+  "retained_form": "minimal_facts_and_provenance",
+  "purpose": "attributed_analytical_working_views",
+  "audience": "flora_research_views",
+  "retention": "minimal_facts_and_provenance",
+  "rights": {
+    "basis": "ordinary_public_factual_analysis",
+    "policy_reference": "https://github.com/rdidale-jpg/CIOS/pull/698/commits/9a7181fbcc43c23188c3f4ce7b7b1dea9d41977e",
+    "expression_reuse": false,
+    "contract_restriction_found": false,
+    "method_review": "Independently retrieved regulator-filed EDGAR record. Existing EDGAR access practice and ordinary independent factual analysis; no investor-host material or copied tables.",
+    "operations": [
+      "read_public",
+      "independent_facts",
+      "minimal_numerical_retention",
+      "public_read_only"
+    ],
+    "material_exceptions": [],
+    "attribution_url": "https://www.sec.gov/",
+    "homepage_conditions_met": true
+  },
+  "facts_sha256": "ce247128a390c26187483a88da6082d55496932adce6c98af5338dda94537bb4",
+  "document_identity": {
+    "url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm",
+    "publisher": "NatWest Group plc",
+    "title": "NatWest Group plc Form 6-K · NWG-H1 2026",
+    "published": "2026-07-31",
+    "version": "sha256:b1f3a6edff4b4bd79fe9e1555dccfeee652e80e0e420a7fd08f4fd78e68e5bf0"
+  },
+  "fact_bindings": [
+    {
+      "key": "nwg-h1-pbt-2026-06-30-consolidated-group",
+      "kind": "financial_measurement",
+      "locator": "Condensed consolidated income statement · H1 2026 · Operating profit before tax",
+      "facts": {
+        "subject_id": "research-subject:natwest-group-plc",
+        "subject_name": "NatWest Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "pbt",
+        "definition": "Operating profit before tax",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "4318",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "4,318",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Operating profit before tax",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "nwg-h1-pbt-2025-06-30-consolidated-group",
+      "kind": "financial_measurement",
+      "locator": "Condensed consolidated income statement · H1 2025 · Operating profit before tax",
+      "facts": {
+        "subject_id": "research-subject:natwest-group-plc",
+        "subject_name": "NatWest Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "pbt",
+        "definition": "Operating profit before tax",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "3585",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "3,585",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2025,
+        "reported_label": "Operating profit before tax",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    }
+  ]
+}

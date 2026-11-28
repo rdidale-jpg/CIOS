@@ -788,12 +788,17 @@ def measured_economics(state):
             'divisions': lloyds_financials.segments, 'central': lloyds_financials.segments,
         }.get(state.detail)
         if selected:
-            return selected(lloyds_financials.current(), target)
+            data = lloyds_financials.current()
+            result = selected(data, target)
+            if state.detail == 'central':
+                result = lloyds_financials.business_analysis(data, target, 'Other') + result
+            return result
         if not state.detail:
             return region(state, 'Reported contributions by business', kind='money',
                           caption='Compare income, costs and profit on the same half-year basis', detail='divisions')
     if state.focus == 'strategy' and state.detail == 'objective-efficiency':
-        return lloyds_financials.guidance(lloyds_financials.current(), target)
+        data = lloyds_financials.current()
+        return lloyds_financials.strategy_returns(data, target) + lloyds_financials.guidance(data, target)
     return ''
 
 
@@ -906,8 +911,12 @@ def main(state,data,facts,issues=()):
         body+='<h2>Evidence, dates & boundaries</h2>'+flagship._source_rows(item for item in items if item.semantic_type!='calculated')
         for item in items:
             if item.semantic_type=='calculated':body+='<h3>Calculated · method</h3>'+p.render(item,compact=True)+'<p>'+e(item.method)+'</p>'
-        if state.focus in {'economics', 'retail', 'commercial', 'retirement', 'strategy'}:
-            body += lloyds_financials.evidence(lloyds_financials.current())
+        if state.focus in {'economics', 'retail', 'commercial', 'retirement', 'strategy', 'competition'}:
+            financial_evidence = lloyds_financials.current()
+            if state.focus == 'competition':
+                for row, fact in lloyds_financials.peer_profit_rows():
+                    financial_evidence[(row.subject_id, row.measurement_id)] = (row, fact)
+            body += lloyds_financials.evidence(financial_evidence)
         if state.focus in {'operations','economics'}:body+=service_workload(state,inspection=True,data=data)
         body+='<p class="le-limit">Issuer-hosted attribution links to the issuer homepage. Regulatory evidence identifies SEC EDGAR. Direct PDF links remain deferred. These statements remain analytical public research, not canonical acceptance.</p>'
         return body+'</section>'
@@ -926,6 +935,8 @@ def main(state,data,facts,issues=()):
         elif state.focus=='group' and state.detail=='brands':body+=executive_brands(state,facts)
         elif state.focus=='economics' and state.detail in {'','funding','income','costs','capital','comparison','central','divisions'}:body+=experience_economic_mechanism(state,facts,issues)
         elif state.focus in {'group','economics'}:body+=_ceo_financial(state,facts,issues)
+        elif state.focus == 'commercial' and state.detail in {'business-banking', 'institutional-banking'}:
+            body += commercial_management_business(state, facts)
         else:body+=experience_business(state,facts) if not state.detail else division(state,facts)
     elif state.stream=='inside':
         if state.focus=='operations' and state.detail=='commercial-context':body+=v3_operating_context(state,data,facts)
@@ -952,6 +963,8 @@ def main(state,data,facts,issues=()):
     ):
         body += operating_thread(state, facts, business)
     if state.stream == 'forces' and state.focus == 'competition' and not state.detail:
+        target = href(state, detail='sources').split('#')[0] + '#financial-evidence'
+        body += lloyds_financials.peer_profit(lloyds_financials.current(), target)
         body += peer_service_context(data, issues)
     if (state.stream, state.focus, state.detail) != ('forces', 'strategy', 'goals'):
         body += connected_evidence(state, facts)
@@ -1660,8 +1673,25 @@ def experience_inside(state,data,facts):
     streams=[('credit','Lending & credit','Households and businesses','Origination, risk decisions and servicing'),
              ('payments','Payments','Business and personal customers','Cash, trade, authorisation and settlement'),
              ('insurance','Insurance, pensions & wealth','Protection and long-term saving','Distribution, policy and asset administration')]
+    outcome_keys = ('LBG-CE-MORTGAGESPEED', 'LBG-CE-BCBDIGITAL', 'LBG-CE-INVESTMENTACCOUNTS')
     for i,(key,title,customer,mechanism) in enumerate(streams):
-        nodes.append(experience_node(state,title,'<span class="ce-customer">'+customer+'</span><strong>'+mechanism+'</strong>',(i*34,0,32,23),shape='value',focus='operations',detail='journey-'+key,subject=('retail','commercial','retirement')[i]))
+        item = facts.get(outcome_keys[i])
+        outcome = ''
+        if item:
+            label = ''
+            if key == 'insurance' and item.value is not None:
+                label = f'{item.value:,.0f} investment accounts opened · FY2025'
+            elif key == 'credit' and 'from days to seconds' in item.text:
+                label = 'Income checks: days to seconds'
+            elif key == 'payments' and 'Over half' in item.text and '2025' in item.text:
+                label = 'Over half of BCB products digitally fulfilled · 2025'
+            if label:
+                p.note_editorial_sources(item.sources)
+                outcome = '<span class="ce-operating-result">' + e(label) + '</span>'
+        nodes.append(experience_node(state,title,'<span class="ce-customer">'+customer+'</span>'
+                                     '<strong>'+mechanism+'</strong>'+outcome,
+                                     (i*34,0,32,23),shape='value',focus='operations',detail='journey-'+key,
+                                     subject=('retail','commercial','retirement')[i]))
     nodes.append(experience_node(state,'Customer operations','<span>Service channels, requests and exceptions</span><strong>'+('Actual legal-bank service outcomes available' if agenda.lloyds_service_products() else 'Customer access and exception handling')+'</strong>',(8,28,84,13),shape='service',focus='operations',detail='service'))
     for i,(key,title,desc) in enumerate([('risk','Risk & controls','Credit, service continuity and human accountability'),('data','Data & AI','Information, models and controlled decisions'),('platforms','Platforms & change','Applications, resilience and retirement')]):
         nodes.append(experience_node(state,title,'<span>'+desc+'</span>',(i*34,46,32,16),shape='enabler',focus='operations',detail='journey-'+key))
@@ -1763,8 +1793,40 @@ def experience_capability(state,data,facts):
             +experience_activity(replace(state,focus='operations',detail='journey-'+journey),data,facts))
 
 
+def commercial_management_business(state, facts):
+    bcb = state.detail == 'business-banking'
+    name = lloyds_financials.MANAGEMENT_BUSINESSES[0 if bcb else 1]
+    target = href(state, detail='sources').split('#')[0] + '#financial-evidence'
+    body = '<h2>'+e(name)+'</h2>'
+    body += lloyds_financials.business_portfolio(lloyds_financials.current(), target, scope=name)
+    if bcb:
+        body += v2_reported(facts, 'MURPHY') + ceo_reported(facts, 'BCBDIGITAL', 'BCBSERVICE')
+        body += ('<p>Digital origination and service affect the cost and speed of serving business customers. '
+                 'Credit, deposit pricing and lower manual effort can move returns in different directions. '
+                 'The reported digital share does not measure net savings.</p>')
+        body += region(state, 'Follow business servicing', kind='operating', stream='inside',
+                       focus='operations', detail='digital-business', subject='commercial')
+    else:
+        body += v2_reported(facts, 'LANGLEY', 'CONDONREPORT', 'TRANSACTIONREMIT')
+        body += ceo_reported(facts, 'FXVOLUME', 'JERSEY')
+        body += ('<p>Corporate lending uses balance-sheet capacity. Trade, FX and cash services can generate '
+                 'fees and deepen daily relationships. The public reporting does not separate their contribution '
+                 'or establish a return on the settlement pilot.</p>')
+        body += region(state, 'Follow transaction banking operations', kind='operating', stream='inside',
+                       focus='operations', detail='journey-payments', subject='commercial')
+    return body + region(state, 'Commercial strategy and investigation', kind='analysis', stream='forces',
+                         focus='competition', detail='commercial-direction', subject='commercial')
+
+
 def experience_business(state,facts):
-    if state.focus=='commercial':return financial_knowledge(state)+v3_commercial_system(state,facts)
+    target = href(state, detail='sources').split('#')[0] + '#financial-evidence'
+    analysis = lloyds_financials.business_analysis(
+        lloyds_financials.current(), target, lloyds_financials.DIVISIONS[state.focus]
+    )
+    if state.focus=='commercial':
+        routes = region(state, 'Business and Commercial Banking', kind='business', detail='business-banking')
+        routes += region(state, 'Corporate and Institutional Banking', kind='business', detail='institutional-banking')
+        return analysis + routes + financial_knowledge(state) + v3_commercial_system(state,facts)
     key=state.focus
     descriptions={
       'retail':('Everyday relationships and asset finance','Households borrow, save and pay. Motor and vehicle finance add asset-service economics alongside traditional banking.',('BANK','BOS','MBNA','BLACKHORSE','LEX','TUSKER'),
@@ -1786,7 +1848,7 @@ def experience_business(state,facts):
     response_keys={'retail':('LBG-BRAND26-TIMING',),'commercial':('LBG-V2-MURPHY','LBG-V2-LANGLEY'),'retirement':('LBG-V2-WIDOWS','LBG-V2-WEALTH')}[key]
     if all(k in facts for k in response_keys):body+='<h2>Current response and boundary</h2><p>'+response+'</p>'
     body+='<div class="ce-tension-note"><h2>Commercial investigation</h2><p>'+question+'</p></div>'
-    body=financial_knowledge(state)+body
+    body=analysis+financial_knowledge(state)+body
     body+=v3_business_context(state,facts)
     if key=='retail' and 'LBG-BRAND26-TIMING' in facts:body+=region(state,'Brand transition and service access',reported(facts,('LBG-BRAND26-TIMING','LBG-BRAND26-NO-ROLES')),kind='change',stream='inside',focus='programmes',detail='brand')
     body+='<div class="ce-context-controls">'+link(state,'Group economics',focus='economics')+link(state,'Operating activities',stream='inside',focus='operations',detail='journey-'+{'retail':'credit','commercial':'payments','retirement':'insurance'}[key])+link(state,'Published executive roles',stream='inside',focus='people',detail='leadership')+'</div>'
@@ -2146,7 +2208,7 @@ CEO_KEYS=('FTE25','FTE24','FTE23','FTERETAIL','FTECOMMERCIAL','FTEINSURANCE','FT
 LLOYDS_IDS += tuple('LBG-CE-'+k for k in CEO_KEYS)
 DETAILS['people'] += ('employees','geography','board')
 DETAILS['retail'] += ('mortgage',)
-DETAILS['commercial'] += ('settlement','digital-business')
+DETAILS['commercial'] += ('settlement','digital-business','business-banking','institutional-banking')
 DETAILS['retirement'] += ('wealth-delivery',)
 DETAILS['economics'] += ('distribution',)
 DETAILS['operations'] += ('mortgage-ml','digital-business')

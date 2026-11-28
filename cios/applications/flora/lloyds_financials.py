@@ -10,7 +10,8 @@ SUBJECT = ('research-subject:lloyds-banking-group-plc', 'Lloyds Banking Group pl
 GROUP = 'Consolidated Group'
 DIVISIONS = {'retail': 'Retail', 'commercial': 'Commercial Banking',
              'retirement': 'Insurance Pensions and Investments', 'central': 'Other'}
-FINANCIAL_SUBJECTS = tuple(DIVISIONS.values()) + (GROUP,)
+MANAGEMENT_BUSINESSES = ('Business and Commercial Banking', 'Corporate and Institutional Banking')
+FINANCIAL_SUBJECTS = (*DIVISIONS.values(), GROUP, *MANAGEMENT_BUSINESSES)
 COMPONENTS = (
     ('u_nii', 'Net interest'), ('u_other', 'Other income'), ('u_lease', 'Lease depreciation'),
     ('u_cost', 'Operating costs'), ('u_remediation', 'Remediation'), ('u_impairment', 'Credit impairment'),
@@ -28,6 +29,7 @@ def current():
         'LBG-EDGAR-2026-Q3': 'lloyds-q3',
         'LBG-EDGAR-2026-Q3-RESULTS': 'lloyds-q3',
         'LBG-EDGAR-2026-H1': 'lloyds-h1',
+        'LBG-EDGAR-2026-H1-BUSINESS': 'lloyds-h1',
     }
     allowed = set()
     for selection in set(available.values()):
@@ -45,6 +47,15 @@ def current():
             active[key].append((row, fact))
     results = {key: rows[0] for key, rows in active.items() if len(rows) == 1}
     admitted = public_statements.economic_projection('lloyds-q3').get('lines', ())
+    # A supplemental extraction must not outlive the base filing's current
+    # admission. Require the same-period Consolidated Group filing anchor.
+    anchor = results.get((GROUP, 'pbt', '2026-06-30', '2026-01-01'))
+    if not anchor:
+        results = {key: pair for key, pair in results.items()
+                   if pair[0].source.source_id != 'LBG-EDGAR-2026-H1-BUSINESS'}
+    if (GROUP, 'pbt', '2025-12-31', '2025-01-01') not in results:
+        results = {key: pair for key, pair in results.items()
+                   if pair[0].source.source_id != 'LBG-EDGAR-2026-FY25-STRATEGY'}
     for line in admitted:
         if line.measurement_id not in {'profit_before_tax-2025', 'profit_before_tax-2026'}:
             continue
@@ -181,6 +192,107 @@ def earnings(data, target):
     return body
 
 
+def business_profit(data, scope, end):
+    """Signed business components on one Source-owned H1 reporting basis."""
+    keys = ('business_interest', 'business_other')
+    if scope in {'Retail', 'Commercial Banking'}:
+        keys += ('business_lease',)
+    keys += ('cost', 'business_remediation', 'business_credit')
+    components = select(data, keys, end, scope=scope)
+    result = select(data, ('segment_pbt',), end, scope=scope)
+    measures = values((*components, *result), monetary_bridge=True,
+                      basis=('Underlying segment reporting',) * (len(components) + 1))
+    if not measures or sum(measures[:-1]) != measures[-1]:
+        return (), (), ()
+    return keys, tuple(row for row, _ in (*components, *result)), measures
+
+
+def business_portfolio(data, target, *, scope=None):
+    series = {}
+    for business in ((scope,) if scope else MANAGEMENT_BUSINESSES):
+        points = []
+        for period in ('2025-12-31', '2026-03-31', '2026-06-30'):
+            result = values(select(data, ('business_net_loans',), period, scope=business, start=''),
+                            basis=('Reported management business balances',))
+            if result:
+                points.append((period, result[0]))
+        if points:
+            series[business] = points
+    if not series:
+        return ''
+    body = '<h3>Business and Commercial Banking and Corporate and Institutional Banking</h3>'
+    body += '<p>BCB combines lending and daily service for businesses. CIB serves larger corporate and institutional customers through financing, cash, trade and payments. These loan balances show where financing sits. The filing reports income and profit for Commercial Banking together.</p>'
+    for business, points in series.items():
+        body += chart.bars(business, 'Loans and advances to customers · as-at balances · GBP billion',
+                           points, target=target)
+    return body
+
+
+def insurance_value(data, target):
+    metrics = (
+        ('insurance_deferred_release', 'Deferred profit released to income'),
+        ('insurance_new_deferred_profit', 'New business contribution to deferred profit'),
+        ('insurance_dividend_paid', 'Dividend paid to the Group'),
+    )
+    series = []
+    for metric, label in metrics:
+        amount = values(select(data, (metric,), '2026-06-30', scope=DIVISIONS['retirement']),
+                        monetary_bridge=True, basis=('Issuer reported supplementary measure',))
+        if amount:
+            series.append((label, amount[0]))
+    if not series:
+        return ''
+    body = '<h3>Insurance earns over time and returns capital separately</h3>'
+    body += chart.bars('Three different insurance economics measures',
+                       'Separate H1 2026 reported measures · GBP million · no sum', series, target=target)
+    sales = values(select(data, ('life_pensions_sales_change',), '2026-06-30', scope=DIVISIONS['retirement']))
+    if sales:
+        body += (f'<p>Life and pensions sales rose <strong>{sales[0]:+}%</strong> on the present-value premium measure. '
+                 'Sales value, the release to income and cash paid to the Group describe different stages of the business.</p>')
+    return body
+
+
+def business_analysis(data, target, scope):
+    keys, current_rows, current = business_profit(data, scope, '2026-06-30')
+    _, prior_rows, prior = business_profit(data, scope, '2025-06-30')
+    if not public_statements.comparable_durations(current_rows, prior_rows):
+        return ''
+    change = tuple(now - before for now, before in zip(current, prior))
+    if sum(change[:-1]) != change[-1]:
+        return ''
+    labels = {'business_interest': 'Net interest', 'business_other': 'Other income',
+              'business_lease': 'Lease depreciation', 'cost': 'Operating costs',
+              'business_remediation': 'Remediation', 'business_credit': 'Credit impairment'}
+    signed = [(labels[key], delta) for key, delta in zip(keys, change)]
+    dominant = max(signed, key=lambda item: abs(item[1]))
+    body = ('<section class="gold-business-result"><h2>What moved business profit?</h2>'
+            f'<p><strong>£{current[-1]:,}m underlying pretax profit</strong> · H1 2026 · '
+            f'{change[-1]:+,}m versus H1 2025. Largest signed movement: {dominant[0].lower()} {dominant[1]:+,}m.</p>')
+    effects = dict(signed)
+    if scope == DIVISIONS['retail']:
+        body += (f'<p>Net interest moved {effects["Net interest"]:+,}m while credit impairment contributed '
+                 f'{effects["Credit impairment"]:+,}m. Test funding cost, arrears and service cost on the same '
+                 'mortgage cohort before using the division result as a mortgage margin.</p>')
+    elif scope == DIVISIONS['commercial']:
+        body += (f'<p>Net interest moved {effects["Net interest"]:+,}m and other income '
+                 f'{effects["Other income"]:+,}m. Financing and transaction services are distinct. '
+                 'The segment result cannot identify the contribution of either management business.</p>')
+    elif scope == DIVISIONS['retirement']:
+        body += (f'<p>Other income contributed {effects["Other income"]:+,}m while operating costs '
+                 f'contributed {effects["Operating costs"]:+,}m. Read the separate reported insurance measures '
+                 'below to distinguish earning income, selling policies and returning capital.</p>')
+    else:
+        body += '<p>Other is the filed central segment caption. Its result enters Group reconciliation and does not allocate shared costs to product businesses.</p>'
+    body += chart.bars('Signed movement in underlying pretax profit',
+                       'Same reporting business · H1 2026 versus H1 2025 · GBP million', signed,
+                       target=target, waterfall=True)
+    if scope == 'Commercial Banking':
+        body += business_portfolio(data, target)
+    if scope == DIVISIONS['retirement']:
+        body += insurance_value(data, target)
+    return body + '</section>'
+
+
 def segments(data, target, scope=None):
     end = '2026-06-30'
     columns = [('segment_pbt', 'Underlying pretax profit'), ('net', 'Income after lease depreciation'),
@@ -254,6 +366,61 @@ def capital(data, target):
         basis = 'Group · dated reported values' if is_stock else 'Group reported · nine months to 30 September'
         body += chart.bars(label, basis, rows, target=target, suffix=suffix)
     return body + guidance(data, target)
+
+
+NATWEST_SUBJECT = ('research-subject:natwest-group-plc', 'NatWest Group plc')
+
+
+def peer_profit_rows():
+    return [(line, fact) for line, fact in public_statements.statements(
+        public_statements.statement_series(NATWEST_SUBJECT))
+        if line.metric == 'pbt' and line.perimeter == GROUP and line.accounting_basis == 'Statutory']
+
+
+def peer_profit(data, target):
+    peers = {str(line.period.end): (line, fact) for line, fact in peer_profit_rows()}
+    columns = []
+    for year in ('2025', '2026'):
+        end = year + '-06-30'
+        own, = select(data, ('pbt',), end)
+        peer = peers.get(end)
+        if not own or not peer:
+            return ''
+        left, right = own[0], peer[0]
+        if (left.period != right.period or left.accounting_standard != right.accounting_standard
+                or left.perimeter != right.perimeter or left.state != right.state):
+            return ''
+        amounts = values((own, peer), monetary_bridge=True, basis=('Statutory', 'Statutory'))
+        if not amounts:
+            return ''
+        columns.extend(zip((f'Lloyds H1 {year}', f'NatWest H1 {year}'), amounts))
+    return (
+        chart.bars('Lloyds and NatWest statutory profit before tax',
+                   'Six months to June · separately consolidated groups · GBP million', columns, target=target)
+        + '<p>Read each group’s movement on its own accounting perimeter. Differences in size, portfolio, costs '
+        'and exposure mean this comparison alone cannot rank returns, service quality or competitive strength.</p>'
+    )
+
+
+def strategy_returns(data, target):
+    rows = []
+    for key, label, end in (
+        ('fy25_rote', 'FY2025 reported', '2025-12-31'),
+        ('fy25_rote_ex_motor', 'FY2025 excluding motor finance charge', '2025-12-31'),
+        ('rote', '9M 2026 reported checkpoint', '2026-09-30'),
+    ):
+        found = values(select(data, (key,), end), basis=('Issuer performance measure',))
+        if found:
+            rows.append((label, found[0]))
+    if len(rows) < 2:
+        return ''
+    return (
+        chart.bars('Returns through the strategy cycle',
+                   'Reported Group return on tangible equity · different periods and charge treatments',
+                   rows, target=target, suffix='%')
+        + '<p>The motor finance adjustment shows the sensitivity of FY2025 returns to one charge. '
+        'The nine-month rate is a checkpoint against full-year guidance. It does not measure attainment at year-end.</p>'
+    )
 
 
 def guidance(data, target):

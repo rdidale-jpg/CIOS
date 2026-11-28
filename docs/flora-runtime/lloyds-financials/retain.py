@@ -12,9 +12,12 @@ ORIGIN = 'https://www.sec.gov'
 PREFIX = '/Archives/edgar/data/1160106/'
 FILES = {
     'FY25': ('000116010626000010', 'lyg-20251231.htm', '2026-02-13'),
+    'FY25-STRATEGY': ('000116010626000010', 'lyg-20251231.htm', '2026-02-13'),
     'H1': ('000116010626000022', 'lyg-20260630.htm', '2026-07-30'),
+    'H1-BUSINESS': ('000116010626000022', 'lyg-20260630.htm', '2026-07-30'),
     'Q3': ('000116010626000026', 'lbg6-kimsxq32026.htm', '2026-10-29'),
     'Q3-RESULTS': ('000165495426009203', 'a8900a.htm', '2026-10-29'),
+    'NWG-H1': ('000110465926088997', 'nwg-20260630x6k.htm', '2026-07-31'),
 }
 
 
@@ -45,17 +48,22 @@ def dump(path, value):
 
 def retain(code, raw, inspected):
     accession, filename, publication = FILES[code]
-    url = ORIGIN + PREFIX + accession + '/' + filename
+    peer = code == 'NWG-H1'
+    subject = ['research-subject:natwest-group-plc', 'NatWest Group plc'] if peer else SUBJECT
+    prefix = '/Archives/edgar/data/844150/' if peer else PREFIX
+    cik = '844150' if peer else '1160106'
+    record_id = 'NWG-EDGAR-2026-H1' if peer else f'LBG-EDGAR-2026-{code}'
+    url = ORIGIN + prefix + accession + '/' + filename
     version = 'sha256:' + hashlib.sha256(raw).hexdigest()
-    form = '20-F, annual accounts' if code == 'FY25' else '6-K'
-    title = f'Lloyds Banking Group Form {form} · ' + ('FY2025' if code == 'FY25' else f'{code} 2026')
-    identity = dict(url=url, publisher=SUBJECT[1], title=title, published=publication, version=version)
+    form = '20-F, annual accounts' if code.startswith('FY25') else '6-K'
+    title = f'{subject[1]} Form {form} · ' + ('FY2025' if code.startswith('FY25') else f'{code} 2026')
+    identity = dict(url=url, publisher=subject[1], title=title, published=publication, version=version)
     original = html.fromstring(raw).xpath('//table')
     bindings = []
 
     def bind(metric, label, raw_value, year, locator, *, perimeter='Consolidated Group',
              basis='Statutory', stock=False, unit='currency', scale='millions', period_end=None, start=None):
-        end = period_end or f'{year}-' + {'H1': '06-30', 'Q3': '09-30', 'Q3-RESULTS': '09-30'}[code]
+        end = period_end or f'{year}-' + {'H1': '06-30', 'H1-BUSINESS': '06-30', 'Q3': '09-30', 'Q3-RESULTS': '09-30'}[code]
         period = {'kind': 'instant', 'as_at': end} if stock else {
             'kind': 'duration', 'start': start or f'{year}-01-01', 'end': end, 'fiscal_year_end': '12-31'}
         value = amount(raw_value)
@@ -63,9 +71,9 @@ def retain(code, raw, inspected):
         if metric in {'remove_restructuring', 'remove_volatility'}:
             sign = 'Filing sign is statutory to underlying. Reverse for underlying to statutory.'
         bindings.append({
-            'key': f'lbg-{code.lower()}-{metric}-{end}-{perimeter.lower().replace(" ", "-")}',
+            'key': f'{code.lower() if peer else "lbg-" + code.lower()}-{metric}-{end}-{perimeter.lower().replace(" ", "-")}',
             'kind': 'financial_measurement', 'locator': locator,
-            'facts': dict(subject_id=SUBJECT[0], subject_name=SUBJECT[1], perimeter=perimeter,
+            'facts': dict(subject_id=subject[0], subject_name=subject[1], perimeter=perimeter,
                           metric=metric, definition=label, accounting_basis=basis,
                           accounting_standard='IFRS' if basis == 'Statutory' else '',
                           period=period, value=dict(amount=value, unit=unit,
@@ -77,7 +85,7 @@ def retain(code, raw, inspected):
         })
 
     years = (2026, 2025)
-    end_dates = {'FY25': '31 December', 'H1': '30 June', 'Q3': '30 September', 'Q3-RESULTS': '30 September'}
+    end_dates = {'FY25': '31 December', 'H1': '30 June', 'H1-BUSINESS': '30 June', 'NWG-H1': '30 June', 'FY25-STRATEGY': '31 December', 'Q3': '30 September', 'Q3-RESULTS': '30 September'}
     if code == 'FY25':
         annual = rows(original[676])
         for index, year in enumerate((2025, 2024)):
@@ -88,7 +96,7 @@ def retain(code, raw, inspected):
                 bind(key, label, annual[label][index+int(note)], year,
                      f'Audited consolidated income statement · {year} column as presented · {label}',
                      period_end=f'{year}-12-31')
-    elif code != 'Q3-RESULTS':
+    elif code in {'H1', 'Q3'}:
         statutory = rows(original[9 if code == 'H1' else 4])
         metrics = {'pbt': 'Profit before tax'}
         if code == 'Q3':
@@ -195,15 +203,79 @@ def retain(code, raw, inspected):
                                             ('Removal of restructuring', 'Removal of volatility and other items'), bridge[2:4]):
                 bind(key, label, raw_value, year, f'Note 4 · reconciliation · {year} · Profit before tax · {label}',
                      basis='Statutory-to-underlying adjustment')
+    if code == 'H1-BUSINESS':
+        divisions = (('Retail', 24), ('Commercial Banking', 28),
+                     ('Insurance Pensions and Investments', 32), ('Other', 35))
+        for perimeter, table_index in divisions:
+            performance = rows(original[table_index])
+            for index, year in enumerate(years):
+                for metric, label in (
+                    ('business_interest', 'Underlying net interest income'),
+                    ('business_other', 'Underlying other income'),
+                    ('business_lease', 'Underlying operating lease depreciation'),
+                    ('business_remediation', 'Remediation'),
+                ):
+                    if label in performance:
+                        bind(metric, label, performance[label][index], year,
+                             f'{perimeter} performance summary · H1 {year} · {label}',
+                             perimeter=perimeter, basis='Underlying segment reporting')
+                impairment = next(label for label in performance if label.startswith('Underlying impairment'))
+                bind('business_credit', 'Underlying impairment', performance[impairment][index], year,
+                     f'{perimeter} performance summary · H1 {year} · {impairment}',
+                     perimeter=perimeter, basis='Underlying segment reporting')
+
+        portfolio = rows(original[29])
+        for column, end in ((0, '2026-06-30'), (1, '2026-03-31'), (3, '2025-12-31')):
+            for perimeter in ('Business and Commercial Banking', 'Corporate and Institutional Banking'):
+                bind('business_net_loans', 'Loans and advances to customers', portfolio[perimeter][column],
+                     int(end[:4]), f'Commercial Banking balance sheet · {end} · {perimeter}',
+                     perimeter=perimeter, basis='Reported management business balances',
+                     stock=True, scale='billions', period_end=end)
+
+        text = ' '.join(html.fromstring(raw).text_content().split())
+        for metric, label, excerpt, raw_value, unit, scale in (
+            ('life_pensions_sales_change', 'Life and pensions sales growth on a present-value premium basis',
+             'Life and pensions sales (PVNBP) up 61%', '61', 'percentage', 'units'),
+            ('insurance_deferred_release', 'Deferred profit released to income',
+             'after release to income of £225 million', '225', 'currency', 'millions'),
+            ('insurance_new_deferred_profit', 'New business contribution to deferred profit',
+             'includes £60 million from new business', '60', 'currency', 'millions'),
+            ('insurance_dividend_paid', 'Interim dividend paid to Lloyds Banking Group plc',
+             'Payment of a £100 million interim dividend in June 2026', '100', 'currency', 'millions'),
+        ):
+            assert excerpt in text
+            bind(metric, label, raw_value, 2026, f'Insurance, Pensions and Investments business review · {label}',
+                 perimeter='Insurance Pensions and Investments', basis='Issuer reported supplementary measure',
+                 unit=unit, scale=scale)
+    if code == 'FY25-STRATEGY':
+        text = ' '.join(html.fromstring(raw).text_content().split())
+        for metric, label, fragment, value in (
+            ('fy25_rote', 'Return on tangible equity',
+             'return on tangible equity of 12.9%', '12.9'),
+            ('fy25_rote_ex_motor', 'Return on tangible equity excluding the motor finance charge',
+             'or 14.8% excluding the motor finance charge', '14.8'),
+        ):
+            assert fragment in text
+            bind(metric, label, value, 2025, f'Group Chief Executive review · Financial performance · {label}',
+                 basis='Issuer performance measure', unit='percentage', scale='units', period_end='2025-12-31')
+    if peer:
+        filing = {label.replace('\u200b', '').strip(): [item.replace('\u200b', '').strip() for item in data]
+                  for label, data in rows(original[415]).items()}
+        totals = filing['Operating profit before tax']
+        assert totals[:2] == ['4,318', '3,585']
+        for index, year in enumerate(years):
+            bind('pbt', 'Operating profit before tax', totals[index], year,
+                 f'Condensed consolidated income statement · H1 {year} · Operating profit before tax',
+                 period_end=f'{year}-06-30')
+
     assert len(bindings) <= 48
     payload = dict(document_identity=identity, fact_bindings=bindings)
     canonical = json.dumps(payload, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()
-    record_id = f'LBG-EDGAR-2026-{code}'
     record = dict(id=record_id, authority='analytical_working_research', canonical_mutation=False,
-                  title=title, publisher=SUBJECT[1], url=url, retrieval_url=url, publication_date=publication,
+                  title=title, publisher=subject[1], url=url, retrieval_url=url, publication_date=publication,
                   publication_date_evidence=f'Official SEC submissions index · accession {accession}',
                   retrieved_at=inspected, retrieval_method='approved_web_research_tool',
-                  retrieval_reference=f'Original public SEC Form {form}; CIK 1160106; accession {accession}',
+                  retrieval_reference=f'Original public SEC Form {form}; CIK {cik}; accession {accession}',
                   verification='primary_retrieved', content_kind='minimal_verified_numerical_facts',
                   primary_content_sha256=None, reporting_period=f'To {end_dates[code]} 2026 and disclosed comparatives',
                   reviewed_by='CIOS financial sprint repository verification',
@@ -218,10 +290,12 @@ def retain(code, raw, inspected):
                               operations=['read_public', 'independent_facts', 'minimal_numerical_retention', 'public_read_only'],
                               material_exceptions=[], attribution_url=ORIGIN+'/', homepage_conditions_met=True),
                   facts_sha256=hashlib.sha256(canonical).hexdigest(), **payload)
-    entry = dict(id=record_id, file=record_id+'.json', publisher=SUBJECT[1], url=url, version=version,
-                 subject=SUBJECT, accession=accession, presentation='banking:lloyds',
-                 origin=dict(origin=ORIGIN, document_prefix=PREFIX, cik='1160106',
-                             identity_evidence='https://data.sec.gov/submissions/CIK0001160106.json'))
+    entry = dict(id=record_id, file=record_id+'.json', publisher=subject[1], url=url, version=version,
+                 subject=subject, accession=accession, presentation='banking:natwest' if peer else 'banking:lloyds',
+                 origin=dict(origin=ORIGIN, document_prefix=prefix, cik=cik,
+                             identity_evidence=f'https://data.sec.gov/submissions/CIK{cik.zfill(10)}.json'))
+    if peer:
+        entry.pop('presentation')
     return entry, record
 
 
@@ -233,7 +307,7 @@ def main():
     args = parser.parse_args()
     catalogue = args.destination/'catalogue.json'
     records = json.loads(catalogue.read_text())
-    records['reports'] = [row for row in records['reports'] if not row['id'].startswith('LBG-EDGAR-')]
+    records['reports'] = [row for row in records['reports'] if not row['id'].startswith(('LBG-EDGAR-', 'NWG-EDGAR-'))]
     for code, (_, filename, _) in FILES.items():
         entry, record = retain(code, (args.originals/filename).read_bytes(), args.inspected)
         dump(args.destination/entry['file'], record)

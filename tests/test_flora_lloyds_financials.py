@@ -7,7 +7,7 @@ from cios.applications.flora.research_intelligence import statement_sources
 
 def test_real_group_and_divisional_reconciliations():
     dataset = f.current()
-    assert len(dataset) == 133
+    assert len(dataset) == 181
     body = f.earnings(dataset, '#evidence')
     for expected in ('14,819', '6,582', '6,625', '1,947', '851', 'Quarterly earnings',
                      '2,332', '2,268', '10,827', '1,002', '19,422', '6,661'):
@@ -204,3 +204,53 @@ def test_existing_source_withdrawal_omits_all_wealth_path_destinations(monkeypat
         assert 'Investment account openings and business resources' not in html
         assert '84,000' not in html
     assert '£6.625bn' in gold.render({}, canonical=True)
+
+
+def test_all_material_business_bridges_reconcile_against_the_filing():
+    data = f.current()
+    expected = {'Retail': (1974, 2256), 'Commercial Banking': (1194, 1425),
+                'Insurance Pensions and Investments': (144, 245), 'Other': (249, 289)}
+    for scope, totals in expected.items():
+        for year, total in zip((2025, 2026), totals):
+            _, _, amounts = f.business_profit(data, scope, f'{year}-06-30')
+            assert sum(amounts[:-1]) == amounts[-1] == total
+        assert 'Signed movement in underlying pretax profit' in f.business_analysis(data, '#financial-evidence', scope)
+    commercial = f.business_portfolio(data, '#evidence')
+    assert all(value in commercial for value in ('28.7', '67.5', '62', 'as-at balances'))
+    insurance = f.insurance_value(data, '#evidence')
+    assert all(value in insurance for value in ('225', '60', '100', '+61%', 'no sum'))
+
+
+def test_supplementary_h1_withdrawal_preserves_existing_group_and_business_facts(monkeypatch):
+    read = statement_sources._read
+    def withdrawn(path):
+        record = read(path)
+        if path.name == 'LBG-EDGAR-2026-H1-BUSINESS.json':
+            record = deepcopy(record)
+            record['withdrawn'] = True
+        return record
+
+    monkeypatch.setattr(statement_sources, '_read', withdrawn)
+    dataset = f.current()
+    assert len(dataset) == 135
+    assert f.half_year_bridge(dataset, '2026-06-30')
+    assert not f.business_analysis(dataset, '#evidence', 'Retail')
+    assert not f.business_portfolio(dataset, '#evidence')
+    assert not f.insurance_value(dataset, '#evidence')
+
+
+def test_natwest_h1_matched_comparison_requires_eligible_peer_source(monkeypatch):
+    body = f.peer_profit(f.current(), '#evidence')
+    assert all(value in body for value in ('4,293', '4,318', '3,504', '3,585', 'separately consolidated'))
+    read = statement_sources._read
+
+    def withdrawn(path):
+        record = read(path)
+        if path.name == 'NWG-EDGAR-2026-H1.json':
+            record = deepcopy(record)
+            record['withdrawn'] = True
+        return record
+
+    monkeypatch.setattr(statement_sources, '_read', withdrawn)
+    assert not f.peer_profit(f.current(), '#evidence')
+    assert f.year_to_date_bridge(f.current())
