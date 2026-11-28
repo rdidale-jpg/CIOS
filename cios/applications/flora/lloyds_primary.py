@@ -223,14 +223,14 @@ def forces(href, facts, data):
     if checkpoint and guidance:
         # One marker for each observation and threshold, with a common 0–100% axis.
         for title, value, limit in (('Cost / income', checkpoint[0], 50), ('Return on tangible equity', checkpoint[1], 16)):
-            if 0 <= value <= 100:
-                record.append(f'<span class="ll-target-track"><span>{title}</span>'
-                              f'<span class="ll-threshold" aria-hidden="true" '
-                              f'style="--actual:{value}%;--target:{limit}%"><i></i><b></b></span></span>')
-    if checkpoint:
-        record.append(f'<strong>{checkpoint[0]}% cost/income · {checkpoint[1]}% RoTE</strong><span>9M 2026 checkpoint</span>')
+            track = (f'<span class="ll-threshold" aria-hidden="true" '
+                     f'style="--actual:{value}%;--target:{limit}%"><i></i><b></b></span>'
+                     if 0 <= value <= 100 else '')
+            record.append(f'<span class="ll-target-track"><span>{title}</span><strong>{value}%</strong>{track}</span>')
     if checkpoint and guidance:
-        record.append('<small>Solid marker: 9M actual. Dashed marker: FY2026 guidance threshold. Scale: 0–100%.</small>')
+        record.append('<small class="ll-chart-note">Solid: 9M 2026 actual. Dashed: FY2026 guidance threshold. Scale: 0–100%.</small>')
+    elif checkpoint:
+        record.append(f'<strong>{checkpoint[0]}% cost/income · {checkpoint[1]}% RoTE</strong><span>9M 2026 checkpoint</span>')
     if fy:
         record.append(f'<span>FY2025 RoTE {fy[0]}% · {fy[1]}% excluding motor finance charge</span>')
     programme = reported(('LBG-AR25-MIGRATION', 'UK-PRA-REPORT27'))
@@ -248,7 +248,7 @@ def forces(href, facts, data):
          'Match service outcomes and channel cost to actual customer populations.', 'objective-distribution'),
     )
     body = '<section class="lloyds-primary lp-forces" aria-label="Management decision ledger"><h2>What management must decide</h2>'
-    body += '<h3 class="ll-agenda-label">What would change the decision</h3>'
+
     horizons = (
         ('2026', 'Deliver and protect service', 'LBG-AR25-MIGRATION', 'objective-renewal'),
         ('2027', 'Sequence investment', 'LBG-A2030-INVESTMENT', 'objective-investment'),
@@ -259,7 +259,7 @@ def forces(href, facts, data):
         if fact(facts, key):
             track += row(href, title, (f'<strong>{year}</strong>', escape(title)), kind='timeline',
                          focus='strategy', detail=detail)
-    body += track+'</nav>'
+    body += track+'</nav><h3 class="ll-agenda-label">What would change the decision</h3>'
     for title, actual, intent, question, detail in rows:
         if actual or intent:
             body += row(href, title, (f'<strong>{title}</strong>', stage('Reported position', actual, 'observed'),

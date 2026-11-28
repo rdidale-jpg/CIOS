@@ -347,20 +347,42 @@
 .gold-page .ll-stage { position: relative; display: block; padding: .45rem .55rem; border-inline-start: 3px solid #6f957f; background: #e9efe6; }
 .gold-page .ll-stage small { display: block; margin-block-end: .18rem; color: #3e5647; font-weight: 650; }
 .gold-page .ll-context { border-inline-start-style: dotted; background: #f5f3e9; }
+/* A financial checkpoint leads into the decision branches. */
+.gold-page .lp-forces {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  column-gap: .8rem;
+}
+.gold-page .lp-forces > :not(a) { grid-column: 1/-1; }
 .gold-page .gold-content .lp-forces > a.lp-row[data-canvas-region] {
-  --lp-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,.85fr);
+  grid-template-columns: repeat(2,minmax(0,1fr));
   margin-block-end: .65rem;
   border-block-start: 2px solid #6e8a72;
-  gap: .35rem 1rem;
-  background: transparent;
+  gap: .35rem .75rem;
+  background: #f4f3ea;
 }
-.gold-page .lp-forces > .lp-row > .lp-cell:first-child { grid-column: 1/-1; }
+.gold-page .lp-forces > a.lp-row > .lp-cell:is(:first-child,:last-child) { grid-column: 1/-1; }
+.gold-page .gold-content .lp-forces > a.lp-row[data-canvas-region][href*="detail=objective-efficiency"] {
+  grid-column: 1/-1;
+  grid-template-columns: minmax(0,1.5fr) minmax(0,1fr);
+  background: #e9efe5;
+}
+.gold-page .lp-forces > a.lp-row .lp-cell:nth-child(3) { padding: 0; border: 0; }
+.gold-page .lp-forces > a.lp-row .ll-question { padding-block: .23rem; }
 .gold-page .ll-target { background: #f2ead9; border-color: #a08553; }
 .gold-page .ll-question { background: transparent; border-inline-start-style: dashed; }
 .gold-page .ll-threshold { display: block; position: relative; height: .6rem; margin: .15rem 0 .32rem; background: #d6e1d4; }
 .gold-page .ll-threshold i,.gold-page .ll-threshold b { position: absolute; inset-block: 0; left: var(--actual); width: .35rem; background: #244936; }
 .gold-page .ll-threshold b { left: var(--target); width: 0; border-inline-start: 2px dashed #80602f; background: transparent; }
-.gold-page .ll-target-track { display: block; font-size: .75rem; }
+.gold-page .ll-target-track {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: baseline;
+  gap: .15rem .6rem;
+  font-size: .86rem;
+}
+.gold-page .ll-target-track .ll-threshold { grid-column: 1/-1; height: .9rem; }
+.gold-page .ll-target-track strong { font: 1.25rem Georgia,serif; color: var(--ll-ink); }
 .gold-page .gold-content .lloyds-primary a.lp-row[data-canvas-region]:hover { background: #e5edde; }
 @container enterprise (max-width: 570px) {
   .gold-page .gold-content .lloyds-primary > a.lp-row[data-canvas-region] { grid-template-columns: 1fr; }
@@ -471,3 +493,13 @@
 @container enterprise (max-width: 490px) {
   .gold-page .lp-inside { grid-template-columns: minmax(0,1fr); }
 }
+
+@container enterprise (max-width: 570px) {
+  .gold-page .lp-forces { grid-template-columns: minmax(0,1fr); }
+  .gold-page .gold-content .lp-forces > a.lp-row[data-canvas-region][href*="detail=objective-efficiency"] {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+.gold-page .ll-stage > span > .ll-target-track { display: grid; }
+.gold-page .ll-threshold i { inset-block-start: 35%; }
+.gold-page .ll-threshold b { inset-block-end: 35%; }

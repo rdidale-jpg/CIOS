@@ -236,6 +236,8 @@ def capture_primary(page, output, phase, name):
             if view == 'agenda':
                 assert canvas.locator('.ll-threshold').count() == 2
                 assert canvas.locator('.ll-question').count() >= 5
+                if name == 'desktop':
+                    assert first_row.evaluate('row => row.offsetWidth > row.nextElementSibling.offsetWidth')
             if view == 'operating':
                 for term in ('27,574', '7,955', '84,000', '18,507', 'Natasha Condon', 'Visa settlement pilot'):
                     expect(canvas).to_contain_text(term)
