@@ -46,7 +46,7 @@ def run(out,phase):
                     activate('Transaction Banking');page.wait_for_url('**detail=transactions**');assert 'Natasha Condon' in page.locator('main').inner_text()
                     chosen=page.url;page.reload();page.go_back();page.go_forward();assert page.url==chosen
                     page.goto('/enterprises/lloyds'+VIEWS['leadership']);target=page.get_by_role('link',name='William Chalmers',exact=True);target.focus();page.keyboard.press('Enter');page.wait_for_url('**detail=leader-chalmers**');assert 'Group finance chief' in page.locator('main').inner_text()
-                    page.goto('/enterprises/lloyds'+VIEWS['forces']);activate('Create lasting operating leverage');page.wait_for_url('**detail=objective-efficiency**');assert 'Next decision' in page.locator('main').inner_text()
+                    page.goto('/enterprises/lloyds'+VIEWS['forces']);activate('Earnings and efficiency');page.wait_for_url('**detail=objective-efficiency**');assert 'Next decision' in page.locator('main').inner_text()
                     for q in DEEP.values():
                         assert page.goto('/enterprises/lloyds'+q).status==200
                         assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+2')

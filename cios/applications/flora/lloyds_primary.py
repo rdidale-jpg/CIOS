@@ -136,6 +136,8 @@ def inside(href, facts):
         body += '<p class="lp-basis">Commercial Banking: '+commercial_employees+' across BCB and CIB. No management-business staff split.</p>'
     body += '<h3>Group processes and shared capabilities</h3><div class="lp-support">'
     for title, text, keys, focus, detail in (
+        ('Risk & controls', 'Customer safeguards, judgement and operational resilience.',
+         ('LBG-V2-HUMANCONTROL',), 'operations', 'journey-risk'),
         ('Envoy in fraud operations', 'Colleague decision support with human judgement and override.',
          ('LBG-V2-FRAUDWORKFLOW', 'LBG-V2-HUMANCONTROL'), 'applications', 'fraud'),
         ('Microsoft in colleague work', 'Licensed colleague activity describes adoption rather than economic return.',
@@ -157,6 +159,10 @@ def inside(href, facts):
     body += row(href, 'Business capabilities', ('<strong>Business capabilities</strong>',
                 'Customer, funding and delivery activity', 'Explore the underlying work and the dependencies the evidence supports.'),
                 kind='operating', focus='capabilities')
+    if workforce := fte('LBG-CE-FTE25'):
+        body += row(href, 'Workforce distribution', ('<strong>Workforce distribution</strong>',
+                    workforce, 'Compare reported populations and the allocation to operating businesses.'),
+                    kind='organisation', focus='people', detail='employees')
     body += row(href, 'Organisation & workforce', ('<strong>Organisation & workforce</strong>',
                          'Executive roles, workforce distribution and oversight', 'Explore business and Group responsibilities.'),
                 kind='organisation', focus='people', detail='leadership')
