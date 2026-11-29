@@ -1,5 +1,5 @@
 """Primary provenance, historical preservation and evidence-led reassessment."""
-from tests.flora_lloyds_research_contract import preserved_research_cut
+from tests.flora_lloyds_research_contract import LANDSCAPE_CLAIMS, LANDSCAPE_SOURCES, preserved_research_cut
 from copy import deepcopy
 from datetime import datetime, timezone
 import hashlib
@@ -100,14 +100,14 @@ def test_previous_claims_sources_and_original_assessment_are_preserved_byte_for_
     comparison=model.compare_revision(old,data)
     retained=preserved_research_cut()
     assert len(model.compare_revision(old,retained)['added'])==24+39
-    assert len(comparison['added'])==24+39+58 and comparison['not_in_proposed']==[] and comparison['corroborated']==[]
+    assert len(comparison['added'])==24+39+58+len(LANDSCAPE_CLAIMS) and comparison['not_in_proposed']==[] and comparison['corroborated']==[]
 
 
 def test_reviewed_web_excerpts_never_claim_original_binary_integrity():
     data=model.load_assessment();sources=[s for s in data['sources'] if s['verification']=='primary_retrieved']
     retained=preserved_research_cut()
     assert len([s for s in retained['sources'] if s['verification']=='primary_retrieved'])==12+7
-    assert len(sources)==12+7+7 and all(s['content_kind']=='reviewed_web_excerpt' for s in sources)
+    assert len(sources)==12+7+7+len(LANDSCAPE_SOURCES) and all(s['content_kind']=='reviewed_web_excerpt' for s in sources)
     for source in sources:
         assert source['primary_content_sha256'] is None and source['retrieval_reference']
         assert len(model.primary_text(source).split())<=25
@@ -119,7 +119,7 @@ def test_new_primary_claims_require_real_snapshot_quotes_not_a_status_flag():
     data=model.load_assessment();supported=[c for c in data['claims'] if c['verification']=='source_supported']
     retained=preserved_research_cut()
     assert len([c for c in retained['claims'] if c['verification']=='source_supported'])==24+39
-    assert len(supported)==24+39+58 and all(model.primary_claim_supported(data,c) for c in supported)
+    assert len(supported)==24+39+58+len(LANDSCAPE_CLAIMS) and all(model.primary_claim_supported(data,c) for c in supported)
     bad=deepcopy(data);bad['claims'][-1]['primary_quotes']={bad['claims'][-1]['source_ids'][0]:'Unsupported invented quotation'}
     with pytest.raises(ValueError):model.validate(bad)
     bad=deepcopy(data);bad['sources'][-1]['text_sha256']='0'*64
