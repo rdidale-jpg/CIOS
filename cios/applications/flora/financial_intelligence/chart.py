@@ -70,3 +70,27 @@ def peer_positions(points, target):
         '<ul>' + ''.join(legend) + '</ul></a>'
         '<p>Separately consolidated groups. The axes describe financial scale and dated earnings. Market share, market scope and return require other measures.</p></section>'
     )
+
+def measured_positions(points, target):
+    """Zero-based axes with fixed percentage bounds for two verified groups."""
+    x_max, y_max = 20, 70
+    if any(not (0 <= x <= x_max and 0 <= y <= y_max) for _, x, y in points):
+        return ''
+    inks = ('#155744', '#9a5929')
+    marks, captions = [], []
+    for (name, x, y), ink in zip(points, inks, strict=True):
+        px = 62 + 268 * x / x_max
+        py = 180 - 155 * y / y_max
+        marks.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="6" fill="{ink}"/>')
+        captions.append(f'<li style="--point:{ink}"><strong>{escape(name)}</strong> · {x}% CET1 · {y}% expense share</li>')
+    return (
+        '<figure class="finance-chart ll-measured-position"><h3>Capital and operating expense share</h3>'
+        '<p>H1 2026 expense share against CET1 at 30 June · consolidated Groups</p>'
+        f'<a class="finance-chart-link" data-canvas-region="reported-financial-chart" href="{escape(target, quote=True)}">'
+        '<svg viewBox="0 0 367 213" aria-hidden="true" focusable="false">'
+        '<path d="M62 25V180H330 M62 102.5H330 M196 25V180" fill="none" stroke="#80998a"/>'
+        '<g fill="#244d3c" font-size="11"><text x="37" y="28">70%</text><text x="37" y="106">35%</text>'
+        '<text x="50" y="196">0%</text><text x="186" y="196">10%</text><text x="307" y="196">20%</text>'
+        '<text x="182" y="211">CET1</text><text x="66" y="17">Operating expense share</text></g>'
+        + ''.join(marks) + '</svg><ul>' + ''.join(captions) + '</ul></a></figure>'
+    )

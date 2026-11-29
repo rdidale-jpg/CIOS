@@ -252,6 +252,10 @@ def test_natwest_h1_matched_comparison_requires_eligible_peer_source(monkeypatch
     assert all(value in body for value in ('4,293', '4,318', '3,504', '3,585', 'separately consolidated'))
     positions = f.peer_position(f.current(), '#evidence')
     assert all(value in positions for value in ('£500.859bn', '£448.605bn', '£4.293bn', '£4.318bn'))
+    comparison = f.peer_efficiency(f.current(include_position=True), '#evidence')
+    assert all(value in comparison for value in ('53.8%', '46.5%', '13.6%', '13.2%', '£616m', '£423m'))
+    assert len(f.peer_position_inputs(f.current(include_position=True))) == 20
+    assert not f.peer_efficiency(f.current(), '#evidence')
     read = statement_sources._read
 
     def withdrawn(path):
@@ -264,4 +268,5 @@ def test_natwest_h1_matched_comparison_requires_eligible_peer_source(monkeypatch
     monkeypatch.setattr(statement_sources, '_read', withdrawn)
     assert not f.peer_profit(f.current(), '#evidence')
     assert not f.peer_position(f.current(), '#evidence')
+    assert not f.peer_efficiency(f.current(include_position=True), '#evidence')
     assert f.year_to_date_bridge(f.current())

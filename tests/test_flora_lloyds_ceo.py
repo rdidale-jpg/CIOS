@@ -35,7 +35,13 @@ def test_promoted_default_has_group_identity_and_only_three_primary_perspectives
 def test_perspectives_and_canonical_native_links_keep_subject_and_scope(stream):
     body=v.render('/enterprises/lloyds',{'stream':[stream]})
     assert 'data-experience="lloyds-ceo"'in body and 'data-stream="'+stream+'"'in body
-    assert body.count('data-region-key=')==5 and body.count('aria-current="true"')==1
+    if stream == 'landscape':
+        left = body.split('<aside id="left"', 1)[1].split('</aside>', 1)[0]
+        assert 'Landscape destinations' in left and left.count('<a ') == 6
+        assert 'Landscape destinations' not in main(body)
+        assert 'aria-current="page"' in left and 'data-region-key=' not in left
+    else:
+        assert body.count('data-region-key=')==5 and body.count('aria-current="true"')==1
     assert g.PATH+'?' not in body
     assert 'data-region-key="people"'in body if stream=='inside' else True
     state=g.State('inside','people','commercial','workforce',g.CANONICAL)

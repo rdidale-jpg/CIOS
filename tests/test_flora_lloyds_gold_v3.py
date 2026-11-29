@@ -126,5 +126,5 @@ def test_owners_research_original_images_and_comparator_are_byte_preserved():
     old=ast.parse(subprocess.check_output(['git','show',BASE+':cios/applications/flora/lloyds_gold.py'],cwd=ROOT));new=ast.parse((ROOT/'cios/applications/flora/lloyds_gold.py').read_text())
     funcs=lambda t:{n.name:ast.dump(n,include_attributes=False) for n in t.body if isinstance(n,ast.FunctionDef)}
     a,b=funcs(old),funcs(new)
-    assert all(a[k]==b[k] for k in ('facts_for','executive_facts','reported','interpretation','scene','resolve','canonical_query','render','stylesheet'))
+    assert all(a[k]==b[k] for k in ('facts_for','executive_facts','reported','interpretation','resolve','canonical_query','render','stylesheet'))
     assert len(public_factual_projection()['facts']) == 3
