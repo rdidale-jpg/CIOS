@@ -672,3 +672,94 @@
   }
   .gold-page .v3-commercial-system .v3-reporting-edge { display: block; }
 }
+
+/* The canonical Landscape opens with a connected business portrait. */
+.gold-page .ll-landscape-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .15rem .6rem;
+  margin-block: .3rem 1rem;
+  border-block: 1px solid #8eab9d;
+}
+.gold-page .gold-content .ll-landscape-nav a[data-canvas-region] {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  min-height: 44px;
+  padding: .45rem .5rem;
+  border: 0;
+  border-radius: 0;
+  color: #214c3e;
+  background: transparent;
+  font: 600 .85rem/1.3 Arial, sans-serif;
+}
+.gold-page .gold-content .ll-landscape-nav a[aria-current] {
+  box-shadow: inset 0 -3px #2c6a53;
+  background: #e3eee8;
+}
+.gold-page .gold-content .ll-landscape-nav a:hover { background: #edf3ee; }
+.gold-page .ll-landscape-identity {
+  padding: clamp(.8rem, 2vw, 1.6rem);
+  color: #fff;
+  background: linear-gradient(110deg, #143f35, #286654);
+  border-radius: .25rem 1rem 0 .25rem;
+}
+.gold-page .ll-landscape-identity :is(h2,p,.eyebrow,strong) { color: inherit; margin-block: .25rem .45rem; }
+.gold-page .ll-landscape-identity h2 { font: clamp(1.35rem, 2.1vw, 2rem)/1.12 Georgia, serif; max-width: 29ch; }
+.gold-page .ll-landscape-identity > span { font-size: .82rem; }
+.gold-page .ll-portfolio { margin-block: .45rem 1rem; border-inline-start: 3px solid #84a596; }
+.gold-page .gold-content .ll-portfolio a[data-canvas-region] {
+  display: grid;
+  gap: .4rem .8rem;
+  padding: .55rem .7rem;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr);
+  min-height: 44px;
+  margin: 0;
+  border: 0;
+  border-block-end: 1px solid #acbfb3;
+  border-radius: 0;
+  background: transparent;
+}
+.gold-page .ll-portfolio a small { display: block; margin-block-start: .18rem; color: #405e50; }
+.gold-page .gold-content .ll-portfolio a:hover { background: #e3eee8; }
+.gold-page .ll-strategy-identity { margin-block: .25rem 1rem; }
+.gold-page .ll-strategy-identity > div {
+  display: grid;
+  grid-template-columns: minmax(0, .34fr) minmax(0, 1fr);
+  gap: .7rem;
+  padding: .75rem 0;
+  border-block-end: 1px solid #a0b7aa;
+}
+.gold-page .ll-strategy-identity dt { font: 600 1rem Georgia, serif; color: #214c3e; }
+.gold-page .ll-strategy-identity dd { margin: 0; }
+.gold-page .gold-content .ll-landscape-reading[data-canvas-region] {
+  display: grid;
+  gap: .24rem;
+  min-height: 44px;
+  padding: .7rem;
+  border: 0;
+  border-inline-start: 3px solid #3a755c;
+  border-radius: 0;
+  background: #e3eee8;
+}
+@container enterprise (max-width: 460px) {
+  .gold-page .ll-landscape-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gold-page .gold-content .ll-portfolio a[data-canvas-region] { grid-template-columns: minmax(0,1fr); }
+}
+.gold-page .ll-brand-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .32rem;
+  margin-block: .5rem;
+}
+.gold-page .gold-content .ll-brand-selector a[data-canvas-region] {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .4rem .65rem;
+  margin: 0;
+  border: 1px solid #94ad9f;
+  border-radius: .22rem;
+  background: #edf3ee;
+}
+.gold-page .gold-content .ll-brand-selector a:hover { background: #dcece3; }

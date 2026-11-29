@@ -158,6 +158,22 @@ def verify_history(root):
     files=list((root/'enterprise-knowledge').rglob('*'))
     assert not any(p.is_symlink() for p in files), 'Research symlink is not a reviewed source'
     actual={str(p.relative_to(root)):p.read_bytes() for p in files if p.is_file()}
+    # Verify the finite additive Landscape research before replaying the
+    # immutable previous cuts. This is retained-data QA with no runtime effect.
+    landscape_base = '6d283a3025e6594e2ba50422c1707cd19faf9b92'
+    landscape_cut = {
+        'enterprise-knowledge/banking/research-model/Assessment-Overlay.json': '7c78fd9b028bcb55c1ea667b7e59f48a8c21f7fda281616f14cc7148082efec8',
+        'enterprise-knowledge/banking/research-model/Understanding-Review.json': '41ab63a6b11aeca65ef2efb35f6b434d80d45cd642d8b00f4db532d89cfe31cb',
+        'enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-STRATEGY.txt': '422fb0bc67b50ac33e3099bd2b1799c1bca6e21a141e79dfaf7ee01e804ac59f',
+        'enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-ANNUAL.txt': '963314721bc09294628701668b65985bd7a3c85cba13128e7cb35a8d30bab567',
+    }
+    if any(name in actual for name in tuple(landscape_cut)[2:]):
+        for name, expected_hash in landscape_cut.items():
+            assert name in actual and hashlib.sha256(actual[name]).hexdigest() == expected_hash, name
+        for name in tuple(landscape_cut)[:2]:
+            actual[name] = _git(root, 'show', landscape_base + ':' + name)
+        for name in tuple(landscape_cut)[2:]:
+            actual.pop(name)
     # Explicit owner commission removes the stale factual hold. Preserve the
     # exact prior working-source cut for every historical comparison below.
     # These hashes are retained-data QA, never runtime permission tokens.

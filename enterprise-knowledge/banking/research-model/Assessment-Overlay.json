@@ -2710,6 +2710,76 @@
         "published": null,
         "version": "original-disclosures-inspected-2026-11-27"
       }
+    },
+    {
+      "id": "LL-LANDSCAPE-STRATEGY",
+      "title": "Lloyds purpose and strategy",
+      "publisher": "Lloyds Banking Group",
+      "url": "https://www.lloydsbankinggroup.com/who-we-are/our-strategy.html",
+      "retrieval_url": "https://www.lloydsbankinggroup.com/who-we-are/our-strategy.html",
+      "reporting_period": "2022–2026 vision and 2027–2030 strategy",
+      "publication_date": null,
+      "publication_date_evidence": null,
+      "retrieved_at": "2026-11-29T16:32:35.288339+00:00",
+      "primary_content_sha256": null,
+      "text_sha256": "422fb0bc67b50ac33e3099bd2b1799c1bca6e21a141e79dfaf7ee01e804ac59f",
+      "text_path": "enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-STRATEGY.txt",
+      "verification": "primary_retrieved",
+      "content_kind": "reviewed_web_excerpt",
+      "retrieval_method": "approved_web_research_tool",
+      "retrieval_reference": "https://www.lloydsbankinggroup.com/who-we-are/our-strategy.html",
+      "reviewed_by": "Codex original-source verification, 29 November 2026",
+      "review_notes": "Original strategy HTML checked. Short identifiers and independent factual statements retained.",
+      "limitation": "Issuer statement and owner-projected public facts. No independent market-ranking, contractual waiver or canonical promotion.",
+      "excerpts": [
+        {
+          "locator": "Published purpose heading",
+          "quote": "Helping Britain Prosper"
+        },
+        {
+          "locator": "Our 2022 to 2026 strategy",
+          "quote": "integrated financial services provider"
+        },
+        {
+          "locator": "Accelerate 2030 headings",
+          "quote": "Grow the core\nInnovate to deepen and diversify\nSimplify to outperform"
+        },
+        {
+          "locator": "Our 2027 to 2030 strategy introduction",
+          "quote": "simpler, smarter and more connected"
+        }
+      ]
+    },
+    {
+      "id": "LL-LANDSCAPE-ANNUAL",
+      "title": "Lloyds FY2025 annual report market disclosures",
+      "publisher": "Lloyds Banking Group",
+      "url": "https://www.lloydsbankinggroup.com/investors/annual-report.html",
+      "retrieval_url": "https://www.lloydsbankinggroup.com/investors/annual-report.html",
+      "reporting_period": "Calendar-year mortgage flow, 2021–2025",
+      "publication_date": null,
+      "publication_date_evidence": null,
+      "retrieved_at": "2026-11-29T16:32:35.288523+00:00",
+      "primary_content_sha256": null,
+      "text_sha256": "963314721bc09294628701668b65985bd7a3c85cba13128e7cb35a8d30bab567",
+      "text_path": "enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-ANNUAL.txt",
+      "verification": "primary_retrieved",
+      "content_kind": "reviewed_web_excerpt",
+      "retrieval_method": "approved_web_research_tool",
+      "retrieval_reference": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000010/lyg-20251231.htm",
+      "reviewed_by": "Codex original-source verification, 29 November 2026",
+      "review_notes": "Printed page and rows cross-checked against the issuer PDF and SEC Form 20-F. Copies are the same issuer disclosure. Only factual anchors retained.",
+      "limitation": "Issuer statement and owner-projected public facts. No independent market-ranking, contractual waiver or canonical promotion.",
+      "excerpts": [
+        {
+          "locator": "FY2025 annual report, printed p.12, Mortgage market share, total gross lending – flow",
+          "quote": "18.5 17.2 16.9 19.9 18.9"
+        },
+        {
+          "locator": "FY2025 annual report, Insurance, Pensions and Investments divisional overview",
+          "quote": "over 10 million customers"
+        }
+      ]
     }
   ],
   "claims": [
@@ -5242,6 +5312,108 @@
         "predicate": "reported_guide_uses",
         "object": "SUP-PLANNA"
       }
+    },
+    {
+      "id": "LBG-LS-PURPOSE",
+      "asset_id": "BK-ENT-001",
+      "statement": "Helping Britain Prosper is the Group’s published corporate purpose.",
+      "domain": "strategy",
+      "kind": "reported_fact",
+      "reporting_period": "Maintained page observed 29 November 2026",
+      "entity_scope": "Lloyds Banking Group plc, consolidated Group unless stated",
+      "source_ids": [
+        "LL-LANDSCAPE-STRATEGY"
+      ],
+      "verification": "source_supported",
+      "primary_quotes": {
+        "LL-LANDSCAPE-STRATEGY": "Helping Britain Prosper"
+      },
+      "quote_locator": "Published purpose heading"
+    },
+    {
+      "id": "LBG-LS-VISION",
+      "asset_id": "BK-ENT-001",
+      "statement": "Lloyds’ 2022–2026 strategy describes its vision as becoming a UK customer-focused digital leader and integrated financial services provider.",
+      "domain": "strategy",
+      "kind": "management_priority",
+      "reporting_period": "2022–2026 strategy",
+      "entity_scope": "Lloyds Banking Group plc, consolidated Group unless stated",
+      "source_ids": [
+        "LL-LANDSCAPE-STRATEGY"
+      ],
+      "verification": "source_supported",
+      "primary_quotes": {
+        "LL-LANDSCAPE-STRATEGY": "integrated financial services provider"
+      },
+      "quote_locator": "Our 2022 to 2026 strategy"
+    },
+    {
+      "id": "LBG-LS-PILLARS",
+      "asset_id": "BK-ENT-001",
+      "statement": "Accelerate 2030 sets out three pillars: Grow the core, Innovate to deepen and diversify, and Simplify to outperform.",
+      "domain": "strategy",
+      "kind": "management_priority",
+      "reporting_period": "2027–2030 strategy",
+      "entity_scope": "Lloyds Banking Group plc, consolidated Group unless stated",
+      "source_ids": [
+        "LL-LANDSCAPE-STRATEGY"
+      ],
+      "verification": "source_supported",
+      "primary_quotes": {
+        "LL-LANDSCAPE-STRATEGY": "Grow the core\nInnovate to deepen and diversify\nSimplify to outperform"
+      },
+      "quote_locator": "Accelerate 2030 headings"
+    },
+    {
+      "id": "LBG-LS-PROMISE",
+      "asset_id": "BK-ENT-001",
+      "statement": "The Group’s customer promise is to make finance simpler, smarter and more connected.",
+      "domain": "strategy",
+      "kind": "management_priority",
+      "reporting_period": "2027–2030 strategy",
+      "entity_scope": "Lloyds Banking Group plc, consolidated Group unless stated",
+      "source_ids": [
+        "LL-LANDSCAPE-STRATEGY"
+      ],
+      "verification": "source_supported",
+      "primary_quotes": {
+        "LL-LANDSCAPE-STRATEGY": "simpler, smarter and more connected"
+      },
+      "quote_locator": "Our 2027 to 2030 strategy introduction"
+    },
+    {
+      "id": "LBG-LS-MORTGAGE",
+      "asset_id": "BK-ENT-001",
+      "statement": "Lloyds reports a share of total gross mortgage lending of 18.5% in 2021, 17.2% in 2022, 16.9% in 2023, 19.9% in 2024 and 18.9% in 2025.",
+      "domain": "customer_and_market",
+      "kind": "reported_fact",
+      "reporting_period": "Calendar years 2021–2025, issuer-reported gross lending flow",
+      "entity_scope": "Lloyds Banking Group plc, consolidated Group unless stated",
+      "source_ids": [
+        "LL-LANDSCAPE-ANNUAL"
+      ],
+      "verification": "source_supported",
+      "primary_quotes": {
+        "LL-LANDSCAPE-ANNUAL": "18.5 17.2 16.9 19.9 18.9"
+      },
+      "quote_locator": "FY2025 annual report, printed p.12, Mortgage market share, total gross lending – flow"
+    },
+    {
+      "id": "LBG-LS-INSURANCE",
+      "asset_id": "BK-ENT-001",
+      "statement": "Lloyds reports that Insurance, Pensions and Investments serves more than 10 million customers. This is the divisional customer population.",
+      "domain": "customer_and_market",
+      "kind": "reported_fact",
+      "reporting_period": "FY2025 annual report, divisional overview",
+      "entity_scope": "Lloyds Banking Group plc, consolidated Group unless stated",
+      "source_ids": [
+        "LL-LANDSCAPE-ANNUAL"
+      ],
+      "verification": "source_supported",
+      "primary_quotes": {
+        "LL-LANDSCAPE-ANNUAL": "over 10 million customers"
+      },
+      "quote_locator": "FY2025 annual report, Insurance, Pensions and Investments divisional overview"
     }
   ],
   "frameworks": [

@@ -45,7 +45,7 @@ def run(phase,output):
       from cios.applications.flora import lloyds_gold as g
       assert page.goto('/').status==200
       page.get_by_role('navigation',name='Primary product navigation').get_by_role('link',name='Industries',exact=True).click();page.locator('a[href="/industries/banking"]:visible').first.click();page.locator('a[href="/enterprises/lloyds"]:visible').first.click()
-      expect(page.locator('main h1')).to_have_text('Group overview');assert not page.locator('[data-preview]').count();expect(page.get_by_role('navigation',name='Reading mode')).to_have_count(0);capture('group')
+      expect(page.locator('main h1')).to_have_text('Overview');assert not page.locator('[data-preview]').count();expect(page.get_by_role('navigation',name='Reading mode')).to_have_count(0);capture('group')
       for stream,regions in g.REGIONS.items():
        page.get_by_role('navigation',name='Insight streams').get_by_role('link',name=stream.title(),exact=True).click()
        expect(page.get_by_role('navigation',name='Insight streams').locator('[aria-current="page"]')).to_have_text(stream.title())
