@@ -3,7 +3,7 @@ from http.server import ThreadingHTTPServer
 from threading import Thread
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import os, shutil
+import os, re, shutil
 from playwright.sync_api import expect, sync_playwright
 from cios.applications.flora.web.app import FloraWebHandler
 
@@ -44,18 +44,20 @@ def check_landscape(page, device):
     expect(main.get_by_role('navigation', name='Landscape destinations')).to_have_count(0)
     for label, reading in LANDSCAPE:
         selection = select(label)
+        target = selection.get_attribute('href')
         if device == 'desktop':
             selection.focus()
             selection.press('Enter')
         else:
             selection.tap()
+        expect(page).to_have_url(re.compile(re.escape(target) + '$'))
         expect(main.get_by_role('heading', name=label, exact=True, level=1)).to_be_visible()
+        page.reload(wait_until='load')
         if compact.is_visible():
             expect(compact).to_contain_text(label)
             expect(compact).to_have_attribute('aria-expanded', 'false')
         expect(select(label)).to_have_attribute('aria-current', 'page')
         expect(main).to_contain_text(reading)
-        page.reload()
         expect(main.get_by_role('heading', name=label, exact=True, level=1)).to_be_visible()
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
         page.screenshot(path=out / f'{device}-landscape-{label.lower().replace(" & ", "-").replace(" ", "-")}.jpg', quality=82)
