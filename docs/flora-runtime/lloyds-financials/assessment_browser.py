@@ -16,6 +16,59 @@ main_view = {
     'inside': ('.ll-flow-map', 'Google Cloud collaborated on Envoy', 'One mortgage check sped up.'),
     'forces': ('.ll-change-map', '18 Mar 2027', 'Renewal and AI depend on running a reliable service'),
 }
+
+LANDSCAPE = (
+    ('Overview', 'Helping Britain Prosper'),
+    ('Purpose & Strategy', 'integrated financial services provider'),
+    ('Businesses & Brands', 'Corporate & Institutional Banking'),
+    ('Customers & Markets', '18.9%'),
+    ('Financial Performance', 'remediation comparator'),
+    ('Competitive Position', '£448.605bn'),
+)
+
+
+def check_landscape(page, device):
+    assert page.goto('/enterprises/lloyds').status == 200
+    nav = page.get_by_role('navigation', name='Landscape destinations')
+    expect(nav.get_by_role('link')).to_have_count(6)
+    assert nav.get_by_role('link').all_text_contents() == [label for label, _ in LANDSCAPE]
+    main = page.locator('main')
+    for label, reading in LANDSCAPE:
+        selection = nav.get_by_role('link', name=label, exact=True)
+        if device == 'desktop':
+            selection.focus()
+            selection.press('Enter')
+        else:
+            selection.tap()
+        expect(main.get_by_role('heading', name=label, exact=True, level=1)).to_be_visible()
+        expect(selection).to_have_attribute('aria-current', 'page')
+        expect(main).to_contain_text(reading)
+        page.reload()
+        expect(main.get_by_role('heading', name=label, exact=True, level=1)).to_be_visible()
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
+    main.locator('.ll-peer-position a').click()
+    expect(main.locator('#financial-evidence')).to_contain_text('NatWest Group plc')
+    page.go_back()
+    expect(main.get_by_role('heading', name='Competitive Position', level=1)).to_be_visible()
+    nav.get_by_role('link', name='Businesses & Brands').click()
+    main.get_by_role('navigation', name='Explore brands').get_by_role('link', name='Scottish Widows').click()
+    expect(main.get_by_role('heading', name='Scottish Widows', level=1)).to_be_visible()
+    expect(main).to_contain_text('policy obligations')
+    nav.get_by_role('link', name='Customers & Markets').click()
+    main.locator('.ll-landscape-reading').click()
+    finding = main.locator('#landscape-interpretation')
+    expect(finding).to_contain_text('higher share than in 2023')
+    finding.locator('summary').click()
+    expect(finding).to_contain_text('Counter-evidence')
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
+    nav.get_by_role('link', name='Purpose & Strategy').click()
+    main.get_by_role('link', name='How management is executing').click()
+    assert 'stream=forces' in page.url
+    expect(page.get_by_role('navigation', name='Landscape destinations')).to_have_count(0)
+    page.go_back()
+    expect(main.get_by_role('heading', name='Purpose & Strategy', level=1)).to_be_visible()
+
+
 with TemporaryDirectory() as runtime, sync_playwright() as pw:
     os.environ.update(FLORA_DATA_DIR=runtime,FLORA_ENVIRONMENT='development',FLORA_AUTH_PROVIDER='local',FLORA_TRUST_PROXY_HEADERS='0')
     os.environ.pop('OPENAI_API_KEY',None)
@@ -26,6 +79,7 @@ with TemporaryDirectory() as runtime, sync_playwright() as pw:
         try:
             for name,w,h in [('desktop',1440,1000),('ipad-landscape',1366,1024),('ipad-portrait',1024,1366),('mobile',390,844)]:
                 page=browser.new_page(base_url=f'http://127.0.0.1:{server.server_port}',viewport={'width':w,'height':h},has_touch=name!='desktop')
+                check_landscape(page, name)
                 for stream,focus in [('landscape','group'),('inside','operations'),('forces','markets')]:
                     route=f'/enterprises/lloyds?stream={stream}&focus={focus}'
                     assert page.goto(route).status==200

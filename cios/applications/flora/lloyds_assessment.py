@@ -120,6 +120,30 @@ def swot(facts, target):
     return body
 
 
+def landscape_interpretation(assessment, inputs):
+    finding = assessment.get('landscape')
+    if not finding:
+        return ''
+    body = '<section class="ll-finding" id="landscape-interpretation" tabindex="-1"><h3>Customer reach and mortgage position</h3>'
+    if any(status(finding, inputs)):
+        return body + '<p><strong>Reassessment needed</strong></p></section>'
+    body += '<p>' + escape(finding['conclusion']) + '</p>'
+    body += '<details><summary>Inspect the comparison and evidence</summary><dl>'
+    for label, key in (
+        ('Assessment date', 'assessed'), ('Evidence cut-off', 'cutoff'), ('Scope', 'scope'),
+        ('Why it matters', 'significance'), ('Alternative explanation', 'alternative'),
+        ('Counter-evidence', 'counter'), ('What remains unresolved', 'unknown'),
+        ('What would change this reading', 'reassess'),
+    ):
+        body += f'<dt>{label}</dt><dd>{escape(finding[key])}</dd>'
+    body += '</dl>'
+    for key in finding['evidence']:
+        item = inputs[key][0]
+        presentation.note_editorial_sources(item.sources)
+        body += presentation.render(item, compact=True)
+    return body + '</details></section>'
+
+
 def render(facts, stream, navigate):
     assessment = load()
     if not assessment:
@@ -171,4 +195,6 @@ def render(facts, stream, navigate):
         body += '</details>'
         body += ''.join(navigate(*route) for route in finding['routes'])
         body += '</article>'
+    if stream == 'landscape':
+        body += landscape_interpretation(assessment, inputs)
     return body+'</section>'

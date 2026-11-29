@@ -5,6 +5,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 BASE='201fe851a531ecb854d3ba8e3416bc667ab8c860'
 DATA='enterprise-knowledge/banking/research-model/Assessment-Overlay.json'
+LANDSCAPE_BASE='6d283a3025e6594e2ba50422c1707cd19faf9b92'
+LANDSCAPE_SOURCES={'LL-LANDSCAPE-STRATEGY','LL-LANDSCAPE-ANNUAL'}
+LANDSCAPE_CLAIMS={'LBG-LS-'+key for key in ('PURPOSE','VISION','PILLARS','PROMISE','MORTGAGE','INSURANCE')}
 SOURCES={'LCE-WORKFORCE','LCE-ANNUAL-OPERATIONS','LCE-VERTEX','LCE-DELIVERY','LCE-BOARD','LCE-SETTLEMENT','LCE-LAUNCH'}
 
 def preserved_research_cut():
@@ -15,8 +18,19 @@ def preserved_research_cut():
     for key,value in baseline.items():
         if key in {'sources','claims','suppliers','relationships'}:assert current[key][:len(value)]==value,key
         else:assert current[key]==value,key
-    new_sources=current['sources'][len(baseline['sources']):]
-    new_claims=current['claims'][len(baseline['claims']):]
+    before_landscape=json.loads(subprocess.check_output(['git','show',LANDSCAPE_BASE+':'+DATA],cwd=ROOT))
+    for key,value in before_landscape.items():
+        if key in {'sources','claims'}:assert current[key][:len(value)]==value,key
+        else:assert current[key]==value,key
+    added_sources=current['sources'][len(before_landscape['sources']):]
+    added_claims=current['claims'][len(before_landscape['claims']):]
+    assert {x['id'] for x in added_sources}==LANDSCAPE_SOURCES
+    assert {x['id'] for x in added_claims}==LANDSCAPE_CLAIMS
+    assert len(added_sources)==2 and len(added_claims)==6
+    assert all(x['asset_id']=='BK-ENT-001' and set(x['source_ids'])<=LANDSCAPE_SOURCES
+               and model.primary_claim_supported(current,x) for x in added_claims)
+    new_sources=before_landscape['sources'][len(baseline['sources']):]
+    new_claims=before_landscape['claims'][len(baseline['claims']):]
     assert {s['id'] for s in new_sources}==SOURCES
     assert {c['id'] for c in new_claims}=={'LBG-CE-'+k for k in g.CEO_KEYS}
     assert len(new_sources)==7 and len(new_claims)==58
@@ -25,7 +39,7 @@ def preserved_research_cut():
     assert {s['id'] for s in current['suppliers'][len(baseline['suppliers']):]}=={'SUP-VISA','SUP-ARCHAX','SUP-CAURA','SUP-PLANNA'}
     assert {r['id'] for r in current['relationships'][len(baseline['relationships']):]}=={'LCE-REL-'+k for k in ('VERTEX','VISAPILOT','ARCHAX','CAURA','PLANNARELATION')}
     changed=subprocess.check_output(['git','diff','--name-only',BASE,'--','enterprise-knowledge'],cwd=ROOT,text=True).splitlines()
-    allowed={DATA}|{'enterprise-knowledge/banking/research-model/source-snapshots/'+s+'.txt' for s in SOURCES}
+    allowed={DATA}|{'enterprise-knowledge/banking/research-model/source-snapshots/'+s+'.txt' for s in SOURCES|LANDSCAPE_SOURCES}
     review_path='enterprise-knowledge/banking/research-model/Understanding-Review.json'
     from cios.applications.flora.research_intelligence.cycle import digest
     old_review=json.loads(subprocess.check_output(['git','show',BASE+':'+review_path],cwd=ROOT))

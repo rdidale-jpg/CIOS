@@ -1,5 +1,5 @@
 """Research lineage, framework navigation and unqualified commercial capture."""
-from tests.flora_lloyds_research_contract import preserved_research_cut
+from tests.flora_lloyds_research_contract import LANDSCAPE_CLAIMS, preserved_research_cut
 from copy import deepcopy
 from datetime import date
 import hashlib
@@ -106,7 +106,7 @@ def test_ranking_changes_and_overlap_are_traceable():
     assert 'may compete for the same scope' in html
     retained=preserved_research_cut()
     assert len([c for c in retained['claims'] if c['verification']=='source_supported'])==63
-    assert 'primary-supported claim count: 121' in html
+    assert f'primary-supported claim count: {121+len(LANDSCAPE_CLAIMS)}' in html
     for row in model.ranked_candidates():
         assert row['claim_ids'] and row['driver_ids'] and row['capability_ids'] and row['gap_ids']
         assert row['ranking_change']

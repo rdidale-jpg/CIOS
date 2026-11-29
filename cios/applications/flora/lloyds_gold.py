@@ -9,7 +9,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import urlencode
 
-from . import lloyds_assessment, lloyds_connections, lloyds_financials, lloyds_primary
+from . import lloyds_assessment, lloyds_connections, lloyds_financials, lloyds_landscape, lloyds_primary
 from . import design_system as ds, intelligence_presentation as p
 from . import visual_streams as v, visual_panels as panels, leadership_agenda as agenda
 from . import lloyds_flagship as flagship, lloyds_recovery as recovery
@@ -52,7 +52,7 @@ APPS = {
              'Licence deployment is not active use, an application inventory, a contract schedule or realised net productivity.'),
 }
 DETAILS = {
- 'group': ('economics','sources'), 'retail': ('model','sources'), 'commercial': ('model','sources'),
+ 'group': ('economics','sources','purpose','portfolio','customers','position'), 'retail': ('model','sources'), 'commercial': ('model','sources'),
  'retirement': ('model','sources'), 'economics': ('comparison','central','sources'),
  'operations': ('credit','service','people','sources'), 'capabilities': ('risk','technology','data','sources'),
  'applications': ('envoy','copilot','sources'), 'partners': ('google','microsoft','sources'),
@@ -61,6 +61,7 @@ DETAILS = {
  'competition': ('payments','ai','sources'), 'strategy': ('timeline','options','goals','sources'),
  'analysis': tuple('theme-'+str(i) for i in range(8))+tuple('quadrant-'+q for q in ('strength','weakness','opportunity','threat'))+('sources',),
 }
+DETAILS['group'] += tuple('brand-' + key.lower() for key in lloyds_landscape.BRANDS)
 DETAILS['people']=('leadership','structure','workforce','sources')
 DETAILS['operations']+=tuple('journey-'+key for key in ('credit','payments','service','insurance','risk','data','platforms','finance','support'))
 DETAILS['strategy']+=tuple('objective-'+key for key in ('renewal','ai','access','reporting','investment','efficiency','payments'))
@@ -932,7 +933,7 @@ def primary_composition(state, facts):
         if line := projection.get(key):
             economic_source_note((line,))
             group_readings.append((economic_money(line), label))
-    return lloyds_primary.landscape(
+    return lloyds_landscape.overview(destination, facts, data) + lloyds_primary.landscape(
         destination, facts, data, group, group_readings,
         lloyds_assessment.opening(facts, state.stream, destination(detail='assessment'), data=data))
 
@@ -987,10 +988,36 @@ for _assessment_focus in ('group', 'operations', 'markets'):
 def main(state,data,facts,issues=()):
     facts=ceo_facts(data,executive_facts(data,facts))
     title=SUBJECTS[state.focus]
+    landscape = state.route == CANONICAL and state.stream == 'landscape'
+    destination = lambda **target: href(state, **target)
+    if landscape:
+        facts.update(lloyds_landscape.public_facts(data))
+        title = next((label for focus, detail, label in lloyds_landscape.DESTINATIONS
+                      if (focus, detail) == (state.focus, state.detail)), title)
+        if state.focus == 'group' and state.detail.startswith('brand-'):
+            title = lloyds_landscape.BRANDS[state.detail.removeprefix('brand-').upper()]
     body='<section class="gold-content" data-canvas="visual" data-level="'+('3' if state.detail=='sources' else '2' if state.detail else '0' if state.focus=='group' else '1')+'">'
     body+='<p class="eyebrow">Lloyds Banking Group plc'+(' · From '+e(SUBJECTS[state.subject]) if state.subject!=state.focus else '')+'</p>'
-    if state.detail:body+='<p class="gold-back">'+link(state,'← '+title)+'</p>'
+    if state.detail:
+        parent = 'Overview' if landscape and state.focus == 'group' else title
+        body += '<p class="gold-back">' + link(state, '← ' + parent) + '</p>'
+    if landscape:
+        body += lloyds_landscape.navigation(destination, state.focus, state.detail)
     body+='<h1>'+e(title)+'</h1>'
+    if landscape and state.focus == 'group' and state.detail.startswith('brand-'):
+        content = lloyds_landscape.brand(destination, facts, state.detail.removeprefix('brand-').upper())
+        return body + content + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
+    if landscape and state.focus == 'group' and state.detail in {'purpose', 'portfolio', 'customers', 'position'}:
+        if state.detail == 'portfolio':
+            content = (lloyds_landscape.portfolio(destination, facts)
+                       + '<h2>Customer brands</h2>' + lloyds_landscape.brand_selector(destination, facts, '')
+                       + v2_reported(facts, 'IDENTITY'))
+        elif state.detail == 'position':
+            content = lloyds_landscape.position(destination, facts, lloyds_financials.current())
+        else:
+            renderer = lloyds_landscape.purpose if state.detail == 'purpose' else lloyds_landscape.customers
+            content = renderer(destination, facts)
+        return body + content + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
     if state.detail == 'assessment' and state.route == CANONICAL:
         def navigate(label, stream, focus, detail):
             return region(state, label, kind='analysis', stream=stream, focus=focus,
@@ -998,6 +1025,9 @@ def main(state,data,facts,issues=()):
         return body + lloyds_assessment.render(facts, state.stream, navigate) + '</section>'
     if state.detail=='sources':
         keys=(*FOCUS_FACTS[state.focus],*('LBG-CE-'+k for k in CEO_INSPECTION_FACTS.get(state.focus,())))
+        if landscape and state.focus == 'group':
+            keys += (*lloyds_landscape.IDENTITY, *lloyds_landscape.MARKETS, 'LBG-V2-IDENTITY', 'LBG-V2-CUSTOMERS',
+                     'LBG-A2030-WALLET', 'LBG-A2030-PLATFORMS', 'LBG-BRAND26-TIMING')
         items=list(dict.fromkeys([facts[k] for k in keys if k in facts]+list(connected_evidence(state,facts,inspection=True))))
         if state.focus in {'operations','economics'}:
             concern='service-recovery' if state.focus=='operations' else 'funding-base'
@@ -1008,7 +1038,7 @@ def main(state,data,facts,issues=()):
             if item.semantic_type=='calculated':body+='<h3>Calculated · method</h3>'+p.render(item,compact=True)+'<p>'+e(item.method)+'</p>'
         if state.focus in {'group', 'economics', 'retail', 'commercial', 'retirement', 'strategy', 'competition', 'markets'}:
             financial_evidence = lloyds_financials.current()
-            if state.focus == 'competition':
+            if state.focus == 'competition' or (landscape and state.focus == 'group'):
                 for row, fact in (*lloyds_financials.peer_profit_rows(), *lloyds_financials.peer_deposit_rows()):
                     financial_evidence[(row.subject_id, row.measurement_id)] = (row, fact)
             body += lloyds_financials.evidence(financial_evidence)
@@ -1033,7 +1063,12 @@ def main(state,data,facts,issues=()):
         elif state.focus=='group' and not state.detail:
             body+=experience_landscape(state,facts,issues)
         elif state.focus=='group' and state.detail=='brands':body+=executive_brands(state,facts)
-        elif state.focus=='economics' and state.detail in {'','funding','income','costs','capital','comparison','central','divisions'}:body+=experience_economic_mechanism(state,facts,issues)
+        elif state.focus=='economics' and state.detail in {'','funding','income','costs','capital','comparison','central','divisions'}:
+            if landscape and not state.detail:
+                body += lloyds_landscape.reading(
+                    destination, facts, 'earnings',
+                    'Profit recovered faster than the cost base. The remediation comparator helped the improvement, while operating costs and credit impairment moved against it.')
+            body+=experience_economic_mechanism(state,facts,issues)
         elif state.focus in {'group','economics'}:body+=_ceo_financial(state,facts,issues)
         elif state.focus == 'commercial' and state.detail in {'business-banking', 'institutional-banking'}:
             body += commercial_management_business(state, facts)

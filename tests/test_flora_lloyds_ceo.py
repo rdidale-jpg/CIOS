@@ -23,7 +23,7 @@ def query(stream='landscape',focus='group',detail=''):return {'stream':[stream],
 def test_promoted_default_has_group_identity_and_only_three_primary_perspectives(http):
     code,headers,body=http('/enterprises/lloyds')
     assert code==200 and headers['Cache-Control']=='no-store'
-    assert 'data-experience="lloyds-ceo"'in body and '<h1>Group overview</h1>'in body
+    assert 'data-experience="lloyds-ceo"'in body and '<h1>Overview</h1>'in body
     assert g.twin.ART in body and '£502.8bn'in body and '£6.625bn'in body
     for obsolete in ('Gold Standard · owner evaluation','Original preview','Current experience','Preview New Experience','Reading mode','Explore the business','Investigate forces'):
         assert obsolete not in main(body)
