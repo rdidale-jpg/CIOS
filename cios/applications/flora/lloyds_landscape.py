@@ -155,7 +155,9 @@ def left(href, focus, detail, subject):
         links.append(f'<a href="{route}"{current}>{escape(label)}</a>')
     return ('<aside id="left" data-region="left" class="ll-landscape-left" aria-label="Lloyds Landscape">'
             '<div class="le-sticky"><button type="button" class="le-compact" aria-expanded="true" '
-            f'aria-controls="enterprise-scene">Landscape · {escape(active)} <span aria-hidden="true">−</span></button>'
+            f'aria-label="Explore Lloyds" aria-describedby="ll-landscape-selected" aria-controls="enterprise-scene">'
+            f'Explore Lloyds · {escape(active)} <span aria-hidden="true">−</span></button>'
+            f'<span id="ll-landscape-selected" hidden>Current Landscape facet: {escape(active)}</span>'
             '<div id="enterprise-scene"><nav class="ll-landscape-nav" aria-label="Landscape destinations">'
             + ''.join(links) + '</nav></div></div></aside>')
 
