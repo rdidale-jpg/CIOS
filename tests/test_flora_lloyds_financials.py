@@ -242,6 +242,9 @@ def test_supplementary_h1_withdrawal_preserves_existing_group_and_business_facts
     assert not f.business_analysis(dataset, '#evidence', 'Retail')
     assert not f.business_portfolio(dataset, '#evidence')
     assert not f.insurance_value(dataset, '#evidence')
+    opening = gold.render({}, canonical=True)
+    assert '£28.7bn' not in opening and '£67.5bn' not in opening
+    assert '£1,425m' in opening
 
 
 def test_natwest_h1_matched_comparison_requires_eligible_peer_source(monkeypatch):

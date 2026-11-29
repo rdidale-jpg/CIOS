@@ -61,7 +61,7 @@ def test_primary_business_compositions_wrap_customer_and_economic_context():
   assert {'retail':'Households','commercial':'Businesses and institutions','retirement':'retirement and investment customers'}[key] in body
   assert {'retail':'£2,256m','commercial':'£1,425m','retirement':'£245m'}[key] in body
  assert 'income after lease depreciation and underlying pretax profit · GBP million' in html
- assert 'Bars compare profit on this basis' in html
+ assert 'The two bars share one scale and a zero line' in html
 
 
 def test_financial_flows_and_bars_are_full_native_targets_with_reported_measurements():

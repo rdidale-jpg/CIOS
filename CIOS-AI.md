@@ -10,6 +10,8 @@ This document defines how any AI assistant, Codex session or human contributor s
 
 For ordinary Codex work, the [Product Delivery Doctrine](docs/product/flora-delivery-acceleration/README.md) governs implementation, documentation, research presentation, testing, routine merge and completion reporting. Follow **Build → Test → Merge → Review** within the current commission and applicable tool controls. Accepted ADRs and owning architecture and intelligence contracts govern their respective data, decisions and permissions. Use the Chief Architect Handbook for specialist architecture work.
 
+Flora's development strategy is controlled acceleration. Complete the commissioned outcome autonomously, run independent work in parallel where useful, and reserve escalation for material exceptions. Owner acceptance ordinarily happens at sprint outcome review. The [Lloyds programme roadmap](docs/product/flora-experience/lloyds-intelligence-audit/Roadmap.md) sets the current sequence.
+
 ## One-page quick-start for AI agents
 
 CIOS is an Enterprise Intelligence platform that detects meaningful enterprise change, builds Commercial Digital Twins, reasons over Observations and recommends commercially valuable action.

@@ -22,8 +22,22 @@ def row(href, label, cells, *, kind, **route):
             f'{columns}</a>')
 
 
-def headings(labels):
-    return '<div class="lp-headings" aria-hidden="true">'+''.join(f'<span>{label}</span>' for label in labels)+'</div>'
+def visual_bars(income, profit, maximum, signed):
+    """Two signed values share one scale, including when a report records a loss."""
+    chart = '<span class="ll-economics-bars' + (' ll-signed' if signed else '') + '">'
+    for label, value, style in (('Income', income, 'income'), ('Profit', profit, 'profit')):
+        zero = 50 if signed else 0
+        extent = abs(value) * (100 - zero) / maximum
+        start = zero - extent if value < 0 else zero
+        chart += (f'<span class="ll-measure"><span>{label}</span><span class="ll-scale" aria-hidden="true">'
+                  f'<i class="ll-{style}" style="--start:{start:.4f}%;--extent:{extent:.4f}%"></i></span>'
+                  f'<strong>£{money(value)}m</strong></span>')
+    return chart + '</span>'
+
+
+def stage(label, content, status):
+    return (f'<span class="ll-stage ll-{status}"><small>{label}</small>'
+            f'<span>{content or "Undisclosed in retained evidence"}</span></span>')
 
 
 def money(value, *, sign=False):
@@ -55,30 +69,37 @@ def landscape(href, facts, data, opening, group_readings):
         ):
             prior = finance.values(previous)
         amounts[key] = (current, prior)
-    maximum = max((current[1] for current, _ in amounts.values() if current), default=1)
+    maximum = max((abs(value) for current, _ in amounts.values() for value in current), default=1) or 1
+    signed = any(value < 0 for current, _ in amounts.values() for value in current)
     rows = []
     for label, key, customers, mechanism in businesses:
         current, prior = amounts[key]
         value, change = '—', '—'
         if current:
             income, profit = current
-            extent = max(0, min(100, profit * 100 / (maximum or 1)))
-            value = (f'<span class="lp-secondary">Income £{money(income)}m</span>'
-                     f'<strong>£{money(profit)}m</strong><span class="lp-bar" aria-hidden="true">'
-                     f'<i style="width:{extent:.1f}%"></i></span>')
+            value = visual_bars(income, profit, maximum, signed)
             if prior:
                 change = f'<strong>{money(profit - prior[0], sign=True)}m</strong><span class="lp-secondary">vs H1 2025</span>'
         destination = dict(focus=key, subject=key) if key != 'central' else dict(focus='economics', detail='central')
         rows.append(row(href, label, (f'<strong>{escape(label)}</strong><span>{escape(customers)}</span>',
-                                     escape(mechanism), value, change), kind='business', **destination))
+                                     value, '<span class="ll-mechanism">'+escape(mechanism)+'</span>'+change), kind='business', **destination))
+        if key == 'commercial':
+            branches = '<div class="ll-business-branches" aria-label="Commercial Banking management businesses">'
+            for name, description, detail in zip(
+                finance.MANAGEMENT_BUSINESSES,
+                ('Business credit, deposits and day-to-day banking', 'Corporate finance, trade, cash and foreign exchange'),
+                ('business-banking', 'institutional-banking'),
+            ):
+                loans = finance.values(finance.select(data, ('business_net_loans',), end, scope=name, start=''),
+                                       basis=('Reported management business balances',))
+                metric = f'<strong>£{loans[0]}bn</strong> net customer loans · June 2026' if loans else ''
+                branches += row(href, name, (f'<strong>{escape(name)}</strong>', escape(description), metric),
+                                kind='business', focus='commercial', detail=detail, subject='commercial')
+            rows.append(branches+'<small>The Commercial Banking profit above is combined. The loan figures are balances.</small></div>')
     deposits = fact(facts, 'LBG-Q326-DEPOSITS',
                     lambda item: f'£{item.value}bn customer deposits' if item.value is not None else '')
     customers = fact(facts, 'LBG-V2-CUSTOMERS')
     supports = ''
-    if deposits:
-        supports += row(href, 'Customer funding', (f'<strong>{deposits}</strong>', 'Group balance at 30 September 2026',
-                                                  'Deposit mix and pricing shape the cost of funding lending.'),
-                        kind='money', focus='economics', detail='funding')
     if customers:
         supports += row(href, 'Customers and brands', ('<strong>Customers and brands</strong>', customers,
                          'Brands, legal entities and reporting businesses have distinct boundaries.'),
@@ -91,10 +112,19 @@ def landscape(href, facts, data, opening, group_readings):
     if deposits:
         summary.append(f'<span><strong>{deposits}</strong> Group stock · Sep 2026</span>')
     strip = '<div class="lp-balance">'+''.join(summary)+'</div>' if summary else ''
+    structure = (
+        ('Customer funding', deposits or 'Deposits and liquidity', 'funding'),
+        ('Group income and costs', 'Interest and other income, costs and credit losses', 'income'),
+        ('Capital and returns', 'Capital supports future lending and investment', 'capital'),
+    )
+    cycle = '<nav class="ll-capital-cycle" aria-label="Group value creation">'
+    for label, explanation, detail in structure:
+        cycle += row(href, label, (f'<strong>{label}</strong>', explanation),
+                     kind='money', focus='economics', detail=detail)
+    cycle += '</nav>'
     return ('<section class="lloyds-primary lp-landscape" aria-label="Lloyds profit and business model">'
-            '<h2>Where Lloyds earns its profit</h2>'+strip+
-            '<p class="lp-basis">H1 2026 · income after lease depreciation and underlying pretax profit · GBP million. Bars compare profit on this basis.</p>'
-            + headings(('Business and customers', 'How it earns', 'Income and profit', 'Profit movement'))
+            '<h2>Where Lloyds earns its profit</h2>'+strip+cycle+
+            '<p class="lp-basis">H1 2026 · income after lease depreciation and underlying pretax profit · GBP million. The two bars share one scale and a zero line.</p>'
             + ''.join(rows) + '<div class="lp-group">'+opening+'</div>'
             + '<div class="lp-support">'+supports+'</div></section>')
 
@@ -115,7 +145,7 @@ def inside(href, facts):
         ('Business & Commercial Banking', 'Digital origination and customer service', 'digital-business', 'commercial',
          evidence('LBG-CE-BCBDIGITAL'), '', 'Amanda Murphy · Business & Commercial Banking', 'LBG-V2-MURPHY'),
         ('Corporate & Institutional Banking', 'Cash, trade, FX and settlement support client activity', 'journey-payments', 'commercial',
-         evidence('LBG-CE-FXVOLUME'), '', 'John Langley · Natasha Condon leads Transaction Banking', 'LBG-V2-CONDONREPORT'),
+         evidence('LBG-CE-FXVOLUME'), '', 'Natasha Condon leads Transaction Banking and reports to John Langley', 'LBG-V2-CONDONREPORT'),
         ('Insurance, pensions & wealth', 'Distribution, account administration and investment', 'journey-insurance', 'retirement',
          evidence('LBG-CE-INVESTMENTACCOUNTS', lambda item: f'{item.value:,.0f} accounts opened · FY2025'
                   if item.value is not None else ''),
@@ -126,17 +156,23 @@ def inside(href, facts):
     )
     commercial_employees = fte('LBG-CE-FTECOMMERCIAL')
     body = '<section class="lloyds-primary lp-inside" aria-label="Business operating evidence"><h2>How the businesses deliver</h2>'
-    body += headings(('Activity', 'Reported result', 'People and delivery'))
+    body += ('<p class="lp-basis ll-map-note">Select a business to follow its work and evidence. '
+             'Dotted lines lead to Group context. Business-level dependencies and costs may be undisclosed.</p>')
     for title, activity, detail, subject, outcome, people, label, gate in rows:
         leadership = evidence(gate, lambda _: label)
         body += row(href, title, (f'<strong>{escape(title)}</strong><span>{escape(activity)}</span>',
-                                  outcome or '—', '<br>'.join(filter(None, (people, leadership))) or '—'),
+                                  stage('Reported outcome' if subject != 'operations' else 'Other functions workforce',
+                                        outcome, 'observed'),
+                                  stage('People or technology' if subject != 'operations' else 'Group functions',
+                                        '<br>'.join(filter(None, (people, leadership))), 'context')),
                     kind='operating', focus='operations', detail=detail, subject=subject)
     if total := fte('LBG-CE-FTE25'):
         body += '<p class="lp-basis ll-group-workforce"><strong>Group employee total</strong> · '+total+'</p>'
     if commercial_employees:
         body += '<p class="lp-basis">Commercial Banking: '+commercial_employees+' across BCB and CIB. No management-business staff split.</p>'
-    body += '<h3>Group processes and shared capabilities</h3><div class="lp-support">'
+    body += ('<h3>Group processes and shared capabilities</h3>'
+             '<p class="lp-basis">These capabilities are disclosed at their own scope. Business-level dependencies and costs remain undisclosed.</p>'
+             '<div class="lp-support ll-shared-network">')
     for title, text, keys, focus, detail in (
         ('Risk & controls', 'Customer safeguards, judgement and operational resilience.',
          ('LBG-V2-HUMANCONTROL',), 'operations', 'journey-risk'),
@@ -186,7 +222,16 @@ def forces(href, facts, data):
     savings = fact(facts, 'LBG-A2030-SAVINGS', lambda item: f'About £{item.value}bn expected gross savings'
                    if item.value is not None else '')
     record = []
-    if checkpoint:
+    if checkpoint and guidance:
+        # One marker for each observation and threshold, with a common 0–100% axis.
+        for title, value, limit in (('Cost / income', checkpoint[0], 50), ('Return on tangible equity', checkpoint[1], 16)):
+            track = (f'<span class="ll-threshold" aria-hidden="true" '
+                     f'style="--actual:{value}%;--target:{limit}%"><i></i><b></b></span>'
+                     if 0 <= value <= 100 else '')
+            record.append(f'<span class="ll-target-track"><span>{title}</span><strong>{value}%</strong>{track}</span>')
+    if checkpoint and guidance:
+        record.append('<small class="ll-chart-note">Solid: 9M 2026 actual. Dashed: FY2026 guidance threshold. Scale: 0–100%.</small>')
+    elif checkpoint:
         record.append(f'<strong>{checkpoint[0]}% cost/income · {checkpoint[1]}% RoTE</strong><span>9M 2026 checkpoint</span>')
     if fy:
         record.append(f'<span>FY2025 RoTE {fy[0]}% · {fy[1]}% excluding motor finance charge</span>')
@@ -205,10 +250,22 @@ def forces(href, facts, data):
          'Match service outcomes and channel cost to actual customer populations.', 'objective-distribution'),
     )
     body = '<section class="lloyds-primary lp-forces" aria-label="Management decision ledger"><h2>What management must decide</h2>'
-    body += headings(('Decision', 'Reported position', 'Published direction', 'What would change the decision'))
+
+    horizons = (
+        ('2026', 'Deliver and protect service', 'LBG-AR25-MIGRATION', 'objective-renewal'),
+        ('2027', 'Sequence investment', 'LBG-A2030-INVESTMENT', 'objective-investment'),
+        ('2030', 'Lower cost to serve', 'LBG-A2030-CIR', 'objective-efficiency'),
+    )
+    track = '<nav class="ll-horizons" aria-label="Management priority horizons">'
+    for year, title, key, detail in horizons:
+        if fact(facts, key):
+            track += row(href, title, (f'<strong>{year}</strong>', escape(title)), kind='timeline',
+                         focus='strategy', detail=detail)
+    body += track+'</nav><h3 class="ll-agenda-label">What would change the decision</h3>'
     for title, actual, intent, question, detail in rows:
         if actual or intent:
-            body += row(href, title, (f'<strong>{title}</strong>', actual or '—', intent or '—', question),
+            body += row(href, title, (f'<strong>{title}</strong>', stage('Reported position', actual, 'observed'),
+                         stage('Published direction', intent, 'target'), stage('Evidence to seek', question, 'question')),
                         kind='analysis', focus='strategy', detail=detail)
     peer = finance.peer_profit(data, href(focus='competition', detail='sources').split('#')[0]+'#financial-evidence')
     if peer:
