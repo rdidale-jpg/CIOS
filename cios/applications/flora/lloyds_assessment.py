@@ -42,7 +42,7 @@ def evidence_inputs(facts):
 
 
 def load():
-    path = model.DATA.parent / 'Lloyds-Executive-Assessment-v1.json'
+    path = model.REPO / 'docs/flora-runtime/research-intelligence-v2/lloyds-executive-assessment-v1.json'
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
     except (OSError, ValueError):
