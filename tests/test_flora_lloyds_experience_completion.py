@@ -143,7 +143,7 @@ def test_only_presentation_changes_and_no_research_or_protected_owner_evolution(
     old,new=functions(before),functions(after)
     # v3 deliberately evolves cross-perspective URL selection; Source, IAM
     # resolution, rendering ownership and the remaining protected functions stay fixed.
-    assert all(old[k]==new[k] for k in ('facts_for','executive_facts','reported','interpretation','scene','resolve','render','stylesheet'))
+    assert all(old[k]==new[k] for k in ('facts_for','executive_facts','reported','interpretation','resolve','render','stylesheet'))
     assert len(public_factual_projection()['facts']) == 3
 
 

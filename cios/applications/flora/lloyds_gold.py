@@ -299,6 +299,9 @@ def table(headings,rows,caption):
 
 
 def scene(state,facts):
+    if state.route == CANONICAL and state.stream == 'landscape':
+        return lloyds_landscape.left(lambda **selection: href(state, **selection),
+                                    state.focus, state.detail, state.subject)
     areas=[]
     regions=REGIONS[state.stream]
     if state.stream=='inside' and (state.route==CANONICAL or state.focus=='people'):
@@ -998,22 +1001,20 @@ def main(state,data,facts,issues=()):
             title = lloyds_landscape.BRANDS[state.detail.removeprefix('brand-').upper()]
     body='<section class="gold-content" data-canvas="visual" data-level="'+('3' if state.detail=='sources' else '2' if state.detail else '0' if state.focus=='group' else '1')+'">'
     body+='<p class="eyebrow">Lloyds Banking Group plc'+(' · From '+e(SUBJECTS[state.subject]) if state.subject!=state.focus else '')+'</p>'
-    if state.detail:
+    primary_landscape = landscape and any(
+        (focus, detail) == (state.focus, state.detail) for focus, detail, _ in lloyds_landscape.DESTINATIONS)
+    if state.detail and not primary_landscape:
         parent = 'Overview' if landscape and state.focus == 'group' else title
         body += '<p class="gold-back">' + link(state, '← ' + parent) + '</p>'
-    if landscape:
-        body += lloyds_landscape.navigation(destination, state.focus, state.detail)
     body+='<h1>'+e(title)+'</h1>'
     if landscape and state.focus == 'group' and state.detail.startswith('brand-'):
         content = lloyds_landscape.brand(destination, facts, state.detail.removeprefix('brand-').upper())
         return body + content + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
     if landscape and state.focus == 'group' and state.detail in {'purpose', 'portfolio', 'customers', 'position'}:
         if state.detail == 'portfolio':
-            content = (lloyds_landscape.portfolio(destination, facts)
-                       + '<h2>Customer brands</h2>' + lloyds_landscape.brand_selector(destination, facts, '')
-                       + v2_reported(facts, 'IDENTITY'))
+            content = lloyds_landscape.businesses(destination, facts, lloyds_financials.current()) + v2_reported(facts, 'IDENTITY')
         elif state.detail == 'position':
-            content = lloyds_landscape.position(destination, facts, lloyds_financials.current())
+            content = lloyds_landscape.position(destination, facts, lloyds_financials.current(include_position=True))
         else:
             renderer = lloyds_landscape.purpose if state.detail == 'purpose' else lloyds_landscape.customers
             content = renderer(destination, facts)
@@ -1037,9 +1038,12 @@ def main(state,data,facts,issues=()):
         for item in items:
             if item.semantic_type=='calculated':body+='<h3>Calculated · method</h3>'+p.render(item,compact=True)+'<p>'+e(item.method)+'</p>'
         if state.focus in {'group', 'economics', 'retail', 'commercial', 'retirement', 'strategy', 'competition', 'markets'}:
-            financial_evidence = lloyds_financials.current()
+            financial_evidence = lloyds_financials.current(include_position=landscape and state.focus == 'group')
             if state.focus == 'competition' or (landscape and state.focus == 'group'):
                 for row, fact in (*lloyds_financials.peer_profit_rows(), *lloyds_financials.peer_deposit_rows()):
+                    financial_evidence[(row.subject_id, row.measurement_id)] = (row, fact)
+            if landscape and state.focus == 'group':
+                for row, fact in lloyds_financials.peer_position_inputs(financial_evidence):
                     financial_evidence[(row.subject_id, row.measurement_id)] = (row, fact)
             body += lloyds_financials.evidence(financial_evidence)
         if state.focus in {'operations','economics'}:body+=service_workload(state,inspection=True,data=data)
@@ -1065,6 +1069,7 @@ def main(state,data,facts,issues=()):
         elif state.focus=='group' and state.detail=='brands':body+=executive_brands(state,facts)
         elif state.focus=='economics' and state.detail in {'','funding','income','costs','capital','comparison','central','divisions'}:
             if landscape and not state.detail:
+                body += lloyds_landscape.economic_engine(destination, lloyds_financials.current())
                 body += lloyds_landscape.reading(
                     destination, facts, 'earnings',
                     'Profit recovered faster than the cost base. The remediation comparator helped the improvement, while operating costs and credit impairment moved against it.')

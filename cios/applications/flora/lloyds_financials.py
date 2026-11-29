@@ -21,7 +21,7 @@ COMPONENTS = (
 OBJECTIVES = '73e6c418e0edc12a265beacfb5c0b49387925c83025d15ed1f415081c6090e0f'
 
 
-def current():
+def current(*, include_position=False):
     active = defaultdict(list)
     # Retain the existing document-wide withdrawal boundary for the matching
     # issuer reporting packs, even when numbers also exist in an EDGAR filing.
@@ -30,6 +30,7 @@ def current():
         'LBG-EDGAR-2026-Q3-RESULTS': 'lloyds-q3',
         'LBG-EDGAR-2026-H1': 'lloyds-h1',
         'LBG-EDGAR-2026-H1-BUSINESS': 'lloyds-h1',
+        'LBG-EDGAR-2026-H1-POSITION': 'lloyds-h1',
     }
     allowed = set()
     for selection in set(available.values()):
@@ -39,6 +40,8 @@ def current():
             continue
         allowed.add(selection)
     for row, fact in public_statements.statements(public_statements.statement_series(SUBJECT)):
+        if not include_position and row.source.source_id == 'LBG-EDGAR-2026-H1-POSITION':
+            continue
         selection = available.get(row.source.source_id)
         if row.perimeter in FINANCIAL_SUBJECTS and (selection is None or selection in allowed):
             period = row.period
@@ -52,7 +55,7 @@ def current():
     anchor = results.get((GROUP, 'pbt', '2026-06-30', '2026-01-01'))
     if not anchor:
         results = {key: pair for key, pair in results.items()
-                   if pair[0].source.source_id != 'LBG-EDGAR-2026-H1-BUSINESS'}
+                   if pair[0].source.source_id not in {'LBG-EDGAR-2026-H1-BUSINESS', 'LBG-EDGAR-2026-H1-POSITION'}}
     if (GROUP, 'pbt', '2025-12-31', '2025-01-01') not in results:
         results = {key: pair for key, pair in results.items()
                    if pair[0].source.source_id != 'LBG-EDGAR-2026-FY25-STRATEGY'}
@@ -382,6 +385,89 @@ def peer_deposit_rows():
         public_statements.statement_series(NATWEST_SUBJECT))
         if line.metric == 'peer_deposits' and line.perimeter == GROUP
         and line.accounting_basis == 'Statutory' and str(line.period.as_at) == '2026-06-30']
+
+
+def comparable_position_periods(data):
+    """Match two signed IFRS statements and separately dated regulatory capital."""
+    metrics = ('peer_income', 'peer_expenses', 'peer_impairment', 'pbt')
+    own = {k[1:3]: pair for k, pair in data.items()
+           if len(k) == 4 and k[0] == GROUP and k[3] in (None, k[2][:4] + '-01-01')}
+    other = {}
+    for line, fact in public_statements.statements(public_statements.statement_series(NATWEST_SUBJECT)):
+        if line.perimeter == GROUP and line.source.source_id in {'NWG-EDGAR-2026-H1', 'NWG-EDGAR-2026-H1-POSITION'}:
+            other[line.metric, str(line.period.as_at or line.period.end)] = (line, fact)
+    result = {}
+    for name, series in (('Lloyds', own), ('NatWest', other)):
+        history = []
+        for end in ('2025-06-30', '2026-06-30'):
+            rows = tuple(series.get((metric, end)) for metric in metrics)
+            if not all(rows):
+                return {}
+            if any(pair[0].accounting_standard != 'IFRS' or pair[0].state != 'actual'
+                   or pair[0].period != rows[0][0].period for pair in rows):
+                return {}
+            amounts = values(rows, monetary_bridge=True, basis=('Statutory',) * 4)
+            if not amounts or amounts[0] <= 0 or sum(amounts[:3]) != amounts[3]:
+                return {}
+            history.append((rows, amounts))
+        if not public_statements.comparable_durations(
+            tuple(pair[0] for pair in history[1][0]), tuple(pair[0] for pair in history[0][0])
+        ):
+            return {}
+        capital = tuple(series.get(('peer_cet1', date)) for date in ('2025-12-31', '2026-06-30'))
+        if not all(capital) or any(line.state != 'actual' or line.value.unit != 'percentage'
+                                  or line.accounting_standard != 'UK prudential rules' for line, _ in capital):
+            return {}
+        capitals = values(capital, basis=('Regulatory capital',) * 2)
+        if not capitals or not all(0 < value <= 100 for value in capitals):
+            return {}
+        result[name] = (history, capital, capitals)
+    for left, right in zip(result['Lloyds'][0], result['NatWest'][0]):
+        if left[0][0][0].period != right[0][0][0].period:
+            return {}
+    return result
+
+
+def peer_position_inputs(data):
+    """Show the exact filings behind the Landscape comparison."""
+    return tuple(pair for history, capital, _ in comparable_position_periods(data).values()
+                 for pair in (*history[0][0], *history[1][0], *capital))
+
+
+def peer_efficiency(data, target):
+    reads = comparable_position_periods(data)
+    if not reads:
+        return ''
+    points = []
+    expense_bars = []
+    capital_bars = []
+    for name, (history, _, capitals) in reads.items():
+        expense_ratios = tuple(round(-lines[1] / lines[0] * 100, 1) for _, lines in history)
+        points.append((name, capitals[-1], expense_ratios[-1]))
+        expense_bars.extend(zip((name + ' H1 2025', name + ' H1 2026'), expense_ratios))
+        capital_bars.extend(zip((name + ' Dec 2025', name + ' Jun 2026'), capitals))
+    current = tuple(history[-1][1] for history, _, _ in reads.values())
+    lloyds, natwest = current
+    if lloyds[0] > natwest[0] and lloyds[3] <= natwest[3] and points[0][2] > points[1][2] and lloyds[2] < natwest[2]:
+        finding = ('Lloyds reported more income but retained slightly less pretax profit. '
+                   f'Its greater expense share and larger impairment charge (£{-lloyds[2]:,}m against '
+                   f'£{-natwest[2]:,}m) explain the accounting difference. '
+                   'Business mix, acquisitions and cost classifications can affect that comparison.')
+    else:
+        finding = ('Income, expenses and impairment explain the reported profit difference on these periods. '
+                   'Business mix, acquisitions and cost classifications can affect the comparison.')
+    return (
+        chart.measured_positions(points, target)
+        + '<p class="ll-position-reading"><strong>What the difference means</strong> ' + finding + '</p>'
+        + '<div class="ll-position-multiples">'
+        + chart.bars('How much income operating expenses consumed', 'Calculated from reported IFRS expenses and income',
+                     expense_bars, target=target, suffix='%')
+        + chart.bars('Capital ratios through the half year', 'Reported CET1 · regulatory dates',
+                     capital_bars, target=target, suffix='%')
+        + '</div><p class="lp-basis">Expense share = absolute statutory operating expenses divided by statutory income. '
+        'This is not either issuer’s managed cost ratio. CET1 measures capital against risk-weighted assets. '
+        'Neither axis measures risk-adjusted profitability, product economics or service quality.</p>'
+    )
 
 
 def peer_position(data, target):

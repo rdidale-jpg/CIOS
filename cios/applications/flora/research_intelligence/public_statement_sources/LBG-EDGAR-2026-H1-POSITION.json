@@ -1,0 +1,336 @@
+{
+  "id": "LBG-EDGAR-2026-H1-POSITION",
+  "authority": "analytical_working_research",
+  "canonical_mutation": false,
+  "title": "Lloyds Banking Group plc · H1 2026 statutory and capital comparison",
+  "publisher": "Lloyds Banking Group plc",
+  "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+  "retrieval_url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+  "publication_date": "2026-07-30",
+  "publication_date_evidence": "Official SEC submissions index · accession 000116010626000022",
+  "retrieved_at": "2026-11-29T19:47:55.427811+00:00",
+  "retrieval_method": "approved_web_research_tool",
+  "retrieval_reference": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+  "verification": "primary_retrieved",
+  "content_kind": "minimal_verified_numerical_facts",
+  "primary_content_sha256": null,
+  "reporting_period": "To 30 June 2026 and disclosed comparatives",
+  "reviewed_by": "CIOS financial sprint repository verification",
+  "review_notes": "Reviewed SEC filing tables for exact period, perimeter, measure and sign. Financial definition and interpretation remain separate.",
+  "source_category": "issuer_results",
+  "third_party_material": false,
+  "retained_form": "minimal_facts_and_provenance",
+  "purpose": "attributed_analytical_working_views",
+  "audience": "flora_research_views",
+  "retention": "minimal_facts_and_provenance",
+  "rights": {
+    "basis": "ordinary_public_factual_analysis",
+    "policy_reference": "https://github.com/rdidale-jpg/CIOS/pull/698/commits/9a7181fbcc43c23188c3f4ce7b7b1dea9d41977e",
+    "expression_reuse": false,
+    "contract_restriction_found": false,
+    "method_review": "Independently retrieved regulator-filed EDGAR record. Existing EDGAR access practice and ordinary independent factual analysis; no investor-host material or copied tables.",
+    "operations": [
+      "read_public",
+      "independent_facts",
+      "minimal_numerical_retention",
+      "public_read_only"
+    ],
+    "material_exceptions": [],
+    "attribution_url": "https://www.sec.gov/",
+    "homepage_conditions_met": true
+  },
+  "facts_sha256": "5393614398277abdc1dcf493ce13c9896a0447001badd47821838932e439ee14",
+  "document_identity": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
+    "publisher": "Lloyds Banking Group plc",
+    "title": "Lloyds Banking Group plc · H1 2026 statutory and capital comparison",
+    "published": "2026-07-30",
+    "version": "sha256:17f6608cf974e2db19e422dd7246cb7149f3f9382f9b6352039a0aa6f5c2d8d3"
+  },
+  "fact_bindings": [
+    {
+      "key": "lbg-peer_income-2026-06-30",
+      "kind": "financial_measurement",
+      "locator": "Consolidated income statement · Total income · 2026-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_income",
+        "definition": "Total income",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "10626",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "10,626",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Total income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_expenses-2026-06-30",
+      "kind": "financial_measurement",
+      "locator": "Consolidated income statement · Operating expenses · 2026-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_expenses",
+        "definition": "Operating expenses",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-5717",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(5,717)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Operating expenses",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_impairment-2026-06-30",
+      "kind": "financial_measurement",
+      "locator": "Consolidated income statement · Impairment losses · 2026-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_impairment",
+        "definition": "Impairment losses",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-616",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(616)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2026,
+        "reported_label": "Impairment losses",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_cet1-2026-06-30",
+      "kind": "financial_measurement",
+      "locator": "Regulatory capital metrics · Common equity tier 1 capital ratio · 2026-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_cet1",
+        "definition": "Common equity tier 1 capital ratio",
+        "accounting_basis": "Regulatory capital",
+        "accounting_standard": "UK prudential rules",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-06-30"
+        },
+        "value": {
+          "amount": "13.6",
+          "unit": "percentage",
+          "currency": null,
+          "scale": "units"
+        },
+        "original_display": "13.6%",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Common equity tier 1 capital ratio",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_income-2025-06-30",
+      "kind": "financial_measurement",
+      "locator": "Consolidated income statement · Total income · 2025-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_income",
+        "definition": "Total income",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "9386",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "9,386",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2025,
+        "reported_label": "Total income",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_expenses-2025-06-30",
+      "kind": "financial_measurement",
+      "locator": "Consolidated income statement · Operating expenses · 2025-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_expenses",
+        "definition": "Operating expenses",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-5440",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(5,440)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2025,
+        "reported_label": "Operating expenses",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_impairment-2025-06-30",
+      "kind": "financial_measurement",
+      "locator": "Consolidated income statement · Impairment losses · 2025-06-30",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_impairment",
+        "definition": "Impairment losses",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-06-30",
+          "fiscal_year_end": "12-31"
+        },
+        "value": {
+          "amount": "-442",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "(442)",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "income",
+        "fiscal_year": 2025,
+        "reported_label": "Impairment losses",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-peer_cet1-2025-12-31",
+      "kind": "financial_measurement",
+      "locator": "Regulatory capital metrics · Common equity tier 1 capital ratio · 2025-12-31",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_cet1",
+        "definition": "Common equity tier 1 capital ratio",
+        "accounting_basis": "Regulatory capital",
+        "accounting_standard": "UK prudential rules",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "value": {
+          "amount": "14.0",
+          "unit": "percentage",
+          "currency": null,
+          "scale": "units"
+        },
+        "original_display": "14.0%",
+        "precision_dp": 1,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2025,
+        "reported_label": "Common equity tier 1 capital ratio",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    }
+  ]
+}

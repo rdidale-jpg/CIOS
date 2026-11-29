@@ -3,7 +3,7 @@ from http.server import ThreadingHTTPServer
 from threading import Thread
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import os, shutil
+import os, re, shutil
 from playwright.sync_api import expect, sync_playwright
 from cios.applications.flora.web.app import FloraWebHandler
 
@@ -29,39 +29,56 @@ LANDSCAPE = (
 
 def check_landscape(page, device):
     assert page.goto('/enterprises/lloyds').status == 200
-    nav = page.get_by_role('navigation', name='Landscape destinations')
+    nav = page.locator('#left').get_by_role('navigation', name='Landscape destinations')
+    compact = page.locator('#left .le-compact')
+
+    def select(name):
+        if compact.is_visible() and not nav.is_visible():
+            compact.click()
+        return nav.get_by_role('link', name=name, exact=True)
+
+    select('Overview')
     expect(nav.get_by_role('link')).to_have_count(6)
     assert nav.get_by_role('link').all_text_contents() == [label for label, _ in LANDSCAPE]
     main = page.locator('main')
+    expect(main.get_by_role('navigation', name='Landscape destinations')).to_have_count(0)
     for label, reading in LANDSCAPE:
-        selection = nav.get_by_role('link', name=label, exact=True)
+        selection = select(label)
+        target = selection.get_attribute('href')
         if device == 'desktop':
             selection.focus()
             selection.press('Enter')
         else:
             selection.tap()
+        expect(page).to_have_url(re.compile(re.escape(target) + '$'))
         expect(main.get_by_role('heading', name=label, exact=True, level=1)).to_be_visible()
-        expect(selection).to_have_attribute('aria-current', 'page')
+        page.reload(wait_until='load')
+        if compact.is_visible():
+            expect(compact).to_contain_text(label)
+            expect(compact).to_have_attribute('aria-expanded', 'false')
+        expect(select(label)).to_have_attribute('aria-current', 'page')
         expect(main).to_contain_text(reading)
-        page.reload()
         expect(main.get_by_role('heading', name=label, exact=True, level=1)).to_be_visible()
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
-    main.locator('.ll-peer-position a').click()
+        page.screenshot(path=out / f'{device}-landscape-{label.lower().replace(" & ", "-").replace(" ", "-")}.jpg', quality=82)
+    expect(main.locator('.ll-measured-position')).to_contain_text('13.6% CET1')
+    expect(main.locator('.ll-measured-position')).to_contain_text('46.5% expense share')
+    main.locator('.ll-measured-position a').click()
     expect(main.locator('#financial-evidence')).to_contain_text('NatWest Group plc')
     page.go_back()
     expect(main.get_by_role('heading', name='Competitive Position', level=1)).to_be_visible()
-    nav.get_by_role('link', name='Businesses & Brands').click()
+    select('Businesses & Brands').click()
     main.get_by_role('navigation', name='Explore brands').get_by_role('link', name='Scottish Widows').click()
     expect(main.get_by_role('heading', name='Scottish Widows', level=1)).to_be_visible()
     expect(main).to_contain_text('policy obligations')
-    nav.get_by_role('link', name='Customers & Markets').click()
+    select('Customers & Markets').click()
     main.locator('.ll-landscape-reading').click()
     finding = main.locator('#landscape-interpretation')
     expect(finding).to_contain_text('higher share than in 2023')
     finding.locator('summary').click()
     expect(finding).to_contain_text('Counter-evidence')
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
-    nav.get_by_role('link', name='Purpose & Strategy').click()
+    select('Purpose & Strategy').click()
     main.get_by_role('link', name='How management is executing').click()
     assert 'stream=forces' in page.url
     expect(page.get_by_role('navigation', name='Landscape destinations')).to_have_count(0)

@@ -49,16 +49,22 @@ def run(phase,output):
       for stream,regions in g.REGIONS.items():
        page.get_by_role('navigation',name='Insight streams').get_by_role('link',name=stream.title(),exact=True).click()
        expect(page.get_by_role('navigation',name='Insight streams').locator('[aria-current="page"]')).to_have_text(stream.title())
+       if stream=='landscape':
+        regions=tuple((key,label) for key,_,label in g.lloyds_landscape.DESTINATIONS)
        for key,label in regions:
         if stream=='inside' and key=='partners':key,label='people','Organisation & workforce'
-        if stream=='landscape':
-         label={'group':'Overview','economics':'Financial Performance'}.get(key,label)
         if width<1000 and not page.locator('#enterprise-scene').is_visible():
-         page.get_by_role('button',name='Explore Lloyds',exact=True).click();expect(page.locator('#enterprise-scene')).to_be_visible()
-        target=page.locator('[data-region-key="'+key+'"]');box=target.bounding_box();assert box['width']>=44 and box['height']>=44
+         page.locator('#left .le-compact').click();expect(page.locator('#enterprise-scene')).to_be_visible()
+        if stream=='landscape':
+         target=page.locator('#left').get_by_role('link',name=label,exact=True)
+        else:
+         target=page.locator('[data-region-key="'+key+'"]')
+        box=target.bounding_box();assert box['width']>=44 and box['height']>=44
         if device=='desktop':target.focus();page.keyboard.press('Enter')
         else:target.tap()
-        expect(page.locator('main h1')).to_have_text(label);expect(page.locator('[data-region-key="'+key+'"][aria-current]')).to_have_count(1)
+        expect(page.locator('main h1')).to_have_text(label)
+        if stream=='landscape' and width<1000:page.locator('#left .le-compact').click()
+        expect(target).to_have_attribute('aria-current','page' if stream=='landscape' else 'true')
         assert page.url.split('?')[0].endswith(PATH);expect(page.locator('main details:not(.econ-basis)')).to_have_count(0);assert page.locator('main details.econ-basis').count()<=1
       for name,query in [('economics','?focus=economics'),('retail','?focus=retail'),('organisation','?stream=inside&focus=people&detail=structure'),('workforce','?stream=inside&focus=people&detail=workforce'),('operating-model','?stream=inside&focus=operations'),('credit','?stream=inside&focus=operations&detail=journey-credit&subject=commercial'),('strategy','?stream=forces&focus=strategy&detail=goals'),('goal-ai','?stream=forces&focus=strategy&detail=objective-ai'),('analysis','?stream=forces&focus=analysis')]:
        assert page.goto(PATH+query).status==200;capture(name)
@@ -83,7 +89,7 @@ def run(phase,output):
       url=page.url;page.reload();assert page.url==url;page.go_back();expect(page.locator('main h1')).to_have_text('Commercial Banking');page.go_forward();expect(page.locator('main')).to_contain_text('From Commercial Banking')
       page.get_by_role('navigation',name='Insight streams').get_by_role('link',name='Landscape',exact=True).click();expect(page.locator('main h1')).to_have_text('Commercial Banking')
       if device=='desktop':page.goto(PATH);page.evaluate("document.documentElement.style.zoom='2'");capture('zoom-200');page.evaluate("document.documentElement.style.zoom='1'")
-      if device=='ipad-portrait':page.goto(PATH);page.get_by_role('button',name='Explore Lloyds',exact=True).click();capture('illustration-open')
+      if device=='ipad-portrait':page.goto(PATH);page.locator('#left .le-compact').click();capture('illustration-open')
      for route,title in [('/industries/aviation','Aviation'),('/enterprises/easyjet','easyJet'),(PATH+'?stream=landscape&detail=flagship','Overview')]:
       response=page.goto(route);assert response.status==200,(route,response.status);expect(page.locator('main')).to_contain_text(title)
      assert not errors and not failures,(device,errors,failures)

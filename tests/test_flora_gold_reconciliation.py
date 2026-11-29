@@ -115,6 +115,11 @@ def test_no_research_or_protected_owner_changes_and_no_held_financial_activation
     for path in ('cios/applications/flora/lloyds_gold.py',):
         import ast
         old=ast.parse(subprocess.check_output(['git','show','7f003982:'+path],cwd=ROOT));new=ast.parse((ROOT/path).read_text())
+        # The new canonical Landscape rail has one explicit early return.
+        # The historical scene and all other stream code remain exact.
+        scene=next(n for n in new.body if getattr(n,'name',None)=='scene')
+        landscape_guard=scene.body.pop(0)
+        assert ast.unparse(landscape_guard.test)=="state.route == CANONICAL and state.stream == 'landscape'"
         funcs=lambda tree:{n.name:ast.dump(n,include_attributes=False) for n in tree.body if isinstance(n,ast.FunctionDef)}
         a,b=funcs(old),funcs(new)
         assert all(a[k]==b[k] for k in ('facts_for','scene','resolve','render'))
