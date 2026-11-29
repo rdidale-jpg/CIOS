@@ -44,7 +44,7 @@ def money(value, *, sign=False):
     return f'{value:+,}' if sign else f'{value:,}'
 
 
-def landscape(href, facts, data, opening, group_readings):
+def landscape(href, facts, data, opening, group_readings, findings):
     businesses = (
         ('Retail', 'retail', 'Households · mortgages, savings and vehicle finance',
          'Interest spread and fees, less credit and asset-finance costs'),
@@ -122,14 +122,28 @@ def landscape(href, facts, data, opening, group_readings):
         cycle += row(href, label, (f'<strong>{label}</strong>', explanation),
                      kind='money', focus='economics', detail=detail)
     cycle += '</nav>'
+    historical = []
+    for label, metric in (('Income', 'total'), ('Pretax profit', 'pbt')):
+        prior, = finance.select(data, (metric,), '2024-12-31')
+        current, = finance.select(data, (metric,), '2025-12-31')
+        if not prior or not current or not finance.public_statements.comparable_durations((current[0],), (prior[0],)):
+            continue
+        values = finance.values((prior, current), monetary_bridge=True, basis=('Statutory', 'Statutory'))
+        if values:
+            historical.append(finance.chart.bars(
+                label, 'Full years · statutory Group · £m', list(zip(('2024', '2025'), values)),
+                target=href(focus='economics', detail='income')))
+    peers = finance.peer_position(data, href(stream='forces', focus='competition', detail='sources'))
+    overview = ('<div class="ll-market-view">' + ''.join(historical) + peers + '</div>'
+                if historical or peers else '')
     return ('<section class="lloyds-primary lp-landscape" aria-label="Lloyds profit and business model">'
-            '<h2>Where Lloyds earns its profit</h2>'+strip+cycle+
+            '<h2>Where Lloyds earns its profit</h2>'+strip+overview+findings+cycle+
             '<p class="lp-basis">H1 2026 · income after lease depreciation and underlying pretax profit · GBP million. The two bars share one scale and a zero line.</p>'
             + ''.join(rows) + '<div class="lp-group">'+opening+'</div>'
             + '<div class="lp-support">'+supports+'</div></section>')
 
 
-def inside(href, facts):
+def inside(href, facts, findings):
     def fte(key):
         return fact(facts, key, lambda item: f'{item.value:,.0f} employee FTEs · Dec 2025'
                     if item.value is not None else '')
@@ -156,8 +170,9 @@ def inside(href, facts):
     )
     commercial_employees = fte('LBG-CE-FTECOMMERCIAL')
     body = '<section class="lloyds-primary lp-inside" aria-label="Business operating evidence"><h2>How the businesses deliver</h2>'
+    body += operating_flows(href, facts) + findings
     body += ('<p class="lp-basis ll-map-note">Select a business to follow its work and evidence. '
-             'Dotted lines lead to Group context. Business-level dependencies and costs may be undisclosed.</p>')
+             'Dotted lines lead to Group context. Business-level dependencies and costs may be undisclosed.</p><div class="ll-business-map">')
     for title, activity, detail, subject, outcome, people, label, gate in rows:
         leadership = evidence(gate, lambda _: label)
         body += row(href, title, (f'<strong>{escape(title)}</strong><span>{escape(activity)}</span>',
@@ -166,6 +181,7 @@ def inside(href, facts):
                                   stage('People or technology' if subject != 'operations' else 'Group functions',
                                         '<br>'.join(filter(None, (people, leadership))), 'context')),
                     kind='operating', focus='operations', detail=detail, subject=subject)
+    body += '</div>'
     if total := fte('LBG-CE-FTE25'):
         body += '<p class="lp-basis ll-group-workforce"><strong>Group employee total</strong> · '+total+'</p>'
     if commercial_employees:
@@ -207,7 +223,85 @@ def inside(href, facts):
     return body+'</div></section>'
 
 
-def forces(href, facts, data):
+def operating_flows(href, facts):
+    # Each lane uses disclosed scope. Stages describe the business activity;
+    # adjacent lanes do not imply cross-business or supplier dependencies.
+    paths = (
+        ('Mortgages', 'Underwrite household borrowing', 'Check applicant income',
+         'Vertex AI supports the disclosed check', ('LBG-CE-MORTGAGESPEED', 'LBG-CE-VERTEX'),
+         'operations', 'journey-credit', 'retail'),
+        ('Business banking', 'Serve small and medium businesses', 'Fulfil products through digital channels',
+         'Digital fulfilment measures take-up, not cost savings', ('LBG-CE-BCBDIGITAL',),
+         'operations', 'digital-business', 'commercial'),
+        ('Transaction Banking', 'Support institutional cash and trade', 'Manage liquidity, FX and payments',
+         'Named leadership: Natasha Condon', ('LBG-V2-TRANSACTIONREMIT', 'LBG-V2-CONDON'),
+         'operations', 'journey-payments', 'commercial'),
+        ('Insurance and investments', 'Serve protection and investment customers', 'Open and administer accounts',
+         'Account openings are an activity measure', ('LBG-CE-INVESTMENTACCOUNTS',),
+         'operations', 'journey-insurance', 'retirement'),
+        ('Fraud operations', 'Review suspected fraud', 'Help colleagues make decisions',
+         'Envoy supports the disclosed workflow; colleagues retain judgement', ('LBG-V2-FRAUDWORKFLOW', 'LBG-V2-HUMANCONTROL'),
+         'applications', 'fraud', 'operations'),
+        ('AI platform', 'Build and control AI workflows', 'Envoy provides the disclosed platform',
+         'Google Cloud collaborated on Envoy', ('LBG-ENVOY-CONTROLS', 'LBG-ENVOY-GOOGLE'),
+         'applications', 'envoy-controls', 'operations'),
+        ('Technology delivery', 'Run and change the technology estate', 'Migrate workloads and release updates',
+         'Cloud migration and release measures cover different populations', ('LBG-CE-CLOUD', 'LBG-CE-RELEASES'),
+         'applications', 'platform-delivery', 'operations'),
+        ('Settlement pilot', 'Test interbank settlement', 'Corporate Markets Jersey took part',
+         'Visa was named for this test', ('LBG-CE-SETTLEMENTSPEED', 'LBG-CE-JERSEY', 'LBG-CE-VISAPILOT'),
+         'applications', 'settlement', 'operations'),
+    )
+    lanes = []
+    for label, customer, activity, dependency, keys, focus, detail, subject in paths:
+        items = tuple(facts.get(key) for key in keys)
+        if not all(item and presentation.eligible(item) for item in items):
+            continue
+        for item in items:
+            presentation.note_editorial_sources(item.sources)
+        lanes.append(row(href, label, (
+            f'<strong>{escape(label)}</strong><span>{escape(customer)}</span>',
+            f'<span>{escape(activity)}</span>', f'<span>{escape(dependency)}</span>'),
+            kind='journey', focus=focus, detail=detail, subject=subject))
+    if not lanes:
+        return ''
+    return ('<section class="ll-flow-map" aria-label="Customer work and the means of delivery">'
+            '<h3>Follow the work</h3>' + ''.join(lanes) + '</section>')
+
+
+def transformation_roadmap(href, facts):
+    milestones = (
+        ('FY2025', 'Management-reported benefit', 'AI contributed to Group results', 'LBG-AI26-REPORTED',
+         'strategy', 'objective-ai', 'Group operations'),
+        ('2026', 'Published priority', 'Retire applications and manage migration', 'LBG-AR25-MIGRATION',
+         'strategy', 'objective-renewal', 'Technology and service continuity'),
+        ('Q3 2026', 'Reported complete', 'Curve acquisition', 'LBG-Q326-CURVE',
+         'strategy', 'objective-payments', 'Group payments · integration outcomes still open'),
+        ('18 Mar 2027', 'Regulatory deadline', 'Incident and third-party reporting', 'UK-PRA-REPORT27',
+         'strategy', 'objective-reporting', 'Risk and third parties · check which entities are covered'),
+        ('2027', 'Management plan', 'Sequence the next investment cycle', 'LBG-A2030-INVESTMENT',
+         'strategy', 'objective-investment', 'Finance and programme delivery'),
+        ('2027–30', 'Management plan', 'Modernise core platforms', 'LBG-A2030-PLATFORMS',
+         'strategy', 'objective-renewal', 'Technology and operations'),
+        ('2030', 'Management target', 'Lower cost as a share of income', 'LBG-A2030-CIR',
+         'strategy', 'objective-efficiency', 'Group economics'),
+    )
+    points = []
+    for date, state, title, key, focus, detail, impact in milestones:
+        if not fact(facts, key):
+            continue
+        points.append(row(href, title, (
+            f'<time>{date}</time><small>{state}</small>',
+            f'<strong>{title}</strong><span>{impact}</span>'),
+            kind='timeline', focus=focus, detail=detail))
+    if not points:
+        return ''
+    return ('<section class="ll-change-map" aria-label="Transformation roadmap">'
+            '<h3>From current delivery to 2030</h3><nav aria-label="Dated changes">'
+            + ''.join(points) + '</nav></section>')
+
+
+def forces(href, facts, data, findings):
     def reported(keys):
         return '<br>'.join(filter(None, (fact(facts, key) for key in keys)))
 
@@ -251,17 +345,8 @@ def forces(href, facts, data):
     )
     body = '<section class="lloyds-primary lp-forces" aria-label="Management decision ledger"><h2>What management must decide</h2>'
 
-    horizons = (
-        ('2026', 'Deliver and protect service', 'LBG-AR25-MIGRATION', 'objective-renewal'),
-        ('2027', 'Sequence investment', 'LBG-A2030-INVESTMENT', 'objective-investment'),
-        ('2030', 'Lower cost to serve', 'LBG-A2030-CIR', 'objective-efficiency'),
-    )
-    track = '<nav class="ll-horizons" aria-label="Management priority horizons">'
-    for year, title, key, detail in horizons:
-        if fact(facts, key):
-            track += row(href, title, (f'<strong>{year}</strong>', escape(title)), kind='timeline',
-                         focus='strategy', detail=detail)
-    body += track+'</nav><h3 class="ll-agenda-label">What would change the decision</h3>'
+    body += transformation_roadmap(href, facts) + findings
+    body += '<h3 class="ll-agenda-label">What would change the decision</h3>'
     for title, actual, intent, question, detail in rows:
         if actual or intent:
             body += row(href, title, (f'<strong>{title}</strong>', stage('Reported position', actual, 'observed'),

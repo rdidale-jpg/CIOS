@@ -221,7 +221,8 @@ def capture_primary(page, output, phase, name):
             canvas = page.locator('main .lloyds-primary')
             expect(canvas).to_be_visible()
             assert canvas.locator('.ce-map').count() == 0
-            first_row = canvas.locator(':scope > a.lp-row').first
+            business_map = canvas.locator('.ll-business-map') if view == 'operating' else canvas
+            first_row = business_map.locator(':scope > a.lp-row').first
             assert first_row.evaluate('row => getComputedStyle(row).display === "grid"')
             if view == 'opening':
                 assert canvas.locator('.ll-economics-bars').count() == 4
@@ -229,11 +230,12 @@ def capture_primary(page, output, phase, name):
                 expect(canvas.locator('.ll-business-branches')).to_contain_text('£28.7bn')
                 expect(canvas.locator('.ll-business-branches')).to_contain_text('£67.5bn')
             if view == 'operating':
-                assert canvas.locator(':scope > a .ll-stage').count() == 10
+                assert business_map.locator(':scope > a .ll-stage').count() == 10
                 if name == 'desktop':
                     assert first_row.evaluate('row => row.offsetTop === row.nextElementSibling.offsetTop')
-                    assert first_row.evaluate('row => row.offsetLeft < row.parentElement.children[6].offsetLeft')
+                    assert first_row.evaluate('row => row.offsetLeft < row.parentElement.children[4].offsetLeft')
             if view == 'agenda':
+                assert canvas.locator('.ll-change-map nav > a').count() == 7
                 assert canvas.locator('.ll-threshold').count() == 2
                 assert canvas.locator('.ll-question').count() >= 5
                 if name == 'desktop':
