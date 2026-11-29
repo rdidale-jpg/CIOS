@@ -63,7 +63,7 @@ def run(phase,out,smoke=False):
      physical('', 'main .lp-landscape > a','focus=')
      physical('?focus=economics','main .financial-stage-nav>a[aria-label=Funding]','detail=funding')
      physical('?focus=economics&detail=funding','main .financial-comparison a.canvas-region','detail=comparison')
-     physical('?stream=inside&focus=operations','main .lp-inside>a[href*="detail=journey-"]','detail=journey-')
+     physical('?stream=inside&focus=operations','main .ll-business-map>a[href*="detail=journey-"]','detail=journey-')
      physical('?stream=inside&focus=people&detail=structure','main .canvas-businesses a','stream=landscape')
      physical('?stream=inside&focus=capabilities','main .ce-operating>a[href*="detail=journey-"]','detail=journey-')
      physical('?stream=inside&focus=programmes','main .canvas-timeline a','detail=')
