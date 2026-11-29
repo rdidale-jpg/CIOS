@@ -39,7 +39,7 @@
     "attribution_url": "https://www.sec.gov/",
     "homepage_conditions_met": true
   },
-  "facts_sha256": "ccb3d951f8995c3188d0acac694ee5448570c6360acf49d6ee9ab8e21979cde7",
+  "facts_sha256": "c61ee32087ef895ca0f2384d956f98159cb51513a1cf4cfd88a4041f8cb4407c",
   "document_identity": {
     "url": "https://www.sec.gov/Archives/edgar/data/1160106/000116010626000022/lyg-20260630.htm",
     "publisher": "Lloyds Banking Group plc",
@@ -1497,13 +1497,13 @@
           "as_at": "2025-12-31"
         },
         "value": {
-          "amount": "1",
+          "amount": "28.3",
           "unit": "currency",
           "currency": "GBP",
           "scale": "billions"
         },
-        "original_display": "1",
-        "precision_dp": 0,
+        "original_display": "28.3",
+        "precision_dp": 1,
         "rounding": "reported_rounded",
         "state": "actual",
         "semantic_type": "reported",
@@ -1688,6 +1688,40 @@
         "statement": "income",
         "fiscal_year": 2026,
         "reported_label": "Interim dividend paid to Lloyds Banking Group plc",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "lbg-h1-business-peer_deposits-2026-06-30-consolidated-group",
+      "kind": "financial_measurement",
+      "locator": "Consolidated balance sheet · 30 June 2026 · Customer deposits",
+      "facts": {
+        "subject_id": "research-subject:lloyds-banking-group-plc",
+        "subject_name": "Lloyds Banking Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_deposits",
+        "definition": "Customer deposits",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-06-30"
+        },
+        "value": {
+          "amount": "500859",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "500,859",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Customer deposits",
         "sign_convention": "Signed expense or adjustment as reported.",
         "caveats": []
       }

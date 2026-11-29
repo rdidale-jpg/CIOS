@@ -1,0 +1,463 @@
+{
+  "enterprise_id": "BK-ENT-001",
+  "version": "v1.0",
+  "prepared": "2026-11-29",
+  "cutoff": "2026-11-28",
+  "process": "Codex Researcher synthesis using the existing Lloyds public evidence and Financial read projections",
+  "review_status": "Researcher challenged; independent review pending",
+  "lineage": [
+    "Existing Lloyds research overlay",
+    "CIOS public Financial statement series",
+    "PR #754 validated Main baseline"
+  ],
+  "coverage": {
+    "Group identity and customers": "Considered · issuer profile and Scottish Widows / Lloyds Wealth proposition. The maintained customer counts lack an underlying measurement date.",
+    "Economics and peers": "Substantiated at selected dated scopes · comparable statutory earnings, Commercial loan balances, costs and a matched NatWest period. Relative returns and market share remain unresolved.",
+    "Organisation and workforce": "Substantiated · reported FTE reporting businesses and published Commercial roles. Programme-level staffing and allocation remain unresolved.",
+    "Operations, suppliers and technology": "Partially evidenced · disclosed mortgage verification, BCB digital servicing, Google Cloud platform and the Visa pilot. Installed estate, vendor costs and production settlement controls remain unresolved.",
+    "Strategy, investment and regulation": "Partially evidenced · Curve completion, stated investment sequence and PRA reporting date are distinct evidence. Business allocation, delivery progress and realised return remain unresolved.",
+    "Ownership and history": "Considered through the existing Group identity view. Beneficial ownership and legal structure history were outside this assessment’s factual verification."
+  },
+  "findings": [
+    {
+      "id": "portfolio",
+      "title": "One Group serves customers through distinct brands and business models",
+      "scope": "Lloyds Banking Group plc and its published brand portfolio",
+      "perspectives": [
+        "landscape",
+        "inside"
+      ],
+      "domains": [
+        "Group identity",
+        "Customers",
+        "Economics",
+        "Organisation"
+      ],
+      "evidence": {
+        "LBG-V2-IDENTITY": "599cf85ca6d136b53af2d95b52b10de406df0b8857015e7a5e6a3e2b2b327cc6",
+        "LBG-V2-CUSTOMERS": "a905fac65b3b9c77e9d46c996661979d02e75f53f47c9cffbafb3521a9f4556a",
+        "LBG-V2-SHAREHOLDERS": "49e43512d08a5d40e2456852b5c26d84d1dd26f0bd53463bdffa1ad4fb65fefd",
+        "LBG-V2-BANK": "19a27919bb3b853d7962a5ef64abab62998d1444759c60e18658084d7e30ada3",
+        "LBG-V2-BOS": "24fb4f8f93b7e6d653e2962640bae9dab10fa617d6394d47cb8595cb8804e80a",
+        "LBG-V2-WIDOWS": "73739b27748f7e40c198f1452d4255dd4fe1b100075640409465abfe85b0a7e3",
+        "LBG-V2-WEALTH": "2a0699a70d91b8d49d40a50fad1f631b643b41fe2d5c9970b6f6d14b19cb07a3",
+        "LBG-V2-MBNA": "ab2ac1868a3ad35e0615422fd755f96c33cc3fcf77d66c0f3ee13cf79b643c71",
+        "LBG-V2-LEX": "ceadcebc69c31cce1c1ad22d55d7c14353531d03403c5cc57a9bb07cbdf7b79c",
+        "LBG-V2-TUSKER": "419fe9a968b351003c29094bc80140e6e08b0e96444ff3d74debc1cdb24a3f8b"
+      },
+      "routes": [
+        [
+          "Group portfolio and legal boundaries",
+          "landscape",
+          "group",
+          "brands"
+        ],
+        [
+          "Retail lending and asset finance",
+          "landscape",
+          "retail",
+          ""
+        ],
+        [
+          "Long-term savings propositions",
+          "landscape",
+          "retirement",
+          ""
+        ]
+      ],
+      "status": "Substantiated · published portfolio only",
+      "conclusion": "The Scottish-registered Group presents Lloyds Bank and Bank of Scotland alongside distinct propositions including MBNA, Lex, Tusker, Scottish Widows and Lloyds Wealth. A brand is a route to customers. It does not establish a separate legal balance sheet or reporting segment.",
+      "significance": "A consolidated banking result includes several types of customer economics. Selling and delivery decisions need the actual contracting entity, product and operating scope.",
+      "alternative": "A distinct customer brand can use shared suppliers or infrastructure. A visible brand difference does not establish separate operations.",
+      "counter": "The maintained customer and shareholder counts have no underlying measurement date. The portfolio does not specify an exclusive financial segment allocation.",
+      "unknown": "Beneficial ownership concentrations, complete legal/entity history and brand-level financial or dependency allocations.",
+      "response": "Lloyds publicly describes its current portfolio and customer reach.",
+      "decision": "Start with the customer proposition and confirm the business and legal perimeter before applying economic or relationship evidence.",
+      "reassess": "A dated brand restructuring, material ownership change or publication of brand-level financial or operating disclosures."
+    },
+    {
+      "title": "Earnings recovered faster than the cost base",
+      "scope": "Consolidated Group",
+      "perspectives": [
+        "landscape",
+        "forces"
+      ],
+      "domains": [
+        "Economics",
+        "Strategy",
+        "Operations"
+      ],
+      "evidence": {
+        "Q3-income": "6db0e0d048b0512b676a9058b694f5bc20f2933d2612fd0cd1f3891641b5d522",
+        "Q3-profit": "df6ed70a1e0fc75e5dda393bfafdefe4c83874d0c3c749e8df12528acd502a28",
+        "Q3-profit-prior": "475e06ad0fcdb35f955d44a85026fab4f5470bff289f84e2b5853c95bd080cda",
+        "Q3-remediation": "698f39d8c7f7c2dc2f88687dbd28a3057fdc940e05019fe1bbaca07e41c03293",
+        "Q3-remediation-prior": "fc9c2699798b76c52c274dfbb1343a83cd6f15c378b4db06dbc092d6eacc4b3c",
+        "Q3-cost": "1f9cc8e3fc2b7bd947569f6bc4ded7ac91573a029339738d363e1e8d72025308",
+        "Q3-cost-prior": "a34f390ce1b09f018059aa9ce4c017387fed0c77634e0697f146d5614eb509b5",
+        "LBG-A2030-SAVINGS": "0c999a0316e5a769ccf58bad27a1e2cce97a044306149f7e31f1eea68588bdea",
+        "LBG-A2030-INVESTMENT": "5ff2a583472863486522f8f4a0a23b33a8e2e735749c76d8450c1222a9ae4ea7"
+      },
+      "routes": [
+        [
+          "Signed earnings reconciliation",
+          "landscape",
+          "economics",
+          "income"
+        ],
+        [
+          "Efficiency decision",
+          "forces",
+          "strategy",
+          "objective-efficiency"
+        ]
+      ],
+      "status": "Substantiated · arithmetic; persistence unresolved",
+      "conclusion": "Nine-month statutory pretax profit rose from £4.678bn to £6.625bn. Lower remediation accounts for £851m of the change while underlying operating costs rose £70m. The profit improvement supports a stronger reported position, with the persistence of cost improvement still open.",
+      "significance": "Capital and investment decisions depend on recurring earnings after remediation and the full cost of change.",
+      "alternative": "Income growth and a less adverse prior-year comparator can explain a large recovery without a lower recurring cost base.",
+      "counter": "Higher operating costs are contrary evidence to a broad cost-saving inference. Management’s gross savings projection measures ambition.",
+      "unknown": "Business programme costs and the recurring savings after transition and control costs.",
+      "response": "Accelerate 2030 projects about £2bn of gross savings and plans a 2027 increase in investment.",
+      "decision": "Test which initiatives deliver net recurring benefit before treating the nine-month movement as a sustainable earnings run rate.",
+      "reassess": "A like-for-like reconciliation of operating costs and programme benefits, or a revision to the reported bridge.",
+      "id": "earnings"
+    },
+    {
+      "title": "Commercial Banking contains two different operating businesses",
+      "scope": "Commercial Banking including BCB and CIB",
+      "perspectives": [
+        "landscape",
+        "inside",
+        "forces"
+      ],
+      "domains": [
+        "Economics",
+        "Organisation",
+        "Operations",
+        "Customers"
+      ],
+      "evidence": {
+        "FY25-BCB-loans": "1d445e25a5ba1749effce527920ec953ae2d013712c5aa2d4d144fc0cfd802ad",
+        "H1-BCB-loans": "29bc980f1e7fec8872202f0df3a94967842040b95aa425631c79dbd8f46bd614",
+        "H1-CIB-loans": "fdb6b7f2af6735e1901f83af5ef06567e0c9c0754dbffc1ef887eab6e292620d",
+        "LBG-CE-BCBDIGITAL": "ab075a0cbb5d7fe0dcad13b6a170180fa1190e15ccb6d6964aa6746b119e4072",
+        "LBG-CE-FXVOLUME": "f7c56e8d3b3f2c74d46d5a4bdc83e29666388527e463f820210a4d19dd620a82",
+        "LBG-V2-MURPHY": "04f3ba3a243471282c6207e9e93090a88653803121b5e46505029a1dd9029711",
+        "LBG-V2-CONDONREPORT": "e74c679658d192e51e9e34e926f648583a40ab72bdb39bfcc8b1d9d17ea853d5"
+      },
+      "routes": [
+        [
+          "BCB economics and balances",
+          "landscape",
+          "commercial",
+          "business-banking"
+        ],
+        [
+          "CIB transaction delivery",
+          "inside",
+          "operations",
+          "journey-payments"
+        ],
+        [
+          "Commercial strategic choices",
+          "forces",
+          "competition",
+          "commercial-direction"
+        ]
+      ],
+      "status": "Partially evidenced",
+      "conclusion": "BCB loans moved from £28.3bn at December 2025 to £28.7bn in June 2026. CIB held £67.5bn at June 2026. BCB’s digital servicing and CIB’s cash, trade and FX work describe different operating priorities inside a segment with combined reported profit.",
+      "significance": "Commercial Banking earnings cannot be allocated to management businesses using their loan balances.",
+      "alternative": "More FX volume can reflect activity mix or market conditions and need not increase fee margin.",
+      "counter": "BCB’s digitisation indicator concerns product origination and fulfilment. CIB’s FX disclosure measures volume. Neither establishes cross-sell gain or standalone return.",
+      "unknown": "Management-business income, profitability, servicing costs and returns.",
+      "response": "Published roles identify Amanda Murphy’s BCB remit and Natasha Condon’s Transaction Banking reporting line to John Langley.",
+      "decision": "Compare BCB journey exceptions separately from CIB transaction-service economics.",
+      "reassess": "Comparable management-business income and cost disclosures, revised balances or measured customer outcomes.",
+      "id": "commercial"
+    },
+    {
+      "title": "One faster mortgage step does not establish end-to-end productivity",
+      "scope": "Retail Banking and Group technology",
+      "perspectives": [
+        "inside",
+        "landscape",
+        "forces"
+      ],
+      "domains": [
+        "Operations",
+        "Technology",
+        "Suppliers",
+        "Workforce"
+      ],
+      "evidence": {
+        "LBG-CE-MORTGAGESPEED": "bb0408269919aef77a879457c592dda8b34df6c39b452e3289e0e9aa054a80b1",
+        "LBG-CE-VERTEX": "6148eee7a106b58215f599fc70676115f80af1b68dccdbea3c8a560fd0de3a56",
+        "LBG-CE-FTERETAIL": "7b166d8b246cf93f7d1bf90b92374c2cc9f69c194ef36a27ee1de5b59aad3dda",
+        "LBG-CE-FTE25": "0b1e7526210670d162b9a97fa69554e0cc012429c9baf96001cde24e876e4f4f",
+        "LBG-CE-FTE24": "7dbea53c7d46bec9679ac2db8023a44c4981556b210a65589f4d77f9ba28f743",
+        "LBG-CE-DISTRIBUTION25": "a8653065f3aaa05b6c0ee06ed57550f73545c057db7a7d757e05e304f944b652",
+        "LBG-CE-DISTRIBUTION26": "22016c443e8ea15d48c1a5a58ce8209435c7e524bbbeece1cd60d263db812554"
+      },
+      "routes": [
+        [
+          "Mortgage delivery",
+          "inside",
+          "operations",
+          "mortgage-ml"
+        ],
+        [
+          "Workforce distribution",
+          "inside",
+          "people",
+          "employees"
+        ],
+        [
+          "Mortgage decision",
+          "forces",
+          "strategy",
+          "objective-mortgage"
+        ]
+      ],
+      "status": "Partially evidenced",
+      "conclusion": "Lloyds reports faster income verification, a Google Cloud Vertex AI platform and higher active customers per distribution FTE. The measures cover a mortgage step, a technology capability and a distribution population. They make a credible case for testing productivity at matched scope.",
+      "significance": "A faster step can reduce handling effort, while completion time and service cost depend on the rest of the journey.",
+      "alternative": "Volume, channel mix or process redesign could explain distribution productivity independent of the named platform.",
+      "counter": "Retail’s 27,574 year-end FTE cover the whole segment. The Group FTE decline does not attribute savings to Retail, a technology supplier or mortgages.",
+      "unknown": "Mortgage completion times, exception rates, affected volumes and fully loaded cost before and after.",
+      "response": "Lloyds disclosed use of Vertex AI and published a higher distribution productivity objective.",
+      "decision": "Validate the bottleneck and effective current controls before considering additional services.",
+      "reassess": "A comparable study of full-journey outcomes and costs or a revision to the published operating measures.",
+      "id": "mortgage"
+    },
+    {
+      "title": "Advice integration is an economics question, not an opening-count result",
+      "scope": "Insurance, Pensions & Investments",
+      "perspectives": [
+        "inside",
+        "landscape",
+        "forces"
+      ],
+      "domains": [
+        "Customers",
+        "Operations",
+        "Strategy",
+        "Workforce"
+      ],
+      "evidence": {
+        "LBG-V2-WIDOWS": "73739b27748f7e40c198f1452d4255dd4fe1b100075640409465abfe85b0a7e3",
+        "LBG-V2-WEALTH": "2a0699a70d91b8d49d40a50fad1f631b643b41fe2d5c9970b6f6d14b19cb07a3",
+        "LBG-CE-INVESTMENTACCOUNTS": "58ad4fcc36e279e405f7483027f5d14646a48668378c15f7fc46f24626b286a2",
+        "LBG-CE-WEALTHPLAN": "d4ef7502afb97d1bfe4e721bf31d73ad79f388bb4190153fe753a75eff00cba5",
+        "LBG-CE-FTEINSURANCE": "30c2683ed98282dae18ee14fcad99ef9d2ab1fb8da113edad46c8211bbd8747e"
+      },
+      "routes": [
+        [
+          "Insurance and investment economics",
+          "landscape",
+          "retirement",
+          ""
+        ],
+        [
+          "Investment and advice delivery",
+          "landscape",
+          "retirement",
+          "wealth-delivery"
+        ],
+        [
+          "Insurance operations",
+          "inside",
+          "operations",
+          "journey-insurance"
+        ]
+      ],
+      "status": "Partially evidenced",
+      "conclusion": "Scottish Widows and Lloyds Wealth address distinct long-term needs. Reported direct-to-consumer openings and the plan to integrate Schroders Personal Wealth suggest an opportunity to test whether broader advice access creates durable value across channels.",
+      "significance": "Better access could increase assets served, while advice and service capacity have costs and suitability responsibilities.",
+      "alternative": "Openings can reflect initial acquisition or migration activity rather than retained funded customers.",
+      "counter": "The 84,000 account openings do not measure active or funded accounts. The 6,025 FTE figure covers a wider reported business.",
+      "unknown": "Funded-account conversion, advice outcomes, assets retained and servicing economics by cohort.",
+      "response": "Lloyds disclosed its plan to integrate Schroders Personal Wealth into the wider advice proposition.",
+      "decision": "Require matched cohort evidence before assigning value to the channel or integration.",
+      "reassess": "Published funded balances, client retention and net contribution, or confirmed changes in the integration plan.",
+      "id": "wealth"
+    },
+    {
+      "title": "A matched peer profit gap is a prompt for comparison, not a rank",
+      "scope": "Lloyds and NatWest separately consolidated Groups",
+      "perspectives": [
+        "forces",
+        "landscape"
+      ],
+      "domains": [
+        "Competition",
+        "Economics",
+        "Strategy",
+        "External forces"
+      ],
+      "evidence": {
+        "H1-Lloyds-profit": "4bfec221315775d07908d00878af8abbd121b8b56c100db2263be07da1c798b5",
+        "H1-NatWest-profit": "5e3dec5093941e2e122efdce90463505d522d10060d7dd0810fbc3c9078891aa",
+        "UK-RATE-NOV26": "2d01e002114f4203e99bfc8f861754ccaac25d962bfaa7c71bea7e5310cf85ce",
+        "LBG-Q326-DEPOSITS": "483e936600fb7ab32759f01caac3cd6fd495a828ce686db39d92c6d837a3330a",
+        "H1-Lloyds-deposits": "5d70d9d0be4974e6044d25a9c25ec697d56685aeb3767373641348803cf1f964",
+        "H1-NatWest-deposits": "bf024d155fdbe750f8c24c06797bdd28b9811680a41cff2588714b235ad061b2"
+      },
+      "routes": [
+        [
+          "Peer profit and scope",
+          "forces",
+          "competition",
+          ""
+        ],
+        [
+          "Group funding",
+          "landscape",
+          "economics",
+          "funding"
+        ]
+      ],
+      "status": "Substantiated · matched statutory profit only",
+      "conclusion": "On the same H1 2026 dates, Lloyds reported £4,293m and NatWest £4,318m of statutory pretax profit. Customer deposits at 30 June were £500.859bn and £448.605bn respectively. The £25m profit difference is small relative to each result. It does not establish like-for-like efficiency or competitiveness.",
+      "significance": "Comparable reporting dates and accounting basis allow an absolute earnings comparison. A competitive claim needs scale, mix and return evidence.",
+      "alternative": "Temporary items, balance-sheet scale and customer mix can move absolute earnings independently of operating quality.",
+      "counter": "Group scopes are separately consolidated with differing business mixes. The November 4% Bank Rate observation follows the H1 period.",
+      "unknown": "Matched cost/income, return and risk exposures adjusted for differences in scope and period.",
+      "response": "Lloyds reported its later customer deposit position as a separate funding observation.",
+      "decision": "Use the comparison to frame a matched-return question, not to rank either bank or infer price sensitivity.",
+      "reassess": "Profile-aligned returns, capital, cost and credit measures for both groups.",
+      "id": "peer"
+    },
+    {
+      "title": "The payments option has three different proof points",
+      "scope": "Group consumer payments and separate Corporate Markets Jersey pilot",
+      "perspectives": [
+        "forces",
+        "inside"
+      ],
+      "domains": [
+        "Strategy",
+        "Customers",
+        "Operations",
+        "Suppliers",
+        "Technology"
+      ],
+      "evidence": {
+        "LBG-Q326-CURVE": "f59c25e98fc4a8567a1c2c2644b2364e845e359d8702a54dc7c5f57cb5493a26",
+        "LBG-A2030-WALLET": "8e09f67465cfefd63c345fe6f22b9c34855925d9ef65f570c1a405331641cabc",
+        "LBG-CE-SETTLEMENTSPEED": "3c99aa77b2734c1d93cac5ef28088b302eee3fed440fb3fbc541bf2faffa1b3e",
+        "LBG-CE-JERSEY": "60b3eb5f2e44f325102b77a339ee0a7cd456dbacc41a8aafdaea0339b7529b4f",
+        "LBG-CE-FXVOLUME": "f7c56e8d3b3f2c74d46d5a4bdc83e29666388527e463f820210a4d19dd620a82"
+      },
+      "routes": [
+        [
+          "Payments strategy",
+          "forces",
+          "strategy",
+          "objective-payments"
+        ],
+        [
+          "Settlement pilot",
+          "inside",
+          "applications",
+          "settlement"
+        ],
+        [
+          "Institutional transaction context",
+          "forces",
+          "competition",
+          "transaction-direction"
+        ]
+      ],
+      "status": "Partially evidenced",
+      "conclusion": "Curve completion, a wallet strategy priority and a fast Visa settlement pilot establish separate milestones. They support investigation of repeat customer use and settlement economics at their own scopes.",
+      "significance": "Consumer adoption and wholesale settlement may each affect payment economics, but they require different users, controls and success metrics.",
+      "alternative": "Existing card, treasury and liquidity arrangements may already meet the need without scaling the new approach.",
+      "counter": "The settlement example was a seven-day test through Corporate Markets Jersey. Speed does not establish a production run rate or acquisition benefit.",
+      "unknown": "Wallet activation, fraud and service cost; production settlement volumes, controls and liquidity costs.",
+      "response": "Lloyds reports Curve as complete, describes wallet direction and reported the scoped Visa test.",
+      "decision": "Compare integration and existing delivery alternatives only after the intended use and accountability are established.",
+      "reassess": "Named production scope, comparable unit economics and verified adoption, or revised integration plans.",
+      "id": "payments"
+    },
+    {
+      "title": "Renewal and AI value both depend on evidenced operating controls",
+      "scope": "Group technology and shared functions",
+      "perspectives": [
+        "forces",
+        "inside",
+        "landscape"
+      ],
+      "domains": [
+        "Technology",
+        "Suppliers",
+        "Operating controls",
+        "Strategy",
+        "Regulation"
+      ],
+      "evidence": {
+        "LBG-A2030-PLATFORMS": "daa0ee1ea573a40bd1da068467c326fac73e5af60fa53e5bc20143a3c1fc0eb3",
+        "LBG-AR25-MIGRATION": "7352a0aaad47514778f29eef2645deb44f95bf448f59bce16ab252fdee42314c",
+        "UK-PRA-REPORT27": "cf64a61c71b453dd0a2d92ff0788b740c679de0b181b7ce9ec459a5efd36b9b3",
+        "LBG-AI26-REPORTED": "4f7a4eafb3022540a177c7a8e1122dcbd92e1950902947910d4becd171e98a21",
+        "LBG-AI26-EXPECTED": "9c451a48fc21cd64a6c6eb5d0e9a423905e6ef2fd88fd5f07185a24e0e4d8ad6",
+        "LBG-V2-FRAUDWORKFLOW": "46d73e8169f1d46e4195a0ae160d750f3975d20300e0412109b3c11b00fd3615",
+        "LBG-V2-HUMANCONTROL": "a300c4d8c5ce8828a94d442a807045ca7ee3bd6aed016456ccb209c36391ad1b",
+        "LBG-V2-MSADOPTION": "4a9ecc908ebcea27f34e69da5b7c4990ff80a3ef55105e7a0bac0b2b73d620a3"
+      },
+      "routes": [
+        [
+          "Renewal and reporting",
+          "forces",
+          "strategy",
+          "objective-reporting"
+        ],
+        [
+          "Fraud operations and human control",
+          "inside",
+          "applications",
+          "fraud"
+        ],
+        [
+          "AI financial evidence",
+          "landscape",
+          "economics",
+          "ai-value"
+        ]
+      ],
+      "status": "Partially evidenced",
+      "conclusion": "Core-platform renewal and AI adoption can improve capacity, but continuity and human control are material delivery constraints. PRA incident and provider reporting changes add a distinct dated control question. Published AI contribution and expectations must be reconciled against full costs and actual outcomes.",
+      "significance": "Operating leverage matters only when control, resilience and transition costs leave a durable gain.",
+      "alternative": "Product usage or attribution may rise while dual running, supervision or exception handling absorbs benefit.",
+      "counter": "The announced fraud workflow retains human accountability. Licence activity, management attribution and later projections are different measures.",
+      "unknown": "Realised benefit after full costs; installed dependency map; entity-level reporting control readiness.",
+      "response": "Management prioritised core renewal and disclosed a supervised fraud workflow along with adoption indicators.",
+      "decision": "Identify the actual critical-service perimeter and evidence demands before discussing deployment or supplier needs.",
+      "reassess": "Measured service continuity, net realised benefit and entity-scoped control tests, or revised policy or programme milestones.",
+      "id": "renewal"
+    }
+  ],
+  "swot": [
+    {
+      "category": "Strength · different customer propositions",
+      "finding": "commercial",
+      "reading": "Customer lending and digitally fulfilled Business Banking give Lloyds a route to ongoing business relationships. CIB has distinct cash, trade and FX capabilities. Durable differentiation depends on repeat use and matched service economics."
+    },
+    {
+      "category": "Weakness · the cost base has not yet followed the earnings recovery",
+      "finding": "earnings",
+      "reading": "Higher underlying operating costs temper the strong improvement in statutory pretax profit. The strategy must prove savings through implementation costs and recurring control requirements."
+    },
+    {
+      "category": "Opportunity · better advice access",
+      "finding": "wealth",
+      "reading": "A wider advice proposition could improve retention and assets served if opened accounts become funded, suitable, active relationships. Existing distribution and servicing capacity are alternatives to a new investment."
+    },
+    {
+      "category": "Threat · continuity during renewal",
+      "finding": "renewal",
+      "reading": "Core renewal can create transition risk while regulated services and provider reporting must remain dependable. Phased migration and the existing supervised process can mitigate the risk. Delivery readiness remains unverified."
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 """Rebuild the bounded record set from locally retrieved, original EDGAR HTML."""
 import argparse
 from datetime import datetime, timezone
+from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
@@ -35,6 +36,31 @@ def rows(table):
         if len(row) > 1:
             result.setdefault(row[0], row[1:])
     return result
+
+
+def commercial_loan_balances(table):
+    """Read the dated GBP balances from physical columns, preserving blank cells."""
+    grid = [[' '.join(cell.text_content().split()) for cell in row.xpath('./td|./th')]
+            for row in table.xpath('./tr|./tbody/tr')]
+    dates = {'At30Jun2026£bn': '2026-06-30', 'At31Mar2026£bn': '2026-03-31',
+             'At31Dec2025£bn': '2025-12-31'}
+    headers = [(index, dates[key]) for row in grid for index, heading in enumerate(row)
+               if (key := heading.replace(' ', '')) in dates]
+    if len(headers) != len(dates) or {date for _, date in headers} != set(dates.values()):
+        raise ValueError('Commercial loan table is missing unique dated GBP billion columns')
+    labels = ('Business and Commercial Banking', 'Corporate and Institutional Banking',
+              'Loans and advances to customers')
+    balances = {}
+    for label in labels:
+        matches = [row for row in grid if row and row[0] == label]
+        if len(matches) != 1:
+            raise ValueError('Commercial loan table is missing a unique balance row')
+        balances[label] = {date: matches[0][index] for index, date in headers}
+    for date in dates.values():
+        parts = [Decimal(amount(balances[label][date])) for label in labels]
+        if abs(parts[0] + parts[1] - parts[2]) > Decimal('0.1'):
+            raise ValueError('Commercial loan components do not reconcile to the reported total')
+    return {label: balances[label] for label in labels[:2]}
 
 
 def amount(raw):
@@ -204,6 +230,9 @@ def retain(code, raw, inspected):
                 bind(key, label, raw_value, year, f'Note 4 · reconciliation · {year} · Profit before tax · {label}',
                      basis='Statutory-to-underlying adjustment')
     if code == 'H1-BUSINESS':
+        balance = rows(original[100])
+        bind('peer_deposits', 'Customer deposits', balance['Customer deposits'][0], 2026,
+             'Consolidated balance sheet · 30 June 2026 · Customer deposits', stock=True)
         divisions = (('Retail', 24), ('Commercial Banking', 28),
                      ('Insurance Pensions and Investments', 32), ('Other', 35))
         for perimeter, table_index in divisions:
@@ -224,10 +253,9 @@ def retain(code, raw, inspected):
                      f'{perimeter} performance summary · H1 {year} · {impairment}',
                      perimeter=perimeter, basis='Underlying segment reporting')
 
-        portfolio = rows(original[29])
-        for column, end in ((0, '2026-06-30'), (1, '2026-03-31'), (3, '2025-12-31')):
-            for perimeter in ('Business and Commercial Banking', 'Corporate and Institutional Banking'):
-                bind('business_net_loans', 'Loans and advances to customers', portfolio[perimeter][column],
+        for perimeter, balances in commercial_loan_balances(original[29]).items():
+            for end, value in balances.items():
+                bind('business_net_loans', 'Loans and advances to customers', value,
                      int(end[:4]), f'Commercial Banking balance sheet · {end} · {perimeter}',
                      perimeter=perimeter, basis='Reported management business balances',
                      stock=True, scale='billions', period_end=end)
@@ -261,6 +289,10 @@ def retain(code, raw, inspected):
     if peer:
         filing = {label.replace('\u200b', '').strip(): [item.replace('\u200b', '').strip() for item in data]
                   for label, data in rows(original[415]).items()}
+        balance = {label.replace('\u200b', '').strip(): [item.replace('\u200b', '').strip() for item in data]
+                   for label, data in rows(original[420]).items()}
+        bind('peer_deposits', 'Customer deposits', next(filter(None, balance['Customer deposits'])), 2026,
+             'Condensed consolidated balance sheet · 30 June 2026 · Customer deposits', stock=True, period_end='2026-06-30')
         totals = filing['Operating profit before tax']
         assert totals[:2] == ['4,318', '3,585']
         for index, year in enumerate(years):

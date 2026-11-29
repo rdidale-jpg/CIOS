@@ -377,6 +377,36 @@ def peer_profit_rows():
         if line.metric == 'pbt' and line.perimeter == GROUP and line.accounting_basis == 'Statutory']
 
 
+def peer_deposit_rows():
+    return [(line, fact) for line, fact in public_statements.statements(
+        public_statements.statement_series(NATWEST_SUBJECT))
+        if line.metric == 'peer_deposits' and line.perimeter == GROUP
+        and line.accounting_basis == 'Statutory' and str(line.period.as_at) == '2026-06-30']
+
+
+def peer_position(data, target):
+    end = '2026-06-30'
+    own_deposits, = select(data, ('peer_deposits',), end, start='')
+    own_profit, = select(data, ('pbt',), end)
+    peer_deposits = peer_deposit_rows()
+    peer_profit = [(row, fact) for row, fact in peer_profit_rows() if str(row.period.end) == end]
+    if not own_deposits or not own_profit or len(peer_deposits) != 1 or len(peer_profit) != 1:
+        return ''
+    peer_deposits, = peer_deposits
+    peer_profit, = peer_profit
+    for left, right in ((own_deposits, peer_deposits), (own_profit, peer_profit)):
+        if (left[0].period != right[0].period or left[0].perimeter != right[0].perimeter
+                or left[0].accounting_standard != right[0].accounting_standard
+                or left[0].state != 'actual' or right[0].state != 'actual'):
+            return ''
+    amounts = values((own_deposits, own_profit, peer_deposits, peer_profit), monetary_bridge=True,
+                     basis=('Statutory',) * 4)
+    if not amounts:
+        return ''
+    a, b, c, d = (value / 1000 for value in amounts)
+    return chart.peer_positions((('Lloyds', a, b), ('NatWest', c, d)), target)
+
+
 def peer_profit(data, target):
     peers = {str(line.period.end): (line, fact) for line, fact in peer_profit_rows()}
     columns = []

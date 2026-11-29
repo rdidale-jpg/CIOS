@@ -39,7 +39,7 @@
     "attribution_url": "https://www.sec.gov/",
     "homepage_conditions_met": true
   },
-  "facts_sha256": "ce247128a390c26187483a88da6082d55496932adce6c98af5338dda94537bb4",
+  "facts_sha256": "1d2939d7e7d8560fc399e43d12efafe0011ef943a54308c2579f633eb9afc826",
   "document_identity": {
     "url": "https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm",
     "publisher": "NatWest Group plc",
@@ -116,6 +116,40 @@
         "statement": "income",
         "fiscal_year": 2025,
         "reported_label": "Operating profit before tax",
+        "sign_convention": "Signed expense or adjustment as reported.",
+        "caveats": []
+      }
+    },
+    {
+      "key": "nwg-h1-peer_deposits-2026-06-30-consolidated-group",
+      "kind": "financial_measurement",
+      "locator": "Condensed consolidated balance sheet · 30 June 2026 · Customer deposits",
+      "facts": {
+        "subject_id": "research-subject:natwest-group-plc",
+        "subject_name": "NatWest Group plc",
+        "perimeter": "Consolidated Group",
+        "metric": "peer_deposits",
+        "definition": "Customer deposits",
+        "accounting_basis": "Statutory",
+        "accounting_standard": "IFRS",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-06-30"
+        },
+        "value": {
+          "amount": "448605",
+          "unit": "currency",
+          "currency": "GBP",
+          "scale": "millions"
+        },
+        "original_display": "448,605",
+        "precision_dp": 0,
+        "rounding": "reported_rounded",
+        "state": "actual",
+        "semantic_type": "reported",
+        "statement": "balance",
+        "fiscal_year": 2026,
+        "reported_label": "Customer deposits",
         "sign_convention": "Signed expense or adjustment as reported.",
         "caveats": []
       }
