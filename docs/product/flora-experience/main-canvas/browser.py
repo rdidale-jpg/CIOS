@@ -69,7 +69,7 @@ def run(phase,out,smoke=False):
      physical('?stream=inside&focus=programmes','main .canvas-timeline a','detail=')
      physical('?stream=forces&focus=strategy&detail=goals','main .canvas-goal-rail a','detail=objective-')
      # Quadrant's upper-right surface and the full theme surface are distinct.
-     page.goto(PATH+'?stream=forces&focus=analysis');quad=page.locator('main .canvas-quadrant').first;box=quad.bounding_box();(page.mouse.click if device=='desktop'else page.touchscreen.tap)(box['x']+box['width']*.85,box['y']+60)
+     page.goto(PATH+'?stream=forces&focus=analysis');quad=page.locator('main .canvas-quadrant').first;quad.scroll_into_view_if_needed();box=quad.bounding_box();(page.mouse.click if device=='desktop'else page.touchscreen.tap)(box['x']+box['width']*.85,box['y']+60)
      page.wait_for_url(lambda url:'detail=quadrant-'in str(url));assert 'detail=quadrant-'in page.url
      page.goto(PATH+'?stream=forces&focus=analysis');target=page.locator('main .canvas-themes>a').first;target.scroll_into_view_if_needed();box=target.bounding_box();(page.mouse.click if device=='desktop'else page.touchscreen.tap)(box['x']+box['width']*.75,box['y']+box['height']*.8);page.wait_for_url(lambda url:'detail=theme-'in str(url));assert 'detail=theme-'in page.url
      chosen=page.url;page.reload();assert page.url==chosen;page.go_back();page.go_forward();assert page.url==chosen

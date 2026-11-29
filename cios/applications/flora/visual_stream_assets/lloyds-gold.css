@@ -345,3 +345,38 @@
   .gold-page .lp-forces > .lp-row > .lp-cell:nth-child(3)::before { content: 'Published direction'; }
   .gold-page .lp-forces > .lp-row > .lp-cell:nth-child(4)::before { content: 'Decision question'; }
 }
+
+/* A contextual path to the retained Researcher analysis and its source boundaries. */
+.gold-page .gold-content .ll-assessment-access a[data-canvas-region] {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  padding: .25rem .6rem;
+  background: #eef1e9;
+  border-inline-start: 2px solid #78917d;
+}
+.gold-page .ll-assessment-access .canvas-mark { display: none; }
+.gold-page .ll-assessment-access .canvas-title { font-size: .93rem; }
+.gold-page .ll-assessment .ll-finding { padding-block: 1rem; border-block-start: 1px solid #c3cdbd; }
+.gold-page .ll-assessment summary { cursor: pointer; min-height: 44px; align-content: center; }
+.gold-page .ll-assessment dl { padding-inline-start: .75rem; border-inline-start: 2px solid #96ab96; }
+.gold-page .ll-assessment dt { font-weight: 650; margin-block-start: .55rem; }
+.gold-page .ll-assessment dd { margin-inline-start: 0; }
+.gold-page .gold-content .ll-assessment .ll-finding > a[data-canvas-region] {
+  display: inline-flex; align-items: center; gap: .35rem; padding: .4rem .65rem; min-height: 44px;
+  margin: .2rem .25rem .2rem 0;
+}
+.gold-page .ll-finding .canvas-mark { display: none; }
+.gold-page .ll-finding .canvas-title { font-size: .97rem; }
+.gold-page .ll-assessed-swot { margin-block: .8rem 1.2rem; }
+.gold-page .ll-assessed-swot > div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+.gold-page .gold-content .ll-assessed-swot a[data-canvas-region] { padding: .7rem .85rem; border-inline-start: 3px solid #839b7d; }
+.gold-page .ll-assessed-swot a > span { display: block; margin-block-start: .35rem; }
+.gold-page .ll-finding { scroll-margin-block-start: 2rem; }
+@container enterprise (max-width: 520px) {
+  .gold-page .ll-assessed-swot > div { grid-template-columns: minmax(0,1fr); }
+}
+.gold-page .ll-peer-position svg { display: block; width: min(100%, 40rem); height: auto; }
+.gold-page .ll-peer-position ul { list-style: none; padding: 0; }
+.gold-page .ll-peer-position li { border-inline-start: 4px solid var(--point); padding-inline-start: .5rem; margin-block: .25rem; }

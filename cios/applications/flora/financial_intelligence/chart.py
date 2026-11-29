@@ -42,3 +42,31 @@ def bars(title, basis, rows, *, target=None, waterfall=False, suffix=''):
     if target:
         content = f'<a class="finance-chart-link" data-canvas-region="reported-financial-chart" href="{escape(target, quote=True)}">{content}</a>'
     return '<section class="finance-chart">' + content + '</section>'
+
+
+def peer_positions(points, target):
+    """Two zero-based reported axes, with an accessible reading of each point."""
+    from decimal import ROUND_CEILING
+
+    maximum_x = (max(x for _, x, _ in points) / 100).to_integral_value(rounding=ROUND_CEILING) * 100
+    maximum_y = max(y for _, _, y in points).to_integral_value(rounding=ROUND_CEILING)
+    if min(maximum_x, maximum_y) <= 0 or any(min(x, y) < 0 for _, x, y in points):
+        return ''
+    plot = ['<path d="M44 14V148H340" fill="none" stroke="#65786d"/>']
+    legend = []
+    for (label, x, y), shade in zip(points, ('#255c47', '#826432'), strict=True):
+        px = 44 + 290 * x / maximum_x
+        py = 148 - 127 * y / maximum_y
+        plot.append(f'<circle cx="{px:.2f}" cy="{py:.2f}" r="5.5" fill="{shade}"/>')
+        legend.append(f'<li style="--point:{shade}"><strong>{escape(label)}</strong> · £{x}bn deposits · £{y}bn profit</li>')
+    return (
+        '<section class="finance-chart ll-peer-position"><h3>Deposits and statutory earnings</h3>'
+        '<p>Customer deposits at 30 June 2026 and statutory pretax profit for the six months to that date.</p>'
+        f'<a class="finance-chart-link" data-canvas-region="reported-financial-chart" href="{escape(target,quote=True)}">'
+        '<svg viewBox="0 0 366 176" aria-hidden="true" focusable="false">'
+        + ''.join(plot) + f'<g fill="#3c5448" font-size="10"><text x="3" y="18">£{maximum_y}bn</text>'
+        f'<text x="300" y="166">£{maximum_x}bn</text><text x="30" y="163">0</text>'
+        '<text x="110" y="170">Customer deposits</text><text x="50" y="25">Pretax profit</text></g></svg>'
+        '<ul>' + ''.join(legend) + '</ul></a>'
+        '<p>Separately consolidated groups. The axes describe financial scale and dated earnings. Market share, market scope and return require other measures.</p></section>'
+    )
