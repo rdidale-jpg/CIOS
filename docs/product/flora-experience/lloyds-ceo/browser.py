@@ -51,6 +51,8 @@ def run(phase,output):
        expect(page.get_by_role('navigation',name='Insight streams').locator('[aria-current="page"]')).to_have_text(stream.title())
        for key,label in regions:
         if stream=='inside' and key=='partners':key,label='people','Organisation & workforce'
+        if stream=='landscape':
+         label={'group':'Overview','economics':'Financial Performance'}.get(key,label)
         if width<1000 and not page.locator('#enterprise-scene').is_visible():
          page.get_by_role('button',name='Explore Lloyds',exact=True).click();expect(page.locator('#enterprise-scene')).to_be_visible()
         target=page.locator('[data-region-key="'+key+'"]');box=target.bounding_box();assert box['width']>=44 and box['height']>=44
