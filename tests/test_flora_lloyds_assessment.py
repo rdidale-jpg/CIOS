@@ -40,6 +40,11 @@ def test_withdrawal_and_revised_evidence_suppress_only_affected_reasoning(monkey
             return current
 
         monkeypatch.setattr(gold, 'ceo_facts', changed)
+        opening = gold.render(dict(view, detail=['']), canonical=True)
+        assert 'One mortgage check sped up' not in opening
+        assert 'New accounts show activity' in opening
+        if not revision:
+            assert 'Vertex AI supports the disclosed check' not in opening
         rendered = gold.render(view, canonical=True)
         assert 'Reassessment needed' in rendered
         assert label + ' · LBG-CE-MORTGAGESPEED' in rendered

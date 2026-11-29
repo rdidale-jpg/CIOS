@@ -10,10 +10,11 @@ from .enterprise_intelligence.models import stable_hash
 from .research_intelligence import model
 
 
-def evidence_inputs(facts):
+def evidence_inputs(facts, *, data=None):
     """Bind to the eligible public owner projections, including current financial source revisions."""
     result = {key: (item, stable_hash(asdict(item))) for key, item in facts.items() if presentation.eligible(item)}
-    data = finance.current()
+    if data is None:
+        data = finance.current()
     for key, scope, metric, end, start in (
         ('Q3-income', finance.GROUP, 'u_net', '2026-09-30', None),
         ('Q3-profit', finance.GROUP, 'pbt', '2026-09-30', None),
@@ -54,6 +55,50 @@ def status(finding, inputs):
     missing = [key for key in finding['evidence'] if key not in inputs]
     changed = [key for key, digest in finding['evidence'].items() if key in inputs and inputs[key][1] != digest]
     return missing, changed
+
+
+# Opening labels and qualification questions share the assessment's exact evidence gate.
+OPENING = {
+    'portfolio': ('Follow the brand to the business that serves the customer',
+                  'Which customer, channel and decision owner are in scope?'),
+    'earnings': ('Profit recovered faster than the cost base',
+                 'Which savings survive parallel running and the cost of change?'),
+    'commercial': ('Two commercial businesses serve different needs',
+                   'Is the issue business origination or institutional cash, trade and payments?'),
+    'mortgage': ('One mortgage check sped up. Follow the rest of the journey.',
+                 'What happened to completion times, exceptions and cost per application?'),
+    'wealth': ('New accounts show activity. Funded balances determine its value.',
+               'How much funded business stayed and what did it contribute after servicing costs?'),
+    'peer': ('Compare Lloyds and NatWest on the same reporting period',
+             'How much of the gap is explained by portfolio, capital and credit costs?'),
+    'payments': ('Acquisition, a settlement pilot and adoption need different proof',
+                 'Which customer use case has a measured result or a live delivery gap?'),
+    'renewal': ('Renewal and AI depend on running a reliable service',
+                'Where did service continuity or net cost improve after the change?'),
+}
+
+
+def opening(facts, stream, target, *, data=None):
+    assessment = load()
+    if not assessment:
+        return ''
+    inputs = evidence_inputs(facts, data=data)
+    entries = []
+    for finding in assessment['findings']:
+        if finding['perspectives'][0] != stream or any(status(finding, inputs)):
+            continue
+        label, question = OPENING[finding['id']]
+        url = target.split('#', 1)[0] + '#finding-' + finding['id']
+        for key in finding['evidence']:
+            presentation.note_editorial_sources(inputs[key][0].sources)
+        entries.append(
+            f'<a class="canvas-region" data-canvas-region="analysis" href="{escape(url, quote=True)}">'
+            f'<strong>{escape(label)}</strong><span>{escape(question)}</span></a>'
+        )
+    if not entries:
+        return ''
+    return ('<section class="ll-opening-read" aria-label="Executive findings">'
+            '<h2>What to investigate</h2><nav aria-label="Investigate these findings">' + ''.join(entries) + '</nav></section>')
 
 
 def swot(facts, target):
@@ -111,6 +156,7 @@ def render(facts, stream, navigate):
             continue
         body += '<p class="lp-basis">'+escape(finding['status'])+' · '+escape(finding['scope'])+'</p>'
         body += '<p>'+escape(finding['conclusion'])+'</p>'
+        body += '<p class="ll-sales-question"><strong>Ask next</strong> '+escape(OPENING[finding['id']][1])+'</p>'
         body += '<details><summary>Inspect reasoning and evidence</summary><dl>'
         for label, key in (('Why it matters','significance'), ('Alternative explanation','alternative'),
                            ('Counter-evidence','counter'), ('What remains unresolved','unknown'),

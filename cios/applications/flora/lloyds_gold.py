@@ -899,9 +899,13 @@ def primary_composition(state, facts):
         return ''
     destination = lambda **target: href(state, **target)
     if (state.stream, state.focus) == ('inside', 'operations'):
-        return lloyds_primary.inside(destination, facts)
+        return lloyds_primary.inside(
+            destination, facts, lloyds_assessment.opening(facts, state.stream, destination(detail='assessment')))
     if (state.stream, state.focus) == ('forces', 'markets'):
-        return lloyds_primary.forces(destination, facts, lloyds_financials.current())
+        data = lloyds_financials.current()
+        return lloyds_primary.forces(
+            destination, facts, data,
+            lloyds_assessment.opening(facts, state.stream, destination(detail='assessment'), data=data))
     if (state.stream, state.focus) != ('landscape', 'group'):
         return ''
     data = lloyds_financials.current()
@@ -928,7 +932,9 @@ def primary_composition(state, facts):
         if line := projection.get(key):
             economic_source_note((line,))
             group_readings.append((economic_money(line), label))
-    return lloyds_primary.landscape(destination, facts, data, group, group_readings)
+    return lloyds_primary.landscape(
+        destination, facts, data, group, group_readings,
+        lloyds_assessment.opening(facts, state.stream, destination(detail='assessment'), data=data))
 
 
 def living_business_links(state):
@@ -1013,7 +1019,7 @@ def main(state,data,facts,issues=()):
         assessment_access = ('<div class="ll-assessment-access">'
                              + link(state, 'Inspect the executive assessment', detail='assessment')
                              + '</div>')
-        return body + assessment_access + primary + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
+        return body + primary + assessment_access + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
     if state.stream == 'forces' and state.focus == 'strategy' and state.detail == 'goals':
         body += connected_evidence(state, facts)
     selected=ceo_selected(state,facts)
