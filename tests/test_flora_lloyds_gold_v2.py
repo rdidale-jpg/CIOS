@@ -36,7 +36,7 @@ def test_original_research_and_permissions_are_preserved_with_only_additive_clai
 
 
 def test_whole_group_arrival_and_distinct_business_models():
-    body=view();assert 'Group overview' in body and 'Where Lloyds earns its profit' in body
+    body=view();assert '<h1>Overview</h1>' in body and 'Where Lloyds earns its profit' in body
     assert '28 million' in body and 'lp-landscape' in body and '£502.8bn' in body and '£6.625bn' in body
     assert '115,687' not in body and '97.4%' not in body
     assert 'BCB' not in body  # No unexplained acronym-first overview.
