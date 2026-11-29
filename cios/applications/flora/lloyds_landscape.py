@@ -280,8 +280,8 @@ def purpose(href, facts):
             priorities.append(row(href, title, (f'<strong>{title}</strong>', copy), kind='strategy',
                                   stream='landscape' if focus == 'group' else 'forces', focus=focus, detail=detail))
     priorities = ''.join(priorities)
-    return ('<dl class="ll-strategy-identity">' + ''.join(sections) + '</dl>'
-            + ('<h2>Follow the strategic choices</h2><div class="ll-strategy-architecture">'+priorities+'</div>' if priorities else '')
+    return (('<h2>Follow the strategic choices</h2><div class="ll-strategy-architecture">'+priorities+'</div>' if priorities else '')
+            + '<dl class="ll-strategy-identity">' + ''.join(sections) + '</dl>'
             + '<p class="lp-basis">A standalone official mission was not established from the source reviewed.</p>'
             + row(href, 'How management is executing', (
                 '<strong>How management is executing</strong>', 'Progress, pressures and trade-offs'),
@@ -305,7 +305,7 @@ def customers(href, facts):
 
 def position(href, facts, data):
     target = href(focus='group', detail='sources').split('#', 1)[0] + '#financial-evidence'
-    return ('<h2>Same market, different Group economics</h2>'
+    return ('<h2>Lloyds and NatWest at Group level</h2>'
             + finance.peer_efficiency(data, target)
             + '<h2>Funding scale and statutory earnings</h2>'
             + finance.peer_position(data, target) + finance.peer_profit(data, target)

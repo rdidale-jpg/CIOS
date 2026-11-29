@@ -1001,7 +1001,9 @@ def main(state,data,facts,issues=()):
             title = lloyds_landscape.BRANDS[state.detail.removeprefix('brand-').upper()]
     body='<section class="gold-content" data-canvas="visual" data-level="'+('3' if state.detail=='sources' else '2' if state.detail else '0' if state.focus=='group' else '1')+'">'
     body+='<p class="eyebrow">Lloyds Banking Group plc'+(' · From '+e(SUBJECTS[state.subject]) if state.subject!=state.focus else '')+'</p>'
-    if state.detail:
+    primary_landscape = landscape and any(
+        (focus, detail) == (state.focus, state.detail) for focus, detail, _ in lloyds_landscape.DESTINATIONS)
+    if state.detail and not primary_landscape:
         parent = 'Overview' if landscape and state.focus == 'group' else title
         body += '<p class="gold-back">' + link(state, '← ' + parent) + '</p>'
     body+='<h1>'+e(title)+'</h1>'

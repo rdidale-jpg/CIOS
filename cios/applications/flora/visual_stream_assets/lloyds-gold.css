@@ -832,3 +832,8 @@
   .gold-page .ll-enterprise-portrait figure { min-height: 6rem; }
   .gold-page .ll-enterprise-portrait .ll-landscape-identity { min-height: 0; }
 }
+@media (min-width: 1000px) {
+  .gold-page:has(> .ll-landscape-left) {
+    grid-template-columns: clamp(14rem, 21vw, 19rem) minmax(0, 1fr);
+  }
+}
