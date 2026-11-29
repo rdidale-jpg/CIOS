@@ -7,7 +7,7 @@ from cios.applications.flora.research_intelligence import statement_sources
 
 def test_real_group_and_divisional_reconciliations():
     dataset = f.current()
-    assert len(dataset) == 181
+    assert len(dataset) == 182
     body = f.earnings(dataset, '#evidence')
     for expected in ('14,819', '6,582', '6,625', '1,947', '851', 'Quarterly earnings',
                      '2,332', '2,268', '10,827', '1,002', '19,422', '6,661'):
@@ -217,6 +217,11 @@ def test_all_material_business_bridges_reconcile_against_the_filing():
         assert 'Signed movement in underlying pretax profit' in f.business_analysis(data, '#financial-evidence', scope)
     commercial = f.business_portfolio(data, '#evidence')
     assert all(value in commercial for value in ('28.7', '67.5', '62', 'as-at balances'))
+    bcb, cib = f.MANAGEMENT_BUSINESSES
+    for perimeter, expected in ((bcb, '28.3'), (cib, '62.0')):
+        amount, = f.values(f.select(data, ('business_net_loans',), '2025-12-31', scope=perimeter, start=''))
+        assert str(amount) == expected
+    assert '28.3' in commercial
     insurance = f.insurance_value(data, '#evidence')
     assert all(value in insurance for value in ('225', '60', '100', '+61%', 'no sum'))
 
@@ -245,6 +250,8 @@ def test_supplementary_h1_withdrawal_preserves_existing_group_and_business_facts
 def test_natwest_h1_matched_comparison_requires_eligible_peer_source(monkeypatch):
     body = f.peer_profit(f.current(), '#evidence')
     assert all(value in body for value in ('4,293', '4,318', '3,504', '3,585', 'separately consolidated'))
+    positions = f.peer_position(f.current(), '#evidence')
+    assert all(value in positions for value in ('£500.859bn', '£448.605bn', '£4.293bn', '£4.318bn'))
     read = statement_sources._read
 
     def withdrawn(path):
@@ -256,4 +263,5 @@ def test_natwest_h1_matched_comparison_requires_eligible_peer_source(monkeypatch
 
     monkeypatch.setattr(statement_sources, '_read', withdrawn)
     assert not f.peer_profit(f.current(), '#evidence')
+    assert not f.peer_position(f.current(), '#evidence')
     assert f.year_to_date_bridge(f.current())

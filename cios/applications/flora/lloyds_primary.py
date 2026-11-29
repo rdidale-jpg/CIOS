@@ -151,8 +151,8 @@ def inside(href, facts):
                   if item.value is not None else ''),
          fte('LBG-CE-FTEINSURANCE'), 'Chirantan Barua · Wealth & Insurance', 'LBG-V2-BARUA'),
         ('Finance & shared services', 'Capital, performance, people and delivery capacity', 'journey-finance', 'operations',
-         ('Group: '+total if (total := fte('LBG-CE-FTE25')) else ''),
-         ('Other functions: '+other if (other := fte('LBG-CE-FTEOTHER')) else ''), 'William Chalmers · Group CFO', 'LBG-V2-CHALMERS'),
+         ('Other functions: '+other if (other := fte('LBG-CE-FTEOTHER')) else ''),
+         '', 'William Chalmers · Group CFO', 'LBG-V2-CHALMERS'),
     )
     commercial_employees = fte('LBG-CE-FTECOMMERCIAL')
     body = '<section class="lloyds-primary lp-inside" aria-label="Business operating evidence"><h2>How the businesses deliver</h2>'
@@ -161,11 +161,13 @@ def inside(href, facts):
     for title, activity, detail, subject, outcome, people, label, gate in rows:
         leadership = evidence(gate, lambda _: label)
         body += row(href, title, (f'<strong>{escape(title)}</strong><span>{escape(activity)}</span>',
-                                  stage('Reported outcome' if subject != 'operations' else 'Group workforce',
+                                  stage('Reported outcome' if subject != 'operations' else 'Other functions workforce',
                                         outcome, 'observed'),
                                   stage('People or technology' if subject != 'operations' else 'Group functions',
                                         '<br>'.join(filter(None, (people, leadership))), 'context')),
                     kind='operating', focus='operations', detail=detail, subject=subject)
+    if total := fte('LBG-CE-FTE25'):
+        body += '<p class="lp-basis ll-group-workforce"><strong>Group employee total</strong> · '+total+'</p>'
     if commercial_employees:
         body += '<p class="lp-basis">Commercial Banking: '+commercial_employees+' across BCB and CIB. No management-business staff split.</p>'
     body += ('<h3>Group processes and shared capabilities</h3>'

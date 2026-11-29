@@ -9,7 +9,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import urlencode
 
-from . import lloyds_connections, lloyds_financials, lloyds_primary
+from . import lloyds_assessment, lloyds_connections, lloyds_financials, lloyds_primary
 from . import design_system as ds, intelligence_presentation as p
 from . import visual_streams as v, visual_panels as panels, leadership_agenda as agenda
 from . import lloyds_flagship as flagship, lloyds_recovery as recovery
@@ -974,6 +974,9 @@ def living_business_links(state):
             + '</nav>')
 
 
+for _assessment_focus in ('group', 'operations', 'markets'):
+    DETAILS[_assessment_focus] += ('assessment',)
+
 
 def main(state,data,facts,issues=()):
     facts=ceo_facts(data,executive_facts(data,facts))
@@ -982,6 +985,11 @@ def main(state,data,facts,issues=()):
     body+='<p class="eyebrow">Lloyds Banking Group plc'+(' · From '+e(SUBJECTS[state.subject]) if state.subject!=state.focus else '')+'</p>'
     if state.detail:body+='<p class="gold-back">'+link(state,'← '+title)+'</p>'
     body+='<h1>'+e(title)+'</h1>'
+    if state.detail == 'assessment' and state.route == CANONICAL:
+        def navigate(label, stream, focus, detail):
+            return region(state, label, kind='analysis', stream=stream, focus=focus,
+                          detail=detail, subject=focus)
+        return body + lloyds_assessment.render(facts, state.stream, navigate) + '</section>'
     if state.detail=='sources':
         keys=(*FOCUS_FACTS[state.focus],*('LBG-CE-'+k for k in CEO_INSPECTION_FACTS.get(state.focus,())))
         items=list(dict.fromkeys([facts[k] for k in keys if k in facts]+list(connected_evidence(state,facts,inspection=True))))
@@ -995,14 +1003,17 @@ def main(state,data,facts,issues=()):
         if state.focus in {'group', 'economics', 'retail', 'commercial', 'retirement', 'strategy', 'competition', 'markets'}:
             financial_evidence = lloyds_financials.current()
             if state.focus == 'competition':
-                for row, fact in lloyds_financials.peer_profit_rows():
+                for row, fact in (*lloyds_financials.peer_profit_rows(), *lloyds_financials.peer_deposit_rows()):
                     financial_evidence[(row.subject_id, row.measurement_id)] = (row, fact)
             body += lloyds_financials.evidence(financial_evidence)
         if state.focus in {'operations','economics'}:body+=service_workload(state,inspection=True,data=data)
         body+='<p class="le-limit">Issuer-hosted attribution links to the issuer homepage. Regulatory evidence identifies SEC EDGAR. Direct PDF links remain deferred. These statements remain analytical public research, not canonical acceptance.</p>'
         return body+'</section>'
     if primary := primary_composition(state, facts):
-        return body + primary + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
+        assessment_access = ('<div class="ll-assessment-access">'
+                             + link(state, 'Inspect the executive assessment', detail='assessment')
+                             + '</div>')
+        return body + assessment_access + primary + '<footer class="gold-inspect">' + link(state, 'Evidence & boundaries', detail='sources') + '</footer></section>'
     if state.stream == 'forces' and state.focus == 'strategy' and state.detail == 'goals':
         body += connected_evidence(state, facts)
     selected=ceo_selected(state,facts)
@@ -1035,6 +1046,8 @@ def main(state,data,facts,issues=()):
     elif state.focus=='competition' and state.detail in {'commercial-direction','transaction-direction'}:body+=v3_commercial_direction(state,facts)
     elif state.focus=='strategy' and (state.detail=='goals' or state.detail.startswith('objective-')):body+=_ceo_goals(state,facts)
     else:
+        if state.route == CANONICAL and state.focus == 'analysis' and not state.detail:
+            body += lloyds_assessment.swot(facts, href(state, focus='markets', detail='assessment'))
         body += forces(state,facts)
         if state.focus == 'analysis' and not state.detail:
             body += business_swot(state, facts)
@@ -1047,7 +1060,9 @@ def main(state,data,facts,issues=()):
         body += operating_thread(state, facts, business)
     if state.stream == 'forces' and state.focus == 'competition' and not state.detail:
         target = href(state, detail='sources').split('#')[0] + '#financial-evidence'
-        body += lloyds_financials.peer_profit(lloyds_financials.current(), target)
+        data_for_peers = lloyds_financials.current()
+        body += lloyds_financials.peer_position(data_for_peers, target)
+        body += lloyds_financials.peer_profit(data_for_peers, target)
         body += peer_service_context(data, issues)
     if (state.stream, state.focus, state.detail) != ('forces', 'strategy', 'goals'):
         body += connected_evidence(state, facts)

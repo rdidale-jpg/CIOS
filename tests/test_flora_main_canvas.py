@@ -43,7 +43,11 @@ def test_all_default_executive_navigation_is_semantic_region_or_inspection(strea
   else:assert detail=='sources' or attrs.get('data-canvas-exception')=='inspection','Only optional source inspection contains external citations'
  assert 'Reading mode'not in html
  body=main(html)
- assert body.count('<details')==body.count('<details class="econ-basis">')<=1  # One optional source inspection; no navigational expanders.
+ if detail == 'assessment':
+  assert 'Assessment scope and limitations' in body and 'Inspect reasoning and evidence' in body
+  assert all('details' not in ancestors for attrs,ancestors in dom.links if attrs.get('href','').startswith('/'))
+ else:
+  assert body.count('<details')==body.count('<details class="econ-basis">')<=1  # No navigational expanders.
 
 
 def test_primary_business_compositions_wrap_customer_and_economic_context():

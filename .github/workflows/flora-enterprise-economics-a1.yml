@@ -17,14 +17,16 @@ on:
       - 'docs/flora-runtime/lloyds-gold-v3/**'
       - 'docs/flora-runtime/lloyds-ceo-intelligence/**'
       - 'docs/flora-runtime/public-facts-financial-unlock/**'
+      - 'docs/flora-runtime/lloyds-financials/**'
+      - 'docs/flora-runtime/research-intelligence-v2/lloyds-executive-assessment-v1.json'
       - '.github/workflows/flora-enterprise-economics-a1.yml'
 permissions:
   contents: read
 jobs:
   economics:
     runs-on: ubuntu-latest
-    # Run both existing Lloyds browser proofs without dropping validation.
-    timeout-minutes: 75
+    # Keep the historical checks intact. Current financial browser coverage runs independently.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -135,14 +137,11 @@ jobs:
           git worktree add --detach "$RUNNER_TEMP/factual-approved-cut" 9b5fc0a515810e8af67ba3b8a7ab5dfb07841352
           (cd "$RUNNER_TEMP/factual-approved-cut" && python docs/flora-runtime/public-facts-financial-unlock/validate.py) > "$RUNNER_TEMP/factual-scope.json"
           python docs/flora-runtime/public-facts-financial-unlock/browser.py "$RUNNER_TEMP/factual-browser" after
-      - name: EDGAR financial charts and evidence interaction
-        run: python docs/flora-runtime/lloyds-financials/browser.py "$RUNNER_TEMP/edgar-browser"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: flora-enterprise-economics-${{ github.event.pull_request.head.sha }}
           path: |
-            ${{ runner.temp }}/edgar-browser/*.jpg
             ${{ runner.temp }}/factual-scope.json
             ${{ runner.temp }}/factual-browser/*.json
             ${{ runner.temp }}/factual-browser/*.jpg
@@ -174,4 +173,33 @@ jobs:
             ${{ runner.temp }}/living-preview-browser/*.jpg
             ${{ runner.temp }}/gold-browser/*.json
             ${{ runner.temp }}/gold-browser/*.jpg
+          retention-days: 14
+
+  edgar-browser:
+    name: EDGAR and executive assessment browser
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Verify financial values, Source eligibility and reassessment
+        run: python -m pytest -q tests/test_flora_lloyds_financials.py tests/test_flora_lloyds_assessment.py
+      - name: EDGAR financial charts and evidence interaction
+        run: python docs/flora-runtime/lloyds-financials/browser.py "$RUNNER_TEMP/edgar-browser"
+      - name: Executive assessment lineage, SWOT and matched peer comparisons
+        run: PYTHONPATH=. python docs/flora-runtime/lloyds-financials/assessment_browser.py "$RUNNER_TEMP/assessment-browser"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: flora-edgar-browser-${{ github.event.pull_request.head.sha }}
+          path: |
+            ${{ runner.temp }}/edgar-browser/*.jpg
+            ${{ runner.temp }}/assessment-browser/*.jpg
           retention-days: 14

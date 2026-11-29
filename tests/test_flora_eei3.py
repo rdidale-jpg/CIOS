@@ -107,5 +107,8 @@ def test_existing_equinix_route_uses_public_only(monkeypatch):
     assert '+5.36' in insight and 'investing used cash' in insight
     assert 'Source &amp; basis' in facts
     lloyds = p.statement_series(('research-subject:lloyds-banking-group-plc', 'Lloyds Banking Group plc'))
-    assert len(lloyds) == 181 and all(row.source.url == 'https://www.sec.gov/' for row in lloyds)
+    assert len(lloyds) == 182 and all(row.source.url == 'https://www.sec.gov/' for row in lloyds)
+    deposits, = (row for row in lloyds if row.metric == 'peer_deposits')
+    assert str(deposits.period.as_at) == '2026-06-30'
+    assert deposits.value.amount == 500859
     assert len(f.public_factual_projection()['facts']) == 3

@@ -6,6 +6,12 @@
 
 This is the ordinary CIOS development rulebook, including FLORA. Specialist assurance applies when commissioned or triggered by its owning contract. Flora-Current is its existing development/evaluation runtime. Ordinary reversible development uses **Build → Test → Merge → Review**, with one PR and no separate owner integration approval. Owner evaluation improves the next increment; it is not a universal pre-merge business gate. Honour any explicit task-specific stop or unresolved approval-system rejection.
 
+## Controlled acceleration
+
+Deliver substantial, outcome-led sprints through Build → Test → Merge → Review. Resolve routine technical, research and implementation decisions within accepted contracts. Run independent workstreams in parallel when doing so reduces elapsed time within existing resources. Bring the owner a working outcome and its material trade-offs at sprint review.
+
+Escalate material architectural changes, security or source authority exceptions, unapproved expenditure and blockers that cannot be resolved within the sprint. Existing strict validation, protected ownership and manual release authority apply throughout. Keep progress reporting short and tied to decisions or results.
+
 ## Operating rules
 
 1. **Accept outcomes, not PR counts.** The owner must understand the enterprise and its commercial significance; a merged file or green check alone is insufficient.
