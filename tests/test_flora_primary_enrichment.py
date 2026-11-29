@@ -176,7 +176,7 @@ def test_public_views_expose_updated_provenance_comparison_and_full_original_lim
     preserved_research_cut()
     for path in ['/lloyds','/opportunities','/candidates/RCO-LBG-009','/evidence/LBG-Q326-CURVE','/sources']:
         status,body,_=owner_web(model.ROOT+path)
-        assert status==200 and '26 reviewed primary-source records' in body
+        assert status==200 and f'{26+len(LANDSCAPE_SOURCES)} reviewed primary-source records' in body
     assert 'Before and after primary research' in views.opportunities_page()
     assert 'full original PDF/HTML bytes were not downloaded' in views.evidence_page('LBG-Q326-CURVE')
     assert 'No hypotheses are merged' in views.opportunities_page()
