@@ -123,12 +123,13 @@ class FloraWebHandler(BaseHTTPRequestHandler):
     """Production-safe HTTP routes for the Flora Render web service."""
 
     storage_status: dict = {"ready": True}
+    mundara_review = False
 
     def _public_read_request(self) -> bool:
         # Validate the original request target as well as the stdlib-parsed
         # path. Reject parser-normalised forms (including a leading //).
         words = self.requestline.split()
-        return len(words) == 3 and words[1] == self.path and public_request_target(self.path)
+        return len(words) == 3 and words[1] == self.path and public_request_target(self.path, mundara_review=self.mundara_review)
 
     def do_HEAD(self) -> None:  # noqa: N802 - stdlib callback name
         parsed = urlparse(self.path)
@@ -145,7 +146,10 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             if parsed.path == '/enterprises/lloyds':
                 from cios.applications.flora.lloyds_gold import canonical_query
                 canonical_query(parse_qs(parsed.query, keep_blank_values=True))
-            content_type = _content_type_for_path(parsed.path)
+            if self.mundara_review and parsed.path.startswith('/mundara/'):
+                content_type = 'image/webp' if parsed.path.startswith('/mundara/art/') else 'text/html; charset=utf-8'
+            else:
+                content_type = _content_type_for_path(parsed.path)
             if content_type is None:
                 self.send_error(404, "Flora web route not found")
                 return
@@ -185,6 +189,17 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 else:
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
+            elif self.mundara_review and parsed.path.startswith('/mundara/'):
+                from cios.applications.flora import mundara_views
+                if parsed.path in mundara_views.LEVELS:
+                    view = parse_qs(parsed.query).get('view', ['landscape'])[0]
+                    self._html(mundara_views.render(parsed.path, view, self.headers))
+                elif parsed.path in mundara_views.ART_ROUTES:
+                    asset = mundara_views.ART_ROUTES[parsed.path]
+                    path = Path(mundara_views.__file__).with_name('mundara_art') / asset
+                    self._body(path.read_bytes(), 'image/webp', 200)
+                else:
+                    self.send_error(404, 'Mundara review route unavailable')
             elif parsed.path == "/deployment":
                 self._json(deployment_payload())
             elif parsed.path == "/operations/storage-recovery":
@@ -317,7 +332,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 from cios.applications.flora.research_intelligence import unified_views
                 try:
                     lens=parse_qs(parsed.query).get('lens',[''])[0]
-                    if parsed.path=='/industries': self._html(unified_views.catalogue(headers=self.headers))
+                    if parsed.path=='/industries': self._html(unified_views.catalogue(headers=self.headers, mundara_review=self.mundara_review))
                     elif parsed.path=='/enterprises': self._html(unified_views.catalogue(True,self.headers))
                     elif parsed.path.endswith('/visual-specs'):
                         from cios.applications.flora.research_intelligence.model import load_assessment
@@ -335,8 +350,8 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             elif parsed.path in {"/workspace/reference", "/flora/reference"}:
                 self._html(reference_workspace_page(self.headers, saved=parse_qs(parsed.query).get("saved") == ["1"]), set_cookie=reference_resume_cookie())
             elif parsed.path == "/flora/industries":
-                from cios.applications.flora.research_intelligence.sector_views import catalogue
-                self._html(catalogue(self.headers))
+                from cios.applications.flora.research_intelligence.unified_views import catalogue
+                self._html(catalogue(headers=self.headers, mundara_review=self.mundara_review))
             elif parsed.path == "/flora/aviation/research" or parsed.path.startswith("/flora/aviation/research/"):
                 from cios.applications.flora.research_intelligence.sector_views import render
                 try:
@@ -1876,7 +1891,7 @@ def _parse_multipart(headers, body: bytes) -> tuple[dict[str, str], dict[str, by
     return fields, files
 
 
-def run(host: str | None = None, port: int | None = None) -> None:
+def run(host: str | None = None, port: int | None = None, *, handler=FloraWebHandler) -> None:
     """Start the Flora production web service."""
 
     configure_financial_intelligence_logging()
@@ -1910,11 +1925,11 @@ def run(host: str | None = None, port: int | None = None) -> None:
             + (f" failed_condition={auto_status.failed_condition}" if auto_status.failed_condition else ""),
             flush=True,
         )
-    FloraWebHandler.storage_status = storage
+    handler.storage_status = storage
     if not storage.get("ready"):
         print({"event": "flora_storage_unavailable", "data_root": storage.get("data_root"), "storage_mode": storage.get("storage_mode"), "error": storage.get("error"), "diagnostics": storage.get("diagnostics", {})}, flush=True)
         print("Flora is starting in storage-recovery-only mode; no cleanup is automatic.", flush=True)
-    server = ThreadingHTTPServer((bind_host, bind_port), FloraWebHandler)
+    server = ThreadingHTTPServer((bind_host, bind_port), handler)
     print(f"Flora web service listening on {bind_host}:{bind_port}", flush=True)
     try:
         server.serve_forever()
