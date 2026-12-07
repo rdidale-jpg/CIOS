@@ -33,6 +33,17 @@ def review_target(target):
     return not query or query['view'] in mundara_views.VIEWS
 
 
+def serve_journey(handler):
+    """Render a valid journey target after the caller has checked access."""
+    parsed = urlsplit(handler.path)
+    if parsed.path in mundara_views.ART_ROUTES:
+        art = ART_DIR / mundara_views.ART_ROUTES[parsed.path]
+        handler._body(art.read_bytes(), 'image/webp', 200)
+        return
+    view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
+    handler._html(mundara_views.render(parsed.path, view, handler.headers))
+
+
 class MundaraReviewHandler(FloraWebHandler):
     """Serve review-only public facts. All standard routes use the existing handler."""
 
@@ -40,13 +51,7 @@ class MundaraReviewHandler(FloraWebHandler):
         words = self.requestline.split()
         if len(words) != 3 or words[1] != self.path or not review_target(self.path):
             return super().do_GET()
-        parsed = urlsplit(self.path)
-        if parsed.path in mundara_views.ART_ROUTES:
-            art = ART_DIR / mundara_views.ART_ROUTES[parsed.path]
-            self._body(art.read_bytes(), 'image/webp', 200)
-            return
-        view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
-        self._html(mundara_views.render(parsed.path, view, self.headers))
+        serve_journey(self)
 
     def _html(self, html, status=200, set_cookie=''):
         # This entry is appended only to the existing catalogue in this listener.
