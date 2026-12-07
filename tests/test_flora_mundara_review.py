@@ -8,6 +8,7 @@ from cios.applications.flora import mundara_investment, mundara_views
 from cios.applications.flora.public_routes import public_request_target
 from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
 from cios.applications.flora.storage import atomic_write_json
+from cios.applications.flora.web.mundara_review import review_target
 
 
 @pytest.fixture
@@ -62,8 +63,8 @@ def test_source_restriction_and_missing_owner_state(monkeypatch, isolated_source
 def test_review_routes_are_finite_and_opt_in():
     for path in (*mundara_views.LEVELS, *mundara_views.ART_ROUTES):
         assert not public_request_target(path)
-        assert public_request_target(path, mundara_review=True)
+        assert review_target(path)
     for target in ('/mundara/uk?view=bad', '/mundara/uk?view=',
                    '/mundara/uk?view=inside&view=forces', '/mundara/uk?workspace_id=private',
                    '/mundara/art/uk?view=inside', '/mundara/art/../../data', '/mundara/uk/extra'):
-        assert not public_request_target(target, mundara_review=True)
+        assert not review_target(target)

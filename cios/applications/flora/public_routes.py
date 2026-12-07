@@ -180,17 +180,8 @@ def owner_inspection_request_target(target):
     return owner_inspection_path(parts.path) or (parts.path in {'/industries/banking','/enterprises/lloyds'} and 'lens' in dict(parse_qsl(parts.query)))
 
 
-def public_request_target(target: str, *, mundara_review=False) -> bool:
-    catalog = public_route_catalog()
-    if mundara_review:
-        from .mundara_views import ART_ROUTES, LEVELS, VIEWS
-        routes = {path: PublicRoute('mundara_review', 'Isolated public factual review', frozenset({'view'}))
-                  for path in LEVELS}
-        routes.update({path: PublicRoute('mundara_art', 'Fixed artwork only') for path in ART_ROUTES})
-        if _request_target(target, routes):
-            views = dict(parse_qsl(urlsplit(target).query, keep_blank_values=True))
-            return not views or views['view'] in VIEWS
-    return _request_target(target, catalog)
+def public_request_target(target: str) -> bool:
+    return _request_target(target,public_route_catalog())
 
 
 def _request_target(target, catalog):
