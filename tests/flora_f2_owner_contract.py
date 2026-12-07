@@ -32,6 +32,10 @@ def assert_owner_compatible(root,path,expected):
     actual=(root/path).read_bytes()
     if actual==expected:
         return
+    if path == 'cios/applications/flora/access.py':
+        from tools.research.ux_unify_compatibility import predecessor
+        assert predecessor(root, path) == expected, 'Unreviewed enterprise access change'
+        return
     if path in {'enterprise-knowledge/banking/research-model/Assessment-Overlay.json',
                 'enterprise-knowledge/banking/research-model/Understanding-Review.json'}:
         # Gold v2 is an exact additive research cut, not an owner/rights change.

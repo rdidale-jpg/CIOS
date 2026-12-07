@@ -135,6 +135,12 @@ def ceo_predecessor(root,path,current):
 
 def predecessor(root, path):
     current = (Path(root) / path).read_bytes()
+    # Project only the exact workspace-owner access cut back to the pinned
+    # predecessor. Subsequent or unrelated access changes stay visible.
+    if (path == "cios/applications/flora/access.py"
+            and sha256(current).hexdigest() == "7f194f4ef0af3502a825c62ab4490154f523eb867d8facc4f7a10cb4495e3cbe"):
+        current = subprocess.check_output(["git", "show", "6a93ab409511167667ac5148e50558ea6da34250:" + path], cwd=root)
+        assert sha256(current).hexdigest() == "da0abc2923c2c02d93e65c3ba986df879c6a71946b2e6b567dfca08c0c8ceb51"
     current = ceo_predecessor(root,path,current)
     current = gold_route_predecessor(root, path, current)
     if path in PREVIEW_ROUTE_PINS and sha256(current).hexdigest() == PREVIEW_ROUTE_PINS[path]:

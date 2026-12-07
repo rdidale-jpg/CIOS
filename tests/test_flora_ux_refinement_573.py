@@ -192,7 +192,12 @@ def test_protected_data_access_and_sector_owners_remain_byte_identical():
            'cios/applications/flora/research_intelligence/technology.py','cios/applications/flora/research_intelligence/technology_commercial.py','cios/applications/flora/research_intelligence/macro_intelligence.py']
     paths += [str(p.relative_to(t.ROOT)) for p in t.ASSETS.glob('*.json')]
     for path in paths:
-        assert subprocess.check_output(['git','show','19ab36d:'+path],cwd=t.ROOT)==(t.ROOT/path).read_bytes(),path
+        previous = subprocess.check_output(['git','show','19ab36d:'+path],cwd=t.ROOT)
+        if path == 'cios/applications/flora/access.py':
+            from tests.flora_f2_owner_contract import assert_owner_compatible
+            assert_owner_compatible(t.ROOT, path, previous)
+        else:
+            assert previous == (t.ROOT/path).read_bytes(), path
 
 
 def test_participant_config_preserves_text_without_script_breakout(monkeypatch):

@@ -9,3 +9,11 @@ For the approved release only, configure `FLORA_MUNDARA_OWNER_REVIEW=1`, `FLORA_
 After release, verify that the original Flora landing page and sign-in work. Confirm that an unauthenticated browser and a different signed-in user receive HTTP 403 for the Mundara pages and artwork. As the selected owner, open `/mundara/uk` in Safari and follow Energy & Utilities → National Grid. Check the perspectives, investment reconciliation, artwork and evidence links. Confirm the deployment SHA independently. Owner experience acceptance remains a separate decision.
 
 To roll back, disable the review flag and restore the recorded original start command and prior deployment SHA. Verify that the Mundara route denies requests again and that the standard Flora service remains available.
+
+## Permanent owner enterprise coverage
+
+Use one `cios_owner` membership in `mundara-owner-workspace` for `mundara-owner`, with `enterprise_ids: ["workspace:all"]` and no recovery grant. The existing operator records this exact identifier in the plan, receipt and audit. Review and confirm a new plan digest. The earlier Lloyds-only plan remains unapplied.
+
+The grant covers enterprise requests scoped to the owner’s selected workspace, using the existing enterprise access evaluator. It requires an active verified owner membership. Requests with absent or foreign resource scope remain ineligible through this grant. Existing resource ACL, capability and evidence checks still apply. Newly admitted enterprises use their ordinary workspace and resource bindings.
+
+Before applying the new plan, verify that the active Flora Current release supports this grant. The earlier release stores the literal as an ordinary enterprise ID. No reinitialisation is needed. After applying the reviewed plan, enroll privately and verify sign-in and the selected workspace before proceeding to Source eligibility and separate Mundara activation.

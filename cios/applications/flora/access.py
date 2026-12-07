@@ -271,6 +271,14 @@ def can_access_enterprise(headers: Any, enterprise_id: str, workspace_id: str = 
     # grants. A wildcard does not select or authorise another workspace.
     if workspace_id and workspace_id != active_flora_workspace(headers):
         return False
+    if "workspace:all" in allowed:
+        membership = active_workspace_membership(headers)
+        return bool(allowed == {"workspace:all"} and workspace_id and workspace_id != "*"
+                    and isinstance(enterprise_id, str) and enterprise_id
+                    and enterprise_id == enterprise_id.strip()
+                    and enterprise_id not in {"*", "workspace:all"}
+                    and membership and membership.workspace_id == workspace_id
+                    and CANONICAL_OWNER_ROLES.intersection(membership.roles))
     if "*" in allowed or _contains_id(allowed, enterprise_id):
         return True
     return False
