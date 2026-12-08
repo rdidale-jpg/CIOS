@@ -114,3 +114,6 @@
 @media(max-width:850px){.warm-workspace{grid-template-columns:1fr}.warm-workspace .left img,.warm-workspace .left .kicker{display:none}.warm-workspace .left nav{display:flex;flex-wrap:wrap}}
 @media(max-width:550px){.po-stage{grid-template-columns:1fr;gap:0;margin-bottom:8px}.po-lane{padding:10px 12px}.po-lane::before{clip-path:none}}
 @media print{.warm-workspace{display:block}.po-lane{color:#244c3c}.po-lane a{color:#244c3c}.po-lane::before{background:#e6eee1!important;print-color-adjust:exact}}
+/* Keep full industry names on a word boundary in narrow gallery cards. */
+#uk-explore .eng-gallery-card{container-type:inline-size}
+#uk-explore .eng-gallery-card h3{font-size:clamp(15px,8.4cqi,25px);overflow-wrap:normal;hyphens:none}
