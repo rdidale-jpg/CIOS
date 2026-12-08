@@ -186,15 +186,19 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
             elif parsed.path.startswith('/mundara/'):
-                from cios.applications.flora import mundara_views
+                from cios.applications.flora import mundara_experience, mundara_views
                 if parsed.path in mundara_views.ART_ROUTES:
                     self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
-                elif parsed.path in mundara_views.LEVELS:
-                    view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
-                    body = mundara_views.render(parsed.path, view, {}, public=True)
-                    self._body(body.encode('utf-8'), 'text/html; charset=utf-8', 200)
                 else:
-                    self.send_error(404, 'Mundara view unavailable')
+                    if parsed.path in mundara_experience.PLACES:
+                        view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
+                        body = mundara_experience.render(parsed.path, view)
+                    elif parsed.path in {'/mundara/scenarios', '/mundara/growth'}:
+                        body = mundara_experience.workbench(parsed.path)
+                    else:
+                        self.send_error(404, 'Mundara view unavailable')
+                        return
+                    self._body(body.encode('utf-8'), 'text/html; charset=utf-8', 200)
             elif parsed.path == "/deployment":
                 self._json(deployment_payload())
             elif parsed.path == "/operations/storage-recovery":
@@ -280,7 +284,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                     self._html(visual_v2.render(parsed.path, parse_qs(parsed.query, keep_blank_values=True), self.headers))
             elif parsed.path in {"/", "/flora", "/flora/"}:
                 from cios.applications.flora import visual_v2
-                self._html(_flora_visual_home_page(self.headers, parse_qs(parsed.query, keep_blank_values=True)))
+                self._html(_flora_visual_home_page(self.headers, parse_qs(parsed.query, keep_blank_values=True), path=parsed.path))
             elif parsed.path in ("/enterprises/lloyds/understanding", "/enterprises/easyjet/understanding"):
                 from cios.applications.flora.research_intelligence.understanding_views import understanding_page
                 self._html(understanding_page(parsed.path.split("/")[2], self.headers))
@@ -1233,8 +1237,11 @@ def _industry_import_counts(headers, discovery=None):
     return candidates, partial
 
 
-def _flora_visual_home_page(headers=None, query=None) -> str:
-    """Declared canonical read-only UK landscape/forces presentation handler."""
+def _flora_visual_home_page(headers=None, query=None, *, path="/") -> str:
+    """Primary Mundara home, with existing Flora visual paths preserved."""
+    if path == '/' and not query:
+        from cios.applications.flora.mundara_experience import home
+        return home()
     from cios.applications.flora import visual_streams
     return visual_streams.render('/', query or {}, headers)
 
@@ -1730,10 +1737,11 @@ app = FloraWebHandler
 
 def _content_type_for_path(path: str) -> str | None:
     if path.startswith('/mundara/'):
-        from cios.applications.flora.mundara_views import ART_ROUTES, LEVELS
+        from cios.applications.flora.mundara_experience import PLACES
+        from cios.applications.flora.mundara_views import ART_ROUTES
         if path in ART_ROUTES:
             return 'image/webp'
-        if path in LEVELS:
+        if path in PLACES or path in {'/mundara/scenarios', '/mundara/growth'}:
             return 'text/html; charset=utf-8'
     from cios.applications.flora.research_intelligence import technology_experience
     from cios.applications.flora import visual_streams

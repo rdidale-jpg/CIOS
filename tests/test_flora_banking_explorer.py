@@ -55,7 +55,7 @@ def web(tmp_path, monkeypatch):
 
 def test_home_and_industry_entry_are_discoverable(web):
     get, _ = web
-    status, home = get('/')
+    status, home = get('/flora')
     assert status == 200 and '/industries/banking' in Links(home).hrefs
     for path in ['/flora/banking']:
         status, html = get(path)

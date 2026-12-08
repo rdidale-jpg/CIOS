@@ -67,8 +67,10 @@ def public_route_catalog(include_owner_inspection=False):
     add(('/flora/banking/heatmap',), 'heatmap_page', 'Public source scenario view labels only', ('mode',))
     add(('/flora/banking/heatmap/detail',), 'heatmap_detail_page', 'Public bank/theme scenario lookup only', ('mode','theme','bank'))
     add(('/flora/banking/explorer',), 'industry_page', 'Repository BANKS public-source fixtures; conceptual ecosystem only')
-    from .mundara_views import ART_ROUTES, LEVELS
-    add(LEVELS, 'mundara_journey', 'Approved public Source-backed investment facts', ('view',))
+    from .mundara_experience import PLACES
+    from .mundara_views import ART_ROUTES
+    add(PLACES, 'mundara_journey', 'Approved public Source-backed investment facts', ('view',))
+    add(('/mundara/scenarios', '/mundara/growth'), 'mundara_workbench', 'Public macro and research navigation only')
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
     technology_reading_paths = ('','/district','/participants','/enterprise','/operating-model')

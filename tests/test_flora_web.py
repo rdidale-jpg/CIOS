@@ -35,7 +35,7 @@ def test_health_returns_200_plain_json() -> None:
 
 
 def test_root_renders_morning_edition_content() -> None:
-    status, content_type, body = _get("/")
+    status, content_type, body = _get("/flora")
     html = body.decode("utf-8")
     assert status == 200
     assert content_type == "text/html; charset=utf-8"
@@ -55,7 +55,7 @@ def test_bt_case_route_renders_case_file() -> None:
 
 
 def test_financial_report_capability_is_visible_in_normal_navigation() -> None:
-    status, _, body = _get("/")
+    status, _, body = _get("/flora")
     html = body.decode("utf-8")
     assert status == 200
     assert "Collect Financial Report" in html
@@ -121,7 +121,7 @@ def test_live_evidence_empty_state(monkeypatch, tmp_path) -> None:
 
 def test_homepage_morning_edition_live_banner(monkeypatch, tmp_path) -> None:
     monkeypatch.chdir(tmp_path)
-    status, _, body = _get("/")
+    status, _, body = _get("/flora")
     assert status == 200
     assert "NO LIVE EVIDENCE AVAILABLE" in body.decode("utf-8")
 
@@ -203,7 +203,7 @@ def test_radar_links_to_score_pages() -> None:
 
 
 def test_watchlist_links_to_score_pages() -> None:
-    status, _, body = _get("/")
+    status, _, body = _get("/flora")
     html = body.decode("utf-8")
     assert status == 200
     assert "Explain score" in html
@@ -345,7 +345,7 @@ def test_financial_intelligence_post_accepts_explicit_acquisition_mode(monkeypat
 
 
 def test_root_renders_flora_v2_home() -> None:
-    status, content_type, body = _get("/")
+    status, content_type, body = _get("/flora")
     html = body.decode("utf-8")
     assert status == 200
     assert content_type == "text/html; charset=utf-8"
@@ -360,7 +360,7 @@ def test_root_renders_flora_v2_home() -> None:
 
 def test_flora_v2_navigation_routes_work() -> None:
     for path, expected in [
-        ("/", "What would you like to understand today?"),
+        ("/flora", "What would you like to understand today?"),
         ("/explore", "Understand industries, change and emerging hypotheses."),
         ("/focus", "Compare enterprises and identify where attention is warranted."),
         ("/shape", "Prepare an evidence-backed executive engagement."),
@@ -395,7 +395,7 @@ def test_empty_question_state_is_accessible() -> None:
 
 def test_home_accessibility_basics() -> None:
     import re
-    status, _, body = _get("/")
+    status, _, body = _get("/flora")
     html = body.decode("utf-8")
     assert status == 200
     assert html.count("<h1") == 1

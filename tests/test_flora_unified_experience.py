@@ -35,12 +35,12 @@ class Navigation(HTMLParser):
 
 
 def test_primary_navigation_is_consistent_and_specialist_tools_are_contextual(web,inspection_web):
-    for path in ['/','/industries','/enterprises','/opportunities','/industries/banking','/enterprises/lloyds','/flora/banking','/flora/banking/research/sources']:
+    for path in ['/flora','/industries','/enterprises','/opportunities','/industries/banking','/enterprises/lloyds','/flora/banking','/flora/banking/research/sources']:
         status,html=(inspection_web(path)if owner_inspection_request_target(path)else web(path));assert status==200,path
         assert Navigation(html).labels==['Home','Industries','Enterprises','Opportunities','Pipeline']
         assert html.count('aria-label="Primary product navigation"')==1
         assert '/flora/sales/pipeline' in Navigation(html).urls
-        if path in {'/','/industries/banking','/enterprises/lloyds'}:
+        if path in {'/flora','/industries/banking','/enterprises/lloyds'}:
             assert 'Research &amp; specialist tools' not in html and 'Research & specialist tools' not in html
             owner_status,owner_html=inspection_web(path)
             assert owner_status==200
@@ -52,7 +52,7 @@ def test_primary_navigation_is_consistent_and_specialist_tools_are_contextual(we
 
 
 def test_canonical_home_industry_enterprise_opportunity_journey(web,inspection_web):
-    for path,required in [('/', '/industries'),('/industries','/industries/banking'),('/industries/banking','/enterprises/lloyds'),('/enterprises/lloyds','/opportunities')]:
+    for path,required in [('/flora', '/industries'),('/industries','/industries/banking'),('/industries/banking','/enterprises/lloyds'),('/enterprises/lloyds','/opportunities')]:
         status,html=(inspection_web(path)if owner_inspection_request_target(path)else web(path));assert status==200 and required in Navigation(html).urls
     html=web('/opportunities')[1]
     for row in model.commercial_candidates(shortlisted_only=True):

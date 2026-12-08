@@ -108,7 +108,7 @@ def test_supplier_edges_preserve_historical_and_planned_scope():
 
 
 def test_industry_home_navigation_reaches_easyjet_and_existing_banking(web,sales_web):
-    status,home=web('/')
+    status,home=web('/flora')
     assert status==200 and '/industries' in home and '/industries/aviation' in home
     status,html=web('/flora/industries')
     assert status==200 and ROOT in html and model.ROOT in html
