@@ -68,9 +68,12 @@ def _policy(values):
     <a href="#evidence">Inspect evidence</a></article>"""
 
 
-def _evidence(company, policy):
+def _evidence(company, policy, *, public=False):
     articles = []
     for (key, source), visible in zip(DOCUMENTS.items(), (company, policy)):
+        if public and not visible:
+            articles.append('<p>Revision unavailable for calculation.</p>')
+            continue
         status = 'Official primary document checked for this candidate view' if visible else 'Revision unavailable for calculation'
         articles.append(f"""<p><strong>{source['publisher']}</strong> · {source['title']} · {source['publication_date']}<br>
         {source['locator']} · {status}<br>
@@ -82,7 +85,7 @@ def _evidence(company, policy):
     return '<details><summary>Evidence and calculation basis</summary><div id="evidence">' + math + ''.join(articles) + '</div></details>'
 
 
-def render(path, view, headers):
+def render(path, view, headers, *, public=False):
     title = LEVELS[path]
     level = list(LEVELS).index(path)
     company, policy = investment()
@@ -114,13 +117,16 @@ def render(path, view, headers):
         href, name = list(LEVELS.items())[level + 1]
         main = f'<a class="next" href="{href}?view={view}">Explore {escape(name)} →</a>' + main
     basis = '<a href="/visual-v2?market=GB">UK economy and national accounts</a></p><p><a href="/macro?market=GB">UK macro context</a>' if level == 0 else '<a href="/flora/industries">Existing Industry Twins</a>'
+    private_tools = '' if public else '<p><a href="/digital-twins">Twin Explorer</a></p>'
+    blueprint = '' if public else '<a href="/blueprint-import">AI Blueprint</a>'
+    desk = 'Inspect the official sources behind this view.' if public else 'Read-only review of official facts. NRG-001 remains historical candidate research.'
     return page(title, f"""<style>{STYLE}</style><section class="mundara">
     <nav aria-label="Economic world">{links}</nav>
     <nav aria-label="Perspectives">{tabs}</nav>
     <div class="mundara-layout"><aside class="mundara-rail" aria-label="Contextual tools">
-      <details><summary>Tools Library</summary><p>{basis}</p><p><a href="/digital-twins">Twin Explorer</a></p></details>
-      <a href="/blueprint-import">AI Blueprint</a>
-      <details><summary>Intelligence Desk</summary><p>Read-only review of official facts. NRG-001 remains historical candidate research.</p><a href="#evidence">Review source lineage</a></details>
+      <details><summary>Tools Library</summary><p>{basis}</p>{private_tools}</details>
+      {blueprint}
+      <details><summary>Intelligence Desk</summary><p>{desk}</p><a href="#evidence">Review source lineage</a></details>
     </aside><section><img class="mundara-art" src="{list(ART_ROUTES)[min(level, 1)]}" alt="">
-    <h1>{title}</h1>{main}{_evidence(company, policy)}</section></div></section>""",
+    <h1>{title}</h1>{main}{_evidence(company, policy, public=public)}</section></div></section>""",
     headers, 'industries', path)

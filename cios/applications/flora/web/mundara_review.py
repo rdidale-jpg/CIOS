@@ -33,7 +33,7 @@ def review_target(target):
     return not query or query['view'] in mundara_views.VIEWS
 
 
-def serve_journey(handler):
+def serve_journey(handler, *, public=False):
     """Render a valid journey target after the caller has checked access."""
     parsed = urlsplit(handler.path)
     if parsed.path in mundara_views.ART_ROUTES:
@@ -41,7 +41,11 @@ def serve_journey(handler):
         handler._body(art.read_bytes(), 'image/webp', 200)
         return
     view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
-    handler._html(mundara_views.render(parsed.path, view, handler.headers))
+    if public:
+        html = mundara_views.render(parsed.path, view, {}, public=True)
+        handler._body(html.encode('utf-8'), 'text/html; charset=utf-8', 200)
+    else:
+        handler._html(mundara_views.render(parsed.path, view, handler.headers))
 
 
 class MundaraReviewHandler(FloraWebHandler):
