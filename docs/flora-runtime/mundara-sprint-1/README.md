@@ -2,6 +2,12 @@
 
 Base `55d11b0fba23e590a22f16c9116f3009e9cf069c`. GitHub main and the public Render deployment fingerprint both reported this commit on 7 December 2026. The main FLORA validation run at this commit succeeded. PRs #729, #715 and #702 remain drafts and confer no runtime or architectural authority. [Main CI](https://github.com/rdidale-jpg/CIOS/actions/runs/46314646755)
 
+## Current product design authority
+
+The authoritative reference is `Mundara_Integration_Reference_Warm_Artwork_2026-12-07(1).html`, SHA-256 `1323f731f8d5ade9ed3df3fc740ad71dca888501ca0914d5b330dcd9eda03245`. The copy in the original Sprint 1 archive has the same hash. This reference governs global navigation and the editorial Home, UK industry gallery, My Opportunities and My Profile. Banking v6 and Aviation Silver may supply individual industry components. Prototype assertions, preferences and opportunity records confer no production data authority.
+
+The sections below record the original isolated Sprint 1 review implementation.
+
 ## Run the review
 
 From this branch with the existing Flora dependencies installed, run:

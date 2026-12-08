@@ -186,20 +186,15 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
             elif parsed.path.startswith('/mundara/'):
-                from cios.applications.flora import mundara_experience, mundara_views
+                from cios.applications.flora import mundara_experience, mundara_views, mundara_warm
                 if parsed.path in mundara_views.ART_ROUTES:
                     self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
-                else:
-                    if parsed.path in mundara_experience.PLACES:
-                        selection = dict(parse_qsl(parsed.query))
-                        body = mundara_experience.render(parsed.path, selection.get('view', 'landscape'), selection.get('topic'))
-                    elif parsed.path in {'/mundara/scenarios', '/mundara/growth'}:
-                        cost = dict(parse_qsl(parsed.query)).get('cost', '1')
-                        body = mundara_experience.workbench(parsed.path, cost)
-                    else:
-                        self.send_error(404, 'Mundara view unavailable')
-                        return
+                elif parsed.path in mundara_experience.PLACES or parsed.path in mundara_warm.PAGES:
+                    selection = dict(parse_qsl(parsed.query, keep_blank_values=True))
+                    body = mundara_warm.serve(parsed.path, selection)
                     self._body(body.encode('utf-8'), 'text/html; charset=utf-8', 200)
+                else:
+                    self.send_error(404, 'Mundara view unavailable')
             elif parsed.path == "/deployment":
                 self._json(deployment_payload())
             elif parsed.path == "/operations/storage-recovery":
@@ -1742,7 +1737,8 @@ def _content_type_for_path(path: str) -> str | None:
         from cios.applications.flora.mundara_views import ART_ROUTES
         if path in ART_ROUTES:
             return 'image/webp'
-        if path in PLACES or path in {'/mundara/scenarios', '/mundara/growth'}:
+        from cios.applications.flora.mundara_warm import PAGES
+        if path in PLACES or path in PAGES:
             return 'text/html; charset=utf-8'
     from cios.applications.flora.research_intelligence import technology_experience
     from cios.applications.flora import visual_streams

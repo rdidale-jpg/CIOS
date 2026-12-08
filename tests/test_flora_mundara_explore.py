@@ -28,13 +28,28 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
         try:
             assert request('/health')[0] == 200
             status, _, home = request('/')
-            assert status == 200 and b'A living model of the economic world.' in home
-            for route in ('/mundara/uk', '/mundara/scenarios', '/mundara/growth', '/flora'):
-                assert f'href="{route}"'.encode() in home
+            assert status == 200 and b'Mundara Today' in home
+            assert b'Understand the changes that matter' in home
+            navigation = home.split(b'<nav aria-label="Primary">',1)[1].split(b'</nav>',1)[0]
+            import re
+            assert re.findall(rb'>([^<>]+)</a>', navigation) == [b'Home', b'Explore', b'My Opportunities', b'My Profile']
+            for route in ('/mundara/uk', '/mundara/opportunities', '/mundara/profile', '/mundara/scenarios', '/mundara/growth', '/flora'):
                 assert request(route)[0] == 200
             assert b'The shape of the UK economy' in request('/flora')[2]
-            for story in (b'Look beyond the headlines', b'What if?', b'Mundara Growth'):
-                assert story in home
+            assert b'H3' in request('/mundara/opportunities')[2]
+            assert b'My saved pursuits' in request('/mundara/profile')[2]
+            assert b'Industry landscape' in request(experience.ROOT)[2]
+            assert request(experience.ROOT)[2].count(b'Research not yet developed') == 19
+            filtered = request(experience.ROOT+'?find=Banking&domain=&coverage=developed')[2]
+            assert b'Lloyds Banking Group' in filtered and b'easyJet' not in filtered
+            assert b'Fiscal history' in request(experience.ROOT+'?topic=fiscal')[2]
+            assert b'The month in intelligence' in request('/mundara/editions?period=monthly')[2]
+            story = request('/mundara/editions?period=weekly&story=gdp')[2]
+            assert b'Services led UK growth' in story and b'Return to the edition' in story
+            assert b'Return to National Grid' in request(experience.GRID+'?view=tools&back=inside')[2]
+            tools = request(experience.ROOT+'?view=tools&back=landscape.production')[2]
+            assert b'view=landscape&amp;topic=production' in tools
+            assert request(experience.GRID+'?view=tools&back=landscape.production')[0] == 403
             assert b'Contribution by SIC section' in request(experience.ROOT + '?topic=production')[2]
             assert b'Illustrative net margin' in request('/mundara/scenarios?cost=1.5')[2]
             assert b'0.5%' in request('/mundara/scenarios?cost=1.5')[2]
@@ -50,13 +65,14 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                     assert status == 200
                     assert ('Cache-Control', 'no-store') in headers
                     assert not any(key == 'Set-Cookie' for key, _ in headers)
-                    assert b'Intelligence Desk' in body
+                    if (path,view) != (experience.ROOT,'landscape'):
+                        assert b'Intelligence Desk' in body
                     assert b'NRG-001' not in body
             for view in mundara_views.VIEWS:
                 body = request(experience.ROOT + '?view=' + view)[2]
                 assert '£3.722bn'.encode() not in body
                 assert '£28.1bn'.encode() not in body
-            assert '£2.62tn'.encode() in request(experience.ROOT)[2]
+            assert '£2.62tn'.encode() in request(experience.ROOT+'?topic=economy')[2]
             assert '£3.722bn'.encode() in request(experience.GRID)[2]
             assert '£28.1bn'.encode() in request(experience.GRID + '?view=forces')[2]
             assert b'Different businesses, different returns' in request(experience.BANKING + '/lloyds')[2]
@@ -82,6 +98,8 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 assert b'Revision unavailable for calculation' in body
                 assert mundara_investment.DOCUMENTS['nrg-ng-h127']['revision'].encode() not in body
                 assert '£28.1bn'.encode() in request(path + '?view=forces')[2]
+            blocked = request('/mundara/editions?period=previous&story=grid')[2]
+            assert b'Story unavailable' in blocked and '£3.722bn'.encode() not in blocked
             lifecycle_path().write_text('invalid lifecycle')
             assert '£28.1bn'.encode() not in request(experience.GRID + '?view=forces')[2]
         finally:

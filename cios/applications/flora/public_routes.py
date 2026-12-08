@@ -69,9 +69,13 @@ def public_route_catalog(include_owner_inspection=False):
     add(('/flora/banking/explorer',), 'industry_page', 'Repository BANKS public-source fixtures; conceptual ecosystem only')
     from .mundara_experience import PLACES
     from .mundara_views import ART_ROUTES
-    add(PLACES, 'mundara_journey', 'Approved public Source-backed investment facts', ('view','topic'))
-    add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost',))
-    add(('/mundara/growth',), 'mundara_workbench', 'Public research navigation only')
+    from .mundara_warm import EDITION, OPPORTUNITIES, PROFILE
+    add((path for path in PLACES if path != '/mundara/uk'), 'mundara_journey', 'Approved public Source-backed intelligence', ('view','topic','back'))
+    add(('/mundara/uk',), 'mundara_journey', 'Public UK perspectives and industry coverage', ('view','topic','back','find','domain','coverage'))
+    add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost','context','back'))
+    add((OPPORTUNITIES,), 'mundara_commercial', 'Public research and protected workspace links only', ('tab',))
+    add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story'))
+    add((PROFILE, '/mundara/growth'), 'mundara_workbench', 'Neutral configuration and public research navigation')
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
     technology_reading_paths = ('','/district','/participants','/enterprise','/operating-model')
@@ -206,16 +210,26 @@ def _request_target(target, catalog):
         keys=[k for k,v in pairs]
         if len(keys)!=len(set(keys)) or any(k not in policy.query_keys or len(v)>1024 or any(ord(c)<32 or ord(c)==127 for c in v) for k,v in pairs):
             return False
-        if policy.handler == 'mundara_journey':
-            from .mundara_views import VIEWS
-            from .mundara_experience import valid_topic
+        if policy.handler.startswith('mundara_'):
+            from . import mundara_experience as experience, mundara_warm as warm
             selection = dict(pairs)
             view = selection.get('view', 'landscape')
-            if view not in VIEWS or not valid_topic(parts.path, view, selection.get('topic')):
-                return False
-        if parts.path == '/mundara/scenarios':
-            from .mundara_experience import COST_SHOCKS
-            if any(value not in COST_SHOCKS for _, value in pairs):
+            if policy.handler == 'mundara_journey':
+                if view not in experience.PERSPECTIVES or not experience.valid_topic(parts.path, view, selection.get('topic')):
+                    return False
+                if 'back' in selection and (view != 'tools' or not experience.valid_back(parts.path,selection['back'])):
+                    return False
+                if {'find','domain','coverage'} & selection.keys():
+                    return view == 'landscape' and selection.get('topic') in {None,'industries'} and warm.valid_gallery(selection)
+            if parts.path == '/mundara/scenarios':
+                if (selection.get('cost','1') not in experience.COST_SHOCKS
+                        or selection.get('context',experience.ROOT) not in experience.PLACES
+                        or not experience.valid_back(selection.get('context',experience.ROOT),selection.get('back','landscape'))):
+                    return False
+            if parts.path == warm.EDITION:
+                if selection.get('period','weekly') not in warm.EDITIONS or selection.get('story') not in (None,*warm.STORY_IDS):
+                    return False
+            if parts.path == warm.OPPORTUNITIES and selection.get('tab','funnel') not in warm.COMMERCIAL:
                 return False
         if any(k=='reading' and v not in {'facts','insight'} for k,v in pairs):
             return False

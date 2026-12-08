@@ -17,7 +17,7 @@ VIEWS = {
     'inside': 'Inside',
     'opportunities': 'Opportunities',
 }
-ART_ROUTES = {f'/mundara/art/{name}': f'{name}.webp' for name in ('uk', 'home', 'energy', 'banking', 'aviation', 'lloyds', 'easyjet', 'aviation-landscape', 'aviation-inside', 'aviation-opportunities')}
+ART_ROUTES = {f'/mundara/art/{name}': f'{name}.webp' for name in ('uk', 'home', 'energy', 'banking', 'aviation', 'lloyds', 'easyjet', 'aviation-landscape', 'aviation-inside', 'aviation-opportunities', 'warm-banking', 'warm-government', 'warm-technology', 'warm-telecom')}
 CATALOGUE_CARD = (
     '<article class="ux-card"><h2>Mundara Explore</h2>'
     '<p>Follow electricity investment from the UK to National Grid.</p>'

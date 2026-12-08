@@ -28,7 +28,15 @@ class DOM(HTMLParser):
 
 
 def test_both_sectors_and_all_supported_enterprises_share_the_canonical_catalogues(web):
-    for path in ['/','/industries','/flora/industries']:
+    status, home = web('/')
+    assert status == 200 and 'Mundara Today' in home
+    assert '/mundara/uk' in DOM(home).links
+    status, gallery = web('/mundara/uk')
+    assert status == 200
+    for path in ('/mundara/uk/banking', '/mundara/uk/aviation',
+                 '/mundara/uk/banking/lloyds', '/mundara/uk/aviation/easyjet'):
+        assert path in DOM(gallery).links
+    for path in ['/flora','/industries','/flora/industries']:
         code,html=web(path);assert code==200
         assert '/industries/banking' in html and '/industries/aviation' in html
     html=web('/enterprises')[1]
