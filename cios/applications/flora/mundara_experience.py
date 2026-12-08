@@ -1,6 +1,8 @@
 """Mundara's public composition over Flora's existing intelligence owners."""
 from dataclasses import dataclass
+from decimal import Decimal
 from html import escape as e
+from pathlib import Path
 
 from . import intelligence_presentation as presentation, visual_v2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
@@ -22,6 +24,7 @@ GRID = ENERGY + '/national-grid'
 BANKING = ROOT + '/banking'
 AVIATION = ROOT + '/aviation'
 TELECOM = ROOT + '/telecommunications'
+COST_SHOCKS = ('0', '0.5', '1', '1.5', '2')
 PLACES = {
     ROOT: Place('United Kingdom', 'uk', '', '/flora'),
     ENERGY: Place('Energy & Utilities', 'energy', ROOT, '/macro?market=GB'),
@@ -49,7 +52,7 @@ p{margin:0 0 .85em}small{color:var(--muted)}code{overflow-wrap:anywhere}img{disp
 .mast,.frame{max-width:1600px;margin:auto;padding:12px 24px}.mast,.mast nav,.perspective,.hero,.breadcrumbs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mast{justify-content:flex-start;border-bottom:1px solid #d4d8c9;background:#fbf9f1}.flora-link{margin-left:auto}.brand-strap{font-size:.72rem;color:var(--muted);max-width:125px}.brand{font:27px Georgia,serif;letter-spacing:4px;text-decoration:none}.mast nav a,.perspective a{padding:8px 10px;text-decoration:none;border-radius:4px}
 a[aria-current]{background:#dce7d4;font-weight:700}.mast nav{gap:4px}.hero{isolation:isolate;position:relative;min-height:112px;align-items:end;padding:14px 18px;background:#244c3c;color:white;border-radius:6px;overflow:hidden}
-.home-hero{padding:clamp(24px,4vw,56px);min-height:295px;border:1px solid #d4d8c9;border-radius:13px;background:var(--panel)}.home-hero p{max-width:540px}.home-hero .cta{display:inline-block;padding:10px 16px;border-radius:5px;background:#244c3c;color:white;text-decoration:none;font-weight:700}.home-cards .entry{padding:0;overflow:hidden}.home-cards img{height:135px}.home-card-copy{padding:16px}.home-card-copy a{display:block;margin-top:10px}.home-section{margin-top:24px}.left nav{background:#244c3c;padding-inline:10px;border-radius:4px}.left nav a{color:white;border-color:#567363}.left nav a:hover{color:#f2e9d8}.hero img{position:absolute;inset:0;height:100%;z-index:-2}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#142c20dc,transparent 90%);z-index:-1}
+.left nav{background:#244c3c;padding-inline:10px;border-radius:4px}.left nav a{color:white;border-color:#567363}.left nav a:hover{color:#f2e9d8}.hero img{position:absolute;inset:0;height:100%;z-index:0}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#142c20dc,transparent 90%);z-index:1}.hero .breadcrumbs,.hero>span{position:relative;z-index:2}
 .perspective{padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:10px;gap:4px}.perspective .place-label{font:1.2rem Georgia,serif;margin-right:auto}.perspective a{min-height:36px}.perspective a{background:#efeee4;border:1px solid var(--line)}.perspective a[aria-current]{background:#dce7d4}
 .shell{display:grid;grid-template-columns:minmax(150px, .75fr) minmax(0,2.65fr) minmax(215px,1fr);gap:16px;align-items:start}
 .shell>*{min-width:0}.left,.desk,.centre article,.entry{padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.centre article{padding:20px}
@@ -62,8 +65,55 @@ a[aria-current]{background:#dce7d4;font-weight:700}.mast nav{gap:4px}.hero{isola
 .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0!important;gap:7px}.flow li{padding:10px;background:#e5ecdd;border-top:3px solid #769579}
 .split{display:flex;height:15px;background:#ae8765;border-radius:6px;overflow:hidden}.split span:first-child{background:#466b59}.split span:nth-child(2){background:#7e9f7d}
 .skip{position:absolute;left:12px;top:-100px;background:white;padding:10px}.skip:focus{top:8px;z-index:4}
-@media(max-width:950px){.shell{grid-template-columns:minmax(0,2.3fr) minmax(185px,1fr)}.left{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:8px 12px}.left img,.left .kicker{display:none}.left h2{margin:0}.left nav{display:flex;gap:12px;flex-wrap:wrap}.left nav a{border:0;padding:4px 0}.mast,.frame{padding-inline:16px}.hero{min-height:94px}}
-@media(max-width:580px){.shell{display:flex;flex-direction:column}.shell>*{width:100%}.left img{display:none}.left nav{gap:0 10px}.deck,.flow{grid-template-columns:1fr}.mast,.frame{padding-inline:10px}.hero{min-height:75px}}
+/* Aviation Silver · perspective shell, adapted to usable container width. */
+.frame{container-type:inline-size}
+.shell{grid-template-columns:minmax(150px,18fr) minmax(0,58fr) minmax(205px,24fr)}
+.centre{container-type:inline-size}
+.centre h1{font-size:clamp(1.9rem,6.3cqi,2.8rem);text-wrap:balance;overflow-wrap:break-word}
+.centre h2{font-size:clamp(1.2rem,4.4cqi,1.6rem)}
+.shell article,.entry,.desk,.left{overflow-wrap:break-word}
+.centre .entry,.m-worlds .m-card{min-width:0}
+.bars li{grid-template-columns:minmax(7rem,1.4fr) minmax(0,2fr) minmax(3.7rem,max-content)}
+.bars strong{text-align:right;font-variant-numeric:tabular-nums}
+.measure-strip div{min-width:0;overflow-wrap:anywhere}.measure-strip strong{font-size:clamp(1.08rem,4cqi,1.65rem)}
+.desk-jump{display:none}.centre form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.centre button,.centre select{font:inherit;color:inherit;border:1px solid var(--line);background:#e5ecdd;padding:7px;border-radius:4px;max-width:100%}
+.gva-map{display:flex;gap:3px;height:2rem;border-radius:5px;overflow:hidden;margin:12px 0 4px}
+.gva-map span{min-width:2px}.gva-map span:nth-child(1){background:#476d56}.gva-map span:nth-child(2){background:#7b977d}
+.gva-map span:nth-child(3){background:#af986b}.gva-map span:nth-child(4){background:#b2bb92}
+.gva-legend{display:flex;flex-wrap:wrap;gap:8px 14px;padding:0;list-style:none}
+.gva-legend a{display:inline-block;padding:6px 0}.gva-legend strong{font-variant-numeric:tabular-nums}
+.gva-legend li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;background:#476d56}
+.gva-legend li:nth-child(2)::before{background:#7b977d}.gva-legend li:nth-child(3)::before{background:#af986b}.gva-legend li:nth-child(4)::before{background:#b2bb92}
+.left nav a[aria-current]{color:#244c3c;background:#dce7d4;border-radius:4px;padding-left:6px}
+@container (max-width:900px){
+ .shell{grid-template-columns:minmax(0,1fr) minmax(190px,28%)}
+ .left{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:8px 10px}
+ .left img,.left .kicker,.left h2{display:none}.left nav{display:flex;flex-wrap:wrap;gap:4px 9px}
+ .left nav a{padding:7px 4px;border:0}.hero{min-height:94px}
+}
+@container (max-width:735px){
+ .shell{grid-template-columns:minmax(0,1fr)}
+ .desk-jump{display:inline-block;margin-left:auto}.desk{grid-column:1}
+}
+@container (max-width:550px){.hero{min-height:80px}.centre article{padding:12px}.deck,.flow{grid-template-columns:1fr}.gva-legend{gap:3px 10px}}
+@container (max-width:350px){
+ .bars li{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(3.1rem,max-content);gap:5px}
+ .measure-strip{grid-template-columns:1fr}.measure-strip div{display:flex;gap:10px;align-items:center}
+}
+@media(max-width:700px){.mast,.frame{padding-inline:12px}.brand-strap{display:none}.mast nav{order:3;width:100%}.mast nav a{padding:6px 8px}}
+@media print{
+ @page{margin:13mm}
+ body{background:white;font-size:10pt;color:#172d22}
+ .mast,.frame{max-width:none;margin:0;padding:0}.frame,.centre{container-type:normal}
+ .mast nav,.flora-link,.skip,.desk-jump,.left,.perspective a:not([aria-current]){display:none!important}
+ .hero{min-height:70px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .shell{display:block}.centre h1,.m-home h1{font-size:24pt}.centre h2{font-size:15pt}
+ .centre article,.desk,.m-card,.m-small{break-inside:avoid;background:white}.hero .breadcrumbs a,.hero .breadcrumbs,.hero span{color:white}
+ .desk{margin-top:10mm}.gva-map,.gva-legend,.bars,.measure-strip{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .home-hero,.m-hero{min-height:140px}.m-hero-art,.m-card-art{min-height:100px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .m-worlds,.m-lower{grid-template-columns:repeat(2,minmax(0,1fr))}.deck{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 """
 
 
@@ -79,9 +129,10 @@ def _art(name):
 def _document(title, body, current):
     links = (('/', 'Home'), (ROOT, 'Explore'), ('/mundara/scenarios', 'Scenario Lab'), ('/mundara/growth', 'Growth'))
     nav = ''.join(_link(url, label, url == current) for url, label in links)
+    home_style = (Path(__file__).with_name('mundara_art') / 'home.css').read_text() if current == '/' else ''
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
-    <style>{STYLE}</style></head><body><a class="skip" href="#content">Skip to intelligence</a>
+    <style>{STYLE}{home_style}</style></head><body><a class="skip" href="#content">Skip to intelligence</a>
     <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span><nav aria-label="Primary">{nav}</nav>
     <span class="flora-link">{_link('/flora', 'Flora tools')}</span></header><div class="frame">{body}</div></body></html>"""
 
@@ -96,7 +147,7 @@ def _deck(rows):
 def _desk(take, why, challenge, watch, question, evidence):
     rows = (('What matters', take), ('Why it matters', why), ('Challenge the conclusion', challenge),
             ('What to watch', watch), ('Next question', question))
-    return '<aside class="desk" aria-labelledby="desk-title"><h2 id="desk-title">Intelligence Desk</h2><dl>' + ''.join(
+    return '<aside class="desk" id="intelligence-desk" aria-labelledby="desk-title"><h2 id="desk-title">Intelligence Desk</h2><dl>' + ''.join(
         f'<dt>{label}</dt><dd>{e(value)}</dd>' for label, value in rows
     ) + '</dl><details><summary>Supporting evidence</summary>' + evidence + '</details></aside>'
 
@@ -116,10 +167,68 @@ def _flow(*steps):
     return '<ol class="flow">' + ''.join(f'<li>{e(step)}</li>' for step in steps) + '</ol>'
 
 
-def _country(view):
+OUTPUT_GROUPS = (
+    ('services', 'Services', 'GHIJKLMNOPQRST'),
+    ('production', 'Production', 'BCDE'),
+    ('construction', 'Construction', 'F'),
+    ('agriculture', 'Agriculture & fishing', 'A'),
+)
+COUNTRY_TOPICS = {
+    'landscape': (('structure', 'Economic structure'), ('industries', 'Industry landscape'))
+                 + tuple((key, label) for key, label, _ in OUTPUT_GROUPS),
+    'forces': (('economic', 'Growth and demand'), ('technological', 'Technology'),
+               ('legal', 'Regulation'), ('environmental', 'Climate and energy')),
+    'inside': (('flows', 'Income and demand'), ('infrastructure', 'Infrastructure dependencies')),
+    'opportunities': (('power', 'Power and capacity'), ('resilience', 'Resilience and reporting')),
+}
+
+
+LOCAL_TOPICS = {
+    (BANKING, 'inside'): (('payments', 'Payments and controls'),),
+    (BANKING + '/lloyds', 'landscape'): (('divisions', 'Divisional returns'), ('funding', 'Customer funding')),
+    (AVIATION, 'landscape'): (('economics', 'Industry economics'), ('capacity', 'Capacity and demand')),
+    (AVIATION + '/easyjet', 'landscape'): (('fleet', 'Fleet'), ('network', 'Network')),
+    (ENERGY, 'forces'): (('allowance', 'Regulatory allowance'),),
+    (GRID, 'landscape'): (('investment', 'Investment reconciliation'),),
+}
+
+
+def _topics(path, view):
+    return COUNTRY_TOPICS[view] if path == ROOT else LOCAL_TOPICS.get((path, view), ())
+
+
+def valid_topic(path, view, topic):
+    return topic is None or (view in VIEWS and topic in dict(_topics(path, view)))
+
+
+def _topic_url(view, key, path=ROOT):
+    return path + '?view=' + view + '&topic=' + key
+
+
+def _output_map(districts):
+    groups = [(key, label, sum(row['weight_per_thousand'] for row in districts if row['sic'] in sections))
+              for key, label, sections in OUTPUT_GROUPS]
+    bands = ''.join(f'<span style="flex:{weight}"></span>' for _, _, weight in groups)
+    legend = ''.join('<li>' + _link(_topic_url('landscape', key), f'{label} {weight / 10:.1f}%') + '</li>'
+                     for key, label, weight in groups)
+    return f"""<article id="structure"><h2>Where the UK creates value</h2>
+    <figure><figcaption>Share of UK GVA · 2024 · current basic prices</figcaption>
+    <div class="gva-map" aria-hidden="true">{bands}</div><ul class="gva-legend">{legend}</ul></figure>
+    <small>Groups sum the published rounded SIC weights. The shares can exceed 100% in total due to rounding.</small></article>"""
+
+
+def _output_rows(rows):
+    bars = []
+    for row in rows:
+        share = row['weight_per_thousand'] / 10
+        label = e(row['label'], quote=True)
+        bars.append(f'<li><span>{label}</span><meter min="0" max="20" value="{share}" aria-label="{label} share of UK GVA"></meter><strong>{share:.1f}%</strong></li>')
+    return '<ul class="bars">' + ''.join(bars) + '</ul>'
+
+
+def _country(view, topic=None):
     data = visual_v2.basis()
     growth = data['growth']
-    total = data['display_total']
     districts = sorted(data['districts'], key=lambda row: row['weight_per_thousand'], reverse=True)
     evidence = _sources(data['sources']) + '<p>' + _link('/visual-v2?market=GB', 'Full national accounts view') + '</p>'
     if view == 'landscape':
@@ -127,32 +236,72 @@ def _country(view):
         if agenda.fingerprint(data) != agenda._pins().get('existing_economy'):
             title = 'National accounts temporarily unavailable'
             return title, _deck(INDUSTRIES), _desk(title, 'The underlying data revision needs review.', 'No figures are shown for an unrecognised dataset.', 'A reviewed ONS revision.', 'Which industry do you want to explore?', evidence)
-        bars = [f'<li><span>{e(row["label"])}</span><meter min="0" max="20" value="{row["weight_per_thousand"] / 10}" aria-label="{e(row["label"],quote=True)} share of UK GVA"></meter><strong>{row["weight_per_thousand"] / 10:.1f}%</strong></li>' for row in districts]
-        top, remaining = ''.join(bars[:7]), ''.join(bars[7:])
-        main = f"""<div class="metrics"><div><strong>{e(total)}</strong><br>2024 UK GVA · current basic prices</div>
+        if topic == 'industries':
+            title = 'One economy, different operating models'
+            return title, _deck(INDUSTRIES) + _output_map(districts), _desk(
+                'Each industry turns different inputs into value.', 'A shared shock can affect margins, capacity and demand in different ways.',
+                'Broad SIC sections do not measure the smaller industries shown here.', 'Whether a change is shared or specific to an industry.',
+                'Which operating model makes the change commercially important?', evidence)
+        selected = next(((label, sections) for key, label, sections in OUTPUT_GROUPS if key == topic), None)
+        if selected:
+            label, sections = selected
+            rows = [row for row in districts if row['sic'] in sections]
+            main = f'<article><h2>Contribution by SIC section</h2><p>Percentage of UK GVA, 2024, at current basic prices.</p>{_output_rows(rows)}</article>'
+            children = {'services': INDUSTRIES[:2] + INDUSTRIES[3:], 'production': INDUSTRIES[2:3]}
+            main += _deck(children.get(topic, ()))
+            return label, main + _output_map(districts), _desk(
+                f'{label} is one part of UK value added.', 'The section breakdown identifies where activity is concentrated.',
+                'A large share of current-price output does not establish faster growth or higher productivity.',
+                'Volume changes and revised national accounts.', 'Which section has the most exposure to the change you are investigating?', evidence)
+        main = f"""<div class="metrics"><div><strong>{e(data['display_total'])}</strong><br>2024 UK GVA · current basic prices</div>
         <div><strong>{growth['value_pct']:.1f}%</strong><br>Real GDP change · {e(growth['period'])}<br><small>vs {e(growth['comparison'])}</small></div></div>
-        <article id="structure"><h2>Where the UK creates value</h2><p>Industry shares of 2024 UK GVA. Bars use the same scale.</p>
-        <ul class="bars">{top}</ul><details><summary>All industry contributions</summary><ul class="bars">{remaining}</ul></details></article><h2 id="industries">Explore the industries</h2>{_deck(INDUSTRIES)}"""
+        {_output_map(districts)}<h2>Explore the industries</h2>{_deck(INDUSTRIES)}
+        <details><summary>All industry contributions</summary>{_output_rows(districts)}</details>"""
         desk = ('The output base is broad and recent growth was services-led.', 'Sector mix gives a better starting point for commercial questions than the national average.',
                 'The GDP growth period and GVA structure year differ. Broad sectors are wider than the industry twins.',
                 'Whether output growth spreads to production and construction.', 'Which part of a customer’s market is actually growing?')
         return 'The shape of the UK economy', main, _desk(*desk, evidence)
     if view == 'forces':
-        factors = [(key, visual_v2.insight(key)) for key in ('economic', 'technological', 'legal', 'environmental')]
-        main = ''.join(f'<article id="{key}"><h2>{e(item["title"])}</h2><p>{e(item["text"])}</p><p>{e(item["effect"])}</p><details><summary>Evidence and limits</summary><p>{e(item["details"])}</p>{_sources(item["sources"])}</details></article>' for key, item in factors)
+        keys = (topic,) if topic else tuple(key for key, _ in COUNTRY_TOPICS['forces'])
+        factors = [(key, visual_v2.insight(key)) for key in keys]
+        main = ''.join(f'<article><h2>{e(item["title"])}</h2><p>{e(item["text"])}</p><p>{e(item["effect"])}</p><details><summary>Evidence and limits</summary><p>{e(item["details"])}</p>{_sources(item["sources"])}</details></article>' for key, item in factors)
         main += _flow('Order and demand outlook', 'Capacity or resilience constraint', 'Enterprise decision to investigate')
+        if topic:
+            item = factors[0][1]
+            return dict(COUNTRY_TOPICS['forces'])[topic], main, _desk(
+                item['title'], item['effect'], item['details'], 'A dated change in obligations, exposure or operating outcomes.',
+                'Which industry or enterprise has evidence of this effect?', _sources(item['sources']))
         desk = ('Growth and resilience pressures reach different enterprises through different channels.', 'A capacity bottleneck and a demand shortfall imply different commercial responses.',
                 'An aggregate movement establishes no enterprise impact.', 'Policy timing and actual capacity evidence.', 'Which dependency would first constrain delivery?')
         return 'What is changing the UK?', main, _desk(*desk, evidence)
+
     if view == 'inside':
         main = _article('Production creates income', 'Businesses create value added from labour, capital and intermediate inputs. Industry GVA shows where that activity takes place.') + _flow('Production and services', 'Household and business income', 'Demand and investment')
-        main += _article('Infrastructure changes what can be delivered', 'Energy and connectivity underpin business activity. Test dependencies at site and project level before assuming that a national constraint applies.') + _deck(INDUSTRIES)
+        infrastructure = _article('Infrastructure changes what can be delivered', 'Energy and connectivity underpin business activity. Test dependencies at site and project level before assuming that a national constraint applies.') + _deck(INDUSTRIES)
+        if topic == 'infrastructure':
+            return 'Infrastructure dependencies', infrastructure + _flow('Energy supply', 'Digital infrastructure', 'Service delivery'), _desk(
+                'Electricity and connectivity can constrain a delivery timetable.', 'The bottleneck can sit outside the end customer’s own estate.',
+                'A national dependency does not establish a constraint at a named site.', 'Connection and commissioning dates.',
+                'Which specific service or site depends on the milestone?', _link(ENERGY+'?view=inside', 'Inspect the energy operating mechanism'))
+        if topic != 'flows':
+            main += infrastructure
         desk = ('The economy connects through demand, financing and shared infrastructure.', 'A limit at an upstream supplier can affect industries that do not buy directly from it.',
                 'The flows describe mechanisms. They are not quantified input–output or company relationships.',
                 'Named investment projects, financing decisions and delivery dates.', 'Which upstream milestone controls a customer’s timetable?')
         return 'How the UK economy works', main, _desk(*desk, evidence)
     main = _article('Power and digital capacity', 'Grid investment and demand for reliable connectivity form a research lead. Validate geography, commissioning dates, demand and the buyer before drawing a commercial conclusion.')
-    main += _article('Resilience and reporting', 'Policy and sector evidence point to changes worth investigating. Establish the effective obligations, affected workflow and incumbent capability.')
+    resilience = _article('Resilience and reporting', 'Policy and sector evidence point to changes worth investigating. Establish the effective obligations, affected workflow and incumbent capability.')
+    if topic == 'resilience':
+        return 'Resilience and reporting', resilience + _deck(INDUSTRIES[:2]), _desk(
+            'Identify the regulation and its reporting scope.', 'An effective date changes planning only for organisations and workflows it covers.',
+            'A rule establishes no unmet need or open procurement.', 'A named organisation’s published readiness or delivery plan.',
+            'What requirement is new, and which existing capability addresses it?', _link(_topic_url('forces', 'legal'), 'Inspect the UK regulatory context'))
+    if topic == 'power':
+        return 'Power and digital capacity', main + _deck(INDUSTRIES[2:]), _desk(
+            'An infrastructure milestone can govern when demand is serviceable.', 'Dates and location determine whether the constraint matters commercially.',
+            'A company investment figure is not a site connection commitment.', 'Published connection timing and the named operator.',
+            'Which location and customer decision are linked?', _link(ENERGY+'?view=opportunities', 'Investigate network project signals'))
+    main += resilience
     main += _flow('Research lead: plausible issue', 'Buying signal: evidenced action', 'Qualified opportunity: governed in Flora') + _deck(INDUSTRIES)
     desk = ('Power availability and operational resilience warrant targeted investigation.', 'The value comes from validating a specific decision and its constraints.',
             'An announced programme or policy is insufficient to establish buying intent.',
@@ -223,7 +372,7 @@ def _eligible_industry_facts(place, model, view):
     )[:4]
 
 
-def _sector(path, place, view):
+def _sector(path, place, view, topic=None):
     model = ECONOMIC_MODELS[place.domain]
     if view == 'opportunities':
         title = 'Which change is still open?'
@@ -236,6 +385,30 @@ def _sector(path, place, view):
         facts = _industry_facts(place, model, view)
     except (ValueError, OSError, KeyError, PermissionError):
         facts = ()
+    focused = {
+        'fleet': ('Fleet availability', 'Fleet size is one input to deployable capacity. Maintenance, crew and aircraft configuration help determine usable seats.', '356 aircraft'),
+        'network': ('Network planning', 'Route count describes network breadth. Check frequency, seasonality and route contribution before inferring market strength.', '1,202 routes'),
+        'capacity': ('Airport capacity and passenger demand', 'Airport passenger journeys describe throughput. Slots and turnaround determine when airlines can serve that demand.', '302m passenger journeys'),
+        'funding': ('Customer funding', 'Deposit balances help fund lending. The cost, mix and stability of those balances matter for margin and liquidity.', 'deposits'),
+        'payments': ('Payments and controls', 'A payment moves from initiation through authorisation and settlement. Exceptions, fraud controls and third-party reporting affect service continuity.', 'reporting'),
+    }.get(topic)
+    if focused:
+        title, text, marker = focused
+        selected = [item for item in facts if marker.casefold() in item.text.casefold()]
+        proof = ''.join(presentation.render(item, compact=True) for item in selected)
+        main = _article(title, text) + '<article><h2>Reported evidence</h2>' + (proof or '<p>There is no eligible disclosure for this topic.</p>') + '</article>'
+        return title, main + _deck([('Detailed Flora analysis', _detail(place, view), 'Continue in the existing operating view')]), _desk(
+            title, text, 'The measure or policy applies only to its named scope and period.',
+            'Evidence of operating performance, timing or changes in exposure.', model['question'],
+            proof or _link(_detail(place, view), 'Inspect existing Flora analysis'))
+    if topic == 'divisions':
+        title = 'Divisional returns'
+        comparison = _lloyds_comparisons() or '<p>The comparable reported division figures are currently unavailable.</p>'
+        return title, comparison, _desk(
+            'The businesses earn returns on different models.', 'A group result can mask different performance across operating segments.',
+            'The comparison uses underlying profit before tax for the same half year. It does not measure statutory profit or risk-adjusted returns.',
+            'Income, operating costs and impairment by division.', 'Which line explains the principal difference?',
+            _link('/enterprises/lloyds?stream=landscape&focus=economics&detail=divisions', 'Inspect the financial reconciliation'))
     facts_html = ''.join(presentation.render(item, compact=True) for item in facts)
     main = f'<article id="mechanism"><h2>{e(title)}</h2><p>{e(text)}</p>{_flow(*steps)}</article>'
     if place.enterprise and place.domain == 'banking' and view == 'landscape':
@@ -329,7 +502,7 @@ def _detail(place, view):
     return place.detail
 
 
-def _energy(path, view):
+def _energy(path, view, topic=None):
     company, policy = investment(public=True)
     evidence = _evidence(company, policy, public=True)
     enterprise = path == GRID
@@ -349,6 +522,17 @@ def _energy(path, view):
         main += _flow('Identify the site', 'Check the network milestone', 'Confirm buying intent separately')
     else:
         main = _company(company)
+    if topic == 'allowance':
+        return 'Regulatory allowance', _policy(policy) + evidence, _desk(
+            'The allowance applies to specified Great Britain activities.', 'Allowances and delivery milestones answer different questions.',
+            'The allowance does not measure either National Grid actuals or industry-wide expenditure.',
+            'Operator milestones and the scope of future decisions.', 'Which regulated activity covers the asset?',
+            evidence.replace('id="evidence"', 'id="desk-evidence"'))
+    if topic == 'investment':
+        return 'Investment reconciliation', _company(company) + evidence, _desk(
+            'The reported UK segments are part of Group capital investment.', 'The reconciliation separates UK network investment from the other Group segments.',
+            'The figures cover one company and one six-month period.', 'The equivalent-period movement in each UK segment.',
+            'Which segment explains the change, and what operational outcome followed?', evidence.replace('id="evidence"', 'id="desk-evidence"'))
     if not enterprise:
         main += _deck([('Explore National Grid', GRID + '?view=' + view, 'See the operator’s reported investment and its scope')])
     main += evidence
@@ -362,30 +546,25 @@ def _energy(path, view):
 
 def _section_links(path, place, view):
     if path == ROOT:
-        if view == 'landscape':
-            return (('#structure', 'Economic structure'), ('#industries', 'Industry landscape'),
-                    ('/visual-v2?market=GB', 'National accounts'), ('/macro?market=GB', 'Economic context'))
-        if view == 'forces':
-            return (('#economic', 'Growth and demand'), ('#technological', 'Technology'),
-                    ('#legal', 'Regulation'), ('#environmental', 'Climate and energy'))
-        return tuple((url, label) for label, url, _ in INDUSTRIES)
-    links = [(place.parent, PLACES[place.parent].title)]
+        return tuple((_topic_url(view, key), label) for key, label in COUNTRY_TOPICS[view])
+    links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)]
+    links.append((place.parent, PLACES[place.parent].title))
     links.extend((route + '?view=' + view, child.title) for route, child in PLACES.items() if child.parent == path)
     if place.detail:
         links.append((_detail(place, view), 'Detailed Flora analysis'))
     return links
 
 
-def render(path, view='landscape'):
+def render(path, view='landscape', topic=None):
     place = PLACES[path]
     if path == ROOT:
-        title, main, desk = _country(view)
+        title, main, desk = _country(view, topic)
     elif path == TELECOM:
         title, main, desk = _telecommunications(view)
     elif place.domain:
-        title, main, desk = _sector(path, place, view)
+        title, main, desk = _sector(path, place, view, topic)
     else:
-        title, main, desk = _energy(path, view)
+        title, main, desk = _energy(path, view, topic)
     crumbs = [('Home', '/')]
     if path != ROOT:
         crumbs.append(('United Kingdom', ROOT))
@@ -393,38 +572,78 @@ def render(path, view='landscape'):
         crumbs.append((PLACES[place.parent].title, place.parent))
     trail = ' <span aria-hidden="true">/</span> '.join(_link(url, label) for label, url in crumbs) + ' / ' + e(place.title)
     tabs = ''.join(_link(path + '?view=' + key, label, key == view) for key, label in VIEWS.items())
-    side = ''.join(_link(url, label) for url, label in _section_links(path, place, view))
+    side = ''.join(_link(url, label, topic is not None and url == _topic_url(view, topic, path))
+                   for url, label in _section_links(path, place, view))
     side_art = f'aviation-{view}' if path == AVIATION and view != 'forces' else place.art
-    body = f"""<div class="hero">{_art(place.art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>
+    banner_art = 'home' if path == ROOT else place.art
+    body = f"""<div class="hero">{_art(banner_art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>
     <nav class="perspective" aria-label="Perspectives"><span class="place-label">{e(place.title)}</span>{tabs}</nav><div class="shell">
     <aside class="left" aria-label="Context">{_art(side_art)}<p class="kicker">{e(VIEWS[view])}</p>
     <h2>{e(place.title)}</h2><nav aria-label="Related intelligence">{side}</nav><details><summary>Tools Library</summary>
-    <p>{_link('/mundara/scenarios', 'Scenario Lab')}</p><p>{_link('/macro?market=GB', 'UK macro context')}</p></details></aside>
+    <p>{_link('/mundara/scenarios', 'Scenario Lab')}</p><p>{_link('/macro?market=GB', 'UK macro context')}</p></details><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
     <main class="centre" id="content" tabindex="-1"><p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
     {desk}</div>"""
     return _document(place.title, body, ROOT)
 
 
 def home():
-    cards = (
-        ('banking', 'Banking', 'The flow of money', 'How banks create value, serve customers and respond to economic change.', BANKING, 'Lloyds', BANKING+'/lloyds'),
-        ('aviation', 'Aviation', 'A world in motion', 'Airline economics, travel, operations and the forces that connect them.', AVIATION, 'easyJet', AVIATION+'/easyjet'),
+    world_cards = (
+        ('banking', 'Banking', 'The flow of money', 'Discover how banks create value, serve households and businesses, and respond to economic change.', BANKING, 'Lloyds', BANKING+'/lloyds'),
+        ('aviation', 'Aviation', 'A world in motion', 'Explore airline economics, travel, operations and the forces that connect them.', AVIATION, 'easyJet', AVIATION+'/easyjet'),
     )
-    illustrated = ''.join(
-        f'<article class="entry">{_art(art)}<div class="home-card-copy"><p class="kicker">United Kingdom · {sector}</p>'
-        f'<h3>{title}</h3><p>{description}</p>{_link(industry, "Explore " + sector)}'
-        f'{_link(enterprise, "Explore " + company)}</div></article>'
-        for art, sector, title, description, industry, company, enterprise in cards
+    cards = ''.join(
+        f'<article class="m-card"><img class="m-card-art" src="/mundara/art/{art}" alt="">'
+        f'<div class="m-card-copy"><div class="m-kicker">United Kingdom · {sector}</div><h3>{title}</h3><p>{desc}</p>'
+        f'<a class="m-jump" href="{route}">Explore {sector} <span aria-hidden="true">→</span></a>'
+        f'<a class="m-jump" href="{entity_route}">Explore {entity} <span aria-hidden="true">→</span></a></div></article>'
+        for art, sector, title, desc, route, entity, entity_route in world_cards
     )
-    body = f"""<main id="content" tabindex="-1"><section class="home-hero">
-    <p class="kicker">Your window into the economic world</p><h1>Understand today.<br>Explore tomorrow.</h1>
-    <p>A living model of the economic world.</p><a class="cta" href="{ROOT}">Explore the economic world →</a></section>
-    <section class="home-section"><p class="kicker">Explore</p><h2>Discover how the world works</h2>
-    <div class="deck home-cards">{illustrated}</div>{_deck(INDUSTRIES[2:])}</section></main>"""
+    body = f"""<main class="m-home" id="content" tabindex="-1"><div class="m-wrap">
+    <section class="m-hero"><div class="m-hero-copy"><div class="m-kicker">Your window into the economic world</div>
+    <h1>Understand today.<br>Explore tomorrow.</h1><p>A living model of the economic world. Explore the connections between economies, industries and enterprises.</p>
+    <a class="m-cta" href="{ROOT}">Explore the economic world →</a></div>
+    <div class="m-hero-art"><img src="/mundara/art/home" alt="Watercolour of a connected economy"></div></section>
+    <div class="m-heading"><div><div class="m-kicker">Explore</div><h2>Discover how the world works</h2></div><p>Start with the United Kingdom</p></div>
+    <div class="m-worlds">{cards}</div>
+    <div class="m-lower">
+    <article class="m-small"><div class="m-kicker">What's changing?</div><h3>Look beyond the headlines</h3>
+    <p>Track changes in UK demand, technology, regulation and energy.</p><a class="m-jump" href="{ROOT}?view=forces">Explore the forces →</a></article>
+    <article class="m-small"><div class="m-kicker">Scenario Lab</div><h3>What if?</h3><p>Trace how a change could travel through industries and reach an enterprise.</p>
+    <a class="m-jump" href="/mundara/scenarios">Explore tomorrow →</a></article>
+    <article class="m-small"><div class="m-kicker">Commercial intelligence</div><h3>Mundara Growth</h3>
+    <p>Investigate what is changing and establish where there is an open commercial decision.</p>
+    <a class="m-jump" href="/mundara/growth">Enter Growth →</a></article></div>
+    <div class="m-heading"><h2>More UK industries</h2></div>{_deck(INDUSTRIES[2:])}</div></main>"""
     return _document('Home', body, '/')
 
 
-def workbench(path):
+def _margin_scenario(cost):
+    from .research_intelligence.model import load_assessment
+    from .supabase_identity import public_read
+
+    with public_read():
+        try:
+            data = load_assessment('aviation')
+            claim = next(row for row in data['claims'] if row['id'] == 'AV-ECON')
+            item = presentation.claim_view(data, claim)
+        except (OSError, ValueError, KeyError, StopIteration):
+            item = None
+    if not item or not presentation.eligible(item) or '2.0% net margin' not in item.text:
+        return _article('Cost sensitivity', 'The source forecast needed for this scenario is unavailable.')
+    result = Decimal('2.0') - Decimal(cost)
+    options = ''.join(f'<option value="{key}"{" selected" if key == cost else ""}>{key} percentage points</option>'
+                      for key in COST_SHOCKS)
+    return f"""<article><h2>How much of the margin could a cost increase absorb?</h2>
+    <form action="/mundara/scenarios" method="get"><label for="cost-shock">Cost increase as a share of revenue</label>
+    <select name="cost" id="cost-shock">{options}</select> <button type="submit">Run scenario</button></form>
+    <div class="measure-strip"><div><strong>2.0%</strong>Forecast net margin</div><div><strong>{e(cost)} pp</strong>Assumed cost increase</div>
+    <div><strong>{result:.1f}%</strong>Illustrative net margin</div></div>
+    <p>Global airlines, 2026 IATA June forecast. Subtract the cost increase from the starting margin, holding revenue, tax and other costs fixed.</p>
+    <p>A sensitivity illustration. Carrier mix, repricing, tax and changes in demand can alter the outcome.</p>
+    {presentation.render(item, compact=True)}</article>"""
+
+
+def workbench(path, cost='1'):
     growth = path.endswith('/growth')
     title = 'Growth' if growth else 'Scenario Lab'
     if growth:
@@ -434,6 +653,7 @@ def workbench(path):
         centre += '<p>' + _link('/flora/sales/pipeline', 'Open private Pipeline') + '</p>'
     else:
         centre = _article('Explore how pressure could travel', 'Use the existing macro analysis to compare exposures and inspect the evidence. These are conditional transmission paths.')
+        centre += _margin_scenario(cost)
         centre += _deck([
             ('UK macro scenario explorer', '/macro?market=GB', 'Select a force, industry and offering to trace effects'),
             ('National forces', ROOT + '?view=forces', 'Inspect the source basis and limits of each pressure'),

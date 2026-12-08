@@ -33,6 +33,14 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 assert f'href="{route}"'.encode() in home
                 assert request(route)[0] == 200
             assert b'The shape of the UK economy' in request('/flora')[2]
+            for story in (b'Look beyond the headlines', b'What if?', b'Mundara Growth'):
+                assert story in home
+            assert b'Contribution by SIC section' in request(experience.ROOT + '?topic=production')[2]
+            assert b'Illustrative net margin' in request('/mundara/scenarios?cost=1.5')[2]
+            assert b'0.5%' in request('/mundara/scenarios?cost=1.5')[2]
+            assert b'Investment reconciliation' in request(experience.GRID + '?topic=investment')[2]
+            assert request(experience.ROOT + '?view=forces&topic=production')[0] == 403
+            assert request('/mundara/scenarios?cost=99')[0] == 403
             status, _, catalogue = request('/industries')
             assert status == 200
             assert b'href="/mundara/uk"' in catalogue

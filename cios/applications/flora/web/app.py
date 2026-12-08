@@ -191,10 +191,11 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                     self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
                 else:
                     if parsed.path in mundara_experience.PLACES:
-                        view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
-                        body = mundara_experience.render(parsed.path, view)
+                        selection = dict(parse_qsl(parsed.query))
+                        body = mundara_experience.render(parsed.path, selection.get('view', 'landscape'), selection.get('topic'))
                     elif parsed.path in {'/mundara/scenarios', '/mundara/growth'}:
-                        body = mundara_experience.workbench(parsed.path)
+                        cost = dict(parse_qsl(parsed.query)).get('cost', '1')
+                        body = mundara_experience.workbench(parsed.path, cost)
                     else:
                         self.send_error(404, 'Mundara view unavailable')
                         return

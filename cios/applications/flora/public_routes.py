@@ -69,8 +69,9 @@ def public_route_catalog(include_owner_inspection=False):
     add(('/flora/banking/explorer',), 'industry_page', 'Repository BANKS public-source fixtures; conceptual ecosystem only')
     from .mundara_experience import PLACES
     from .mundara_views import ART_ROUTES
-    add(PLACES, 'mundara_journey', 'Approved public Source-backed investment facts', ('view',))
-    add(('/mundara/scenarios', '/mundara/growth'), 'mundara_workbench', 'Public macro and research navigation only')
+    add(PLACES, 'mundara_journey', 'Approved public Source-backed investment facts', ('view','topic'))
+    add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost',))
+    add(('/mundara/growth',), 'mundara_workbench', 'Public research navigation only')
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
     technology_reading_paths = ('','/district','/participants','/enterprise','/operating-model')
@@ -207,7 +208,14 @@ def _request_target(target, catalog):
             return False
         if policy.handler == 'mundara_journey':
             from .mundara_views import VIEWS
-            if any(value not in VIEWS for _, value in pairs):
+            from .mundara_experience import valid_topic
+            selection = dict(pairs)
+            view = selection.get('view', 'landscape')
+            if view not in VIEWS or not valid_topic(parts.path, view, selection.get('topic')):
+                return False
+        if parts.path == '/mundara/scenarios':
+            from .mundara_experience import COST_SHOCKS
+            if any(value not in COST_SHOCKS for _, value in pairs):
                 return False
         if any(k=='reading' and v not in {'facts','insight'} for k,v in pairs):
             return False

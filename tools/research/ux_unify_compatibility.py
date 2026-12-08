@@ -142,7 +142,13 @@ MUNDARA_EXPERIENCE_BASE = '2994721816c13bd59660f66b654d950eb246877c'
 MUNDARA_EXPERIENCE_PINS = {'cios/applications/flora/web/app.py': 'c7d3a9ce1e43a975f273dafb564d3f927faeebb070ad1c2583fe736f5025b3af', 'cios/applications/flora/public_routes.py': 'fea614570d178d0d2872b0ac2530eae934bc09ed927beefb5b5048e1b91274cc'}
 
 
+MUNDARA_COMPONENT_BASE = 'd37e314e7f0055366c5d97c28e7eecf05864c697'
+MUNDARA_COMPONENT_PINS = {'cios/applications/flora/web/app.py': '675a7ad4e5917e92a67bc5faa33510d4eb8a43fd9c2242c6d8e9e80a6b734ce5', 'cios/applications/flora/public_routes.py': 'd961e928e5008e05e7dc6dc7438051ccbe04ed5aada180199792c2b7b9a17e2f'}
+
+
 def mundara_public_predecessor(root, path, current):
+    if sha256(current).hexdigest() == MUNDARA_COMPONENT_PINS.get(path):
+        current = subprocess.check_output(['git', 'show', f'{MUNDARA_COMPONENT_BASE}:{path}'], cwd=root)
     if sha256(current).hexdigest() == MUNDARA_EXPERIENCE_PINS.get(path):
         current = subprocess.check_output(['git', 'show', f'{MUNDARA_EXPERIENCE_BASE}:{path}'], cwd=root)
     if sha256(current).hexdigest() == MUNDARA_PUBLIC_PINS.get(path):
