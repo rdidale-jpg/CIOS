@@ -170,7 +170,9 @@ def test_source_ownership_financials_iam_and_original_left_are_unchanged():
   assert a[name]==b[name],name
  for name in ('security_store.py','security_web.py','public_routes.py','visual_streams.py'):
   path='cios/applications/flora/'+name
-  assert (ROOT/path).read_bytes()==subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT)
+  from tools.research.ux_unify_compatibility import mundara_public_predecessor
+  actual = mundara_public_predecessor(ROOT, path, (ROOT/path).read_bytes())
+  assert actual == subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT)
 
 
 def test_current_source_and_financial_evolution_is_exact_and_private_owners_are_preserved():

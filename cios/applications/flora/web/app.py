@@ -151,7 +151,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 return
             self.send_response(200)
             self.send_header("Content-Type", content_type)
-            if parsed.path in {'/enterprises/lloyds', '/enterprises/lloyds/legacy', '/enterprises/lloyds/preview/gold', '/enterprises/lloyds/preview/gold/assets/styles', '/enterprises/lloyds/preview', '/enterprises/lloyds/preview/assets/styles', '/enterprises/lloyds/preview/assets/interactions'}:
+            if parsed.path.startswith('/mundara/') or parsed.path in {'/enterprises/lloyds', '/enterprises/lloyds/legacy', '/enterprises/lloyds/preview/gold', '/enterprises/lloyds/preview/gold/assets/styles', '/enterprises/lloyds/preview', '/enterprises/lloyds/preview/assets/styles', '/enterprises/lloyds/preview/assets/interactions'}:
                 self.send_header("Cache-Control", "no-store")
             self.end_headers()
         except ValueError as exc:
@@ -185,6 +185,16 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 else:
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
+            elif parsed.path.startswith('/mundara/'):
+                from cios.applications.flora import mundara_views
+                if parsed.path in mundara_views.ART_ROUTES:
+                    self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
+                elif parsed.path in mundara_views.LEVELS:
+                    view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
+                    body = mundara_views.render(parsed.path, view, {}, public=True)
+                    self._body(body.encode('utf-8'), 'text/html; charset=utf-8', 200)
+                else:
+                    self.send_error(404, 'Mundara view unavailable')
             elif parsed.path == "/deployment":
                 self._json(deployment_payload())
             elif parsed.path == "/operations/storage-recovery":
@@ -1719,6 +1729,12 @@ app = FloraWebHandler
 
 
 def _content_type_for_path(path: str) -> str | None:
+    if path.startswith('/mundara/'):
+        from cios.applications.flora.mundara_views import ART_ROUTES, LEVELS
+        if path in ART_ROUTES:
+            return 'image/webp'
+        if path in LEVELS:
+            return 'text/html; charset=utf-8'
     from cios.applications.flora.research_intelligence import technology_experience
     from cios.applications.flora import visual_streams
     if path == '/enterprises/lloyds/preview/gold': return 'text/html; charset=utf-8'

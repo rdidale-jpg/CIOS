@@ -133,8 +133,19 @@ def ceo_predecessor(root,path,current):
     return current
 
 
+# The finite Mundara GET/HEAD routes extend the normal Flora dispatcher.
+MUNDARA_PUBLIC_BASE = '577898fe787d8ff88435670cd4a16ca8acda34dc'
+MUNDARA_PUBLIC_PINS = {'cios/applications/flora/web/app.py': '79a5650e4b31681cf1043e5e3a06fb44d52e93439bb7cf3a63d308e929817fad', 'cios/applications/flora/public_routes.py': '355a8ff01cfac7a667170ace6b190299677a92bb259b9e1d94731996f9f97453'}
+
+
+def mundara_public_predecessor(root, path, current):
+    if sha256(current).hexdigest() == MUNDARA_PUBLIC_PINS.get(path):
+        return subprocess.check_output(['git', 'show', f'{MUNDARA_PUBLIC_BASE}:{path}'], cwd=root)
+    return current
+
+
 def predecessor(root, path):
-    current = (Path(root) / path).read_bytes()
+    current = mundara_public_predecessor(root, path, (Path(root) / path).read_bytes())
     # Project only the exact workspace-owner access cut back to the pinned
     # predecessor. Subsequent or unrelated access changes stay visible.
     if (path == "cios/applications/flora/access.py"

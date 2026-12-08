@@ -1,6 +1,5 @@
-"""Opt-in owner evaluation on the existing Flora service."""
+"""Historical owner-review handler and compatibility entry for Flora."""
 import os
-from http.server import ThreadingHTTPServer
 
 from ..access import CANONICAL_OWNER_ROLES
 from ..security import ACCESS_UNAVAILABLE, verified_context
@@ -38,16 +37,8 @@ class MundaraOwnerHandler(app.FloraWebHandler):
 
 
 def main():
-    if os.environ.get('FLORA_MUNDARA_OWNER_REVIEW') != '1':
-        return app.run()
-    app.configure_financial_intelligence_logging()
-    MundaraOwnerHandler.storage_status = app.startup_storage_status()
-    with ThreadingHTTPServer((app.env_host(), app.env_port()), MundaraOwnerHandler) as server:
-        print(f'Flora listening on port {server.server_port} with owner review support', flush=True)
-        try:
-            server.serve_forever()
-        except KeyboardInterrupt:
-            pass
+    """Keep previously configured commands on the normal Flora dispatcher."""
+    app.run()
 
 
 if __name__ == '__main__':

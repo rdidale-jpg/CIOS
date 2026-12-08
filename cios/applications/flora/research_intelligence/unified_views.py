@@ -60,6 +60,8 @@ def catalogue(enterprises=False,headers=None):
             if slug=='lloyds':continue
             cards.append(f"<article class='ux-card'><span class='ux-status uncertain'>Historical profile; deep research incomplete</span><h2>{e(b.name)}</h2><p>{e(b.description)}</p><a href='/enterprises/{slug}'>Explore enterprise →</a></article>")
     else:
+        from ..mundara_views import CATALOGUE_CARD
+        cards.append(CATALOGUE_CARD)
         cards.append("<article class='ux-card'><span class='ux-status uncertain'>Research foundation / governed import outstanding</span><h2>UK Technology</h2><p>Explore the industry operating landscape, 80 selected provider views, dated customer programmes and six unqualified commercial themes.</p><a href='/industries/technology/experience'>Explore Technology →</a></article>")
     title='Enterprises' if enterprises else 'Industries'
     hero="Start with the enterprise." if enterprises else "See the forces.<br>Follow the implications."

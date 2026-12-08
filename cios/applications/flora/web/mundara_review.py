@@ -2,7 +2,6 @@
 import argparse
 from http.server import ThreadingHTTPServer
 import os
-from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import parse_qsl, urlsplit
 
@@ -13,12 +12,6 @@ from ..research_intelligence.source_lifecycle import lifecycle_path
 from ..storage import atomic_write_json, startup_storage_status
 from .app import FloraWebHandler
 
-ART_DIR = Path(mundara_views.__file__).with_name('mundara_art')
-CATALOGUE_LINK = (
-    '<aside class="ux-card" aria-label="Mundara owner review">'
-    '<h2>United Kingdom</h2><p>Follow electricity investment from the UK to National Grid.</p>'
-    '<a href="/mundara/uk">Explore UK energy investment →</a></aside>'
-)
 ROUTES = {
     **{path: PublicRoute('mundara_review', 'Bounded public factual review', frozenset({'view'}))
        for path in mundara_views.LEVELS},
@@ -34,11 +27,10 @@ def review_target(target):
 
 
 def serve_journey(handler):
-    """Render a valid journey target after the caller has checked access."""
+    """Render a valid review target after the caller has checked access."""
     parsed = urlsplit(handler.path)
     if parsed.path in mundara_views.ART_ROUTES:
-        art = ART_DIR / mundara_views.ART_ROUTES[parsed.path]
-        handler._body(art.read_bytes(), 'image/webp', 200)
+        handler._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
         return
     view = dict(parse_qsl(parsed.query)).get('view', 'landscape')
     handler._html(mundara_views.render(parsed.path, view, handler.headers))
@@ -53,11 +45,6 @@ class MundaraReviewHandler(FloraWebHandler):
             return super().do_GET()
         serve_journey(self)
 
-    def _html(self, html, status=200, set_cookie=''):
-        # This entry is appended only to the existing catalogue in this listener.
-        if status == 200 and self.path in {'/industries', '/flora/industries'}:
-            html = html.replace('</main>', CATALOGUE_LINK + '</main>', 1)
-        return super()._html(html, status, set_cookie)
 
 
 def main():

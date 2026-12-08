@@ -32,12 +32,25 @@ def parse_revisions(document):
 
 
 
-def current_revisions():
-    """Read current states afresh. Missing or invalid owner data fails closed."""
+def current_revisions(*, published=None):
+    """Read the owner's state afresh, with an optional approved release snapshot."""
+    path = lifecycle_path()
     try:
-        document = json.loads(lifecycle_path().read_text(encoding='utf-8'))
-        states = parse_revisions(document)
-    except (OSError, ValueError):
+        raw = path.read_text(encoding='utf-8')
+    except FileNotFoundError:
+        # The repository publication applies on an uninitialised lifecycle.
+        # A broken owned link, unreadable file or invalid state fails closed.
+        if published is None or path.is_symlink() or path.parent.is_symlink():
+            return set()
+        try:
+            raw = published.read_text(encoding='utf-8')
+        except (OSError, UnicodeError):
+            return set()
+    except (OSError, UnicodeError):
+        return set()
+    try:
+        states = parse_revisions(json.loads(raw))
+    except ValueError:
         return set()
     return {key for key, state in states.items() if state == 'current'}
 

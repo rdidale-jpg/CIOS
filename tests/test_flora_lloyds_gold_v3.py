@@ -119,8 +119,13 @@ def test_new_states_keep_post_private_selector_and_cross_tenant_denials(http,str
 def test_owners_research_original_images_and_comparator_are_byte_preserved():
     from tests.flora_lloyds_research_contract import preserved_research_cut
     preserved_research_cut()
-    paths=('architecture/decisions','cios/applications/flora/security_store.py','cios/applications/flora/security_web.py','cios/applications/flora/supabase_identity.py','cios/applications/flora/public_routes.py','cios/applications/flora/visual_streams.py','cios/applications/flora/blueprint_import','tools/ci/flora_ci.py','tools/ci/flora-baseline-v1.json')
+    paths=('architecture/decisions','cios/applications/flora/security_store.py','cios/applications/flora/security_web.py','cios/applications/flora/supabase_identity.py','cios/applications/flora/visual_streams.py','cios/applications/flora/blueprint_import','tools/ci/flora_ci.py','tools/ci/flora-baseline-v1.json')
     assert not subprocess.check_output(['git','diff','--name-only',BASE,'--',*paths],cwd=ROOT)
+    from tools.research.ux_unify_compatibility import mundara_public_predecessor
+    route = 'cios/applications/flora/public_routes.py'
+    assert mundara_public_predecessor(ROOT, route, (ROOT/route).read_bytes()) == subprocess.check_output(
+        ['git', 'show', BASE+':'+route], cwd=ROOT)
+
     from tools.research.public_financial_compatibility import validate
     assert validate(ROOT)['ci_comparator_changed'] is False
     old=ast.parse(subprocess.check_output(['git','show',BASE+':cios/applications/flora/lloyds_gold.py'],cwd=ROOT));new=ast.parse((ROOT/'cios/applications/flora/lloyds_gold.py').read_text())

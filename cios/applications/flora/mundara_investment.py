@@ -1,5 +1,6 @@
 """Candidate public factual projection for the isolated Mundara journey."""
 from decimal import Decimal
+from pathlib import Path
 
 from .financial_intelligence.candidate_analytics import (
     Derivation, InputReference, Measurement, calculate, stable_hash,
@@ -95,9 +96,10 @@ def _segment_change(label, current, prior, source):
     return calculate(derivation, measurements)
 
 
-def investment():
+def investment(*, public=False):
     """Resolve one read-only snapshot for each level, using the Source lifecycle."""
-    current = current_revisions()
+    published = Path(__file__).with_name('research_intelligence') / 'mundara_public_revisions.json'
+    current = current_revisions(published=published if public else None)
     company = policy = None
     if _eligible(DOCUMENTS['nrg-ng-h127'], current):
         transmission, distribution, prior_transmission, prior_distribution = 2888, 834, 1684, 756
