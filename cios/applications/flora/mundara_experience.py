@@ -8,7 +8,7 @@ from urllib.parse import urlencode
 from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
-from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis
+from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
 
 
 @dataclass(frozen=True)
@@ -228,6 +228,8 @@ def _topics(path, view):
     topics = LOCAL_TOPICS.get((path, view), ())
     keys = dict(topics)
     topics += tuple(item for item in twin_analysis.TOPICS.get(view, ()) if item[0] not in keys)
+    if view == 'forces' and path in mundara_decisions.BRIEFS:
+        topics = (('decision', 'Decision brief'),) + topics
     return topics + (('qualification', 'Commercial investigation'),) if view == 'opportunities' else topics
 
 
@@ -651,7 +653,10 @@ def render(path, view='landscape', topic=None):
             return mundara_warm.gallery({})
         if topic in {'fiscal', 'coverage'} or topic.startswith('fiscal-'):
             return mundara_warm.fiscal(coverage=topic == 'coverage', selected=topic.removeprefix('fiscal-'))
-    selection = twin_analysis.render(path, place, view, topic) if path != ROOT else None
+    if view == 'forces' and topic == 'decision' and path in mundara_decisions.BRIEFS:
+        selection = mundara_decisions.render(path)
+    else:
+        selection = twin_analysis.render(path, place, view, topic) if path != ROOT else None
     if selection:
         title, main, desk = selection
         if view == 'landscape':
@@ -677,6 +682,8 @@ def render(path, view='landscape', topic=None):
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view)
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
+    if topic is None and path in mundara_decisions.BRIEFS:
+        main = '<p>' + _link(_topic_url('forces', 'decision', path), 'Open decision brief') + '</p>' + main
     if path != ROOT and view == 'opportunities':
         from .mundara_commercial import url as commercial_url
         domain = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
@@ -803,8 +810,11 @@ def tools(path, back='landscape'):
         ('Lloyds divisional returns', _topic_url('landscape', 'divisions', BANKING + '/lloyds'), 'Compare profit for the same half year'),
         ('National Grid investment', _topic_url('landscape', 'investment', GRID), 'Reconcile the company and UK segment figures for the same period'),
     ]
+    briefs = [(PLACES[route].title + ' decision brief', _topic_url('forces', 'decision', route),
+               'Connect dated evidence, sector pressures and the next investigation')
+              for route in mundara_decisions.BRIEFS if route == path or PLACES[route].parent == path]
     centre = (
-        _deck([('Scenario Lab', tools_url, 'Compare cost assumptions against the same global airline forecast'),
+        _deck(briefs + [('Scenario Lab', tools_url, 'Compare cost assumptions against the same global airline forecast'),
                ('Commercial qualification', qualification, 'Check what is known and which buying questions remain open')])
         + '<article id="financial-comparisons"><h2>Financial comparisons</h2>'
         + '<p>Each comparison uses a stated scope and period. The different measures describe different economic questions.</p>'
