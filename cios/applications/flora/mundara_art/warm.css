@@ -123,3 +123,26 @@
 .district-map a[aria-current]{background:#d1e0cb}
 .provider-list{columns:2 10rem}
 .provider-list li{break-inside:avoid;margin-bottom:.5em}
+.commercial-filters{display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.commercial-filters .commercial-sector{display:grid;gap:4px;min-width:0}
+.commercial-filters select,.commercial-filters button{font:inherit;color:inherit;background:#f7f5ee;border:1px solid #aebeb4;border-radius:4px;padding:7px;max-width:100%}
+.commercial-register{overflow-x:auto;margin:14px 0}.commercial-register caption{text-align:left;padding-block:5px;font-weight:700}
+.commercial-detail{padding:16px;background:#fbf9f1;border:1px solid var(--line);border-radius:6px}
+#reading-lens .reading-remember{display:flex;align-items:center;gap:6px}
+
+.twin-analysis .flow{margin-bottom:0}
+.twin-comparison{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:14px;margin:10px 0}
+.twin-timeline{list-style:none;padding:0!important;border-inline-start:2px solid var(--line);margin-inline-start:6px}
+.twin-timeline li{padding-inline-start:16px;margin-bottom:12px}
+.twin-timeline time{display:block;color:var(--muted);margin-bottom:5px}
+.twin-coverage{padding:12px;border-inline-start:3px solid var(--gold)}
+.twin-measures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:9px;margin:12px 0}
+.twin-measures div{background:#e8eddf;border-radius:5px;padding:9px;min-width:0}
+.twin-measures dt{color:var(--muted);font-size:.82rem}
+.twin-measures dd{font:1.25rem Georgia,serif;margin:4px 0 0}
+
+.fiscal-chart{margin:0 0 1rem}
+.fiscal-chart figcaption{margin-bottom:.65rem}
+.fiscal-chart .bars li{grid-template-columns:3.5rem minmax(0,1fr) minmax(5.5rem,max-content)}
+.fiscal-overflow{overflow-x:auto;max-width:100%;margin-top:.65rem}
+.fiscal-overflow .fiscal-table{min-width:35rem}

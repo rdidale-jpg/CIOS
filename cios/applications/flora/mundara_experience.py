@@ -8,7 +8,7 @@ from urllib.parse import urlencode
 from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
-from . import mundara_connections as connected
+from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis
 
 
 @dataclass(frozen=True)
@@ -226,14 +226,19 @@ def _topics(path, view):
     if path == ROOT:
         return COUNTRY_TOPICS[view]
     topics = LOCAL_TOPICS.get((path, view), ())
+    keys = dict(topics)
+    topics += tuple(item for item in twin_analysis.TOPICS.get(view, ()) if item[0] not in keys)
     return topics + (('qualification', 'Commercial investigation'),) if view == 'opportunities' else topics
 
 
 def valid_topic(path, view, topic):
     if topic is None:
         return True
-    if path == ROOT and view == 'landscape' and topic in {'fiscal', 'coverage', 'structure'}:
-        return True
+    if path == ROOT and view == 'landscape':
+        from .mundara_fiscal import MEASURES
+
+        if topic in {'fiscal', 'coverage', 'structure'} or (topic.startswith('fiscal-') and topic[7:] in MEASURES):
+            return True
     return view in VIEWS and topic in dict(_topics(path, view))
 
 
@@ -303,7 +308,11 @@ def _country(view, topic=None):
                 'Volume changes and revised national accounts.', 'Which section has the most exposure to the change you are investigating?', evidence)
         main = f"""<div class="metrics"><div><strong>{e(data['display_total'])}</strong><br>2024 UK GVA · current basic prices</div>
         <div><strong>{growth['value_pct']:.1f}%</strong><br>Real GDP change · {e(growth['period'])}<br><small>vs {e(growth['comparison'])}</small></div></div>
-        {_output_map(districts)}<h2>Explore the industries</h2>{_deck(INDUSTRIES)}
+        {_output_map(districts)}
+        <article><h2>Follow the national accounts into industry</h2>
+        {_flow('Compare UK output and income', 'Find the affected economic activity', 'Test the industry or company evidence')}
+        <div class="warm-links">{_link(ROOT+'?topic=fiscal', 'Compare GDP with public finances')}{_link(ROOT+'?view=forces', 'Investigate UK forces')}{_link(ROOT+'?view=inside&topic=infrastructure', 'Trace infrastructure dependencies')}</div></article>
+        <h2>Explore the industries</h2>{_deck(INDUSTRIES)}
         <details><summary>All industry contributions</summary>{_output_rows(districts)}</details>"""
         desk = ('The output base is broad and recent growth was services-led.', 'Sector mix gives a better starting point for commercial questions than the national average.',
                 'The GDP growth period and GVA structure year differ. Broad sectors are wider than the industry twins.',
@@ -385,28 +394,30 @@ ECONOMIC_MODELS = {
 }
 
 
-def _industry_facts(place, model, view):
+def _industry_facts(path, place, model, view):
     from .supabase_identity import public_read
 
     with public_read():
-        return _eligible_industry_facts(place, model, view)
+        return _eligible_industry_facts(path, place, model, view)
 
 
-def _eligible_industry_facts(place, model, view):
+def _eligible_industry_facts(path, place, model, view):
     from .research_intelligence import source_import
     from .visual_streams import Context, current_data
 
-    if place.enterprise and place.domain == 'aviation':
+    if path == AVIATION + '/easyjet':
         from . import easyjet_capabilities
         ids = ('AV-FLEET', 'AV-NETWORK') if view == 'landscape' else model['signals']
         data = easyjet_capabilities._data()
         return tuple(item for key in ids if (item := easyjet_capabilities.fact(data, key)))
-    if place.enterprise:
+    if path == BANKING + '/lloyds':
         from .lloyds_gold import facts_for
         data = current_data(Context('lloyds', 'landscape'))
         facts = facts_for(data)
         ids = ('LBG-Q326-PROFIT', 'LBG-Q326-DEPOSITS') if view == 'landscape' else model['signals']
         return tuple(facts[key] for key in ids if key in facts)
+    if place.enterprise:
+        return ()
     from .research_intelligence.model import load_assessment
     data = load_assessment(place.domain)
     if source_import.working_restricted(data):
@@ -430,7 +441,7 @@ def _sector(path, place, view, topic=None):
         key = ('enterprise' if place.enterprise else 'industry') if view == 'landscape' else view
         title, text, steps = model[key]
     try:
-        facts = _industry_facts(place, model, view)
+        facts = _industry_facts(path, place, model, view)
     except (ValueError, OSError, KeyError, PermissionError):
         facts = ()
     focused = {
@@ -621,7 +632,10 @@ def _energy(path, view, topic=None):
 def _section_links(path, place, view):
     if path == ROOT:
         return tuple((_topic_url(view, key), label) for key, label in COUNTRY_TOPICS[view])
-    links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)]
+    # National Grid's original deep link remains valid. One link in the rail
+    # opens the common financial view while retaining the reported investment.
+    links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)
+             if (path, key) != (GRID, 'financial-performance')]
     links.append((place.parent, PLACES[place.parent].title))
     links.extend((route + '?view=' + view, child.title) for route, child in PLACES.items() if child.parent == path)
     return links
@@ -635,9 +649,21 @@ def render(path, view='landscape', topic=None):
     if path == ROOT and view == 'landscape':
         if topic in {None,'industries'}:
             return mundara_warm.gallery({})
-        if topic in {'fiscal','coverage'}:
-            return mundara_warm.fiscal(topic=='coverage')
-    if path == ROOT:
+        if topic in {'fiscal', 'coverage'} or topic.startswith('fiscal-'):
+            return mundara_warm.fiscal(coverage=topic == 'coverage', selected=topic.removeprefix('fiscal-'))
+    selection = twin_analysis.render(path, place, view, topic) if path != ROOT else None
+    if selection:
+        title, main, desk = selection
+        if view == 'landscape':
+            context = [(child.title, _topic_url(view, topic, route), 'Compare the organisation on its own reporting basis')
+                       for route, child in PLACES.items() if child.parent == path]
+            if path == connected.GOV:
+                context.append(('UK Fiscal History', ROOT+'?topic=fiscal', 'Compare national receipts, spending, debt and borrowing'))
+            elif path == connected.TECH:
+                context.append(('Technology provider directory', _topic_url(view, 'enterprises', path), 'Browse eight districts and their participants'))
+            if context:
+                main += '<h2>Economic context</h2>' + _deck(context)
+    elif path == ROOT:
         title, main, desk = _country(view, topic)
     elif path == TELECOM:
         title, main, desk = _telecommunications(view)
@@ -647,7 +673,15 @@ def render(path, view='landscape', topic=None):
         title, main, desk = _sector(path, place, view, topic)
     else:
         title, main, desk = _energy(path, view, topic)
+    if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
+        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view)
+        if briefing:
+            main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
     if path != ROOT and view == 'opportunities':
+        from .mundara_commercial import url as commercial_url
+        domain = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
+        if domain in connected.QUALIFICATION:
+            main += '<p>' + _link(commercial_url('programmes', domain, domain), 'Open commercial detail') + '</p>'
         investigation = _topic_url(view, 'qualification', path)
         if topic == 'qualification':
             title = 'Commercial investigation'
@@ -694,6 +728,7 @@ def home():
 
 
 def _margin_scenario(cost, context=None, back='landscape'):
+    from .mundara_analysis import cost_comparison
     from .research_intelligence.model import load_assessment
     from .supabase_identity import public_read
 
@@ -706,7 +741,9 @@ def _margin_scenario(cost, context=None, back='landscape'):
             item = None
     if not item or not presentation.eligible(item) or '2.0% net margin' not in item.text:
         return _article('Cost sensitivity', 'The source forecast needed for this scenario is unavailable.')
-    result = Decimal('2.0') - Decimal(cost)
+    starting_margin = Decimal('2.0')
+    selected_cost = Decimal(cost)
+    result = starting_margin - selected_cost
     options = ''.join(f'<option value="{key}"{" selected" if key == cost else ""}>{key} percentage points</option>'
                       for key in COST_SHOCKS)
     hidden = '' if context is None else f'<input type="hidden" name="context" value="{e(context,quote=True)}"><input type="hidden" name="back" value="{e(back,quote=True)}">'
@@ -717,43 +754,70 @@ def _margin_scenario(cost, context=None, back='landscape'):
     <div><strong>{result:.1f}%</strong>Illustrative net margin</div></div>
     <p>Global airlines, 2026 IATA June forecast. Subtract the cost increase from the starting margin, holding revenue, tax and other costs fixed.</p>
     <p>A sensitivity illustration. Carrier mix, repricing, tax and changes in demand can alter the outcome.</p>
+    {cost_comparison(starting_margin, selected_cost, map(Decimal, COST_SHOCKS))}
     {presentation.render(item, compact=True)}</article>"""
 
 
-def workbench(path, cost='1', context=None, back='landscape'):
-    growth = path.endswith('/growth')
-    title = 'Growth' if growth else 'Scenario Lab'
-    if growth:
-        from .mundara_warm import opportunities
-        return opportunities()
-    centre = _article('Explore how pressure could travel', 'Use the existing macro analysis to compare exposures and inspect the evidence. These are conditional transmission paths.')
-    centre += _margin_scenario(cost, context, back)
-    centre += _deck([
-        ('UK macro scenario explorer', '/macro?market=GB', 'Select a force, industry and offering to trace effects'),
-        ('National forces', ROOT + '?view=forces', 'Inspect the source basis and limits of each pressure'),
-        ('Network capacity', ENERGY + '?view=forces', 'Explore regulatory funding and delivery milestones'),
-    ])
-    desk = _desk('Test a change before treating it as an outcome.', 'The transmission path determines which comparisons and signals are relevant.',
-                 'Illustrative scenarios and candidate leads do not establish forecasts or demand.', 'Counter-evidence and project-specific milestones.',
-                 'Which observation would change the decision?', _link('/macro/evidence?market=GB', 'Inspect macro evidence'))
-    if context is not None:
-        centre = _link(context+'?'+urlencode({'view':'tools','back':back}),'← Return to '+PLACES[context].title+' tools') + centre
-    body = f'<div class="hero">{_art("uk")}<span>United Kingdom / {title}</span></div><div class="shell" style="margin-top:16px"><aside class="left"><h2>Context</h2><nav>{_link(ROOT, "United Kingdom")}{_link(ROOT+"?view=forces", "Forces & Future")}</nav></aside><main class="centre" id="content" tabindex="-1"><h1>{title}</h1>{centre}</main>{desk}</div>'
+def _analysis_layout(place, title, main, desk, links, return_link=''):
+    rail = ''.join(_link(url, label) for label, url in links)
+    body = f"""<div class="hero">{_art(place.art)}<span>{e(place.title)} / {e(title)}</span></div>
+    <div class="shell"><aside class="left" aria-label="Analysis context"><h2>{e(place.title)}</h2>
+    <nav aria-label="Analysis topics">{rail}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
+    <main class="centre" id="content" tabindex="-1">{return_link}<h1>{e(title)}</h1>{main}</main>{desk}</div>"""
     return _document(title, body, ROOT, warm=True)
 
 
+def workbench(path, cost='1', context=None, back='landscape'):
+    if path.endswith('/growth'):
+        from .mundara_warm import opportunities
+        return opportunities()
+    place = PLACES[context or ROOT]
+    centre = '<section id="cost-sensitivity">' + _margin_scenario(cost, context, back) + '</section>'
+    centre += _deck([
+        ('UK macro scenario explorer', '/macro?market=GB', 'Check how the same UK pressure might affect different industries'),
+        ('National forces', ROOT + '?view=forces', 'Inspect the source basis and limits of each pressure'),
+        ('Network capacity', ENERGY + '?view=forces', 'Explore regulatory funding and delivery milestones'),
+    ])
+    desk = _desk('Test how a cost change could affect margins.', 'The starting margin limits how much cost an airline could absorb.',
+                 'This is a global aviation example with fixed revenue, tax and other costs. No selected company or industry forecast is implied.',
+                 'A revised margin forecast, changes in traffic or pass-through to fares.',
+                 'What would have to change for the margin to hold?', _link('#cost-sensitivity', 'Inspect the forecast and assumption'))
+    links = [('Cost sensitivity', '#cost-sensitivity')]
+    return_link = ''
+    if context is not None:
+        tools_url = context + '?' + urlencode({'view': 'tools', 'back': back})
+        return_link = '<p>' + _link(tools_url, '← Return to ' + place.title + ' tools') + '</p>'
+        links.append(('Originating intelligence', _return_url(context, back)))
+    return _analysis_layout(place, 'Scenario Lab', centre, desk, links, return_link)
+
 
 def tools(path, back='landscape'):
+    from .mundara_analysis import force_review
+
     place = PLACES[path]
-    macro = '/macro?market=GB'
-    if place.domain in {'banking','aviation'}:
-        macro += '&industry='+place.domain
-    rows = [('Scenario Lab','/mundara/scenarios?'+urlencode({'context':path,'back':back}),'Run the governed global airline cost sensitivity'),
-            ('Compare scenario exposure',macro,'Use the existing macro viewer to compare industry and offering exposure'),
-            ('PESTLE', ROOT+'?view=forces', 'Explore UK forces with public evidence and implications'),
-            ('Commercial qualification', _topic_url('opportunities','qualification',path) if path != ROOT else '/mundara/opportunities',
-             'Check what is known and which buying questions remain open')]
-    body = _link(_return_url(path,back),'← Return to '+place.title) + _deck(rows)
-    body += '<section id="ai-blueprint"><h2>AI Blueprint</h2><p>Review the evidence and scope before opening the governed Blueprint workflow.</p>' + _link('/blueprint-import', 'Open Blueprint') + '</section>'
-    body += '<p>SWOT is available in the detailed Flora experience where supported.</p><p>'+_link('/flora','Advanced Flora tools')+'</p>'
-    return _document('Tools Library',_warm_banner(place.title)+f'<main class="warm-panel" id="content" tabindex="-1"><h1>Tools Library</h1>{body}</main>',ROOT,warm=True)
+    tools_url = '/mundara/scenarios?' + urlencode({'context': path, 'back': back})
+    qualification = _topic_url('opportunities', 'qualification', path) if path != ROOT else '/mundara/opportunities'
+    comparisons = [
+        ('UK output and growth', ROOT + '?topic=economy', 'Review how the national measures differ'),
+        ('Global airline economics', _topic_url('landscape', 'economics', AVIATION), 'Compare forecast revenue, profit and margin on one basis'),
+        ('Lloyds divisional returns', _topic_url('landscape', 'divisions', BANKING + '/lloyds'), 'Compare profit for the same half year'),
+        ('National Grid investment', _topic_url('landscape', 'investment', GRID), 'Reconcile the company and UK segment figures for the same period'),
+    ]
+    centre = (
+        _deck([('Scenario Lab', tools_url, 'Compare cost assumptions against the same global airline forecast'),
+               ('Commercial qualification', qualification, 'Check what is known and which buying questions remain open')])
+        + '<article id="financial-comparisons"><h2>Financial comparisons</h2>'
+        + '<p>Each comparison uses a stated scope and period. The different measures describe different economic questions.</p>'
+        + _deck(comparisons) + '</article>'
+        + force_review(_sources)
+        + '<article id="ai-blueprint"><h2>AI Blueprint</h2><p>Review the evidence and scope before opening the governed Blueprint workflow.</p>'
+        + _link('/blueprint-import', 'Open Blueprint') + '</article>'
+    )
+    links = [('Scenario Lab', tools_url), ('Financial comparisons', '#financial-comparisons'),
+             ('Six forces', '#forces-review'), ('AI Blueprint', '#ai-blueprint')]
+    desk = _desk('Start with the question you want to answer.', 'Inspect a comparable measure or test an assumption within its stated scope.',
+                 'A UK force does not establish company exposure, and an assumption does not establish an observed outcome.',
+                 'Source coverage, timing and differences in scope.', 'What evidence would change the answer?',
+                 _link('#forces-review', 'Review the source notes'))
+    return_link = '<p>' + _link(_return_url(path, back), '← Return to ' + place.title) + '</p>'
+    return _analysis_layout(place, 'Tools Library', centre, desk, links, return_link)

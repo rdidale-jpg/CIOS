@@ -92,8 +92,8 @@ def perspective(path, view, topic):
         extra = ''
     if path == ARM:
         extra += '<p>' + x._link('/industries/technology/experience/enterprise?enterprise=arm', 'Detailed Arm company profile') + '</p>'
-    if path in {DEFRA, BT}:
-        extra += '<p>Public coverage here is limited to the operating lens and UK context. Department- or company-specific records require separate public eligibility.</p>'
+    if path in {ARM, DEFRA, BT}:
+        extra += '<p>Use the topic links to distinguish organisation disclosures from UK context and analytical questions.</p>'
     main = x._article(title, copy) + '<article><h2>' + ('Qualification steps' if view == 'opportunities' else 'How the parts connect') + '</h2>' + x._flow(*steps) + '</article>' + extra
     label = 'UK economic context' if government else 'UK technology context'
     main += '<article><h2>' + label + '</h2><p>' + escape(item['text']) + '</p><details><summary>Sources and limits</summary><p>' + escape(item['details']) + '</p>' + evidence + '</details></article>'

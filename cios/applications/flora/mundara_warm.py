@@ -6,27 +6,23 @@ from pathlib import Path
 from urllib.parse import urlencode
 import json
 
-from . import mundara_experience as x
+from . import mundara_commercial as commercial, mundara_experience as x
 from .mundara_investment import DOCUMENTS, investment
 from .mundara_views import _money
 
-OPPORTUNITIES = '/mundara/opportunities'
+OPPORTUNITIES = commercial.OPPORTUNITIES
 PROFILE = '/mundara/profile'
 EDITION = '/mundara/editions'
 GALLERY = x.ROOT
-PAGES = frozenset((OPPORTUNITIES, PROFILE, EDITION, '/mundara/growth', '/mundara/scenarios'))
+PAGES = frozenset((OPPORTUNITIES, PROFILE, EDITION, commercial.GROWTH, '/mundara/scenarios'))
 EDITIONS = {
     'weekly': ('9–15 November 2026', date(2026,11,9), date(2026,11,15)),
     'monthly': ('November 2026', date(2026,11,1), date(2026,11,30)),
     'previous': ('2–8 November 2026', date(2026,11,2), date(2026,11,8)),
     'october': ('October 2026', date(2026,10,1), date(2026,10,31)),
+    '16-november': ('16–22 November 2026', date(2026,11,16), date(2026,11,22)),
 }
-STORY_IDS = ('gdp','grid','airline')
-COMMERCIAL = {
-    'funnel': 'My Opportunities', 'programmes': 'Transformation programmes',
-    'buying': 'Buying activity', 'pipeline': 'My Pipeline',
-    'expiring': 'Expiring contracts', 'new': 'New contracts or partnerships',
-}
+STORY_IDS = ('gdp','grid','airline','fiscal')
 PROFILE_SECTIONS = (
     ('Topics to prioritise', 'Use the available UK topics to focus a reading session.', GALLERY+'?view=forces'),
     ('Industries to prioritise', 'Browse the country industry gallery and switch sectors.', GALLERY),
@@ -50,11 +46,13 @@ class Story:
     question: str
     destination: str
     evidence: str
+    connections: tuple[tuple[str, str, str], ...]
 
 
 def _stories():
     from . import leadership_agenda as agenda, visual_v2
     from .easyjet_capabilities import _data, fact
+    from .mundara_fiscal import observations
     data = visual_v2.basis()
     if agenda.fingerprint(data) == agenda._pins().get('existing_economy'):
         growth = data['growth']
@@ -62,19 +60,39 @@ def _stories():
         yield Story('gdp','Services led UK growth',date.fromisoformat(source['publication_date']),
                     'UK economy','home',f"{growth['value_pct']:.1f}%",growth['period'],
                     'UK real GDP rose against the previous three months. Services led the change.',
-                    'Which customer markets changed with services activity?',GALLERY+'?topic=economy',x._sources([source]))
+                    'Which customer markets changed with services activity?',GALLERY+'?topic=economy',x._sources([source]), (
+                        ('Fiscal history', _fiscal_url('gdp'), 'Compare nominal calendar-year output without mixing growth measures'),
+                        ('UK forces', GALLERY+'?view=forces&topic=economic', 'Trace demand changes without inferring a company outcome'),
+                    ))
     company, policy = investment(public=True)
     if company:
         yield Story('grid','National Grid increased investment in its UK electricity segments',
                     date.fromisoformat(DOCUMENTS['nrg-ng-h127']['publication_date']), 'Energy & Utilities','energy',
                     _money(company['uk']), 'Six months to 30 September 2026',
                     'Transmission accounted for most of the reported increase across the two UK electricity segments.',
-                    'Which network milestones changed, and who depends on them?',x.GRID,x._evidence(company, policy, public=True))
+                    'Which network milestones changed, and who depends on them?',x.GRID,x._evidence(company, policy, public=True), (
+                        ('Energy & Utilities', x.ENERGY+'?view=inside', 'Explore network delivery and operating economics'),
+                        ('National Grid tools', x.GRID+'?view=tools&back=landscape.investment', 'Investigate the evidence behind the investment view'),
+                    ))
     item = fact(_data(),'AV-CHAT')
     if item:
         yield Story('airline','easyJet adds a travel discovery channel',date(2026,10,5),'Commercial Aviation','aviation',
                     '',item.period,item.text,'What would demonstrate additional bookings or a change in acquisition cost?',
-                    x.AVIATION+'/easyjet',x.presentation.render(item,compact=True))
+                    x.AVIATION+'/easyjet',x.presentation.render(item,compact=True), (
+                        ('Commercial Aviation', x.AVIATION+'?view=forces', 'Compare external demand and distribution pressures'),
+                        ('Aviation analytical tools', x.AVIATION+'?view=tools&back=landscape.economics', 'Test related industry assumptions'),
+                    ))
+    fiscal = observations().get('deficit')
+    if fiscal:
+        values, source = fiscal
+        yield Story('fiscal', 'Compare the annual public borrowing figures', date.fromisoformat(source['publication_date']),
+                    'UK economy', 'uk', f'£{values[-1]:,.1f}bn', '2025 calendar year · current prices',
+                    'The November ONS release provides comparable borrowing observations across the retained calendar years.',
+                    'What other evidence would connect national borrowing to a particular department or policy?',
+                    _fiscal_url('deficit'), x._sources([{**source, 'locator': 'J5II · annual observations · November 2026 release'}]), (
+                        ('Central Government', x.connected.GOV+'?view=inside', 'Follow budget context into public delivery'),
+                        ('UK fiscal tools', GALLERY+'?view=tools&back=landscape.fiscal-deficit', 'Investigate the evidence and return to borrowing'),
+                    ))
 
 
 def _edition_url(edition, story=None):
@@ -92,11 +110,11 @@ def _panel(title, body):
     return f'<main class="warm-panel" id="content" tabindex="-1"><h1>{e(title)}</h1>{body}</main>'
 
 
-def _workspace(title, body, items):
+def _workspace(title, body, items, *, label='Personal workspace'):
     links = ''.join(x._link(*item) for item in items)
     return f"""<div class="warm-workspace">
     <aside class="left" aria-label="Workspace navigation">{x._art("uk")}
-    <p class="kicker">Personal workspace</p><nav aria-label="Contextual navigation">{links}</nav></aside>
+    <p class="kicker">{e(label)}</p><nav aria-label="Contextual navigation">{links}</nav></aside>
     {_panel(title, body)}</div>"""
 
 
@@ -115,7 +133,7 @@ def _story_tile(story, edition):
 def editorial(edition='weekly', story_id=None):
     label, start, end = EDITIONS[edition]
     available = tuple(_stories())
-    rows = [row for row in available if start <= row.published <= end]
+    rows = sorted((row for row in available if start <= row.published <= end), key=lambda row: row.published, reverse=True)
     if story_id:
         story = next((row for row in rows if row.key == story_id), None)
         if story is None:
@@ -126,8 +144,9 @@ def editorial(edition='weekly', story_id=None):
         if story.value:
             body += f'<p class="amount">{e(story.value)}</p><p>{e(story.basis)}</p>'
         body += '<p>'+x._link(story.destination,'Explore connected intelligence →')+'</p>'
+        body += '<h2>Follow the story</h2>' + x._deck(story.connections)
         desk = x._desk(story.title,story.summary,'The result applies to its stated period and reporting scope.','Evidence of a subsequent change.',story.question,story.evidence)
-        content = f'<div class="shell warm-panel"><div></div><main class="centre" id="content" tabindex="-1">{body}</main>{desk}</div>'
+        content = f'<div class="shell warm-panel"><aside class="left" aria-label="Edition context">{x._art(story.art)}<h2>{e(label)}</h2><nav>{x._link(_edition_url(edition),"More from this edition")}{x._link(EDITION+"?period=monthly","Monthly edition")}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside><main class="centre" id="content" tabindex="-1">{body}</main>{desk}</div>'
         return x._document(story.title,_cover(label)+content,'/',warm=True)
     title = 'The month in intelligence' if edition in {'monthly','october'} else 'The week in intelligence'
     edition_options = (('weekly','Weekly'),('monthly','Monthly'),('previous','Previous week'),('october','Previous month'))
@@ -165,7 +184,7 @@ def editorial(edition='weekly', story_id=None):
     milestone = ''
     try:
         sector = x.PLACES[x.BANKING]
-        facts = x._industry_facts(sector, x.ECONOMIC_MODELS['banking'], 'forces')
+        facts = x._industry_facts(x.BANKING, sector, x.ECONOMIC_MODELS['banking'], 'forces')
         item = next((row for row in facts if 'PRA' in row.text and 'March 2027' in row.text), None)
     except (OSError, ValueError, KeyError):
         item = None
@@ -173,11 +192,15 @@ def editorial(edition='weekly', story_id=None):
         milestone = '<h3>March 2027 · PRA incident and third-party reporting</h3>' + x.presentation.render(item,compact=True)
     coming = '<div class="heat-diary"><h2>Coming up</h2>' + (milestone or '<p>No sourced future events are scheduled in this edition.</p>') + '</div>'
     disclosure = '<details class="heat-more"><summary>Further context and executive lens</summary><p>Track changes from the national economy to specific decisions. Check whether a company announcement describes a plan, delivery or measured outcome.</p></details>'
-    archive = '<details class="eng-archive"><summary>Previous editions</summary>'+x._link(_edition_url('previous'),'2–8 November 2026')+' · '+x._link(_edition_url('october'),'October 2026')+'</details>'
+    edition_archive = sorted(EDITIONS.items(), key=lambda item: item[1][1], reverse=True)
+    archive = '<details class="eng-archive"><summary>Browse the dated editions</summary><ul>' + ''.join(
+        '<li>'+x._link(_edition_url(key), name, key == edition)+'</li>'
+        for key, (name, _, _) in edition_archive
+    )+'</ul></details>'
     body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
     <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{x._link(PROFILE+'#news','Configure news preferences →')}</div>
     {primary}<p><small>Retained Source coverage · {e(label)}. Edition coverage is incomplete.</small></p></div>
-    <p class="kicker">UK edition · {e(label)}</p><h2>{title}</h2>{top}{personal}<h2>Across the economy</h2><div class="mx-editorial-grid">{developments}</div>
+    <p class="kicker">UK edition · {e(label)}</p><h2>What’s changed</h2><p>{title}</p>{top}{personal}<h2>Across the economy</h2><div class="mx-editorial-grid">{developments}</div>
     {coming}{disclosure}{archive}</section></main>"""
     return x._document('Mundara Today',_cover(label)+body,'/',warm=True)
 
@@ -255,55 +278,108 @@ def gallery(selection):
     return x._document('Industry landscape', x._warm_banner('United Kingdom · Economic world')+content,GALLERY,warm=True)
 
 
-def fiscal(coverage=False):
-    if coverage:
-        data = '<p>The gallery shows reference and planned coverage. Published observations retain their existing provenance. Some industry references have artwork and descriptive context while intelligence remains unavailable.</p>'
-        data += '<p>'+x._link(GALLERY,'Review gallery coverage')+'</p>'
-        title = 'Explainability & Coverage'
-    else:
-        rows = (
-            ('Nominal GDP','Flow','Annual economic output at current prices'),
-            ('Public expenditure','Flow','Government spending over the reporting year'),
-            ('Taxes and NICs','Flow','Receipts over the reporting year'),
-            ('Public sector net debt','Stock','Debt at the specified reporting date'),
-            ('Borrowing','Flow','Deficit over the reporting period'),
-            ('Government interest','Flow','Interest recorded over the reporting period'),
-        )
-        table = ''.join(f'<tr><th scope="row">{label}</th><td>{basis}</td><td>{definition}</td><td>Series unavailable</td></tr>' for label,basis,definition in rows)
-        title = 'Fiscal history'
-        data = '<p>Comparable fiscal series are unavailable in the approved release data. The series below retain their intended definitions.</p>'
-        data += f'<table class="fiscal-table"><caption>Intended annual fiscal comparisons</caption><thead><tr><th>Measure</th><th>Basis</th><th>Definition</th><th>Coverage</th></tr></thead><tbody>{table}</tbody></table>'
-        data += '<details><summary>Separate stocks from flows</summary><p>Compare debt at the same point in each reporting year. Compare expenditure, interest, receipts and borrowing over matched reporting periods. Use current-price GDP with fiscal amounts measured in cash terms.</p></details>'
-    body = country_perspectives('landscape') + country_landscape('fiscal' if not coverage else '') + data
-    return x._document(title,x._warm_banner('United Kingdom · Economic world')+_panel(title,body),GALLERY,warm=True)
+def _fiscal_url(key=''):
+    return GALLERY + '?topic=fiscal' + ('-' + key if key else '')
 
 
-def opportunities(tab='funnel'):
-    stages = (('H3','Emerging demand','Explore evidenced pressures that could become commercially relevant.',GALLERY+'?view=opportunities'),
-              ('H2','Shaping','Review programme research and validate the decision with the responsible organisation.',OPPORTUNITIES+'?tab=programmes'),
-              ('H1','Active buying','Check for explicit buyer evidence and a current procurement route.',OPPORTUNITIES+'?tab=buying'),
-              ('Live','Active pursuits','Open the protected workspace for accepted pursuits.', '/flora/sales/pipeline'))
-    nav = [(OPPORTUNITIES+'?tab='+key,label,key==tab) for key,label in COMMERCIAL.items()]
-    if tab == 'funnel':
-        body = '<div class="po-board" aria-label="Opportunity funnel">'+''.join(
-            f'<article class="po-stage"><div class="po-stage-label"><p class="kicker">{stage}</p><h2>{e(label)}</h2></div>'
-            f'<div class="po-lane"><p>{e(desc)}</p>{x._link(url,"Explore "+label.lower())}</div></article>'
-            for stage,label,desc,url in stages)+'</div>'
-        body += '<h2>Public programme and buying evidence</h2><p>Investigations remain separate from accepted opportunities and active pursuits.</p>'
-    elif tab=='programmes':
-        body = x._deck([(place.title, x._topic_url('opportunities','qualification',path),
-                         'Review the evidence and qualify the open decision')
-                        for path, place in x.PLACES.items() if place.parent == GALLERY])
-    elif tab=='pipeline':
-        body = '<p>Personal pipeline and pursuit actions are protected in the existing workspace.</p>'+x._link('/flora/sales/pipeline','Open My Pipeline')
+def _fiscal_chart(measure, values):
+    from .mundara_fiscal import YEARS
+
+    maximum = max(values)
+    units = '£bn · current prices · ' + measure.basis.lower()
+    bars = ''.join(
+        f'<li><span>{year}</span><meter min="0" max="{maximum}" value="{value}" aria-label="{year}, £{value:,.1f} billion"></meter>'
+        f'<strong>£{value:,.1f}bn</strong></li>'
+        for year, value in zip(YEARS, values)
+    )
+    change = values[-1] - values[-2]
+    direction = 'increased' if change > 0 else 'decreased'
+    movement = (f'{direction} by <strong>£{abs(change):,.1f}bn</strong>' if change else 'was unchanged')
+    return (
+        f'<p><strong>{e(measure.title)}</strong> {movement} from {YEARS[-2]} to {YEARS[-1]}.</p>'
+        f'<figure class="fiscal-chart"><figcaption>{e(measure.title)} · {e(units)}</figcaption>'
+        f'<ul class="bars">{bars}</ul></figure>'
+    )
+
+
+def _fiscal_history(selected):
+    from .mundara_fiscal import MEASURES, YEARS, observations
+
+    rows = observations()
+    title = 'Fiscal history'
+    key = selected if selected in MEASURES else 'deficit'
+    measure = MEASURES[key]
+    initial = '<p>Track output, taxes, spending, borrowing, debt and interest over matched calendar years. All values are in current prices.</p>'
+    cards = []
+    for slug, item in MEASURES.items():
+        latest = rows.get(slug)
+        headline = f'£{latest[0][-1]:,.1f}bn' if latest else 'Source unavailable'
+        current = ' aria-current="page"' if slug == key else ''
+        cards.append(f'<a class="entry" href="{_fiscal_url(slug)}"{current}><span>{e(item.title)}</span><strong>{e(headline)}</strong><small>2025 · {e(item.basis)}</small></a>')
+    cards_html = '<div class="deck" aria-label="Fiscal measures">' + ''.join(cards) + '</div>'
+    source = None
+    if key in rows:
+        values, source = rows[key]
+        plot = _fiscal_chart(measure, values)
     else:
-        descriptions = {
-            'buying':'No approved buyer-confirmed opportunities are available in this public view.',
-            'expiring':'No public contract expiry series is available in this release.',
-            'new':'No public register of new contract awards is available in this release.',
-        }
-        body = '<p>'+e(descriptions[tab])+'</p><p>'+x._link('/opportunities?tab=procurement','Inspect existing Flora procurement research')+'</p>'
-    return x._document(COMMERCIAL[tab],x._warm_banner('United Kingdom · Commercial intelligence')+_workspace(COMMERCIAL[tab],body,nav),OPPORTUNITIES,warm=True)
+        plot = '<p>The source revision for this measure is unavailable. The chart will return when the source can be used again.</p>'
+    heading = ''.join(f'<th scope="col">{year}</th>' for year in YEARS)
+    table_rows = []
+    for slug, item in MEASURES.items():
+        values, _ = rows[slug] if slug in rows else ((None,) * len(YEARS), None)
+        amounts = ''.join(f'<td>{value:,.3f}</td>' if value is not None else '<td>—</td>' for value in values)
+        table_rows.append(f'<tr><th scope="row">{e(item.title)}</th>{amounts}</tr>')
+    table = (f'<details><summary>View the full historical figures</summary><div class="fiscal-overflow" tabindex="0" aria-label="Historical fiscal values">'
+             f'<table class="fiscal-table"><caption>ONS, £bn at current prices</caption><thead><tr><th scope="col">Measure</th>{heading}</tr></thead>'
+             f'<tbody>{"".join(table_rows)}</tbody></table></div></details>')
+    evidence = ''.join(
+        x._link(item['url'], item['title']) + f'<p>{e(item["publication_date"])} · {e(item["reporting_period"])} · ONS, Crown copyright, Open Government Licence.</p>'
+        for item in dict((item['url'], item) for _, item in rows.values()).values()
+    ) if rows else '<p>No eligible source revisions available.</p>'
+    context = (
+        f'<p>{e(measure.definition)} ONS series <strong>{e(measure.series)}</strong>.</p>'
+        '<p>Read public spending, borrowing and interest as flows. December debt is a stock. Taxes and NICs are only part of current receipts, so subtracting them from expenditure does not reproduce net borrowing. Interest here covers central government.</p>'
+        '<p>The retained editions use calendar years and do not mix annual flows with fiscal-year or partial-year announcements. Borrowing uses the positive sign for a deficit.</p>'
+    )
+    data_key = '<ul>' + ''.join(f'<li>{e(item.title)} · ONS {e(item.series)}</li>' for item in MEASURES.values()) + '</ul>'
+    limits = '<details id="fiscal-sources"><summary>Sources, scope &amp; evidence</summary>' + context + evidence + data_key + '</details>'
+    destinations = x._deck((
+        ('Inside the UK economy', GALLERY+'?view=inside', 'Trace economic activity, income and demand'),
+        ('Central Government', x.connected.GOV+'?view=inside', 'Follow funding through delivery and outcomes'),
+        ('Contextual tools', GALLERY+'?view=tools&back=landscape.fiscal-'+key, 'Open the Tools Library and return to this measure'),
+    ))
+    nav = country_perspectives('landscape') + country_landscape('fiscal')
+    main = f'<main class="centre" id="content" tabindex="-1"><h1>{title}</h1>{initial}{cards_html}<article id="fiscal-series">{plot}<p>{e(measure.definition)}</p>{table}{limits}</article>{destinations}</main>'
+    desk = x._desk(
+        measure.title, measure.definition,
+        'One year gives context. Compare like periods and definitions before discussing policy or commercial effects.',
+        'New releases may revise earlier observations.', 'Which industry is exposed to a particular policy or budget change?',
+        (x._link(source['url'], source['title']) if source else '<p>No eligible source for the selected measure.</p>') +
+        ' · ' + x._link('#fiscal-sources', 'Inspect fiscal basis'),
+    )
+    side_links = x._link(_fiscal_url(), 'Fiscal overview', selected not in MEASURES) + ''.join(
+        x._link(_fiscal_url(slug), item.title, slug == key and selected in MEASURES) for slug, item in MEASURES.items()
+    )
+    side = f'<aside class="left" aria-label="Context">{x._art("uk")}<h2>Fiscal measures</h2><nav aria-label="Fiscal measures">{side_links}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>'
+    body = x._warm_banner('United Kingdom · Economic world') + nav + f'<div class="shell warm-panel">{side}{main}{desk}</div>'
+    return x._document(title, body, GALLERY, warm=True)
+
+
+def fiscal(coverage=False, selected=''):
+    if not coverage:
+        return _fiscal_history(selected)
+    title = 'Explainability & Coverage'
+    data = ('<p>The gallery shows reference and planned coverage. Published observations retain their existing provenance. '
+            'Some industry references have artwork and descriptive context while intelligence remains unavailable.</p>')
+    data += '<p>'+x._link(GALLERY,'Review gallery coverage')+'</p>'
+    return x._document(title, x._warm_banner('United Kingdom · Economic world') +
+                       _panel(title, country_perspectives('landscape') + country_landscape('') + data), GALLERY, warm=True)
+
+
+def opportunities(selection=None):
+    title, body, nav = commercial.content(selection or {})
+    return x._document(title, x._warm_banner('United Kingdom · Commercial intelligence') +
+                       _workspace(title, body, nav, label='Commercial intelligence'), OPPORTUNITIES, warm=True)
 
 
 PREFERENCES = """
@@ -313,10 +389,13 @@ PREFERENCES = """
   <option value="opportunities">Commercial investigations</option></select></label>
   <label>Industries to prioritise<select name="industry"><option value="">All industries</option>
   <option value="Banking">Banking</option><option value="Aviation">Commercial Aviation</option>
-  <option value="Energy">Energy & Utilities</option><option value="Technology">Technology</option></select></label>
+  <option value="Energy">Energy &amp; Utilities</option><option value="Technology">Technology</option>
+  <option value="Telecommunications">Telecommunications</option><option value="Central Government">Central Government</option></select></label>
   <label>News preferences<select name="edition"><option value="weekly">Weekly</option><option value="monthly">Monthly</option></select></label>
-  <button type="submit">Save reading preferences</button>
-  <output id="reading-status"></output>
+  <label class="reading-remember"><input type="checkbox" name="remember">Remember on this browser</label>
+  <div class="warm-links"><button type="submit">Save reading preferences</button>
+  <button type="reset">Reset preferences</button></div>
+  <output id="reading-status" aria-live="polite"></output>
 </form>
 <div class="warm-links"><a id="preferred-edition" href="/mundara/editions?period=weekly">Open preferred edition</a>
 <a id="preferred-topic" href="/mundara/uk">Explore preferred topic</a>
@@ -325,6 +404,7 @@ PREFERENCES = """
 (() => {
  const form=document.getElementById('reading-lens');
  const key='mundara-reading-lens';
+ const status=document.getElementById('reading-status');
  function links() {
    const values=new FormData(form);
    const edition=new URLSearchParams({period:values.get('edition')});
@@ -335,22 +415,43 @@ PREFERENCES = """
    document.getElementById('preferred-industry').href='/mundara/uk?'+industry;
  }
  try {
-   const prior=JSON.parse(sessionStorage.getItem(key)||'{}');
+   const saved=localStorage.getItem(key);
+   const tab=sessionStorage.getItem(key);
+   const prior=JSON.parse(tab || saved || '{}') || {};
    for (const select of form.querySelectorAll('select')) {
      if ([...select.options].some(option=>option.value===prior[select.name])) select.value=prior[select.name];
    }
+   form.elements.remember.checked=prior.remember==='on';
  } catch {}
  links();
+ form.addEventListener('change', links);
  form.addEventListener('submit', event => {
    event.preventDefault();
    links();
-   const status=document.getElementById('reading-status');
    try {
-     sessionStorage.setItem(key,JSON.stringify(Object.fromEntries(new FormData(form))));
-     status.textContent='Saved for this browser tab.';
+     const preferences=JSON.stringify(Object.fromEntries(new FormData(form)));
+     if (form.elements.remember.checked) {
+       localStorage.setItem(key,preferences);
+       sessionStorage.removeItem(key);
+       status.textContent='Saved on this browser.';
+     } else {
+       localStorage.removeItem(key);
+       sessionStorage.setItem(key,preferences);
+       status.textContent='Saved for this browser tab.';
+     }
    } catch {
      status.textContent='Preferences apply to the links below for this visit.';
    }
+ });
+ form.addEventListener('reset', () => {
+   try {
+     sessionStorage.removeItem(key);
+     localStorage.removeItem(key);
+     status.textContent='Reading preferences cleared.';
+   } catch {
+     status.textContent='The links below use default preferences for this visit.';
+   }
+   requestAnimationFrame(links);
  });
 })();
 </script>
@@ -360,7 +461,7 @@ PREFERENCES = """
 def profile():
     sections = ''.join(f'<section id="{title.lower().replace(" ","-") if title!="News preferences" else "news"}"><h2>{e(title)}</h2><p>{e(desc)}</p>{x._link(url,"Open "+title.lower())}</section>'
                        for title,desc,url in PROFILE_SECTIONS[3:])
-    body = '<p>Personal records and changes are available through the protected workspace. Reading preferences apply within this browser tab.</p><section id="news"><h2>Reading preferences</h2>'+PREFERENCES+'</section>'+'<div class="profile-list">'+sections+'</div>'
+    body = '<p>Personal records and changes are available through the protected workspace. Reading preferences apply in this tab, with an option to remember them on this browser.</p><section id="news"><h2>Reading preferences</h2>'+PREFERENCES+'</section>'+'<div class="profile-list">'+sections+'</div>'
     return x._document('My Profile',x._warm_banner('Personal workspace')+_workspace('My commercial profile',body,[
         (PROFILE,'My Profile',True),(PROFILE+'#news','Reading preferences',False),
         ('/flora/sales/pipeline','My saved pursuits',False),(OPPORTUNITIES+'?tab=buying','Buying activity',False),
@@ -372,8 +473,8 @@ def profile():
 def serve(path, selection):
     if path == EDITION:
         return editorial(selection.get('period','weekly'), selection.get('story'))
-    if path in {OPPORTUNITIES,'/mundara/growth'}:
-        return opportunities(selection.get('tab','funnel'))
+    if path in {OPPORTUNITIES, commercial.GROWTH}:
+        return opportunities(selection)
     if path == PROFILE:
         return profile()
     if path == '/mundara/scenarios':

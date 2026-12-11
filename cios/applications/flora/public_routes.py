@@ -69,13 +69,14 @@ def public_route_catalog(include_owner_inspection=False):
     add(('/flora/banking/explorer',), 'industry_page', 'Repository BANKS public-source fixtures; conceptual ecosystem only')
     from .mundara_experience import PLACES
     from .mundara_views import ART_ROUTES
-    from .mundara_warm import EDITION, OPPORTUNITIES, PROFILE
+    from .mundara_commercial import GROWTH, OPPORTUNITIES
+    from .mundara_warm import EDITION, PROFILE
     add((path for path in PLACES if path != '/mundara/uk'), 'mundara_journey', 'Approved public Source-backed intelligence', ('view','topic','back'))
     add(('/mundara/uk',), 'mundara_journey', 'Public UK perspectives and industry coverage', ('view','topic','back','find','domain','coverage'))
     add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost','context','back'))
-    add((OPPORTUNITIES,), 'mundara_commercial', 'Public research and protected workspace links only', ('tab',))
+    add((OPPORTUNITIES, GROWTH), 'mundara_commercial', 'Public research and protected workspace links only', ('tab', 'industry', 'record'))
     add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story'))
-    add((PROFILE, '/mundara/growth'), 'mundara_workbench', 'Neutral configuration and public research navigation')
+    add((PROFILE,), 'mundara_workbench', 'Neutral configuration and public research navigation')
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
     technology_reading_paths = ('','/district','/participants','/enterprise','/operating-model')
@@ -229,8 +230,9 @@ def _request_target(target, catalog):
             if parts.path == warm.EDITION:
                 if selection.get('period','weekly') not in warm.EDITIONS or selection.get('story') not in (None,*warm.STORY_IDS):
                     return False
-            if parts.path == warm.OPPORTUNITIES and selection.get('tab','funnel') not in warm.COMMERCIAL:
-                return False
+            if policy.handler == 'mundara_commercial':
+                from .mundara_commercial import valid_selection
+                return valid_selection(selection)
         if any(k=='reading' and v not in {'facts','insight'} for k,v in pairs):
             return False
         if parts.path.endswith('/explain') and any(k=='question_id' and v!='Q-LBG-CHANGE-EXPLAIN-001' for k,v in pairs):

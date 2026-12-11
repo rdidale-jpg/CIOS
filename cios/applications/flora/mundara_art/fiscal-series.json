@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "pusf": {
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinances",
+      "retrieval_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinances/current/pusf.csv",
+      "title": "Public sector finances time series",
+      "publication_date": "2026-11-20",
+      "publication_date_evidence": "Release Date header in PUSF CSV",
+      "reporting_period": "Calendar years 2020–2025",
+      "original_sha256": "e135d0bb1b552a6de9c6a68bd909210b641eee1490e8260d3266feaca234f648"
+    },
+    "gdp": {
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ybha/pn2",
+      "retrieval_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ybha/pn2/data",
+      "title": "Gross Domestic Product at market prices: Current price: Seasonally adjusted £m",
+      "publication_date": "2026-11-12",
+      "publication_date_evidence": "description.releaseDate in PN2 JSON",
+      "reporting_period": "Calendar years 2020–2025",
+      "original_sha256": "3dceccb244d439c5bbcb613aaf7823095627866be0efdcc5096c6557eea1e662"
+    }
+  },
+  "series": {
+    "YBHA": {
+      "2020": "2131729",
+      "2021": "2332847",
+      "2022": "2590757",
+      "2023": "2766446",
+      "2024": "2904950",
+      "2025": "3044594"
+    },
+    "KX5Q": {
+      "2020": "1056827",
+      "2021": "1045765",
+      "2022": "1110890",
+      "2023": "1229598",
+      "2024": "1269904",
+      "2025": "1350267"
+    },
+    "AHHY": {
+      "2020": "702020",
+      "2021": "798791",
+      "2022": "905171",
+      "2023": "964344",
+      "2024": "995098",
+      "2025": "1069772"
+    },
+    "HF6W": {
+      "2020": "2154.2",
+      "2021": "2364.5",
+      "2022": "2499.2",
+      "2023": "2694.0",
+      "2024": "2816.4",
+      "2025": "2924.5"
+    },
+    "J5II": {
+      "2020": "-269927",
+      "2021": "-157949",
+      "2022": "-104355",
+      "2023": "-145481",
+      "2024": "-148560",
+      "2025": "-151567"
+    },
+    "NMFX": {
+      "2020": "41859",
+      "2021": "62251",
+      "2022": "107687",
+      "2023": "86060",
+      "2024": "81778",
+      "2025": "97643"
+    }
+  }
+}
