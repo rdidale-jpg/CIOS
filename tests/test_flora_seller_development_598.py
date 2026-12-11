@@ -1,6 +1,7 @@
 """Real isolated authority, seller evidence distinctions and atomic Pipeline handoff."""
 from copy import deepcopy
 from dataclasses import asdict
+from datetime import date
 from pathlib import Path
 import json
 import pytest
@@ -65,7 +66,16 @@ def test_private_candidate_all_reads_and_writes_deny_other_principals(pilot,who)
 
 
 @pytest.mark.parametrize('index,slug',[(0,'santander-uk'),(3,'santander-uk'),(1,'lloyds'),(2,'computacenter'),(4,'lloyds')])
-def test_five_pilots_retain_distinct_hypotheses_and_never_auto_qualify(pilot,index,slug):
+def test_five_pilots_retain_distinct_hypotheses_and_never_auto_qualify(pilot,index,slug,monkeypatch):
+    # Compare the reviewed shortlist with the same date before testing ageing.
+    class ReviewDate(date):
+        current = date(2026, 11, 13)
+
+        @classmethod
+        def today(cls):
+            return cls.current
+
+    monkeypatch.setattr(dev, 'date', ReviewDate)
     r=setup(pilot,index,slug);v=dev.records(r['id'],headers=pilot['seller'])
     assert not v['qualification_review']['ready'] and not v['stale'] and not pipeline._path().exists()
     with pytest.raises(ValueError):dev.handoff(r['id'],1,True,headers=pilot['seller'])
@@ -74,7 +84,16 @@ def test_five_pilots_retain_distinct_hypotheses_and_never_auto_qualify(pilot,ind
         with pytest.raises(ValueError):dev.save(r['id'],1,validated_values(),headers=pilot['seller'])
     elif slug=='computacenter':
         assert 'framework' in r['first_conversation'] and 'assurance' in r['diagnostic']
-        with pytest.raises(ValueError,match='unbound identity'):dev.save(r['id'],1,validated_values(),headers=pilot['seller'])
+        with pytest.raises(ValueError,match='unbound identity'):dev.save(r['id'],r['version'],validated_values(),headers=pilot['seller'])
+        ReviewDate.current = date(2026, 12, 11)
+        expired = dev.records(r['id'], headers=pilot['seller'])
+        assert expired['stale'] and expired['changed_dependencies']
+        assert not expired['qualification_review']['ready']
+        with pytest.raises(ValueError, match='Reassess research'):
+            dev.save(r['id'], r['version'], validated_values(), headers=pilot['seller'])
+        with pytest.raises(ValueError):
+            dev.handoff(r['id'], r['version'], True, headers=pilot['seller'])
+        assert not pipeline._path().exists()
     elif index==1:
         assert 'process' in r['first_conversation'] and 'non-AI' in r['first_conversation']
         with pytest.raises(ValueError):dev.save(r['id'],1,{'state':'Validate','challenge':'AI use-case growth'},headers=pilot['seller'])

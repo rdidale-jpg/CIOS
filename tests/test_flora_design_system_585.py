@@ -27,7 +27,16 @@ class DOM(HTMLParser):
 def body(html): return html.split('<main',1)[1].split('>',1)[1].split('</main>',1)[0]
 
 
-@pytest.mark.parametrize('path',['/','/flora','/flora/'])
+def test_canonical_home_opens_mundara_today_and_links_to_explore(web):
+    status, html, _ = web('/', authenticated=False)
+    assert status == 200
+    assert '<title>Mundara Today · Mundara</title>' in html
+    assert any(tag == 'a' and attrs.get('href') == '/mundara/uk' for tag, attrs in DOM(html).nodes)
+    assert not any('data-sic' in attrs for _, attrs in DOM(html).nodes)
+    assert web('/flora/sales/pipeline', authenticated=False)[0] == 403
+
+
+@pytest.mark.parametrize('path',['/flora','/flora/'])
 def test_candidate_canonical_home_uses_approved_world_without_private_or_old_modules(web,path):
     status,html,_=web(path,authenticated=False)
     assert status==200
