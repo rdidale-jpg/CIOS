@@ -364,6 +364,12 @@ def render(path, query, headers=None):
     validate(query)
     from . import technology_alignment as alignment
     suffix = path[len(BASE):]
+    if suffix == '/operating-model' and query.get('enterprise') not in (None, '', 'equinix'):
+        if query['enterprise'] == 'arm':
+            from ..mundara_connections import ARM
+            from ..mundara_experience import render as mundara
+            return mundara(ARM, 'inside')
+        raise ValueError('No operating model is available for the selected enterprise')
     if query.get('detail') == 'financial-insight' and suffix != '/enterprise':
         raise ValueError('Financial reading requires an enterprise view')
     reading = query.get('reading', 'facts')

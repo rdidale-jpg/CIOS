@@ -201,8 +201,6 @@ PERSPECTIVE = {
 
 
 def main(ctx):
-    from . import reading_views as reading
-
     data = _data()
     from .enterprise_economics import AIRLINE_STAGES, aviation
     if ctx.stream == 'landscape' and ctx.detail in AIRLINE_STAGES:
@@ -210,6 +208,13 @@ def main(ctx):
     if not ctx.detail:
         from .experience_composition import easyjet_root
         return easyjet_root(ctx, data)
+    return capability(ctx, data)
+
+
+def capability(ctx, data, *, embedded=False):
+    """Render one identity-scoped operating capability in either public shell."""
+    from . import reading_views as reading
+
     identifiers = FACTS[ctx.detail]
     if ctx.stream == "landscape":
         identifiers = identifiers[:1]
@@ -219,7 +224,7 @@ def main(ctx):
     name = CAPABILITIES[ctx.detail]
     mechanism, caveat, drivers = MECHANISMS[ctx.detail]
     scope = f'<p class="eyebrow">easyJet · {ctx.stream.title()}</p>'
-    body = scope + f'<h1>{name}</h1>'
+    body = '' if embedded else scope + f'<h1>{name}</h1>'
     if ctx.stream == "inside":
         body += (
             '<p class="reading-context">Conceptual · operating activities</p>'

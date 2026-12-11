@@ -185,9 +185,9 @@ GALLERY_FILE = Path(__file__).with_name('mundara_art') / 'warm-gallery.json'
 GALLERY_TARGETS = {
     'aviation': ('aviation', x.AVIATION, 'easyJet', x.AVIATION+'/easyjet', 'Connected industry and enterprise research'),
     'banking': ('warm-banking', x.BANKING, 'Lloyds Banking Group', x.BANKING+'/lloyds', 'Connected industry and enterprise research'),
-    'central-government': ('warm-government', '', 'Defra', '', 'Reference artwork · no approved public department presentation'),
-    'technology': ('warm-technology','/industries/technology/experience','Arm','/industries/technology/experience/enterprise?enterprise=arm','Existing Flora Technology and Arm research'),
-    'telecommunications': ('warm-telecom',x.TELECOM,'BT Group','','Public macro context · BT reference awaiting eligible presentation'),
+    'central-government': ('warm-government',x.connected.GOV,'Defra',x.connected.DEFRA,'Public operating context · department evidence limited'),
+    'technology': ('warm-technology',x.connected.TECH,'Arm',x.connected.ARM,'Eight districts and the Arm enterprise journey'),
+    'telecommunications': ('warm-telecom',x.TELECOM,'BT Group',x.connected.BT,'Public connectivity context · operator evidence limited'),
     'energy-utilities': ('energy', x.ENERGY, 'National Grid', x.GRID, 'Electricity network and enterprise investment coverage'),
 }
 
@@ -291,9 +291,9 @@ def opportunities(tab='funnel'):
             for stage,label,desc,url in stages)+'</div>'
         body += '<h2>Public programme and buying evidence</h2><p>Investigations remain separate from accepted opportunities and active pursuits.</p>'
     elif tab=='programmes':
-        body = x._deck([('Banking change investigations',x.BANKING+'?view=opportunities','Review the source-backed research and qualify with the buyer'),
-                        ('Aviation change investigations',x.AVIATION+'?view=opportunities','Investigate capacity, resilience and operating economics'),
-                        ('Energy delivery investigations',x.ENERGY+'?view=opportunities','Follow project evidence and delivery milestones')])
+        body = x._deck([(place.title, x._topic_url('opportunities','qualification',path),
+                         'Review the evidence and qualify the open decision')
+                        for path, place in x.PLACES.items() if place.parent == GALLERY])
     elif tab=='pipeline':
         body = '<p>Personal pipeline and pursuit actions are protected in the existing workspace.</p>'+x._link('/flora/sales/pipeline','Open My Pipeline')
     else:

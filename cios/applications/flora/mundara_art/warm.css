@@ -117,3 +117,9 @@
 /* Keep full industry names on a word boundary in narrow gallery cards. */
 #uk-explore .eng-gallery-card{container-type:inline-size}
 #uk-explore .eng-gallery-card h3{font-size:clamp(15px,8.4cqi,25px);overflow-wrap:normal;hyphens:none}
+
+.district-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:7px}
+.district-map a{display:grid;align-content:center;min-height:60px;padding:8px;border:1px solid var(--line);border-radius:5px;background:#e8eddf;text-decoration:none}
+.district-map a[aria-current]{background:#d1e0cb}
+.provider-list{columns:2 10rem}
+.provider-list li{break-inside:avoid;margin-bottom:.5em}

@@ -78,6 +78,32 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Different businesses, different returns' in request(experience.BANKING + '/lloyds')[2]
             assert b'356 aircraft' in request(experience.AVIATION + '/easyjet')[2]
             assert not lifecycle_path().exists()
+            from cios.applications.flora import mundara_connections as connections
+            reference_pairs = (
+                (experience.BANKING, experience.BANKING + '/lloyds'),
+                (experience.AVIATION, experience.AVIATION + '/easyjet'),
+                (experience.ENERGY, experience.GRID),
+                (connections.TECH, connections.ARM),
+                (connections.GOV, connections.DEFRA),
+                (experience.TELECOM, connections.BT),
+            )
+            for industry, enterprise in reference_pairs:
+                industry_html = request(industry + '?view=inside')[2]
+                assert f'href="{enterprise}?view=inside"'.encode() in industry_html
+                status, _, detail = request(enterprise + '?view=opportunities&topic=qualification')
+                assert status == 200 and b'Buyer, budget and award remain unconfirmed' in detail
+                assert f'href="{industry}?view=opportunities"'.encode() in detail
+                assert request(enterprise + '?view=tools&back=opportunities.qualification')[0] == 200
+            directory = request(connections.TECH + '?topic=frontier')[2]
+            assert f'href="{connections.ARM}"'.encode() in directory
+            legacy = '/industries/technology/experience/operating-model'
+            for reading in ('facts', 'insight'):
+                status, _, arm = request(legacy + '?enterprise=arm&reading=' + reading)
+                assert status == 200 and b'Inside Arm' in arm and b'Equinix' not in arm
+            assert b'Inside Equinix' in request(legacy + '?enterprise=equinix')[2]
+            assert request(legacy + '?enterprise=nvidia')[0] == 404
+            assert request('/digital-twins/bt-group-plc')[0] == 403
+            assert request('/enterprises/defra')[0] == 403
             assert request('/mundara/uk', method='HEAD')[0] == 200
             for path in mundara_views.ART_ROUTES:
                 status, headers, body = request(path)

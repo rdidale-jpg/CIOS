@@ -5,9 +5,10 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import urlencode
 
-from . import intelligence_presentation as presentation, visual_v2
+from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
+from . import mundara_connections as connected
 
 
 @dataclass(frozen=True)
@@ -24,16 +25,21 @@ ENERGY = ROOT + '/energy'
 GRID = ENERGY + '/national-grid'
 BANKING = ROOT + '/banking'
 AVIATION = ROOT + '/aviation'
-TELECOM = ROOT + '/telecommunications'
+TELECOM = connected.TELECOM
 COST_SHOCKS = ('0', '0.5', '1', '1.5', '2')
 PERSPECTIVES = {**VIEWS, 'tools': 'Tools Library'}
 PLACES = {
     ROOT: Place('United Kingdom', 'uk', '', '/flora'),
     ENERGY: Place('Energy & Utilities', 'energy', ROOT, '/macro?market=GB'),
-    GRID: Place('National Grid', 'energy', ENERGY, ''),
+    GRID: Place('National Grid', 'energy', ENERGY, '', enterprise=True),
     BANKING: Place('UK Banking', 'banking', ROOT, '/industries/banking', 'banking'),
     BANKING + '/lloyds': Place('Lloyds Banking Group', 'lloyds', BANKING, '/enterprises/lloyds', 'banking', True),
-    TELECOM: Place('Telecommunications', 'uk', ROOT, '/visual-v2/pestle?market=GB&factor=technological'),
+    TELECOM: Place('Telecommunications', 'warm-telecom', ROOT, '/visual-v2/pestle?market=GB&factor=technological'),
+    connected.BT: Place('BT Group', 'warm-telecom', TELECOM, '', enterprise=True),
+    connected.TECH: Place('Technology', 'warm-technology', ROOT, ''),
+    connected.ARM: Place('Arm', 'warm-technology', connected.TECH, '', enterprise=True),
+    connected.GOV: Place('Central Government', 'warm-government', ROOT, ''),
+    connected.DEFRA: Place('Defra', 'warm-government', connected.GOV, '', enterprise=True),
     AVIATION: Place('Commercial Aviation', 'aviation', ROOT, '/industries/aviation', 'aviation'),
     AVIATION + '/easyjet': Place('easyJet', 'easyjet', AVIATION, '/enterprises/easyjet', 'aviation', True),
 }
@@ -41,7 +47,8 @@ INDUSTRIES = (
     ('Banking', BANKING, 'How funding and credit support customers'),
     ('Commercial Aviation', AVIATION, 'How airlines turn capacity into earnings'),
     ('Energy & Utilities', ENERGY, 'How networks connect investment to capacity'),
-    ('Technology', '/industries/technology/experience', 'Eight districts, providers and comparisons'),
+    ('Technology', connected.TECH, 'Eight districts, providers and comparisons'),
+    ('Central Government', connected.GOV, 'How policy and delivery connect'),
     ('Telecommunications', TELECOM, 'Connectivity dependencies in the UK economy'),
 )
 
@@ -200,10 +207,13 @@ COUNTRY_TOPICS = {
 
 
 LOCAL_TOPICS = {
+    (connected.TECH, 'landscape'): (('enterprises', 'Provider directory'), *connected.LABELS.items()),
     (BANKING, 'inside'): (('payments', 'Payments and controls'),),
     (BANKING + '/lloyds', 'landscape'): (('divisions', 'Divisional returns'), ('funding', 'Customer funding')),
     (AVIATION, 'landscape'): (('economics', 'Industry economics'), ('capacity', 'Capacity and demand')),
     (AVIATION + '/easyjet', 'landscape'): (('fleet', 'Fleet'), ('network', 'Network')),
+    (AVIATION + '/easyjet', 'inside'): tuple(easyjet_capabilities.CAPABILITIES.items()),
+    (AVIATION + '/easyjet', 'forces'): tuple(easyjet_capabilities.CAPABILITIES.items()),
     (ENERGY, 'landscape'): (('overview', 'Industry overview'), ('economics', 'Economics'), ('enterprises', 'Enterprises')),
     (ENERGY, 'forces'): (('allowance', 'Regulatory allowance'),),
     (ENERGY, 'inside'): (('value-system', 'Value system'), ('suppliers', 'Suppliers & relationships'), ('connected', 'Connected intelligence')),
@@ -213,7 +223,10 @@ LOCAL_TOPICS = {
 
 
 def _topics(path, view):
-    return COUNTRY_TOPICS[view] if path == ROOT else LOCAL_TOPICS.get((path, view), ())
+    if path == ROOT:
+        return COUNTRY_TOPICS[view]
+    topics = LOCAL_TOPICS.get((path, view), ())
+    return topics + (('qualification', 'Commercial investigation'),) if view == 'opportunities' else topics
 
 
 def valid_topic(path, view, topic):
@@ -427,6 +440,19 @@ def _sector(path, place, view, topic=None):
         'funding': ('Customer funding', 'Deposit balances help fund lending. The cost, mix and stability of those balances matter for margin and liquidity.', 'deposits'),
         'payments': ('Payments and controls', 'A payment moves from initiation through authorisation and settlement. Exceptions, fraud controls and third-party reporting affect service continuity.', 'reporting'),
     }.get(topic)
+    if (path == AVIATION + '/easyjet' and topic in easyjet_capabilities.CAPABILITIES
+            and view in {'inside', 'forces'}):
+        from .supabase_identity import public_read
+        from .visual_streams import Context
+
+        title = easyjet_capabilities.CAPABILITIES[topic]
+        with public_read():
+            body = easyjet_capabilities.capability(Context('easyjet', view, detail=topic),
+                                                   easyjet_capabilities._data(), embedded=True)
+        return title, '<article>' + body + '</article>', _desk(
+            title, text, 'The operating sequence describes a mechanism. Outcomes depend on the cited disclosures.',
+            'Changes in availability, customer demand and service outcomes.',
+            model['question'], _link('#content', 'Inspect the capability evidence'))
     if focused:
         title, text, marker = focused
         selected = [item for item in facts if marker.casefold() in item.text.casefold()]
@@ -598,8 +624,6 @@ def _section_links(path, place, view):
     links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)]
     links.append((place.parent, PLACES[place.parent].title))
     links.extend((route + '?view=' + view, child.title) for route, child in PLACES.items() if child.parent == path)
-    if place.detail:
-        links.append((_detail(place, view), 'Detailed Flora analysis'))
     return links
 
 
@@ -617,10 +641,24 @@ def render(path, view='landscape', topic=None):
         title, main, desk = _country(view, topic)
     elif path == TELECOM:
         title, main, desk = _telecommunications(view)
+    elif path in connected.MODELS:
+        title, main, desk = connected.perspective(path, view, topic)
     elif place.domain:
         title, main, desk = _sector(path, place, view, topic)
     else:
         title, main, desk = _energy(path, view, topic)
+    if path != ROOT and view == 'opportunities':
+        investigation = _topic_url(view, 'qualification', path)
+        if topic == 'qualification':
+            title = 'Commercial investigation'
+            main = connected.inquiry(path) + main
+        else:
+            main = '<p>' + _link(investigation, 'Open commercial investigation') + '</p>' + main
+    if path not in {ROOT, ENERGY} and not place.domain:
+        main += _deck([(child.title, route+'?view='+view, 'Explore the enterprise in this perspective')
+                       for route, child in PLACES.items() if child.parent == path])
+    if place.enterprise:
+        main += '<p>' + _link(place.parent+'?view='+view, 'Return to '+PLACES[place.parent].title) + '</p>'
     crumbs = [('Home', '/')]
     if path != ROOT:
         crumbs.append(('United Kingdom', ROOT))
@@ -628,11 +666,11 @@ def render(path, view='landscape', topic=None):
         crumbs.append((PLACES[place.parent].title, place.parent))
     trail = ' <span aria-hidden="true">/</span> '.join(_link(url, label) for label, url in crumbs) + ' / ' + e(place.title)
     perspectives = list(VIEWS.items())
-    if place.domain:
+    if path != ROOT:
         perspectives.append(('blueprint', 'AI Blueprint'))
     perspectives.append(('tools', 'Tools Library'))
     back = view + ('.'+topic if topic else '')
-    links = {'blueprint':'/blueprint-import', 'tools':path+'?'+urlencode({'view':'tools','back':back})}
+    links = {'blueprint':path+'?'+urlencode({'view':'tools','back':back})+'#ai-blueprint', 'tools':path+'?'+urlencode({'view':'tools','back':back})}
     tabs = ''.join(_link(links.get(key,path+'?view='+key),label,key==view) for key,label in perspectives)
     if path == ROOT:
         tabs += _link(ROOT+'?topic=coverage', 'Explainability & Coverage')
@@ -712,8 +750,10 @@ def tools(path, back='landscape'):
         macro += '&industry='+place.domain
     rows = [('Scenario Lab','/mundara/scenarios?'+urlencode({'context':path,'back':back}),'Run the governed global airline cost sensitivity'),
             ('Compare scenario exposure',macro,'Use the existing macro viewer to compare industry and offering exposure'),
-            ('PESTLE','/visual-v2/pestle?market=GB','Read the UK public evidence and implications'),
-            ('Commercial qualification','/mundara/opportunities','Follow the evidence through the commercial stages')]
+            ('PESTLE', ROOT+'?view=forces', 'Explore UK forces with public evidence and implications'),
+            ('Commercial qualification', _topic_url('opportunities','qualification',path) if path != ROOT else '/mundara/opportunities',
+             'Check what is known and which buying questions remain open')]
     body = _link(_return_url(path,back),'← Return to '+place.title) + _deck(rows)
+    body += '<section id="ai-blueprint"><h2>AI Blueprint</h2><p>Review the evidence and scope before opening the governed Blueprint workflow.</p>' + _link('/blueprint-import', 'Open Blueprint') + '</section>'
     body += '<p>SWOT is available in the detailed Flora experience where supported.</p><p>'+_link('/flora','Advanced Flora tools')+'</p>'
     return _document('Tools Library',_warm_banner(place.title)+f'<main class="warm-panel" id="content" tabindex="-1"><h1>Tools Library</h1>{body}</main>',ROOT,warm=True)
