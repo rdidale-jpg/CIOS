@@ -11,7 +11,7 @@ from .research_intelligence.source_lifecycle import current_revisions
 
 _SOURCE_DIR = Path(__file__).with_name('research_intelligence')
 _FACTS = _SOURCE_DIR / 'mundara_growth_facts.json'
-_SNAPSHOT_DIGEST = '1d5767e6bc66f2f50e9570359faf76e8a453ae81e113c1a28779eab5e92536e0'
+_SNAPSHOT_DIGEST = 'ebb22586777c6530bb16e9f955c51fc5efb4237410c26f54cfa8dffc9bbb0e2f'
 _TABS = {
     'programmes': {'programme'},
     'buying': {'procurement', 'pipeline'},
