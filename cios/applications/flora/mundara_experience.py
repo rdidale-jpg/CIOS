@@ -135,8 +135,10 @@ def _art(name):
     return f'<img src="/mundara/art/{e(name)}" alt="" width="768" height="400">'
 
 
-def _document(title, body, current, *, warm=False):
-    links = (('/', 'Home'), (ROOT, 'Explore'), ('/mundara/opportunities', 'My Opportunities'), ('/mundara/profile', 'My Profile'))
+def _document(title, body, current, *, warm=False, growth_url=''):
+    links = (('/', 'Home'), (ROOT, 'Explore'), (growth_url or '/mundara/opportunities', 'My Opportunities'), ('/mundara/profile', 'My Profile'))
+    if growth_url:
+        links = (links[2], ('/', 'News'), links[1], links[3])
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'

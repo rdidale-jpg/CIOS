@@ -126,3 +126,27 @@ def test_candidate_withdrawal_blocks_new_capture_without_deleting_pursuit(web, a
     assert web(mundara_growth_capture.PATH, {'record': 'RCO-LBG-009', 'confirm': 'yes'})[0] == 422
     assert web(first[2])[0] == 200
     assert len(sales_pipeline.list_opportunities(headers=actor[3])) == 1
+
+
+def test_dashboard_tools_and_referred_pursuit_use_existing_protected_storage(web, actor, pilot):
+    route = '/mundara/workspace/growth'
+    status, dashboard, _ = web(route + '?industry=Banking')
+    assert status == 200
+    assert 'My Opportunities' in dashboard and 'growth-shape' in dashboard
+    assert 'Buying signals' in dashboard and 'Closing forecast' in dashboard
+    assert 'view=shape&amp;focus=1&amp;industry=Banking' in dashboard
+    form = {'intake': 'referred', 'enterprise': 'lloyds', 'title': 'Referred service question',
+            'question': 'Which mechanisms support service recovery?', 'reference': 'Private colleague referral'}
+    status, _, pursuit = web(mundara_growth_capture.PATH, form)
+    assert status == 303
+    assert web(mundara_growth_capture.PATH, form)[2] == pursuit
+    record = sales_pipeline.get_opportunity(pursuit.rsplit('/', 1)[1], actor[3])
+    assert record['stage'] == 'Discovered' and not record['evidence_reviewed']
+    assert 'Referred to me' in record['problem'] and not record['amount']
+    tools_path = mundara_storyboard.url(record['id']) + '?view=tools'
+    assert web(tools_path, authenticated=False)[0] == 403
+    status, tools, _ = web(tools_path)
+    assert status == 200 and 'Help me' in tools and 'Edit qualification' in tools
+    assert 'Open proposal storyboard' in tools and 'Explore opportunity and evidence' in tools
+    with pytest.raises(PermissionError):
+        mundara_storyboard.tools(record['id'], pilot['foreign'])

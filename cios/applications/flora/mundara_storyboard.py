@@ -159,6 +159,36 @@ def _blue_sheet(record):
             '<dl>' + ''.join(rows) + '</dl></details>')
 
 
+def tools(identifier, headers):
+    from urllib.parse import urlencode
+    from . import mundara_experience as x
+    from .mundara_research_request import PATH as RESEARCH, TWIN_PATHS
+
+    record = pipeline.get_opportunity(identifier, headers=headers)
+    route = url(identifier)
+    sales = '/flora/sales/' + identifier
+    missing = pipeline.qualification(record)['missing']
+    research = ''
+    if record['enterprise_slug'] in TWIN_PATHS:
+        query = urlencode({'enterprise': record['enterprise_slug'], 'perspective': 'opportunities',
+                           'pursuit': identifier})
+        research = '<li>' + x._link(RESEARCH + '?' + query, 'Request more intelligence') + '</li>'
+    recommendation = ('Review the missing qualification inputs and identify supporting evidence.'
+                      if missing else 'Check proposal requirements and review the strongest supporting evidence.')
+    saved = sum(bool(section.get('content')) for section in record.get('storyboard', {}).values())
+    body = (x._warm_banner('My Opportunities · Help me') + '<main class="warm-panel" id="content">'
+            + '<p class="kicker">Private pursuit</p><h1>Help me</h1><h2>' + escape(record['title']) + '</h2>'
+            + '<p>' + escape(record['stage']) + ' · ' + escape(record['enterprise']) + '</p>'
+            + '<section><h2>Suggested next activity</h2><p>' + recommendation + '</p></section>'
+            + '<ul><li>' + x._link(sales + '#qualification', 'Edit qualification') + '</li><li>'
+            + x._link(route + '#blue_sheet', 'Work on Blue Sheet strategy') + '</li><li>'
+            + x._link(route, 'Open proposal storyboard') + f' · {saved} sections with draft text</li><li>'
+            + x._link(route + '/export', 'Export saved draft') + '</li>' + research
+            + '<li>' + x._link(sales, 'Explore opportunity and evidence') + '</li></ul></main>')
+    return x._document('Help me', body, '/mundara/workspace/growth', warm=True,
+                       growth_url='/mundara/workspace/growth')
+
+
 def page(identifier, headers, error=''):
     from urllib.parse import urlencode
     from . import mundara_experience as x

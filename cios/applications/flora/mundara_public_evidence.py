@@ -6,6 +6,9 @@ are independently worded and no full report text or table layout is retained.
 
 ACQUIRED = '2026-12-12T03:11:00Z'
 DOCUMENTS = {
+    'bt-h127': ('BT Group plc', 'https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf', 'BT half-year results to 30 September 2026', '2026-11-05', 'Six months ended 30 September 2026', 'issuer_results', 'bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16', 'https://www.bt.com/', 'Official issuer publication. Scope and date remain attached to each finding.'),
+    'bt-business-ai': ('BT Group plc', 'https://newsroom.bt.com/bt-business-collaborates-with-accenture-to-supercharge-ai-deployment/', 'BT Business and Accenture operations programme', '2026-05-18', 'Announcement dated 18 May 2026', 'issuer_announcement', 'ab53a91919ca1c2436e54397750b23edd0df0a310f62bc3674730aca70cf7b4d', 'https://newsroom.bt.com/', 'Official issuer publication. Scope and date remain attached to each finding.'),
+
     'arm-oci': (
         'Arm Holdings plc',
         'https://newsroom.arm.com/news/arm-agi-cpu-oracle-cloud-infrastructure',
@@ -57,7 +60,7 @@ DOCUMENTS = {
 # source does not suppress a separately eligible older source.
 ORGANISATION_SOURCES = {
     'arm': ('arm', 'arm-oci'),
-    'bt': ('bt',),
+    'bt': ('bt', 'bt-h127', 'bt-business-ai'),
     'defra': ('defra-2026', 'defra'),
     'easyjet': ('easyjet-h126',),
     'lloyds': ('lloyds-q326',),
@@ -68,6 +71,18 @@ PUBLIC_LINKS = {
     'easyjet-h126': 'https://corporate.easyjet.com/investors',
 }
 ROWS = {
+    'bt-h127': (
+        ('bt-h127-service-revenue', 'finance', 'Reported revenue rose while adjusted service revenue declined',
+         'Group reported revenue rose by £53m and adjusted service revenue declined by £41m compared with the prior half-year. BT cited the continuing effect of voice on service revenue. The two measures have different definitions.',
+         'BT Group · six months to September 2026 and 2025', 'Page 2, Group results table',
+         (('Revenue H1 FY27', 8753, 'GBP million'), ('Revenue H1 FY26', 8700, 'GBP million'),
+          ('Adjusted service revenue H1 FY27', 7685, 'GBP million'), ('Adjusted service revenue H1 FY26', 7726, 'GBP million'))),
+    ),
+    'bt-business-ai': (
+        ('bt-business-ai-ops', 'partners', 'BT Business announced an operations programme with Accenture',
+         'BT identified ServiceNow as its existing service-management platform. BT Business CEO Jon James spoke for BT Business and Andrew McCaffer for Accenture. The announcement sets out intended improvements to managed service operations and customer journeys. It supplies no delivered outcomes, milestones by customer or further purchasing decision.',
+         'BT Business · issuer-attributed multi-year programme', '18 May 2026 newsroom announcement, programme scope and named spokespeople', ()),
+    ),
     'arm-oci': (
         ('arm-oci-roadmap', 'partners', 'Oracle put Arm-designed silicon on its cloud roadmap',
          'Arm said Oracle plans to offer the Arm AGI CPU on Oracle Cloud Infrastructure in autumn 2027. Ampere-powered Arm options and NVIDIA Vera-based options were described separately. The new Arm design was a future plan, with no commercial terms, volume or availability confirmed.',

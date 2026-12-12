@@ -199,15 +199,27 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 self._html(page(parse_qs(parsed.query, keep_blank_values=True), self.headers))
             elif re.fullmatch(r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path):
                 from cios.applications.flora import mundara_storyboard
-                if parsed.query:
+                tool_view = parsed.query == 'view=tools' and parsed.path.endswith('/storyboard')
+                if parsed.query and not tool_view:
                     raise ValueError('Unsupported proposal selector')
                 record = parsed.path.split('/')[3]
-                if parsed.path.endswith('/export'):
+                if tool_view:
+                    self._html(mundara_storyboard.tools(record, self.headers))
+                elif parsed.path.endswith('/export'):
                     self._body(mundara_storyboard.export(record, self.headers).encode(),
                                'text/plain; charset=utf-8', 200)
                 else:
                     self._html(mundara_storyboard.page(record, self.headers))
             elif parsed.path.startswith('/mundara/'):
+                if parsed.path == '/mundara/opportunities' and not parsed.query:
+                    from cios.applications.flora.access import require_capability
+                    try:
+                        personal_context = require_capability(self.headers, 'commercial_context.view')
+                    except PermissionError:
+                        personal_context = None
+                    if personal_context and personal_context.verified_human:
+                        self._redirect('/mundara/workspace/growth')
+                        return
                 from cios.applications.flora import mundara_experience, mundara_views, mundara_warm
                 if parsed.path in mundara_views.ART_ROUTES:
                     self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)

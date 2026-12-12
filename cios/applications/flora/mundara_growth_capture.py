@@ -92,8 +92,56 @@ def panel(headers, industry=''):
     return ''.join(cards)
 
 
+def intake_panel(headers):
+    choices = []
+    for _, slug, _ in DOMAINS.values():
+        try:
+            _scope(headers, slug, write=True)
+        except PermissionError:
+            continue
+        choices.append(f'<option value="{slug}">{escape(enterprise_reference(slug).name)}</option>')
+    if not choices:
+        return ''
+    return ('<details><summary>Record my own or referred discovery</summary>'
+            f'<form method="post" action="{PATH}">'
+            '<label>Enterprise<select name="enterprise">' + ''.join(choices) + '</select></label>'
+            '<label>How it came to you<select name="intake"><option value="personal">Personally sourced</option>'
+            '<option value="referred">Referred to me</option></select></label>'
+            '<label>Working title<input name="title" required maxlength="150"></label>'
+            '<label>What needs investigation<textarea name="question" required maxlength="1000"></textarea></label>'
+            '<label>Supporting reference<textarea name="reference" required maxlength="500"></textarea></label>'
+            '<button type="submit">Save private discovery</button></form></details>')
+
+
+def _personal_intake(form, headers):
+    fields = {'intake', 'enterprise', 'title', 'question', 'reference', 'csrf'}
+    if set(form) != fields or any(len(values) != 1 for values in form.values()):
+        raise sales_pipeline.SalesValidationError('Complete one private discovery form.')
+    slug = form['enterprise'][0]
+    kind = {'personal': 'Personally sourced', 'referred': 'Referred to me'}.get(form['intake'][0])
+    if not kind or slug not in {slug for _, slug, _ in DOMAINS.values()}:
+        raise sales_pipeline.SalesValidationError('Select an eligible enterprise and discovery type.')
+    actor = _scope(headers, slug, write=True)
+    title = sales_pipeline._text(form['title'][0], 150)
+    question = sales_pipeline._text(form['question'][0], 1000)
+    reference = sales_pipeline._text(form['reference'][0], 500)
+    if not all((title, question, reference)):
+        raise sales_pipeline.SalesValidationError('Add a title, research question and reference.')
+    problem = f'{kind} · workspace-entered\n{question}\nSupporting reference: {reference}'
+    existing = sales_pipeline.list_opportunities(headers=headers, filters={'owner': actor.user_id})
+    for row in existing:
+        if row['enterprise_slug'] == slug and row['title'] == title and row['problem'] == problem:
+            return '/flora/sales/' + row['id']
+    record = sales_pipeline.create_opportunity(slug, values={
+        'title': title, 'problem': problem, 'next_action': 'Verify the reference and discuss the question with the customer.',
+    }, headers=headers)
+    return '/flora/sales/' + record['id']
+
+
 @verified_service_write('commercial_context.edit')
 def submit(form, headers):
+    if 'intake' in form:
+        return _personal_intake(form, headers)
     if set(form) != {'record', 'confirm', 'csrf'} or len(form['record']) != 1 or form['confirm'] != ['yes']:
         raise sales_pipeline.SalesValidationError('Confirm an eligible research candidate.')
     identifier = form['record'][0]

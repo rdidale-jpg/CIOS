@@ -52,7 +52,7 @@ _DEFRA_PUBLICATION = 'https://www.gov.uk/government/publications/defras-annual-r
 _ROWS = {
     'arm': (
         ('arm-revenue', 'finance', 'Licensing and royalties drive different parts of revenue',
-         'Arm reported 27% year-on-year total revenue growth. Licensing and other revenue reflects agreements; royalties depend on chips using Arm technology. The rounded total and component precision differ.',
+         'Arm reported 27% year-on-year total revenue growth. Licensing and other revenue reflects agreements; royalties depend on chips using Arm technology. Licensing and other revenue contributed about 54% of the sum of the disclosed components ($773m out of $1,443m). The rounded reported total has different precision.',
          'Global group · reported quarterly revenue', 'Results highlights and results figure alternative text',
          (('Total revenue', '1.44', 'USD billion'), ('Licensing and other revenue', 773, 'USD million'), ('Royalty revenue', 670, 'USD million'))),
         ('arm-operating-income', 'finance', 'Operating income differs by accounting basis',
