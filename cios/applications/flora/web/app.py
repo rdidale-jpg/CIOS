@@ -185,6 +185,22 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 else:
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
+            elif parsed.path == '/mundara/workspace/growth':
+                from cios.applications.flora.mundara_growth import render
+                self._html(render(parse_qs(parsed.query, keep_blank_values=True), self.headers))
+            elif parsed.path == '/mundara/workspace/research':
+                from cios.applications.flora.mundara_research_request import page
+                self._html(page(parse_qs(parsed.query, keep_blank_values=True), self.headers))
+            elif re.fullmatch(r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path):
+                from cios.applications.flora import mundara_storyboard
+                if parsed.query:
+                    raise ValueError('Unsupported proposal selector')
+                record = parsed.path.split('/')[3]
+                if parsed.path.endswith('/export'):
+                    self._body(mundara_storyboard.export(record, self.headers).encode(),
+                               'text/plain; charset=utf-8', 200)
+                else:
+                    self._html(mundara_storyboard.page(record, self.headers))
             elif parsed.path.startswith('/mundara/'):
                 from cios.applications.flora import mundara_experience, mundara_views, mundara_warm
                 if parsed.path in mundara_views.ART_ROUTES:
@@ -835,6 +851,10 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             # No success response is observable until data and audit commit.
             output.write(pending.getvalue())
         except SalesValidationError as exc:
+            if re.fullmatch(r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard/save', self.path):
+                from cios.applications.flora.mundara_storyboard import page as storyboard_page
+                self._html(storyboard_page(self.path.split('/')[3], self.headers, error=str(exc)), status=422)
+                return
             from cios.applications.flora.sales_views import error_page
             self.close_connection = True
             self._html(error_page(self.path, str(exc), self.headers, draft=fields), status=422)
@@ -862,7 +882,24 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         form = {} if "multipart/form-data" in self.headers.get("Content-Type", "") else parse_qs(raw_body.decode("utf-8"), keep_blank_values=True)
         if self.path in {"/flora/offers/profile", "/flora/offers/bind", "/flora/offers/select", "/flora/offers/save", "/flora/offers/transition", "/flora/offers/studio-toggle", "/flora/offers/compose", "/flora/offers/revoke", "/flora/offers/onboard-company", "/flora/offers/onboard-preferences", "/flora/offers/onboard-adopt", "/flora/offers/shortlist-save", "/flora/offers/development-create", "/flora/offers/development-save", "/flora/offers/development-reassess", "/flora/offers/development-handoff"}:
             from cios.applications.flora.offers_views import submit
-            self._redirect(submit(self.path, form, self.headers))
+            destination = submit(self.path, form, self.headers)
+            from cios.applications.flora.mundara_growth import post_destination
+            referer = self.headers.get('Referer', '')
+            origin = urlparse(self.headers.get('Origin', ''))
+            prior = urlparse(referer)
+            if prior.scheme == origin.scheme and prior.netloc == origin.netloc:
+                destination = post_destination(self.path, destination, referer)
+            self._redirect(destination)
+        elif self.path == '/mundara/workspace/growth/accept':
+            from cios.applications.flora.mundara_growth_capture import submit
+            self._redirect(submit(form, self.headers))
+        elif self.path == '/mundara/workspace/research/submit':
+            from cios.applications.flora.mundara_research_request import submit
+            self._redirect(submit(form, self.headers))
+        elif re.fullmatch(r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard/save', self.path):
+            from cios.applications.flora import mundara_storyboard
+            mundara_storyboard.submit(self.path.split('/')[3], form, self.headers)
+            self._redirect(self.path.removesuffix('/save'))
         elif self.path.startswith("/flora/sales/"):
             from cios.applications.flora.sales_views import submit
             self._redirect(submit(self.path, form, self.headers))

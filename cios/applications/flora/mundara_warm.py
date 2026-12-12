@@ -378,6 +378,8 @@ def fiscal(coverage=False, selected=''):
 
 def opportunities(selection=None):
     title, body, nav = commercial.content(selection or {})
+    nav.append(('/mundara/workspace/growth', 'Private Growth workspace', False))
+    body += '<p>' + x._link('/auth/sign-in', 'Sign in for private Growth') + '</p>'
     return x._document(title, x._warm_banner('United Kingdom · Commercial intelligence') +
                        _workspace(title, body, nav, label='Commercial intelligence'), OPPORTUNITIES, warm=True)
 

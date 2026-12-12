@@ -29,7 +29,7 @@ def test_withdrawn_arm_does_not_hide_bt_or_leak_receipt(monkeypatch, tmp_path):
     atomic_write_json(lifecycle_path(), data)
     withdrawn = x.render(x.connected.ARM, 'forces', 'decision')
     assert arm['title'] not in withdrawn and arm['revision'] not in withdrawn
-    assert 'No eligible disclosures' in withdrawn
+    assert 'Oracle put Arm-designed silicon on its cloud roadmap' in withdrawn
     assert 'FY26 coverage' in x.render(x.connected.BT, 'forces', 'decision')
 
 

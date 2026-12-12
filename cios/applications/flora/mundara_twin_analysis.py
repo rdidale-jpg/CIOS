@@ -205,7 +205,7 @@ def organisation_evidence(entity, topic):
     from .mundara_twin_evidence import published_evidence
 
     topic_by_perspective = {'landscape': {'finance', 'market'}, 'inside': {'operations', 'people', 'technology', 'partners'},
-                            'forces': {'strategy', 'technology'}, 'timeline': {'strategy', 'technology', 'operations'}}
+                            'forces': {'strategy', 'technology'}, 'timeline': {'timeline', 'strategy', 'technology', 'operations'}, 'timeline-only': {'timeline'}}
     match = topic_by_perspective.get(topic, {topic})
     rows = [record for record in published_evidence(entity) if record['topic'] in match]
     if not rows:
@@ -280,14 +280,14 @@ def render(path, place, view, topic):
             from .mundara_views import _policy, _evidence
             _, policy = investment(public=True)
             proof = _policy(policy) + _evidence(None, policy, public=True)
-        if not proof and entity:
-            proof = organisation_evidence(entity, topic)
+        if entity:
+            proof += organisation_evidence(entity, topic)
         facts = statements(entity, sector, topic)
         if sector == 'aviation' and not entity and topic == 'finance' and facts:
             proof = x._aviation_economics(facts[0])
-        if facts and not proof:
-            proof = _timeline(facts) if topic == 'timeline' else ''
-            proof = proof or ''.join(presentation.render(item) for item in facts)
+        if facts and (entity or not proof):
+            dated = _timeline(facts) if topic == 'timeline' else ''
+            proof += dated or ''.join(presentation.render(item) for item in facts)
     coverage = ('<p class="twin-coverage">No eligible measurement or disclosure is available for this selection. '
                 'The operating sequence is an analytical lens.</p>')
     main = f'<article class="twin-analysis"><h2>{e(question)}</h2><p>{e(scope)}</p>{visual}</article>'

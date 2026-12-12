@@ -190,6 +190,8 @@ def evidence_panel(state):
 
 @ds.view_scope
 def record_page(identifier, headers=None, error='', draft=None):
+    from .mundara_storyboard import url as storyboard_url
+
     r=get_opportunity(identifier,headers=headers)
     saved_evidence=evidence_maturity(r)
     bank=enterprise_reference(r['enterprise_slug'])
@@ -224,7 +226,7 @@ def record_page(identifier, headers=None, error='', draft=None):
     value_fields=_input('amount','Indicative amount',r['amount'],help_text='Blank when unknown. No inferred budget or automatic scenario import.')+_select('currency','Currency',['GBP','EUR','USD'],r['currency'])+_select('value_basis','Value basis',['Unknown','Estimate','Customer-confirmed amount'],r['value_basis'])+_input('value_reference','Estimate assumptions / customer amount reference',r['value_reference'],'textarea')
     evidence_fields=_select('confidence','User evidence assessment',['Unknown','Low','Moderate','High'],r['confidence'])+_input('confidence_rationale','Evidence assessment rationale',r['confidence_rationale'],'textarea')
     history=''.join(f"<details><summary>{e(_date(h['at']))} · {e(h['actor'])} · v{h['version']} · {e(h['action'])}</summary><pre>{e(json.dumps(h['changes'],indent=2,ensure_ascii=False))}</pre></details>" for h in reversed(r['history']))
-    body=_enterprise_crumb(bank)+f"<p><a href='{BASE}/pipeline'>← Pipeline</a> · <a href='{landscape_url(bank.slug)}'>Opportunity landscape</a></p>"+f"""<section class='ex-hero' id='explorer-content'><p class='eyebrow'>{e(r['stage'])} / Demonstration opportunity</p><h1>{e(r['title'])}</h1><p>{e(maturity(r))} · {e(r['enterprise'])} · {e(r['industry'])}</p></section>{_demo()}
+    body=_enterprise_crumb(bank)+f"<p><a href='{BASE}/pipeline'>← Pipeline</a> · <a href='{landscape_url(bank.slug)}'>Opportunity landscape</a> · <a href='{storyboard_url(identifier)}'>Proposal storyboard</a></p>"+f"""<section class='ex-hero' id='explorer-content'><p class='eyebrow'>{e(r['stage'])} / Demonstration opportunity</p><h1>{e(r['title'])}</h1><p>{e(maturity(r))} · {e(r['enterprise'])} · {e(r['industry'])}</p></section>{_demo()}
 {f"<p class='sales-error' role='alert'>{e(error)}</p>" if error else ''}{draft_notice}
 {evidence_panel(saved_evidence)}
 <form method='post' action='{BASE}/{identifier}/save'>{fieldset_open}<input type='hidden' name='version' value='{r['version']}'>

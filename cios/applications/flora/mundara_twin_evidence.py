@@ -6,6 +6,7 @@ lifecycle envelope can hide any of the dated projections at request time.
 """
 from pathlib import Path
 
+from . import mundara_public_evidence as additional
 from .research_intelligence.source_import import routine_factual_use
 from .research_intelligence.source_lifecycle import current_revisions
 
@@ -113,17 +114,25 @@ _ROWS = {
 
 
 def published_evidence(enterprise):
-    """Return eligible evidence entries for one exact native organisation key."""
-    if enterprise not in _DOCUMENTS:
+    """Return separately gated source projections for one exact organisation."""
+    sources = additional.ORGANISATION_SOURCES.get(enterprise, ())
+    if not sources:
         return ()
-    publisher, url, title, published, period, category, revision, home, notes = _DOCUMENTS[enterprise]
-    if (url, revision) not in current_revisions(published=_RELEASE_REVISIONS):
+    current = current_revisions(published=_RELEASE_REVISIONS)
+    return tuple(entry for key in sources for entry in _published_source(key, current))
+
+
+def _published_source(key, current):
+    recent = key in additional.DOCUMENTS
+    document = additional.DOCUMENTS[key] if recent else _DOCUMENTS[key]
+    publisher, url, title, published, period, category, revision, home, notes = document
+    if (url, revision) not in current:
         return ()
     source = {
         'url': url, 'retrieval_url': url, 'title': title, 'publisher': publisher,
         'publication_date': published, 'publication_date_evidence': 'Official publication',
-        'reporting_period': period, 'retrieved_at': '2026-12-11T14:13:00Z',
-        'reviewed_by': 'Mundara Sprint 2 source inspection', 'review_notes': notes,
+        'reporting_period': period, 'retrieved_at': additional.ACQUIRED if recent else '2026-12-11T14:13:00Z',
+        'reviewed_by': 'Mundara source inspection', 'review_notes': notes,
         'source_category': category, 'document_identity': {'version': revision},
         'retention': 'minimal_facts_and_provenance', 'retained_form': 'minimal_facts_and_provenance',
         'purpose': 'attributed_analytical_working_views', 'audience': 'flora_research_views',
@@ -135,13 +144,13 @@ def published_evidence(enterprise):
         routine_factual_use(source)
     except (ValueError, PermissionError):
         return ()
-    # Use publisher attribution, and the public GOV.UK publication landing for
-    # the Crown-licensed report. The storage CDN URL remains internal lineage.
-    link = _DEFRA_PUBLICATION if enterprise == 'defra' else home
+    default_link = _DEFRA_PUBLICATION if key == 'defra' else home
+    link = additional.PUBLIC_LINKS.get(key, default_link)
     return tuple({
         'id': identifier, 'topic': topic, 'title': heading, 'summary': summary,
         'period': period, 'perimeter': perimeter, 'date': published, 'url': link,
         'publisher': publisher, 'source_title': title, 'locator': locator,
         'revision': revision,
         'metrics': [{'label': label, 'value': value, 'unit': unit} for label, value, unit in metrics],
-    } for identifier, topic, heading, summary, perimeter, locator, metrics in _ROWS[enterprise])
+    } for identifier, topic, heading, summary, perimeter, locator, metrics
+        in _ROWS.get(key, ()) + additional.ROWS.get(key, ()))

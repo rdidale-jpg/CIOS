@@ -71,18 +71,20 @@ def _proof(brief):
     from .mundara_views import _company, _evidence, _policy
 
     key = brief.entity
+    context = ''.join(twins.organisation_evidence(key, perspective)
+                      for perspective in ('landscape', 'inside', 'strategy', 'timeline-only'))
     if key == 'easyjet':
         data = air._data()
-        return ''.join(presentation.render(fact) for name in ('AV-CHAT', 'AV-FLEET', 'AV-NETWORK', 'AV-MRO')
+        return context + ''.join(presentation.render(fact) for name in ('AV-CHAT', 'AV-FLEET', 'AV-NETWORK', 'AV-MRO')
                        if (fact := air.fact(data, name)))
     if key == 'lloyds':
-        return twins._lloyds_finance() + ''.join(presentation.render(fact)
+        return context + twins._lloyds_finance() + ''.join(presentation.render(fact)
                                                   for fact in twins.statements(key, 'banking', 'strategy'))
     if key == 'national-grid':
         company, policy = investment(public=True)
-        return ((_company(company) if company else '') + (_policy(policy) if policy else '')
+        return context + ((_company(company) if company else '') + (_policy(policy) if policy else '')
                 + (_evidence(company, policy, public=True) if company or policy else ''))
-    return ''.join(twins.organisation_evidence(key, perspective) for perspective in ('landscape', 'inside', 'strategy'))
+    return context
 
 
 def render(path):
@@ -107,6 +109,12 @@ def render(path):
         ('Suppliers & partners','inside','partners','Inspect the relationship boundary'),
         ('Strategic timeline','forces','timeline','Review dated evidence of change'),
     )])
+    from .mundara_research_request import PATH, TWIN_PATHS
+    from urllib.parse import urlencode
+
+    if brief.entity in TWIN_PATHS:
+        request_url = PATH+'?'+urlencode({'enterprise':brief.entity,'perspective':'forces'})
+        body += '<p>' + x._link(request_url, 'Submit a private research requirement') + '</p>'
     return 'Decision brief', body, x._desk(
         brief.challenge, brief.implications, brief.boundary if proof else check,
         brief.accountability, brief.next_step, x._link('#decision-evidence', 'Review current evidence'))

@@ -815,7 +815,8 @@ def tools(path, back='landscape'):
               for route in mundara_decisions.BRIEFS if route == path or PLACES[route].parent == path]
     centre = (
         _deck(briefs + [('Scenario Lab', tools_url, 'Compare cost assumptions against the same global airline forecast'),
-               ('Commercial qualification', qualification, 'Check what is known and which buying questions remain open')])
+               ('Commercial qualification', qualification, 'Check what is known and which buying questions remain open'),
+               ('Proposal storyboard', '/flora/sales/pipeline', 'Open a saved opportunity in your protected workspace to draft or export a proposal')])
         + '<article id="financial-comparisons"><h2>Financial comparisons</h2>'
         + '<p>Each comparison uses a stated scope and period. The different measures describe different economic questions.</p>'
         + _deck(comparisons) + '</article>'

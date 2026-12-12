@@ -1,0 +1,80 @@
+"""The new Growth entry points keep the existing verified workspace boundary."""
+
+
+import pytest
+
+from cios.applications.flora import easyjet_capabilities, mundara_growth_capture, mundara_storyboard, sales_pipeline
+from cios.applications.flora.security_store import COOKIE
+from cios.applications.flora.security_web import CSRF_COOKIE
+from tests.test_flora_offers_v1 import actor, pilot
+from tests.test_flora_sales_pipeline import web
+from tests.test_flora_security_repair_01b import PASSWORD, authority
+
+pytestmark = pytest.mark.real_security_boundary
+
+
+def test_accept_storyboard_signout_and_resume(web, actor, pilot):
+    route = '/mundara/workspace/growth?view=pursue'
+    assert web(route, authenticated=False)[0] == 403
+    status, html, _ = web(route)
+    assert status == 200 and 'Travel discovery channel' in html
+    fields = {'record': 'easyjet-channel', 'confirm': 'yes'}
+    assert web(mundara_growth_capture.PATH, dict(fields, csrf='invalid'))[0] == 403
+    assert not sales_pipeline.list_opportunities(headers=actor[3])
+    status, _, saved = web(mundara_growth_capture.PATH, fields)
+    assert status == 303 and saved.startswith('/flora/sales/opp-')
+    assert web(mundara_growth_capture.PATH, fields)[2] == saved
+    record = sales_pipeline.get_opportunity(saved.rsplit('/', 1)[1], actor[3])
+    assert record['stage'] == 'Discovered'
+    assert not record['evidence_reviewed'] and record['provenance']['kind'] == 'research_candidate'
+
+    path = mundara_storyboard.url(record['id'])
+    status, html, _ = web(path)
+    assert status == 200 and 'Save storyboard' in html
+    sections = {key + '_' + field: '' for key, *_ in mundara_storyboard.SECTIONS for field in mundara_storyboard.FIELDS}
+    sections.update(version=str(record['version']), outcomes_owner='Synthetic role',
+                    outcomes_content='Private proposal draft 987', outcomes_reference='Internal reference 2')
+    assert web(path+'/save', sections)[0] == 303
+    assert web(path+'/export')[0] == 200
+    with pytest.raises(PermissionError):
+        mundara_storyboard.export(record['id'], pilot['foreign'])
+    assert web('/auth/sign-out', {})[0] == 303
+    assert web(path)[0] == 403
+
+    store, _, _, headers = actor
+    pre, csrf = store.preauth()
+    token, csrf = store.login('synthetic-human', PASSWORD, pre, csrf)
+    token, csrf = store.select(token, csrf, 'synthetic-workspace')
+    headers['Cookie'] = f'{COOKIE}={token}; {CSRF_COOKIE}={csrf}'
+    assert 'Private proposal draft 987' in web(path)[1]
+    assert saved in web('/mundara/workspace/growth?view=close')[1]
+
+
+def test_capture_rechecks_governed_channel_on_write(web, pilot, monkeypatch):
+    original = easyjet_capabilities._read_assessment
+    def change_source():
+        data = original()
+        next(row for row in data['claims'] if row['id'] == 'AV-CHAT')['statement'] = 'Superseded.'
+        return data
+    monkeypatch.setattr(easyjet_capabilities, '_read_assessment', change_source)
+    assert web(mundara_growth_capture.PATH, {'record':'easyjet-channel','confirm':'yes'})[0] == 422
+    assert not sales_pipeline.list_opportunities(headers=pilot['owner'])
+
+
+def test_research_intake_stays_scoped_to_owner_employer_and_twin(web, pilot):
+    path = '/mundara/workspace/research'
+    selection = '?enterprise=easyjet&perspective=forces'
+    assert web(path+selection, authenticated=False)[0] == 403
+    assert web(path+'?enterprise=equivalent-easyjet')[0] == 404
+    assert web(path+selection)[0] == 200
+    fields = {'enterprise':'easyjet','perspective':'forces','question':'Private exact scope question',
+              'uncertainty':'Illustrative evidence still needed'}
+    assert web(path+'/submit', dict(fields, csrf='invalid'))[0] == 403
+    assert web(path+'/submit', fields)[0] == 303
+    page = web(path+selection)[1]
+    assert 'Awaiting review' in page and 'Private exact scope question' in page
+    assert 'Illustrative evidence still needed' in page
+    from cios.applications.flora.mundara_research_request import page as render
+    assert 'Private exact scope question' not in render({'enterprise':['easyjet'],'perspective':['forces']}, pilot['seller'])
+    with pytest.raises(PermissionError):
+        render({'enterprise':['easyjet'],'perspective':['forces']}, pilot['foreign'])
