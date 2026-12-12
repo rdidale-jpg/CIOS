@@ -78,3 +78,51 @@ def test_research_intake_stays_scoped_to_owner_employer_and_twin(web, pilot):
     assert 'Private exact scope question' not in render({'enterprise':['easyjet'],'perspective':['forces']}, pilot['seller'])
     with pytest.raises(PermissionError):
         render({'enterprise':['easyjet'],'perspective':['forces']}, pilot['foreign'])
+
+
+def test_capture_uses_existing_identity_across_two_enterprises(web, actor):
+    for identifier, enterprise in [('RCO-LBG-009', 'BK-ENT-001'), ('RCO-EJ-002', 'AV-ENT-001')]:
+        form = {'record': identifier, 'confirm': 'yes'}
+        status, _, path = web(mundara_growth_capture.PATH, form)
+        assert status == 303
+        assert web(mundara_growth_capture.PATH, form)[2] == path
+        record = sales_pipeline.get_opportunity(path.rsplit('/', 1)[1], actor[3])
+        assert record['enterprise_id'] == enterprise
+        assert record['origin_id'] == identifier and record['stage'] == 'Discovered'
+        assert record['amount'] == '' and not record['evidence_reviewed']
+    assert len(sales_pipeline.list_opportunities(headers=actor[3])) == 2
+    dashboard = web('/mundara/workspace/growth?view=close&industry=Banking')[1]
+    assert 'Wallet and Curve integration outcome assurance' in dashboard
+    assert 'Conversational channel integration and conversion assurance' not in dashboard
+    assert '1 open records without a supported value' in dashboard
+
+
+def test_public_twin_research_intake_records_private_progress(web, pilot):
+    import re
+
+    route = '/mundara/workspace/research'
+    subject = {'enterprise': 'arm', 'perspective': 'inside'}
+    assert web(route+'/submit', dict(subject, question='Named deployment owner?', uncertainty='Issuer-only roadmap'))[0] == 303
+    query = '?enterprise=arm&perspective=inside'
+    page = web(route+query)[1]
+    key = re.search(r'name="request" value="(request-[a-f0-9]+)"', page)[1]
+    action = dict(subject, request=key, previous='Awaiting review', note='Check Oracle product documentation')
+    assert web(route+'/submit', action)[0] == 303
+    assert 'Under review' in web(route+query)[1]
+    assert 'Check Oracle product documentation' in web(route+query)[1]
+    assert 'Named deployment owner?' not in web(route+'?enterprise=bt&perspective=inside')[1]
+    from cios.applications.flora.mundara_research_request import page as render
+    with pytest.raises(PermissionError):
+        render({'enterprise':['arm'],'perspective':['inside']}, pilot['foreign'])
+
+
+def test_candidate_withdrawal_blocks_new_capture_without_deleting_pursuit(web, actor):
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+
+    first = web(mundara_growth_capture.PATH, {'record': 'RCO-LBG-009', 'confirm': 'yes'})
+    assert first[0] == 303
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': []})
+    assert web(mundara_growth_capture.PATH, {'record': 'RCO-LBG-009', 'confirm': 'yes'})[0] == 422
+    assert web(first[2])[0] == 200
+    assert len(sales_pipeline.list_opportunities(headers=actor[3])) == 1

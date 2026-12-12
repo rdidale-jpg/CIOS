@@ -63,3 +63,18 @@ def test_storyboard_http_protects_edit_export_and_cache(web, actor):
     assert status == 200 and 'Workspace review 17' in content
     assert web.last_headers['Content-Type'].startswith('text/plain')
     assert web.last_headers['Cache-Control'] == 'no-store'
+
+
+def test_storyboard_edits_exact_requirements_and_private_strategy(actor):
+    record = capture(actor)
+    data = form(record['version'])
+    data.update(outcomes_requirement=['Use the published availability measure.'],
+                outcomes_criteria=['Check the supplier evidence against the stated target.'],
+                outcomes_word_limit=['250'], outcomes_review=['Ready for review'],
+                blue_sheet_content=['Confirm the decision maker directly.'])
+    storyboard.submit(record['id'], data, actor[3])
+    saved = sales_pipeline.get_opportunity(record['id'], actor[3])
+    assert saved['stage'] == record['stage'] and saved['qualification'] == record['qualification']
+    assert saved['storyboard']['blue_sheet']['content'] == 'Confirm the decision maker directly.'
+    exported = storyboard.export(record['id'], actor[3])
+    assert 'Word limit: 250' in exported and 'Internal review status: Ready for review' in exported

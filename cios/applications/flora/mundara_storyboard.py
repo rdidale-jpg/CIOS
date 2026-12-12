@@ -9,11 +9,21 @@ from .security import require_active_service_write, verified_service_write
 
 BASE = '/mundara/pursuits/'
 FIELDS = {'owner': 120, 'content': 1800, 'reference': 600}
+DETAILS = {
+    'requirement': ('Exact customer requirement', 1200),
+    'criteria': ('Evaluation criteria', 1000),
+    'theme': ('Win theme', 600),
+    'visual': ('Visual brief or reference', 600),
+    'word_limit': ('Word limit', 5),
+    'review': ('Internal review status', 24),
+}
+REVIEW_STATES = ('Draft', 'Ready for review', 'Reviewed')
 SECTIONS = (
     ('outcomes', 'Customer outcomes', 'State the problem and the result the customer would judge.', ('problem', 'priority')),
     ('approach', 'Proposed approach', 'Describe the work, boundaries and test of success.', ('decision', 'differentiation')),
     ('proof', 'Evidence and differentiation', 'Record the supporting proof and how alternatives will be assessed.', ('competition', 'differentiation')),
     ('delivery', 'Delivery and commercial assumptions', 'Describe milestones, dependencies and what the commercial model assumes.', ('funding', 'timing')),
+    ('blue_sheet', 'Blue Sheet strategy', 'Record private goals, alternatives, influence and actions. Distinguish working assumptions from customer evidence.', ('buyer', 'relationship', 'competition')),
     ('decision', 'Decision and next steps', 'Record the buyer decision, people involved and agreed next conversation.', ('buyer', 'relationship', 'next_action')),
 )
 
@@ -28,9 +38,17 @@ def validate_sections(values):
         raise pipeline.SalesValidationError('Choose a supported proposal section.')
     checked = {}
     for key, section in values.items():
-        if not isinstance(section, dict) or set(section) != set(FIELDS):
+        if not isinstance(section, dict) or not set(FIELDS) <= set(section) <= set(FIELDS) | set(DETAILS):
             raise pipeline.SalesValidationError('Each section needs an owner, draft text and evidence reference field.')
         clean = {field: pipeline._text(section[field], size) for field, size in FIELDS.items()}
+        for field, (_, size) in DETAILS.items():
+            value = pipeline._text(section.get(field, ''), size)
+            if field == 'word_limit' and value and (not value.isascii() or not value.isdecimal() or not 1 <= int(value) <= 10000):
+                raise pipeline.SalesValidationError('Enter a word limit between 1 and 10,000.')
+            if field == 'review' and value and value not in REVIEW_STATES:
+                raise pipeline.SalesValidationError('Choose a supported internal review status.')
+            if value:
+                clean[field] = value
         if any(clean.values()):
             checked[key] = clean
     return checked
@@ -57,13 +75,15 @@ def _save_sections(identifier, version, sections, headers=None):
 
 def submit(identifier, form, headers):
     names = {key + '_' + field for key, *_ in SECTIONS for field in FIELDS}
-    if set(form) != names | {'version', 'csrf'} or any(len(items) != 1 for items in form.values()):
+    extras = {key + '_' + field for key, *_ in SECTIONS for field in DETAILS}
+    if not names | {'version', 'csrf'} <= set(form) <= names | extras | {'version', 'csrf'} or any(len(items) != 1 for items in form.values()):
         raise pipeline.SalesValidationError('Submit one complete storyboard form.')
     try:
         version = int(form['version'][0])
     except ValueError as exc:
         raise pipeline.SalesValidationError('Reload before saving your update.') from exc
-    sections = {key: {field: form[key + '_' + field][0] for field in FIELDS} for key, *_ in SECTIONS}
+    sections = {key: {field: form[key + '_' + field][0] for field in (*FIELDS, *DETAILS)
+                      if key + '_' + field in form} for key, *_ in SECTIONS}
     _save_sections(identifier, version, sections, headers=headers)
 
 
@@ -95,6 +115,23 @@ def _section(key, title, prompt, criteria, record, editable):
         fields = '<dl>' + ''.join('<dt>' + label + '</dt><dd>' + escape(saved.get(field) or 'Unrecorded')
                                    + '</dd>' for field, label in [('owner', 'Section owner'),
                                    ('content', 'Draft text'), ('reference', 'Supporting reference')]) + '</dl>'
+    extended = []
+    for field, (label, size) in DETAILS.items():
+        name = key + '_' + field
+        value = saved.get(field, '')
+        if editable:
+            control = f'<input id="{name}" name="{name}" maxlength="{size}" value="{escape(value, quote=True)}">'
+            if field == 'review':
+                options = ''.join(f'<option{" selected" if state == value else ""}>{state}</option>' for state in REVIEW_STATES)
+                control = f'<select id="{name}" name="{name}"><option value="">Unrecorded</option>{options}</select>'
+            extended.append(f'<label for="{name}">{label}</label>' + control)
+        elif value:
+            extended.append(f'<p>{label} · {escape(value)}</p>')
+    if saved.get('word_limit'):
+        count = len(saved.get('content', '').split())
+        extended.append(f'<p>Saved draft · {count} of {int(saved["word_limit"])} words</p>')
+    if extended:
+        fields += '<details><summary>Requirements and internal review</summary>' + ''.join(extended) + '</details>'
     return (f'<section class="storyboard-section" id="{key}"><h2>{title}</h2><p>{prompt}</p>'
             + fields + _qualification_rows(record, criteria) + '</section>')
 
@@ -121,7 +158,9 @@ def _blue_sheet(record):
 
 
 def page(identifier, headers, error=''):
+    from urllib.parse import urlencode
     from . import mundara_experience as x
+    from .mundara_research_request import PATH as RESEARCH, TWIN_PATHS
 
     record = pipeline.get_opportunity(identifier, headers=headers)
     try:
@@ -149,6 +188,16 @@ def page(identifier, headers, error=''):
         'Missing sources, customer review and unsupported assumptions.', 'What needs a direct customer check?',
         x._link(sales + '#qualification', 'Open MEDDICC-informed qualification'),
     )
+    missing = pipeline.qualification(record)['missing']
+    recommendation = (
+        'Confirm the customer outcome, accountable buyer and supporting evidence.' if 'problem' in missing or 'buyer' in missing
+        else 'Review remaining qualification gaps before progressing the pursuit.' if missing
+        else 'Check the exact requirements and evaluation criteria before proposal review.'
+    )
+    research_link = ''
+    if record['enterprise_slug'] in TWIN_PATHS:
+        selector = urlencode({'enterprise': record['enterprise_slug'], 'perspective': 'opportunities', 'pursuit': identifier})
+        research_link = x._link(RESEARCH + '?' + selector, 'Record a research requirement')
     body = f"""{x._warm_banner('My Opportunities · Proposal')}
     <div class="shell"><aside class="left"><h2>Storyboard</h2>
     <nav aria-label="Proposal sections">{navigation}</nav></aside>
@@ -157,6 +206,7 @@ def page(identifier, headers, error=''):
     <p>{x._link(sales+'#qualification', 'Open MEDDICC-informed qualification')} ·
     <a href="{route}/export" download="mundara-proposal-draft.txt">Export saved draft</a></p>
     <p>Section owners are working labels. References are entered by the workspace and require review before sharing.</p>
+    <p><strong>Suggested next activity</strong> {recommendation} {research_link}</p>
     {_blue_sheet(record)}{error_message}{sections}</main>{desk}</div>"""
     return x._document('Proposal storyboard', body, '/mundara/opportunities', warm=True)
 
@@ -174,4 +224,5 @@ def export(identifier, headers):
         contents.extend(('', title, 'Owner: ' + (saved.get('owner') or 'Unrecorded'),
                          saved.get('content') or 'Draft not supplied.',
                          'Supporting reference: ' + (saved.get('reference') or 'Unrecorded')))
+        contents.extend(label + ': ' + saved[field] for field, (label, _) in DETAILS.items() if saved.get(field))
     return '\n'.join(contents) + '\n'

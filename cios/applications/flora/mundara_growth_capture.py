@@ -1,61 +1,107 @@
-"""Explicit capture of an evidenced research candidate into existing Pipeline."""
+"""Explicit, evidence-qualified capture through the existing Pipeline owner."""
+
+from html import escape
 
 from . import easyjet_capabilities, intelligence_presentation as evidence, sales_pipeline
 from .access import require_resource_scope
-from .research_intelligence.registry import enterprise_reference
+from .research_intelligence import model
+from .research_intelligence.registry import DOMAINS, enterprise_domain, enterprise_reference
+from .research_intelligence.source_import import working_restricted
+from .research_intelligence.source_lifecycle import current_revisions, lifecycle_path
 from .security import verified_service_read, verified_service_write
 
 PATH = '/mundara/workspace/growth/accept'
-RECORD = 'easyjet-channel'
-ORIGIN = 'RCO-EJ-002'
+LEGACY_RECORD = 'easyjet-channel'
+LEGACY_ORIGIN = 'RCO-EJ-002'
 
 
-def _disclosure():
-    return easyjet_capabilities.fact(easyjet_capabilities._data(), 'AV-CHAT')
-
-
-def _scope(headers, write=False):
+def _scope(headers, slug, write=False):
     from .offers import _actor
 
     actor = _actor(headers, edit=write)
     return require_resource_scope(headers, 'commercial_context.edit' if write else 'commercial_context.view',
-                                  enterprise_reference('easyjet').id, actor.workspace, require_acl=False)
+                                  enterprise_reference(slug).id, actor.workspace, require_acl=False)
+
+
+def _eligible_rows(domain):
+    data = model.load_assessment(domain)
+    if working_restricted(data):
+        return
+    sources = {row['id']: row for row in data['sources']}
+    claims = {row['id']: row for row in data['claims']}
+    owned = lifecycle_path()
+    lifecycle_exists = owned.exists() or owned.is_symlink() or owned.parent.is_symlink()
+    current = current_revisions() if lifecycle_exists else set()
+    for row in model.ranked_candidates(data):
+        if row['id'] == LEGACY_ORIGIN:
+            fact = easyjet_capabilities.fact(easyjet_capabilities._data(), 'AV-CHAT')
+            if not fact:
+                continue
+        else:
+            fact = None
+        supporting = [claims[key] for key in row['claim_ids']
+                      if claims[key]['asset_id'] == data['enterprise_twin_id']
+                      and not working_restricted(claims[key])
+                      and all(not working_restricted(sources[ref]) for ref in claims[key]['source_ids'])
+                      and model.primary_claim_supported(data, claims[key])]
+        if not supporting:
+            continue
+        revisions = {(sources[ref]['retrieval_url'], sources[ref]['primary_content_sha256'])
+                     for claim in supporting for ref in claim['source_ids']}
+        if not lifecycle_exists or revisions <= current:
+            yield row, fact
+
+
+def _available(headers, industry=''):
+    for domain, (_, slug, _) in DOMAINS.items():
+        if industry and domain != industry:
+            continue
+        try:
+            _scope(headers, slug)
+        except PermissionError:
+            continue
+        for row, fact in _eligible_rows(domain):
+            if row['enterprise_slug'] == slug:
+                yield slug, row, fact
 
 
 @verified_service_read('commercial_context.view')
-def panel(headers):
+def panel(headers, industry=''):
     from .mundara_experience import _link
 
-    try:
-        _scope(headers)
-    except PermissionError:
-        return ''
-    fact = _disclosure()
-    if not fact:
-        return ''
-    action = ''
-    try:
-        _scope(headers, write=True)
-        action = (f'<form method="post" action="{PATH}">'
-                  f'<input type="hidden" name="record" value="{RECORD}">'
-                  '<label><input type="checkbox" name="confirm" value="yes" required> '
-                  'Save this research candidate to my Pipeline</label>'
-                  '<button type="submit">Accept as a discovery</button></form>')
-    except PermissionError:
-        pass
-    return ('<section class="growth-record"><h2>Travel discovery channel</h2>'
-            '<p>Investigate whether the disclosed handoff affects booking conversion or service effort. '
-            'Buyer need, timing and budget are unconfirmed.</p>' + evidence.render(fact)
-            + '<p>' + _link('/mundara/opportunities?tab=new&industry=aviation&record=easyjet-channel','Explore') + '</p>'
-            + action + '</section>')
+    cards = []
+    for slug, row, fact in _available(headers, industry):
+        identifier = row['id']
+        action = ''
+        try:
+            _scope(headers, slug, write=True)
+            action = (f'<form method="post" action="{PATH}">'
+                      f'<input type="hidden" name="record" value="{identifier}">'
+                      '<label><input type="checkbox" name="confirm" value="yes" required> '
+                      'Save this research candidate to my Pipeline</label>'
+                      '<button type="submit">Accept as a discovery</button></form>')
+        except PermissionError:
+            pass
+        title = 'Travel discovery channel' if identifier == LEGACY_ORIGIN else row['title']
+        _, _, root = DOMAINS[enterprise_domain(slug)]
+        cards.append('<section class="growth-record"><p class="kicker">Research candidate</p>'
+                     '<h2>' + escape(title) + '</h2><p>' + escape(row['problem']) + '</p>'
+                     '<p>Buyer need, timing and budget remain unconfirmed.</p>'
+                     + (evidence.render(fact) if fact else '')
+                     + '<p>' + _link(root + '/candidates/' + identifier, 'Explore evidence and gaps') + '</p>' + action + '</section>')
+    return ''.join(cards)
 
 
 @verified_service_write('commercial_context.edit')
 def submit(form, headers):
-    if set(form) != {'record', 'confirm', 'csrf'} or form['record'] != [RECORD] or form['confirm'] != ['yes']:
+    if set(form) != {'record', 'confirm', 'csrf'} or len(form['record']) != 1 or form['confirm'] != ['yes']:
         raise sales_pipeline.SalesValidationError('Confirm an eligible research candidate.')
-    _scope(headers, write=True)
-    if not _disclosure():
-        raise sales_pipeline.SalesValidationError('This announcement is no longer available for capture.')
-    record = sales_pipeline.create_opportunity('easyjet', ORIGIN, headers=headers)
-    return '/flora/sales/'+record['id']
+    identifier = form['record'][0]
+    if identifier == LEGACY_RECORD:
+        identifier = LEGACY_ORIGIN
+    for slug, row, _ in _available(headers):
+        if row['id'] == identifier:
+            _scope(headers, slug, write=True)
+            record = sales_pipeline.create_opportunity(slug, identifier, headers=headers)
+            return '/flora/sales/' + record['id']
+    raise sales_pipeline.SalesValidationError('This research candidate is unavailable for capture.')

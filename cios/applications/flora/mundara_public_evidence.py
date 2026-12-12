@@ -75,7 +75,7 @@ ROWS = {
     ),
     'defra-2026': (
         ('defra-fy26-outturn', 'finance', 'Defra group spent £7.81bn against an £8.26bn net DEL budget',
-         'The reported variance is £448m. The report attributes £304m of the variance to ring-fenced budgets. Compare amounts against the same scope and funding basis rather than combining with UK-wide spending.',
+         'The reported £448m variance was 5.4% of budget. Ring-fenced budgets accounted for £304m, about 68% of the variance. Compare amounts against the same scope and funding basis rather than combining with UK-wide spending.',
          'Defra group · audited net Departmental Expenditure Limit', 'Printed page 61, group spend against net budgets',
          (('Budget', 8262, 'GBP million'), ('Spend', 7814, 'GBP million'), ('Ring-fenced underspend', 304, 'GBP million'))),
         ('defra-fy26-fte', 'people', 'The group reported about 833 fewer full-time equivalents',
@@ -92,7 +92,7 @@ ROWS = {
     ),
     'easyjet-h126': (
         ('easyjet-h126-units', 'operations', 'Seat revenue rose as the cost per seat rose faster',
-         'The airline reported a 90% load factor against 88% a year earlier. Revenue and headline cost per seat have comparable half-year windows. Sector length also increased, so per-seat trends do not isolate like-for-like route economics.',
+         'The airline reported a 90% load factor against 88% a year earlier. Revenue and headline cost per seat have comparable half-year windows. Headline cost exceeded revenue by £13.09 per seat, up from £9.77, a £3.32 widening. Sector length also increased, so the difference does not isolate like-for-like route economics.',
          'easyJet airline · H1 FY26 and H1 FY25', 'Printed pages 1 and 5, highlights and airline unit economics',
          (('Revenue per seat H1 FY26', '73.36', 'GBP'), ('Revenue per seat H1 FY25', '69.78', 'GBP'),
           ('Headline cost per seat H1 FY26', '86.45', 'GBP'), ('Headline cost per seat H1 FY25', '79.55', 'GBP'))),
@@ -129,7 +129,7 @@ ROWS = {
     ),
     'national-grid-h127': (
         ('grid-h127-profit', 'finance', 'UK transmission and distribution followed different profit paths',
-         'Transmission statutory operating profit rose while distribution dipped slightly. Both are on an actual-currency basis and on a matched half-year window. The comparison does not identify a tariff or profit margin.',
+         'Transmission statutory operating profit rose £337m (41.6%), while distribution fell £11m (2.3%). Both are on an actual-currency basis and on a matched half-year window. The comparison does not identify a tariff or profit margin.',
          'National Grid UK Electricity Transmission and Distribution · actual-currency statutory operating profit',
          'Printed page 3, financial performance',
          (('Transmission HY27', 1147, 'GBP million'), ('Transmission HY26', 810, 'GBP million'),

@@ -35,6 +35,9 @@ STYLE = """
 .growth form label{display:block;margin:8px 0}.growth select,.growth input:not([type=checkbox]),.growth textarea{background:#fffdf6;color:var(--ink);border:1px solid #a5b3a9;border-radius:5px;padding:8px;width:100%;max-width:32rem;font:inherit;display:block}
 .growth textarea{min-height:4.5rem}.growth button{border:1px solid #244c3c;background:#244c3c;color:white;border-radius:5px;padding:8px 12px;font:inherit;cursor:pointer}
 .growth form,.growth details,.growth fieldset{margin-block:12px}.growth fieldset{border:1px solid var(--line);min-width:0;max-width:40rem}
+.growth .growth-sector-art img{max-height:130px;width:100%;object-fit:cover;border-radius:8px}
+.growth .growth-filters {display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.growth .growth-filters label {margin:0}.growth .growth-filters button {margin-bottom:1px}
 .growth summary{cursor:pointer;font-weight:600}.growth .growth-limit{border-left:3px solid #b39054;padding-left:12px}
 </style>
 """
@@ -51,7 +54,7 @@ def _query(query):
         raise ValueError('Unsupported Growth selector')
     flat = {key: values[0] for key, values in query.items()}
     view = flat.pop('view', 'home')
-    if view not in VIEWS or set(flat) - SELECTORS.get(view, set()):
+    if view not in VIEWS or set(flat) - (SELECTORS.get(view, set()) | {'industry', 'offer_filter'}):
         raise ValueError('Unsupported Growth selector')
     return view, flat
 
@@ -94,7 +97,10 @@ def post_destination(action, destination, referer):
         if not route or target.path != offers.BASE+route[0]:
             return destination
         view, selectors = _query({'view':[route[1]], **parse_qs(target.query, strict_parsing=True, max_num_fields=5)})
-        return url(view, **selectors)
+        prior = parse_qs(urlsplit(referer).query, strict_parsing=True, max_num_fields=12)
+        retained = {key: value for key, value in prior.items() if key in {'industry', 'offer_filter'}}
+        _, retained = _query({'view': [view], **retained})
+        return url(view, **{**retained, **selectors})
     except ValueError:
         return destination
 
@@ -116,12 +122,22 @@ def _pipeline(rows):
         return '<p>No Pipeline records are visible in this workspace.</p>'
     lanes = ''.join(f'<section><h3>{e(stage)}</h3><span class="amount">{sum(row["stage"]==stage for row in rows)}</span></section>'
                     for stage in sales_pipeline.STAGES)
+    totals = sales_pipeline.totals(rows)
+    values = ''.join('<li>' + e(label) + ' · ' + e(amount) + '</li>' for label, amount in totals['amounts'].items())
+    attention = [row for row in rows if row['stage'] not in CLOSED and
+                 (not row['next_action'] or not row['evidence_reviewed'])]
+    review = ''.join('<li>' + x._link('/flora/sales/' + row['id'], row['title']) + '</li>' for row in attention)
+    summary = ('<section><h2>Needs your attention</h2>'
+               + (f'<ul>{review}</ul>' if review else '<p>No open records need these checks.</p>')
+               + '<h2>Open Pipeline values</h2>'
+               + (f'<ul>{values}</ul>' if values else '<p>No supported amounts recorded.</p>')
+               + f'<p>{totals["unknown"]} open records without a supported value</p></section>')
     cards = ''.join('<article class="growth-record"><h3>'+x._link('/flora/sales/'+row['id'], row['title'])+'</h3>'
                     '<p>'+e(row['enterprise'])+' · '+e(row['stage'])+'</p>'
                     '<p>'+e(row['next_action'] or 'No next action recorded')+'</p>'
                     '<div class="warm-links">'+x._link('/mundara/pursuits/'+row['id']+'/storyboard','Tools')
                     + x._link('/flora/sales/'+row['id'],'Explore Pipeline record')+'</div></article>' for row in rows)
-    return '<div class="growth-board">'+lanes+'</div>'+cards
+    return '<div class="growth-board">'+lanes+'</div>'+summary+cards
 
 
 def _sources(assessment):
@@ -258,7 +274,16 @@ def render(query, headers):
     editable = _may_edit(headers)
     company_name = state['selected']['organisation'] if state['selected'] else 'Your authorised workspace'
     assessor = state['selected'] and state['user_id'] in state['selected']['approvers']
-    nav = [(url(key),VIEWS[key],key==view) for key in ('home','shape','pursue','close')]
+    industry = q.get('industry', '')
+    offer_filter = q.get('offer_filter', '')
+    industries = ('Banking', 'Aviation', 'Central Government', 'Technology', 'Telecommunications', 'Energy & Utilities')
+    if industry and industry not in industries and view != 'discover':
+        raise ValueError('Industry unavailable')
+    current_offers = {row['id']: row for row in state['offers'] if row['current']}
+    if offer_filter and offer_filter not in current_offers:
+        raise PermissionError('Offer unavailable')
+    available_filters = {key: q[key] for key in ('industry', 'offer_filter') if q.get(key)}
+    nav = [(url(key, **available_filters), VIEWS[key], key==view) for key in ('home','shape','pursue','close')]
     if assessor:
         nav.append((url('review'),VIEWS['review'],view=='review'))
     nav.append(('/mundara/growth','Public Growth research',False))
@@ -269,9 +294,11 @@ def render(query, headers):
             raise ValueError('Unknown Pipeline scope')
         filters = {'owner':state['user_id']} if scope == 'personal' else {}
         pipeline = sales_pipeline.list_opportunities(headers=headers,filters=filters)
+        if industry:
+            pipeline = [row for row in pipeline if _industry(row) == industry]
         title = 'My Pipeline' if scope=='personal' else 'Workspace Pipeline'
-        main = '<nav class="warm-tabs" aria-label="Pipeline scope">'+x._link(url('close',scope='personal'),'My Pipeline',scope=='personal')
-        main += x._link(url('close',scope='workspace'),'Visible workspace records',scope=='workspace')+'</nav>'
+        main = '<nav class="warm-tabs" aria-label="Pipeline scope">'+x._link(url('close',scope='personal',**available_filters),'My Pipeline',scope=='personal')
+        main += x._link(url('close',scope='workspace',**available_filters),'Visible workspace records',scope=='workspace')+'</nav>'
         main += ('<p>Shows records you own.</p>' if scope=='personal' else '<p>Shows records you are authorised to see in this workspace.</p>')
         main += '<p>Pipeline stages track your sales process. Evidence maturity is assessed separately.</p>'+_pipeline(pipeline)
         main += '<p>'+x._link('/flora/sales/pipeline','Open protected Pipeline')+'</p>'
@@ -285,15 +312,16 @@ def render(query, headers):
         if view == 'home':
             main += '<p>'+_link('close','Open your Pipeline dashboard')+'</p>'
     elif view == 'home':
-        records = [r for r in state['offers'] if r['current']]
+        records = [row for key, row in current_offers.items() if not offer_filter or key == offer_filter]
         main = _summary(len(records),offers.shortlist_snapshot(headers=headers),
                         seller_development.records(headers=headers),
-                        sales_pipeline.list_opportunities(headers=headers,filters={'owner':state['user_id']}))
-        main += x._deck([('Shape',url('shape'),'Define what your company can credibly offer'),
-                         ('Pursue',url('pursue'),'Discover and develop customer conversations'),
-                         ('Close',url('close'),'Review the authorised Pipeline stages')])
+                        [row for row in sales_pipeline.list_opportunities(headers=headers, filters={'owner':state['user_id']})
+                         if not industry or _industry(row) == industry])
+        main += x._deck([('Shape',url('shape', **available_filters),'Define what your company can credibly offer'),
+                         ('Pursue',url('pursue', **available_filters),'Discover and develop customer conversations'),
+                         ('Close',url('close', **available_filters),'Review the authorised Pipeline stages')])
     elif view == 'shape':
-        rows = [r for r in state['offers'] if r['current']]
+        rows = [row for key, row in current_offers.items() if not offer_filter or key == offer_filter]
         main = '<p>Start with a customer outcome, then add delivery evidence and review.</p>'
         main += ('<p>'+_link('setup','Configure industries and offers')+' · '+_link('editor','Create private offer')+'</p>') if editable else ''
         main += ''.join('<article class="growth-record"><p class="kicker">'+e(r['state'].replace('_',' '))
@@ -303,11 +331,14 @@ def render(query, headers):
             main += '<p>No current offers are visible.</p>'
     elif view == 'pursue':
         main = '<p>Review the evidence, shortlist candidate accounts and develop a next step.</p>'
-        main += x._deck([('Discover customers',url('discover'),'Start with an offer or account'),
-                         ('Reviewed shortlists',url('shortlists'),'Return to private research reviews')])
+        main += x._deck([('Discover customers', url('discover', **available_filters), 'Start with an offer or account'),
+                         ('Reviewed shortlists', url('shortlists', **available_filters), 'Return to private research reviews')])
         from .mundara_growth_capture import panel
-        main += panel(headers)+_development(seller_development.records(headers=headers),editable)
+        domain = {'Banking': 'banking', 'Aviation': 'aviation'}.get(industry, industry)
+        main += panel(headers, domain) + _development(seller_development.records(headers=headers), editable)
     elif view == 'discover':
+        if offer_filter and q.get('mode', 'offer') == 'offer' and current_offers[offer_filter]['eligible']:
+            q.setdefault('selected', offer_filter)
         main = _discovery(state,q,headers,editable)
     elif view == 'shortlists':
         main = _shortlists(offers.shortlist_snapshot(headers=headers),q,editable)
@@ -332,6 +363,24 @@ def render(query, headers):
     else:
         raise PermissionError('Growth action unavailable')
     role = 'Workspace owner' if state['owner'] else 'Offer reviewer' if assessor else 'Seller' if editable else 'Read-only'
+    def options(choices, selected):
+        return ''.join(f'<option value="{e(value, quote=True)}"{" selected" if value == selected else ""}>{e(label)}</option>'
+                       for value, label in choices)
+    if view in {'home', 'shape', 'pursue', 'close'}:
+        filters = (f'<form class="growth-filters" method="get" action="{PATH}">{hidden("view", view)}'
+                   + (hidden('scope', scope) if view == 'close' else '')
+                   + '<label>Industry<select name="industry">'
+                   + options([('', 'All industries'), *((name, name) for name in industries)], industry)
+                   + '</select></label><label>Offer<select name="offer_filter">'
+                   + options([('', 'All offers'), *((key, row['content']['name']) for key, row in current_offers.items())], offer_filter)
+                   + '</select></label><button>Apply filters</button></form>')
+        if offer_filter and view == 'close':
+            filters += '<p>Pipeline records have no confirmed offer association. Industry applies to Pipeline.</p>'
+        main = filters + main
     body = f'<div class="growth">{STYLE}<p class="kicker">{e(company_name)} · {role}</p>'
+    sector_art = {'Banking': 'warm-banking', 'Aviation': 'aviation', 'Central Government': 'warm-government',
+                  'Technology': 'warm-technology', 'Telecommunications': 'warm-telecom', 'Energy & Utilities': 'energy'}
+    if art := sector_art.get(industry):
+        main = '<div class="growth-sector-art">' + x._art(art) + '</div>' + main
     body += _workspace(title,main,nav,label='Private Growth')+'</div>'
     return x._document(title,x._warm_banner('Mundara Growth · Private workspace')+body,PATH,warm=True)
