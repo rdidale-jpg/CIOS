@@ -105,6 +105,12 @@ def post_destination(action, destination, referer):
         return destination
 
 
+def _metric_board(metrics):
+    return '<div class="growth-board">'+''.join(
+        f'<section><span class="amount">{count}</span>{label}</section>' for label, count in metrics
+    )+'</div>'
+
+
 def _summary(offers_count, shortlists, development, pipeline):
     metrics = (
         ('Current offers', offers_count, 'shape'), ('Reviewed shortlists', len(shortlists), 'shortlists'),
@@ -322,7 +328,10 @@ def render(query, headers):
                          ('Close',url('close', **available_filters),'Review the authorised Pipeline stages')])
     elif view == 'shape':
         rows = [row for key, row in current_offers.items() if not offer_filter or key == offer_filter]
-        main = '<p>Start with a customer outcome, then add delivery evidence and review.</p>'
+        metrics = (('Current offers', len(rows)), ('Eligible for matching', sum(r['eligible'] for r in rows)),
+                   ('Need seller attention', sum(not r['eligible'] for r in rows)))
+        main = _metric_board(metrics)
+        main += '<p>Start with a customer outcome, then add delivery evidence and review.</p>'
         main += ('<p>'+_link('setup','Configure industries and offers')+' · '+_link('editor','Create private offer')+'</p>') if editable else ''
         main += ''.join('<article class="growth-record"><p class="kicker">'+e(r['state'].replace('_',' '))
                         +'</p><h2>'+e(r['content']['name'])+'</h2><p>'+e(r['content']['outcome'])+'</p>'
@@ -330,12 +339,15 @@ def render(query, headers):
         if not rows:
             main += '<p>No current offers are visible.</p>'
     elif view == 'pursue':
-        main = '<p>Review the evidence, shortlist candidate accounts and develop a next step.</p>'
+        shortlist = offers.shortlist_snapshot(headers=headers)
+        development = seller_development.records(headers=headers)
+        main = _metric_board((('Reviewed shortlists', len(shortlist)), ('Development records', len(development))))
+        main += '<p>Review the evidence, shortlist candidate accounts and develop a next step.</p>'
         main += x._deck([('Discover customers', url('discover', **available_filters), 'Start with an offer or account'),
                          ('Reviewed shortlists', url('shortlists', **available_filters), 'Return to private research reviews')])
         from .mundara_growth_capture import panel
         domain = {'Banking': 'banking', 'Aviation': 'aviation'}.get(industry, industry)
-        main += panel(headers, domain) + _development(seller_development.records(headers=headers), editable)
+        main += panel(headers, domain) + _development(development, editable)
     elif view == 'discover':
         if offer_filter and q.get('mode', 'offer') == 'offer' and current_offers[offer_filter]['eligible']:
             q.setdefault('selected', offer_filter)

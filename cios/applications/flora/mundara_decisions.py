@@ -109,12 +109,6 @@ def render(path):
         ('Suppliers & partners','inside','partners','Inspect the relationship boundary'),
         ('Strategic timeline','forces','timeline','Review dated evidence of change'),
     )])
-    from .mundara_research_request import PATH, TWIN_PATHS
-    from urllib.parse import urlencode
-
-    if brief.entity in TWIN_PATHS:
-        request_url = PATH+'?'+urlencode({'enterprise':brief.entity,'perspective':'forces'})
-        body += '<p>' + x._link(request_url, 'Submit a private research requirement') + '</p>'
     return 'Decision brief', body, x._desk(
         brief.challenge, brief.implications, brief.boundary if proof else check,
         brief.accountability, brief.next_step, x._link('#decision-evidence', 'Review current evidence'))

@@ -699,6 +699,10 @@ def render(path, view='landscape', topic=None):
         main += _deck([(child.title, route+'?view='+view, 'Explore the enterprise in this perspective')
                        for route, child in PLACES.items() if child.parent == path])
     if place.enterprise:
+        if brief := mundara_decisions.BRIEFS.get(path):
+            from .mundara_research_request import PATH as RESEARCH
+            selector = urlencode({'enterprise': brief.entity, 'perspective': view})
+            main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
         main += '<p>' + _link(place.parent+'?view='+view, 'Return to '+PLACES[place.parent].title) + '</p>'
     crumbs = [('Home', '/')]
     if path != ROOT:
