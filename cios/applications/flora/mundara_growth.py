@@ -42,8 +42,8 @@ STYLE = """
 .growth .phase-card,.growth .phase-metric{display:block;background:#fffdf6;border:1px solid var(--line);border-radius:7px;overflow:hidden;text-decoration:none}
 .growth .phase-card img{width:100%;height:auto;aspect-ratio:2.05/1;object-fit:cover;display:block}
 .growth .phase-copy,.growth .phase-metric{padding:12px}
-.growth .phase-copy .phase-lead{display:block;text-decoration:none;margin:10px 0}
-.growth .phase-copy .phase-lead strong{font:32px Georgia,serif;margin-right:7px}
+.growth .phase-copy .phase-lead{display:block;margin:10px 0}.growth .phase-lead a{text-decoration:none}
+.growth .phase-copy .phase-lead strong{font:32px/1.15 Georgia,serif;margin-right:7px;color:var(--ink)}
 .growth .phase-copy .phase-secondary{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
 .growth .phase-copy .phase-secondary a{font-size:12px}
 .growth .phase-copy .phase-secondary a:last-child{padding-top:8px;border-top:1px solid var(--line);flex:1 0 100%}
@@ -187,8 +187,8 @@ def _dashboard(data, selectors):
         lead_index = 1 if phase == 'shape' else 0
         lead_label = labels[lead_index]
         lead_amount = data[phase][lead_index][0]
-        lead = x._link(url(phase, focus=str(lead_index), **selectors),
-                       f'{lead_amount} · {lead_label}')
+        lead_url = e(url(phase, focus=str(lead_index), **selectors), quote=True)
+        lead = f'<a href="{lead_url}"><strong>{e(str(lead_amount))}</strong> {e(lead_label)}</a>'
         secondary = ''.join(x._link(url(phase, focus=str(i), **selectors), f'{amount} · {label}')
                             for i, (label, (amount, _)) in enumerate(zip(labels, data[phase])) if i != lead_index)
         stage_url = url(phase, **selectors)
@@ -500,11 +500,12 @@ def render(query, headers):
     if view in {'home', 'shape', 'pursue', 'close'}:
         filters = (f'<form class="growth-filters" method="get" action="{PATH}">{hidden("view", view)}'
                    + (hidden('scope', scope) if view == 'close' else '')
-                   + '<label>Industry<select name="industry">'
-                   + options([('', 'All industries'), *((name, name) for name in industries)], industry)
-                   + '</select></label><label>Offer<select name="offer_filter">'
+                   + '<label>Offer<select name="offer_filter">'
                    + options([('', 'All offers'), *((key, row['content']['name']) for key, row in current_offers.items())], offer_filter)
-                   + '</select></label><button>Apply filters</button></form>')
+                   + '</select></label><label>Industry<select name="industry">'
+                   + options([('', 'All industries'), *((name, name) for name in industries)], industry)
+                   + '</select></label><button>Apply filters</button>'
+                   + (_link(view, 'Reset') if available_filters else '') + '</form>')
         if offer_filter:
             filters += '<p>Offer selection applies to matching and setup. Existing Pipeline and public records remain scoped by industry.</p>'
         if view == 'home':
