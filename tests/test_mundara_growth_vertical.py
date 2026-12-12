@@ -13,7 +13,26 @@ from tests.test_flora_security_repair_01b import PASSWORD, authority
 pytestmark = pytest.mark.real_security_boundary
 
 
-def test_accept_storyboard_signout_and_resume(web, actor, pilot):
+@pytest.fixture
+def eligible_transport(monkeypatch, actor):
+    """Supply only an eligibility outcome for the protected workflow tests.
+
+    The real release excerpts are separately tested and remain withheld. This
+    fixture does not simulate approval or reinterpret their digests.
+    """
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': [
+        {'url': 'https://example.org/isolated-fixture', 'sha256': 'a' * 64, 'lifecycle': 'current'},
+    ]})
+    def supporting(data, row, current):
+        return tuple(claim for claim in data['claims'] if claim['id'] in row['claim_ids']
+                     and claim['verification'] == 'source_supported') if current else ()
+    monkeypatch.setattr(mundara_growth_capture, '_current_support', supporting)
+
+
+def test_accept_storyboard_signout_and_resume(web, actor, pilot, eligible_transport):
     route = '/mundara/workspace/growth?view=pursue'
     assert web(route, authenticated=False)[0] == 403
     status, html, _ = web(route)
@@ -50,7 +69,7 @@ def test_accept_storyboard_signout_and_resume(web, actor, pilot):
     assert saved in web('/mundara/workspace/growth?view=close')[1]
 
 
-def test_capture_rechecks_governed_channel_on_write(web, pilot, monkeypatch):
+def test_capture_rechecks_governed_channel_on_write(web, pilot, monkeypatch, eligible_transport):
     original = easyjet_capabilities._read_assessment
     def change_source():
         data = original()
@@ -80,7 +99,7 @@ def test_research_intake_stays_scoped_to_owner_employer_and_twin(web, pilot):
         render({'enterprise':['easyjet'],'perspective':['forces']}, pilot['foreign'])
 
 
-def test_capture_uses_existing_identity_across_two_enterprises(web, actor):
+def test_capture_uses_existing_identity_across_two_enterprises(web, actor, eligible_transport):
     for identifier, enterprise in [('RCO-LBG-009', 'BK-ENT-001'), ('RCO-EJ-002', 'AV-ENT-001')]:
         form = {'record': identifier, 'confirm': 'yes'}
         status, _, path = web(mundara_growth_capture.PATH, form)
@@ -116,7 +135,7 @@ def test_public_twin_research_intake_records_private_progress(web, pilot):
         render({'enterprise':['arm'],'perspective':['inside']}, pilot['foreign'])
 
 
-def test_candidate_withdrawal_blocks_new_capture_without_deleting_pursuit(web, actor):
+def test_candidate_withdrawal_blocks_new_capture_without_deleting_pursuit(web, actor, eligible_transport):
     from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
     from cios.applications.flora.storage import atomic_write_json
 
@@ -124,7 +143,8 @@ def test_candidate_withdrawal_blocks_new_capture_without_deleting_pursuit(web, a
     assert first[0] == 303
     atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': []})
     assert web(mundara_growth_capture.PATH, {'record': 'RCO-LBG-009', 'confirm': 'yes'})[0] == 422
-    assert web(first[2])[0] == 200
+    status, page, _ = web(first[2])
+    assert status == 200 and 'Research evidence needs reassessment' in page
     assert len(sales_pipeline.list_opportunities(headers=actor[3])) == 1
 
 

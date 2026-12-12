@@ -128,6 +128,12 @@ def pipeline_context(record):
     try:domain=enterprise_domain(record['enterprise_slug'])
     except ValueError:return ''
     data=load_assessment(domain);row=candidate(record['origin_id'],data)
+    from ..mundara_growth_capture import needs_reassessment
+    warning = ''
+    if needs_reassessment(record):
+        warning = ("<section class='cv' role='status'><h2>Research evidence needs reassessment</h2>"
+                   "<p>Your private pursuit is still available. Its captured research history is retained. "
+                   "Confirm current Source revisions before relying on saved evidence or deliverables.</p></section>")
     mapping=load_mapping(domain);frozen=record.get('provenance',{}).get('commercial_review',{})
     ids=frozen.get('activity_ids',[])
     if not ids and row:
@@ -137,4 +143,4 @@ def pipeline_context(record):
     body+=''.join(link('/industries/'+domain+'?lens=commercial#lm-'+domain+'-'+a['id'],'← '+a['label']) for a in mapping['activities'] if a['id'] in ids)+'</div>'
     if frozen:body+=f"<p class='cv-provenance'>Captured review {e(frozen['review_digest'])}; source/counterevidence references frozen in provenance. Counterevidence IDs: {e(', '.join(frozen['counterevidence_claim_ids']) or 'None mapped at capture')}. Current research may differ; no historical record is rewritten.</p>"
     else:body+="<p>Existing capture retains its original provenance. Current map navigation does not backfill or replace that historical record.</p>"
-    return body+f"</details><script>{SCRIPT}</script></section>"
+    return warning + body+f"</details><script>{SCRIPT}</script></section>"

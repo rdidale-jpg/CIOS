@@ -1,13 +1,14 @@
 """Explicit, evidence-qualified capture through the existing Pipeline owner."""
 
 from html import escape
+import re
 
 from . import easyjet_capabilities, intelligence_presentation as evidence, sales_pipeline
 from .access import require_resource_scope
 from .research_intelligence import model
 from .research_intelligence.registry import DOMAINS, enterprise_domain, enterprise_reference
 from .research_intelligence.source_import import working_restricted
-from .research_intelligence.source_lifecycle import current_revisions, lifecycle_path
+from .research_intelligence.source_lifecycle import current_revisions
 from .security import verified_service_read, verified_service_write
 
 PATH = '/mundara/workspace/growth/accept'
@@ -23,33 +24,88 @@ def _scope(headers, slug, write=False):
                                   enterprise_reference(slug).id, actor.workspace, require_acl=False)
 
 
+def _current_support(data, row, current):
+    """Require original revision identity independently of retained-text integrity."""
+    sources = {source['id']: source for source in data['sources']}
+    claims = {claim['id']: claim for claim in data['claims']}
+    supporting = []
+    if not current or working_restricted(data):
+        return ()
+    for key in row['claim_ids']:
+        claim = claims[key]
+        refs = [sources[ref] for ref in claim['source_ids']]
+        if working_restricted(claim) or any(working_restricted(source) for source in refs):
+            return ()
+        if not model.primary_claim_supported(data, claim):
+            continue
+        for source in refs:
+            digest = source.get('primary_content_sha256')
+            if (source.get('content_kind', 'verified_download') != 'verified_download'
+                    or not isinstance(digest, str) or not re.fullmatch(r'[a-f0-9]{64}', digest)
+                    or (source.get('retrieval_url'), digest) not in current):
+                return ()
+        supporting.append(claim)
+    if not any(claim['asset_id'] == data['enterprise_twin_id'] for claim in supporting):
+        return ()
+    return tuple(supporting)
+
+
 def _eligible_rows(domain):
-    data = model.load_assessment(domain)
-    if working_restricted(data):
+    current = current_revisions()
+    if not current:
         return
-    sources = {row['id']: row for row in data['sources']}
-    claims = {row['id']: row for row in data['claims']}
-    owned = lifecycle_path()
-    lifecycle_exists = owned.exists() or owned.is_symlink() or owned.parent.is_symlink()
-    current = current_revisions() if lifecycle_exists else set()
-    for row in model.ranked_candidates(data):
+    try:
+        data = model.load_assessment(domain)
+        rows = model.ranked_candidates(data)
+    except (KeyError, ValueError, OSError):
+        return
+    for row in rows:
+        if not _current_support(data, row, current):
+            continue
+        fact = None
         if row['id'] == LEGACY_ORIGIN:
             fact = easyjet_capabilities.fact(easyjet_capabilities._data(), 'AV-CHAT')
             if not fact:
                 continue
-        else:
-            fact = None
-        candidate_claims = [claims[key] for key in row['claim_ids']]
-        if any(working_restricted(claim) or any(working_restricted(sources[ref])
-                                               for ref in claim['source_ids']) for claim in candidate_claims):
+        yield row, fact
+
+
+def needs_reassessment(record):
+    """Check a saved research reference without mutating or removing the pursuit."""
+    origin = record.get('origin_id', '')
+    if not origin.startswith('RCO-'):
+        return False
+    try:
+        domain = enterprise_domain(record['enterprise_slug'])
+        original = record.get('provenance', {}).get('assessment_digest')
+        if original != model.stable_hash(model.load_assessment(domain)):
+            return True
+        return not any(row['id'] == origin and row['enterprise_slug'] == record['enterprise_slug']
+                       for row, _ in _eligible_rows(domain))
+    except (KeyError, ValueError, OSError):
+        return True
+
+
+@verified_service_read('commercial_context.view')
+def inspect(identifier, headers):
+    from .mundara_experience import _link
+
+    current = current_revisions()
+    for slug, row, _ in _available(headers):
+        if row['id'] != identifier:
             continue
-        supporting = [claim for claim in candidate_claims if model.primary_claim_supported(data, claim)]
-        if not any(claim['asset_id'] == data['enterprise_twin_id'] for claim in supporting):
-            continue
-        revisions = {(sources[ref]['retrieval_url'], sources[ref]['primary_content_sha256'])
-                     for claim in supporting for ref in claim['source_ids']}
-        if not lifecycle_exists or revisions <= current:
-            yield row, fact
+        data = model.load_assessment(enterprise_domain(slug))
+        support = _current_support(data, row, current)
+        if not support:
+            break
+        sources = {source['id']: source for source in data['sources']}
+        items = []
+        for claim in support:
+            citations = ''.join('<li>' + _link(sources[key]['url'], sources[key]['title']) + '</li>'
+                                for key in claim['source_ids'])
+            items.append('<li>' + escape(claim['statement']) + '<ul>' + citations + '</ul></li>')
+        return '<h2>' + escape(row['title']) + '</h2><p>Current supporting research</p><ul>' + ''.join(items) + '</ul>'
+    return '<p>This research evidence is unavailable. Reassess its Source revisions before using it.</p>'
 
 
 def _available(headers, industry=''):
@@ -83,12 +139,12 @@ def panel(headers, industry=''):
         except PermissionError:
             pass
         title = 'Travel discovery channel' if identifier == LEGACY_ORIGIN else row['title']
-        _, _, root = DOMAINS[enterprise_domain(slug)]
+        from .mundara_growth import url
         cards.append('<section class="growth-record"><p class="kicker">Research candidate</p>'
                      '<h2>' + escape(title) + '</h2><p>' + escape(row['problem']) + '</p>'
                      '<p>Buyer need, timing and budget remain unconfirmed.</p>'
                      + (evidence.render(fact) if fact else '')
-                     + '<p>' + _link(root + '/candidates/' + identifier, 'Explore evidence and gaps') + '</p>' + action + '</section>')
+                     + '<p>' + _link(url('evidence', record=identifier), 'Inspect current evidence') + '</p>' + action + '</section>')
     return ''.join(cards)
 
 

@@ -159,6 +159,14 @@ def _blue_sheet(record):
             '<dl>' + ''.join(rows) + '</dl></details>')
 
 
+def _reassessment_notice(record):
+    from .mundara_growth_capture import needs_reassessment
+
+    if needs_reassessment(record):
+        return '<p role="status">Research evidence needs reassessment. Confirm current Source revisions before reusing saved deliverables.</p>'
+    return ''
+
+
 def tools(identifier, headers):
     from urllib.parse import urlencode
     from . import mundara_experience as x
@@ -179,7 +187,7 @@ def tools(identifier, headers):
     body = (x._warm_banner('My Opportunities · Help me') + '<main class="warm-panel" id="content">'
             + '<p class="kicker">Private pursuit</p><h1>Help me</h1><h2>' + escape(record['title']) + '</h2>'
             + '<p>' + escape(record['stage']) + ' · ' + escape(record['enterprise']) + '</p>'
-            + '<section><h2>Suggested next activity</h2><p>' + recommendation + '</p></section>'
+            + _reassessment_notice(record) + '<section><h2>Suggested next activity</h2><p>' + recommendation + '</p></section>'
             + '<ul><li>' + x._link(sales + '#qualification', 'Edit qualification') + '</li><li>'
             + x._link(route + '#blue_sheet', 'Work on Blue Sheet strategy') + '</li><li>'
             + x._link(route, 'Open proposal storyboard') + f' · {saved} sections with draft text</li><li>'
@@ -239,7 +247,7 @@ def page(identifier, headers, error=''):
     <a href="{route}/export" download="mundara-proposal-draft.txt">Export saved draft</a></p>
     <p>Section owners are working labels. References are entered by the workspace and require review before sharing.</p>
     <p><strong>Suggested next activity</strong> {recommendation} {research_link}</p>
-    {_blue_sheet(record)}{error_message}{sections}</main>{desk}</div>"""
+    {_reassessment_notice(record)}{_blue_sheet(record)}{error_message}{sections}</main>{desk}</div>"""
     return x._document('Proposal storyboard', body, '/mundara/opportunities', warm=True)
 
 

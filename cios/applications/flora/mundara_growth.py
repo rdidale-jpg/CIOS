@@ -19,10 +19,10 @@ VIEWS = {
     'home': 'My Opportunities', 'shape': 'Shape', 'pursue': 'Pursue', 'close': 'Close',
     'setup': 'Company and offer setup', 'offers': 'My offers', 'editor': 'Shape an offer',
     'discover': 'Discover customers', 'shortlists': 'Reviewed shortlists',
-    'development': 'Develop opportunity', 'review': 'Offer reviews',
+    'development': 'Develop opportunity', 'review': 'Offer reviews', 'evidence': 'Research evidence',
 }
 SELECTORS = {
-    'close': {'scope'}, 'setup': {'search'}, 'editor': {'offer', 'parent', 'template'},
+    'evidence': {'record'}, 'close': {'scope'}, 'setup': {'search'}, 'editor': {'offer', 'parent', 'template'},
     'discover': {'mode', 'selected', 'cutoff', 'assessment', 'industry'},
     'shortlists': {'shortlist'}, 'development': {'candidate'},
 }
@@ -402,7 +402,10 @@ def render(query, headers):
             names = {entry['name'] for entry in targets.values() if _industry(entry) == industry}
             development = [row for row in development if row['enterprise'] in names]
         data = _phase_data(headers, personal, industry, development)
-    if view == 'close':
+    if view == 'evidence':
+        from .mundara_growth_capture import inspect
+        main = inspect(q.get('record', ''), headers)
+    elif view == 'close':
         scope = q.get('scope','personal')
         if scope not in {'personal','workspace'}:
             raise ValueError('Unknown Pipeline scope')
