@@ -159,10 +159,6 @@ def private_read(handler):
             return True
         except (OSError, ValueError, PermissionError):
             return False
-    if path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
-            r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', path):
-        require_capability(handler.headers, 'commercial_context.view')
-        return True
     if path in {'/flora/sales/pipeline', '/flora/sales/new'} or re.fullmatch(r'/flora/sales/opp-[a-f0-9]{32}', path):
         require_capability(handler.headers, 'commercial_context.view')
         return True
@@ -184,9 +180,6 @@ def mutation_capability(path):
     if path in WRITE_PATHS: return 'commercial_context.edit'
     ident=r'[A-Za-z0-9][A-Za-z0-9_.:@-]{0,127}'
     if path in {'/flora/sales/capture', '/flora/sales/create'} or re.fullmatch(r'/flora/sales/opp-[a-f0-9]{32}/save', path): return 'commercial_context.edit'
-    if path in {'/mundara/workspace/research/submit', '/mundara/workspace/growth/accept'} or re.fullmatch(
-            r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard/save', path):
-        return 'commercial_context.edit'
     if path=='/operations/storage-recovery': return 'storage.recover'
     if path in {'/blueprint-import/upload', '/financial-research/refresh'}: return 'package.upload'
     if re.fullmatch(r'/blueprint-import/'+ident+r'/(?:approve)',path): return 'candidate.promote'

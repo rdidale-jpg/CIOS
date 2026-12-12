@@ -164,7 +164,13 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             auth_get(self, parsed.path)
             return
         try:
-            allowed = self._public_read_request() or private_read(self)
+            private_mundara = parsed.path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
+                r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path)
+            if private_mundara:
+                from cios.applications.flora.access import require_capability
+                allowed = clean_target(self) and bool(require_capability(self.headers, 'commercial_context.view'))
+            else:
+                allowed = self._public_read_request() or private_read(self)
         except PermissionError:
             allowed = False
         if not allowed:
@@ -828,6 +834,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 auth_post(self, self.path)
                 return
             capability = mutation_capability(self.path)
+            if self.path in {'/mundara/workspace/research/submit', '/mundara/workspace/growth/accept'} or re.fullmatch(
+                    r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard/save', self.path):
+                capability = 'commercial_context.edit'
             if not capability:
                 raise PermissionError("Privileged operation unavailable")
             # Reject anonymous requests before consuming any body.
