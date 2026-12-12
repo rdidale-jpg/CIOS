@@ -265,14 +265,10 @@ def update_opportunity(identifier, expected_version, values, headers=None):
         raise SalesValidationError('This record changed. Reload before saving your update.')
     allowed = {'title', 'problem', 'solution', 'next_action', 'owner', 'priority', 'confidence', 'confidence_rationale',
                'timing', 'amount', 'currency', 'value_basis', 'value_reference', 'qualification', 'stage',
-               'confirm', 'evidence_reviewed', 'activity', 'closure_evidence', 'storyboard'}
+               'confirm', 'evidence_reviewed', 'activity', 'closure_evidence'}
     if set(values) - allowed:
         raise SalesValidationError('Record identity, workspace and source provenance cannot be edited.')
     before = deepcopy(record)
-    if 'storyboard' in values:
-        from .mundara_storyboard import validate_sections
-
-        record['storyboard'] = validate_sections(values['storyboard'])
     for key in ('title', 'problem', 'solution', 'next_action', 'owner', 'priority', 'confidence', 'confidence_rationale',
                 'timing', 'amount', 'currency', 'value_basis', 'value_reference'):
         if key in values:

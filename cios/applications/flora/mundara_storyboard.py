@@ -1,9 +1,11 @@
 """Private proposal drafting on the existing versioned opportunity record."""
 
+from copy import deepcopy
 from html import escape
 
 from . import sales_pipeline as pipeline
 from .access import require_resource_scope
+from .security import require_active_service_write, verified_service_write
 
 BASE = '/mundara/pursuits/'
 FIELDS = {'owner': 120, 'content': 1800, 'reference': 600}
@@ -34,6 +36,25 @@ def validate_sections(values):
     return checked
 
 
+@verified_service_write('commercial_context.edit')
+def _save_sections(identifier, version, sections, headers=None):
+    actor = require_active_service_write(headers, 'commercial_context.edit')
+    envelope = pipeline._load()
+    record = deepcopy(envelope['records'].get(identifier))
+    if record is None:
+        raise pipeline.SalesValidationError('Opportunity not found.')
+    pipeline._scope(headers, record, 'commercial_context.edit')
+    if record['version'] != version:
+        raise pipeline.SalesValidationError('This record changed. Reload before saving your update.')
+    checked = validate_sections(sections)
+    previous = record.get('storyboard')
+    if checked == (previous or {}):
+        raise pipeline.SalesValidationError('No storyboard changes to save.')
+    record['storyboard'] = checked
+    pipeline._persist(envelope, record, actor, 'storyboard_updated',
+                      {'storyboard': {'before': previous, 'after': checked}})
+
+
 def submit(identifier, form, headers):
     names = {key + '_' + field for key, *_ in SECTIONS for field in FIELDS}
     if set(form) != names | {'version', 'csrf'} or any(len(items) != 1 for items in form.values()):
@@ -43,7 +64,7 @@ def submit(identifier, form, headers):
     except ValueError as exc:
         raise pipeline.SalesValidationError('Reload before saving your update.') from exc
     sections = {key: {field: form[key + '_' + field][0] for field in FIELDS} for key, *_ in SECTIONS}
-    pipeline.update_opportunity(identifier, version, {'storyboard': sections}, headers=headers)
+    _save_sections(identifier, version, sections, headers=headers)
 
 
 def _qualification_rows(record, criteria):
