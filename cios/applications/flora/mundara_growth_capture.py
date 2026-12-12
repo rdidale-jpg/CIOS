@@ -39,12 +39,12 @@ def _eligible_rows(domain):
                 continue
         else:
             fact = None
-        supporting = [claims[key] for key in row['claim_ids']
-                      if claims[key]['asset_id'] == data['enterprise_twin_id']
-                      and not working_restricted(claims[key])
-                      and all(not working_restricted(sources[ref]) for ref in claims[key]['source_ids'])
-                      and model.primary_claim_supported(data, claims[key])]
-        if not supporting:
+        candidate_claims = [claims[key] for key in row['claim_ids']]
+        if any(working_restricted(claim) or any(working_restricted(sources[ref])
+                                               for ref in claim['source_ids']) for claim in candidate_claims):
+            continue
+        supporting = [claim for claim in candidate_claims if model.primary_claim_supported(data, claim)]
+        if not any(claim['asset_id'] == data['enterprise_twin_id'] for claim in supporting):
             continue
         revisions = {(sources[ref]['retrieval_url'], sources[ref]['primary_content_sha256'])
                      for claim in supporting for ref in claim['source_ids']}

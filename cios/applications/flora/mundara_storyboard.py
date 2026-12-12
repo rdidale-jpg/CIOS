@@ -12,6 +12,8 @@ FIELDS = {'owner': 120, 'content': 1800, 'reference': 600}
 DETAILS = {
     'requirement': ('Exact customer requirement', 1200),
     'criteria': ('Evaluation criteria', 1000),
+    'customer_goal': ('Customer goal', 800),
+    'customer_pain': ('Customer pain point', 800),
     'theme': ('Win theme', 600),
     'visual': ('Visual brief or reference', 600),
     'word_limit': ('Word limit', 5),
