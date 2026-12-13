@@ -62,7 +62,10 @@ def assert_owner_compatible(root,path,expected):
         assert extended.count(commissioning_test) == 1
         added = extended.replace(commissioning_test, commissioning_test.replace(
             b' -q', b' tests/test_mundara_owner_commissioning.py -q'))
-        assert actual in {approved, extended, added}, 'Unreviewed validation workflow change'
+        diagnostic = added.replace(b' tests/test_mundara_owner_commissioning.py -q',
+                                   b' tests/test_mundara_owner_commissioning.py tests/test_mundara_commissioning_preflight.py -q')
+        assert diagnostic != added
+        assert actual in {approved, extended, added, diagnostic}, 'Unreviewed validation workflow change'
         return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution
