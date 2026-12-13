@@ -25,7 +25,7 @@ const check=(v,s)=>{assert(v,s);checks.push(s)};
   await p.setViewportSize(sizes.desktop);
   for(const stream of streams){const r=await p.goto(cfg.base+route+'?stream='+stream);check(r.status()===200,scope+' '+stream+' remains available ('+r.status()+')');check(await p.locator('body>[data-region]').count()===3,scope+' '+stream+' VP2 regions retained')}
  }
- await p.goto(cfg.base+'/');await p.locator('.wide-scene [data-research=banking]').click();check(new URL(p.url()).pathname==='/industries/banking','UK Banking first selection');await p.locator('.wide-scene .portrait [data-label-id=lloyds]').click();check(new URL(p.url()).pathname==='/enterprises/lloyds','Lloyds second selection');
+ await p.goto(cfg.base+'/flora');await p.locator('.wide-scene [data-research=banking]').click();check(new URL(p.url()).pathname==='/industries/banking','UK Banking first selection');await p.locator('.wide-scene .portrait [data-label-id=lloyds]').click();check(new URL(p.url()).pathname==='/enterprises/lloyds','Lloyds second selection');
  await p.goto(cfg.base+run);await p.goBack();check(new URL(p.url()).pathname==='/enterprises/lloyds','Back restores journey');await p.goForward();check(new URL(p.url()).pathname===run,'Forward restores analytical deep link');
  check(errors.length===0,'no browser script errors');fs.writeFileSync(path.join(cfg.output,'Browser-Checks.json'),JSON.stringify({checks,passed:checks.length,errors,sizes,limitations:'Loopback Chromium and emulated touch/tablet sizes; synthetic authority, real source numbers; not production or physical Safari/screen-reader certification.'},null,2)+'\n');console.log(checks.length+' F1 browser checks passed');await owner.close();
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
