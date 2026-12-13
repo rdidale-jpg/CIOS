@@ -162,8 +162,22 @@ def mundara_public_predecessor(root, path, current):
     return current
 
 
+# Colleague Alpha extends these owners. Only the exact candidate bytes can
+# be projected back to the live predecessor for historical owner checks.
+ALPHA_BASE = "3bdfc3750f3c29a51d11a4c15204ce274d113bc1"
+ALPHA_PINS = {
+    "cios/applications/flora/commercial_mission.py": "c1ceb098b84b2a1880f8d682b14c48aa26096810a5a78cd68c2f0e55b17029f3",
+    "cios/applications/flora/security_web.py": "4fe5b2a2d4900c0c26d9b203fb5261021d388c31741c7ea683aa920bdf573ed7",
+    "cios/applications/flora/security_store.py": "3402705785578187364b4db38830fbd70a6aee18ac5144437539c64667317b3c",
+    "cios/applications/flora/web/app.py": "8287c9f1fe92b69d05c6aa7423dc8c8732e875fc59f4875893daca8f386d897b",
+}
+
+
 def predecessor(root, path):
-    current = mundara_public_predecessor(root, path, (Path(root) / path).read_bytes())
+    current = (Path(root) / path).read_bytes()
+    if path in ALPHA_PINS and sha256(current).hexdigest() == ALPHA_PINS[path]:
+        current = subprocess.check_output(["git", "show", f"{ALPHA_BASE}:{path}"], cwd=root)
+    current = mundara_public_predecessor(root, path, current)
     # Project only the exact workspace-owner access cut back to the pinned
     # predecessor. Subsequent or unrelated access changes stay visible.
     if (path == "cios/applications/flora/access.py"
