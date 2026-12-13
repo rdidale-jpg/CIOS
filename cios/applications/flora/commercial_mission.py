@@ -121,6 +121,7 @@ class CommercialMission:
     technology_subindustries: tuple[str, ...] = ()
     technology_delivery_specialisms: tuple[str, ...] = ()
     offer_library_employer_id: str = ""
+    preferred_landing: str = ""
 
     @property
     def operational_status(self) -> str:
@@ -154,7 +155,7 @@ class CommercialMission:
                   "delivery_constraints", "technology_subindustries", "technology_delivery_specialisms")}
         return cls(user_id=user_id, **scalar, **lists,
                    **{k: str(value.get(k) or "") for k in ("mission_name", "account_focus", "commercial_horizon",
-                      "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment")},
+                      "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment", "preferred_landing")},
                    show_unvalued_opportunities=bool(value.get("show_unvalued_opportunities", False)),
                    inspection_depth=str(value.get("inspection_depth") or "executive-to-evidence"),
                    authority_status=str(value.get("authority_status") or "human-supplied operational context"),
@@ -205,7 +206,7 @@ def save_commercial_mission(headers: Any, value: dict[str, Any]) -> CommercialMi
     # Older profile forms do not submit Sprint A supplier preferences. Preserve
     # those additive fields unless a caller explicitly replaces them.
     previous = profiles.get(user_id) or {}
-    value = {**{k: previous[k] for k in ('technology_subindustries', 'technology_delivery_specialisms', 'offer_library_employer_id')
+    value = {**{k: previous[k] for k in ('technology_subindustries', 'technology_delivery_specialisms', 'offer_library_employer_id', 'preferred_landing')
                 if k in previous}, **value}
     mission = CommercialMission.from_dict(user_id, value)
     if not all((mission.executive_role, mission.commercial_objective)):
@@ -219,7 +220,7 @@ def save_commercial_mission(headers: Any, value: dict[str, Any]) -> CommercialMi
         "executive_role", "commercial_objective", "mission_name", "account_focus", "commercial_horizon",
         "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment",
         "show_unvalued_opportunities", "inspection_depth", "authority_status", "supplied_by",
-        "context_id", "version", "employer", "offer_library_employer_id")})
+        "context_id", "version", "employer", "offer_library_employer_id", "preferred_landing")})
     profiles[user_id]['workspace_id'] = context.workspace
     _profile_audit(headers, path, context, profiles[user_id])
     atomic_write_json(path, profiles)

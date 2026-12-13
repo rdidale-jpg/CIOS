@@ -32,9 +32,12 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Understand the changes that matter' in home
             navigation = home.split(b'<nav aria-label="Primary">',1)[1].split(b'</nav>',1)[0]
             import re
-            assert re.findall(rb'>([^<>]+)</a>', navigation) == [b'Home', b'Explore', b'My Opportunities', b'My Profile']
+            assert re.findall(rb'>([^<>]+)</a>', navigation) == [b'News', b'Explore', b'Sign in', b'Register']
             for route in ('/mundara/uk', '/mundara/opportunities', '/mundara/profile', '/mundara/scenarios', '/mundara/growth', '/flora'):
                 assert request(route)[0] == 200
+            assert b'invitation only' in request('/auth/register')[2]
+            assert request('/mundara/manage-users')[0] == 403
+            assert request('/mundara/workspace/growth')[0] == 403
             assert b'The shape of the UK economy' in request('/flora')[2]
             assert b'H3' in request('/mundara/opportunities')[2]
             assert b'My saved pursuits' in request('/mundara/profile')[2]

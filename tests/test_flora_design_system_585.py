@@ -249,7 +249,7 @@ def test_protected_intelligence_security_permissions_matching_and_pipeline_bytes
             expected=subprocess.check_output(['git','show','1c8c8ae17bb2af3c95bf264d7df9befb60b0b576:'+path],cwd=root)
             assert hashlib.sha256(expected).hexdigest()==digest, path
             assert_owner_compatible(root,path,expected)
-        elif path=='cios/applications/flora/access.py':
+        elif path in {'cios/applications/flora/access.py', 'cios/applications/flora/commercial_mission.py'}:
             from tools.research.ux_unify_compatibility import predecessor
             assert hashlib.sha256(predecessor(root,path)).hexdigest()==digest, path
         elif path=='cios/applications/flora/security_store.py':

@@ -223,7 +223,7 @@ def test_runtime_source_preserves_canonical_home_and_domain_owners():
             expected=subprocess.check_output(['git','show','1c8c8ae17bb2af3c95bf264d7df9befb60b0b576:'+name],cwd=root)
             assert hashlib.sha256(expected).hexdigest()==digest, name
             assert_owner_compatible(root,name,expected)
-        elif name=='cios/applications/flora/access.py':
+        elif name in {'cios/applications/flora/access.py', 'cios/applications/flora/commercial_mission.py'}:
             from tools.research.ux_unify_compatibility import predecessor
             assert hashlib.sha256(predecessor(root,name)).hexdigest()==digest, name
         elif name=='cios/applications/flora/security_store.py':

@@ -1,4 +1,6 @@
 """Mundara's public composition over Flora's existing intelligence owners."""
+from contextlib import contextmanager
+from contextvars import ContextVar
 from dataclasses import dataclass
 from decimal import Decimal
 from html import escape as e
@@ -135,10 +137,32 @@ def _art(name):
     return f'<img src="/mundara/art/{e(name)}" alt="" width="768" height="400">'
 
 
+from contextlib import contextmanager
+from contextvars import ContextVar
+
+_SIGNED_IN = ContextVar('mundara_authenticated_navigation', default=False)
+
+
+@contextmanager
+def navigation(headers):
+    from .access import require_capability
+    try:
+        authenticated = bool(require_capability(headers, 'commercial_context.view')) if headers else False
+    except (PermissionError, OSError):
+        authenticated = False
+    token = _SIGNED_IN.set(authenticated)
+    try:
+        yield
+    finally:
+        _SIGNED_IN.reset(token)
+
+
 def _document(title, body, current, *, warm=False, growth_url=''):
-    links = (('/', 'Home'), (ROOT, 'Explore'), (growth_url or '/mundara/opportunities', 'My Opportunities'), ('/mundara/profile', 'My Profile'))
-    if growth_url:
-        links = (links[2], ('/', 'News'), links[1], links[3])
+    links = (('/', 'News'), (ROOT, 'Explore'))
+    if growth_url or _SIGNED_IN.get():
+        links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'))
+    else:
+        links += (('/auth/sign-in', 'Sign in'), ('/auth/register', 'Register'))
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'
@@ -737,7 +761,13 @@ def render(path, view='landscape', topic=None):
 
 def home():
     from .mundara_warm import editorial
-    return editorial()
+    from .security_web import email_redirect_script
+    from .supabase_identity import selected
+    document = editorial()
+    try:
+        return document.replace('</head>', email_redirect_script()+'</head>', 1) if selected() else document
+    except PermissionError:
+        return document
 
 
 def _margin_scenario(cost, context=None, back='landscape'):

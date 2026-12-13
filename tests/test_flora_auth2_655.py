@@ -355,3 +355,115 @@ def test_unimplemented_callbacks_and_redirect_selectors_are_not_authentication(a
         status,html,headers=get(target)
     assert status==403 and 'Location'not in headers
     assert provider['calls']==[]
+
+
+@pytest.mark.parametrize('purpose', ['invite', 'recovery'])
+def test_email_password_link_preserves_authority_and_revokes_sessions(authority, provider, monkeypatch, purpose):
+    store = authority[0]
+    bind(store)
+    previous, _ = login(store)
+    request = identity.Provider.request
+    link = 'isolated-one-time-token'
+    updated = []
+
+    def email_request(self, method, path, *, token='', body=None):
+        if path == '/verify':
+            if updated or body != {'type': purpose, 'token_hash': link}:
+                raise PermissionError('Link unavailable')
+            return {'access_token': provider['access']}
+        if method == 'PUT' and path == '/user':
+            assert token == provider['access']
+            updated.append(body['password'])
+            return {}
+        return request(self, method, path, token=token, body=body)
+
+    monkeypatch.setattr(identity.Provider, 'request', email_request)
+    with store.transaction() as db:
+        original = [tuple(row) for row in db.execute('SELECT * FROM memberships')]
+    preauth, csrf = store.preauth()
+    with pytest.raises(PermissionError):
+        store.set_provider_password(link, purpose, PASSWORD, preauth, 'wrong')
+    assert not updated
+    store.set_provider_password(link, purpose, PASSWORD, preauth, csrf)
+    assert updated == [PASSWORD]
+    assert security.verified_context({'Cookie': ss.COOKIE+'='+previous}) is None
+    fresh, fresh_csrf = store.preauth()
+    with pytest.raises(PermissionError):
+        store.set_provider_password(link, purpose, PASSWORD, fresh, fresh_csrf)
+    with store.transaction() as db:
+        assert original == [tuple(row) for row in db.execute('SELECT * FROM memberships')]
+        audit = ' '.join(row[0] for row in db.execute('SELECT payload FROM audit'))
+    assert link not in audit and PASSWORD not in audit
+
+
+def test_recovery_provider_error_does_not_disclose_account(authority, provider, monkeypatch):
+    store = authority[0]
+    preauth, csrf = store.preauth()
+    requests = []
+
+    def unavailable(self, method, path, *, token='', body=None):
+        requests.append((method, path, body))
+        raise PermissionError('Unknown email')
+
+    monkeypatch.setattr(identity.Provider, 'request', unavailable)
+    store.request_password_recovery(EMAIL, 'https://flora-current.onrender.com', preauth, csrf)
+    assert requests == [('POST', '/recover?redirect_to=https%3A%2F%2Fflora-current.onrender.com%2Fauth%2Freset-password', {'email': EMAIL})]
+    with pytest.raises(PermissionError):
+        store.request_password_recovery(EMAIL, 'https://flora-current.onrender.com', preauth, csrf)
+
+
+def test_managed_password_routes_and_public_intelligence(authority, provider):
+    from tests.test_flora_auth1_652 import web
+    with web() as get:
+        assert 'Forgot your password?' in get('/auth/sign-in')[1]
+        assert 'Send reset email' in get('/auth/forgot-password')[1]
+        assert 'location.replace(routes[kind]' in get('/')[1]
+        for path in ('/auth/accept-invite', '/auth/reset-password'):
+            status, html, headers = get(path)
+            assert status == 200 and 'Save password' in html
+            assert headers['Cache-Control'] == 'no-store'
+            assert get(path + '?token_hash=unexpected')[0] == 403
+        assert get('/mundara/uk')[0] == 200
+        assert get('/mundara/workspace/growth')[0] == 403
+    assert provider['calls'] == []
+
+
+@pytest.mark.parametrize('purpose', ['invite', 'recovery'])
+def test_default_email_fragment_sets_password_once(authority, provider, monkeypatch, purpose):
+    store = authority[0]
+    bind(store)
+    old_session, _ = login(store)
+    request = identity.Provider.request
+    password_updates = []
+
+    def update(self, method, path, *, token='', body=None):
+        if (method, path) == ('PUT', '/user'):
+            password_updates.append(body['password'])
+            return {}
+        return request(self, method, path, token=token, body=body)
+
+    monkeypatch.setattr(identity.Provider, 'request', update)
+    for method, timestamp in [('password', int(time.time())), ('otp', int(time.time())-601), ('otp', int(time.time()))]:
+        provider['access'] = jwt(dict(provider['claims'], amr=[dict(method=method, timestamp=timestamp)]))
+        pre, csrf = store.preauth()
+        if method == 'password' or timestamp < time.time()-600:
+            with pytest.raises(PermissionError):
+                store.set_provider_password('', purpose, PASSWORD, pre, csrf, access_token=provider['access'])
+        else:
+            store.set_provider_password('', purpose, PASSWORD, pre, csrf, access_token=provider['access'])
+    assert password_updates == [PASSWORD]
+    assert security.verified_context({'Cookie': ss.COOKIE+'='+old_session}) is None
+    pre, csrf = store.preauth()
+    with pytest.raises(PermissionError):
+        store.set_provider_password('', purpose, PASSWORD, pre, csrf, access_token=provider['access'])
+    assert password_updates == [PASSWORD]
+    assert provider['access'].encode() not in store.path.read_bytes()
+
+
+def test_default_email_redirect_cannot_bind_an_unapproved_identity(authority, provider):
+    store = authority[0]
+    provider['access'] = jwt(dict(provider['claims'], amr=[dict(method='otp', timestamp=int(time.time()))]))
+    pre, csrf = store.preauth()
+    with pytest.raises(PermissionError):
+        store.set_provider_password('', 'invite', PASSWORD, pre, csrf, access_token=provider['access'])
+    assert ('PUT', '/user') not in provider['calls']

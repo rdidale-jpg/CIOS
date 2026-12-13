@@ -9,7 +9,8 @@ from urllib.parse import parse_qs, urlsplit
 from .security_store import SecurityStore, COOKIE, PREAUTH, cookie_token, session_cookie
 
 CSRF_COOKIE = '__Host-flora_csrf'
-AUTH_PATHS = {'/auth/sign-in','/auth/enroll','/auth/workspace','/auth/sign-out'}
+PASSWORD_LINKS = {'/auth/accept-invite': 'invite', '/auth/reset-password': 'recovery'}
+AUTH_PATHS = {'/auth/sign-in','/auth/enroll','/auth/workspace','/auth/sign-out','/auth/forgot-password', '/auth/register', *PASSWORD_LINKS}
 
 
 def origin_valid(headers):
@@ -36,12 +37,59 @@ def form(path, csrf, content, label):
     return f'<form method="post" action="{path}"><input type="hidden" name="csrf" value="{escape(csrf)}">{content}<button type="submit">{escape(label)}</button></form>'
 
 
+def email_redirect_script():
+    """Dashboard invitations may fall back to the configured Site URL."""
+    return ('<script>(()=>{const p=new URLSearchParams(location.hash.slice(1));'
+            'const kind=p.get("type"),token=p.get("access_token");'
+            'const routes={invite:"/auth/accept-invite",recovery:"/auth/reset-password"};'
+            'if(!Object.hasOwn(routes,kind)||!token||token.length>10000||'
+            '!/^[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+$/.test(token))return;'
+            'history.replaceState(null,"",location.pathname);'
+            'location.replace(routes[kind]+"#"+new URLSearchParams({type:kind,access_token:token}));})();</script>')
+
+
 def auth_get(handler, path):
     store = SecurityStore()
     external = False
     try:
         from .supabase_identity import selected, Provider
         external = selected()
+        if path == '/auth/register':
+            address = os.getenv('FLORA_MUNDARA_ACCESS_EMAIL','')
+            request = (f'<p><a href="mailto:{escape(address, quote=True)}">Request access</a></p>'
+                       if re.fullmatch(r'[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+', address)
+                       else '<p>Contact your Mundara workspace owner to request access.</p>')
+            handler._html(page('Register', '<p>Mundara Alpha is invitation only. Open the invitation in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Sign in</a>'))
+            return
+        if path in PASSWORD_LINKS or path == '/auth/forgot-password':
+            if not external:
+                handler._html(page('Sign in','<a href="/auth/sign-in">Sign in</a>'), status=404)
+                return
+            token, csrf = store.preauth()
+            if path == '/auth/forgot-password':
+                title = 'Reset your password'
+                fields = '<label>Email<input type="email" name="email" maxlength="254" autocomplete="email" required></label>'
+                content = form(path, csrf, fields, 'Send reset email')
+            else:
+                title = 'Set your password'
+                fields = ('<input type="hidden" name="token_hash" id="link-token">'
+                          '<input type="hidden" name="access_token">'
+                          '<label>New password (at least 15 characters)<input type="password" name="password" minlength="15" maxlength="1024" autocomplete="new-password" required></label>')
+                content = ('<p id="link-status" role="status">Open the link from your email to continue.</p>'
+                           + form(path, csrf, fields, 'Save password')
+                           + '<script>(()=>{const p=new URLSearchParams(location.hash.slice(1));'
+                             'history.replaceState(null,"",location.pathname);'
+                             'const field=document.getElementById("link-token"), form=field.form;'
+                             'const hash=p.get("token_hash")||"", access=p.get("access_token")||"";'
+                             f'const standard=!hash&&p.get("type")==="{PASSWORD_LINKS[path]}"&&access.length<=10000&&'
+                             '/^[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+$/.test(access);'
+                             'const custom=!access&&/^[A-Za-z0-9_-]{16,256}$/.test(hash);'
+                             'form.hidden=!(standard||custom);'
+                             'if(standard)form.elements.access_token.value=access;'
+                             'if(custom)field.value=hash;'
+                             'if(!form.hidden)document.getElementById("link-status").hidden=true;})();</script>')
+            handler._html(page(title,content),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
+            return
         if external and path == '/auth/enroll':
             handler._html(page('Sign in','<p>Use your individual account.</p><a href="/auth/sign-in">Sign in</a>'),status=404)
             return
@@ -62,7 +110,7 @@ def auth_get(handler, path):
                 fields='<label>Account identifier<input name="user_id" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><p><a href="/auth/enroll">Use a private enrollment token</a></p>'
                 target='/auth/sign-in'
                 if external:
-                    fields='<p>Explore public intelligence freely. Sign in for your private workspace.</p><label>Email<input type="email" name="user_id" maxlength="254" autocomplete="username" required></label><label>Password<input type="password" name="password" maxlength="1024" autocomplete="current-password" required></label>'
+                    fields='<p>Explore public intelligence freely. Sign in for your private workspace.</p><label>Email<input type="email" name="user_id" maxlength="254" autocomplete="username" required></label><label>Password<input type="password" name="password" maxlength="1024" autocomplete="current-password" required></label><p><a href="/auth/forgot-password">Forgot your password?</a></p>'
             handler._html(page(title,form(target,csrf,fields,title)),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
         elif path == '/auth/workspace':
             csrf=cookie_token(handler.headers,CSRF_COOKIE)
@@ -110,7 +158,16 @@ def auth_post(handler,path):
     store=SecurityStore()
     _,fields=read_form(handler,16384)
     csrf=one(fields,'csrf')
-    if path == '/auth/enroll':
+    if path == '/auth/forgot-password':
+        store.request_password_recovery(one(fields,'email'),os.getenv('FLORA_PUBLIC_ORIGIN',''),cookie_token(handler.headers,PREAUTH),csrf)
+        handler._html(page('Check your email','<p>If an account can receive a reset email, it will arrive shortly.</p><a href="/auth/sign-in">Back to sign in</a>'),
+                      set_cookie=session_cookie('',PREAUTH,0))
+    elif path in PASSWORD_LINKS:
+        access = one(fields, 'access_token') if 'access_token' in fields else ''
+        store.set_provider_password(one(fields,'token_hash'),PASSWORD_LINKS[path],one(fields,'password'),
+                                    cookie_token(handler.headers,PREAUTH),csrf,access_token=access)
+        handler._redirect('/auth/sign-in',set_cookie=session_cookie('',PREAUTH,0))
+    elif path == '/auth/enroll':
         store.enroll(one(fields,'enrollment_token'),one(fields,'password'),cookie_token(handler.headers,PREAUTH),csrf)
         handler._redirect('/auth/sign-in',set_cookie=session_cookie('',PREAUTH,0))
     elif path == '/auth/sign-in':
@@ -119,7 +176,13 @@ def auth_post(handler,path):
     elif path == '/auth/workspace':
         token,csrf=store.select(cookie_token(handler.headers),csrf,one(fields,'workspace_id'))
         from .supabase_identity import selected
-        handler._redirect('/flora' if selected() else '/blueprint-import/history',set_cookie=[session_cookie(token),session_cookie(csrf,CSRF_COOKIE)])
+        destination = '/blueprint-import/history'
+        if selected():
+            context = store.resolve(token)
+            from .mundara_profile import landing
+            destination = (landing({'Cookie': COOKIE+'='+token})
+                           if 'commercial_context.view' in context.effective_capabilities else '/flora')
+        handler._redirect(destination,set_cookie=[session_cookie(token),session_cookie(csrf,CSRF_COOKIE)])
     elif path == '/auth/sign-out':
         store.logout(cookie_token(handler.headers),csrf)
         handler._redirect('/flora',set_cookie=[session_cookie('',COOKIE,0),session_cookie('',CSRF_COOKIE,0)])

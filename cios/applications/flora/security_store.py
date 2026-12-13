@@ -365,6 +365,57 @@ class SecurityStore:
             raise PermissionError('Sign-in unavailable')
         return result
 
+    def request_password_recovery(self, email, origin, preauth, csrf):
+        from . import supabase_identity as identity
+        if not identity.selected():
+            raise PermissionError('Recovery unavailable')
+        with self.transaction() as db:
+            self.csrf(db, preauth, csrf, 'preauth')
+            limited = self._limited(db, 'provider_recovery:global')
+            db.execute('UPDATE tokens SET revoked=1 WHERE hash=?', (digest(preauth),))
+        if not limited:
+            try:
+                identity.Provider.configured().request_recovery(email, origin)
+            except PermissionError:
+                pass  # Same response for unknown accounts, limits and delivery failures.
+
+    def set_provider_password(self, token_hash, purpose, password, preauth, csrf, *, access_token=""):
+        from . import supabase_identity as identity
+        if not identity.selected() or not 15 <= len(password) <= 1024:
+            raise PermissionError('Password setup unavailable')
+        with self.transaction() as db:
+            self.csrf(db, preauth, csrf, 'preauth')
+            limited = self._limited(db, 'provider_password:global')
+            db.execute('UPDATE tokens SET revoked=1 WHERE hash=?', (digest(preauth),))
+        if limited:
+            raise PermissionError('Password setup unavailable')
+        provider = identity.Provider.configured()
+        used_key = None
+        if access_token:
+            if token_hash or purpose not in {'invite', 'recovery'}:
+                raise PermissionError('Password setup unavailable')
+            access = access_token
+            subject, session = provider.password_redirect(access)
+            used_key = 'supabase:password-link:' + digest(provider.issuer + '\n' + session)
+        else:
+            access, subject = provider.password_link(token_hash, purpose)
+        with self.transaction() as db:
+            user = identity.read_binding(db, provider, subject)
+            if not db.execute('SELECT 1 FROM principals WHERE user_id=? AND enabled=1', (user,)).fetchone():
+                raise PermissionError('Password setup unavailable')
+            if not db.execute('SELECT 1 FROM memberships WHERE user_id=? AND active=1', (user,)).fetchone():
+                raise PermissionError('Password setup unavailable')
+            if used_key and db.execute('SELECT 1 FROM meta WHERE key=?', (used_key,)).fetchone():
+                raise PermissionError('Password setup unavailable')
+            provider.request('PUT', '/user', token=access, body={'password': password})
+            if used_key:
+                db.execute('INSERT INTO meta VALUES(?,?)', (used_key, 'used'))
+            db.execute('UPDATE tokens SET revoked=1 WHERE user_id=?', (user,))
+            if purpose == 'invite':
+                from .mundara_users import registered
+                registered(db, user)
+            self.audit(db, 'supabase_password_updated', user_id=user, purpose=purpose)
+
     def choices(self, token):
         with self.transaction() as db:
             row = self._token(db,token,'session')
