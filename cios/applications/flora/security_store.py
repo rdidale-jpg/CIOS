@@ -365,6 +365,40 @@ class SecurityStore:
             raise PermissionError('Sign-in unavailable')
         return result
 
+    def request_password_recovery(self, email, origin, preauth, csrf):
+        from . import supabase_identity as identity
+        if not identity.selected():
+            raise PermissionError('Recovery unavailable')
+        with self.transaction() as db:
+            self.csrf(db, preauth, csrf, 'preauth')
+            limited = self._limited(db, 'provider_recovery:global')
+            db.execute('UPDATE tokens SET revoked=1 WHERE hash=?', (digest(preauth),))
+        if not limited:
+            try:
+                identity.Provider.configured().request_recovery(email, origin)
+            except PermissionError:
+                pass  # Same response for unknown accounts, limits and delivery failures.
+
+    def set_provider_password(self, token_hash, purpose, password, preauth, csrf):
+        from . import supabase_identity as identity
+        if not identity.selected() or not 15 <= len(password) <= 1024:
+            raise PermissionError('Password setup unavailable')
+        with self.transaction() as db:
+            self.csrf(db, preauth, csrf, 'preauth')
+            limited = self._limited(db, 'provider_password:global')
+            db.execute('UPDATE tokens SET revoked=1 WHERE hash=?', (digest(preauth),))
+        if limited:
+            raise PermissionError('Password setup unavailable')
+        provider = identity.Provider.configured()
+        access, subject = provider.password_link(token_hash, purpose)
+        with self.transaction() as db:
+            user = identity.read_binding(db, provider, subject)
+            if not db.execute('SELECT 1 FROM principals WHERE user_id=? AND enabled=1', (user,)).fetchone():
+                raise PermissionError('Password setup unavailable')
+            provider.request('PUT', '/user', token=access, body={'password': password})
+            db.execute('UPDATE tokens SET revoked=1 WHERE user_id=?', (user,))
+            self.audit(db, 'supabase_password_updated', user_id=user, purpose=purpose)
+
     def choices(self, token):
         with self.transaction() as db:
             row = self._token(db,token,'session')

@@ -1,6 +1,6 @@
 """Supabase verifies identity; existing SecurityStore owns all CIOS authority.
 
-No signup, refresh engine, provider roles, provisioning or canonical writes.
+No signup, refresh engine, provider roles, workspace provisioning or canonical writes.
 Only an encrypted access token is retained for live getUser verification. Expiry
 requires interactive sign-in; a provider refresh cannot extend authentication age.
 """
@@ -17,6 +17,7 @@ import os
 import re
 import time
 from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from uuid import UUID
 
@@ -146,6 +147,20 @@ class Provider:
         access = result.get('access_token')
         subject, expires = self.verify(access)
         return access, subject, expires
+
+    def request_recovery(self, email, origin):
+        if not 3 <= len(email) <= 254 or not re.fullmatch(r"https://[A-Za-z0-9.-]+(?::[0-9]+)?", origin):
+            raise PermissionError('Sign-in unavailable')
+        redirect = urlencode({'redirect_to': origin + '/auth/reset-password'})
+        self.request('POST', '/recover?' + redirect, body={'email': email})
+
+    def password_link(self, token_hash, purpose):
+        if purpose not in {'invite', 'recovery'} or not re.fullmatch(r'[A-Za-z0-9_-]{16,256}', token_hash):
+            raise PermissionError('Sign-in unavailable')
+        result = self.request('POST', '/verify', body={'type': purpose, 'token_hash': token_hash})
+        access = result.get('access_token')
+        subject, _ = self.verify(access)
+        return access, subject
 
     def seal(self, token, *, session, subject):
         return self.cipher.encrypt(json.dumps({'issuer': self.issuer, 'subject': subject,
