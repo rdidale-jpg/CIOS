@@ -13,3 +13,9 @@ Record release, service, runtime, issuer, manifest, storage, membership, conflic
 Read this as evidence about the current authority state and the reconstructed approval. It cannot reconstruct transient I/O failures or historical environment values absent from the original logs. If it cannot reproduce a failure, report that limit and keep activation on hold. Never repair an identity conflict, restore a backup, or rearm approval merely because a later readiness check passes.
 
 Check only the public health and deployment fingerprint endpoints during the inspection. Avoid probing an auth route, which can create a preauthentication record or recover a pending journal through normal service behaviour. After retrieving the sanitized log, set the diagnostic variable to `disabled` using Save only. Propose the smallest correction for verified failures, with separately approved activation. Do not request owner mail before the actual binding is verified.
+
+## Historical Release Checks
+
+The live incident baseline is `92f173ef65a8f1ef93fcf49727c11bc24f272fc6`. Its historical banking and financial owner checks encounter the later public route registry from the native twin release (`f209fa62`). AUTH-1 and AUTH-2 encounter the Growth dispatcher changes from `edcb70ee`, `8bb9b019` and `8ed829e6` after their existing Colleague Alpha and commissioning predecessors are applied. The compatibility helper compares each entire file against the exact committed release and retrieves that commit's exact parent revision. The AUTH-2, UX-R1 and RUD-1 records and assertions remain unchanged.
+
+The historical browser checks use the retained `/flora` entry point for the original UK scene. Mundara Today owns the unqualified `/` route. The browser scenarios still visit the running candidate and exercise their original controls, source details and protected routes.

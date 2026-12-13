@@ -20,7 +20,7 @@ async function shot(p,name){await p.screenshot({path:path.join(cfg.output,name+'
   check(await p.locator('main details').count()===0,'ordinary agenda has no research expanders '+size);
   for(const stream of ['landscape','forces']){await p.getByRole('link',{name:stream[0].toUpperCase()+stream.slice(1),exact:true}).click();const u=new URL(p.url());check(u.searchParams.get('agenda')==='service-landscape'&&u.searchParams.get('selected')==='lloyds'&&u.searchParams.get('layer')==='regulators','scope subject layer agenda retained '+size+' '+stream)}
   await p.goBack();check(new URL(p.url()).searchParams.get('agenda')==='service-landscape','Back '+size);await p.goForward();check(new URL(p.url()).searchParams.get('agenda')==='service-landscape','Forward '+size);
-  await load(p,cfg.base,'/');const scene=size==='mobile'||size==='ipad-portrait'?'.compact-scene':'.wide-scene';
+  await load(p,cfg.base,'/flora');const scene=size==='mobile'||size==='ipad-portrait'?'.compact-scene':'.wide-scene';
   if(scene==='.compact-scene'){await p.locator(scene+'>summary').tap();check(await p.locator(scene).evaluate(e=>e.open),'touch UK scene '+size)}
   await p.locator(scene+' [data-research=banking]').click();
   if(scene==='.compact-scene')await p.locator(scene+'>summary').tap();
