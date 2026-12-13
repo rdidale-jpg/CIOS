@@ -1,6 +1,6 @@
 # Flora Current owner commissioning
 
-This is an operator release procedure. The web application has no commissioning endpoint. With the arming variable absent, startup follows its normal path.
+This is an operator release procedure. The web application has no commissioning endpoint. With the arming variable absent or set to `disabled`, startup follows its normal path.
 
 ## Verify and approve
 
@@ -23,10 +23,10 @@ After approval, stage `FLORA_MUNDARA_OWNER_COMMISSION` with Render deploy false 
 | approval | The approved review reference, 1 to 100 letters, digits, dots, dashes or underscores |
 | expires | A short future Unix timestamp in seconds |
 
-Manually deploy the exact reviewed SHA once, then check the public deployment fingerprint and the restricted Render log. The successful startup event prints only the state, audit digest and backup checksum. The backup is a private, reopened SQLite file under the existing security directory. Verify the active receipt before removing the arming variable using Render Save only. A restart with the same approval only reports the same committed receipt. An expired unconsumed approval, wrong release, wrong mount or conflicting state holds startup.
+Manually deploy the exact reviewed SHA once, then check the public deployment fingerprint and the restricted Render log. The successful startup event prints only the state, audit digest and backup checksum. The backup is a private, reopened SQLite file under the existing security directory. Verify the active receipt before setting the arming variable to `disabled` using Render Save only. A restart with the same approval only reports the same committed receipt. An expired unconsumed approval, wrong release, wrong mount or conflicting state holds startup.
 
 Rob can then open Sign in, choose Forgot your password and complete the standard Supabase email journey. Verify owner workspace and My Opportunities in the same browser. The staged identity settings do not enable colleague invitations.
 
 ## Rollback
 
-With separate approval, run the same exact candidate with an approved manifest whose action is rollback. This deactivates only the Supabase link introduced by commissioning, revokes its sessions and permanently retains a consumed receipt. Existing local authority and business data are preserved. Remove the arming variable and restore the prior provider configuration and exact prior deployment through Render. Do not use a whole-disk snapshot to undo a membership. Store replacement from the verified SQLite backup is reserved for separately approved data-integrity recovery.
+With separate approval, run the same exact candidate with an approved manifest whose action is rollback. This deactivates only the Supabase link introduced by commissioning, revokes its sessions and permanently retains a consumed receipt. Existing local authority and business data are preserved. Set the arming variable to `disabled` and restore the prior provider configuration and exact prior deployment through Render. Do not use a whole-disk snapshot to undo a membership. Store replacement from the verified SQLite backup is reserved for separately approved data-integrity recovery.

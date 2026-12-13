@@ -160,7 +160,7 @@ def _apply(store, plan):
 
 def run_if_armed(storage, *, pilot_requested):
     raw = os.getenv(ARM)
-    if raw is None:
+    if raw is None or raw == "disabled":
         return
     try:
         from .blueprint_import.runtime_proof import _repository_commit

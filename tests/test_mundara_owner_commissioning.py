@@ -86,6 +86,8 @@ def test_manifest_is_scoped_and_unarmed_start_is_inert(monkeypatch):
     monkeypatch.setattr(owner, 'SUBJECT_DIGEST', digest(SUBJECT))
     monkeypatch.delenv(owner.ARM, raising=False)
     owner.run_if_armed({}, pilot_requested=True)
+    monkeypatch.setenv(owner.ARM, 'disabled')
+    owner.run_if_armed({}, pilot_requested=True)
     commit = 'a'*40
     valid = dict(commit=commit, issuer=URL+'/auth/v1', subject=SUBJECT,
                  user=owner.USER, workspace=owner.WORKSPACE, action='activate',
