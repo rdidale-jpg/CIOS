@@ -397,6 +397,9 @@ class SecurityStore:
                 raise PermissionError('Password setup unavailable')
             provider.request('PUT', '/user', token=access, body={'password': password})
             db.execute('UPDATE tokens SET revoked=1 WHERE user_id=?', (user,))
+            if purpose == 'invite':
+                from .mundara_users import registered
+                registered(db, user)
             self.audit(db, 'supabase_password_updated', user_id=user, purpose=purpose)
 
     def choices(self, token):

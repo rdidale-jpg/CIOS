@@ -166,7 +166,10 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         try:
             private_mundara = parsed.path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
                 r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path)
-            if private_mundara:
+            if parsed.path == '/mundara/manage-users':
+                from cios.applications.flora.mundara_users import owner
+                allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))
+            elif private_mundara:
                 from cios.applications.flora.access import require_capability
                 allowed = clean_target(self) and bool(require_capability(self.headers, 'commercial_context.view'))
             else:
@@ -191,6 +194,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 else:
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
+            elif parsed.path == '/mundara/manage-users':
+                from cios.applications.flora.mundara_users import render
+                self._html(render(self.headers))
             elif parsed.path == '/mundara/workspace/growth':
                 from cios.applications.flora.mundara_growth import render
                 self._html(render(parse_qs(parsed.query, keep_blank_values=True), self.headers))
@@ -225,7 +231,8 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                     self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
                 elif parsed.path in mundara_experience.PLACES or parsed.path in mundara_warm.PAGES:
                     selection = dict(parse_qsl(parsed.query, keep_blank_values=True))
-                    body = mundara_warm.serve(parsed.path, selection)
+                    with mundara_experience.navigation(self.headers):
+                        body = mundara_warm.serve(parsed.path, selection, self.headers)
                     self._body(body.encode('utf-8'), 'text/html; charset=utf-8', 200)
                 else:
                     self.send_error(404, 'Mundara view unavailable')
@@ -845,6 +852,19 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             if self.path in AUTH_PATHS:
                 auth_post(self, self.path)
                 return
+            if self.path in {'/mundara/manage-users/invite', '/mundara/manage-users/revoke', '/mundara/profile/save'}:
+                from cios.applications.flora import mundara_profile, mundara_users
+                _, values = read_form(self, 16384)
+                admin = self.path.startswith('/mundara/manage-users/')
+                with SecurityStore().mutation(self.headers, one(values, 'csrf'), recent=admin):
+                    if self.path.endswith('/invite'):
+                        mundara_users.invite(self.headers, values)
+                    elif self.path.endswith('/revoke'):
+                        mundara_users.revoke(self.headers, one(values, 'colleague'))
+                    else:
+                        mundara_profile.save(self.headers, values)
+                self._redirect(mundara_users.PATH if admin else mundara_profile.PATH)
+                return
             capability = mutation_capability(self.path)
             if self.path in {'/mundara/workspace/research/submit', '/mundara/workspace/growth/accept'} or re.fullmatch(
                     r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard/save', self.path):
@@ -1294,8 +1314,9 @@ def _industry_import_counts(headers, discovery=None):
 def _flora_visual_home_page(headers=None, query=None, *, path="/") -> str:
     """Primary Mundara home, with existing Flora visual paths preserved."""
     if path == '/' and not query:
-        from cios.applications.flora.mundara_experience import home
-        return home()
+        from cios.applications.flora.mundara_experience import home, navigation
+        with navigation(headers):
+            return home()
     from cios.applications.flora import visual_streams
     return visual_streams.render('/', query or {}, headers)
 

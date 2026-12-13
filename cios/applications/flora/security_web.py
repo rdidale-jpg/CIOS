@@ -10,7 +10,7 @@ from .security_store import SecurityStore, COOKIE, PREAUTH, cookie_token, sessio
 
 CSRF_COOKIE = '__Host-flora_csrf'
 PASSWORD_LINKS = {'/auth/accept-invite': 'invite', '/auth/reset-password': 'recovery'}
-AUTH_PATHS = {'/auth/sign-in','/auth/enroll','/auth/workspace','/auth/sign-out','/auth/forgot-password', *PASSWORD_LINKS}
+AUTH_PATHS = {'/auth/sign-in','/auth/enroll','/auth/workspace','/auth/sign-out','/auth/forgot-password', '/auth/register', *PASSWORD_LINKS}
 
 
 def origin_valid(headers):
@@ -43,6 +43,13 @@ def auth_get(handler, path):
     try:
         from .supabase_identity import selected, Provider
         external = selected()
+        if path == '/auth/register':
+            address = os.getenv('FLORA_MUNDARA_ACCESS_EMAIL','')
+            request = (f'<p><a href="mailto:{escape(address, quote=True)}">Request access</a></p>'
+                       if re.fullmatch(r'[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+', address)
+                       else '<p>Contact your Mundara workspace owner to request access.</p>')
+            handler._html(page('Register', '<p>Mundara Alpha is invitation only. Open the invitation in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Sign in</a>'))
+            return
         if path in PASSWORD_LINKS or path == '/auth/forgot-password':
             if not external:
                 handler._html(page('Sign in','<a href="/auth/sign-in">Sign in</a>'), status=404)
@@ -151,7 +158,8 @@ def auth_post(handler,path):
         destination = '/blueprint-import/history'
         if selected():
             context = store.resolve(token)
-            destination = ('/mundara/workspace/growth?view=home'
+            from .mundara_profile import landing
+            destination = (landing({'Cookie': COOKIE+'='+token})
                            if 'commercial_context.view' in context.effective_capabilities else '/flora')
         handler._redirect(destination,set_cookie=[session_cookie(token),session_cookie(csrf,CSRF_COOKIE)])
     elif path == '/auth/sign-out':

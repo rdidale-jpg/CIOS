@@ -460,10 +460,25 @@ PREFERENCES = """
 """
 
 
-def profile():
+def profile(headers=None):
     sections = ''.join(f'<section id="{title.lower().replace(" ","-") if title!="News preferences" else "news"}"><h2>{e(title)}</h2><p>{e(desc)}</p>{x._link(url,"Open "+title.lower())}</section>'
                        for title,desc,url in PROFILE_SECTIONS[3:])
-    body = '<p>Personal records and changes are available through the protected workspace. Reading preferences apply in this tab, with an option to remember them on this browser.</p><section id="news"><h2>Reading preferences</h2>'+PREFERENCES+'</section>'+'<div class="profile-list">'+sections+'</div>'
+    from .access import require_capability
+    from .mundara_profile import fields
+    from .mundara_users import owner
+    extras = ''
+    if headers:
+        try:
+            require_capability(headers, 'commercial_context.edit')
+            extras = fields(headers) + '<p><a href="/auth/sign-out">Sign out</a></p>'
+        except PermissionError:
+            pass
+        try:
+            owner(headers)
+            extras += '<p><a href="/mundara/manage-users">Manage Users</a></p>'
+        except PermissionError:
+            pass
+    body = extras + '<p>Personal records and changes are available through the protected workspace. Reading preferences apply in this tab, with an option to remember them on this browser.</p><section id="news"><h2>Reading preferences</h2>'+PREFERENCES+'</section>'+'<div class="profile-list">'+sections+'</div>'
     return x._document('My Profile',x._warm_banner('Personal workspace')+_workspace('My commercial profile',body,[
         (PROFILE,'My Profile',True),(PROFILE+'#news','Reading preferences',False),
         ('/flora/sales/pipeline','My saved pursuits',False),(OPPORTUNITIES+'?tab=buying','Buying activity',False),
@@ -472,13 +487,13 @@ def profile():
 
 
 
-def serve(path, selection):
+def serve(path, selection, headers=None):
     if path == EDITION:
         return editorial(selection.get('period','weekly'), selection.get('story'))
     if path in {OPPORTUNITIES, commercial.GROWTH}:
         return opportunities(selection)
     if path == PROFILE:
-        return profile()
+        return profile(headers)
     if path == '/mundara/scenarios':
         return x.workbench(path, selection.get('cost','1'), selection.get('context'), selection.get('back','landscape'))
     view = selection.get('view','landscape')
