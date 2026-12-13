@@ -21,3 +21,9 @@ Growth onboarding edits the existing Commercial Mission and Employer Context. Pr
 5. Roll back with the previously running Render commit and prior provider configuration, keeping the disk and authority store. The added invitation metadata is contained in the existing authority schema and older application versions ignore it. A code rollback leaves audited membership records in place. If a colleague cohort must lose access, revoke its CIOS memberships before rolling back or use the existing authorised operator revocation route.
 
 Live commissioning needs authorised access to the separate project and protected Render administration. The isolated provider tests verify the application boundary but do not verify real email delivery or Rob's production identity. No real colleagues are invited as part of implementation review.
+
+## Colleague review follow-on
+
+Profile setup prioritises role, company and landing. Offers, target lists and reading interests are expandable. My Opportunities and My Profile show Twin links matching explicitly selected industries or enterprise names. These choices never change access.
+
+All six reference Twins can appear in the focus list. A protected Growth action additionally requires an existing research enterprise binding and a successful workspace resource check. Lloyds and easyJet have implemented research capture. Arm, BT, Defra and National Grid retain governed public context. A public route, publisher identity or research asset supplies insufficient authority for a private pursuit. Full commercial coverage for those four still needs verified persistent enterprise bindings, authorised workspace access and eligible commercial evidence through the existing owners. This remains a separate colleague-evaluation gate and does not gate the first owner registration.

@@ -1,6 +1,7 @@
 """Growth preferences presented through the existing mission and employer owners."""
 from dataclasses import asdict
 from html import escape
+from urllib.parse import urlencode
 
 from .commercial_mission import (resolve_commercial_mission, resolve_employer_context,
                                 save_commercial_mission, save_employer_context)
@@ -26,6 +27,45 @@ def landing(headers):
     return LANDINGS.get(mission.preferred_landing, LANDINGS['growth'])
 
 
+def focus_links(headers):
+    """Order public Twin links using declared interests without granting scope."""
+    from .access import require_resource_scope
+    from .mundara_connections import ARM, BT, DEFRA
+    from .mundara_experience import GRID
+    from .research_intelligence.registry import enterprise_reference
+    from .security import require_verified_human
+
+    mission = resolve_commercial_mission(headers)
+    if mission is None:
+        return ''
+    actor = require_verified_human(headers)
+    pairs = (
+        ('Banking', 'Lloyds', '/mundara/uk/banking/lloyds', 'lloyds'),
+        ('Aviation', 'easyJet', '/mundara/uk/aviation/easyjet', 'easyjet'),
+        ('Central Government', 'Defra', DEFRA, 'defra'),
+        ('Technology', 'Arm', ARM, 'arm'),
+        ('Telecommunications', 'BT', BT, 'bt'),
+        ('Energy & Utilities', 'National Grid', GRID, 'national-grid'),
+    )
+    preferred = {value.casefold() for value in (*mission.industries, *mission.enterprises)}
+    matches = [pair for pair in pairs if preferred.intersection((pair[0].casefold(), pair[1].casefold()))]
+    if not matches:
+        return ''
+    items = []
+    for industry, name, route, slug in matches:
+        commercial = ''
+        subject = enterprise_reference(slug)
+        if subject is not None:
+            try:
+                require_resource_scope(headers, 'commercial_context.view', subject.id, actor.workspace, require_acl=False)
+                url = '/mundara/workspace/growth?' + urlencode({'view': 'discover', 'industry': industry})
+                commercial = f' · <a href="{escape(url, quote=True)}">Investigate in Growth</a>'
+            except PermissionError:
+                pass
+        items.append(f'<li><a href="{escape(route, quote=True)}">{escape(name)}</a> · {escape(industry)}{commercial}</li>')
+    return '<section aria-labelledby="profile-focus"><h2 id="profile-focus">Your focus</h2><ul>'+''.join(items)+'</ul></section>'
+
+
 def fields(headers):
     from .security_store import cookie_token
     from .security_web import form, CSRF_COOKIE
@@ -34,18 +74,20 @@ def fields(headers):
     values = asdict(mission) if mission else {}
     if employer:
         values.update(organisation=employer.organisation, capabilities=employer.capabilities)
-    inputs = []
+    essentials, optional = [], []
     for name, label in FIELDS:
         value = values.get(name, '')
         if isinstance(value, (tuple, list)):
             value = ', '.join(value)
         required = ' required' if name in {'executive_role', 'organisation'} else ''
-        inputs.append(f'<label>{label}<input name="{name}" value="{escape(value, quote=True)}" maxlength="300"{required}></label>')
+        group = essentials if required else optional
+        group.append(f'<label>{label}<input name="{name}" value="{escape(value, quote=True)}" maxlength="300"{required}></label>')
     options = ''.join(f'<option value="{key}"{" selected" if key == values.get("preferred_landing") else ""}>{label}</option>'
                       for key, label in (('growth','My Opportunities'), ('news','News'), ('explore','Explore')))
-    inputs.append(f'<label>After sign-in<select name="preferred_landing">{options}</select></label>')
-    return '<h2>Set up your Growth profile</h2><p>Separate multiple interests or targets with commas.</p>'+form(
-        PATH+'/save', cookie_token(headers, CSRF_COOKIE), ''.join(inputs), 'Save preferences')
+    essentials.append(f'<label>Start on<select name="preferred_landing">{options}</select></label>')
+    details = '<details><summary>Offers, targets and reading interests</summary><p>Separate entries with commas.</p>'+''.join(optional)+'</details>'
+    return '<h2>Set up your Growth profile</h2>'+form(
+        PATH+'/save', cookie_token(headers, CSRF_COOKIE), ''.join(essentials)+details, 'Save preferences')+focus_links(headers)
 
 
 def save(headers, form):
