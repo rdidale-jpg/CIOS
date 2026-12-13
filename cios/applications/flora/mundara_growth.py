@@ -432,7 +432,8 @@ def render(query, headers):
         if state['employers'] or state['owner']:
             main += '<details><summary>Company and reviewer settings</summary>'+company(state,headers)+'</details>'
     elif view == 'home':
-        main = '<p>Create preference. Convert to contract.</p>' + _dashboard(data, available_filters)
+        from .mundara_profile import focus_links
+        main = _dashboard(data, available_filters) + focus_links(headers)
         if editable:
             main += '<p>' + _link('setup', 'My Profile · Company and offers') + '</p>'
     elif view in {'shape', 'pursue'}:

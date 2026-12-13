@@ -140,3 +140,17 @@ def test_owner_invites_and_two_colleagues_stay_isolated(web, actor, provider, mo
         store.set_provider_password('revoked-'+subject, 'invite', PASSWORD, pre, pre_csrf)
     assert store.resolve(colleagues[1][2]).workspace == colleagues[1][1]
     assert web('/mundara/uk', authenticated=False)[0] == 200
+
+
+def test_preference_links_cover_six_twins_without_granting_commercial_scope(actor, monkeypatch):
+    from types import SimpleNamespace
+    from cios.applications.flora import mundara_profile
+    monkeypatch.setattr(mundara_profile, 'resolve_commercial_mission', lambda _: SimpleNamespace(
+        industries=('Banking', 'Aviation', 'Central Government', 'Technology', 'Telecommunications', 'Energy & Utilities'),
+        enterprises=()))
+    body = mundara_profile.focus_links(actor[3])
+    for label in ('Lloyds', 'easyJet', 'Defra', 'Arm', 'BT', 'National Grid'):
+        assert f'>{label}</a>' in body
+    assert body.count('Investigate in Growth') == 1
+    assert 'industry=Banking' in body and 'industry=Aviation' not in body
+    assert body.count('/mundara/uk/') == 6
