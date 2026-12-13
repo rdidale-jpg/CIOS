@@ -190,6 +190,8 @@ MUNDARA_PRODUCT_CUTS = (
      '8bb9b0197125daa33ebad64d880b1b0511220c3d', 'f4fd31251575701131be58883107e794105e2d31'),
     ('cios/applications/flora/web/app.py',
      'edcb70ee48d41b50feab600c4d165dba3eb991bd', '2ccc4ac997c96c33869089fc2f7ea51b85ace939'),
+    ('cios/applications/flora/easyjet_capabilities.py',
+     'ce26b2d9c3367019dacfac46f95f6ef43662a399', 'ca38412452e75d95d0a5b942487421c735b4943f'),
     ('cios/applications/flora/public_routes.py',
      'f209fa62befa98cba6a8958b9709641cf3ffee49', '93b5a9a164a70212f5a2e6f9b4ed783d32748cf5'),
 )

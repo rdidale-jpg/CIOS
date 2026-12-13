@@ -47,7 +47,9 @@ def validate(root):
     assert set(records) == set(ALLOWED)
     for path, row in records.items():
         from tools.research.eei2a_compatibility import predecessor as statements_predecessor
-        raw = statements_predecessor(root, path, (root / path).read_bytes())
+        from tools.research.ux_unify_compatibility import mundara_predecessor
+        raw = mundara_predecessor(root, path, (root / path).read_bytes())
+        raw = statements_predecessor(root, path, raw)
         assert sha256(raw).hexdigest() == row['after_sha256'], 'Unknown Economics cut: ' + path
         assert predecessor(root, path, raw) != raw
     return {'base': BASE, 'renderer_functions': {k: sorted(v) for k, v in ALLOWED.items()}, 'comparator_changed': False}

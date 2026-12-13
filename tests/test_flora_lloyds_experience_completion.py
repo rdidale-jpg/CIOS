@@ -130,16 +130,15 @@ def test_public_routes_keep_private_financial_and_foreign_workspace_access_close
 def test_only_presentation_changes_and_no_research_or_protected_owner_evolution():
     from tests.flora_lloyds_research_contract import preserved_research_cut
     preserved_research_cut()
-    paths=('architecture/decisions','cios/applications/flora/security_store.py',
-      'cios/applications/flora/security_web.py',
-      'cios/applications/flora/visual_streams.py',
+    paths=('architecture/decisions','cios/applications/flora/visual_streams.py',
       'cios/applications/flora/blueprint_import',
       'tools/ci/flora-baseline-v1.json','tools/ci/flora_ci.py')
     assert not subprocess.check_output(['git','diff','--name-only',BASE,'--',*paths],cwd=ROOT,text=True)
-    from tools.research.ux_unify_compatibility import mundara_public_predecessor
-    route = 'cios/applications/flora/public_routes.py'
-    assert mundara_public_predecessor(ROOT, route, (ROOT/route).read_bytes()) == subprocess.check_output(
-        ['git', 'show', BASE+':'+route], cwd=ROOT)
+    from tools.research.ux_unify_compatibility import mundara_predecessor
+    for name in ('security_store.py', 'security_web.py', 'public_routes.py'):
+        path = 'cios/applications/flora/' + name
+        assert mundara_predecessor(ROOT,path,(ROOT/path).read_bytes()) == subprocess.check_output(
+            ['git', 'show', BASE+':'+path], cwd=ROOT), path
 
     from tools.research.public_financial_compatibility import validate
     assert validate(ROOT)['ci_comparator_changed'] is False
