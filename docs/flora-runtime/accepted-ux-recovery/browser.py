@@ -44,7 +44,7 @@ with TemporaryDirectory() as directory, sync_playwright() as playwright:
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), name
                 page.screenshot(path=output / f'{phase}-{device}-{name}.jpg', quality=80)
 
-            assert page.goto('/').status == 200
+            assert page.goto('/flora' if phase == 'after' else '/').status == 200
             primary = page.get_by_role('navigation', name='Primary product navigation')
             primary.get_by_role('link', name='Industries', exact=True).click()
             page.locator('a[href="/industries/banking"]:visible').first.click()
@@ -106,7 +106,7 @@ with TemporaryDirectory() as directory, sync_playwright() as playwright:
                 capture('lloyds-' + stream)
             page.get_by_role('navigation', name='Current scope').get_by_role('link', name='Banking', exact=True).click()
             assert page.url.endswith('/industries/banking')
-            assert page.goto('/').status == 200
+            assert page.goto('/flora' if phase == 'after' else '/').status == 200
             page.get_by_role('navigation', name='Primary product navigation').get_by_role('link', name='Industries', exact=True).click()
             page.locator('a[href="/industries/aviation"]:visible').first.click()
             page.locator('a[href="/enterprises/easyjet"]:visible').first.click()

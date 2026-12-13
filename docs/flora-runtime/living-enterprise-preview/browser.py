@@ -45,7 +45,7 @@ with TemporaryDirectory(prefix='flora-living-preview-') as directory, sync_playw
                 page.screenshot(path=out/name,quality=80)
                 proof['screenshots'][name]=sha256((out/name).read_bytes()).hexdigest()
             # The ordinary public journey, not a direct preview-only URL.
-            assert page.goto('/').status==200
+            assert page.goto('/flora' if args.phase == 'after' else '/').status==200
             page.get_by_role('navigation',name='Primary product navigation').get_by_role('link',name='Industries',exact=True).click()
             page.locator('a[href="/industries/banking"]:visible').first.click()
             page.locator('a[href="/enterprises/lloyds"]:visible').first.click()

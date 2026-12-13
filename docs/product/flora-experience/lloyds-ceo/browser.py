@@ -43,7 +43,7 @@ def run(phase,output):
       if phase=='before' and key in {'landscape','inside','forces'}:capture(key)
      if phase=='after':
       from cios.applications.flora import lloyds_gold as g
-      assert page.goto('/').status==200
+      assert page.goto('/flora').status==200
       page.get_by_role('navigation',name='Primary product navigation').get_by_role('link',name='Industries',exact=True).click();page.locator('a[href="/industries/banking"]:visible').first.click();page.locator('a[href="/enterprises/lloyds"]:visible').first.click()
       expect(page.locator('main h1')).to_have_text('Overview');assert not page.locator('[data-preview]').count();expect(page.get_by_role('navigation',name='Reading mode')).to_have_count(0);capture('group')
       for stream,regions in g.REGIONS.items():
