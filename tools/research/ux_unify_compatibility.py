@@ -180,6 +180,21 @@ DEFAULT_EMAIL_PINS = {
 }
 
 
+# Replay the reviewed native Twin routes and protected Growth releases in reverse
+# history order. Only exact committed bytes are recognised. Keep the original
+# UXR-1 and RUD-1 cuts and the AUTH-2 function-level checks intact.
+MUNDARA_PRODUCT_CUTS = (
+    ('cios/applications/flora/web/app.py',
+     '8ed829e6796e564096977886cd28619fd66cc96c', '60e33b924276b8765059fc872d35bfe0ab117572'),
+    ('cios/applications/flora/web/app.py',
+     '8bb9b0197125daa33ebad64d880b1b0511220c3d', 'f4fd31251575701131be58883107e794105e2d31'),
+    ('cios/applications/flora/web/app.py',
+     'edcb70ee48d41b50feab600c4d165dba3eb991bd', '2ccc4ac997c96c33869089fc2f7ea51b85ace939'),
+    ('cios/applications/flora/public_routes.py',
+     'f209fa62befa98cba6a8958b9709641cf3ffee49', '93b5a9a164a70212f5a2e6f9b4ed783d32748cf5'),
+)
+
+
 def predecessor(root, path):
     current = (Path(root) / path).read_bytes()
     # Read-only startup diagnostic layered over the exact commissioning hook.
@@ -192,6 +207,10 @@ def predecessor(root, path):
         current = subprocess.check_output(["git", "show", f"{DEFAULT_EMAIL_BASE}:{path}"], cwd=root)
     if path in ALPHA_PINS and sha256(current).hexdigest() == ALPHA_PINS[path]:
         current = subprocess.check_output(["git", "show", f"{ALPHA_BASE}:{path}"], cwd=root)
+    for owner, reviewed, previous in MUNDARA_PRODUCT_CUTS:
+        if path == owner and current == subprocess.check_output(
+                ['git', 'show', f'{reviewed}:{path}'], cwd=root):
+            current = subprocess.check_output(['git', 'show', f'{previous}:{path}'], cwd=root)
     current = mundara_public_predecessor(root, path, current)
     # Project only the exact workspace-owner access cut back to the pinned
     # predecessor. Subsequent or unrelated access changes stay visible.
