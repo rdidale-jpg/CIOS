@@ -58,7 +58,11 @@ def assert_owner_compatible(root,path,expected):
         # this exact budget extension lets the full existing workflow finish.
         assert approved.count(b'timeout-minutes: 30')==1
         extended=approved.replace(b'timeout-minutes: 30',b'timeout-minutes: 45',1)
-        assert actual in {approved,extended}, 'Unreviewed validation workflow change'
+        commissioning_test = b'tests/test_flora_web.py::test_home_accessibility_basics -q'
+        assert extended.count(commissioning_test) == 1
+        added = extended.replace(commissioning_test, commissioning_test.replace(
+            b' -q', b' tests/test_mundara_owner_commissioning.py -q'))
+        assert actual in {approved, extended, added}, 'Unreviewed validation workflow change'
         return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution

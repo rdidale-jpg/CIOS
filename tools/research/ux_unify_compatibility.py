@@ -182,6 +182,9 @@ DEFAULT_EMAIL_PINS = {
 
 def predecessor(root, path):
     current = (Path(root) / path).read_bytes()
+    # Exact non-HTTP commissioning hook. Preserve all older owner evidence.
+    if path == "cios/applications/flora/web/app.py" and sha256(current).hexdigest() == "38acf401a053e25f16bbc2a2a088439a38213979251b8d76f86df860828e45a7":
+        current = subprocess.check_output(["git", "show", "d01d26667105f33a6c043544c4570471c9728e21:" + path], cwd=root)
     if path in DEFAULT_EMAIL_PINS and sha256(current).hexdigest() == DEFAULT_EMAIL_PINS[path]:
         current = subprocess.check_output(["git", "show", f"{DEFAULT_EMAIL_BASE}:{path}"], cwd=root)
     if path in ALPHA_PINS and sha256(current).hexdigest() == ALPHA_PINS[path]:

@@ -2010,6 +2010,8 @@ def run(host: str | None = None, port: int | None = None) -> None:
             + (f" failed_condition={auto_status.failed_condition}" if auto_status.failed_condition else ""),
             flush=True,
         )
+    from cios.applications.flora.mundara_owner_commissioning import run_if_armed
+    run_if_armed(storage, pilot_requested=auto_status.requested)
     FloraWebHandler.storage_status = storage
     if not storage.get("ready"):
         print({"event": "flora_storage_unavailable", "data_root": storage.get("data_root"), "storage_mode": storage.get("storage_mode"), "error": storage.get("error"), "diagnostics": storage.get("diagnostics", {})}, flush=True)
