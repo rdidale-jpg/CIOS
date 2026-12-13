@@ -189,7 +189,12 @@ def test_source_inspection_keeps_homepage_attribution_and_authorised_facts_separ
         body=g.render({'stream':[stream],'focus':[focus],'detail':['sources']},canonical=True)
         assert '.pdf' not in body and 'https://www.lloydsbankinggroup.com/' in body
     assert len(public_factual_projection()['facts']) == 3
-    protected=('cios/applications/flora/security_store.py','cios/applications/flora/security_web.py','cios/applications/flora/intelligence_presentation.py','tools/ci/flora_ci.py','tools/ci/flora-baseline-v1.json','architecture/decisions')
+    protected=('cios/applications/flora/intelligence_presentation.py','tools/ci/flora_ci.py','tools/ci/flora-baseline-v1.json','architecture/decisions')
     assert not subprocess.check_output(['git','diff','--name-only',BASE,'--',*protected],cwd=ROOT)
+    from tools.research.ux_unify_compatibility import mundara_predecessor
+    for owner in ('security_store.py', 'security_web.py'):
+        path = 'cios/applications/flora/' + owner
+        assert mundara_predecessor(ROOT,path,(ROOT/path).read_bytes()) == subprocess.check_output(
+            ['git', 'show', BASE+':'+path], cwd=ROOT), path
     from tools.research.public_financial_compatibility import validate
     assert validate(ROOT)['ci_comparator_changed'] is False

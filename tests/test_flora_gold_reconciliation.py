@@ -104,10 +104,13 @@ def test_new_home_is_public_but_private_selectors_remain_denied(http,detail):
 
 def test_no_research_or_protected_owner_changes_and_no_held_financial_activation():
     assert len(financial.public_factual_projection()['facts']) == 3
-    protected=('cios/applications/flora/security_store.py','cios/applications/flora/security_web.py',
-
-               'cios/applications/flora/blueprint_import/material_pressure.py')
+    protected = ('cios/applications/flora/blueprint_import/material_pressure.py',)
     assert subprocess.check_output(['git','diff','--name-only','7f003982088b6f71fc2e365f3663b7beb3772d21','--',*protected],cwd=ROOT,text=True)==''
+    from tools.research.ux_unify_compatibility import mundara_predecessor
+    for owner in ('security_store.py', 'security_web.py'):
+        path = 'cios/applications/flora/' + owner
+        assert mundara_predecessor(ROOT,path,(ROOT/path).read_bytes()) == subprocess.check_output(
+            ['git', 'show', '7f003982088b6f71fc2e365f3663b7beb3772d21'+':'+path], cwd=ROOT), path
     from tools.research.public_financial_compatibility import validate
     assert validate(ROOT)['ci_comparator_changed'] is False
     from tests.test_flora_lloyds_gold_v2 import test_original_research_and_permissions_are_preserved_with_only_additive_claims

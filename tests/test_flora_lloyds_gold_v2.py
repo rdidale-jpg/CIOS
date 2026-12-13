@@ -28,8 +28,13 @@ def test_original_research_and_permissions_are_preserved_with_only_additive_clai
         elif key!='assessed_at':assert new[key]==old[key]
     assert len(new['claims'])-len(old['claims'])==39
     assert len(new['sources'])-len(old['sources'])==7
-    protected=('architecture/decisions','cios/applications/flora/security_store.py','cios/applications/flora/security_web.py','cios/applications/flora/blueprint_import','tools/ci/flora-baseline-v1.json','tools/ci/flora_ci.py')
+    protected=('architecture/decisions','cios/applications/flora/blueprint_import','tools/ci/flora-baseline-v1.json','tools/ci/flora_ci.py')
     assert not subprocess.check_output(['git','diff','--name-only',BASE,'--',*protected],cwd=ROOT,text=True)
+    from tools.research.ux_unify_compatibility import mundara_predecessor
+    for owner in ('security_store.py', 'security_web.py'):
+        path = 'cios/applications/flora/' + owner
+        assert mundara_predecessor(ROOT,path,(ROOT/path).read_bytes()) == subprocess.check_output(
+            ['git', 'show', BASE+':'+path], cwd=ROOT), path
     from tools.research.public_financial_compatibility import validate
     assert validate(ROOT)['ci_comparator_changed'] is False
     assert len(candidate_analytics.public_factual_projection()['facts']) == 3

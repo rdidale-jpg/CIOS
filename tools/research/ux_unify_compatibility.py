@@ -184,6 +184,10 @@ DEFAULT_EMAIL_PINS = {
 # history order. Only exact committed bytes are recognised. Keep the original
 # UXR-1 and RUD-1 cuts and the AUTH-2 function-level checks intact.
 MUNDARA_PRODUCT_CUTS = (
+    ('cios/applications/flora/supabase_identity.py',
+     'd01d26667105f33a6c043544c4570471c9728e21', '8c6ef93e0c56f4d3d877da37b9b1fdf7e6097643'),
+    ('cios/applications/flora/supabase_identity.py',
+     '9e961e360420afc1cc8f07a215edf73c5bf82d04', '3bdfc3750f3c29a51d11a4c15204ce274d113bc1'),
     ('cios/applications/flora/web/app.py',
      '8ed829e6796e564096977886cd28619fd66cc96c', '60e33b924276b8765059fc872d35bfe0ab117572'),
     ('cios/applications/flora/web/app.py',
