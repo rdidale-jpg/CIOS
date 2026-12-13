@@ -5,6 +5,7 @@ import re
 
 from . import easyjet_capabilities, intelligence_presentation as evidence, sales_pipeline
 from .access import require_resource_scope
+from .mundara_growth_evidence import RELEASE_REVISIONS, research_support
 from .research_intelligence import model
 from .research_intelligence.registry import DOMAINS, enterprise_domain, enterprise_reference
 from .research_intelligence.source_import import working_restricted
@@ -25,7 +26,7 @@ def _scope(headers, slug, write=False):
 
 
 def _current_support(data, row, current):
-    """Require original revision identity independently of retained-text integrity."""
+    """Check retained fact lineage and current revision alongside excerpt integrity."""
     sources = {source['id']: source for source in data['sources']}
     claims = {claim['id']: claim for claim in data['claims']}
     supporting = []
@@ -39,6 +40,10 @@ def _current_support(data, row, current):
         if not model.primary_claim_supported(data, claim):
             continue
         for source in refs:
+            if source.get('content_kind') == 'reviewed_web_excerpt':
+                if research_support(claim, source, current) is None:
+                    return ()
+                continue
             digest = source.get('primary_content_sha256')
             if (source.get('content_kind', 'verified_download') != 'verified_download'
                     or not isinstance(digest, str) or not re.fullmatch(r'[a-f0-9]{64}', digest)
@@ -51,7 +56,7 @@ def _current_support(data, row, current):
 
 
 def _eligible_rows(domain):
-    current = current_revisions()
+    current = current_revisions(published=RELEASE_REVISIONS)
     if not current:
         return
     try:
@@ -90,7 +95,7 @@ def needs_reassessment(record):
 def inspect(identifier, headers):
     from .mundara_experience import _link
 
-    current = current_revisions()
+    current = current_revisions(published=RELEASE_REVISIONS)
     for slug, row, _ in _available(headers):
         if row['id'] != identifier:
             continue
@@ -101,9 +106,15 @@ def inspect(identifier, headers):
         sources = {source['id']: source for source in data['sources']}
         items = []
         for claim in support:
-            citations = ''.join('<li>' + _link(sources[key]['url'], sources[key]['title']) + '</li>'
-                                for key in claim['source_ids'])
-            items.append('<li>' + escape(claim['statement']) + '<ul>' + citations + '</ul></li>')
+            for key in claim['source_ids']:
+                source = sources[key]
+                if retained := research_support(claim, source, current):
+                    citation = (_link(retained.evidence_url, retained.source_title) + ' · '
+                                + escape(retained.reporting_period) + ' · ' + escape(retained.locator))
+                    items.append('<li>' + escape(retained.summary) + '<p>' + citation + '</p></li>')
+                else:
+                    items.append('<li>' + escape(claim['statement']) + ' · ' +
+                                 _link(source['url'], source['title']) + '</li>')
         return '<h2>' + escape(row['title']) + '</h2><p>Current supporting research</p><ul>' + ''.join(items) + '</ul>'
     return '<p>This research evidence is unavailable. Reassess its Source revisions before using it.</p>'
 

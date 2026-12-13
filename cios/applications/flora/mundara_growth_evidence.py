@@ -11,7 +11,8 @@ from .research_intelligence.source_lifecycle import current_revisions
 
 _SOURCE_DIR = Path(__file__).with_name('research_intelligence')
 _FACTS = _SOURCE_DIR / 'mundara_growth_facts.json'
-_SNAPSHOT_DIGEST = '0b478e95db1d82fabc59f829e273719675467e974448c6b7516e09b0d8f193d0'
+RELEASE_REVISIONS = _SOURCE_DIR / 'mundara_public_revisions.json'
+_SNAPSHOT_DIGEST = 'be06c91dd8d5407e38a32a59fc112e4a7bdbfe5f9eaba27d9285c2a8f41ab924'
 _TABS = {
     'programmes': {'programme'},
     'buying': {'procurement', 'pipeline'},
@@ -37,6 +38,11 @@ class Record:
     source_title: str
     locator: str
     original_sha256: str
+    claim_id: str = ''
+    assessment_source_id: str = ''
+    reporting_period: str = ''
+    source_category: str = ''
+    retrieved_at: str = ''
 
     def valid_tab(self, tab):
         return self.kind in _TABS.get(tab, ())
@@ -77,12 +83,12 @@ def _eligible(record, revisions):
         routine_factual_use({
             'url': record.source_url, 'retrieval_url': record.source_url,
             'publisher': record.organisation, 'title': record.source_title,
-            'reporting_period': record.published, 'publication_date': record.published,
+            'reporting_period': record.reporting_period or record.published, 'publication_date': record.published,
             'publication_date_evidence': 'Original public notice or issuer publication',
-            'retrieved_at': '2026-12-12T03:12:00Z',
+            'retrieved_at': record.retrieved_at or '2026-12-12T03:12:00Z',
             'reviewed_by': 'Mundara public Growth source review',
             'review_notes': record.locator,
-            'source_category': 'regulatory_filing' if 'find-tender.service.gov.uk' in origin.netloc else 'issuer_announcement',
+            'source_category': record.source_category or ('regulatory_filing' if 'find-tender.service.gov.uk' in origin.netloc else 'issuer_announcement'),
             'document_identity': {'version': record.original_sha256},
             'third_party_material': False, 'retention': 'minimal_facts_and_provenance',
             'retained_form': 'minimal_facts_and_provenance', 'purpose': 'attributed_analytical_working_views',
@@ -99,8 +105,19 @@ def _eligible(record, revisions):
 
 def published_records():
     """Isolate eligibility changes by source and expose no canonical or private data."""
-    revisions = current_revisions(published=_SOURCE_DIR / 'mundara_public_revisions.json')
-    return {key: record for key, record in RECORDS.items() if _eligible(record, revisions)}
+    revisions = current_revisions(published=RELEASE_REVISIONS)
+    return {key: record for key, record in RECORDS.items()
+            if record.kind != 'research_support' and _eligible(record, revisions)}
+
+
+def research_support(claim, source, revisions):
+    """Independently retained facts for this exact historical claim and source."""
+    matching = [row for row in RECORDS.values()
+                if row.kind == 'research_support' and row.claim_id == claim['id']
+                and row.assessment_source_id == source['id'] and row.source_url == source.get('retrieval_url')]
+    if len(matching) == 1 and _eligible(matching[0], revisions):
+        return matching[0]
+    return None
 
 
 def selected_records(records, tab, industry):

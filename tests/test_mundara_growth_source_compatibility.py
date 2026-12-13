@@ -64,3 +64,28 @@ def test_verified_original_and_mixed_dependencies(monkeypatch, tmp_path, state):
     assert bool(growth._current_support(data, {'claim_ids': ['a', 'b']}, current)) == (state == 'current')
     assert bool(growth._current_support(data, {'claim_ids': ['b']}, current)) == (
         state in {'current', 'withdrawn', 'superseded'})
+
+
+def test_independently_verified_public_fact_revisions_restore_both_journeys(monkeypatch, tmp_path):
+    import json
+    from cios.applications.flora.mundara_growth_evidence import RELEASE_REVISIONS, RECORDS
+
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    def available():
+        return {domain: [r['id'] for r, _ in growth._eligible_rows(domain)]
+                for domain in ('banking', 'aviation')}
+
+    expected = {'banking': ['RCO-LBG-009'], 'aviation': ['RCO-EJ-002']}
+    assert available() == expected
+    owned = json.loads(RELEASE_REVISIONS.read_text())
+    atomic_write_json(lifecycle_path(), owned)
+    assert available() == expected
+    lloyds = RECORDS['capture-curve']
+    selected = next(row for row in owned['revisions']
+                    if (row['url'], row['sha256']) == (lloyds.source_url, lloyds.original_sha256))
+    for state in ('withdrawn', 'superseded'):
+        selected['lifecycle'] = state
+        atomic_write_json(lifecycle_path(), owned)
+        assert available() == {'banking': [], 'aviation': ['RCO-EJ-002']}
+    lifecycle_path().write_text('{')
+    assert available() == {'banking': [], 'aviation': []}
