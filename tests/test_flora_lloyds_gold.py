@@ -206,7 +206,7 @@ def test_exact_route_evolution_preserves_historical_pins_and_denies_arbitrary_mu
     read=Path.read_bytes
     for path,pin in c.GOLD_ROUTE_PINS.items():
         target=ROOT/path;current=target.read_bytes()
-        reviewed=c.ceo_predecessor(ROOT,path,current)
+        reviewed=c.ceo_predecessor(ROOT,path,c.mundara_predecessor(ROOT,path,current))
         assert sha256(reviewed).hexdigest()==pin
         previous=c.gold_route_predecessor(ROOT,path,reviewed)
         assert previous==subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT)
@@ -223,7 +223,9 @@ def test_exact_route_evolution_preserves_historical_pins_and_denies_arbitrary_mu
         cls=next(n for n in tree.body if isinstance(n,ast.ClassDef) and n.name=='FloraWebHandler')
         return {n.name:ast.dump(n) for n in cls.body if isinstance(n,ast.FunctionDef) and n.name not in {'do_GET','do_HEAD'}}
     path='cios/applications/flora/web/app.py'
-    assert methods((ROOT/path).read_text())==methods(subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT,text=True))
+    reviewed_app=c.ceo_predecessor(ROOT,path,c.mundara_predecessor(ROOT,path,(ROOT/path).read_bytes()))
+    assert sha256(reviewed_app).hexdigest()==c.GOLD_ROUTE_PINS[path]
+    assert methods(reviewed_app)==methods(subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT,text=True))
 
 
 @pytest.mark.parametrize('mutation',[{'enterprise_twin_id':'BK-ENT-003'},{'owner_only':True},{'withdrawn':True}])

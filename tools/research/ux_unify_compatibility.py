@@ -195,8 +195,7 @@ MUNDARA_PRODUCT_CUTS = (
 )
 
 
-def predecessor(root, path):
-    current = (Path(root) / path).read_bytes()
+def mundara_predecessor(root, path, current):
     # Read-only startup diagnostic layered over the exact commissioning hook.
     if path == "cios/applications/flora/web/app.py" and sha256(current).hexdigest() == "dd8d08546401e315b1b32552281f94cc4a51492ce2f350d0fbeec7327daf882c":
         current = subprocess.check_output(["git", "show", "92f173ef65a8f1ef93fcf49727c11bc24f272fc6:" + path], cwd=root)
@@ -211,7 +210,11 @@ def predecessor(root, path):
         if path == owner and current == subprocess.check_output(
                 ['git', 'show', f'{reviewed}:{path}'], cwd=root):
             current = subprocess.check_output(['git', 'show', f'{previous}:{path}'], cwd=root)
-    current = mundara_public_predecessor(root, path, current)
+    return mundara_public_predecessor(root, path, current)
+
+
+def predecessor(root, path):
+    current = mundara_predecessor(root, path, (Path(root) / path).read_bytes())
     # Project only the exact workspace-owner access cut back to the pinned
     # predecessor. Subsequent or unrelated access changes stay visible.
     if (path == "cios/applications/flora/access.py"

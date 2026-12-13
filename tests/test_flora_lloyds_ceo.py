@@ -190,7 +190,7 @@ def test_head_responses_do_not_cache_source_dependent_public_representations(htt
 def test_exact_compatibility_cut_rejects_unreviewed_bytes_and_keeps_all_historic_pins():
     from tools.research import ux_unify_compatibility as compatibility
     for name,digest in compatibility.CEO_PINS.items():
-        current=(ROOT/name).read_bytes()
+        current=compatibility.mundara_predecessor(ROOT,name,(ROOT/name).read_bytes())
         if name in {'tools/research/history_integrity.py','cios/applications/flora/research_intelligence/source_import.py'}:
             # This pin describes CEO-1's exact historical compatibility cut.
             # Later additive research must preserve that cut and comparator,

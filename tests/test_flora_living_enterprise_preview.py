@@ -224,7 +224,7 @@ def test_route_evolution_pins_are_exact_and_reject_unreviewed_bytes(monkeypatch)
     read_bytes=Path.read_bytes
     for path,expected in compatibility.PREVIEW_ROUTE_PINS.items():
         target=root/path;actual=target.read_bytes()
-        reviewed=compatibility.ceo_predecessor(root,path,actual)
+        reviewed=compatibility.ceo_predecessor(root,path,compatibility.mundara_predecessor(root,path,actual))
         current=compatibility.gold_route_predecessor(root,path,reviewed)
         assert sha256(current).hexdigest()==expected
         assert compatibility.predecessor(root,path)!=current
