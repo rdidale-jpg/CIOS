@@ -112,24 +112,49 @@ def _authority(db, result, plan):
                'no_attempt_receipt_or_audit' if not related else 'attempt_audit_without_completion_receipt')
 
 
+def _session_key_valid():
+    from cryptography.fernet import Fernet
+    try:
+        Fernet(os.getenv('FLORA_SUPABASE_SESSION_KEY', '').encode('ascii'))
+    except (ValueError, UnicodeError):
+        return False
+    return True
+
+
 def inspect(storage, *, pilot_requested, raw):
     result = {key: {'status': 'FAIL', 'code': 'prerequisite_unavailable'} for key in CATEGORIES}
     commit = _repository_commit()
-    release_ok = bool(re.fullmatch(r'[a-f0-9]{40}', commit)
-                      and os.getenv('RENDER_GIT_COMMIT') == commit
-                      and os.getenv('RENDER_SERVICE_ID') == owner.SERVICE)
+    release_checks = {
+        'repository_sha_valid': bool(re.fullmatch(r'[a-f0-9]{40}', commit)),
+        'render_sha_matches': os.getenv('RENDER_GIT_COMMIT') == commit,
+        'service_id_matches': os.getenv('RENDER_SERVICE_ID') == owner.SERVICE,
+    }
+    release_ok = all(release_checks.values())
     _check(result, 'release_service_identity', release_ok, 'exact_release_and_service' if release_ok else 'release_or_service_mismatch')
-    runtime = (not pilot_requested and os.getenv('FLORA_PUBLIC_ORIGIN') == owner.ORIGIN
-               and os.getenv('FLORA_AUTH_PROVIDER', 'local') == 'local'
-               and os.getenv(owner.ARM) in (None, 'disabled'))
+    result['release_service_identity']['checks'] = release_checks
+    runtime_checks = {
+        'pilot_disabled': not pilot_requested,
+        'public_origin_matches': os.getenv('FLORA_PUBLIC_ORIGIN') == owner.ORIGIN,
+        'provider_is_local': os.getenv('FLORA_AUTH_PROVIDER', 'local') == 'local',
+        'commissioning_disarmed': os.getenv(owner.ARM) in (None, 'disabled'),
+    }
+    runtime = all(runtime_checks.values())
     _check(result, 'runtime_environment', runtime,
            'local_and_disarmed' if runtime else 'origin_pilot_provider_or_arming_mismatch')
+    result['runtime_environment']['checks'] = runtime_checks
 
     issuer = None
     try:
         issuer = supabase_identity.Provider.configured().issuer
     except PermissionError:
         _check(result, 'supabase_configuration_issuer', False, 'provider_configuration_invalid')
+        result['supabase_configuration_issuer']['checks'] = {
+            'project_url_format_valid': bool(re.fullmatch(
+                r'https://[a-z0-9]{20}\.supabase\.co', os.getenv('FLORA_SUPABASE_URL', ''))),
+            'publishable_key_format_valid': bool(re.fullmatch(
+                r'sb_publishable_[A-Za-z0-9_-]{12,256}', os.getenv('FLORA_SUPABASE_PUBLISHABLE_KEY', ''))),
+            'session_key_format_valid': _session_key_valid(),
+        }
     plan = None
     try:
         envelope = json.loads(raw) if len(raw) <= 4096 else None
