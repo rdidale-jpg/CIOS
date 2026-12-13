@@ -37,6 +37,17 @@ def form(path, csrf, content, label):
     return f'<form method="post" action="{path}"><input type="hidden" name="csrf" value="{escape(csrf)}">{content}<button type="submit">{escape(label)}</button></form>'
 
 
+def email_redirect_script():
+    """Dashboard invitations may fall back to the configured Site URL."""
+    return ('<script>(()=>{const p=new URLSearchParams(location.hash.slice(1));'
+            'const kind=p.get("type"),token=p.get("access_token");'
+            'const routes={invite:"/auth/accept-invite",recovery:"/auth/reset-password"};'
+            'if(!Object.hasOwn(routes,kind)||!token||token.length>10000||'
+            '!/^[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+$/.test(token))return;'
+            'history.replaceState(null,"",location.pathname);'
+            'location.replace(routes[kind]+"#"+new URLSearchParams({type:kind,access_token:token}));})();</script>')
+
+
 def auth_get(handler, path):
     store = SecurityStore()
     external = False
@@ -62,13 +73,21 @@ def auth_get(handler, path):
             else:
                 title = 'Set your password'
                 fields = ('<input type="hidden" name="token_hash" id="link-token">'
+                          '<input type="hidden" name="access_token">'
                           '<label>New password (at least 15 characters)<input type="password" name="password" minlength="15" maxlength="1024" autocomplete="new-password" required></label>')
                 content = ('<p id="link-status" role="status">Open the link from your email to continue.</p>'
                            + form(path, csrf, fields, 'Save password')
-                           + '<script>(()=>{const token=new URLSearchParams(location.hash.slice(1)).get("token_hash");'
-                             'history.replaceState(null,"",location.pathname);const field=document.getElementById("link-token");'
-                             'const valid=/^[A-Za-z0-9_-]{16,256}$/.test(token||"");field.form.hidden=!valid;'
-                             'if(valid){field.value=token;document.getElementById("link-status").hidden=true;}})();</script>')
+                           + '<script>(()=>{const p=new URLSearchParams(location.hash.slice(1));'
+                             'history.replaceState(null,"",location.pathname);'
+                             'const field=document.getElementById("link-token"), form=field.form;'
+                             'const hash=p.get("token_hash")||"", access=p.get("access_token")||"";'
+                             f'const standard=!hash&&p.get("type")==="{PASSWORD_LINKS[path]}"&&access.length<=10000&&'
+                             '/^[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+$/.test(access);'
+                             'const custom=!access&&/^[A-Za-z0-9_-]{16,256}$/.test(hash);'
+                             'form.hidden=!(standard||custom);'
+                             'if(standard)form.elements.access_token.value=access;'
+                             'if(custom)field.value=hash;'
+                             'if(!form.hidden)document.getElementById("link-status").hidden=true;})();</script>')
             handler._html(page(title,content),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
             return
         if external and path == '/auth/enroll':
@@ -144,7 +163,9 @@ def auth_post(handler,path):
         handler._html(page('Check your email','<p>If an account can receive a reset email, it will arrive shortly.</p><a href="/auth/sign-in">Back to sign in</a>'),
                       set_cookie=session_cookie('',PREAUTH,0))
     elif path in PASSWORD_LINKS:
-        store.set_provider_password(one(fields,'token_hash'),PASSWORD_LINKS[path],one(fields,'password'),cookie_token(handler.headers,PREAUTH),csrf)
+        access = one(fields, 'access_token') if 'access_token' in fields else ''
+        store.set_provider_password(one(fields,'token_hash'),PASSWORD_LINKS[path],one(fields,'password'),
+                                    cookie_token(handler.headers,PREAUTH),csrf,access_token=access)
         handler._redirect('/auth/sign-in',set_cookie=session_cookie('',PREAUTH,0))
     elif path == '/auth/enroll':
         store.enroll(one(fields,'enrollment_token'),one(fields,'password'),cookie_token(handler.headers,PREAUTH),csrf)

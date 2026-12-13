@@ -417,6 +417,7 @@ def test_managed_password_routes_and_public_intelligence(authority, provider):
     with web() as get:
         assert 'Forgot your password?' in get('/auth/sign-in')[1]
         assert 'Send reset email' in get('/auth/forgot-password')[1]
+        assert 'location.replace(routes[kind]' in get('/')[1]
         for path in ('/auth/accept-invite', '/auth/reset-password'):
             status, html, headers = get(path)
             assert status == 200 and 'Save password' in html
@@ -425,3 +426,44 @@ def test_managed_password_routes_and_public_intelligence(authority, provider):
         assert get('/mundara/uk')[0] == 200
         assert get('/mundara/workspace/growth')[0] == 403
     assert provider['calls'] == []
+
+
+@pytest.mark.parametrize('purpose', ['invite', 'recovery'])
+def test_default_email_fragment_sets_password_once(authority, provider, monkeypatch, purpose):
+    store = authority[0]
+    bind(store)
+    old_session, _ = login(store)
+    request = identity.Provider.request
+    password_updates = []
+
+    def update(self, method, path, *, token='', body=None):
+        if (method, path) == ('PUT', '/user'):
+            password_updates.append(body['password'])
+            return {}
+        return request(self, method, path, token=token, body=body)
+
+    monkeypatch.setattr(identity.Provider, 'request', update)
+    for method, timestamp in [('password', int(time.time())), ('otp', int(time.time())-601), ('otp', int(time.time()))]:
+        provider['access'] = jwt(dict(provider['claims'], amr=[dict(method=method, timestamp=timestamp)]))
+        pre, csrf = store.preauth()
+        if method == 'password' or timestamp < time.time()-600:
+            with pytest.raises(PermissionError):
+                store.set_provider_password('', purpose, PASSWORD, pre, csrf, access_token=provider['access'])
+        else:
+            store.set_provider_password('', purpose, PASSWORD, pre, csrf, access_token=provider['access'])
+    assert password_updates == [PASSWORD]
+    assert security.verified_context({'Cookie': ss.COOKIE+'='+old_session}) is None
+    pre, csrf = store.preauth()
+    with pytest.raises(PermissionError):
+        store.set_provider_password('', purpose, PASSWORD, pre, csrf, access_token=provider['access'])
+    assert password_updates == [PASSWORD]
+    assert provider['access'].encode() not in store.path.read_bytes()
+
+
+def test_default_email_redirect_cannot_bind_an_unapproved_identity(authority, provider):
+    store = authority[0]
+    provider['access'] = jwt(dict(provider['claims'], amr=[dict(method='otp', timestamp=int(time.time()))]))
+    pre, csrf = store.preauth()
+    with pytest.raises(PermissionError):
+        store.set_provider_password('', 'invite', PASSWORD, pre, csrf, access_token=provider['access'])
+    assert ('PUT', '/user') not in provider['calls']

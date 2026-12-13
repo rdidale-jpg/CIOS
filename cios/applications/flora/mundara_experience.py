@@ -761,7 +761,13 @@ def render(path, view='landscape', topic=None):
 
 def home():
     from .mundara_warm import editorial
-    return editorial()
+    from .security_web import email_redirect_script
+    from .supabase_identity import selected
+    document = editorial()
+    try:
+        return document.replace('</head>', email_redirect_script()+'</head>', 1) if selected() else document
+    except PermissionError:
+        return document
 
 
 def _margin_scenario(cost, context=None, back='landscape'):

@@ -154,6 +154,23 @@ class Provider:
         redirect = urlencode({'redirect_to': origin + '/auth/reset-password'})
         self.request('POST', '/recover?' + redirect, body={'email': email})
 
+    def password_redirect(self, access):
+        """Accept a fresh, provider-verified email OTP session, never a password session."""
+        subject, _ = self.verify(access)
+        try:
+            payload = access.split('.')[1]
+            claims = json.loads(base64.urlsafe_b64decode(payload + '=' * (-len(payload) % 4)))
+            methods = claims['amr']
+            now = time.time()
+            if (not isinstance(methods, list) or len(methods) != 1
+                    or methods[0]['method'] != 'otp'
+                    or type(methods[0]['timestamp']) is not int
+                    or not now - 600 <= methods[0]['timestamp'] <= now + 30):
+                raise ValueError('Fresh email verification required')
+            return subject, uuid(claims['session_id'])
+        except (KeyError, ValueError, TypeError, AttributeError):
+            raise PermissionError('Password setup unavailable') from None
+
     def password_link(self, token_hash, purpose):
         if purpose not in {'invite', 'recovery'} or not re.fullmatch(r'[A-Za-z0-9_-]{16,256}', token_hash):
             raise PermissionError('Sign-in unavailable')

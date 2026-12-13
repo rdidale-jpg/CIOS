@@ -173,8 +173,17 @@ ALPHA_PINS = {
 }
 
 
+DEFAULT_EMAIL_BASE = "8c6ef93e0c56f4d3d877da37b9b1fdf7e6097643"
+DEFAULT_EMAIL_PINS = {
+    "cios/applications/flora/security_store.py": "a50055e6aa2304ba6c96cbceb5ac785eb7aeef7e7df7af2a6de080366b429f05",
+    "cios/applications/flora/security_web.py": "cb5fb8e4ecff1a91491eccd0aa0cfe0a58c0f705cce3b09a0f34055c21530dac",
+}
+
+
 def predecessor(root, path):
     current = (Path(root) / path).read_bytes()
+    if path in DEFAULT_EMAIL_PINS and sha256(current).hexdigest() == DEFAULT_EMAIL_PINS[path]:
+        current = subprocess.check_output(["git", "show", f"{DEFAULT_EMAIL_BASE}:{path}"], cwd=root)
     if path in ALPHA_PINS and sha256(current).hexdigest() == ALPHA_PINS[path]:
         current = subprocess.check_output(["git", "show", f"{ALPHA_BASE}:{path}"], cwd=root)
     current = mundara_public_predecessor(root, path, current)
