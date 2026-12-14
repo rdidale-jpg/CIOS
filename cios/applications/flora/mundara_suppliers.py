@@ -1,8 +1,9 @@
 """Read-only propositions. Only a personal selection ID crosses into My Profile."""
 from dataclasses import dataclass
+from hashlib import sha256
 from html import escape as e
 
-from . import offer_library
+from . import offer_library, mundara_r2
 from .mundara_connections import SUPPLIERS
 from .mundara_twin_evidence import published_evidence
 
@@ -54,15 +55,29 @@ def available(slug):
     facts = {row['id'] for row in published_evidence(slug)}
     active = {row['id'] for row in offer_library.catalogue()['offers']
               if row['stage'] == 'deep' and row['status'] == 'active'}
-    return {'research:'+slug+':'+item.archetype+':'+item.sources[0]: item for item in PORTFOLIO
+    researched = tuple(Proposition(*row) for row in mundara_r2.PROPOSITIONS)
+    return {_proposition_id(item): item for item in (*PORTFOLIO, *researched)
             if item.slug == slug and 'tech-'+item.archetype in active
-            and all('r1-'+key in facts for key in item.sources)}
+            and all(_claim(key) in facts for key in item.sources)}
+
+
+def _proposition_id(item):
+    source = item.sources[0]
+    if source.startswith('r2-'):
+        # One primary source can substantiate several distinct propositions.
+        source += ':' + sha256(item.name.encode()).hexdigest()[:16]
+    return f'research:{item.slug}:{item.archetype}:{source}'
+
+
+def _claim(key):
+    return key if key.startswith('r2-') else 'r1-'+key
 
 
 def suggestions(mission):
     if mission:
         employer = mission.employer.strip().casefold()
-        for slug, name in SUPPLIERS.items():
+        names = {key: row['label'] for key, row in mundara_r2.providers().items()}
+        for slug, name in (names | SUPPLIERS).items():
             if employer == name.casefold() or (slug == 'ibm' and employer == 'ibm consulting'):
                 return available(slug)
     return {}
@@ -71,9 +86,9 @@ def suggestions(mission):
 def detail(item, *, matched):
     from .mundara_research_request import TWIN_PATHS
     sources = {row['id']: row for row in published_evidence(item.slug)}
-    if not all('r1-'+key in sources for key in item.sources):
+    if not all(_claim(key) in sources for key in item.sources):
         return ''
-    records = [sources['r1-'+key] for key in item.sources]
+    records = [sources[_claim(key)] for key in item.sources]
     body = f'<p>{e(item.fit)}</p><p>{e(item.question)}</p>'
     if matched and item.signal:
         customer, identifier, reason = item.signal
@@ -82,20 +97,26 @@ def detail(item, *, matched):
             body += (f'<p><strong>Investigate</strong> · <a href="{TWIN_PATHS[customer]}">{e(signal["title"])}</a>'
                      f' · {e(signal["date"])}</p><p>{e(reason)} No buyer intent or deal value established.</p>')
             records.append(signal)
+    if matched and item.sources[0].startswith('r2-'):
+        body += mundara_r2.investigations(item.slug, (item,), only_matches=True)
     return body + '<details><summary>Evidence and scope</summary>' + ''.join(
         f'<p>{e(r["summary"])}</p><p><a href="{e(r["url"])}">{e(r["locator"])}</a> · {e(r["date"])}</p>'
         for r in records) + '</details>'
 
 
-def perspective(slug, view):
+def perspective(slug, view, topic=None):
     from . import mundara_experience as x
     from .mundara_twin_analysis import organisation_evidence
     rows = published_evidence(slug)
     titles = {'landscape': 'Group and UK business', 'inside': 'Delivery and accountability',
               'forces': 'Pressures and priorities', 'opportunities': 'Offers to investigate'}
-    topics = {'landscape': ('landscape',), 'inside': ('inside','strategy'),
-              'forces': ('strategy','people','finance','operations'), 'opportunities': ()}
-    body = ''.join(organisation_evidence(slug, topic) for topic in topics[view])
+    topics = {'landscape': ('finance', 'market', 'landscape'),
+              'inside': ('operations', 'people', 'technology', 'partners', 'inside'),
+              'forces': ('strategy', 'timeline', 'people', 'finance', 'operations'), 'opportunities': ()}
+    active_topics = (topic,) if topic in topics[view] else topics[view]
+    body = ''.join(organisation_evidence(slug, key) for key in active_topics)
+    if view == 'landscape' and topic is None and not body and rows:
+        body = organisation_evidence(slug, rows[0]['topic'])
     if view in ('landscape','opportunities'):
         offers = available(slug)
         body += ('<h2>Public propositions</h2><p>Buyer roles and outcomes are hypotheses. '
@@ -103,9 +124,22 @@ def perspective(slug, view):
         body += ''.join(f'<article><h3>{e(item.name)}</h3>{detail(item, matched=True)}</article>'
                         for item in offers.values()) or '<p>No eligible offers.</p>'
         body += x._link('/mundara/profile?section=offers', 'Choose personal offers in My Profile')
-    question = ('Can services grow profitably alongside software and infrastructure?' if slug == 'ibm'
-                else 'Can repeatable platforms offset contract transitions and consulting constraints?')
-    body += f'<p><a href="/mundara/workspace/research?enterprise={slug}&amp;perspective={view}">Submit a private research requirement</a></p>'
+    if slug not in SUPPLIERS:
+        if view in {'inside', 'opportunities'}:
+            body += mundara_r2.investigations(slug, available(slug).values())
+        provider = mundara_r2.providers()[slug]
+        body += ('<details><summary>Research gaps and retained profile</summary><p>'
+                 + e(provider['identity_note']) + '</p><ul>'
+                 + ''.join(f'<li>{e(gap)}</li>' for gap in provider['gaps']) + '</ul>'
+                 + x._link('/industries/technology/experience/enterprise?enterprise='+slug, 'Open retained provider profile')
+                 + '</details>')
+    elif view == 'opportunities':
+        body += mundara_r2.investigations(slug, available(slug).values())
+    question = {'ibm': 'Can services grow profitably alongside software and infrastructure?',
+                'sopra-steria': 'Can repeatable platforms offset contract transitions and consulting constraints?'}
+    question = question.get(slug, 'Which reported change could alter a customer decision, and what evidence would confirm it?')
+    if slug in SUPPLIERS:
+        body += f'<p><a href="/mundara/workspace/research?enterprise={slug}&amp;perspective={view}">Submit a private research requirement</a></p>'
     return titles[view], body, x._desk(
         question, 'Test group priorities against UK delivery capacity and named contracts.',
         'Compare internal delivery, the incumbent and competing integrators on transition risk and cost.',

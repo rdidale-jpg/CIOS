@@ -6,7 +6,7 @@ lifecycle envelope can hide any of the dated projections at request time.
 """
 from pathlib import Path
 
-from . import mundara_public_evidence as additional
+from . import mundara_public_evidence as additional, mundara_r2 as r2
 from .research_intelligence.source_import import routine_factual_use
 from .research_intelligence.source_lifecycle import current_revisions
 
@@ -115,7 +115,7 @@ _ROWS = {
 
 def published_evidence(enterprise):
     """Return separately gated source projections for one exact organisation."""
-    sources = additional.ORGANISATION_SOURCES.get(enterprise, ())
+    sources = additional.ORGANISATION_SOURCES.get(enterprise, ()) + r2.sources(enterprise)
     if not sources:
         return ()
     current = current_revisions(published=_RELEASE_REVISIONS)
@@ -123,12 +123,13 @@ def published_evidence(enterprise):
 
 
 def _published_source(key, current):
-    recent = key in additional.DOCUMENTS
-    document = additional.DOCUMENTS[key] if recent else _DOCUMENTS[key]
+    batch = r2 if key in r2.DOCUMENTS else additional
+    recent = key in batch.DOCUMENTS
+    document = batch.DOCUMENTS[key] if recent else _DOCUMENTS[key]
     publisher, url, title, published, period, category, revision, home, notes = document
     if (url, revision) not in current:
         return ()
-    retrieved = additional.RETRIEVED.get(key, additional.ACQUIRED)
+    retrieved = batch.RETRIEVED.get(key, additional.ACQUIRED)
     source = {
         'url': url, 'retrieval_url': url, 'title': title, 'publisher': publisher,
         'publication_date': published, 'publication_date_evidence': 'Official publication',
@@ -146,7 +147,7 @@ def _published_source(key, current):
     except (ValueError, PermissionError):
         return ()
     default_link = _DEFRA_PUBLICATION if key == 'defra' else home
-    link = additional.PUBLIC_LINKS.get(key, default_link)
+    link = batch.PUBLIC_LINKS.get(key, default_link)
     return tuple({
         'id': identifier, 'topic': topic, 'title': heading, 'summary': summary,
         'period': period, 'perimeter': perimeter, 'date': published or period, 'retrieved': source['retrieved_at'][:10], 'url': link,
@@ -154,4 +155,4 @@ def _published_source(key, current):
         'revision': revision,
         'metrics': [{'label': label, 'value': value, 'unit': unit} for label, value, unit in metrics],
     } for identifier, topic, heading, summary, perimeter, locator, metrics
-        in _ROWS.get(key, ()) + additional.ROWS.get(key, ()))
+        in _ROWS.get(key, ()) + batch.ROWS.get(key, ()))

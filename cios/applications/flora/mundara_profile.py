@@ -46,7 +46,8 @@ def landing(headers):
 def organisations():
     from .mundara_experience import PLACES, Place, connected
     from .research_intelligence.technology import load
-    result = {route: place for route, place in PLACES.items() if place.enterprise and route.rsplit('/', 1)[-1] not in connected.SUPPLIERS}
+    result = {route: place for route, place in PLACES.items() if place.enterprise
+              and (place.parent != connected.TECH or route == connected.ARM)}
     data, _ = load()
     for row in data['providers']:
         if row['label'].casefold() in {place.title.casefold() for place in result.values()}:
@@ -115,12 +116,14 @@ def fields(headers, section=None):
         body += '<p>Match an organisation or enter its name yourself. This is a personal declaration.</p>'
         place = organisations().get(values.get('organisation_reference'))
         if place:
-            from .mundara_connections import TECH, SUPPLIERS
+            from urllib.parse import parse_qs, urlsplit
+            from .mundara_r2 import provider_path, sources
+            from .mundara_connections import SUPPLIERS
             from .mundara_experience import PLACES, _art
             route = e(values['organisation_reference'], quote=True)
-            for slug, label in SUPPLIERS.items():
-                if place.title == label:
-                    route = TECH + '/' + slug
+            selected_provider = parse_qs(urlsplit(values['organisation_reference']).query).get('provider', [''])[0]
+            if sources(selected_provider) or selected_provider in SUPPLIERS:
+                route = e(provider_path(selected_provider), quote=True)
             description = place.detail if values['organisation_reference'].startswith('/industries/technology/providers?') else ''
             from .live.source_registry import enabled_sources
             sources = enabled_sources(place.title)

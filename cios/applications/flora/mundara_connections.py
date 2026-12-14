@@ -1,7 +1,6 @@
 """Contextual presentation over the existing public intelligence owners."""
 
 from html import escape
-from urllib.parse import urlencode
 
 from .mundara_views import ROOT
 from .research_intelligence.technology_views import DESCRIPTIONS, LABELS
@@ -56,6 +55,7 @@ def directory(topic):
     """Read only the same already-public Technology taxonomy and identities."""
     from .research_intelligence.technology import load
     from .mundara_experience import _link, _topic_url
+    from .mundara_r2 import provider_path
 
     foundation, _ = load()
     district = topic if topic in LABELS else ''
@@ -70,9 +70,7 @@ def directory(topic):
     rows = []
     for provider in providers:
         key = provider['key']
-        url = ARM if key == 'arm' else '/industries/technology/experience/enterprise?' + urlencode({'enterprise': key})
-        if key in SUPPLIERS:
-            url = TECH + '/' + key
+        url = provider_path(key)
         rows.append('<li>' + _link(url, provider['label']) + '</li>')
     title = LABELS[district] if district else 'Provider directory'
     intro = '<p>' + escape(DESCRIPTIONS[district]) + '</p>' if district else ''

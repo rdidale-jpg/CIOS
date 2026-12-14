@@ -1,0 +1,76 @@
+"""R2 evidence and commercial views through Flora's ordinary read boundaries."""
+
+import json
+
+from cios.applications.flora import mundara_r2 as r2, mundara_suppliers as offers
+from cios.applications.flora.mundara_twin_evidence import _RELEASE_REVISIONS, published_evidence
+from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path, parse_revisions
+from cios.applications.flora.storage import atomic_write_json
+from tests.test_mundara_colleague_alpha import actor, authority, provider, web
+
+
+def test_r2_rendered_journey_and_dashboard(web, actor):
+    main = '/mundara/uk/technology'
+    assert '£177.2 billion' in web(main + '?topic=economics', authenticated=False)[1]
+    assert 'AI demand and the economics of adoption' in web(main + '?view=forces', authenticated=False)[1]
+    assert 'How the districts earn and spend' in web(main + '?topic=services', authenticated=False)[1]
+    for path, title in (
+        (main + '/servicenow?view=opportunities', 'BT expands ServiceNow scope'),
+        (main + '/openai?view=inside', 'NatWest describes collaboration with OpenAI'),
+        ('/mundara/uk/aviation/easyjet?view=opportunities', 'Microsoft reports easyJet contact-centre adoption'),
+    ):
+        status, body, _ = web(path, authenticated=False)
+        assert status == 200 and title in body
+    assert web('/mundara/twins', authenticated=False)[0] == 403
+    status, body, _ = web('/mundara/twins')
+    assert status == 200 and '80 retained provider entries' in body and 'UK Technology · R2' in body
+
+
+def test_owner_lifecycle_withdrawal_reaches_both_relationship_ends(web):
+    matching = 'BT expands ServiceNow scope'
+    supplier = '/mundara/uk/technology/servicenow?view=opportunities'
+    customer = '/mundara/uk/telecommunications/bt?view=opportunities'
+    assert all(matching in web(path, authenticated=False)[1] for path in (supplier, customer))
+    revisions = json.loads(_RELEASE_REVISIONS.read_text())
+    original = r2.DOCUMENTS['r2-customer-bt-servicenow']
+    for row in revisions['revisions']:
+        if (row['url'], row['sha256']) == (original[1], original[6]):
+            row['lifecycle'] = 'withdrawn'
+    atomic_write_json(lifecycle_path(), revisions)
+    assert all(matching not in web(path, authenticated=False)[1] for path in (supplier, customer))
+    assert published_evidence('uk-digital-sector')
+    lifecycle_path().write_text('invalid')
+    assert not published_evidence('uk-digital-sector')
+    assert not published_evidence('servicenow')
+    assert not offers.available('servicenow')
+
+
+def test_release_pins_bind_exact_originals_without_duplicate_claim_ids():
+    available = parse_revisions(json.loads(_RELEASE_REVISIONS.read_text()))
+    for _, url, _, _, _, _, revision, _, _ in r2.DOCUMENTS.values():
+        assert available[url, revision] == 'current'
+    identifiers = [row[0] for rows in r2.ROWS.values() for row in rows]
+    assert len(set(identifiers)) == len(identifiers)
+    assert len({row[0] for row in r2.RELATIONSHIPS}) == len(r2.RELATIONSHIPS)
+    assert all(row[4] in identifiers for row in r2.RELATIONSHIPS)
+    for slug in r2.providers():
+        intended = [row[2] for row in r2.PROPOSITIONS if row[0] == slug]
+        existing = {row.name for row in offers.available(slug).values()}
+        assert set(intended) <= existing
+
+
+def test_r2_offer_is_only_a_personal_selection(web, actor):
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission
+
+    def save(section, **values):
+        mission = resolve_commercial_mission(actor[3])
+        version = str(mission.version if mission else 0)
+        return web('/mundara/profile/save', dict(section=section, profile_version=version, intent='save', **values))[0]
+
+    assert save('organisation', employer='ServiceNow', organisation_reference='') == 303
+    offer_id = next(iter(offers.available('servicenow')))
+    assert offer_id in web('/mundara/profile?section=offers')[1]
+    assert save('offers', selected_offer_ids=offer_id, offer_portfolio='') == 303
+    assert resolve_commercial_mission(actor[3]).selected_offer_ids == (offer_id,)
+    assert save('offers', selected_offer_ids='research:sap:forged', offer_portfolio='') == 422
+    assert resolve_commercial_mission(actor[3]).selected_offer_ids == (offer_id,)

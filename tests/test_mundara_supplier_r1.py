@@ -59,15 +59,18 @@ def test_source_correction_and_withdrawal(web):
         revision = next(r['revision'] for r in evidence.published_evidence(slug) if r['id'] == key)
         next(r for r in data['revisions'] if r['sha256'] == revision)['lifecycle'] = status
         atomic_write_json(lifecycle_path(), data)
+    def r1_available(slug):
+        return {key for key, item in suppliers.available(slug).items() if not item.sources[0].startswith('r2-')}
+
     path = TECH+'/ibm'
     assert 'Curve' in web(path)[1]
     change('lloyds','lloyds-q326-curve','corrected')
     assert 'Curve' not in web(path)[1]
-    assert len(suppliers.available('ibm')) == 3
+    assert len(r1_available('ibm')) == 3
     change('ibm','r1-aws','withdrawn')
-    assert len(suppliers.available('ibm')) == 1
+    assert len(r1_available('ibm')) == 1
     assert 'Bedrock' not in web(path)[1]
-    assert len(suppliers.available('sopra-steria')) == 5
+    assert len(r1_available('sopra-steria')) == 5
 
 
 def test_reviewed_commission_stays_in_employer_scope(web, actor):

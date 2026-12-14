@@ -7,7 +7,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import urlencode
 
-from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2
+from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2, mundara_r2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
 from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
@@ -41,6 +41,8 @@ PLACES = {
     connected.TECH: Place('Technology', 'warm-technology', ROOT, ''),
     **{connected.TECH+'/'+key: Place(label, 'warm-technology', connected.TECH, '', enterprise=True)
        for key, label in connected.SUPPLIERS.items()},
+    **{connected.TECH+'/'+key: Place(row['label'], 'warm-technology', connected.TECH, '', enterprise=True)
+       for key, row in mundara_r2.providers().items() if key not in {'arm', *connected.SUPPLIERS}},
     connected.ARM: Place('Arm', 'warm-technology', connected.TECH, '', enterprise=True),
     connected.GOV: Place('Central Government', 'warm-government', ROOT, ''),
     connected.DEFRA: Place('Defra', 'warm-government', connected.GOV, '', enterprise=True),
@@ -244,7 +246,7 @@ COUNTRY_TOPICS = {
 
 
 LOCAL_TOPICS = {
-    (connected.TECH, 'landscape'): (('enterprises', 'Provider directory'), *connected.LABELS.items()),
+    (connected.TECH, 'landscape'): (('economics', 'UK Digital Sector economics'), ('enterprises', 'Provider directory'), *connected.LABELS.items()),
     (BANKING, 'inside'): (('payments', 'Payments and controls'),),
     (BANKING + '/lloyds', 'landscape'): (('divisions', 'Divisional returns'), ('funding', 'Customer funding')),
     (AVIATION, 'landscape'): (('economics', 'Industry economics'), ('capacity', 'Capacity and demand')),
@@ -676,7 +678,8 @@ def _section_links(path, place, view):
     links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)
              if (path, key) != (GRID, 'financial-performance')]
     links.append((place.parent, PLACES[place.parent].title))
-    links.extend((route + '?view=' + view, child.title) for route, child in PLACES.items() if child.parent == path)
+    if path != connected.TECH:
+        links.extend((route + '?view=' + view, child.title) for route, child in PLACES.items() if child.parent == path)
     return links
 
 
@@ -705,9 +708,9 @@ def render(path, view='landscape', topic=None):
                 context.append(('Technology provider directory', _topic_url(view, 'enterprises', path), 'Browse eight districts and their participants'))
             if context:
                 main += '<h2>Economic context</h2>' + _deck(context)
-    elif path.rsplit('/', 1)[-1] in connected.SUPPLIERS:
+    elif place.parent == connected.TECH and path != connected.ARM:
         from .mundara_suppliers import perspective
-        title, main, desk = perspective(path.rsplit('/', 1)[-1], view)
+        title, main, desk = perspective(path.rsplit('/', 1)[-1], view, topic)
     elif path == ROOT:
         title, main, desk = _country(view, topic)
     elif path == TELECOM:
@@ -718,6 +721,14 @@ def render(path, view='landscape', topic=None):
         title, main, desk = _sector(path, place, view, topic)
     else:
         title, main, desk = _energy(path, view, topic)
+    if path == connected.TECH:
+        from .mundara_r2_economics import render as economics
+        if topic in connected.LABELS:
+            main = economics(district=topic) + main
+        elif topic in {None, 'economics'}:
+            main = economics(view) + main
+    if place.enterprise and view == 'opportunities' and place.parent != connected.TECH:
+        main += mundara_r2.investigations(path.rsplit('/', 1)[-1])
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view)
         if briefing:
@@ -735,7 +746,7 @@ def render(path, view='landscape', topic=None):
             main = connected.inquiry(path) + main
         else:
             main = '<p>' + _link(investigation, 'Open commercial investigation') + '</p>' + main
-    if path not in {ROOT, ENERGY} and not place.domain:
+    if path not in {ROOT, ENERGY, connected.TECH} and not place.domain:
         main += _deck([(child.title, route+'?view='+view, 'Explore the enterprise in this perspective')
                        for route, child in PLACES.items() if child.parent == path])
     if place.enterprise:

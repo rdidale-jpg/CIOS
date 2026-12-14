@@ -66,7 +66,8 @@ def render(headers):
     today = date.today().isoformat()
     foundation, _ = technology.load()
     providers = foundation['providers']
-    inventory = {slug: published_evidence(slug) for slug in intake.TWIN_PATHS}
+    inventory = {slug: tuple(row for row in published_evidence(slug) if not row['id'].startswith('r2-'))
+                 for slug in intake.TWIN_PATHS}
     try:
         progress = intake.progress_counts(headers)
     except PermissionError:
@@ -75,10 +76,10 @@ def render(headers):
     recognised = {p['label'].casefold() for p in providers} | {
         x.PLACES[path].title.casefold() for path in intake.TWIN_PATHS.values()}
     research_count = sum(len(inventory[k]) for k in SUPPLIERS)
-    offer_count = sum(len(available(k)) for k in SUPPLIERS)
+    offer_count = sum(sum(not offer.sources[0].startswith('r2-') for offer in available(k).values()) for k in SUPPLIERS)
     body = ('<p class="kicker">World coverage · '+today+'</p>' + x._deck([
         (f'{len(x.INDUSTRIES)} industries', '#portfolio', f'{len(recognised)} distinct organisation labels across Explore and the provider directory'),
-        (f'{len(inventory)} enterprise views', '#portfolio', f'{sum(bool(v) for v in inventory.values())} with current public findings'),
+        (f'{len(inventory)} enterprise views at R1', '#portfolio', f'{sum(bool(v) for v in inventory.values())} with current public findings'),
         (f'{len(rows)} findings', '#progress', f'{len({r["revision"] for r in rows})} source revisions in this view'),
         (f'{offer_count} researched offers', '#progress', f'{research_count} findings across the R1 suppliers')])
         + '<p>Counts reflect this running version. Explore views and candidate observations do not certify canonical Twins. '
@@ -107,7 +108,7 @@ def render(headers):
              '<p>Current mission · Reconcile Group, local and contracting scopes. '
              'Check director mandates, buyer-side awards and partner responsibilities. Verification remains open.</p>')
     for slug, label in SUPPLIERS.items():
-        portfolio = available(slug)
+        portfolio = {key: item for key, item in available(slug).items() if not item.sources[0].startswith('r2-')}
         body += (f'<h3>{x._link(intake.TWIN_PATHS[slug]+"?view=opportunities",label)}</h3>'
                  f'<p>{len(inventory[slug])} current findings · {len(portfolio)} researched offers</p>'
                  + ''.join(f'<p>{e(item.name)}</p>' for item in portfolio.values()))
@@ -121,6 +122,9 @@ def render(headers):
              f'<p>{sum(len(inventory[k]) for k in inventory if k not in SUPPLIERS)} anchor findings reused. '
              'Effort and spend unmetered. Review ages above follow the assessment cycle. Other deadlines unknown. '
              'Requests require human review. No automatic execution.</p>')
+    from .mundara_r2 import dashboard
+    body += dashboard()
+    nav.append(('#r2', 'UK Technology R2', False))
     nav.extend([('#providers','Providers',False),('#progress','R1 changes',False),('#queue','Priorities',False)])
     with x.navigation(headers):
         return x._document('Twin Dashboard', x._warm_banner('Research portfolio') +
