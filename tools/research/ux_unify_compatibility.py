@@ -215,8 +215,11 @@ MUNDARA_PRODUCT_CUTS = (
 
 def mundara_predecessor(root, path, current):
     # Match only the exact Welcome remediation transaction and route cut.
-    if path in {'cios/applications/flora/security_store.py', 'cios/applications/flora/web/app.py'} and current == subprocess.check_output(
-            ['git', 'show', '6b04048932ab6caeee8cf757818438b0c525a867:' + path], cwd=root):
+    remediation_pins = {
+        'cios/applications/flora/security_store.py': 'c12d19bdef265a29329fc6d6c418e67be484d9be7ff2cc67c8ba1ee0a7777ce2',
+        'cios/applications/flora/web/app.py': '04d523d7afb69a1472416ae42dbd93d21a7f7516a174d168d3341dfea314b8fc',
+    }
+    if sha256(current).hexdigest() == remediation_pins.get(path):
         current = subprocess.check_output(['git', 'show', 'dc61146ace3ebd357977ad1067092a55364aefa6:' + path], cwd=root)
     if path in WELCOME_OWNERS and current == subprocess.check_output(
             ['git', 'show', f'{WELCOME_CUT}:{path}'], cwd=root):
