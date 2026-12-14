@@ -52,6 +52,13 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                 page.get_by_role('heading',name='About me').wait_for()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
                 page.wait_for_function("[...document.querySelectorAll('.profile-banner img,.profile-rail img')].every(i => i.complete && i.naturalWidth>0)")
+                if width == 834:
+                    assert page.locator('.profile-rail').is_visible()
+                    page.emulate_media(media='print')
+                    assert not page.locator('.profile-rail').is_visible()
+                    assert page.locator('.profile-panel').is_visible()
+                    page.emulate_media(media='screen')
+                    assert page.locator('.profile-rail').is_visible()
                 if width==1440:
                     page.get_by_label('Name',exact=True).fill('Test sales user')
                     page.get_by_label('Primary country').select_option('United Kingdom')

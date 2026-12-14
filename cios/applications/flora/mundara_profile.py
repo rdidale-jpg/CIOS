@@ -117,8 +117,8 @@ def fields(headers, section=None):
             description = place.detail if values['organisation_reference'].startswith('/industries/technology/providers?') else ''
             from .live.source_registry import enabled_sources
             sources = enabled_sources(place.title)
-            provenance = ''.join(f'<li><a href="{e(source.url,quote=True)}">{e(source.source_name)}</a></li>'
-                                 for source in sources[:3] if source.url.startswith('https://'))
+            provenance = ''.join(f'<li><a href="{e(str(source.url),quote=True)}">{e(source.source_name)}</a></li>'
+                                 for source in sources[:3] if source.url.scheme == 'https')
             body += (f'<article class="profile-recognition">{_art(place.art)}<div>'
                      f'<h3>{e(place.title)}</h3><p>{e(description or PLACES[place.parent].title)}</p>'
                      f'<a href="{route}">Inspect the organisation and its sources</a>'
