@@ -30,6 +30,8 @@ LABELS = dict(display_name_preference='Name', primary_country='Primary country',
 
 
 def unfinished(mission):
+    if mission and mission.profile_resume_section in SECTIONS and mission.profile_resume_section not in mission.profile_sections:
+        return mission.profile_resume_section
     return next((key for key in SECTIONS if not mission or key not in mission.profile_sections), '')
 
 
@@ -202,6 +204,7 @@ def save(headers, form):
     saved = save_commercial_mission(headers, {
         'executive_role': 'Commercial user', 'commercial_objective': 'Explore commercial intelligence',
         **prior, **values, 'profile_sections': [section for section in SECTIONS if section in completed],
+        'profile_resume_section': key if form['intent'][0] == 'later' else '',
         'version': mission.version+1 if mission else 1,
     })
     if form['intent'][0] == 'later':

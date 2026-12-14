@@ -7,3 +7,5 @@ Public organisation choices point to the six available native enterprise referen
 The private v18.1 and v4 HTML references were fingerprint-verified outside the repository. No private prototype content or data were incorporated. The invitation and password recovery URLs keep their existing managed-auth and authority service calls. The recovery link sits outside the password form.
 
 The candidate leaves production on the preceding release. To reverse the release after authorised deployment, redeploy the preceding exact Git commit. Profile fields are additive on the existing storage. An earlier UI may not display the added choices. Do not restore or overwrite private data as part of a code rollback.
+
+Run the standalone responsive browser proof with `python -m pytest tools/ci/test_mundara_welcome_browser.py` from the repository root. The proof uses the existing isolated authentication provider fixture, with no email or production requests. It requires Playwright's WebKit runtime and Chromium.

@@ -1,0 +1,93 @@
+from http.server import ThreadingHTTPServer
+from threading import Thread
+import ssl
+import subprocess
+
+import pytest
+from playwright.sync_api import sync_playwright
+from cios.applications.flora.web.app import FloraWebHandler
+from tests.test_mundara_colleague_alpha import actor, authority, provider, EMAIL, PASSWORD
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
+    server = ThreadingHTTPServer(('127.0.0.1',0), FloraWebHandler)
+    key, crt = tmp_path/'key', tmp_path/'cert'
+    subprocess.run(['openssl','req','-x509','-newkey','rsa:2048','-nodes','-subj','/CN=localhost',
+                    '-keyout',str(key),'-out',str(crt),'-days','1'], capture_output=True, check=True)
+    tls = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+    tls.load_cert_chain(crt,key)
+    server.socket = tls.wrap_socket(server.socket, server_side=True)
+    Thread(target=server.serve_forever, daemon=True).start()
+    base = f'https://localhost:{server.server_port}'
+    monkeypatch.setenv('FLORA_PUBLIC_ORIGIN', base)
+    try:
+        with sync_playwright() as p:
+            browser = getattr(p,engine).launch(**({'executable_path':'/usr/bin/chromium'} if engine=='chromium' else {}))
+            def session(width,height):
+                return browser.new_page(viewport={'width':width,'height':height}, has_touch=width<1200, ignore_https_errors=True)
+            def login(page):
+                assert page.goto(base+'/auth/sign-in').status == 200
+                page.get_by_label('Email').fill(EMAIL)
+                page.get_by_label('Password',exact=True).fill(PASSWORD)
+                page.get_by_role('button',name='Sign in',exact=True).click()
+                page.get_by_role('button',name='Select workspace').click()
+            for width,height in [(1440,900),(834,1194),(1194,834),(390,844)]:
+                page=session(width,height)
+                assert page.goto(base+'/mundara/uk').status == 200
+                nav=page.get_by_role('navigation',name='Primary',exact=True)
+                assert nav.get_by_role('link',name='Sign in',exact=True).count()==1
+                assert not nav.get_by_role('link',name='Register').count()
+                nav.get_by_role('link',name='Sign in',exact=True).click()
+                page.get_by_role('heading',name='Welcome to Mundara').wait_for()
+                page.get_by_label('Password',exact=True).fill(PASSWORD)
+                page.get_by_role('button',name='Show password').click()
+                assert page.get_by_label('Password',exact=True).get_attribute('type')=='text'
+                page.get_by_role('link',name='Forgot your password?').click()
+                assert page.url.endswith('/auth/forgot-password')
+                assert page.locator('input[type=password]').count()==0
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                login(page)
+                page.get_by_role('heading',name='About me').wait_for()
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                if width==1440:
+                    page.get_by_label('Name',exact=True).fill('Test sales user')
+                    page.get_by_label('Primary country').select_option('United Kingdom')
+                    page.get_by_label('Commercial work profile').select_option('Sales leadership')
+                    page.get_by_role('button',name='Finish later').click()
+                    page.get_by_role('link',name='Finish setting up My Profile').click()
+                    assert page.get_by_label('Name',exact=True).input_value()=='Test sales user'
+                else:
+                    assert page.get_by_label('Name',exact=True).input_value()=='Test sales user'
+                if width==390:
+                    page.get_by_role('button',name='Save and continue').click()
+                    page.get_by_label('Find an organisation').fill('easy')
+                    page.get_by_label('Recognised organisation').select_option(label='easyJet')
+                    page.get_by_role('button',name='Save and continue').click()
+                    page.get_by_label('Personal propositions').fill('Example private proposition')
+                    first=page.locator('input[name=selected_offer_ids]').first
+                    first.check()
+                    chosen=first.get_attribute('value')
+                    page.get_by_role('button',name='Save and continue').click()
+                    page.get_by_label('Industries',exact=True).fill('Aviation')
+                    page.get_by_label('Priority accounts').fill('easyJet')
+                    page.get_by_role('button',name='Save and continue').click()
+                    page.get_by_label('Commercial objectives').fill('Build account coverage')
+                    page.get_by_role('button',name='Save and continue').click()
+                    assert 'view=home' in page.url
+                    page.get_by_role('navigation',name='Your focus').get_by_role('link',name='easyJet').wait_for()
+                    page.goto(base+'/mundara/profile?section=offers')
+                    assert page.locator('input[value="'+chosen+'"]').is_checked()
+                    page.goto(base+'/mundara/profile?section=ambitions')
+                    page.get_by_label('After sign-in').select_option('explore')
+                    page.get_by_role('button',name='Save and continue').click()
+                    fresh=session(width,height)
+                    login(fresh)
+                    assert fresh.url.endswith('/mundara/uk')
+                    assert fresh.goto(base+'/mundara/uk?topic=industries').status==200
+                    assert fresh.locator('a[href="/mundara/uk/banking"]').count()>0
+                    fresh.close()
+                page.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()

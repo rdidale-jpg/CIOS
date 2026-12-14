@@ -131,6 +131,7 @@ class CommercialMission:
     editorial_preferences: tuple[str, ...] = ()
     selected_offer_ids: tuple[str, ...] = ()
     profile_sections: tuple[str, ...] = ()
+    profile_resume_section: str = ""
 
     @property
     def operational_status(self) -> str:
@@ -166,7 +167,7 @@ class CommercialMission:
         return cls(user_id=user_id, **scalar, **lists,
                    **{k: str(value.get(k) or "") for k in ("mission_name", "account_focus", "commercial_horizon",
                       "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment", "preferred_landing", "display_name_preference",
-                      "primary_country", "job_title", "work_profile", "organisation_reference", "target_opportunity_value")},
+                      "primary_country", "job_title", "work_profile", "organisation_reference", "target_opportunity_value", "profile_resume_section")},
                    show_unvalued_opportunities=bool(value.get("show_unvalued_opportunities", False)),
                    inspection_depth=str(value.get("inspection_depth") or "executive-to-evidence"),
                    authority_status=str(value.get("authority_status") or "human-supplied operational context"),
@@ -219,7 +220,7 @@ def save_commercial_mission(headers: Any, value: dict[str, Any]) -> CommercialMi
     previous = profiles.get(user_id) or {}
     value = {**{k: previous[k] for k in ('technology_subindustries', 'technology_delivery_specialisms', 'offer_library_employer_id', 'preferred_landing', 'display_name_preference', 'primary_country',
                                               'job_title', 'work_profile', 'organisation_reference', 'target_opportunity_value',
-                                              'editorial_preferences', 'selected_offer_ids', 'profile_sections')
+                                              'editorial_preferences', 'selected_offer_ids', 'profile_sections', 'profile_resume_section')
                 if k in previous}, **value}
     mission = CommercialMission.from_dict(user_id, value)
     if not all((mission.executive_role, mission.commercial_objective)):
@@ -236,7 +237,7 @@ def save_commercial_mission(headers: Any, value: dict[str, Any]) -> CommercialMi
         "show_unvalued_opportunities", "inspection_depth", "authority_status", "supplied_by",
         "context_id", "version", "employer", "offer_library_employer_id", "preferred_landing",
         "display_name_preference", "primary_country", "job_title", "work_profile",
-        "organisation_reference", "target_opportunity_value")})
+        "organisation_reference", "target_opportunity_value", "profile_resume_section")})
     profiles[user_id]['workspace_id'] = context.workspace
     _profile_audit(headers, path, context, profiles[user_id])
     atomic_write_json(path, profiles)
