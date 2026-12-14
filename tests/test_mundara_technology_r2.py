@@ -25,6 +25,8 @@ def test_r2_rendered_journey_and_dashboard(web, actor):
     assert web('/mundara/twins', authenticated=False)[0] == 403
     status, body, _ = web('/mundara/twins')
     assert status == 200 and '80 retained provider entries' in body and 'UK Technology · R2' in body
+    assert 'Strategic platforms and infrastructure · 12 provider entries' in body
+    assert 'Wider provider estate · 46 provider entries' in body
 
 
 def test_owner_lifecycle_withdrawal_reaches_both_relationship_ends(web):

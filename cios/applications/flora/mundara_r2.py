@@ -157,7 +157,7 @@ def dashboard():
               f'{len(revisions)} represented today · {overdue} retrieved over 90 days ago. Source age is not contract status.</p>')
     cohorts = (
         ('Technology services', {row['key'] for row, _ in inventory if row['primary_group'] == 'Technology services'}),
-        ('Strategic platforms and infrastructure', set(mundara_r2_platforms.ORGANISATION_SOURCES)),
+        ('Strategic platforms and infrastructure', set(mundara_r2_platforms.ORGANISATION_SOURCES) & providers().keys()),
     )
     priority = set().union(*(keys for _, keys in cohorts))
     cohorts += (('Wider provider estate', set(providers()) - priority),)
