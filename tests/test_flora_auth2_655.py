@@ -361,7 +361,13 @@ def test_unimplemented_callbacks_and_redirect_selectors_are_not_authentication(a
 def test_email_password_link_preserves_authority_and_revokes_sessions(authority, provider, monkeypatch, purpose):
     store = authority[0]
     bind(store)
-    previous, _ = login(store)
+    previous, csrf = login(store)
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission, save_commercial_mission
+    headers = {'Cookie': ss.COOKIE+'='+previous}
+    with store.mutation(headers, csrf):
+        saved = save_commercial_mission(headers, {'executive_role': 'Sales Director',
+            'commercial_objective': 'Follow aviation', 'preferred_landing': 'explore',
+            'profile_sections': ['about'], 'profile_resume_section': 'display'})
     request = identity.Provider.request
     link = 'isolated-one-time-token'
     updated = []
@@ -386,6 +392,8 @@ def test_email_password_link_preserves_authority_and_revokes_sessions(authority,
     assert not updated
     store.set_provider_password(link, purpose, PASSWORD, preauth, csrf)
     assert updated == [PASSWORD]
+    next_session, _ = login(store)
+    assert resolve_commercial_mission({'Cookie': ss.COOKIE+'='+next_session}) == saved
     assert security.verified_context({'Cookie': ss.COOKIE+'='+previous}) is None
     fresh, fresh_csrf = store.preauth()
     with pytest.raises(PermissionError):
