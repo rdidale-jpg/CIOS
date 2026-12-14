@@ -13,7 +13,9 @@ def test_r2_rendered_journey_and_dashboard(web, actor):
     main = '/mundara/uk/technology'
     assert '£177.2 billion' in web(main + '?topic=economics', authenticated=False)[1]
     assert 'AI demand and the economics of adoption' in web(main + '?view=forces', authenticated=False)[1]
-    assert 'Technology programme investigations' in web(main + '?view=opportunities', authenticated=False)[1]
+    opportunities = web(main + '?view=opportunities', authenticated=False)[1]
+    assert 'Technology programme investigations' in opportunities
+    assert 'href="/mundara/uk/technology/aws">Amazon Web Services</a>' in opportunities
     assert 'How the districts earn and spend' in web(main + '?topic=services', authenticated=False)[1]
     for path, title in (
         (main + '/servicenow?view=opportunities', 'BT expands ServiceNow scope'),

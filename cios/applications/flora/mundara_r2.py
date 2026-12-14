@@ -61,7 +61,6 @@ def live_relationships(subject=None):
 def investigations(subject, offers=(), *, only_matches=False):
     """Join an eligible offer and a dated relationship on its reviewed capability."""
     from . import mundara_experience as x
-    from .mundara_research_request import TWIN_PATHS
 
     available = defaultdict(list)
     for offer in offers:
@@ -69,8 +68,7 @@ def investigations(subject, offers=(), *, only_matches=False):
     cards = []
     for (_, provider, customer, customer_slug, _, status, capability, question), fact in live_relationships(subject):
         provider_url = provider_path(provider)
-        customer_url = TWIN_PATHS.get(customer_slug)
-        customer_text = x._link(customer_url, customer) if customer_url else escape(customer)
+        customer_text = _customer_link(customer_slug, customer)
         options = available.get(capability, ())
         if only_matches and not options:
             continue
@@ -92,10 +90,10 @@ def industry_opportunities():
     groups = defaultdict(list)
     directory = providers()
     for relationship, fact in live_relationships():
-        _, supplier, customer, _, _, status, _, question = relationship
+        _, supplier, customer, customer_slug, _, status, _, question = relationship
         district = directory[supplier]['primary_group']
         link = x._link(provider_path(supplier) + '?view=opportunities', directory[supplier]['label'])
-        groups[district].append(f'<li>{link} · {escape(customer)} · {escape(status)} '
+        groups[district].append(f'<li>{link} · {_customer_link(customer_slug, customer)} · {escape(status)} '
                                 f'<p>{escape(question)} {x._link(fact["url"], fact["publisher"])}</p></li>')
     intro = ('<p>Supplier and customer disclosures identify work to investigate. '
              'An existing delivery relationship may limit the scope for another supplier.</p>')
@@ -104,6 +102,16 @@ def industry_opportunities():
     items = ''.join(f'<details><summary>{escape(district)} · {len(records)} research leads</summary>'
                     '<ul>' + ''.join(records) + '</ul></details>' for district, records in sorted(groups.items()))
     return '<section><h2>Technology programme investigations</h2>' + intro + items + '</section>'
+
+
+def _customer_link(slug, label):
+    from .mundara_experience import _link
+    from .mundara_research_request import TWIN_PATHS
+
+    path = TWIN_PATHS.get(slug)
+    if not path and slug in providers():
+        path = provider_path(slug)
+    return _link(path, label) if path else escape(label)
 
 
 def provider_path(key):
