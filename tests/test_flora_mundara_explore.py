@@ -32,7 +32,7 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Understand the changes that matter' in home
             navigation = home.split(b'<nav aria-label="Primary">',1)[1].split(b'</nav>',1)[0]
             import re
-            assert re.findall(rb'>([^<>]+)</a>', navigation) == [b'News', b'Explore', b'Sign in', b'Register']
+            assert re.findall(rb'>([^<>]+)</a>', navigation) == [b'News', b'Explore', b'Sign in']
             for route in ('/mundara/uk', '/mundara/opportunities', '/mundara/profile', '/mundara/scenarios', '/mundara/growth', '/flora'):
                 assert request(route)[0] == 200
             assert b'invitation only' in request('/auth/register')[2]
@@ -40,7 +40,9 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert request('/mundara/workspace/growth')[0] == 403
             assert b'The shape of the UK economy' in request('/flora')[2]
             assert b'H3' in request('/mundara/opportunities')[2]
-            assert b'My saved pursuits' in request('/mundara/profile')[2]
+            guest_profile = request('/mundara/profile')[2]
+            assert b'Sign in to manage your preferences' in guest_profile
+            assert b'My saved pursuits' not in guest_profile
             assert b'Industry landscape' in request(experience.ROOT)[2]
             assert request(experience.ROOT)[2].count(b'Research not yet developed') == 19
             filtered = request(experience.ROOT+'?find=Banking&domain=&coverage=developed')[2]
