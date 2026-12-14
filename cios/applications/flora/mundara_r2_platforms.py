@@ -251,7 +251,127 @@ DOCUMENTS = {'r2-platform-msft-annual': ('Microsoft',
                                  '26e475fb39723b40deff008acdc01cd2a300a47055a349dc0d9cbaa383a16578',
                                  'https://www.databricks.com/',
                                  'Forward company commitment. UK investment, UK and Ireland workforce and '
-                                 'EMEA hub cover different geographies.')}
+                                 'EMEA hub cover different geographies.'),
+ 'r2-platform-databricks-genie-fs': ('Databricks',
+                                     'https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services',
+                                     'Genie for Financial Services launch',
+                                     '2026-12-10',
+                                     'December 2026 product and customer announcement',
+                                     'issuer_announcement',
+                                     'bb66ba7c6204e5cc41a9fc2547b96c6ef211c8928a7e3541f86e05d534ba75f3',
+                                     'https://www.databricks.com/',
+                                     'Provider launch with attributed customer comments. Other vertical '
+                                     'tools described for future release.'),
+ 'r2-platform-snowflake-rac': ('Snowflake',
+                               'https://www.snowflake.com/en/customers/all-customers/case-study/rac/',
+                               'RAC call centre knowledge and Cortex AI case',
+                               None,
+                               'Undated customer case inspected',
+                               'issuer_announcement',
+                               '7a8a384044b3b6f667ae24f29099e0e832e0a34a7f0ac6c9defc2619f3d01a1d',
+                               'https://www.snowflake.com/',
+                               'Provider case with named RAC participant attribution. Reported performance '
+                               'is scope-specific, with methodology and period unresolved.'),
+ 'r2-platform-snowflake-forte': ('Snowflake',
+                                 'https://www.snowflake.com/en/customers/all-customers/case-study/forte-insurance/',
+                                 'Forte Insurance data warehouse and reporting case',
+                                 None,
+                                 'Undated Cambodian insurer case inspected',
+                                 'issuer_announcement',
+                                 '947d7ca6acbafd53bb8c91c2856f457086f5b6aa6db54e6b002559f4bebe40a5',
+                                 'https://www.snowflake.com/',
+                                 'International reference. Customer-attributed case on vendor site; '
+                                 'reported outcomes are not a UK benchmark.'),
+ 'r2-platform-google-john-lewis2': ('Google Cloud',
+                                    'https://cloud.google.com/blog/products/application-development/simplifying-platform-engineering-at-john-lewis-part-two',
+                                    'John Lewis microservice management and mesh rollout',
+                                    '2025-06-26',
+                                    'June 2025 architecture case, part two',
+                                    'issuer_announcement',
+                                    '67757973aa18630689da1c9b309fa12f14bb946692b7484cd88b490667311780',
+                                    'https://cloud.google.com/',
+                                    'Provider site describes bounded platform engineering work. Does not '
+                                    'imply a new Google contract or extend to Waitrose.'),
+ 'r2-platform-aws-astrazeneca': ('Amazon Web Services',
+                                 'https://aws.amazon.com/solutions/case-studies/astrazeneca-case-study/',
+                                 'AstraZeneca Development Assistant case',
+                                 None,
+                                 'Undated production case inspected',
+                                 'issuer_announcement',
+                                 '3da783eec41642e53c1284183fc032f4b53012630984a7098f8cbe3788d8932b',
+                                 'https://aws.amazon.com/',
+                                 'AWS case includes an attributed AstraZeneca R&D IT leader. Deployment '
+                                 'and scaling are distinguished.'),
+ 'r2-platform-msft-vodafone': ('Microsoft',
+                               'https://customers.microsoft.com/en-gb/story/1828935555184193958-vodafone-microsoft-365-copilot-telecommunications-en-united-kingdom',
+                               'Vodafone Microsoft 365 Copilot trial case',
+                               None,
+                               'Date format on case not unambiguous; inspected case',
+                               'issuer_announcement',
+                               '3f32cf631dc99f2b03c5fbc8e7a8001275335131a1f832b8a177b83f1a3edf3c',
+                               'https://customers.microsoft.com/',
+                               'Supplier publication with attributed Vodafone respondents. Trial and '
+                               'planned scale are separate; Vodafone is not relabelled VodafoneThree.'),
+ 'r2-platform-msft-1stcentral': ('Microsoft',
+                                 'https://ukstories.microsoft.com/features/1st-central-launches-agentic-ai-motor-insurance-powered-by-microsoft/',
+                                 '1st Central Group and Microsoft launch Motivo',
+                                 '2026-10-21',
+                                 'October 2026 announcement',
+                                 'issuer_announcement',
+                                 '6a2f8780070dd11a78ed34f97d33f9cef12b4bf6c230d7d1630cf5cbecec2ca3',
+                                 'https://ukstories.microsoft.com/',
+                                 'Supplier announcement quotes 1st Central Group’s CEO. Product launch, '
+                                 'trials and future features are treated separately.'),
+ 'r2-platform-msft-nvidia': ('Microsoft',
+                             'https://ukstories.microsoft.com/features/microsoft-and-nvidia-launch-frontier-launchpad-to-boost-next-wave-of-ai-focused-software-firms-across-uk-ireland/',
+                             'Microsoft and NVIDIA Frontier Launchpad',
+                             '2026-11-03',
+                             'November 2026 programme launch, first cohort planned for 2027',
+                             'issuer_announcement',
+                             '61e2fc12968f9b49b416dcbaae8859f6a1f82994167da15ac28a13fc06c28329',
+                             'https://ukstories.microsoft.com/',
+                             'Issuer announcement with named executives on both sides; channel and '
+                             'technical support programme only.'),
+ 'r2-platform-msft-office': ('Microsoft',
+                             'https://ukstories.microsoft.com/features/microsoft-strengthens-uk-presence-with-move-to-landmark-london-office-in-kings-cross/',
+                             'Microsoft’s planned move to a new London office',
+                             '2026-12-03',
+                             'December 2026 UK operating site announcement',
+                             'issuer_announcement',
+                             '844e39f83adca1fcdd9fd048ee592a76c6ad0230ce55206ce5fd853f1107f65b',
+                             'https://ukstories.microsoft.com/',
+                             'Issuer description identifies planned, under-construction and operational '
+                             'facilities separately.'),
+ 'r2-platform-cisco-united': ('Cisco',
+                              'https://blogs.cisco.com/insidervoices/how-i-cisco-united-airlines',
+                              'United Airlines SD-WAN and Cisco Secure Workload case',
+                              '2025-05-13',
+                              'May 2025 customer case',
+                              'issuer_announcement',
+                              '2e3eeba64d83b05d71f0c079b740857e1b9eba3c597195f3dea56f3bef081c45',
+                              'https://blogs.cisco.com/',
+                              'Provider account quotes the customer’s network engineering lead. No '
+                              'quantified risk reduction or contract terms given.'),
+ 'r2-platform-cisco-nestle': ('Cisco',
+                              'https://www.cisco.com/site/us/en/about/case-studies-customer-stories/nestle.html',
+                              'Nestlé network transformation and ThousandEyes case',
+                              None,
+                              'Undated customer case inspected',
+                              'issuer_announcement',
+                              '72b7c8bbd127d56b99568e83c4b3bf006998ec037a580319f5e5ff460f39ace9',
+                              'https://www.cisco.com/',
+                              'Provider case quotes Nestlé operations and technology leaders. Estate size '
+                              'is different from the measured scope of a solution.'),
+ 'r2-platform-cma-final': ('Competition and Markets Authority',
+                           'https://assets.publishing.service.gov.uk/media/688b20e6ff8c05468cb7b120/summary_of_final_decision.pdf',
+                           'UK cloud services market investigation final decision summary',
+                           '2025-07-31',
+                           'July 2025 final market investigation',
+                           'regulatory_filing',
+                           '98b48c4874420f6fa8a5066ac79ea626cde0409af7dc08c306a2a0dfa3b59fe0',
+                           'https://assets.publishing.service.gov.uk/',
+                           'UK public cloud infrastructure competition finding, not an assessment of the '
+                           'whole Digital Sector or the current status of subsequent designations.')}
 
 RETRIEVED = {'r2-platform-msft-annual': '2026-12-14T22:23:50Z',
  'r2-platform-sap-annual': '2026-12-14T22:23:54Z',
@@ -277,20 +397,54 @@ RETRIEVED = {'r2-platform-msft-annual': '2026-12-14T22:23:50Z',
  'r2-platform-aws-bedrock': '2026-12-14T22:27:25Z',
  'r2-platform-sap-btp': '2026-12-14T22:27:25Z',
  'r2-platform-databricks-7b': '2026-12-14T22:30:12Z',
- 'r2-platform-databricks-850m': '2026-12-14T22:30:12Z'}
+ 'r2-platform-databricks-850m': '2026-12-14T22:30:12Z',
+ 'r2-platform-databricks-genie-fs': '2026-12-14T22:31:56Z',
+ 'r2-platform-snowflake-rac': '2026-12-14T22:31:58Z',
+ 'r2-platform-snowflake-forte': '2026-12-14T22:31:58Z',
+ 'r2-platform-google-john-lewis2': '2026-12-14T22:32:00Z',
+ 'r2-platform-aws-astrazeneca': '2026-12-14T22:32:30Z',
+ 'r2-platform-msft-vodafone': '2026-12-14T22:32:59Z',
+ 'r2-platform-msft-1stcentral': '2026-12-14T22:32:58Z',
+ 'r2-platform-msft-nvidia': '2026-12-14T22:32:58Z',
+ 'r2-platform-msft-office': '2026-12-14T22:32:58Z',
+ 'r2-platform-cisco-united': '2026-12-14T22:31:57Z',
+ 'r2-platform-cisco-nestle': '2026-12-14T22:31:57Z',
+ 'r2-platform-cma-final': '2026-12-14T22:35:05Z'}
 
-ORGANISATION_SOURCES = {'microsoft': ('r2-platform-msft-annual',),
+ORGANISATION_SOURCES = {'microsoft': ('r2-platform-msft-annual',
+               'r2-platform-msft-vodafone',
+               'r2-platform-msft-1stcentral',
+               'r2-platform-msft-nvidia',
+               'r2-platform-msft-office',
+               'r2-platform-cma-final'),
  'sap': ('r2-platform-sap-annual', 'r2-platform-sap-centrica', 'r2-platform-sap-btp'),
  'oracle': ('r2-platform-oracle-lloyds', 'r2-platform-oracle-10k'),
  'salesforce': ('r2-platform-salesforce-heathrow', 'r2-platform-salesforce-10k'),
  'servicenow': ('r2-platform-servicenow-10k',),
- 'aws': ('r2-platform-aws-uk', 'r2-platform-aws-amzn-q3', 'r2-platform-aws-bedrock'),
- 'google-cloud': ('r2-platform-google-john-lewis', 'r2-platform-google-10k'),
- 'snowflake': ('r2-platform-snowflake-aviva', 'r2-platform-snowflake-fy26'),
- 'databricks': ('r2-platform-databricks-rr', 'r2-platform-databricks-7b', 'r2-platform-databricks-850m'),
- 'nvidia': ('r2-platform-nvidia-uk', 'r2-platform-nvidia-fy26'),
+ 'aws': ('r2-platform-aws-uk',
+         'r2-platform-aws-amzn-q3',
+         'r2-platform-aws-bedrock',
+         'r2-platform-aws-astrazeneca',
+         'r2-platform-cma-final'),
+ 'google-cloud': ('r2-platform-google-john-lewis',
+                  'r2-platform-google-10k',
+                  'r2-platform-google-john-lewis2',
+                  'r2-platform-cma-final'),
+ 'snowflake': ('r2-platform-snowflake-aviva',
+               'r2-platform-snowflake-fy26',
+               'r2-platform-snowflake-rac',
+               'r2-platform-snowflake-forte'),
+ 'databricks': ('r2-platform-databricks-rr',
+                'r2-platform-databricks-7b',
+                'r2-platform-databricks-850m',
+                'r2-platform-databricks-genie-fs'),
+ 'nvidia': ('r2-platform-nvidia-uk', 'r2-platform-nvidia-fy26', 'r2-platform-msft-nvidia'),
  'arm': ('r2-platform-arm-fy26',),
- 'cisco': ('r2-platform-cisco-overview', 'r2-platform-cisco-10k', 'r2-platform-cisco-sdwan')}
+ 'cisco': ('r2-platform-cisco-overview',
+           'r2-platform-cisco-10k',
+           'r2-platform-cisco-sdwan',
+           'r2-platform-cisco-united',
+           'r2-platform-cisco-nestle')}
 
 ROWS = {'r2-platform-msft-annual': (('r2-platform-msft-annual-finance',
                               'finance',
@@ -563,12 +717,13 @@ ROWS = {'r2-platform-msft-annual': (('r2-platform-msft-annual-finance',
                              ('r2-platform-cisco-sdwan-nestle',
                               'partners',
                               'Nestlé standardises network management in Cisco’s case',
-                              'Cisco describes a global Nestlé network transformation using SD-WAN across '
-                              '1,700 sites. The vendor does not supply a separate UK site count, contract '
-                              'expiry or third-party confirmation of the reported performance.',
+                              'Cisco describes a global Nestlé network transformation using SD-WAN. Its '
+                              'case cites a 1,700-site company estate; coverage by product and a separate '
+                              'UK site count are not established. Contract expiry and third-party '
+                              'confirmation remain open.',
                               'Nestlé global estate; issuer case cited on product overview',
                               'Nestlé customer use case',
-                              (('Reported sites covered', '1700', 'sites'),)),
+                              (('Reported Nestlé estate size', '1700', 'sites'),)),
                              ('r2-platform-cisco-sdwan-united',
                               'partners',
                               'United Airlines uses SD-WAN for central network management',
@@ -752,7 +907,239 @@ ROWS = {'r2-platform-msft-annual': (('r2-platform-msft-annual-finance',
                                   'engineering sites elsewhere in EMEA.',
                                   'Databricks UK and Ireland and EMEA executive roles at publication',
                                   'Executive quotes and expanded office section',
-                                  ()))}
+                                  ())),
+ 'r2-platform-databricks-genie-fs': (('r2-platform-databricks-genie-fs-credit',
+                                      'technology',
+                                      'Genie credit context engine',
+                                      'Databricks describes tools for commercial loan analysis, including '
+                                      'concentration, migration between risk grades and expected losses. '
+                                      'Before relying on an answer, a bank needs to map these terms to '
+                                      'authorised inputs and reconcile outputs with its own risk reports.',
+                                      'Financial services product launch; commercial credit scope',
+                                      'Five Genie Context Engines, Credit',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-treasury',
+                                      'technology',
+                                      'Genie banking finance and treasury context engine',
+                                      'The launch describes supported questions concerning interest '
+                                      'margins, funding, liquidity and capital headroom. Applicability '
+                                      'depends on the bank’s reporting definitions, data access and review '
+                                      'rules. The source makes no claim about successful output at a named '
+                                      'UK bank.',
+                                      'Financial services product launch; finance and treasury scope',
+                                      'Five Genie Context Engines, Finance and Treasury',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-aml',
+                                      'technology',
+                                      'Genie KYC and AML context engine',
+                                      'The launch describes options to analyse alerts, false positives and '
+                                      'ageing cases for investigation workloads. An analytical tool can '
+                                      'organise evidence and prioritisation questions without proving '
+                                      'suspicious activity or replacing regulated review.',
+                                      'Financial services product launch; KYC and AML operations scope',
+                                      'Five Genie Context Engines, KYC and AML',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-underwriting',
+                                      'technology',
+                                      'Genie underwriting and actuarial context engine',
+                                      'Databricks describes an insurance module for portfolio movements, '
+                                      'actual prices against technical pricing, and loss ratios. Customers '
+                                      'need to validate case-specific thresholds and restrictions against '
+                                      'their own authorised actuarial and underwriting definitions.',
+                                      'Financial services product launch; underwriting and actuarial scope',
+                                      'Five Genie Context Engines, Underwriting and Actuarial',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-investment',
+                                      'technology',
+                                      'Genie investment research context engine',
+                                      'Databricks markets an investment research module to compare '
+                                      'portfolio views and investigate profit-and-loss attribution. Data '
+                                      'access, third-party licensing and review controls remain discovery '
+                                      'questions. No portfolio performance outcome is established.',
+                                      'Financial services product launch; investment research scope',
+                                      'Five Genie Context Engines, Investment Research',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-aon',
+                                      'partners',
+                                      'Aon describes use of Genie for Financial Services',
+                                      'The provider cites Aon’s data and AI strategy leader describing its '
+                                      'use of Genie for Financial Services over Aon data. Additional '
+                                      'agents are described as future work. The quote does not settle '
+                                      'geographic reach, current contract value or which workflows are '
+                                      'already live.',
+                                      'Aon; customer quote in Databricks release',
+                                      'Continued Genie Customer Momentum, Aon',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-indices',
+                                      'partners',
+                                      'S&P Dow Jones Indices describes a governed data foundation for '
+                                      'Genie',
+                                      'Its CTO describes use of Genie over governed definitions for index '
+                                      'operations, research and client-facing teams. This statement does '
+                                      'not establish a UK deployment or additional procurement.',
+                                      'S&P Dow Jones Indices; customer quote in Databricks release',
+                                      'Continued Genie Customer Momentum, S&P Dow Jones Indices',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-standard',
+                                      'partners',
+                                      'The Standard reports using Genie in insurance document workflows',
+                                      'The Standard’s AI and Automation leader describes existing '
+                                      'information extraction from underwriting and claims documents. '
+                                      'Calculation against insurance metrics is framed as a next step. '
+                                      'Confirm the deployment boundary before attributing adopted '
+                                      'functionality to the new context engines.',
+                                      'The Standard; customer quote in Databricks release',
+                                      'Continued Genie Customer Momentum, The Standard',
+                                      ()),
+                                     ('r2-platform-databricks-genie-fs-lseg',
+                                      'partners',
+                                      'LSEG is listed as a data partner for Genie for Financial Services',
+                                      'Databricks lists LSEG among partners whose data can be connected to '
+                                      'customer data. The release says partner data is optional and '
+                                      'separately licensed. Listing does not establish a joint customer, '
+                                      'endorsement, or data access entitlement.',
+                                      'LSEG; partner listing in Databricks release',
+                                      'Connecting Firm Data With Trusted Industry Intelligence',
+                                      ())),
+ 'r2-platform-snowflake-rac': (('r2-platform-snowflake-rac-rac',
+                                'partners',
+                                'RAC’s service centre uses Snowflake Cortex AI inside MAVIS',
+                                'The supplier case describes RAC’s MAVIS application combining information '
+                                'for call-handling staff using a data warehouse API and Cortex AI '
+                                'summaries. It reports a 30% call handling time reduction for the '
+                                'referenced workload. That observation is not transferable to other '
+                                'populations without evidence about case mix, period and quality.',
+                                'RAC breakdown-service operations; provider case quoting RAC personnel',
+                                'Delivering rapid insights to agents: MAVIS',
+                                (('Supplier-reported call handling time reduction', '30', '%'),)),
+                               ('r2-platform-snowflake-rac-cortex',
+                                'technology',
+                                'Cortex AI uses warehouse data to support an operational interface',
+                                'In the RAC case, Cortex summarises selected warehouse information exposed '
+                                'through an API rather than requiring call handlers to inspect separate '
+                                'systems. Context selection, personal data permissions and controls on '
+                                'incomplete summaries remain part of any comparable evaluation.',
+                                'RAC documented use of Snowflake Cortex',
+                                'MAVIS application architecture and RAC attribution',
+                                ())),
+ 'r2-platform-snowflake-forte': (('r2-platform-snowflake-forte-forte',
+                                  'partners',
+                                  'Forte uses Snowflake to supply insurance data marts',
+                                  'Snowflake’s case describes Forte moving reporting and data marts to '
+                                  'Snowflake for underwriting, claims and field applications. Existing '
+                                  'core system integration is distinguished from additional planned CRM, '
+                                  'document and claims system integration. The customer operates in '
+                                  'Cambodia; this cannot establish a UK deployment or buyer.',
+                                  'Forte Insurance; international supplier case with customer attribution',
+                                  'Deployment and next-stage integration sections',
+                                  ()),),
+ 'r2-platform-google-john-lewis2': (('r2-platform-google-john-lewis2-mesh',
+                                     'technology',
+                                     'John Lewis introduces Cloud Service Mesh in controlled waves',
+                                     'The case describes a platform-owned Kubernetes abstraction that uses '
+                                     'feature flags to enrol microservices into Cloud Service Mesh. '
+                                     'Platform workloads went first and teams could opt out. A similar '
+                                     'proposal needs to separate traffic policy change, workload readiness '
+                                     'and ownership of rollback.',
+                                     'John Lewis retail e-commerce platform; provider-hosted case',
+                                     'Microservice Manager and Cloud Service Mesh rollout section',
+                                     ()),),
+ 'r2-platform-aws-astrazeneca': (('r2-platform-aws-astrazeneca-assistant',
+                                  'partners',
+                                  'AstraZeneca deploys a Bedrock-based Development Assistant',
+                                  'AWS says AstraZeneca built separate agents for clinical, regulatory, '
+                                  'safety and quality domains on its 3DP drug development data platform. '
+                                  'The case reports movement into production and describes scaling and '
+                                  'expansion as ongoing. This does not establish clinical outcome gains or '
+                                  'a separate purchasing decision.',
+                                  'AstraZeneca R&D data operations; provider case with customer '
+                                  'attribution',
+                                  'Opportunity, Solution and Outcome sections',
+                                  ()),
+                                 ('r2-platform-aws-astrazeneca-data',
+                                  'operations',
+                                  'AstraZeneca’s existing data platform provides the task context',
+                                  'The case describes 3DP aligning data across clinical, regulatory, '
+                                  'quality and safety systems, and the assistant recording which tables '
+                                  'were consulted when a question was answered. This is evidence for a '
+                                  'bounded workflow design; it does not make generated results suitable '
+                                  'for unauthorised clinical decisions.',
+                                  'AstraZeneca R&D data platform and AI workflow',
+                                  'Solution, Drug Development Data Platform and transparency',
+                                  ())),
+ 'r2-platform-msft-vodafone': (('r2-platform-msft-vodafone-vodafone',
+                                'partners',
+                                'Vodafone tested Microsoft 365 Copilot with an early access cohort',
+                                'The case reports 300 participants and describes a plan to reach 68,000 '
+                                'employees globally. Legal document review is one reported use. Trial '
+                                'measures do not establish wider sustained adoption, a UK-only footprint, '
+                                'or a productivity improvement for VodafoneThree.',
+                                'Vodafone group; provider case with customer attribution',
+                                'Early access programme and expansion paragraphs',
+                                ()),),
+ 'r2-platform-msft-1stcentral': (('r2-platform-msft-1stcentral-motivo',
+                                  'partners',
+                                  'Motivo launches with a human escalation option',
+                                  'Microsoft describes 1st Central Group launching a motor product that '
+                                  'uses an assistant for purchase and selected policy changes. It uses 1st '
+                                  'Central’s FOCUS policy administration platform and retains insurance '
+                                  'specialists for exceptional cases. Claims support is planned, with no '
+                                  'completed claims roll-out or measured case-mix performance given.',
+                                  '1st Central Group, Motivo UK motor insurance launch',
+                                  'Product launch, 24-hour support and Michael Lee comments',
+                                  ()),),
+ 'r2-platform-msft-nvidia': (('r2-platform-msft-nvidia-frontier',
+                              'partners',
+                              'Microsoft and NVIDIA open a UK and Ireland software growth programme',
+                              'The announcement says established software teams can apply for technical '
+                              'training, commercial mentoring and introductions, with the first group '
+                              'expected in early 2027. This is an ecosystem development partnership. It is '
+                              'not a customer deployment, contract award or committed compute volume.',
+                              'Microsoft and NVIDIA; UK and Ireland software companies',
+                              'Programme launch and applicant selection',
+                              ()),),
+ 'r2-platform-msft-office': (('r2-platform-msft-office-footprint',
+                              'strategy',
+                              'Microsoft distinguishes office changes from UK compute deployment',
+                              'Microsoft sets an autumn 2028 timetable for a London office move and states '
+                              'its UK headquarters remain in Reading. It separately reports a live Acton '
+                              'data centre, construction in Newport and plans near Leeds. These are '
+                              'different property and operating milestones.',
+                              'Microsoft UK offices and selected data-centre sites',
+                              'Closer to customers and national infrastructure paragraphs',
+                              ()),),
+ 'r2-platform-cisco-united': (('r2-platform-cisco-united-workload',
+                               'technology',
+                               'United’s Secure Workload use is distinct from the WAN deployment',
+                               'Cisco describes United Airlines implementing Secure Workload to improve '
+                               'workload visibility and micro-segmentation across a hybrid multi-cloud '
+                               'environment. This is alongside Cisco SD-WAN for WAN operations. The two '
+                               'deployments address different control layers and do not establish uniform '
+                               'coverage of all airline sites.',
+                               'United Airlines hybrid cloud; vendor account with customer attribution',
+                               'Secure Workload and senior network engineering comments',
+                               ()),),
+ 'r2-platform-cisco-nestle': (('r2-platform-cisco-nestle-assurance',
+                               'technology',
+                               'Nestlé uses ThousandEyes for visibility across its WAN',
+                               'The case describes managing a central Cisco SD-WAN fabric and using '
+                               'ThousandEyes to trace performance across networks, clouds and providers. '
+                               'This is a separate assurance capability from running the WAN and from the '
+                               'firewall controls used by Nestlé.',
+                               'Nestlé global networks; Cisco case citing customer technical leaders',
+                               'Results, visibility and operational assurance',
+                               ()),),
+ 'r2-platform-cma-final': (('r2-platform-cma-final-competition',
+                            'market',
+                            'CMA identified UK cloud switching and multi-cloud competition barriers',
+                            'The CMA found significant market power at Microsoft and AWS alongside '
+                            'technical and commercial barriers to switching. It found Microsoft licensing '
+                            'reduced AWS and Google competitiveness for affected workloads. Its separate '
+                            '£10.5bn estimate covers UK IaaS and PaaS revenue in 2024; it cannot be added '
+                            'to Digital Sector GVA or treated as any supplier’s turnover.',
+                            'UK public cloud infrastructure market; CMA final decision in July 2025',
+                            'Executive summary paragraphs 36–37 and note 3',
+                            (('UK IaaS and PaaS revenue, 2024', '10.5', 'GBP billion'),)),)}
 
 PORTFOLIO = (('microsoft',
   'software-02',
@@ -922,7 +1309,99 @@ PORTFOLIO = (('microsoft',
   'Explore monitoring and limits across multiple AI models where runtime behaviour and charges need to be '
   'traced.',
   'Which systems are already the authorities for budgets and audit events, and how will bypass or '
-  'unexpected routing be identified?'))
+  'unexpected routing be identified?'),
+ ('databricks',
+  'data-01',
+  'Genie Credit context engine',
+  ('r2-platform-databricks-genie-fs-credit',),
+  'Commercial banking risk teams can review concentrations and exposure changes once their own policy '
+  'definitions are mapped.',
+  'Who approves loan and sector classification, and how will risk-grade metrics reconcile with existing '
+  'reports?'),
+ ('databricks',
+  'data-01',
+  'Genie Finance and Treasury context engine',
+  ('r2-platform-databricks-genie-fs-treasury',),
+  'Bank treasurers can explore controlled data on margin, liquidity or capital headroom within a '
+  'reconciled reporting boundary.',
+  'What is the authorised source for pricing or liquidity figures and where would an unreconciled output '
+  'be blocked?'),
+ ('databricks',
+  'data-02',
+  'Genie KYC and AML context engine',
+  ('r2-platform-databricks-genie-fs-aml',),
+  'Financial-crime operations can investigate the handling of alerts and case ageing while preserving '
+  'existing approval and review.',
+  'Which measures can investigators use, how are false positives audited, and who owns escalation '
+  'quality?'),
+ ('databricks',
+  'data-01',
+  'Genie Underwriting and Actuarial context engine',
+  ('r2-platform-databricks-genie-fs-underwriting',),
+  'Insurers can compare agreed technical measures with portfolio experience if reporting scope stays '
+  'consistent.',
+  'Which authoritative definitions and extracts are needed to compare pricing and loss measures without '
+  'duplication?'),
+ ('databricks',
+  'data-02',
+  'Genie Investment Research context engine',
+  ('r2-platform-databricks-genie-fs-investment',),
+  'Investment teams can test traceable research questions using licensed datasets and controlled position '
+  'data.',
+  'What may the team use as input, and how can a reviewer reproduce a profit-and-loss explanation?'),
+ ('snowflake',
+  'data-02',
+  'Cortex AI operational summaries over Snowflake data',
+  ('r2-platform-snowflake-rac-cortex',),
+  'Bring a bounded, verified dataset into adviser workflows without requiring staff to inspect '
+  'disconnected systems.',
+  'Which records may be summarised, what do advisers do when data is wrong or missing, and can response '
+  'quality be measured separately from speed?'),
+ ('google-cloud',
+  'network-01',
+  'Cloud Service Mesh adoption in staged cohorts',
+  ('r2-platform-google-john-lewis2-mesh',),
+  'Expose selected service workloads to shared mesh policy while keeping control over adoption and '
+  'rollback.',
+  'Which workload can prove mesh policy first, who owns enrolment controls, and how will unavailable '
+  'routes be detected?'),
+ ('aws',
+  'strategic-ai-first-transformation',
+  'Amazon Bedrock Agents for regulated research data',
+  ('r2-platform-aws-astrazeneca-assistant', 'r2-platform-aws-astrazeneca-data'),
+  'Prototype an analyst workflow over existing governed research datasets with table lineage and domain '
+  'checks.',
+  'What decisions remain with qualified reviewers, and what output validation must occur before scaling to '
+  'more research domains?'),
+ ('microsoft',
+  'data-02',
+  'Microsoft 365 Copilot colleague trial',
+  ('r2-platform-msft-vodafone-vodafone',),
+  'Test one or more staff cohorts on defined office tasks with secure inputs and measurable service '
+  'quality.',
+  'Can the cohort and task mix represent proposed users, and how will validated time savings translate to '
+  'a benefit?'),
+ ('microsoft',
+  'strategic-ai-first-transformation',
+  'Motor insurance self-service with human escalation',
+  ('r2-platform-msft-1stcentral-motivo',),
+  'Assess the interface between an existing policy administration system and a separately governed '
+  'customer assistant.',
+  'Which requests are safe for automation, which require specialist judgment, and how will a customer '
+  'reverse an incorrect change?'),
+ ('cisco',
+  'strategic-cybersecurity-resilience',
+  'Cisco Secure Workload micro-segmentation',
+  ('r2-platform-cisco-united-workload',),
+  'Examine hybrid workload segmentation separately from routing and network service changes.',
+  'Which workload policies can be safely applied to the known dependency map, and how are exceptions and '
+  'reversals controlled?'),
+ ('cisco',
+  'managed-01',
+  'Cisco ThousandEyes digital experience assurance',
+  ('r2-platform-cisco-nestle-assurance',),
+  'Check end-to-end visibility where applications depend on a WAN and multiple clouds or access providers.',
+  'Which failures must assurance detect and how does telemetry enter existing incident management?'))
 
 RELATIONSHIPS = (('r2-platform-sap-centrica-programme',
   'sap',
@@ -1007,5 +1486,90 @@ RELATIONSHIPS = (('r2-platform-sap-centrica-programme',
   'r2-platform-sap-btp-harrods',
   'Supplier case reference identifies products in use; timing and independent workload details unknown.',
   'engineering-02',
-  'Confirm which transactions and integration ownership are in scope.'))
+  'Confirm which transactions and integration ownership are in scope.'),
+ ('r2-platform-databricks-aon-genie',
+  'databricks',
+  'Aon',
+  '',
+  'r2-platform-databricks-genie-fs-aon',
+  'Attributed customer reports use. Additional agents are future plans; current contract scope unknown.',
+  'data-01',
+  'Confirm current workflows and approval boundaries with the Aon programme owner.'),
+ ('r2-platform-databricks-spdji-genie',
+  'databricks',
+  'S&P Dow Jones Indices',
+  '',
+  'r2-platform-databricks-genie-fs-indices',
+  'Customer attribution in provider launch describes governed use. No UK location or active procurement '
+  'inferred.',
+  'data-02',
+  'Which research and client service teams have the governed definitions in production?'),
+ ('r2-platform-databricks-standard-genie',
+  'databricks',
+  'The Standard',
+  '',
+  'r2-platform-databricks-genie-fs-standard',
+  'Existing underwriting and claims document extraction; further metrics work discussed as a next step.',
+  'data-02',
+  'Separate deployed extraction from any plan, buyer responsibility or contract for calculated metrics.'),
+ ('r2-platform-databricks-lseg-partner',
+  'databricks',
+  'LSEG',
+  '',
+  'r2-platform-databricks-genie-fs-lseg',
+  'Optional licensed market-data integration partnership. No common buyer or contract award disclosed.',
+  '',
+  'Confirm data entitlements separately before adding partner feeds to governed analysis.'),
+ ('r2-platform-snowflake-rac-mavis',
+  'snowflake',
+  'RAC',
+  '',
+  'r2-platform-snowflake-rac-rac',
+  'Supplier case with customer attribution. Call-handling deployment reported, comparison perimeter and '
+  'licence term unknown.',
+  'data-02',
+  'Check data responsibilities, quality measures and operating scope independently.'),
+ ('r2-platform-snowflake-forte-data',
+  'snowflake',
+  'Forte Insurance',
+  '',
+  'r2-platform-snowflake-forte-forte',
+  'Supplier case with attributed customer in Cambodia; future system integrations distinguished.',
+  'data-01',
+  'Which core and claims integrations are completed, and what local definition controls transfer to a UK '
+  'case?'),
+ ('r2-platform-aws-astrazeneca-assistant',
+  'aws',
+  'AstraZeneca',
+  '',
+  'r2-platform-aws-astrazeneca-assistant',
+  'Supplier reports a production use case, including customer attribution; wider R&D scope remains a plan.',
+  'strategic-ai-first-transformation',
+  'Verify deployment owners, human oversight, expansion and data residency independently.'),
+ ('r2-platform-microsoft-vodafone-copilot',
+  'microsoft',
+  'Vodafone',
+  '',
+  'r2-platform-msft-vodafone-vodafone',
+  'Supplier case with customer attribution, trial and planned expansion. Parent group scope only.',
+  'data-02',
+  'How much of the global rollout has completed and to which legal entities does it apply?'),
+ ('r2-platform-microsoft-1stcentral-motivo',
+  'microsoft',
+  '1st Central Group',
+  '',
+  'r2-platform-msft-1stcentral-motivo',
+  'Reported product launch, with selected purchase and policy tasks in initial scope. Claims automation '
+  'planned.',
+  'strategic-ai-first-transformation',
+  'Which safety, escalation and outcome measures establish performance across current policy '
+  'interactions?'),
+ ('r2-platform-microsoft-nvidia-launchpad',
+  'microsoft',
+  'NVIDIA',
+  'nvidia',
+  'r2-platform-msft-nvidia-frontier',
+  'Partner programme accepting early cohort applications; separate from a sale or supplier delivery.',
+  '',
+  'What skills, introductions and product deployment milestones have applicants actually received?'))
 

@@ -803,3 +803,118 @@ ROWS['r2-breadth-amd-estate'] = (
      'AMD group product estate', 'Corporate product description', ()),
 )
 RETRIEVED['r2-breadth-amd-estate'] = '2026-12-14T22:26:24Z'
+
+
+# Customer and product originals for the ecosystem follow-up.
+DOCUMENTS['r2-breadth-ecosystem-network'] = (
+    'Darktrace', 'https://www.darktrace.com/products/network', 'Darktrace offers hybrid network detection and response',
+    '', 'Original inspected 2026-12-14', "issuer_announcement",
+    '7ba5a93fa768e824a0b13cc48001c0df2ddef1785dd7e91b9a09c0cb93a2f176', 'https://www.darktrace.com/',
+    "Supplier-authored account. Scope and limitations retained.",
+)
+ORGANISATION_SOURCES['darktrace'] += ('r2-breadth-ecosystem-network',)
+ROWS['r2-breadth-ecosystem-network'] = (
+    ('r2-breadth-ecosystem-network', 'technology', 'Darktrace offers hybrid network detection and response',
+     'The Darktrace Hybrid Network page describes detection and response for network environments. Validate sensor coverage and response permissions before assuming it protects a specific estate.',
+     'Darktrace', 'Product page, Hybrid Network introduction', ()),
+)
+RETRIEVED['r2-breadth-ecosystem-network'] = '2026-12-14T22:35:25Z'
+
+DOCUMENTS['r2-breadth-ecosystem-cortex'] = (
+    'Palo Alto Networks', 'https://www.paloaltonetworks.com/cortex/cortex-xdr', 'Cortex XDR is positioned around endpoint detection and response',
+    '', 'Original inspected 2026-12-14', "issuer_announcement",
+    'c14cd86be9e5b0f0820164363244b1636acd2309db5fe1c7b687b245bd434523', 'https://www.paloaltonetworks.com/',
+    "Supplier-authored account. Scope and limitations retained.",
+)
+ORGANISATION_SOURCES['palo-alto-networks'] += ('r2-breadth-ecosystem-cortex',)
+ROWS['r2-breadth-ecosystem-cortex'] = (
+    ('r2-breadth-ecosystem-cortex', 'technology', 'Cortex XDR is positioned around endpoint detection and response',
+     'The product page describes Cortex XDR for endpoint security. Any wider integration, security response and monitoring scope should be checked on the specific deployment.',
+     'Palo Alto Networks', 'Product page, Cortex XDR introduction', ()),
+)
+RETRIEVED['r2-breadth-ecosystem-cortex'] = '2026-12-14T22:35:25Z'
+
+DOCUMENTS['r2-breadth-ecosystem-fortigate'] = (
+    'Fortinet', 'https://www.fortinet.com/products/next-generation-firewall', 'Fortinet offers FortiGate next-generation firewalls',
+    '', 'Original inspected 2026-12-14', "issuer_announcement",
+    '7fbffd464c09bf97919c2f9c721fe9abeb12a2a90540e78ad8c340e940b95f66', 'https://www.fortinet.com/',
+    "Supplier-authored account. Scope and limitations retained.",
+)
+ORGANISATION_SOURCES['fortinet'] += ('r2-breadth-ecosystem-fortigate',)
+ROWS['r2-breadth-ecosystem-fortigate'] = (
+    ('r2-breadth-ecosystem-fortigate', 'technology', 'Fortinet offers FortiGate next-generation firewalls',
+     'Fortinet describes FortiGate as its next-generation firewall product. Match appliance, services and management responsibility to the specific network before comparing an offer.',
+     'Fortinet', 'FortiGate product page, overview', ()),
+)
+RETRIEVED['r2-breadth-ecosystem-fortigate'] = '2026-12-14T22:35:25Z'
+
+DOCUMENTS['r2-breadth-ecosystem-sophos'] = (
+    'Sophos', 'https://www.sophos.com/en-us/products/endpoint-antivirus', 'Sophos Endpoint includes exploit mitigation and ransomware rollback',
+    '', 'Original inspected 2026-12-14', "issuer_announcement",
+    '3327bc1f14d0cddb069a7cb081e4e0e03a8bafe02fc6c2f3cbe3bbac18b38b3f', 'https://www.sophos.com/',
+    "Supplier-authored account. Scope and limitations retained.",
+)
+ORGANISATION_SOURCES['sophos'] += ('r2-breadth-ecosystem-sophos',)
+ROWS['r2-breadth-ecosystem-sophos'] = (
+    ('r2-breadth-ecosystem-sophos', 'technology', 'Sophos Endpoint includes exploit mitigation and ransomware rollback',
+     'Sophos Endpoint describes exploit mitigation and CryptoGuard rollback in its endpoint agent. A managed detection service is a different operating responsibility.',
+     'Sophos', 'Product page, endpoint agent and CryptoGuard', ()),
+)
+RETRIEVED['r2-breadth-ecosystem-sophos'] = '2026-12-14T22:35:25Z'
+
+DOCUMENTS['r2-breadth-ecosystem-cityfibre'] = (
+    'CityFibre', 'https://cityfibre.com/partners', 'CityFibre offers dark fibre and Ethernet to network partners',
+    '', 'Original inspected 2026-12-14', "issuer_announcement",
+    '3466616baf922c1fb5757950dee8df2c3a8ba705d461d4f182cf5863a14de53c', 'https://cityfibre.com/',
+    "Supplier-authored account. Scope and limitations retained.",
+)
+ORGANISATION_SOURCES['cityfibre'] += ('r2-breadth-ecosystem-cityfibre',)
+ROWS['r2-breadth-ecosystem-cityfibre'] = (
+    ('r2-breadth-ecosystem-cityfibre', 'technology', 'CityFibre offers dark fibre and Ethernet to network partners',
+     'CityFibre describes dark fibre and Ethernet as separate partner offers. It identifies local-authority, mobile and retail-provider roles among its partner groups, without naming a specific contracted customer in the catalogue.',
+     'CityFibre', 'Partners page, products and partner types', ()),
+)
+RETRIEVED['r2-breadth-ecosystem-cityfibre'] = '2026-12-14T22:35:25Z'
+
+DOCUMENTS['r2-breadth-ecosystem-lenovo'] = (
+    'Lenovo', 'https://www.lenovo.com/gb/en/servers-storage/servers/', 'Lenovo UK lists ThinkSystem data-centre servers',
+    '', 'Original inspected 2026-12-14', "issuer_announcement",
+    '9012dc9f031e9bcc13ccae03f20fa42eb2f765e248dcdbede8e4eb4329107455', 'https://www.lenovo.com/',
+    "Supplier-authored account. Scope and limitations retained.",
+)
+ORGANISATION_SOURCES['lenovo'] += ('r2-breadth-ecosystem-lenovo',)
+ROWS['r2-breadth-ecosystem-lenovo'] = (
+    ('r2-breadth-ecosystem-lenovo', 'technology', 'Lenovo UK lists ThinkSystem data-centre servers',
+     'The UK product page describes ThinkSystem data-centre servers, including rack options. This confirms an OEM product scope without identifying customers, operating partners or lead times.',
+     'Lenovo', 'UK server catalogue, rack servers', ()),
+)
+RETRIEVED['r2-breadth-ecosystem-lenovo'] = '2026-12-14T22:35:25Z'
+
+PORTFOLIO += (
+    ('darktrace', 'cyber-01', 'Darktrace Hybrid Network', ('r2-breadth-ecosystem-network',),
+     'Network detection and response across hybrid estates. Confirm sensors and policy authority.',
+     'Which network segments and encrypted paths remain invisible to current tools?'),
+    ('palo-alto-networks', 'cyber-01', 'Palo Alto Networks Cortex XDR', ('r2-breadth-ecosystem-cortex',),
+     'Supplier positions the product around endpoint security. Confirm data connectors and incident ownership.',
+     'What endpoint evidence would reduce triage time without widening sensor access?'),
+    ('sophos', 'strategic-cybersecurity-resilience', 'Sophos Endpoint with CryptoGuard', ('r2-breadth-ecosystem-sophos',),
+     'Endpoint agent product. Check rollback conditions, configuration and actual recovery coverage.',
+     'Which critical endpoints can be rolled back in an isolated restoration exercise?'),
+    ('fortinet', 'strategic-cybersecurity-resilience', 'Fortinet FortiGate next-generation firewalls', ('r2-breadth-ecosystem-fortigate',),
+     'Network firewall appliance or service scope is distinct from the overall Security Fabric architecture.',
+     'Which perimeter, branch and segmentation policies must the tender support?'),
+    ('lenovo', 'cloud-02', 'Lenovo ThinkSystem rack servers', ('r2-breadth-ecosystem-lenovo',),
+     'OEM server equipment. Check rack power, cooling, maintenance and partner delivery.',
+     'Which rack profile, workload and service window define the next validated server configuration?'),
+    ('dell', 'workplace-01', 'Dell PC as a Service', ('r2-customer-ccs-dell',),
+     'Supplier case illustrates an OEM and reseller delivery model. Check device and support terms for the intended customer.',
+     'Which fleet refresh cohorts warrant a price-per-device model and who controls return logistics?'),
+    ('cityfibre', 'network-01', 'CityFibre Ethernet Services', ('r2-breadth-ecosystem-cityfibre',),
+     'Partner Ethernet connectivity. Confirm resilience and service responsibility at the identified site.',
+     'Which connections require dedicated bandwidth and who owns escalation?'),
+    ('cityfibre', 'network-01', 'CityFibre Dark Fibre', ('r2-breadth-ecosystem-cityfibre',),
+     'Partner dark fibre. Separately investigate who supplies active equipment and runs the links.',
+     'Which routes justify self-managed optics and what physical diversity is evidenced?'),
+)
+RELATIONSHIPS += (
+)

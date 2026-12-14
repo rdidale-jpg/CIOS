@@ -1,6 +1,6 @@
 """UK Technology research batches projected through Flora's existing Source owner."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 from functools import cache
 from html import escape
@@ -63,18 +63,18 @@ def investigations(subject, offers=(), *, only_matches=False):
     from . import mundara_experience as x
     from .mundara_research_request import TWIN_PATHS
 
-    available = {offer.archetype: offer for offer in offers}
+    available = defaultdict(list)
+    for offer in offers:
+        available[offer.archetype].append(offer)
     cards = []
     for (_, provider, customer, customer_slug, _, status, capability, question), fact in live_relationships(subject):
-        provider_url = TECH + '/' + provider
-        if provider == 'arm':
-            provider_url = x.connected.ARM
+        provider_url = provider_path(provider)
         customer_url = TWIN_PATHS.get(customer_slug)
         customer_text = x._link(customer_url, customer) if customer_url else escape(customer)
-        offer = available.get(capability)
-        if only_matches and not offer:
+        options = available.get(capability, ())
+        if only_matches and not options:
             continue
-        match = f'<p>Relevant researched offer: {escape(offer.name)}.</p>' if offer else ''
+        match = ('<p>Relevant researched offers: ' + ', '.join(escape(offer.name) for offer in options) + '.</p>') if options else ''
         cards.append(f'<article><h3>{escape(fact["title"])}</h3><p>{customer_text} · '
                      f'{x._link(provider_url, x.PLACES[provider_url].title)} · {escape(status)}</p>'
                      f'<p>{escape(fact["summary"])}</p>{match}<p>{escape(question)}</p>'
@@ -86,6 +86,8 @@ def investigations(subject, offers=(), *, only_matches=False):
 
 
 def provider_path(key):
+    if key == 'bt':
+        return '/mundara/uk/telecommunications/bt'
     if key in {'arm', 'ibm', 'sopra-steria'} or sources(key):
         return TECH + '/' + key
     return '/industries/technology/experience/enterprise?' + urlencode({'enterprise': key})
@@ -130,4 +132,66 @@ def dashboard():
                        f'· {escape(row["identity_status"])}<details><summary>Open research gaps</summary><ul>'
                 + ''.join(f'<li>{escape(gap)}</li>' for gap in row['gaps']) + '</ul></details></li>')
         result += '</ul></details>'
-    return result
+    return result + retained_programmes(foundation)
+
+
+# A retained candidate can inform more than one operational role, or remain
+# evidence-only. These keys identify only existing research records.
+RETAINED_PROGRAMMES = {
+    'programme-67-1': ('bt-servicenow',),
+    'programme-67-2': ('dojo-equinix', 'dojo-aws', 'dojo-google', 'dojo-oracle'),
+    'programme-67-3': ('r2-deloitte-rolls-royce',),
+    'programme-67-4': (),
+    'programme-67-5': ('lloyds-microsoft', 'lloyds-google'),
+    'programme-67-6': ('r2-platform-oracle-lloyds-programme',),
+    'programme-67-7': ('sainsburys-microsoft',),
+    'programme-67-8': ('r2-platform-sap-centrica-programme',),
+    'programme-67-9': ('r2-accenture-boe-rtgs',),
+    'programme-67-10': ('r2-platform-salesforce-heathrow-programme',),
+    'programme-67-11': ('r2-breadth-quantexa-hsbc',),
+    'programme-67-12': ('r2-breadth-quantexa-standard-chartered',),
+    'programme-67-13': ('r2-capgemini-bentley',),
+    'programme-202-1': ('easyjet-contact',),
+    'programme-202-2': ('r2-tcs-aviva',),
+    'programme-202-3': ('r2-infosys-bp',),
+    'programme-202-4': ('r2-equal-experts-hmrc',),
+    'programme-202-5': ('dwp-hpe',),
+    'programme-202-6': ('ccs-dell',),
+    'programme-213-1': ('r2-platform-snowflake-aviva-programme',),
+    'programme-213-2': ('r2-platform-databricks-rolls-royce-programme',),
+    'programme-213-3': ('r2-breadth-crowdstrike-berkeley',),
+    'programme-213-4': ('r2-breadth-rubrik-harbour',),
+    'programme-213-5': ('r2-breadth-rubrik-manchester',),
+    'programme-213-6': ('r2-breadth-rubrik-scotland',),
+    'programme-213-7': ('r2-platform-nvidia-imperial-research',),
+    'programme-213-8': (),
+    'programme-222-1': ('natwest-openai',),
+    'programme-222-2': ('barclays-anthropic',),
+    'programme-222-3': ('r2-tcs-anthropic',),
+    'programme-222-4': ('r2-tcs-anthropic',),
+    'programme-222-5': ('dsit-deepmind',),
+    'nhs-sbs-oracle': ('nhs-sbs-oracle',),
+    'quantum-collaboration': ('r2-breadth-quantinuum-rolls-royce', 'r2-breadth-riverlane-rolls-royce'),
+}
+
+RETAINED_GAPS = {
+    'programme-67-4': 'Supplier case retained as a Computacenter finding. Genesys has no provider identity in the original directory.',
+    'programme-213-8': 'Fujitsu names several customers without assigning programme, scope or dates to each. No individual relationship inferred.',
+}
+
+
+def retained_programmes(foundation):
+    active = {record[0] for record, _ in live_relationships()}
+    result = []
+    for candidate in foundation['relationships']:
+        key = candidate['key']
+        current = active.intersection(RETAINED_PROGRAMMES[key])
+        status = ('Current R2 research evidence' if current else
+                  RETAINED_GAPS.get(key, 'Current R2 evidence unavailable; retained candidate status applies.'))
+        if current and key == 'programme-222-4':
+            status += '. Diligenta use was planned within the same TCS alliance; it is not a separate award.'
+        result.append('<li>' + escape(candidate['customer'] + ' · ' + candidate['participants'])
+                      + ' · ' + escape(status) + '</li>')
+    return ('<details><summary>34 retained programme candidates</summary>'
+            '<p>Programme reconciliation preserves each candidate and separates coverage from canonical acceptance.</p>'
+            '<ul>' + ''.join(result) + '</ul></details>')

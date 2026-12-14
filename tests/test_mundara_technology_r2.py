@@ -43,6 +43,9 @@ def test_owner_lifecycle_withdrawal_reaches_both_relationship_ends(web):
     assert not published_evidence('uk-digital-sector')
     assert not published_evidence('servicenow')
     assert not offers.available('servicenow')
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': []})
+    assert not published_evidence('uk-digital-sector')
+    assert not published_evidence('servicenow')
 
 
 def test_release_pins_bind_exact_originals_without_duplicate_claim_ids():
@@ -53,6 +56,10 @@ def test_release_pins_bind_exact_originals_without_duplicate_claim_ids():
     assert len(set(identifiers)) == len(identifiers)
     assert len({row[0] for row in r2.RELATIONSHIPS}) == len(r2.RELATIONSHIPS)
     assert all(row[4] in identifiers for row in r2.RELATIONSHIPS)
+    foundation, _ = r2.technology.load()
+    assert {row['key'] for row in foundation['providers']} == set(r2.providers())
+    assert {row['key'] for row in foundation['relationships']} == set(r2.RETAINED_PROGRAMMES)
+    assert set().union(*map(set, r2.RETAINED_PROGRAMMES.values())) <= {row[0] for row in r2.RELATIONSHIPS}
     for slug in r2.providers():
         intended = [row[2] for row in r2.PROPOSITIONS if row[0] == slug]
         existing = {row.name for row in offers.available(slug).values()}
@@ -73,4 +80,8 @@ def test_r2_offer_is_only_a_personal_selection(web, actor):
     assert save('offers', selected_offer_ids=offer_id, offer_portfolio='') == 303
     assert resolve_commercial_mission(actor[3]).selected_offer_ids == (offer_id,)
     assert save('offers', selected_offer_ids='research:sap:forged', offer_portfolio='') == 422
+    assert resolve_commercial_mission(actor[3]).selected_offer_ids == (offer_id,)
+
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': []})
+    assert offer_id not in web('/mundara/profile?section=offers')[1]
     assert resolve_commercial_mission(actor[3]).selected_offer_ids == (offer_id,)

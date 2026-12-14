@@ -121,7 +121,7 @@ def perspective(slug, view, topic=None):
         offers = available(slug)
         body += ('<h2>Public propositions</h2><p>Buyer roles and outcomes are hypotheses. '
                  'Only a workspace approver can authorise an offer.</p>')
-        body += ''.join(f'<article><h3>{e(item.name)}</h3>{detail(item, matched=True)}</article>'
+        body += ''.join(f'<article><h3>{e(item.name)}</h3>{detail(item, matched=not item.sources[0].startswith("r2-"))}</article>'
                         for item in offers.values()) or '<p>No eligible offers.</p>'
         body += x._link('/mundara/profile?section=offers', 'Choose personal offers in My Profile')
     if slug not in SUPPLIERS:

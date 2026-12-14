@@ -42,7 +42,7 @@ PLACES = {
     **{connected.TECH+'/'+key: Place(label, 'warm-technology', connected.TECH, '', enterprise=True)
        for key, label in connected.SUPPLIERS.items()},
     **{connected.TECH+'/'+key: Place(row['label'], 'warm-technology', connected.TECH, '', enterprise=True)
-       for key, row in mundara_r2.providers().items() if key not in {'arm', *connected.SUPPLIERS}},
+       for key, row in mundara_r2.providers().items() if key not in {'arm', 'bt', *connected.SUPPLIERS}},
     connected.ARM: Place('Arm', 'warm-technology', connected.TECH, '', enterprise=True),
     connected.GOV: Place('Central Government', 'warm-government', ROOT, ''),
     connected.DEFRA: Place('Defra', 'warm-government', connected.GOV, '', enterprise=True),
@@ -727,8 +727,20 @@ def render(path, view='landscape', topic=None):
             main = economics(district=topic) + main
         elif topic in {None, 'economics'}:
             main = economics(view) + main
-    if place.enterprise and view == 'opportunities' and place.parent != connected.TECH:
-        main += mundara_r2.investigations(path.rsplit('/', 1)[-1])
+        if view != 'landscape':
+            main += '<p>' + _link(_topic_url('landscape', 'enterprises', path), 'Browse the Technology provider directory') + '</p>'
+    if place.enterprise and view == 'opportunities' and (place.parent != connected.TECH or path == connected.ARM):
+        slug = path.rsplit('/', 1)[-1]
+        if path == connected.ARM:
+            from .mundara_suppliers import available, detail
+            offers = available(slug).values()
+            if offers:
+                main += '<section><h2>Researched Arm propositions</h2>' + ''.join(
+                    f'<article><h3>{e(item.name)}</h3>{detail(item, matched=False)}</article>' for item in offers
+                ) + '</section>'
+            main += mundara_r2.investigations(slug, offers)
+        else:
+            main += mundara_r2.investigations(slug)
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view)
         if briefing:
