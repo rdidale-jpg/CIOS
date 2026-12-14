@@ -136,8 +136,14 @@ def _available(headers, industry=''):
 def panel(headers, industry=''):
     from .mundara_experience import _link
 
+    from .mundara_profile import relevance, resolve_commercial_mission
+    mission = resolve_commercial_mission(headers)
+    rows = list(_available(headers, industry))
+    if mission:
+        rows.sort(key=lambda item: -relevance(mission, enterprise_reference(item[0]).name,
+                                              item[1]['title'], item[1]['problem'], industry))
     cards = []
-    for slug, row, fact in _available(headers, industry):
+    for slug, row, fact in rows:
         identifier = row['id']
         action = ''
         try:

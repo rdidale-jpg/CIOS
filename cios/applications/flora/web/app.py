@@ -862,8 +862,8 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                     elif self.path.endswith('/revoke'):
                         mundara_users.revoke(self.headers, one(values, 'colleague'))
                     else:
-                        mundara_profile.save(self.headers, values)
-                self._redirect(mundara_users.PATH if admin else mundara_profile.PATH)
+                        destination = mundara_profile.save(self.headers, values)
+                self._redirect(mundara_users.PATH if admin else destination)
                 return
             capability = mutation_capability(self.path)
             if self.path in {'/mundara/workspace/research/submit', '/mundara/workspace/growth/accept'} or re.fullmatch(

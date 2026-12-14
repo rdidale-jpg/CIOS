@@ -155,3 +155,22 @@
 .storyboard-section dt{font-weight:650}
 .storyboard-section dd{margin:0 0 8px;white-space:pre-wrap;overflow-wrap:anywhere}
 .storyboard-section summary{min-height:44px;align-content:center}
+
+.profile-form{display:grid;gap:1rem;max-width:42rem;margin:1.2rem 0}
+.profile-form label{display:grid;gap:.35rem}
+.profile-form input:not([type=checkbox]),.profile-form select{width:100%;min-width:0;min-height:44px;padding:.6rem;border:1px solid #a6b9a7;border-radius:6px;background:#fffdf6;color:inherit;font:inherit}
+.profile-form label:has(input[type=checkbox]){display:flex;align-items:center;gap:.65rem;min-height:44px}
+.profile-form input[type=checkbox]{flex:none}
+.profile-form small{color:#5b6c5f}
+.profile-choices{max-height:24rem;overflow:auto}
+.profile-actions{display:flex;flex-wrap:wrap;gap:.65rem}
+.profile-actions button{min-height:44px;font:inherit;padding:.55rem .9rem;border:1px solid #a6b9a7;border-radius:6px;background:#e9eee4;color:#173e32}
+.profile-actions button:first-child{background:#173e32;color:#fffdf6}
+.mundara-welcome{max-width:62rem;margin:1.5rem auto;padding:clamp(1rem,4vw,2.5rem);background:#fffdf6;border:1px solid #d1dbcc;border-radius:14px}
+.mundara-welcome label{display:block}
+.mundara-welcome input{display:block;width:100%;min-height:44px;font:inherit;padding:.65rem;margin:.25rem 0 .9rem}
+.mundara-welcome button,.mundara-welcome a{min-height:44px}
+.mundara-welcome button{font:inherit}
+.welcome-links{display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;margin-top:1rem}
+
+.profile-form [hidden]{display:none}

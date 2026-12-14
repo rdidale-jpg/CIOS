@@ -148,10 +148,13 @@ def _market_rows(sector, active=False):
                                and row.deadline >= date.today().isoformat()))]
 
 
-def _market_list(sector, active=False):
+def _market_list(sector, active=False, mission=None):
     from .mundara_commercial import url as public_url
 
     rows = _market_rows(sector, active)
+    if mission:
+        from .mundara_profile import relevance
+        rows.sort(key=lambda item: -relevance(mission, item[1].industry, item[1].title))
     items = []
     for key, row in rows:
         tab = {'programme': 'programmes', 'award': 'new', 'partnership': 'new'}.get(row.kind, 'buying')
@@ -372,6 +375,8 @@ def render(query, headers):
     view, q = _query(query)
     state = offers.snapshot(headers=headers)
     editable = _may_edit(headers)
+    from .mundara_profile import growth_preferences, resolve_commercial_mission
+    mission = resolve_commercial_mission(headers)
     company_name = state['selected']['organisation'] if state['selected'] else 'Your authorised workspace'
     assessor = state['selected'] and state['user_id'] in state['selected']['approvers']
     industry = q.get('industry', '')
@@ -380,6 +385,9 @@ def render(query, headers):
     if industry and industry not in industries and view != 'discover':
         raise ValueError('Industry unavailable')
     current_offers = {row['id']: row for row in state['offers'] if row['current']}
+    if mission:
+        preferred_offers = set(mission.selected_offer_ids)
+        current_offers = dict(sorted(current_offers.items(), key=lambda pair: 'workspace:'+pair[0] not in preferred_offers))
     if offer_filter and offer_filter not in current_offers:
         raise PermissionError('Offer unavailable')
     available_filters = {key: q[key] for key in ('industry', 'offer_filter') if q.get(key)}
@@ -423,7 +431,7 @@ def render(query, headers):
         main += ('<p>Shows records you own.</p>' if scope=='personal' else '<p>Shows records you are authorised to see in this workspace.</p>')
         if focus == '0':
             sector = INDUSTRY_KEYS.get(industry, '')
-            main += _market_list(sector, active=True)
+            main += _market_list(sector, active=True, mission=mission)
         else:
             main += _pipeline(pipeline)
         main += '<p>'+x._link('/flora/sales/pipeline','Open protected Pipeline')+'</p>'
@@ -432,14 +440,14 @@ def render(query, headers):
         if state['employers'] or state['owner']:
             main += '<details><summary>Company and reviewer settings</summary>'+company(state,headers)+'</details>'
     elif view == 'home':
-        main = '<p>Create preference. Convert to contract.</p>' + _dashboard(data, available_filters)
+        main = growth_preferences(headers) + _dashboard(data, available_filters)
         if editable:
-            main += '<p>' + _link('setup', 'My Profile · Company and offers') + '</p>'
+            main += '<p>' + x._link('/mundara/profile', 'My Profile') + '</p>'
     elif view in {'shape', 'pursue'}:
         from .mundara_growth_capture import intake_panel, panel
         sector = INDUSTRY_KEYS.get(industry, '')
         if view == 'shape' and focus == '0':
-            main = _market_list(sector)
+            main = _market_list(sector, mission=mission)
         elif view == 'shape' and focus == '2':
             main = _pipeline([row for row in personal if row['stage'] in PHASE_STAGES['shape']])
         elif view == 'pursue' and focus == '0':

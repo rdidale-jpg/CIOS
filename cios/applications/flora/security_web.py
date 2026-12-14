@@ -59,7 +59,8 @@ def auth_get(handler, path):
             request = (f'<p><a href="mailto:{escape(address, quote=True)}">Request access</a></p>'
                        if re.fullmatch(r'[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+', address)
                        else '<p>Contact your Mundara workspace owner to request access.</p>')
-            handler._html(page('Register', '<p>Mundara Alpha is invitation only. Open the invitation in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Sign in</a>'))
+            from .mundara_welcome import page as welcome_page
+            handler._html(welcome_page('Request access', '<p>Mundara Alpha is invitation only. If you already have an invitation, open the link in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Back to sign in</a>','/auth/register'))
             return
         if path in PASSWORD_LINKS or path == '/auth/forgot-password':
             if not external:
@@ -88,7 +89,8 @@ def auth_get(handler, path):
                              'if(standard)form.elements.access_token.value=access;'
                              'if(custom)field.value=hash;'
                              'if(!form.hidden)document.getElementById("link-status").hidden=true;})();</script>')
-            handler._html(page(title,content),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
+            from .mundara_welcome import page as welcome_page
+            handler._html(welcome_page(title,content+'<p><a href="/auth/sign-in">Back to sign in</a></p>', path),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
             return
         if external and path == '/auth/enroll':
             handler._html(page('Sign in','<p>Use your individual account.</p><a href="/auth/sign-in">Sign in</a>'),status=404)
@@ -109,9 +111,12 @@ def auth_get(handler, path):
                 title='Sign in'
                 fields='<label>Account identifier<input name="user_id" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><p><a href="/auth/enroll">Use a private enrollment token</a></p>'
                 target='/auth/sign-in'
-                if external:
-                    fields='<p>Explore public intelligence freely. Sign in for your private workspace.</p><label>Email<input type="email" name="user_id" maxlength="254" autocomplete="username" required></label><label>Password<input type="password" name="password" maxlength="1024" autocomplete="current-password" required></label><p><a href="/auth/forgot-password">Forgot your password?</a></p>'
-            handler._html(page(title,form(target,csrf,fields,title)),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
+            if external:
+                from .mundara_welcome import signin
+                document = signin(csrf)
+            else:
+                document = page(title,form(target,csrf,fields,title))
+            handler._html(document,set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
         elif path == '/auth/workspace':
             csrf=cookie_token(handler.headers,CSRF_COOKIE)
             choices=store.choices(cookie_token(handler.headers))
@@ -160,7 +165,8 @@ def auth_post(handler,path):
     csrf=one(fields,'csrf')
     if path == '/auth/forgot-password':
         store.request_password_recovery(one(fields,'email'),os.getenv('FLORA_PUBLIC_ORIGIN',''),cookie_token(handler.headers,PREAUTH),csrf)
-        handler._html(page('Check your email','<p>If an account can receive a reset email, it will arrive shortly.</p><a href="/auth/sign-in">Back to sign in</a>'),
+        from .mundara_welcome import page as welcome_page
+        handler._html(welcome_page('Check your email','<p>If an account can receive a reset email, it will arrive shortly.</p><a href="/auth/sign-in">Back to sign in</a>','/auth/forgot-password'),
                       set_cookie=session_cookie('',PREAUTH,0))
     elif path in PASSWORD_LINKS:
         access = one(fields, 'access_token') if 'access_token' in fields else ''

@@ -100,18 +100,18 @@ def test_owner_invites_and_two_colleagues_stay_isolated(web, actor, provider, mo
     try:
         assert web(origin)[0] == 403
         assert web('/mundara/profile')[0] == 200
-        assert 'Target enterprises' in web('/mundara/profile')[1]
+        assert 'About me' in web('/mundara/profile')[1]
         assert 'My Opportunities' in web('/mundara/uk')[1]
         values = dict(csrf=csrf, executive_role='Sales Director', organisation='Isolated colleague',
                       offer_portfolio='Cloud', capabilities='Migration', industries='Banking',
                       enterprises='Lloyds', geography='UK', interests='Investment', preferred_landing='explore')
         assert web('/mundara/profile/save', values)[0] == 303
-        assert 'value="Investment"' in web('/mundara/profile')[1]
+        assert 'value="Investment"' in web('/mundara/profile?section=display')[1]
         from cios.applications.flora.mundara_profile import landing
-        assert landing(actor[3]) == '/mundara/uk'
+        assert landing(actor[3]) == '/mundara/profile?section=about'
         values['interests'] = 'Payments'
         assert web('/mundara/profile/save', values)[0] == 303
-        assert 'value="Payments"' in web('/mundara/profile')[1]
+        assert 'value="Payments"' in web('/mundara/profile?section=display')[1]
         status, _, pursuit = web('/mundara/workspace/growth/accept', dict(csrf=csrf, intake='personal',
             enterprise='lloyds', title='Isolated colleague pursuit', question='What should we investigate?',
             reference='Private test reference'))
@@ -140,3 +140,40 @@ def test_owner_invites_and_two_colleagues_stay_isolated(web, actor, provider, mo
         store.set_provider_password('revoked-'+subject, 'invite', PASSWORD, pre, pre_csrf)
     assert store.resolve(colleagues[1][2]).workspace == colleagues[1][1]
     assert web('/mundara/uk', authenticated=False)[0] == 200
+
+
+def test_guided_profile_saves_sections_and_preserves_landing(web, actor):
+    from cios.applications.flora.mundara_profile import LANDINGS, landing
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission
+
+    def save(section, intent='save', **values):
+        current = resolve_commercial_mission(actor[3])
+        version = str(current.version if current else 0)
+        return web('/mundara/profile/save', dict(section=section, profile_version=version, intent=intent, **values))
+
+    assert landing(actor[3]) == '/mundara/profile'
+    about = dict(display_name_preference='Test sales user', primary_country='United Kingdom',
+                 job_title='Director', work_profile='Sales leadership')
+    assert save('about', 'later', **about)[2] == LANDINGS['growth']
+    assert landing(actor[3]).endswith('section=about')
+    assert 'Test sales user' in web('/mundara/profile')[1]
+    assert save('about', **about)[2].endswith('section=organisation')
+    assert save('organisation', employer='Declared supplier', organisation_reference='')[0] == 303
+    assert save('offers', offer_portfolio='A personal proposition')[0] == 303
+    assert save('display', industries='Aviation', technology_subindustries='', enterprises='easyJet',
+                priority_accounts='easyJet', geography='United Kingdom', interests='Fleet',
+                editorial_preferences='Investment')[0] == 303
+    values = dict(commercial_objective='Build accounts', target_opportunity_value='GBP 1 million',
+                  commercial_horizon='12 months', account_focus='Aviation', preferred_landing='growth')
+    assert save('ambitions', **values)[2] == LANDINGS['growth']
+    assert landing(actor[3]) == LANDINGS['growth']
+    assert save('ambitions', **{**values, 'preferred_landing':'news'})[0] == 303
+    assert landing(actor[3]) == LANDINGS['news']
+    assert save('organisation', employer='Changed supplier', organisation_reference='')[0] == 403
+    assert save('organisation', employer='Changed supplier', organisation_reference='', confirm_employer='yes')[0] == 303
+    updated = resolve_commercial_mission(actor[3])
+    assert updated.employer == 'Changed supplier'
+    assert not updated.offer_portfolio and 'offers' not in updated.profile_sections
+    assert updated.industries == ('Aviation',)
+    assert 'Test sales user' not in web('/mundara/profile', authenticated=False)[1]
+    assert web('/mundara/profile?section=unavailable')[0] in {403, 404}

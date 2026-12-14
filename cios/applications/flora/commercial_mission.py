@@ -122,6 +122,15 @@ class CommercialMission:
     technology_delivery_specialisms: tuple[str, ...] = ()
     offer_library_employer_id: str = ""
     preferred_landing: str = ""
+    display_name_preference: str = ""
+    primary_country: str = ""
+    job_title: str = ""
+    work_profile: str = ""
+    organisation_reference: str = ""
+    target_opportunity_value: str = ""
+    editorial_preferences: tuple[str, ...] = ()
+    selected_offer_ids: tuple[str, ...] = ()
+    profile_sections: tuple[str, ...] = ()
 
     @property
     def operational_status(self) -> str:
@@ -152,10 +161,12 @@ class CommercialMission:
                  ("industries", "enterprises", "offer_portfolio", "competitors", "partners", "geography",
                   "interests", "named_accounts", "campaigns", "target_customers", "priority_accounts",
                   "excluded_accounts", "relevant_business_units", "objectives", "strategic_propositions",
-                  "delivery_constraints", "technology_subindustries", "technology_delivery_specialisms")}
+                  "delivery_constraints", "technology_subindustries", "technology_delivery_specialisms",
+                  "editorial_preferences", "selected_offer_ids", "profile_sections")}
         return cls(user_id=user_id, **scalar, **lists,
                    **{k: str(value.get(k) or "") for k in ("mission_name", "account_focus", "commercial_horizon",
-                      "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment", "preferred_landing")},
+                      "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment", "preferred_landing", "display_name_preference",
+                      "primary_country", "job_title", "work_profile", "organisation_reference", "target_opportunity_value")},
                    show_unvalued_opportunities=bool(value.get("show_unvalued_opportunities", False)),
                    inspection_depth=str(value.get("inspection_depth") or "executive-to-evidence"),
                    authority_status=str(value.get("authority_status") or "human-supplied operational context"),
@@ -206,7 +217,9 @@ def save_commercial_mission(headers: Any, value: dict[str, Any]) -> CommercialMi
     # Older profile forms do not submit Sprint A supplier preferences. Preserve
     # those additive fields unless a caller explicitly replaces them.
     previous = profiles.get(user_id) or {}
-    value = {**{k: previous[k] for k in ('technology_subindustries', 'technology_delivery_specialisms', 'offer_library_employer_id', 'preferred_landing')
+    value = {**{k: previous[k] for k in ('technology_subindustries', 'technology_delivery_specialisms', 'offer_library_employer_id', 'preferred_landing', 'display_name_preference', 'primary_country',
+                                              'job_title', 'work_profile', 'organisation_reference', 'target_opportunity_value',
+                                              'editorial_preferences', 'selected_offer_ids', 'profile_sections')
                 if k in previous}, **value}
     mission = CommercialMission.from_dict(user_id, value)
     if not all((mission.executive_role, mission.commercial_objective)):
@@ -215,12 +228,15 @@ def save_commercial_mission(headers: Any, value: dict[str, Any]) -> CommercialMi
         "industries", "enterprises", "geography", "technology_subindustries", "technology_delivery_specialisms",
         "offer_portfolio", "competitors", "partners", "strategic_propositions", "delivery_constraints",
         "interests", "named_accounts", "campaigns", "target_customers", "priority_accounts",
-        "excluded_accounts", "relevant_business_units", "objectives")}
+        "excluded_accounts", "relevant_business_units", "objectives",
+        "editorial_preferences", "selected_offer_ids", "profile_sections")}
     profiles[user_id].update({name: getattr(mission, name) for name in (
         "executive_role", "commercial_objective", "mission_name", "account_focus", "commercial_horizon",
         "opportunity_horizon", "required_opportunity_maturity", "minimum_evidence_state", "speculative_treatment",
         "show_unvalued_opportunities", "inspection_depth", "authority_status", "supplied_by",
-        "context_id", "version", "employer", "offer_library_employer_id", "preferred_landing")})
+        "context_id", "version", "employer", "offer_library_employer_id", "preferred_landing",
+        "display_name_preference", "primary_country", "job_title", "work_profile",
+        "organisation_reference", "target_opportunity_value")})
     profiles[user_id]['workspace_id'] = context.workspace
     _profile_audit(headers, path, context, profiles[user_id])
     atomic_write_json(path, profiles)

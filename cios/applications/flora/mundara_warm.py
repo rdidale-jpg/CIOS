@@ -156,6 +156,10 @@ def editorial(edition='weekly', story_id=None):
         for key,caption in edition_options
     )
     primary = f'<nav class="eng-edition-tabs" aria-label="Intelligence editions">{options}</nav>'
+    mission = x.personal_mission()
+    if mission:
+        from .mundara_profile import relevance
+        rows.sort(key=lambda row: -relevance(mission, row.sector, row.title, row.summary))
     if rows:
         lead, *secondary = rows
         feature = (f'<article class="eng-lead-column">{x._art(lead.art)}'
@@ -246,6 +250,11 @@ def gallery(selection):
     coverage = selection.get('coverage','')
     displayed = [r for r in rows if (not domain or r[2]==domain) and (not coverage or r[3]==coverage)
                  and find.casefold() in ' '.join((*r,GALLERY_TARGETS.get(r[0],('','',''))[2])).casefold()]
+
+    mission = x.personal_mission()
+    if mission:
+        from .mundara_profile import relevance
+        displayed.sort(key=lambda row: -relevance(mission, *row, *GALLERY_TARGETS.get(row[0], ())))
 
     def options(values, current):
         return ''.join(f'<option value="{e(key,quote=True)}"{" selected" if key==current else ""}>{e(label)}</option>' for key,label in values)
@@ -460,31 +469,29 @@ PREFERENCES = """
 """
 
 
-def profile(headers=None):
-    sections = ''.join(f'<section id="{title.lower().replace(" ","-") if title!="News preferences" else "news"}"><h2>{e(title)}</h2><p>{e(desc)}</p>{x._link(url,"Open "+title.lower())}</section>'
-                       for title,desc,url in PROFILE_SECTIONS[3:])
+def profile(headers=None, section=None):
     from .access import require_capability
-    from .mundara_profile import fields
+    from .mundara_profile import PATH, SECTIONS, fields, unfinished
+    from .commercial_mission import resolve_commercial_mission
     from .mundara_users import owner
-    extras = ''
-    if headers:
-        try:
-            require_capability(headers, 'commercial_context.edit')
-            extras = fields(headers) + '<p><a href="/auth/sign-out">Sign out</a></p>'
-        except PermissionError:
-            pass
-        try:
-            owner(headers)
-            extras += '<p><a href="/mundara/manage-users">Manage Users</a></p>'
-        except PermissionError:
-            pass
-    body = extras + '<p>Personal records and changes are available through the protected workspace. Reading preferences apply in this tab, with an option to remember them on this browser.</p><section id="news"><h2>Reading preferences</h2>'+PREFERENCES+'</section>'+'<div class="profile-list">'+sections+'</div>'
-    return x._document('My Profile',x._warm_banner('Personal workspace')+_workspace('My commercial profile',body,[
-        (PROFILE,'My Profile',True),(PROFILE+'#news','Reading preferences',False),
-        ('/flora/sales/pipeline','My saved pursuits',False),(OPPORTUNITIES+'?tab=buying','Buying activity',False),
-        (GALLERY,'Explore industries',False),
-    ]),PROFILE,warm=True)
-
+    try:
+        require_capability(headers or {}, 'commercial_context.view')
+    except PermissionError:
+        body = '<p>Sign in to manage your preferences.</p>'+x._link('/auth/sign-in','Sign in')
+        return x._document('My Profile', x._warm_banner('Personal workspace')+_panel('My Profile',body), PATH,warm=True)
+    mission = resolve_commercial_mission(headers)
+    active = section or unfinished(mission) or 'about'
+    body = fields(headers, active)
+    body += '<details><summary>Account settings</summary><p><a href="/auth/sign-out">Sign out</a></p>'
+    try:
+        owner(headers)
+        body += '<p><a href="/mundara/manage-users">Manage Users</a></p>'
+    except PermissionError:
+        pass
+    body += '</details>'
+    links = [(PATH+'?section='+key, title, key == active) for key, (title, _) in SECTIONS.items()]
+    return x._document('My Profile',x._warm_banner('Personal workspace')+
+                       _workspace('My Profile',body,links,label='My Profile'),PATH,warm=True)
 
 
 def serve(path, selection, headers=None):
@@ -493,7 +500,7 @@ def serve(path, selection, headers=None):
     if path in {OPPORTUNITIES, commercial.GROWTH}:
         return opportunities(selection)
     if path == PROFILE:
-        return profile(headers)
+        return profile(headers, selection.get("section"))
     if path == '/mundara/scenarios':
         return x.workbench(path, selection.get('cost','1'), selection.get('context'), selection.get('back','landscape'))
     view = selection.get('view','landscape')

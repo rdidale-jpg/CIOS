@@ -141,6 +141,13 @@ from contextlib import contextmanager
 from contextvars import ContextVar
 
 _SIGNED_IN = ContextVar('mundara_authenticated_navigation', default=False)
+_NAV_HEADERS = ContextVar('mundara_preference_headers', default=None)
+
+
+def personal_mission():
+    from .commercial_mission import resolve_commercial_mission
+    headers = _NAV_HEADERS.get()
+    return resolve_commercial_mission(headers) if headers else None
 
 
 @contextmanager
@@ -151,9 +158,11 @@ def navigation(headers):
     except (PermissionError, OSError):
         authenticated = False
     token = _SIGNED_IN.set(authenticated)
+    preferences = _NAV_HEADERS.set(headers if authenticated else None)
     try:
         yield
     finally:
+        _NAV_HEADERS.reset(preferences)
         _SIGNED_IN.reset(token)
 
 
@@ -162,7 +171,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     if growth_url or _SIGNED_IN.get():
         links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'))
     else:
-        links += (('/auth/sign-in', 'Sign in'), ('/auth/register', 'Register'))
+        links += (('/auth/sign-in', 'Sign in'),)
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'

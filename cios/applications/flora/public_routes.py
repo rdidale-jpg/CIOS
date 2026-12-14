@@ -76,7 +76,7 @@ def public_route_catalog(include_owner_inspection=False):
     add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost','context','back'))
     add((OPPORTUNITIES, GROWTH), 'mundara_commercial', 'Public research and protected workspace links only', ('tab', 'industry', 'record'))
     add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story'))
-    add((PROFILE,), 'mundara_workbench', 'Neutral configuration and public research navigation')
+    add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
     technology_reading_paths = ('','/district','/participants','/enterprise','/operating-model')
@@ -226,6 +226,10 @@ def _request_target(target, catalog):
                 if (selection.get('cost','1') not in experience.COST_SHOCKS
                         or selection.get('context',experience.ROOT) not in experience.PLACES
                         or not experience.valid_back(selection.get('context',experience.ROOT),selection.get('back','landscape'))):
+                    return False
+            if parts.path == warm.PROFILE:
+                from .mundara_profile import SECTIONS
+                if selection.get('section') not in (None, *SECTIONS):
                     return False
             if parts.path == warm.EDITION:
                 if selection.get('period','weekly') not in warm.EDITIONS or selection.get('story') not in (None,*warm.STORY_IDS):
