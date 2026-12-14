@@ -46,7 +46,7 @@ def landing(headers):
 def organisations():
     from .mundara_experience import PLACES, Place, connected
     from .research_intelligence.technology import load
-    result = {route: place for route, place in PLACES.items() if place.enterprise}
+    result = {route: place for route, place in PLACES.items() if place.enterprise and route.rsplit('/', 1)[-1] not in connected.SUPPLIERS}
     data, _ = load()
     for row in data['providers']:
         if row['label'].casefold() in {place.title.casefold() for place in result.values()}:
@@ -67,6 +67,9 @@ def offer_choices(headers):
     catalogue.update({'workspace:'+row['id']: (row['content']['name'], 'Authorised workspace offers', employer_matches)
                       for row in state['offers'] if row['current'] and row['eligible']
                       and row['state'] == 'employer_approved'})
+    from .mundara_suppliers import suggestions
+    for key, offer in suggestions(mission).items():
+        catalogue[key] = (offer.name, 'Researched propositions', False)
     return catalogue
 
 
@@ -112,8 +115,12 @@ def fields(headers, section=None):
         body += '<p>Match an organisation or enter its name yourself. This is a personal declaration.</p>'
         place = organisations().get(values.get('organisation_reference'))
         if place:
+            from .mundara_connections import TECH, SUPPLIERS
             from .mundara_experience import PLACES, _art
             route = e(values['organisation_reference'], quote=True)
+            for slug, label in SUPPLIERS.items():
+                if place.title == label:
+                    route = TECH + '/' + slug
             description = place.detail if values['organisation_reference'].startswith('/industries/technology/providers?') else ''
             from .live.source_registry import enabled_sources
             sources = enabled_sources(place.title)
@@ -470,6 +477,9 @@ def _display(values):
 def _offers(headers, values):
     from collections import defaultdict
 
+    from .mundara_suppliers import suggestions, detail
+    research = suggestions(resolve_commercial_mission(headers))
+    proposed = []
     chosen = set(values.get('selected_offer_ids', ()))
     families = defaultdict(list)
     selected, employer = [], []
@@ -479,6 +489,11 @@ def _offers(headers, values):
         if key.startswith('workspace:'):
             label += ' · Employer-approved in your workspace'
         row = _choice('selected_offer_ids', key, label, key in chosen)
+        if key in research:
+            row += detail(research[key], matched=key in chosen)
+            if key not in chosen:
+                proposed.append(row)
+                continue
         has_employer_offers |= approved
         if key in chosen:
             selected.append(row)
@@ -490,7 +505,9 @@ def _offers(headers, values):
                      for family in sorted(families))
     if has_employer_offers and not employer:
         empty = '<p>All eligible organisation offers are already selected.</p>'
-    return ('<section><h3>Selected offers</h3>'+(''.join(selected) or '<p>No offers selected.</p>')+'</section>'
+    proposals = ('<section><h3>Public research suggestions</h3><p>Choose what you sell. Only your preferences change.</p>'
+                 + ''.join(proposed) + '</section>') if proposed else ''
+    return (proposals + '<section><h3>Selected offers</h3>'+(''.join(selected) or '<p>No offers selected.</p>')+'</section>'
             '<section><h3>My organisation’s suggested offers</h3>'+(''.join(employer) or empty)+'</section>'
             '<details><summary>Browse other offers</summary><div class="profile-filter">'
             + _find_choices('Find an offer') + f'<div class="profile-choices">{browse}</div></div></details>'

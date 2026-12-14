@@ -485,6 +485,7 @@ def profile(headers=None, section=None):
     body += '<details><summary>Account settings</summary><p><a href="/auth/sign-out">Sign out</a></p>'
     try:
         owner(headers)
+        body = '<p><a href="/mundara/twins">Twin Dashboard</a></p>' + body
         body += '<p><a href="/mundara/manage-users">Manage Users</a></p>'
     except PermissionError:
         pass

@@ -178,3 +178,317 @@ ROWS = {
          (('Total labour resource', 108000, 'reported'), ('Network energy use reduction', 6, '%'))),
     ),
 }
+
+# Supplier research, R1. Preserve the separate retrieval date for this batch.
+DOCUMENTS.update({'r1-ib': ('IBM',
+           'https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS',
+           'IBM Q3 results • segment results',
+           '2026-10-21',
+           'Q3 2026',
+           'issuer_results',
+           '7fff8783a66711edbb27f272bf924b97fc25154fa59ad0ee916dd1a84be4d40f',
+           'https://newsroom.ibm.com/',
+           'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+           'carry inspection date only.'),
+ 'r1-accounts': ('IBM United Kingdom Limited',
+                 'https://find-and-update.company-information.service.gov.uk/company/00741598/filing-history/MzUzNTI0Njg2N2FkaXF6a2N4/document',
+                 'IBM United Kingdom Limited • FY2025 strategic report pp 2–4',
+                 '2026-08-03',
+                 'FY2025',
+                 'regulatory_filing',
+                 'cca1f9d9b469cef7a415005b067fe53392357cd50071d3ba97d522f5fddc775e',
+                 'https://find-and-update.company-information.service.gov.uk/',
+                 'First-party factual review. Publication dates for filings refer to filing date. Undated '
+                 'pages carry inspection date only.'),
+ 'r1-aws': ('IBM',
+            'https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks',
+            'IBM and AWS • Transformation Group launch',
+            '2026-12-09',
+            '2026-12-09',
+            'issuer_announcement',
+            'f6328838467de12a09bd9804e0aa4732af9a85b683e7e065da240831592a3e56',
+            'https://newsroom.ibm.com/',
+            'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+            'carry inspection date only.'),
+ 'r1-sbi': ('IBM',
+            'https://www.ibm.com/case-studies/state-bank-of-india',
+            'IBM • State Bank of India case study',
+            None,
+            'March 2022',
+            'issuer_announcement',
+            '47ca51b8659128dc711feeea0717bd51f5e2dbd7a93529bec1d334263f387fbd',
+            'https://www.ibm.com/',
+            'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+            'carry inspection date only.'),
+ 'r1-sc': ('Sopra Steria Group',
+           'https://www.soprasteria.com/about-us',
+           'Sopra Steria • Group overview',
+           None,
+           'Undated page inspected 14 December 2026',
+           'issuer_announcement',
+           '9b5f659c1a2e046a287b8e0b86381caf24621208edf92b3e5020b412a67290d9',
+           'https://www.soprasteria.com/',
+           'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+           'carry inspection date only.'),
+ 'r1-sop': ('Sopra Steria Group',
+            'https://www.soprasteria.com/docs/librariesprovider2/sopra-steria-corporate/finance/cp-fi/29102026_sop_q326-revenues_eng.pdf',
+            'Sopra Steria Q3 revenue',
+            '2026-10-29',
+            'Q3 2026',
+            'issuer_results',
+            '33aa2c35ba8136ff538a3b478ada2b5941dc08dcc73eb2c2f61003af29e51f1d',
+            'https://www.soprasteria.com/',
+            'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+            'carry inspection date only.'),
+ 'r1-gov': ('Sopra Steria Group',
+            'https://www.soprasteria.com/docs/librariesprovider2/sopra-steria-corporate/finance/cp-fi/08122026_sopra_steria_governance_en.pdf',
+            'Board announcement • governance',
+            '2026-12-08',
+            '2026-12-08',
+            'issuer_announcement',
+            '3bc9442d0eea6825153cf9f4a73eff5bc5b839b586b76c75b5b7d9dcd41c8e16',
+            'https://www.soprasteria.com/',
+            'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+            'carry inspection date only.'),
+ 'r1-sa': ('Sopra Steria Limited',
+           'https://find-and-update.company-information.service.gov.uk/company/04077975/filing-history/MzUyNzMxODUyNGFkaXF6a2N4/document',
+           'Sopra Steria Limited • FY2025 strategic report pp 2–6',
+           '2026-06-19',
+           'FY2025',
+           'regulatory_filing',
+           'dcd886b6d93103aa75ddfe7ff0fc50e215122b9af60138d57369c5a5b280e9b2',
+           'https://find-and-update.company-information.service.gov.uk/',
+           'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+           'carry inspection date only.'),
+ 'r1-psc': ('Companies House',
+            'https://find-and-update.company-information.service.gov.uk/company/08460577/persons-with-significant-control',
+            'Companies House • Shared Services Connected Ltd (08460577)',
+            None,
+            'Undated page inspected 14 December 2026',
+            'regulatory_filing',
+            '92af126c03b9cfe526ca753f859c58e729b9fb94915d893ae968d13e53f9a804',
+            'https://find-and-update.company-information.service.gov.uk/',
+            'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+            'carry inspection date only.'),
+ 'r1-clients': ('SSCL',
+                'https://sscl.com/our-clients/',
+                'SSCL • clients',
+                None,
+                'Undated page inspected 14 December 2026',
+                'issuer_announcement',
+                '05df634e9525095670946076ef9f55abe19167abc65ea592379ef3ebfb8d3dfd',
+                'https://sscl.com/',
+                'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+                'carry inspection date only.'),
+ 'r1-ss': ('SSCL',
+           'https://www.sscl.com/',
+           'SSCL • services',
+           None,
+           'Undated page inspected 14 December 2026',
+           'issuer_announcement',
+           '75416c648ad6516dc10b5e72015c832d072bfe09ff0583e6deeb5a351011056e',
+           'https://www.sscl.com/',
+           'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+           'carry inspection date only.'),
+ 'r1-nhs': ('NHS SBS',
+            'https://www.sbs.nhs.uk/about/',
+            'NHS Shared Business Services • about',
+            None,
+            'Undated page inspected 14 December 2026',
+            'issuer_announcement',
+            '4c7c7a186fa31da753a0b1cc08fd576b63ac0160f7c7964a0a969a37a7d8c1f7',
+            'https://www.sbs.nhs.uk/',
+            'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+            'carry inspection date only.'),
+ 'r1-fa': ('NHS SBS',
+           'https://www.sbs.nhs.uk/services/finance-and-accounting/fa-and-ep2p-service/',
+           'NHS SBS • finance and accounting',
+           None,
+           'Undated page inspected 14 December 2026',
+           'issuer_announcement',
+           'a95d496e4ee7ae0d1d85f426d8023f0059892b023a5218a61236ded3ba712f94',
+           'https://www.sbs.nhs.uk/',
+           'First-party factual review. Publication dates for filings refer to filing date. Undated pages '
+           'carry inspection date only.')})
+ORGANISATION_SOURCES.update({'ibm': ('r1-ib', 'r1-accounts', 'r1-aws', 'r1-sbi'),
+ 'sopra-steria': ('r1-sc', 'r1-sop', 'r1-gov', 'r1-sa', 'r1-psc', 'r1-clients', 'r1-ss', 'r1-nhs', 'r1-fa')})
+ROWS.update({'r1-ib': (('r1-ib',
+            'finance',
+            'IBM • Group and segments',
+            'International Business Machines Corporation (NYSE IBM) reported $17.1bn revenue in Q3 2026 under '
+            'chair, president and CEO Arvind Krishna. Software ($7.8bn) includes Red Hat hybrid cloud, data '
+            'and automation. Infrastructure ($3.7bn) includes IBM Z and support. IBM Consulting ($5.3bn) spans '
+            'Strategy and Technology and Intelligent Operations. Consulting was flat as reported but grew 2% '
+            'at constant currency. These are selected segments, not an exhaustive reconciliation.',
+            'IBM • Group and segments',
+            'IBM Q3 results • segment results',
+            ()),),
+ 'r1-accounts': (('r1-accounts',
+                  'finance',
+                  'IBM • UK entity',
+                  'IBM United Kingdom Limited (00741598) is a subsidiary of International Business Machines '
+                  'Corporation. FY2025 revenue rose 10.7% to £3,370.7m, while operating profit fell from '
+                  '£99.7m to £65.5m. Infrastructure profitability weighed on gross margin. The company cites '
+                  'price, technical innovation, trust and service as competitive factors. These figures cover '
+                  'this company, not UK Consulting.',
+                  'IBM • UK entity',
+                  'IBM United Kingdom Limited • FY2025 strategic report pp 2–4',
+                  ()),),
+ 'r1-aws': (('r1-aws',
+             'strategy',
+             'IBM Consulting • delivery and partners',
+             'IBM identifies Mohamad Ali as head of Consulting. Joint teams with AWS plan to modernise core '
+             'systems and apply auditable agents to regulated operations using technologies including Amazon '
+             'Bedrock. Quantum Safe Transformation Services on AWS targets cryptography migration. Southwest '
+             'Gas describes modernisation and resilience work, not adoption of every new service.',
+             'IBM Consulting • delivery and partners',
+             'IBM and AWS • Transformation Group launch',
+             ()),),
+ 'r1-sbi': (('r1-sbi',
+             'technology',
+             'IBM • banking delivery',
+             'IBM describes State Bank of India’s digital platform using API Connect, App Connect and MQ and '
+             'lists IBM Consulting among solution components. This historical Indian reference supports an '
+             'integration capability, not a UK customer claim.',
+             'IBM • banking delivery',
+             'IBM • State Bank of India case study',
+             ()),),
+ 'r1-sc': (('r1-sc',
+            'market',
+            'Sopra Steria • identity',
+            'Sopra Steria Group is listed on Euronext Paris (SOP). Its group identity does not identify the '
+            'supplier on a UK purchase order.',
+            'Sopra Steria • identity',
+            'Sopra Steria • Group overview',
+            ()),),
+ 'r1-sop': (('r1-sop',
+             'finance',
+             'Sopra Steria • Group and UK reporting',
+             'Q3 2026 Group revenue was €1,420.1m, up 4.3% organically. The UK reporting unit contributed '
+             '€232.3m, up 8.2% organically against a weak comparator. NHS SBS and next-generation business '
+             'process services grew. Management expected a weaker Q4 comparison. The release names Rajesh '
+             'Krishnamurthy as CEO at the time.',
+             'Sopra Steria • Group and UK reporting',
+             'Sopra Steria Q3 revenue • pp 1–2',
+             ()),),
+ 'r1-gov': (('r1-gov',
+             'people',
+             'Sopra Steria • succession',
+             'The board chaired by Pierre Pasquier announced Rajesh Krishnamurthy’s immediate departure. Éric '
+             'Pasquier takes interim executive management. Hervé Forestier is due to become Group CEO by 12 '
+             'May 2027. Check the effective appointment before attributing decisions to him.',
+             'Sopra Steria • succession',
+             'Board announcement • governance',
+             ()),),
+ 'r1-sa': (('r1-sa',
+            'finance',
+            'Sopra Steria • UK economics',
+            'Sopra Steria Limited (04077975) is a UK trading and holding company. FY2025 turnover fell to '
+            '£436.398m from £462.979m and profit before tax to £35.830m from £70.695m. Management cites '
+            'contract completions, platform investment and delays. These entity accounts cover a different '
+            'perimeter and period from the UK reporting unit.',
+            'Sopra Steria • UK economics',
+            'Sopra Steria Limited • FY2025 strategic report pp 2–6',
+            ()),
+           ('r1-sa-delivery',
+            'operations',
+            'Sopra Steria • UK delivery',
+            'The company reports a Defra cloud award, continued work on National Highways’ traffic information '
+            'service and migration of over 22 clients to its ServiceNow platform. It describes Microsoft, AWS '
+            'and Salesforce practices and public spending constraints on consulting through Sopra Steria Next. '
+            'The award does not establish an open procurement.',
+            'Sopra Steria • UK delivery',
+            'Sopra Steria Limited • FY2025 strategic report pp 3, 6',
+            ())),
+ 'r1-psc': (('r1-psc',
+             'partners',
+             'SSCL • control',
+             'Sopra Steria Limited is registered as controlling at least 75% of shares and votes in Shared '
+             'Services Connected Ltd. The register threshold alone does not give an exact stake.',
+             'SSCL • control',
+             'Companies House • Shared Services Connected Ltd (08460577)',
+             ()),),
+ 'r1-clients': (('r1-clients',
+                 'partners',
+                 'SSCL • public services',
+                 'SSCL lists the Metropolitan Police Service and Construction Industry Training Board among '
+                 'its customers. Confirm contract scope and expiry separately.',
+                 'SSCL • public services',
+                 'SSCL • clients',
+                 ()),),
+ 'r1-ss': (('r1-ss',
+            'operations',
+            'SSCL • delivery',
+            'Shared Services Connected Ltd trades as SSCL and provides public sector finance, HR, payroll, '
+            'procurement and pension administration.',
+            'SSCL • delivery',
+            'SSCL • services',
+            ()),),
+ 'r1-nhs': (('r1-nhs',
+             'partners',
+             'NHS SBS • joint venture',
+             'NHS Shared Business Services describes a joint venture involving the Department of Health and '
+             'Social Care and Sopra Steria. Confirm the legal counterparty and procurement route independently '
+             'of SSCL.',
+             'NHS SBS • joint venture',
+             'NHS Shared Business Services • about',
+             ()),),
+ 'r1-fa': (('r1-fa',
+            'technology',
+            'NHS SBS • finance',
+            'NHS SBS markets finance and electronic purchase-to-pay services and describes reconciliation '
+            'automation with NCL and UiPath. This is a delivery reference, not a universal technology '
+            'requirement.',
+            'NHS SBS • finance',
+            'NHS SBS • finance and accounting',
+            ()),)})
+
+DOCUMENTS['r1-io'] = (
+    'Companies House', 'https://find-and-update.company-information.service.gov.uk/company/00741598/officers',
+    'IBM United Kingdom Limited • Current officers', None, 'Register inspected 14 December 2026',
+    'regulatory_filing', '9b898977a25121d08da53bd87cec6cd32071ac3c004b5d605aad53f9ac8ee142',
+    'https://find-and-update.company-information.service.gov.uk/', 'Selected corporate roles only.',
+)
+ORGANISATION_SOURCES['ibm'] += ('r1-io',)
+ROWS['r1-io'] = (
+    ('r1-io', 'people', 'IBM United Kingdom Limited • Statutory accountability',
+     'The register lists Leon Butler (appointed 8 January 2025) and Andrew Baldwin (1 June 2026) among active directors. A board appointment does not establish Consulting sales or contract authority.',
+     'IBM United Kingdom Limited', 'Officers • active directors', ()),
+)
+
+DOCUMENTS['r1-so'] = (
+    'Companies House', 'https://find-and-update.company-information.service.gov.uk/company/04077975/officers',
+    'Sopra Steria Limited • Current officers', None, 'Register inspected 14 December 2026',
+    'regulatory_filing', '5588bc4200b12bea9e6b8df29590564c97fd5e43dca595a7dbc0bb371adbf9af',
+    'https://find-and-update.company-information.service.gov.uk/', 'Selected corporate roles only.',
+)
+ORGANISATION_SOURCES['sopra-steria'] += ('r1-so',)
+ROWS['r1-so'] = (
+    ('r1-so', 'people', 'Sopra Steria Limited • Statutory accountability',
+     'The register lists Mark Hildreth (appointed 1 April 2026) and Craig Wilson (1 July 2026) among active directors. Confirm delegation separately for subsidiaries and joint ventures.',
+     'Sopra Steria Limited', 'Officers • active directors', ()),
+)
+
+ROWS['r1-sa'] += (
+    ('r1-sa-finance-services', 'partners', 'Sopra Steria Financial Services Limited',
+     'The UK parent identifies this subsidiary in its financial services business and reports expanding platform-based debt management into remediation during 2025. Verify the regulated entity and permission scope before discussing delivery.',
+     'UK financial services subsidiary', 'FY2025 strategic report p 2', ()),
+)
+
+RETRIEVED = {
+    'r1-ib': '2026-12-14T19:54:01Z',
+    'r1-accounts': '2026-12-14T19:54:44Z',
+    'r1-aws': '2026-12-14T19:54:01Z',
+    'r1-sbi': '2026-12-14T19:54:43Z',
+    'r1-sc': '2026-12-14T19:54:22Z',
+    'r1-sop': '2026-12-14T19:54:03Z',
+    'r1-gov': '2026-12-14T19:54:02Z',
+    'r1-sa': '2026-12-14T19:55:22Z',
+    'r1-psc': '2026-12-14T19:55:11Z',
+    'r1-clients': '2026-12-14T19:54:22Z',
+    'r1-ss': '2026-12-14T19:54:01Z',
+    'r1-nhs': '2026-12-14T19:54:43Z',
+    'r1-fa': '2026-12-14T19:55:12Z',
+    'r1-io': '2026-12-14T20:03:15Z',
+    'r1-so': '2026-12-14T20:03:15Z',
+}

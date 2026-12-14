@@ -166,7 +166,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         try:
             private_mundara = parsed.path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
                 r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path)
-            if parsed.path == '/mundara/manage-users':
+            if parsed.path in {'/mundara/manage-users', '/mundara/twins'}:
                 from cios.applications.flora.mundara_users import owner
                 allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))
             elif private_mundara:
@@ -194,6 +194,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 else:
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
+            elif parsed.path == '/mundara/twins':
+                from cios.applications.flora.mundara_dashboard import render
+                self._html(render(self.headers))
             elif parsed.path == '/mundara/manage-users':
                 from cios.applications.flora.mundara_users import render
                 self._html(render(self.headers))

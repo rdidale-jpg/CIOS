@@ -39,6 +39,8 @@ PLACES = {
     TELECOM: Place('Telecommunications', 'warm-telecom', ROOT, '/visual-v2/pestle?market=GB&factor=technological'),
     connected.BT: Place('BT Group', 'warm-telecom', TELECOM, '', enterprise=True),
     connected.TECH: Place('Technology', 'warm-technology', ROOT, ''),
+    **{connected.TECH+'/'+key: Place(label, 'warm-technology', connected.TECH, '', enterprise=True)
+       for key, label in connected.SUPPLIERS.items()},
     connected.ARM: Place('Arm', 'warm-technology', connected.TECH, '', enterprise=True),
     connected.GOV: Place('Central Government', 'warm-government', ROOT, ''),
     connected.DEFRA: Place('Defra', 'warm-government', connected.GOV, '', enterprise=True),
@@ -703,6 +705,9 @@ def render(path, view='landscape', topic=None):
                 context.append(('Technology provider directory', _topic_url(view, 'enterprises', path), 'Browse eight districts and their participants'))
             if context:
                 main += '<h2>Economic context</h2>' + _deck(context)
+    elif path.rsplit('/', 1)[-1] in connected.SUPPLIERS:
+        from .mundara_suppliers import perspective
+        title, main, desk = perspective(path.rsplit('/', 1)[-1], view)
     elif path == ROOT:
         title, main, desk = _country(view, topic)
     elif path == TELECOM:

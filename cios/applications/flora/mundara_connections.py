@@ -7,6 +7,7 @@ from .mundara_views import ROOT
 from .research_intelligence.technology_views import DESCRIPTIONS, LABELS
 
 TECH = ROOT + '/technology'
+SUPPLIERS = {'ibm': 'IBM', 'sopra-steria': 'Sopra Steria'}
 ARM = TECH + '/arm'
 GOV = ROOT + '/central-government'
 DEFRA = GOV + '/defra'
@@ -70,6 +71,8 @@ def directory(topic):
     for provider in providers:
         key = provider['key']
         url = ARM if key == 'arm' else '/industries/technology/experience/enterprise?' + urlencode({'enterprise': key})
+        if key in SUPPLIERS:
+            url = TECH + '/' + key
         rows.append('<li>' + _link(url, provider['label']) + '</li>')
     title = LABELS[district] if district else 'Provider directory'
     intro = '<p>' + escape(DESCRIPTIONS[district]) + '</p>' if district else ''

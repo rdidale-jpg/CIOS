@@ -11,10 +11,11 @@ from .security import verified_service_read, verified_service_write
 
 PATH = '/mundara/workspace/research'
 PERSPECTIVES = ('landscape', 'inside', 'forces', 'opportunities')
-TWIN_PATHS = {'lloyds': '/mundara/uk/banking/lloyds', 'easyjet': '/mundara/uk/aviation/easyjet',
+TWIN_PATHS = {**{key: twins.TECH+'/'+key for key in twins.SUPPLIERS},
+              'lloyds': '/mundara/uk/banking/lloyds', 'easyjet': '/mundara/uk/aviation/easyjet',
               'arm': twins.ARM, 'bt': twins.BT, 'defra': twins.DEFRA,
               'national-grid': '/mundara/uk/energy/national-grid'}
-PUBLIC_LABELS = {'arm': 'Arm', 'bt': 'BT', 'defra': 'Defra', 'national-grid': 'National Grid'}
+PUBLIC_LABELS = {**twins.SUPPLIERS, 'arm': 'Arm', 'bt': 'BT', 'defra': 'Defra', 'national-grid': 'National Grid'}
 NEXT_STATUS = {'Awaiting review': 'Under review', 'Under review': 'Researching', 'Researching': 'Disposed'}
 
 
@@ -137,3 +138,25 @@ def submit(form, headers):
     if pursuit:
         selectors['pursuit'] = pursuit
     return PATH+'?'+urlencode(selectors)
+
+
+@verified_service_read('commercial_context.view')
+def progress_counts(headers):
+    """Count only this actor's non-pursuit questions in the selected employer."""
+    from collections import Counter
+    actor = offers._actor(headers)
+    envelope = offers._load()
+    employer = offers._selected(envelope, actor)
+    records = envelope['users'][offers._key(actor)].get('research_requirements', {})
+    result = Counter()
+    for row in records.values():
+        slug = row.get('enterprise_slug')
+        if (slug in TWIN_PATHS and not row.get('pursuit_id') and row['owner_id'] == actor.user_id
+                and row['employer_id'] == employer['id'] and row['workspace_id'] == actor.workspace):
+            try:
+                _, identifier, _ = _scope(headers, slug, 'commercial_context.view', '')
+            except PermissionError:
+                continue
+            if identifier == row['enterprise_id'] and row['perspective'] in PERSPECTIVES:
+                result[slug, row['perspective'], row['status']] += 1
+    return result

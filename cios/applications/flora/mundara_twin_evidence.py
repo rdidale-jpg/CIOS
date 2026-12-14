@@ -128,10 +128,11 @@ def _published_source(key, current):
     publisher, url, title, published, period, category, revision, home, notes = document
     if (url, revision) not in current:
         return ()
+    retrieved = additional.RETRIEVED.get(key, additional.ACQUIRED)
     source = {
         'url': url, 'retrieval_url': url, 'title': title, 'publisher': publisher,
         'publication_date': published, 'publication_date_evidence': 'Official publication',
-        'reporting_period': period, 'retrieved_at': additional.ACQUIRED if recent else '2026-12-11T14:13:00Z',
+        'reporting_period': period, 'retrieved_at': retrieved if recent else '2026-12-11T14:13:00Z',
         'reviewed_by': 'Mundara source inspection', 'review_notes': notes,
         'source_category': category, 'document_identity': {'version': revision},
         'retention': 'minimal_facts_and_provenance', 'retained_form': 'minimal_facts_and_provenance',
@@ -148,7 +149,7 @@ def _published_source(key, current):
     link = additional.PUBLIC_LINKS.get(key, default_link)
     return tuple({
         'id': identifier, 'topic': topic, 'title': heading, 'summary': summary,
-        'period': period, 'perimeter': perimeter, 'date': published, 'url': link,
+        'period': period, 'perimeter': perimeter, 'date': published or period, 'retrieved': source['retrieved_at'][:10], 'url': link,
         'publisher': publisher, 'source_title': title, 'locator': locator,
         'revision': revision,
         'metrics': [{'label': label, 'value': value, 'unit': unit} for label, value, unit in metrics],
