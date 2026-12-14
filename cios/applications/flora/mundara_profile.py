@@ -171,7 +171,7 @@ def save(headers, form):
         valid = bool(values['employer'])
         employer = resolve_employer_context(headers)
         old = employer.organisation if employer else prior.get('employer','')
-        if old and (old != values['employer'] or (prior.get('organisation_reference') and prior['organisation_reference'] != ref)):
+        if valid and old and (old != values['employer'] or (prior.get('organisation_reference') and prior['organisation_reference'] != ref)):
             if form.get('confirm_employer') != ['yes']:
                 raise ValueError('Confirm the employer change before saving')
             values.update(selected_offer_ids=(), offer_portfolio=(), offer_library_employer_id='')
@@ -186,6 +186,10 @@ def save(headers, form):
         if valid and (not employer or old != values['employer']):
             save_employer_context(headers, {'organisation': values['employer'],
                                             'version': employer.version+1 if employer else 1})
+        if not valid:
+            # A deferred empty field cannot erase the existing employer context.
+            values.pop('employer')
+            values.pop('organisation_reference')
     elif key == 'offers':
         selected = form.get('selected_offer_ids', [])
         if len(selected) > 100 or len(set(selected)) != len(selected) or not set(selected) <= offer_choices(headers).keys():
@@ -198,7 +202,8 @@ def save(headers, form):
     if valid and form['intent'][0] == 'save':
         completed.add(key)
     elif not valid:
-        completed.discard(key)
+        if key != 'organisation':
+            completed.discard(key)
         if form['intent'][0] == 'save':
             raise ValueError('Complete this section or choose Finish later')
     saved = save_commercial_mission(headers, {
