@@ -214,6 +214,13 @@ MUNDARA_PRODUCT_CUTS = (
 
 
 def mundara_predecessor(root, path, current):
+    # R1 adds one GET beside Manage Users using the identical owner check.
+    # Match the entire dispatcher and require its exact pre-R1 predecessor.
+    if (path == 'cios/applications/flora/web/app.py'
+            and sha256(current).hexdigest() == '7d7d666051787b42da0e42950c1a96497cda2e3621eb03fa45c73b2108861856'):
+        current = subprocess.check_output(
+            ['git', 'show', '9878c560f721492068ef4df3002a31a28127af8d:' + path], cwd=root)
+        assert sha256(current).hexdigest() == '04d523d7afb69a1472416ae42dbd93d21a7f7516a174d168d3341dfea314b8fc'
     # Match only the exact Welcome remediation transaction and route cut.
     remediation_pins = {
         'cios/applications/flora/security_store.py': 'c12d19bdef265a29329fc6d6c418e67be484d9be7ff2cc67c8ba1ee0a7777ce2',
