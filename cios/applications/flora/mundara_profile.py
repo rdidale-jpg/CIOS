@@ -100,9 +100,13 @@ def fields(headers, section=None):
         body += '<p>Match an organisation or enter its name yourself. This is a personal declaration.</p>'
         place = organisations().get(values.get('organisation_reference'))
         if place:
-            from .mundara_experience import PLACES
-            body += (f'<p>{e(PLACES[place.parent].title)}</p><a href="{e(values["organisation_reference"],quote=True)}">'
-                     'Inspect the organisation and its sources</a>')
+            from .mundara_experience import PLACES, _art
+            route = e(values['organisation_reference'], quote=True)
+            body += (f'<article class="profile-recognition">{_art(place.art)}<div>'
+                     f'<h3>{e(place.title)}</h3><p>{e(PLACES[place.parent].title)}</p>'
+                     f'<a href="{route}">Inspect the organisation and its sources</a></div></article>')
+        elif values.get('employer'):
+            body += '<p>No researched organisation has been linked. Your declaration is saved as personal context.</p>'
     if key == 'offers':
         body += '<p>Catalogue suggestions and personal propositions are separate from employer-approved offers.</p>'
     inputs = ''.join(_field(field, values) for field in keys if field != 'selected_offer_ids')
@@ -154,7 +158,7 @@ def save(headers, form):
             raise ValueError('Choose an available country and work profile')
         valid = all(values[f] for f in ('display_name_preference','primary_country','work_profile'))
         if values['work_profile']:
-            values['executive_role'] = values['work_profile']
+            values['executive_role'] = prior.get('executive_role') or values['work_profile']
     elif key == 'organisation':
         ref = values['organisation_reference']
         if ref:
@@ -170,6 +174,13 @@ def save(headers, form):
                 raise ValueError('Confirm the employer change before saving')
             values.update(selected_offer_ids=(), offer_portfolio=(), offer_library_employer_id='')
             completed.discard('offers')
+        if valid and ref and (not prior.get('organisation_reference') or old != values['employer']):
+            from .offers import snapshot
+            workspace = snapshot(headers=headers)
+            selected = workspace['selected']
+            if selected and selected['organisation'].casefold() == values['employer'].casefold():
+                values['selected_offer_ids'] = ['workspace:'+offer['id'] for offer in workspace['offers']
+                    if offer['state'] == 'employer_approved' and offer['current'] and offer['eligible']]
         if valid and (not employer or old != values['employer']):
             save_employer_context(headers, {'organisation': values['employer'],
                                             'version': employer.version+1 if employer else 1})
@@ -249,7 +260,7 @@ def growth_preferences(headers):
     priorities = {
         ROLES[0]: ('shape', 'Review buying signals'),
         ROLES[1]: ('pursue', 'Review active pursuits'),
-        ROLES[2]: ('close', 'Reopen proposal-stage pursuits'),
+        ROLES[2]: ('close&focus=1', 'Reopen proposal-stage pursuits'),
         ROLES[3]: ('home', 'Review commercial performance'),
     }
     role = priorities.get(mission.work_profile)

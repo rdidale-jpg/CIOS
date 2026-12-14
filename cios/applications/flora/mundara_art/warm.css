@@ -174,3 +174,7 @@
 .welcome-links{display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;margin-top:1rem}
 
 .profile-form [hidden]{display:none}
+
+.profile-recognition{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;background:#e9eee4;border-radius:8px;padding:.8rem}
+.profile-recognition img{width:min(120px,100%);height:auto;border-radius:4px}
+.profile-recognition h3,.profile-recognition p{margin:.2rem 0}
