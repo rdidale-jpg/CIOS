@@ -61,7 +61,10 @@ def offer_choices(headers):
     catalogue = {'library:'+row['id']: (row['name'], row['family'], False) for row in offer_library.catalogue()['offers']
                  if row['stage'] == 'deep' and row['status'] == 'active'}
     state = offers.snapshot(headers=headers)
-    catalogue.update({'workspace:'+row['id']: (row['content']['name'], 'Employer-approved', True)
+    mission = resolve_commercial_mission(headers)
+    employer_matches = bool(mission and state['selected'] and
+                            state['selected']['organisation'].casefold() == mission.employer.casefold())
+    catalogue.update({'workspace:'+row['id']: (row['content']['name'], 'Authorised workspace offers', employer_matches)
                       for row in state['offers'] if row['current'] and row['eligible']
                       and row['state'] == 'employer_approved'})
     return catalogue
@@ -469,9 +472,14 @@ def _offers(headers, values):
 
     chosen = set(values.get('selected_offer_ids', ()))
     families = defaultdict(list)
-    selected, employer, empty = [], [], '<p>No eligible employer-approved offers are available for this organisation.</p>'
+    selected, employer = [], []
+    has_employer_offers = False
+    empty = '<p>No eligible employer-approved offers are available for this organisation.</p>'
     for key, (label, family, approved) in offer_choices(headers).items():
+        if key.startswith('workspace:'):
+            label += ' · Employer-approved in your workspace'
         row = _choice('selected_offer_ids', key, label, key in chosen)
+        has_employer_offers |= approved
         if key in chosen:
             selected.append(row)
         elif approved:
@@ -480,6 +488,8 @@ def _offers(headers, values):
             families[family].append(row)
     browse = ''.join(f'<details><summary>{e(family.capitalize())}</summary>{"".join(families[family])}</details>'
                      for family in sorted(families))
+    if has_employer_offers and not employer:
+        empty = '<p>All eligible organisation offers are already selected.</p>'
     return ('<section><h3>Selected offers</h3>'+(''.join(selected) or '<p>No offers selected.</p>')+'</section>'
             '<section><h3>My organisation’s suggested offers</h3>'+(''.join(employer) or empty)+'</section>'
             '<details><summary>Browse other offers</summary><div class="profile-filter">'

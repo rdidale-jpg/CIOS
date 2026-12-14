@@ -1,6 +1,8 @@
 from http.server import ThreadingHTTPServer
 from threading import Thread
 import ssl
+import sqlite3
+from contextlib import closing
 import subprocess
 
 import pytest
@@ -54,7 +56,12 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                     page.get_by_label('Name',exact=True).fill('Test sales user')
                     page.get_by_label('Primary country').select_option('United Kingdom')
                     page.get_by_label('Commercial work profile').select_option('Sales leadership')
-                    page.get_by_role('button',name='Finish later').click()
+                    with closing(sqlite3.connect(actor[0].path)) as writer:
+                        writer.execute('BEGIN IMMEDIATE')
+                        with page.expect_response(lambda r: r.url.endswith('/profile/save') and r.status == 503):
+                            page.get_by_role('button',name='Finish later').click()
+                        assert page.get_by_label('Name',exact=True).input_value() == 'Test sales user'
+                        writer.rollback()
                     page.get_by_role('link',name='Finish setting up My Profile').click()
                     assert page.get_by_label('Name',exact=True).input_value()=='Test sales user'
                 else:
