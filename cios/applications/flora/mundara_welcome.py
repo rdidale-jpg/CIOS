@@ -1,13 +1,16 @@
 """Illustrated presentation for the existing managed-auth endpoints."""
 from html import escape
 
-from .mundara_experience import _document, _warm_banner
+from .mundara_experience import _art, _document
 
 
 def page(title, content, path='/auth/sign-in'):
-    return _document(title, _warm_banner('Understand the changes that matter') +
-                     f'<main id="content" class="mundara-welcome" tabindex="-1">'
-                     f'<h1>{escape(title)}</h1>{content}</main>', path, warm=True)
+    banner = '<header class="hero profile-banner">'+_art('home')+'<span>United Kingdom</span></header>'
+    return _document(title, banner +
+                     '<main id="content" class="welcome-grid" tabindex="-1">'
+                     f'<section class="mundara-welcome"><h1>{escape(title)}</h1>{content}</section>'
+                     '<aside class="welcome-side">'+_art('uk')+
+                     '<p>Understand the changes that matter</p></aside></main>', path, warm=True)
 
 
 def signin(csrf):

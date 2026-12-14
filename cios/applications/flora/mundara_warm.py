@@ -489,9 +489,21 @@ def profile(headers=None, section=None):
     except PermissionError:
         pass
     body += '</details>'
-    links = [(PATH+'?section='+key, title, key == active) for key, (title, _) in SECTIONS.items()]
-    return x._document('My Profile',x._warm_banner('Personal workspace')+
-                       _workspace('My Profile',body,links,label='My Profile'),PATH,warm=True)
+    completed = set(mission.profile_sections if mission else ())
+    steps = []
+    for number, (key, (title, _)) in enumerate(SECTIONS.items(), 1):
+        current = ' aria-current="step"' if key == active else ''
+        marker = '✓' if key in completed else str(number)
+        label = 'Complete' if key in completed else 'In progress' if key == active else ''
+        steps.append(f'<a href="{PATH}?section={key}" class="profile-step"{current}>'
+                     f'<span aria-hidden="true">{marker}</span><div>{e(title)}'
+                     f'<small>{label}</small></div></a>')
+    banner = '<header class="hero profile-banner">'+x._art('home')+'<span>United Kingdom</span></header>'
+    rail = ('<aside class="profile-rail">'+x._art('uk')+
+            '<nav aria-label="Profile sections"><h2>My Profile</h2>'+''.join(steps)+'</nav></aside>')
+    main = (f'<main id="content" tabindex="-1" class="profile-panel">'
+            f'<p class="profile-progress">{len(completed)} of {len(SECTIONS)} sections complete</p>{body}</main>')
+    return x._document('My Profile',banner+'<div class="profile-grid">'+rail+main+'</div>',PATH,warm=True)
 
 
 def serve(path, selection, headers=None):

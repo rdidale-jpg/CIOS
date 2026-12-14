@@ -114,6 +114,18 @@ class Context:
     authentication_source: str = "verified_password_argon2id"
 
 
+class AuthorityWriterBusy(sqlite3.OperationalError):
+    """The authority writer transaction could not start."""
+
+
+def authority_busy(error):
+    """Recognise SQLite writer contention without exposing database details."""
+    code = getattr(error, 'sqlite_errorcode', None)
+    return isinstance(error, sqlite3.OperationalError) and code is not None and (code & 255) in {
+        sqlite3.SQLITE_BUSY, sqlite3.SQLITE_LOCKED,
+    }
+
+
 class SecurityStore:
     def __init__(self, path: Path | None = None):
         self.path = (Path(path) if path is not None else default_path()).absolute()
@@ -157,7 +169,12 @@ class SecurityStore:
         try:
             db.execute("PRAGMA foreign_keys=ON")
             db.execute("PRAGMA synchronous=FULL")
-            db.execute("BEGIN IMMEDIATE")
+            try:
+                db.execute("BEGIN IMMEDIATE")
+            except sqlite3.OperationalError as exc:
+                if authority_busy(exc):
+                    raise AuthorityWriterBusy("Authority writer busy") from exc
+                raise
             schema = db.execute("SELECT value FROM meta WHERE key='schema'").fetchone()
             if schema is None or schema[0] != '1':
                 raise PermissionError("Security storage unavailable")
@@ -169,12 +186,23 @@ class SecurityStore:
             yield db
             if state['failed']:
                 raise PermissionError("Protected transaction was rejected")
-            if journal.path.exists():
+            has_undo = journal.path.exists()
+            if has_undo:
                 journal.flush_data()
             db.commit()
-            db.execute("BEGIN IMMEDIATE")
-            journal.recover(db)
-            db.rollback()
+            if has_undo:
+                # The marker is durable. A competing writer must recover the
+                # committed journal before doing any work. Do not wait behind
+                # that writer or turn a successful save into an apparent failure.
+                db.execute("PRAGMA busy_timeout=0")
+                try:
+                    db.execute("BEGIN IMMEDIATE")
+                except sqlite3.OperationalError as exc:
+                    if not authority_busy(exc):
+                        raise
+                else:
+                    journal.recover(db)
+                    db.rollback()
         except BaseException as failure:
             db.rollback()
             # Reacquire the writer lock before recovery. An intervening

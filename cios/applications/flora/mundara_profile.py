@@ -44,16 +44,24 @@ def landing(headers):
 
 
 def organisations():
-    from .mundara_experience import PLACES
-    return {route: place for route, place in PLACES.items() if place.enterprise}
+    from .mundara_experience import PLACES, Place, connected
+    from .research_intelligence.technology import load
+    result = {route: place for route, place in PLACES.items() if place.enterprise}
+    data, _ = load()
+    for row in data['providers']:
+        if row['label'].casefold() in {place.title.casefold() for place in result.values()}:
+            continue
+        route = '/industries/technology/providers?'+urlencode({'provider': row['key']})
+        result[route] = Place(row['label'], 'warm-technology', connected.TECH, row['primary_group'], enterprise=True)
+    return result
 
 
 def offer_choices(headers):
     from . import offer_library, offers
-    catalogue = {'library:'+row['id']: (row['name'], 'Catalogue suggestion') for row in offer_library.catalogue()['offers']
+    catalogue = {'library:'+row['id']: (row['name'], row['family'], False) for row in offer_library.catalogue()['offers']
                  if row['stage'] == 'deep' and row['status'] == 'active'}
     state = offers.snapshot(headers=headers)
-    catalogue.update({'workspace:'+row['id']: (row['content']['name'], 'Employer-approved')
+    catalogue.update({'workspace:'+row['id']: (row['content']['name'], 'Employer-approved', True)
                       for row in state['offers'] if row['current'] and row['eligible']
                       and row['state'] == 'employer_approved'})
     return catalogue
@@ -71,7 +79,6 @@ def _field(key, values):
         'primary_country': (('', 'Choose a country'), ('United Kingdom', 'United Kingdom')),
         'work_profile': (('', 'Choose a work profile'), *((r, r) for r in ROLES)),
         'preferred_landing': (('growth', 'My Opportunities'), ('news', 'News'), ('explore', 'Explore')),
-        'organisation_reference': (('', 'Manual declaration'), *((r, p.title) for r, p in organisations().items())),
     }
     required = ' required' if key in {'display_name_preference', 'primary_country', 'work_profile'} else ''
     if key in options:
@@ -104,33 +111,41 @@ def fields(headers, section=None):
         if place:
             from .mundara_experience import PLACES, _art
             route = e(values['organisation_reference'], quote=True)
+            description = place.detail if values['organisation_reference'].startswith('/industries/technology/providers?') else ''
+            from .live.source_registry import enabled_sources
+            sources = enabled_sources(place.title)
+            provenance = ''.join(f'<li><a href="{e(source.url,quote=True)}">{e(source.source_name)}</a></li>'
+                                 for source in sources[:3] if source.url.startswith('https://'))
             body += (f'<article class="profile-recognition">{_art(place.art)}<div>'
-                     f'<h3>{e(place.title)}</h3><p>{e(PLACES[place.parent].title)}</p>'
-                     f'<a href="{route}">Inspect the organisation and its sources</a></div></article>')
+                     f'<h3>{e(place.title)}</h3><p>{e(description or PLACES[place.parent].title)}</p>'
+                     f'<a href="{route}">Inspect the organisation and its sources</a>'
+                     + (f'<ul aria-label="Registered sources">{provenance}</ul>' if provenance else '') + '</div></article>')
         elif values.get('employer'):
             body += '<p>No researched organisation has been linked. Your declaration is saved as personal context.</p>'
     if key == 'offers':
         body += '<p>Catalogue suggestions and personal propositions are separate from employer-approved offers.</p>'
-    inputs = ''.join(_field(field, values) for field in keys if field != 'selected_offer_ids')
     if key == 'organisation':
-        inputs += ('<label id="profile-organisation-search" hidden>Find an organisation'
-                   '<input type="search" data-profile-search="organisation_reference" maxlength="120"></label>'
-                   '<p>Choose the exact organisation if several names are similar. '
-                   'You can also declare an organisation that is missing.</p>')
-    if key == 'offers':
-        chosen = set(values.get('selected_offer_ids', ()))
-        options = ''.join(f'<label><input type="checkbox" name="selected_offer_ids" value="{e(id,quote=True)}"'
-                          f'{" checked" if id in chosen else ""}> {e(name)} <small>{e(origin)}</small></label>'
-                          for id, (name, origin) in offer_choices(headers).items())
-        inputs += f'<details open><summary>Choose offers</summary><label id="profile-offer-search" hidden>Find an offer<input type="search" data-profile-search="offers" maxlength="120"></label><div class="profile-choices">{options}</div></details>'
+        choices = ''.join(f'<option value="{e(place.title,quote=True)}" data-reference="{e(ref,quote=True)}" data-sector="{e(place.detail if ref.startswith('/industries/technology/providers?') else 'Enterprise research',quote=True)}">'
+                          for ref, place in organisations().items())
+        inputs = (f'<label>Organisation<input name="employer" list="profile-organisations" '
+                  f'value="{e(values.get("employer",""),quote=True)}" maxlength="300" autocomplete="off"></label>'
+                  f'<datalist id="profile-organisations">{choices}</datalist>'
+                  '<input name="organisation_reference" type="hidden" value="">'
+                  '<p id="organisation-match" aria-live="polite">Choose a match or enter your own organisation.</p>')
+    elif key == 'offers':
+        inputs = _offers(headers, values)
+    elif key == 'display':
+        inputs = _display(values)
+    else:
+        inputs = ''.join(_field(field, values) for field in keys)
     if key == 'organisation' and values.get('employer'):
         inputs += '<label><input type="checkbox" name="confirm_employer" value="yes"> Confirm a changed employer and clear its saved offer selections</label>'
     return (body+f'<form class="profile-form" method="post" action="{PATH}/save">'
             f'<input type="hidden" name="csrf" value="{csrf}"><input type="hidden" name="section" value="{key}">'
             f'<input type="hidden" name="profile_version" value="{mission.version if mission else 0}">{inputs}'
             '<div class="profile-actions"><button name="intent" value="save">Save and continue</button>'
-            '<button name="intent" value="later" formnovalidate>Finish later</button></div></form>'
-            + (SEARCH if key in {'offers','organisation'} else ''))
+            '<button name="intent" value="later" formnovalidate>Finish later</button></div><p role="status"></p></form>'+SAVE_FORM
+            + (SEARCH if key in {'offers','display','organisation'} else ''))
 
 
 def save(headers, form):
@@ -142,17 +157,24 @@ def save(headers, form):
         raise ValueError('Profile section unavailable')
     key = section[0]
     _, fields = SECTIONS[key]
-    expected = set(fields)-{'selected_offer_ids'}
+    structured = set(DISPLAY_CHOICES) if key == 'display' and form.get('display_choices') == ['1'] else set()
+    expected = set(fields)-{'selected_offer_ids'}-structured
     singleton = expected | {'csrf', 'section', 'intent', 'profile_version'}
-    if (not singleton <= set(form) or set(form)-singleton-{'selected_offer_ids', 'confirm_employer'}
+    if (not singleton <= set(form) or set(form)-singleton-{'selected_offer_ids', 'confirm_employer', 'display_choices'}-structured
             or any(len(form[k]) != 1 or len(form[k][0]) > 300 for k in singleton)
             or form['intent'][0] not in {'save','later'}):
         raise ValueError('Invalid profile preferences')
     mission = resolve_commercial_mission(headers)
     if form['profile_version'][0] != str(mission.version if mission else 0):
-        raise ValueError('Your profile changed. Reload before saving.')
+        raise ProfileConflict('Your profile changed. Reload before saving.')
     prior = asdict(mission) if mission else {}
     values = {k: form[k][0].strip() for k in expected}
+    for field in structured:
+        selected = form.get(field, [])
+        available = {*DISPLAY_CHOICES[field](), *prior.get(field, ())}
+        if len(selected) > 100 or len(set(selected)) != len(selected) or not set(selected) <= available:
+            raise ValueError('Review the available preferences')
+        values[field] = selected
     completed = set(prior.get('profile_sections', ()))
     valid = True
     if key == 'about':
@@ -163,8 +185,13 @@ def save(headers, form):
             values['executive_role'] = prior.get('executive_role') or values['work_profile']
     elif key == 'organisation':
         ref = values['organisation_reference']
+        choices = organisations()
+        if not ref:
+            matches = [key for key, place in choices.items() if place.title.casefold() == values['employer'].casefold()]
+            ref = matches[0] if len(matches) == 1 else ''
+            values['organisation_reference'] = ref
         if ref:
-            place = organisations().get(ref)
+            place = choices.get(ref)
             if place is None:
                 raise ValueError('Organisation unavailable')
             values['employer'] = place.title
@@ -281,17 +308,180 @@ def growth_preferences(headers):
     return reminder+('<nav class="warm-tabs" aria-label="Your focus">'+links+'</nav>' if links else '')
 
 SEARCH = """<script>(() => {
-  const input = document.querySelector('[data-profile-search]');
-  const filterOffers = input.dataset.profileSearch === 'offers';
-  const select = filterOffers ? null : document.querySelector('select[name=organisation_reference]');
-  const choices = filterOffers ? document.querySelectorAll('.profile-choices label') : select.options;
-  input.parentElement.hidden = false;
-  input.addEventListener('input', () => {
-    const q = input.value.toLowerCase().trim();
-    for (const choice of choices) {
-      choice.hidden = (filterOffers || Boolean(choice.value)) &&
-        !(filterOffers ? choice.querySelector('input').checked : choice.selected) &&
-        !choice.textContent.toLowerCase().includes(q);
+  const organisation = document.querySelector('input[list=profile-organisations]');
+  if (organisation) organisation.addEventListener('input', () => {
+    const exact = [...document.querySelectorAll('#profile-organisations option')]
+      .filter(option => option.value.toLowerCase() === organisation.value.trim().toLowerCase());
+    document.getElementById('organisation-match').textContent = exact.length === 1
+      ? exact[0].value + ' · ' + exact[0].dataset.sector
+      : exact.length > 1 ? 'Several records use this name. It will be saved as a declaration.'
+      : 'No exact match yet. You can continue with your own organisation name.';
+  });
+  for (const filter of document.querySelectorAll('[data-choice-filter]')) {
+    filter.parentElement.hidden = false;
+    const panel = filter.closest('.profile-filter');
+    filter.addEventListener('input', () => {
+      const query = filter.value.trim().toLowerCase();
+      for (const label of panel.querySelectorAll('.profile-choices label')) {
+        label.hidden = !label.querySelector('input').checked && !label.textContent.toLowerCase().includes(query);
+      }
+      for (const group of panel.querySelectorAll('details')) {
+        group.hidden = Boolean(query) && !group.querySelector('label:not([hidden])');
+        if (query && !group.hidden) group.open = true;
+      }
+    });
+  }
+})();</script>"""
+
+
+def save_request(handler):
+    """Keep transient contention distinct from stale forms and other failures."""
+    import json
+    import re
+    import sqlite3
+    from .security_store import AuthorityWriterBusy, SecurityStore
+    from .security_web import one, page, read_form
+
+    _, values = read_form(handler, 16384)
+    browser_form = handler.headers.get('X-Mundara-Profile-Save') == '1'
+    try:
+        with SecurityStore().mutation(handler.headers, one(values, 'csrf')):
+            destination = save(handler.headers, values)
+    except (ValueError, PermissionError, OSError, sqlite3.Error) as exc:
+        if isinstance(exc, AuthorityWriterBusy):
+            code, status, message = 'writer_busy', 503, 'Another update is finishing. Your entries are still here. Try again.'
+        elif isinstance(exc, ProfileConflict):
+            code, status, message = 'stale_profile', 409, 'Your saved profile has changed. Review the latest profile before saving again.'
+        elif isinstance(exc, ValueError):
+            code, status, message = 'invalid_profile', 422, 'Check the section and confirm any employer change before saving.'
+        elif isinstance(exc, PermissionError):
+            code, status, message = 'access_denied', 403, 'Sign in again before saving your profile.'
+        else:
+            code, status, message = 'storage_unavailable', 503, 'The profile could not be confirmed. Review your saved profile before retrying.'
+        request_id = handler.headers.get('X-Request-Id','')
+        print(json.dumps({'event': 'mundara_profile_save', 'reason': code,
+                          'request_id': request_id if re.fullmatch(r'[a-fA-F0-9-]{8,36}', request_id) else ''}),
+              flush=True)
+        if browser_form:
+            handler._body(json.dumps({'reason': code, 'message': message}).encode(), 'application/json', status)
+        else:
+            handler._html(page('Profile update', f'<p>{e(message.replace(" Your entries are still here.", ""))}</p>'
+                               '<p>Use your browser’s Back button to review your entries.</p>'
+                               '<p><a href="/mundara/profile">Review saved profile</a></p>'), status=status)
+        return
+    if browser_form:
+        handler._body(json.dumps({'destination': destination}).encode(), 'application/json', 200)
+    else:
+        handler._redirect(destination)
+
+
+class ProfileConflict(ValueError):
+    """A rendered profile version was superseded by a committed save."""
+
+
+SAVE_FORM = """<script>(() => {
+  const form = document.querySelector('.profile-form');
+  if (!window.fetch || !window.SubmitEvent) return;
+  let saving = false;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (saving) return;
+    saving = true;
+    const status = form.querySelector('[role=status]');
+    const entries = new URLSearchParams(new FormData(form));
+    entries.set('intent', event.submitter?.value || 'save');
+    form.setAttribute('aria-busy','true');
+    status.textContent = 'Saving your profile…';
+    try {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const response = await fetch(form.action, {method: 'POST', body: entries,
+          headers: {'X-Mundara-Profile-Save':'1'}});
+        const result = await response.json();
+        if (response.ok && result.destination) {
+          location.assign(result.destination);
+          return;
+        }
+        if (result.reason === 'writer_busy' && attempt === 0) {
+          status.textContent = 'Waiting for another update to finish…';
+          await new Promise(resolve => setTimeout(resolve, 350));
+          continue;
+        }
+        status.textContent = result.message || 'Review your saved profile before trying again.';
+        return;
+      }
+    } catch {
+      status.textContent = 'The save could not be confirmed. Your entries are still here. Review your saved profile before retrying.';
+    } finally {
+      saving = false;
+      form.removeAttribute('aria-busy');
     }
   });
 })();</script>"""
+
+
+def _industry_choices():
+    from .mundara_warm import _gallery_rows
+    return tuple(row[1] for row in _gallery_rows())
+
+
+def _enterprise_choices():
+    from .mundara_experience import PLACES
+    return tuple(place.title for place in PLACES.values() if place.enterprise)
+
+
+def _subindustry_choices():
+    from .offer_library import catalogue
+    return tuple(row['label'] for row in catalogue()['subindustries'])
+
+
+DISPLAY_CHOICES = {
+    'industries': _industry_choices, 'technology_subindustries': _subindustry_choices,
+    'enterprises': _enterprise_choices, 'priority_accounts': _enterprise_choices,
+}
+
+
+def _choice(name, key, label, checked=False):
+    return (f'<label><input type="checkbox" name="{e(name,quote=True)}" value="{e(key,quote=True)}"'
+            f'{" checked" if checked else ""}> {e(label)}</label>')
+
+
+def _find_choices(label):
+    return f'<label hidden>{e(label)}<input type="search" data-choice-filter maxlength="120"></label>'
+
+
+def _display(values):
+    parts = ['<input type="hidden" name="display_choices" value="1">']
+    for key in SECTIONS['display'][1]:
+        if key not in DISPLAY_CHOICES:
+            parts.append(_field(key, values))
+            continue
+        chosen = tuple(values.get(key, ()))
+        options = dict.fromkeys((*chosen, *DISPLAY_CHOICES[key]()))
+        rows = ''.join(_choice(key, item, item, item in chosen) for item in options)
+        parts.append(f'<details><summary>{LABELS[key]} · {len(chosen)} selected</summary>'
+                     f'<div class="profile-filter">{_find_choices("Find "+LABELS[key].lower())}'
+                     f'<div class="profile-choices">{rows}</div></div></details>')
+    return ''.join(parts)
+
+
+def _offers(headers, values):
+    from collections import defaultdict
+
+    chosen = set(values.get('selected_offer_ids', ()))
+    families = defaultdict(list)
+    selected, employer, empty = [], [], '<p>No eligible employer-approved offers are available for this organisation.</p>'
+    for key, (label, family, approved) in offer_choices(headers).items():
+        row = _choice('selected_offer_ids', key, label, key in chosen)
+        if key in chosen:
+            selected.append(row)
+        elif approved:
+            employer.append(row)
+        else:
+            families[family].append(row)
+    browse = ''.join(f'<details><summary>{e(family.capitalize())}</summary>{"".join(families[family])}</details>'
+                     for family in sorted(families))
+    return ('<section><h3>Selected offers</h3>'+(''.join(selected) or '<p>No offers selected.</p>')+'</section>'
+            '<section><h3>My organisation’s suggested offers</h3>'+(''.join(employer) or empty)+'</section>'
+            '<details><summary>Browse other offers</summary><div class="profile-filter">'
+            + _find_choices('Find an offer') + f'<div class="profile-choices">{browse}</div></div></details>'
+            '<section><h3>Add a proposition</h3>'+_field('offer_portfolio', values)+'</section>')

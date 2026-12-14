@@ -49,6 +49,7 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                 login(page)
                 page.get_by_role('heading',name='About me').wait_for()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                page.wait_for_function("[...document.querySelectorAll('.profile-banner img,.profile-rail img')].every(i => i.complete && i.naturalWidth>0)")
                 if width==1440:
                     page.get_by_label('Name',exact=True).fill('Test sales user')
                     page.get_by_label('Primary country').select_option('United Kingdom')
@@ -60,29 +61,34 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                     assert page.get_by_label('Name',exact=True).input_value()=='Test sales user'
                 if width==390:
                     page.get_by_role('button',name='Save and continue').click()
-                    page.get_by_label('Find an organisation').fill('easy')
-                    page.get_by_label('Recognised organisation').select_option(label='easyJet')
+                    page.get_by_label('Organisation',exact=True).fill('easyJet')
                     page.get_by_role('button',name='Save and continue').click()
                     page.get_by_label('Personal propositions').fill('Example private proposition')
-                    first=page.locator('input[name=selected_offer_ids]').first
+                    page.get_by_text('Browse other offers',exact=True).click()
+                    page.locator('.profile-choices details summary').first.click()
+                    first=page.locator('input[name=selected_offer_ids]:visible').first
                     first.check()
                     chosen=first.get_attribute('value')
                     page.get_by_role('button',name='Save and continue').click()
-                    page.get_by_label('Industries',exact=True).fill('Aviation')
-                    page.get_by_label('Priority accounts').fill('easyJet')
+                    page.get_by_text('Industries · 0 selected',exact=True).click()
+                    page.get_by_label('Commercial Aviation',exact=True).check()
+                    page.get_by_text('Priority accounts · 0 selected',exact=True).click()
+                    page.get_by_label('easyJet',exact=True).last.check()
                     page.get_by_role('button',name='Save and continue').click()
                     page.get_by_label('Commercial objectives').fill('Build account coverage')
                     page.get_by_role('button',name='Save and continue').click()
-                    assert 'view=home' in page.url
+                    page.wait_for_url('**/mundara/workspace/growth?view=home')
                     page.get_by_role('navigation',name='Your focus').get_by_role('link',name='easyJet').wait_for()
                     page.goto(base+'/mundara/profile?section=offers')
                     assert page.locator('input[value="'+chosen+'"]').is_checked()
                     page.goto(base+'/mundara/profile?section=ambitions')
                     page.get_by_label('After sign-in').select_option('explore')
                     page.get_by_role('button',name='Save and continue').click()
+                    page.get_by_role('status').wait_for()
+                    page.wait_for_function("!document.querySelector('.profile-form').hasAttribute('aria-busy')")
                     fresh=session(width,height)
                     login(fresh)
-                    assert fresh.url.endswith('/mundara/uk')
+                    fresh.wait_for_url('**/mundara/uk')
                     assert fresh.goto(base+'/mundara/uk?topic=industries').status==200
                     assert fresh.locator('a[href="/mundara/uk/banking"]').count()>0
                     fresh.close()

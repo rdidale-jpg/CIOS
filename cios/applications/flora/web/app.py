@@ -852,18 +852,19 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             if self.path in AUTH_PATHS:
                 auth_post(self, self.path)
                 return
-            if self.path in {'/mundara/manage-users/invite', '/mundara/manage-users/revoke', '/mundara/profile/save'}:
-                from cios.applications.flora import mundara_profile, mundara_users
+            if self.path == '/mundara/profile/save':
+                from cios.applications.flora.mundara_profile import save_request
+                save_request(self)
+                return
+            if self.path in {'/mundara/manage-users/invite', '/mundara/manage-users/revoke'}:
+                from cios.applications.flora import mundara_users
                 _, values = read_form(self, 16384)
-                admin = self.path.startswith('/mundara/manage-users/')
-                with SecurityStore().mutation(self.headers, one(values, 'csrf'), recent=admin):
+                with SecurityStore().mutation(self.headers, one(values, 'csrf'), recent=True):
                     if self.path.endswith('/invite'):
                         mundara_users.invite(self.headers, values)
-                    elif self.path.endswith('/revoke'):
-                        mundara_users.revoke(self.headers, one(values, 'colleague'))
                     else:
-                        destination = mundara_profile.save(self.headers, values)
-                self._redirect(mundara_users.PATH if admin else destination)
+                        mundara_users.revoke(self.headers, one(values, 'colleague'))
+                self._redirect(mundara_users.PATH)
                 return
             capability = mutation_capability(self.path)
             if self.path in {'/mundara/workspace/research/submit', '/mundara/workspace/growth/accept'} or re.fullmatch(

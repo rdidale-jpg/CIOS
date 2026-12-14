@@ -169,7 +169,7 @@ def test_guided_profile_saves_sections_and_preserves_landing(web, actor):
     assert landing(actor[3]) == LANDINGS['growth']
     assert save('ambitions', **{**values, 'preferred_landing':'news'})[0] == 303
     assert landing(actor[3]) == LANDINGS['news']
-    assert save('organisation', employer='Changed supplier', organisation_reference='')[0] == 403
+    assert save('organisation', employer='Changed supplier', organisation_reference='')[0] == 422
     assert save('organisation', employer='Changed supplier', organisation_reference='', confirm_employer='yes')[0] == 303
     updated = resolve_commercial_mission(actor[3])
     assert updated.employer == 'Changed supplier'
@@ -177,3 +177,104 @@ def test_guided_profile_saves_sections_and_preserves_landing(web, actor):
     assert updated.industries == ('Aviation',)
     assert 'Test sales user' not in web('/mundara/profile', authenticated=False)[1]
     assert web('/mundara/profile?section=unavailable')[0] in {403, 404}
+
+
+
+def test_profile_busy_keeps_entries_retryable(web, actor, capsys):
+    import sqlite3
+    from contextlib import closing
+    from cios.applications.flora.mundara_profile import landing
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission
+
+    values = dict(section='about', profile_version='0', intent='later',
+                  display_name_preference='Private draft name', primary_country='United Kingdom',
+                  job_title='', work_profile='Bid management')
+    with closing(sqlite3.connect(actor[0].path)) as lock:
+        lock.execute('BEGIN IMMEDIATE')
+        status, body, _ = web('/mundara/profile/save', values)
+        assert status == 503 and 'Another update is finishing' in body
+        lock.rollback()
+    assert 'writer_busy' in capsys.readouterr().out
+    assert resolve_commercial_mission(actor[3]) is None
+    assert web('/mundara/profile/save', values)[2] == '/mundara/workspace/growth?view=home'
+    stored = resolve_commercial_mission(actor[3])
+    assert stored.display_name_preference == 'Private draft name'
+    assert landing(actor[3]).endswith('section=about')
+    assert web('/mundara/profile/save', values)[0] == 409
+    assert resolve_commercial_mission(actor[3]) == stored
+
+
+def test_profile_sopra_recognition_reuses_the_existing_provider_view(web, actor):
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission
+    fields = dict(section='organisation', profile_version='0', intent='save',
+                  employer='Sopra Steria', organisation_reference='')
+    assert web('/mundara/profile/save', fields)[0] == 303
+    stored = resolve_commercial_mission(actor[3])
+    assert stored.organisation_reference == '/industries/technology/providers?provider=sopra-steria'
+    body = web('/mundara/profile?section=organisation')[1]
+    assert 'Technology services' in body and 'Inspect the organisation and its sources' in body
+
+
+def test_concurrent_profile_writes_do_not_overwrite_a_newer_version(web, actor):
+    from concurrent.futures import ThreadPoolExecutor
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission
+
+    values = dict(section='about', profile_version='0', intent='save',
+                  primary_country='United Kingdom', job_title='', work_profile='Bid management')
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        responses = list(executor.map(lambda name: web('/mundara/profile/save',
+                            dict(values, display_name_preference=name))[0], ('First', 'Second')))
+    assert sorted(responses) == [303, 409]
+    saved = resolve_commercial_mission(actor[3])
+    assert saved.version == 1 and saved.display_name_preference in {'First', 'Second'}
+
+
+def test_interrupted_employer_profile_save_rolls_back_both_records(web, actor, monkeypatch):
+    from cios.applications.flora import mundara_profile
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission, resolve_employer_context
+
+    original = mundara_profile.save_commercial_mission
+
+    def interrupted(headers, values):
+        original(headers, values)
+        raise OSError('Synthetic interruption after both writes')
+
+    monkeypatch.setattr(mundara_profile, 'save_commercial_mission', interrupted)
+    values = dict(section='organisation', profile_version='0', intent='save',
+                  employer='Uncommitted company', organisation_reference='')
+    assert web('/mundara/profile/save', values)[0] == 503
+    assert resolve_commercial_mission(actor[3]) is None
+    assert resolve_employer_context(actor[3]) is None
+    monkeypatch.setattr(mundara_profile, 'save_commercial_mission', original)
+    assert web('/mundara/profile/save', values)[0] == 303
+    assert resolve_employer_context(actor[3]).organisation == 'Uncommitted company'
+
+
+def test_committed_profile_save_survives_competing_journal_cleanup(web, actor, monkeypatch):
+    import sqlite3
+    from contextlib import closing
+    from cios.applications.flora.commercial_mission import resolve_commercial_mission
+    from cios.applications.flora.protected_storage import ProtectedJournal
+
+    connect = sqlite3.connect
+    journal = ProtectedJournal(actor[0])
+    with closing(connect(actor[0].path, check_same_thread=False)) as competitor:
+        acquired = []
+
+        class PreemptAfterCommit(sqlite3.Connection):
+            def commit(self):
+                super().commit()
+                if not acquired and journal.path.exists():
+                    competitor.execute('BEGIN IMMEDIATE')
+                    acquired.append(True)
+
+        monkeypatch.setattr(sqlite3, 'connect', lambda *args, **kwargs:
+                            connect(*args, factory=PreemptAfterCommit, **kwargs))
+        values = dict(section='about', profile_version='0', intent='later',
+                      display_name_preference='Committed owner', primary_country='United Kingdom',
+                      job_title='', work_profile='Bid management')
+        assert web('/mundara/profile/save', values)[0] == 303
+        assert acquired and journal.path.exists()
+        competitor.rollback()
+        assert resolve_commercial_mission(actor[3]).display_name_preference == 'Committed owner'
+        assert not journal.path.exists()
