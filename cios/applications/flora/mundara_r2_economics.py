@@ -8,6 +8,8 @@ _GVA_PATH = (
     'economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added'
 )
 _JOBS_PATH = 'economic-estimates-employment-in-the-digital-sector-january-2025-to-december-2025'
+_INVESTMENT_PATH = 'data-investment-in-the-uk-2024'
+_ENERGY_PATH = 'vision-for-an-ai-enabled-clean-energy-system'
 _PUBLISHER = 'Department for Science, Innovation and Technology'
 _GOV_UK = 'https://www.gov.uk/'
 
@@ -33,17 +35,35 @@ DOCUMENTS = {
         '0d01d41212449beee493650170a4a4e50270322371aa13c36c9e025b2d6379e3',
         _GOV_UK, 'Government-commissioned business survey. Retained independent paraphrases and isolated percentages.',
     ),
+    'r2-dsit-data-investment': (
+        _PUBLISHER, f'{_GOV_UK}government/publications/{_INVESTMENT_PATH}/{_INVESTMENT_PATH}',
+        'Data investment in the UK, 2024', '2026-03-31', 'UK calendar year 2024', 'official_statistics',
+        'b77a6aa34b7225241c1074fddeac762ce2b71ea5db09e2500a370fd03f7d4c7a',
+        _GOV_UK, 'Published research estimates based on cost of in-house production and selected national accounts.',
+    ),
+    'r2-desnz-ai-energy': (
+        'Department for Energy Security and Net Zero',
+        f'{_GOV_UK}government/calls-for-evidence/{_ENERGY_PATH}/{_ENERGY_PATH}-html',
+        'Vision for an AI-enabled clean energy system', '2026-09-08',
+        'September 2026 call for evidence', 'issuer_announcement',
+        '8244dca936bf84ac40ed5d91d71a4360bfdb98c38f3d70a00dc95cec8ea495f5',
+        _GOV_UK, 'Primary policy consultation. Describes possibilities and constraints; cited data retain attribution.',
+    ),
 }
 ORGANISATION_SOURCES = {SUBJECT: tuple(DOCUMENTS)}
 RETRIEVED = {
     'r2-dsit-gva': '2026-12-14T22:26:04Z',
     'r2-dsit-jobs': '2026-12-14T22:26:04Z',
     'r2-dsit-ai': '2026-12-14T22:26:05Z',
+    'r2-dsit-data-investment': '2026-12-14T22:39:04Z',
+    'r2-desnz-ai-energy': '2026-12-14T22:39:04Z',
 }
 PUBLIC_LINKS = {
     'r2-dsit-gva': f'{_GOV_UK}government/statistics/{_GVA_PATH}',
     'r2-dsit-jobs': f'{_GOV_UK}government/statistics/{_JOBS_PATH}',
     'r2-dsit-ai': f'{_GOV_UK}government/publications/ai-adoption-research',
+    'r2-dsit-data-investment': f'{_GOV_UK}government/publications/{_INVESTMENT_PATH}',
+    'r2-desnz-ai-energy': f'{_GOV_UK}government/calls-for-evidence/{_ENERGY_PATH}',
 }
 
 ROWS = {
@@ -117,6 +137,36 @@ ROWS = {
          'AI impact on business revenue, Figure 25',
          (('No change in revenue', 77, '%'), ('Increase in revenue', 12, '%'))),
     ),
+    'r2-dsit-data-investment': (
+        ('r2-data-investment', 'finance', 'Most estimated UK data investment was produced in-house',
+         'DSIT estimates £287–303 billion across the UK economy in 2024. About 85% was attributed to creating '
+         'assets in-house, using assumptions about labour time and the share of R&D produced in-house. The '
+         'study includes some spending already captured in the national accounts and estimates additional '
+         'assets created at work. The range measures investment on this basis. Digital Sector GVA and '
+         'supplier revenues use different measures.',
+         'UK economy · estimated investment in data assets · 2024 current prices',
+         'Executive summary, sections 2–3 and appendix A',
+         (('Lower estimate', 287, 'GBP billion'), ('Upper estimate', 303, 'GBP billion'),
+          ('Estimated share produced in-house', 85, '%'))),
+        ('r2-public-data-investment', 'finance', 'Public-sector data investment is a subset of the UK estimate',
+         'DSIT estimates £47–48 billion for the public sector in 2024. A separate DSIT study estimated about '
+         '£30 billion annually using a different method and scope. The underlying time-use assumptions mainly '
+         'reflect private-sector organisations. Before assessing a sale, establish which costs the buyer already '
+         'incurs internally and whether any of those activities are funded for external delivery.',
+         'UK public sector · estimated investment in data assets · 2024 current prices',
+         'Section 4 and appendix A',
+         (('Lower estimate', 47, 'GBP billion'), ('Upper estimate', 48, 'GBP billion'))),
+    ),
+    'r2-desnz-ai-energy': (
+        ('r2-ai-energy-adoption', 'strategy', 'Energy AI depends on operational integration and assurance',
+         'In its call for evidence, DESNZ points to more than 200,000 NESO balancing instructions in June 2025, '
+         'about ten times the December 2023 volume. This counts balancing instructions. The consultation identifies '
+         'fragmented data, legacy integration and accountability as barriers. Test forecasting or decision support '
+         'against measured performance and fallback procedures. More autonomous scenarios are exploratory.',
+         'Great Britain electricity system context · policy consultation published September 2026',
+         'A more distributed, dynamic and digital system; Barriers to near-term adoption; Key risks to test',
+         ()),
+    ),
 }
 
 # Districts group market roles and intersect. These lenses are analytical
@@ -154,6 +204,10 @@ def _finding(record, presentation):
 
     details = _source_note(record)
     summary = f'<p>{escape(record["summary"])}</p>'
+    if record['id'] == 'r2-ai-energy-adoption':
+        summary += '<p><a href="/mundara/uk/energy?view=forces">Explore operational change in energy</a></p>'
+    elif record['id'] == 'r2-public-data-investment':
+        summary += '<p><a href="/mundara/uk/central-government?view=inside">Explore public-service delivery</a></p>'
     if presentation == 'bars':
         values = [Measure(metric['label'], Decimal(str(metric['value'])), f'{metric["value"]}{metric["unit"]}')
                   for metric in record['metrics']]
@@ -161,10 +215,11 @@ def _finding(record, presentation):
     metrics = ''.join(f'<div><dt>{escape(metric["label"])}</dt>'
                       f'<dd>{escape(str(metric["value"]))} {escape(metric["unit"])}</dd></div>'
                       for metric in record['metrics'])
-    return f'<article><h3>{escape(record["title"])}</h3>{summary}<dl class="twin-measures">{metrics}</dl>{details}</article>'
+    measures = f'<dl class="twin-measures">{metrics}</dl>' if metrics else ''
+    return f'<article><h3>{escape(record["title"])}</h3>{summary}{measures}{details}</article>'
 
 
-def render(view='landscape', district=None):
+def render(view='landscape', district=None, *, compact=False):
     """Build industry evidence using the same revision gate as the enterprise views."""
     if view == 'inside' or district:
         models = {district: _DISTRICT_MODELS[district]} if district in _DISTRICT_MODELS else _DISTRICT_MODELS
@@ -180,12 +235,18 @@ def render(view='landscape', district=None):
     available = published_evidence(SUBJECT)
     if view == 'forces':
         title = 'AI demand and the economics of adoption'
-        rows = [record for record in available if record['topic'] in {'strategy', 'technology'}]
+        rows = [record for record in available if record['topic'] in {'strategy', 'technology', 'market'}]
     else:
         title = 'UK Digital Sector economics'
         rows = [record for record in available if record['topic'] in {'finance', 'market', 'people'}]
+    if compact and view == 'landscape':
+        headline = next((record for record in rows if record['id'] == 'r2-digital-output'), None)
+        copy = f'<p>{escape(headline["summary"])}</p>' if headline else ''
+        return (f'<article><h2>{title}</h2>{copy}'
+                '<p><a href="/mundara/uk/technology?topic=economics">Explore UK Digital Sector economics</a>'
+                '</p></article>')
     grouping = {'r2-digital-real-growth', 'r2-digital-subsectors', 'r2-digital-job-mix', 'r2-ai-business-adoption',
                 'r2-ai-use-mix', 'r2-ai-revenue-signal'}
     evidence = ''.join(_finding(row, 'bars' if row['id'] in grouping else 'measures') for row in rows)
     return (f'<section aria-label="{title}"><h2>{title}</h2>'
-            + (evidence or '<p>No eligible DSIT findings are available.</p>') + '</section>')
+            + (evidence or '<p>No eligible industry findings are available.</p>') + '</section>')

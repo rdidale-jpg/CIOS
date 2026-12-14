@@ -725,8 +725,10 @@ def render(path, view='landscape', topic=None):
         from .mundara_r2_economics import render as economics
         if topic in connected.LABELS:
             main = economics(district=topic) + main
-        elif topic in {None, 'economics'}:
-            main = economics(view) + main
+        elif topic in {None, 'economics'} and view != 'opportunities':
+            main = economics(view, compact=(view == 'landscape' and topic is None)) + main
+        if view == 'opportunities':
+            main = mundara_r2.industry_opportunities() + main
         if view != 'landscape':
             main += '<p>' + _link(_topic_url('landscape', 'enterprises', path), 'Browse the Technology provider directory') + '</p>'
     if place.enterprise and view == 'opportunities' and (place.parent != connected.TECH or path == connected.ARM):

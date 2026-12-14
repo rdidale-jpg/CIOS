@@ -918,3 +918,386 @@ PORTFOLIO += (
 )
 RELATIONSHIPS += (
 )
+
+
+# Product-level scope and investigation questions.
+DOCUMENTS['r2-breadth-offer-intacct'] = (
+    'Sage', 'https://www.sage.com/en-gb/sage-business-cloud/intacct/', 'Sage Intacct', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    'd247fedd46108f5357b165ebd86f7277f9e0bbe7656546c3fb434036745237a8', 'https://www.sage.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('sage', ())
+ORGANISATION_SOURCES['sage'] += ('r2-breadth-offer-intacct',)
+ROWS['r2-breadth-offer-intacct'] = (
+    ('r2-breadth-offer-intacct', "technology", 'Sage Intacct',
+     'Sage UK presents Sage Intacct as cloud financial-management software with multi-entity reporting. Check implementation and accounting controls against the actual finance estate.',
+     'Sage', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-intacct'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-autocad'] = (
+    'Autodesk', 'https://www.autodesk.com/uk/products/autocad/overview', 'Autodesk AutoCAD', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    'c5106ec63ee2a3c32f6b9281dd001cfc74143ba25ae361d926542365e7b04f0b', 'https://www.autodesk.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('autodesk', ())
+ORGANISATION_SOURCES['autodesk'] += ('r2-breadth-offer-autocad',)
+ROWS['r2-breadth-offer-autocad'] = (
+    ('r2-breadth-offer-autocad', "technology", 'Autodesk AutoCAD',
+     'The UK product page describes AutoCAD for 2D and 3D design and drafting. Check role-specific licences and the drawing handover workflow.',
+     'Autodesk', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-autocad'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-fusion'] = (
+    'Autodesk', 'https://www.autodesk.com/uk/products/fusion-360/overview', 'Autodesk Fusion', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '2a4e1038cce6b11ebdfce82f506754aa282d4d1b02292afd82c2506a75e475b7', 'https://www.autodesk.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('autodesk', ())
+ORGANISATION_SOURCES['autodesk'] += ('r2-breadth-offer-fusion',)
+ROWS['r2-breadth-offer-fusion'] = (
+    ('r2-breadth-offer-fusion', "technology", 'Autodesk Fusion',
+     'Autodesk Fusion combines design and manufacturing capabilities including CAD and CAM. This suits engineering-to-manufacturing handovers with real integration needs.',
+     'Autodesk', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-fusion'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-aveva'] = (
+    'AVEVA', 'https://www.aveva.com/en/products/pi-system/', 'AVEVA PI System', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '4906d4e6bf06610e5c3cb9973146f462a35fc6200e0bc84c3c8e6985ffaf3cdc', 'https://www.aveva.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('aveva', ())
+ORGANISATION_SOURCES['aveva'] += ('r2-breadth-offer-aveva',)
+ROWS['r2-breadth-offer-aveva'] = (
+    ('r2-breadth-offer-aveva', "technology", 'AVEVA PI System',
+     'AVEVA positions PI System around collecting and using operational data. Compare site connectivity and the operating-data model with the existing historian estate.',
+     'AVEVA', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-aveva'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-riverlane'] = (
+    'Riverlane', 'https://www.riverlane.com/deltaflow', 'Riverlane Deltaflow', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '313f7b34f1318535844eb6a4d79b9ee04392d2d5a68499009d1cf4a03650f051', 'https://www.riverlane.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('riverlane', ())
+ORGANISATION_SOURCES['riverlane'] += ('r2-breadth-offer-riverlane',)
+ROWS['r2-breadth-offer-riverlane'] = (
+    ('r2-breadth-offer-riverlane', "technology", 'Riverlane Deltaflow',
+     'Riverlane describes Deltaflow as a real-time quantum error correction system. Compare it on the target hardware without inferring commercial advantage.',
+     'Riverlane', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-riverlane'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-openai'] = (
+    'OpenAI', 'https://openai.com/chatgpt/enterprise/', 'ChatGPT Enterprise', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '305c66a566fd436b5f558f0d23584aaa0922d82a0538e4d08590ff1e14daca1f', 'https://openai.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('openai', ())
+ORGANISATION_SOURCES['openai'] += ('r2-breadth-offer-openai',)
+ROWS['r2-breadth-offer-openai'] = (
+    ('r2-breadth-offer-openai', "technology", 'ChatGPT Enterprise',
+     'OpenAI presents an enterprise ChatGPT offering. Establish organisational controls and measurement before expanding authorised use.',
+     'OpenAI', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-openai'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-darktrace'] = (
+    'Darktrace', 'https://www.darktrace.com/products/email', 'Darktrace Email', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    'b341e3a4a8b1c3b305b9ec564247143c9efb9aab09f3ea43899f3da011066df7', 'https://www.darktrace.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('darktrace', ())
+ORGANISATION_SOURCES['darktrace'] += ('r2-breadth-offer-darktrace',)
+ROWS['r2-breadth-offer-darktrace'] = (
+    ('r2-breadth-offer-darktrace', "technology", 'Darktrace Email',
+     'The product page describes AI-based email threat protection. Confirm deployment architecture and which messages or mailboxes can be inspected.',
+     'Darktrace', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-darktrace'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-gemini'] = (
+    'Google DeepMind', 'https://deepmind.google/models/gemini/', 'Google Gemini models', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '85889005f16565a07f4ff7d7f87492df6b5e7d71f7ffbfb15f4957310da007f1', 'https://deepmind.google/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('google-deepmind', ())
+ORGANISATION_SOURCES['google-deepmind'] += ('r2-breadth-offer-gemini',)
+ROWS['r2-breadth-offer-gemini'] = (
+    ('r2-breadth-offer-gemini', "technology", 'Google Gemini models',
+     'Google DeepMind describes Gemini model capabilities. Choose an actual product and contracting route separately from the model publisher.',
+     'Google DeepMind', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-gemini'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-intel'] = (
+    'Intel', 'https://www.intel.com/content/www/us/en/products/details/processors/xeon.html', 'Intel Xeon processors', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '0040c89e8423f692b480bdd9921ae0230625319af3907c5be24081057bbd1ccf', 'https://www.intel.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('intel', ())
+ORGANISATION_SOURCES['intel'] += ('r2-breadth-offer-intel',)
+ROWS['r2-breadth-offer-intel'] = (
+    ('r2-breadth-offer-intel', "technology", 'Intel Xeon processors',
+     'Intel presents Xeon as a processor family for server-oriented workloads. Compare configuration, workload and performance per watt.',
+     'Intel', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-intel'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-digital'] = (
+    'Digital Realty', 'https://www.digitalrealty.com/platform-digital', 'Digital Realty PlatformDIGITAL', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '4862bf12e7b3f977a59fbd72581749982778ac5f4265853da869d28a40967b91', 'https://www.digitalrealty.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('digital-realty', ())
+ORGANISATION_SOURCES['digital-realty'] += ('r2-breadth-offer-digital',)
+ROWS['r2-breadth-offer-digital'] = (
+    ('r2-breadth-offer-digital', "technology", 'Digital Realty PlatformDIGITAL',
+     'Digital Realty names PlatformDIGITAL in its data-centre platform description. Check site, interconnection and capacity commitments against the customer footprint.',
+     'Digital Realty', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-digital'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-quantexa'] = (
+    'Quantexa', 'https://www.quantexa.com/platform/', 'Quantexa Entity Resolution', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    'ce63e8dfa95272fda377e99d003fb94d4b3fc6b384950bfe8cd898aed39f6b34', 'https://www.quantexa.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('quantexa', ())
+ORGANISATION_SOURCES['quantexa'] += ('r2-breadth-offer-quantexa',)
+ROWS['r2-breadth-offer-quantexa'] = (
+    ('r2-breadth-offer-quantexa', "technology", 'Quantexa Entity Resolution',
+     'Quantexa lists Entity Resolution as a specific platform capability. Validate eligible source datasets, matching errors and stewardship.',
+     'Quantexa', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-quantexa'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-palo'] = (
+    'Palo Alto Networks', 'https://www.paloaltonetworks.com/prisma/cloud', 'Palo Alto Networks Prisma Cloud', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '6594c8d703ccfc147e8161f53cb9948745a56af206124576d8f260f73305ffa9', 'https://www.paloaltonetworks.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('palo-alto-networks', ())
+ORGANISATION_SOURCES['palo-alto-networks'] += ('r2-breadth-offer-palo',)
+ROWS['r2-breadth-offer-palo'] = (
+    ('r2-breadth-offer-palo', "technology", 'Palo Alto Networks Prisma Cloud',
+     'Palo Alto Networks presents Prisma Cloud as cloud security. This differs from the endpoint focus of Cortex XDR.',
+     'Palo Alto Networks', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-palo'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-fortinet'] = (
+    'Fortinet', 'https://www.fortinet.com/products/endpoint-security/fortiedr', 'Fortinet FortiEDR', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '0ce457b9c29f8e65c83575b880d1c5f14a47222d02dde9e6e0c5c14a2606a56b', 'https://www.fortinet.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('fortinet', ())
+ORGANISATION_SOURCES['fortinet'] += ('r2-breadth-offer-fortinet',)
+ROWS['r2-breadth-offer-fortinet'] = (
+    ('r2-breadth-offer-fortinet', "technology", 'Fortinet FortiEDR',
+     'Fortinet presents FortiEDR as an endpoint detection and response solution. Check endpoint support and response authority separately from firewall design.',
+     'Fortinet', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-fortinet'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-quantinuum'] = (
+    'Quantinuum', 'https://www.quantinuum.com/', 'Quantinuum Helios', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '4f795be742321195bfa67c0a038c204057f5ba44312f36dffea133a5fa3d16f9', 'https://www.quantinuum.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('quantinuum', ())
+ORGANISATION_SOURCES['quantinuum'] += ('r2-breadth-offer-quantinuum',)
+ROWS['r2-breadth-offer-quantinuum'] = (
+    ('r2-breadth-offer-quantinuum', "technology", 'Quantinuum Helios',
+     'Quantinuum names Helios in its quantum hardware portfolio. An availability or performance assertion needs workload-specific evidence.',
+     'Quantinuum', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-quantinuum'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-anthropic'] = (
+    'Anthropic', 'https://www.anthropic.com/claude', 'Claude Enterprise', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '58e7f2ca9becdb410e1c9c647f89f5e99cb9137c0223aafcf2d2d57b49071efa', 'https://www.anthropic.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('anthropic', ())
+ORGANISATION_SOURCES['anthropic'] += ('r2-breadth-offer-anthropic',)
+ROWS['r2-breadth-offer-anthropic'] = (
+    ('r2-breadth-offer-anthropic', "technology", 'Claude Enterprise',
+     'Anthropic’s Claude product page lists enterprise use. Evaluate deployment and governance before concluding benefits.',
+     'Anthropic', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-anthropic'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-inteld'] = (
+    'Intel', 'https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html', 'Intel Core Ultra Series 3', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '53a75c11eee5110b98f1702309899357b8034aba94763fa3d1bc758d3b043043', 'https://www.intel.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('intel', ())
+ORGANISATION_SOURCES['intel'] += ('r2-breadth-offer-inteld',)
+ROWS['r2-breadth-offer-inteld'] = (
+    ('r2-breadth-offer-inteld', "technology", 'Intel Core Ultra Series 3',
+     'Intel presents Core Ultra Series 3 as a PC processor line. An endpoint refresh needs validated model availability and application compatibility.',
+     'Intel', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-inteld'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-workday'] = (
+    'Workday', 'https://www.workday.com/en-us/products/financial-management/overview.html', 'Workday Financial Management', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '29c3d3cf3a065e5b3807106bab69238393d569488c0cf4d5421e6c7002391b40', 'https://www.workday.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('workday', ())
+ORGANISATION_SOURCES['workday'] += ('r2-breadth-offer-workday',)
+ROWS['r2-breadth-offer-workday'] = (
+    ('r2-breadth-offer-workday', "technology", 'Workday Financial Management',
+     'Workday positions its financial management offering around enterprise finance. Verify UK requirements separately from this global product overview.',
+     'Workday', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-workday'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-palo2'] = (
+    'Palo Alto Networks', 'https://www.paloaltonetworks.com/prisma/sase', 'Palo Alto Networks Prisma SASE', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    'fe522129a8cfb66dc3889a3aecb17ca4df214ad6c7ad3b9f2e01aa5d3edce835', 'https://www.paloaltonetworks.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('palo-alto-networks', ())
+ORGANISATION_SOURCES['palo-alto-networks'] += ('r2-breadth-offer-palo2',)
+ROWS['r2-breadth-offer-palo2'] = (
+    ('r2-breadth-offer-palo2', "technology", 'Palo Alto Networks Prisma SASE',
+     'Palo Alto Networks presents Prisma SASE as a distinct network-and-security offer. Check access routes and operational ownership in scope.',
+     'Palo Alto Networks', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-palo2'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-sage'] = (
+    'Sage', 'https://www.sage.com/en-gb/sage-business-cloud/accounting/', 'Sage Accounting', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '86334fb34f1794621b93cf0ec5431222feac515e848e8b6d8a216d5db02bc667', 'https://www.sage.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('sage', ())
+ORGANISATION_SOURCES['sage'] += ('r2-breadth-offer-sage',)
+ROWS['r2-breadth-offer-sage'] = (
+    ('r2-breadth-offer-sage', "technology", 'Sage Accounting',
+     'Sage UK positions Sage Accounting for small and medium businesses. Check reporting and bookkeeping needs before comparing with mid-market Intacct.',
+     'Sage', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-sage'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-fortinet2'] = (
+    'Fortinet', 'https://www.fortinet.com/products/sd-wan', 'Fortinet Secure SD-WAN', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '553de5ad0871b42154bff8fc91f52a84655abed50a920e5e0a775702591c62af', 'https://www.fortinet.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('fortinet', ())
+ORGANISATION_SOURCES['fortinet'] += ('r2-breadth-offer-fortinet2',)
+ROWS['r2-breadth-offer-fortinet2'] = (
+    ('r2-breadth-offer-fortinet2', "technology", 'Fortinet Secure SD-WAN',
+     'Fortinet describes a Secure SD-WAN offer. This can involve branch transport and security policies without implying an outsourced operations contract.',
+     'Fortinet', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-fortinet2'] = '2026-12-14T22:37:25Z'
+
+DOCUMENTS['r2-breadth-offer-bt'] = (
+    'BT', 'https://business.bt.com/products/broadband/', 'BT Business Broadband', "",
+    "Original inspected 2026-12-14", "issuer_announcement",
+    '4bd21502762b6de9295641a6fb6792cea3f46c65446dd64977326d2afc7c5a14', 'https://business.bt.com/',
+    "Official supplier product scope. No buyer intent or contract inferred.",
+)
+ORGANISATION_SOURCES.setdefault('bt', ())
+ORGANISATION_SOURCES['bt'] += ('r2-breadth-offer-bt',)
+ROWS['r2-breadth-offer-bt'] = (
+    ('r2-breadth-offer-bt', "technology", 'BT Business Broadband',
+     'BT markets business broadband separately from wholesale access and enterprise projects. Check address-level availability and the contracted provider.',
+     'BT', "Product overview", ()),
+)
+RETRIEVED['r2-breadth-offer-bt'] = '2026-12-14T22:37:25Z'
+
+PORTFOLIO += (
+    ('sage', 'software-01', 'Sage Intacct', ('r2-breadth-offer-intacct',),
+     'Sage UK presents Sage Intacct as cloud financial-management software with multi-entity reporting. Check implementation and accounting controls against the actual finance estate.',
+     'Which entities, reporting calendars and approvals must the finance platform support?'),
+    ('autodesk', 'software-01', 'Autodesk AutoCAD', ('r2-breadth-offer-autocad',),
+     'The UK product page describes AutoCAD for 2D and 3D design and drafting. Check role-specific licences and the drawing handover workflow.',
+     'Which teams author or review drawings and which file standards constrain migration?'),
+    ('autodesk', 'engineering-02', 'Autodesk Fusion', ('r2-breadth-offer-fusion',),
+     'Autodesk Fusion combines design and manufacturing capabilities including CAD and CAM. This suits engineering-to-manufacturing handovers with real integration needs.',
+     'Which CAD-to-machine handoffs introduce rework and how would the new process be verified?'),
+    ('aveva', 'data-01', 'AVEVA PI System', ('r2-breadth-offer-aveva',),
+     'AVEVA positions PI System around collecting and using operational data. Compare site connectivity and the operating-data model with the existing historian estate.',
+     'Which operating data needs reliable collection and which teams own its access and retention?'),
+    ('riverlane', 'frontier-02', 'Riverlane Deltaflow', ('r2-breadth-offer-riverlane',),
+     'Riverlane describes Deltaflow as a real-time quantum error correction system. Compare it on the target hardware without inferring commercial advantage.',
+     'Which error-correction benchmark and interface can be tested on the system the customer actually owns?'),
+    ('openai', 'data-02', 'ChatGPT Enterprise', ('r2-breadth-offer-openai',),
+     'OpenAI presents an enterprise ChatGPT offering. Establish organisational controls and measurement before expanding authorised use.',
+     'Which bounded workflow, data classes and review obligations can an enterprise trial support?'),
+    ('darktrace', 'cyber-01', 'Darktrace Email', ('r2-breadth-offer-darktrace',),
+     'The product page describes AI-based email threat protection. Confirm deployment architecture and which messages or mailboxes can be inspected.',
+     'Which email patterns should the security team benchmark and how will it measure false positives?'),
+    ('google-deepmind', 'data-02', 'Google Gemini models', ('r2-breadth-offer-gemini',),
+     'Google DeepMind describes Gemini model capabilities. Choose an actual product and contracting route separately from the model publisher.',
+     'Which inputs, latency and quality benchmarks determine appropriate model use?'),
+    ('intel', 'frontier-01', 'Intel Xeon processors', ('r2-breadth-offer-intel',),
+     'Intel presents Xeon as a processor family for server-oriented workloads. Compare configuration, workload and performance per watt.',
+     'What sustained compute workload and system power profile should be benchmarked?'),
+    ('digital-realty', 'cloud-02', 'Digital Realty PlatformDIGITAL', ('r2-breadth-offer-digital',),
+     'Digital Realty names PlatformDIGITAL in its data-centre platform description. Check site, interconnection and capacity commitments against the customer footprint.',
+     'Which connected sites and capacity milestones must be secured?'),
+    ('quantexa', 'data-01', 'Quantexa Entity Resolution', ('r2-breadth-offer-quantexa',),
+     'Quantexa lists Entity Resolution as a specific platform capability. Validate eligible source datasets, matching errors and stewardship.',
+     'What reference identity set could measure false matches and omitted links?'),
+    ('palo-alto-networks', 'strategic-cybersecurity-resilience', 'Palo Alto Networks Prisma Cloud', ('r2-breadth-offer-palo',),
+     'Palo Alto Networks presents Prisma Cloud as cloud security. This differs from the endpoint focus of Cortex XDR.',
+     'Which cloud workload and configuration control needs demonstrable coverage?'),
+    ('fortinet', 'cyber-01', 'Fortinet FortiEDR', ('r2-breadth-offer-fortinet',),
+     'Fortinet presents FortiEDR as an endpoint detection and response solution. Check endpoint support and response authority separately from firewall design.',
+     'Which endpoint estates are supported and who can authorise automated containment?'),
+    ('quantinuum', 'frontier-01', 'Quantinuum Helios', ('r2-breadth-offer-quantinuum',),
+     'Quantinuum names Helios in its quantum hardware portfolio. An availability or performance assertion needs workload-specific evidence.',
+     'What industrial calculation and best classical baseline should determine evaluation?'),
+    ('anthropic', 'data-02', 'Claude Enterprise', ('r2-breadth-offer-anthropic',),
+     'Anthropic’s Claude product page lists enterprise use. Evaluate deployment and governance before concluding benefits.',
+     'What task, data perimeter and review process would make an enterprise trial safe and measurable?'),
+    ('intel', 'workplace-01', 'Intel Core Ultra Series 3', ('r2-breadth-offer-inteld',),
+     'Intel presents Core Ultra Series 3 as a PC processor line. An endpoint refresh needs validated model availability and application compatibility.',
+     'Which employee device cohorts need local acceleration and which applications must be verified?'),
+    ('workday', 'software-01', 'Workday Financial Management', ('r2-breadth-offer-workday',),
+     'Workday positions its financial management offering around enterprise finance. Verify UK requirements separately from this global product overview.',
+     'Which reporting controls and consolidation rules are critical in the migration?'),
+    ('palo-alto-networks', 'network-01', 'Palo Alto Networks Prisma SASE', ('r2-breadth-offer-palo2',),
+     'Palo Alto Networks presents Prisma SASE as a distinct network-and-security offer. Check access routes and operational ownership in scope.',
+     'Which users and branches are inside the planned access and policy migration?'),
+    ('sage', 'software-01', 'Sage Accounting', ('r2-breadth-offer-sage',),
+     'Sage UK positions Sage Accounting for small and medium businesses. Check reporting and bookkeeping needs before comparing with mid-market Intacct.',
+     'Which small-business controls and integration needs are actually required?'),
+    ('fortinet', 'network-01', 'Fortinet Secure SD-WAN', ('r2-breadth-offer-fortinet2',),
+     'Fortinet describes a Secure SD-WAN offer. This can involve branch transport and security policies without implying an outsourced operations contract.',
+     'Which branch paths and policy enforcement decisions justify redesign?'),
+    ('bt', 'network-01', 'BT Business Broadband', ('r2-breadth-offer-bt',),
+     'BT markets business broadband separately from wholesale access and enterprise projects. Check address-level availability and the contracted provider.',
+     'Which locations require an assured service and which can use standard broadband?'),
+)

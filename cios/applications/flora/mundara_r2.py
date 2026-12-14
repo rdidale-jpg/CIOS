@@ -85,12 +85,48 @@ def investigations(subject, offers=(), *, only_matches=False):
             'before treating a relevant capability as a buying signal.</p>' + ''.join(cards) + '</section>')
 
 
+
+def industry_opportunities():
+    from . import mundara_experience as x
+
+    groups = defaultdict(list)
+    directory = providers()
+    for relationship, fact in live_relationships():
+        _, supplier, customer, _, _, status, _, question = relationship
+        district = directory[supplier]['primary_group']
+        link = x._link(provider_path(supplier) + '?view=opportunities', directory[supplier]['label'])
+        groups[district].append(f'<li>{link} · {escape(customer)} · {escape(status)} '
+                                f'<p>{escape(question)} {x._link(fact["url"], fact["publisher"])}</p></li>')
+    intro = ('<p>Supplier and customer disclosures identify work to investigate. '
+             'An existing delivery relationship may limit the scope for another supplier.</p>')
+    if not groups:
+        return '<section><h2>Technology programme investigations</h2><p>No current evidence is available.</p></section>'
+    items = ''.join(f'<details><summary>{escape(district)} · {len(records)} research leads</summary>'
+                    '<ul>' + ''.join(records) + '</ul></details>' for district, records in sorted(groups.items()))
+    return '<section><h2>Technology programme investigations</h2>' + intro + items + '</section>'
+
+
 def provider_path(key):
     if key == 'bt':
         return '/mundara/uk/telecommunications/bt'
     if key in {'arm', 'ibm', 'sopra-steria'} or sources(key):
         return TECH + '/' + key
     return '/industries/technology/experience/enterprise?' + urlencode({'enterprise': key})
+
+
+
+def uncovered_topics(rows):
+    domains = {row['topic'] for row in rows}
+    probes = (
+        ('reported economics', {'finance'}),
+        ('leadership accountability', {'people'}),
+        ('delivery model', {'inside', 'operations'}),
+        ('products or capabilities', {'technology'}),
+        ('customer or partner evidence', {'partners'}),
+        ('competitive or market evidence', {'market'}),
+        ('strategy and change', {'strategy', 'timeline'}),
+    )
+    return [label for label, scope in probes if not scope & domains]
 
 
 def dashboard():
@@ -119,6 +155,21 @@ def dashboard():
               f'<p>{len(reviewed_ids)} reviewed R2 findings in the release inventory · {len(current)} current provider '
               f'findings · {len(economy)} current industry findings · {len(reviewed_sources)} reviewed Source revisions · '
               f'{len(revisions)} represented today · {overdue} retrieved over 90 days ago. Source age is not contract status.</p>')
+    cohorts = (
+        ('Technology services', {row['key'] for row, _ in inventory if row['primary_group'] == 'Technology services'}),
+        ('Strategic platforms and infrastructure', set(mundara_r2_platforms.ORGANISATION_SOURCES)),
+    )
+    priority = set().union(*(keys for _, keys in cohorts))
+    cohorts += (('Wider provider estate', set(providers()) - priority),)
+    result += '<ul>'
+    for label, keys in cohorts:
+        cohort = [facts for row, facts in inventory if row['key'] in keys]
+        topics = [{fact['topic'] for fact in facts} for facts in cohort]
+        result += (f'<li>{escape(label)} · {len(keys)} provider entries · '
+                   f'{sum(bool(facts) for facts in cohort)} with current findings · '
+                   f'{sum("finance" in domains for domains in topics)} with reported economics · '
+                   f'{sum("partners" in domains for domains in topics)} with partner or customer evidence</li>')
+    result += '</ul>'
     categories = Counter(row['primary_group'] for row, _ in inventory)
     for category, count in categories.items():
         result += f'<details><summary>{escape(category)} · {count} entries</summary><ul>'
@@ -127,10 +178,13 @@ def dashboard():
                 continue
             latest = max((fact['retrieved'] for fact in facts), default='unknown')
             domains = ', '.join(sorted({fact['topic'] for fact in facts})) or 'none current'
+            missing = uncovered_topics(facts)
             result += (f'<li>{x._link(provider_path(row["key"]), row["label"])} · {len(facts)} current findings · '
                        f'{escape(domains)} · latest retrieval {escape(latest)} '
                        f'· {escape(row["identity_status"])}<details><summary>Open research gaps</summary><ul>'
-                + ''.join(f'<li>{escape(gap)}</li>' for gap in row['gaps']) + '</ul></details></li>')
+                + ''.join(f'<li>{escape(gap)}</li>' for gap in row['gaps'])
+                + (f'<li>No current finding for {escape(", ".join(missing))}.</li>' if missing else '')
+                + '</ul></details></li>')
         result += '</ul></details>'
     return result + retained_programmes(foundation)
 

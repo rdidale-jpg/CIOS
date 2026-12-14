@@ -87,7 +87,7 @@ def perspective(path, view, topic):
     evidence = x._sources(item['sources'])
     if path == TECH and view == 'landscape':
         title = LABELS.get(topic, 'Provider directory' if topic == 'enterprises' else title)
-        extra = directory(topic)
+        extra = directory(None if topic == 'economics' else topic)
         extra += '<p>' + x._link('/industries/technology/experience/participants', 'Compare providers in detail') + '</p>'
     else:
         extra = ''

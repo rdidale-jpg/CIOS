@@ -128,9 +128,11 @@ def perspective(slug, view, topic=None):
         if view in {'inside', 'opportunities'}:
             body += mundara_r2.investigations(slug, available(slug).values())
         provider = mundara_r2.providers()[slug]
+        missing = mundara_r2.uncovered_topics(rows)
         body += ('<details><summary>Research gaps and retained profile</summary><p>'
                  + e(provider['identity_note']) + '</p><ul>'
-                 + ''.join(f'<li>{e(gap)}</li>' for gap in provider['gaps']) + '</ul>'
+                 + ''.join(f'<li>{e(gap)}</li>' for gap in provider['gaps'])
+                 + (f'<li>No current finding for {e(", ".join(missing))}.</li>' if missing else '') + '</ul>'
                  + x._link('/industries/technology/experience/enterprise?enterprise='+slug, 'Open retained provider profile')
                  + '</details>')
     elif view == 'opportunities':

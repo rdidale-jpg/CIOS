@@ -13,6 +13,7 @@ def test_r2_rendered_journey_and_dashboard(web, actor):
     main = '/mundara/uk/technology'
     assert '£177.2 billion' in web(main + '?topic=economics', authenticated=False)[1]
     assert 'AI demand and the economics of adoption' in web(main + '?view=forces', authenticated=False)[1]
+    assert 'Technology programme investigations' in web(main + '?view=opportunities', authenticated=False)[1]
     assert 'How the districts earn and spend' in web(main + '?topic=services', authenticated=False)[1]
     for path, title in (
         (main + '/servicenow?view=opportunities', 'BT expands ServiceNow scope'),
@@ -85,3 +86,14 @@ def test_r2_offer_is_only_a_personal_selection(web, actor):
     atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': []})
     assert offer_id not in web('/mundara/profile?section=offers')[1]
     assert resolve_commercial_mission(actor[3]).selected_offer_ids == (offer_id,)
+
+
+def test_directory_keeps_all_provider_entries_and_bt_identity(web):
+    industry = '/mundara/uk/technology?topic=enterprises'
+    status, contents, _ = web(industry, authenticated=False)
+    assert status == 200
+    for slug, provider_label in r2.providers().items():
+        assert r2.provider_path(slug) in contents
+        assert provider_label['label'].split()[0] in contents
+    assert r2.provider_path('bt') == '/mundara/uk/telecommunications/bt'
+    assert web('/mundara/uk/technology/bt', authenticated=False)[0] in {403, 404}

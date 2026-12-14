@@ -1573,3 +1573,497 @@ RELATIONSHIPS = (('r2-platform-sap-centrica-programme',
   '',
   'What skills, introductions and product deployment milestones have applicants actually received?'))
 
+
+# Reviewed programme wave: preserve distinct deployment, partnership and workforce roles.
+DOCUMENTS.update({'r2-platform-sap-fire': ('SAP',
+                          'https://news.sap.com/uk/2026/10/london-fire-brigade-new-finance-and-procurement-platform-with-sap-and-excelerated/',
+                          'London Fire Brigade public cloud finance and procurement launch',
+                          '2026-10-08',
+                          'October 2026 launch',
+                          'issuer_announcement',
+                          '792965415b8258f123716dbecede5cc9591af6de6382b343489351fb13c4a4d7',
+                          'https://news.sap.com/',
+                          'Bounded participant or supplier account. Dates, counterparties and '
+                          'uncertainties are retained at statement level.'),
+ 'r2-platform-sap-somerset': ('SAP',
+                              'https://news.sap.com/uk/2026/11/somerset-council-modernises-hr-and-payroll-with-sap-successfactors-and-epi-use-in-13-month-transformation/',
+                              'Somerset Council HR and payroll modernisation',
+                              '2026-11-04',
+                              'November 2026 joint announcement',
+                              'issuer_announcement',
+                              'ea29a9ec6bc600178ec63ab8992e7e56f9984bec8b3914fbe5af26e51bf5efd1',
+                              'https://news.sap.com/',
+                              'Bounded participant or supplier account. Dates, counterparties and '
+                              'uncertainties are retained at statement level.'),
+ 'r2-platform-sap-serica': ('SAP',
+                            'https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/',
+                            'Serica Energy ERP for acquired North Sea operations',
+                            '2026-12-02',
+                            'December 2026 supplier account',
+                            'issuer_announcement',
+                            '734fda7ad9acb7b8fde48a34d7adbc0ee9c4164accb359b33a19155b4d7a82a2',
+                            'https://news.sap.com/',
+                            'Bounded participant or supplier account. Dates, counterparties and '
+                            'uncertainties are retained at statement level.'),
+ 'r2-platform-sap-tirlan': ('SAP',
+                            'https://news.sap.com/uk/2026/09/tirlan-prepares-for-growth-with-independent-sap-landscape/',
+                            'Tirlán operating systems separation',
+                            '2026-09-02',
+                            'September 2026 joint announcement',
+                            'issuer_announcement',
+                            'b8b6d7b37335b8484ee7debe86c84d2536946a0df73010e23adf4f19f5311f05',
+                            'https://news.sap.com/',
+                            'Bounded participant or supplier account. Dates, counterparties and '
+                            'uncertainties are retained at statement level.'),
+ 'r2-platform-snow-defra-hr': ('ServiceNow',
+                               'https://www.servicenow.com/customers/defra-hrsd.html',
+                               'Defra service platform case',
+                               None,
+                               'Undated customer case inspected',
+                               'issuer_announcement',
+                               '375a9f7d93211b28aa8fdea76fd1c803afca5a07bdd362c2d84c0d3a054be163',
+                               'https://www.servicenow.com/',
+                               'Bounded participant or supplier account. Dates, counterparties and '
+                               'uncertainties are retained at statement level.'),
+ 'r2-platform-snow-defra-training': ('ServiceNow',
+                                     'https://www.servicenow.com/customers/defra-servicenow-university.html',
+                                     'Defra RiseUp workforce programme',
+                                     None,
+                                     'Undated customer training case inspected',
+                                     'issuer_announcement',
+                                     'ea8e405f949041cb82d8b2de411efeca8630c532e8514771f12dd1461d9ae931',
+                                     'https://www.servicenow.com/',
+                                     'Bounded participant or supplier account. Dates, counterparties and '
+                                     'uncertainties are retained at statement level.'),
+ 'r2-platform-snow-grid': ('ServiceNow',
+                           'https://www.servicenow.com/customers/national-grid-esg.html',
+                           'National Grid sustainability and IT case',
+                           None,
+                           'Undated customer case inspected',
+                           'issuer_announcement',
+                           '9b2e83dc34e3f88e9149fd66e81312c67635321a057370764a1459de7b97fba1',
+                           'https://www.servicenow.com/',
+                           'Bounded participant or supplier account. Dates, counterparties and '
+                           'uncertainties are retained at statement level.'),
+ 'r2-platform-snow-natwest': ('ServiceNow',
+                              'https://www.servicenow.com/customers/natwest.html',
+                              'NatWest IT service management case',
+                              None,
+                              'Undated historical case with 2020 goal',
+                              'issuer_announcement',
+                              '4b785a105f12426d04f4f00de81963af8ba03ed6178f7863dce0457523545cf4',
+                              'https://www.servicenow.com/',
+                              'Bounded participant or supplier account. Dates, counterparties and '
+                              'uncertainties are retained at statement level.'),
+ 'r2-platform-snow-vodafone': ('ServiceNow',
+                               'https://www.servicenow.com/customers/vodafone.html',
+                               'Vodafone customer management case',
+                               None,
+                               'Undated customer case inspected',
+                               'issuer_announcement',
+                               'e67864b527211e59232e1d4968c7c2b0ef6ac01cbc77ca64f73775064ec85ad5',
+                               'https://www.servicenow.com/',
+                               'Bounded participant or supplier account. Dates, counterparties and '
+                               'uncertainties are retained at statement level.'),
+ 'r2-platform-oracle-heathrow': ('Oracle',
+                                 'https://www.oracle.com/uk/customers/heathrow/',
+                                 'Heathrow ERP and workforce analytics',
+                                 None,
+                                 'Undated customer case inspected',
+                                 'issuer_announcement',
+                                 'dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0',
+                                 'https://www.oracle.com/',
+                                 'Bounded participant or supplier account. Dates, counterparties and '
+                                 'uncertainties are retained at statement level.'),
+ 'r2-platform-arm-aws-new': ('Arm',
+                             'https://newsroom.arm.com/news/aws-expands-arm-based-graviton5-with-new-instances',
+                             'AWS preview of high-frequency Graviton5 instances',
+                             '2026-12-01',
+                             'December 2026 preview announcement',
+                             'issuer_announcement',
+                             '33c6a2484f40c1da823f60f757f2b2a9c5df5467bb976f01ab1607f3f0a5a658',
+                             'https://newsroom.arm.com/',
+                             'Bounded participant or supplier account. Dates, counterparties and '
+                             'uncertainties are retained at statement level.'),
+ 'r2-platform-arm-google-tpu': ('Arm',
+                                'https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max',
+                                'Google Cloud Axion and TPU 8i Max collaboration',
+                                '2026-11-10',
+                                'November 2026 architecture announcement',
+                                'issuer_announcement',
+                                '9d0d0f4604aae6555b38aaf96b54760b7e2de72e6554735f09c26c07e4f6ba93',
+                                'https://newsroom.arm.com/',
+                                'Bounded participant or supplier account. Dates, counterparties and '
+                                'uncertainties are retained at statement level.'),
+ 'r2-platform-nvidia-bristol': ('NVIDIA',
+                                'https://blogs.nvidia.com/blog/isambard-ai/',
+                                'Bristol Isambard-AI system launch',
+                                '2025-07-17',
+                                'July 2025 system launch',
+                                'issuer_announcement',
+                                '912c96e042de649c1d832271a470b049ffc62af69bd1c11d4ae3f022bdcc6c97',
+                                'https://blogs.nvidia.com/',
+                                'Bounded participant or supplier account. Dates, counterparties and '
+                                'uncertainties are retained at statement level.')})
+
+RETRIEVED.update({'r2-platform-sap-fire': '2026-12-14T22:36:50Z',
+ 'r2-platform-sap-somerset': '2026-12-14T22:36:50Z',
+ 'r2-platform-sap-serica': '2026-12-14T22:36:50Z',
+ 'r2-platform-sap-tirlan': '2026-12-14T22:36:50Z',
+ 'r2-platform-snow-defra-hr': '2026-12-14T22:36:51Z',
+ 'r2-platform-snow-defra-training': '2026-12-14T22:36:50Z',
+ 'r2-platform-snow-grid': '2026-12-14T22:36:51Z',
+ 'r2-platform-snow-natwest': '2026-12-14T22:36:50Z',
+ 'r2-platform-snow-vodafone': '2026-12-14T22:36:50Z',
+ 'r2-platform-oracle-heathrow': '2026-12-14T22:36:50Z',
+ 'r2-platform-arm-aws-new': '2026-12-14T22:37:12Z',
+ 'r2-platform-arm-google-tpu': '2026-12-14T22:37:13Z',
+ 'r2-platform-nvidia-bristol': '2026-12-14T22:37:36Z'})
+
+ROWS.update({'r2-platform-sap-fire': (('r2-platform-sap-fire-case',
+                           'partners',
+                           'London Fire Brigade launches finance and procurement in SAP public cloud',
+                           'SAP reports the Brigade implemented S/4HANA Public Cloud, Ariba Supplier '
+                           'Lifecycle and Performance and Analytics Cloud. excelerated provided '
+                           'implementation and operational services including its invoice-processing '
+                           'application. The account identifies a five-year managed service, without '
+                           'publishing price or expiry.',
+                           'London Fire Brigade finance and procurement; joint announcement published by '
+                           'SAP',
+                           'Launch and five-year managed service details',
+                           ()),),
+ 'r2-platform-sap-somerset': (('r2-platform-sap-somerset-case',
+                               'partners',
+                               'Somerset Council consolidates HR and payroll in SAP SuccessFactors',
+                               'SAP and Somerset Council report going live in 13 months, with EPI-USE '
+                               'supporting implementation. Employee Central, payroll, recruitment and '
+                               'onboarding formed the reported scope. Benefits from automation remain a '
+                               'separate question from rollout completion.',
+                               'Somerset Council workforce programme; SAP publication with customer '
+                               'attribution',
+                               'Implementation scope and council ICT director statement',
+                               ()),),
+ 'r2-platform-sap-serica': (('r2-platform-sap-serica-case',
+                             'partners',
+                             'Serica moves the West of Shetland Gas Plant onto SAP private cloud',
+                             'SAP reports an eight-month RISE with SAP deployment covering finance, supply '
+                             'and work management for the West of Shetland Gas Plant. It names Applexus, '
+                             'AG Consultancy & Apps, and delaware as technical partners. Group-wide '
+                             'transition remains a roadmap.',
+                             'Serica Energy, acquired plant scope; vendor publication with customer '
+                             'attribution',
+                             'First-phase deployment and head of IT remarks',
+                             ()),),
+ 'r2-platform-sap-tirlan': (('r2-platform-sap-tirlan-case',
+                             'partners',
+                             'Tirlán separates its SAP estate from Glanbia',
+                             'The announcement describes a nine-month carve-out that established '
+                             'independent S/4HANA, Business Warehouse and Ariba services. SAP Services '
+                             'rehearsed migration runs as part of delivery. The Irish programme provides '
+                             'an external comparative case without evidencing a UK deployment.',
+                             'Tirlán, Ireland; separation from Glanbia, SAP and customer announcement',
+                             'Corporate separation scope and rehearsal methodology',
+                             ()),),
+ 'r2-platform-snow-defra-hr': (('r2-platform-snow-defra-hr-case',
+                                'partners',
+                                'Defra uses ServiceNow to unify selected service functions',
+                                'ServiceNow cites Defra’s central enterprise tool based on IT Service '
+                                'Management and Customer Service Management, supporting staff and citizen '
+                                'workflows across multiple bodies. The page lists HR Service Delivery '
+                                'among products. It does not establish adoption by every agency.',
+                                'Defra group functions discussed in supplier case with named customer '
+                                'attribution',
+                                'Protecting citizens through automation and products list',
+                                ()),),
+ 'r2-platform-snow-defra-training': (('r2-platform-snow-defra-training-case',
+                                      'partners',
+                                      'Defra develops internal ServiceNow delivery capacity through RiseUp',
+                                      'ServiceNow cites the Defra platform owner describing a centre of '
+                                      'excellence and a training path using RiseUp. The case reports four '
+                                      'graduates on the owner’s team and three on other Defra ServiceNow '
+                                      'teams. This is a workforce development relationship, distinct from '
+                                      'the platform implementation.',
+                                      'Defra ServiceNow teams; workforce case with named customer '
+                                      'attribution',
+                                      'Resourcing challenges and graduate outcomes',
+                                      ()),),
+ 'r2-platform-snow-grid': (('r2-platform-snow-grid-case',
+                            'partners',
+                            'National Grid builds sustainability data on ServiceNow',
+                            'ServiceNow describes an established IT Service Management relationship and '
+                            'expansion to ESG Management, Integrated Risk Management and Strategic '
+                            'Portfolio Management. The vendor quotes National Grid’s sustainable IT and '
+                            'governance lead. This concerns corporate IT and cannot be treated as a grid '
+                            'operations platform award.',
+                            'National Grid corporate IT; supplier case with named customer role',
+                            'From regulatory compliance to sustainability',
+                            ()),),
+ 'r2-platform-snow-natwest': (('r2-platform-snow-natwest-case',
+                               'partners',
+                               'NatWest unified several IT change processes in ServiceNow',
+                               'The case describes ServiceNow IT Service Management and ServiceNow '
+                               'Professional Services consolidating incident, problem, change and '
+                               'configuration processes. The case’s stated 2020 goal indicates historical '
+                               'scope. It does not establish current coverage, results or product '
+                               'additions.',
+                               'NatWest Group; historical provider case with customer attribution',
+                               'Fragmented management, implementation and service automation sections',
+                               ()),),
+ 'r2-platform-snow-vodafone': (('r2-platform-snow-vodafone-case',
+                                'partners',
+                                'Vodafone uses ServiceNow for selected customer service workflows',
+                                'The case describes the ServiceNow platform and Customer Service '
+                                'Management providing agents a joined view of customer activity. It '
+                                'references Vodafone Group without identifying a UK-only deployment or '
+                                'successor operating entity. Customer service metrics have no case-mix '
+                                'comparison in the source.',
+                                'Vodafone group; supplier case quoting the Head of Digital Experience',
+                                'Customer service transformation and product summary',
+                                ()),),
+ 'r2-platform-oracle-heathrow': (('r2-platform-oracle-heathrow-case',
+                                  'partners',
+                                  'Heathrow selects Oracle Fusion analytics for finance and HR',
+                                  'Oracle describes Heathrow selecting Fusion Data Intelligence for ERP '
+                                  'and HCM, drawing on its existing Fusion Cloud Applications data. The '
+                                  'airport’s data leader is quoted. This is a back-office analytics case, '
+                                  'separate from customer-facing marketing and CRM programmes.',
+                                  'Heathrow Airport finance and workforce analytics; vendor case with '
+                                  'named customer attribution',
+                                  'Selection of Oracle Fusion Data Intelligence and role attribution',
+                                  ()),),
+ 'r2-platform-arm-aws-new': (('r2-platform-arm-aws-new-case',
+                              'partners',
+                              'AWS previews EC2 X9gdz on Arm-based Graviton5',
+                              'Arm reports AWS previewing a high-frequency Graviton5-based EC2 instance '
+                              'aimed at workloads such as chip design, relational databases and modelling. '
+                              'Preview does not mean general availability, availability in UK regions or a '
+                              'commercial purchase by a named customer.',
+                              'Arm and AWS hardware-platform partnership; vendor product announcement',
+                              'Preview and X9gdz workload section',
+                              ()),),
+ 'r2-platform-arm-google-tpu': (('r2-platform-arm-google-tpu-case',
+                                 'partners',
+                                 'Google extends Arm-based Axion host compute to TPU 8i Max',
+                                 'Arm describes Google Cloud pairing its Arm Neoverse-based Axion CPU with '
+                                 'the TPU 8i Max accelerator, building on prior TPU combinations. This is '
+                                 'host silicon architecture and does not establish wholesale platform '
+                                 'adoption or region-specific availability.',
+                                 'Arm and Google Cloud infrastructure architecture; supplier account '
+                                 'citing Google VP',
+                                 'Axion host compute role and Google remarks',
+                                 ()),),
+ 'r2-platform-nvidia-bristol': (('r2-platform-nvidia-bristol-case',
+                                 'partners',
+                                 'Bristol Isambard-AI launches on NVIDIA Grace Hopper',
+                                 'NVIDIA reports the University of Bristol’s Isambard-AI entered operation '
+                                 'with NVIDIA Grace Hopper technology and HPE’s liquid-cooled '
+                                 'architecture. It cites £225m in government investment in the facility, '
+                                 'which is a programme funding figure without supplier contract splits.',
+                                 'University of Bristol research computing and public investment; '
+                                 'participant case',
+                                 'Launch, funding and HPE architecture',
+                                 ()),)})
+
+ORGANISATION_SOURCES['sap'] += ('r2-platform-sap-fire', 'r2-platform-sap-somerset', 'r2-platform-sap-serica', 'r2-platform-sap-tirlan')
+ORGANISATION_SOURCES['servicenow'] += ('r2-platform-snow-defra-hr', 'r2-platform-snow-defra-training', 'r2-platform-snow-grid', 'r2-platform-snow-natwest', 'r2-platform-snow-vodafone')
+ORGANISATION_SOURCES['oracle'] += ('r2-platform-oracle-heathrow',)
+ORGANISATION_SOURCES['arm'] += ('r2-platform-arm-aws-new', 'r2-platform-arm-google-tpu')
+ORGANISATION_SOURCES['nvidia'] += ('r2-platform-nvidia-bristol',)
+
+PORTFOLIO += (('sap',
+  'managed-02',
+  'SAP S/4HANA Public Cloud finance operations',
+  ('r2-platform-sap-fire-case',),
+  'Explore the finance system perimeter and the separate managed implementation and invoice-processing '
+  'parts.',
+  'How will public cloud operating controls, testing and supplier-managed responsibilities be confirmed?'),
+ ('sap',
+  'software-01',
+  'SAP Ariba Supplier Lifecycle and Performance',
+  ('r2-platform-sap-fire-case',),
+  'Evaluate supplier onboarding and performance workflows separately from the ERP core.',
+  'Which suppliers and approval responsibilities belong in Ariba, and how are purchasing-system exceptions '
+  'managed?'),
+ ('sap',
+  'strategic-complex-legacy-modernisation',
+  'SAP SuccessFactors Employee Central Payroll modernisation',
+  ('r2-platform-sap-somerset-case',),
+  'Evaluate integrated employment and payroll records without recreating legacy HR customisations.',
+  'Which employee, payroll and recruitment rules can be standardised and which must retain a local '
+  'exception?'),
+ ('sap',
+  'engineering-01',
+  'SAP Services estate separation and rehearsal',
+  ('r2-platform-sap-tirlan-case',),
+  'Use cutover rehearsal and data-perimeter design to investigate corporate separation without '
+  'interrupting operations.',
+  'Which interfaces cross the new entity boundary and what production continuity condition will block '
+  'go-live?'),
+ ('servicenow',
+  'software-01',
+  'ServiceNow multi-agency IT service management',
+  ('r2-platform-snow-defra-hr-case',),
+  'Consider shared support workflow controls with multiple public agencies and distinct service ownership.',
+  'How will access, local agency responsibilities and emergency demand be handled in a shared platform?'),
+ ('servicenow',
+  'strategic-social-value-esg',
+  'ServiceNow ESG Management for sustainable IT',
+  ('r2-platform-snow-grid-case',),
+  'Evaluate whether sustainability and risk data can be linked reliably to an existing corporate IT '
+  'service portfolio.',
+  'What emissions and supplier data are authoritative, and what evidence supports the assurance boundary?'),
+ ('servicenow',
+  'software-02',
+  'ServiceNow Customer Service Management for telecom agents',
+  ('r2-platform-snow-vodafone-case',),
+  'Test whether consolidated customer and workflow context improves work quality across a defined service '
+  'operation.',
+  'Which product and customer jurisdictions are covered, and how will independent measures separate '
+  'service quality from task speed?'),
+ ('oracle',
+  'data-01',
+  'Oracle Fusion Data Intelligence for finance and workforce',
+  ('r2-platform-oracle-heathrow-case',),
+  'Unify approved ERP and HCM analytics with identifiable transactional sources and local reporting '
+  'responsibilities.',
+  'Which reporting definitions and identities should migrate and which analyses remain on existing '
+  'platforms?'),
+ ('arm',
+  'frontier-01',
+  'Arm-based high-frequency Graviton5 workload evaluation',
+  ('r2-platform-arm-aws-new-case',),
+  'Compare per-thread latency with reproducible tests on a preview instance where select workloads warrant '
+  'evaluation.',
+  'Is the target region and instance supported, and which real workload or licensing constraint will make '
+  'the trial meaningful?'),
+ ('nvidia',
+  'frontier-01',
+  'NVIDIA Grace Hopper research-system evaluation',
+  ('r2-platform-nvidia-bristol-case',),
+  'Examine accelerated research workloads alongside system capacity, cooling, allocation and operating '
+  'controls.',
+  'What power envelope and independent workload criteria apply, and who controls access to the evaluation '
+  'environment?'))
+
+RELATIONSHIPS += (('r2-platform-sap-fire-programme',
+  'sap',
+  'London Fire Brigade',
+  '',
+  'r2-platform-sap-fire-case',
+  'Reported go-live and named delivery roles. Value, expiry date and subsequent change orders are '
+  'unverified.',
+  'managed-02',
+  'Confirm the operating scope, responsibilities and renewal timing against the Brigade’s contract '
+  'records.'),
+ ('r2-platform-sap-somerset-programme',
+  'sap',
+  'Somerset Council',
+  '',
+  'r2-platform-sap-somerset-case',
+  'Completion reported with named implementation partner. Benefits and contract duration are unverified.',
+  'strategic-complex-legacy-modernisation',
+  'Which workforce and payroll improvements have been measured independently since go-live?'),
+ ('r2-platform-sap-serica-programme',
+  'sap',
+  'Serica Energy',
+  '',
+  'r2-platform-sap-serica-case',
+  'Bounded deployment in place; future asset releases, legal contracting parties and term unverified.',
+  'strategic-complex-legacy-modernisation',
+  'Which asset teams and onboarding decisions are still in scope, and how are the three delivery partners '
+  'engaged?'),
+ ('r2-platform-sap-tirlan-programme',
+  'sap',
+  'Tirlán',
+  '',
+  'r2-platform-sap-tirlan-case',
+  'Reported international carve-out completion, with no UK market deployment or procurement inferred.',
+  'strategic-complex-legacy-modernisation',
+  'Which cutover rehearsal controls are transferable to another regulated or time-critical carve-out?'),
+ ('r2-platform-snow-defra-hr-programme',
+  'servicenow',
+  'Defra',
+  'defra',
+  'r2-platform-snow-defra-hr-case',
+  'Supplier case reports in-service cross-body workflows; exact legal and agency scope, pricing and expiry '
+  'unverified.',
+  'software-01',
+  'Which agency deployments and service operations fall within the managed platform’s current scope?'),
+ ('r2-platform-snow-defra-training-programme',
+  'servicenow',
+  'Defra',
+  'defra',
+  'r2-platform-snow-defra-training-case',
+  'Reported workforce enablement programme. No supplier selection, placement terms or future cohort scope '
+  'inferred.',
+  '',
+  'Which capabilities stay internal and what would lead to a separately approved external service?'),
+ ('r2-platform-snow-grid-programme',
+  'servicenow',
+  'National Grid',
+  'national-grid',
+  'r2-platform-snow-grid-case',
+  'Supplier reports an expansion of corporate IT use. Regulatory coverage and contract details remain '
+  'open.',
+  'strategic-social-value-esg',
+  'What environmental data sources and assurance controls connect to the IT service portfolio?'),
+ ('r2-platform-snow-natwest-programme',
+  'servicenow',
+  'NatWest Group',
+  '',
+  'r2-platform-snow-natwest-case',
+  'Historical supplier-reported implementation. Current use and renewal require dated evidence.',
+  'software-01',
+  'Which incident and change functions are still on this platform, and who owns programme renewal?'),
+ ('r2-platform-snow-vodafone-programme',
+  'servicenow',
+  'Vodafone',
+  '',
+  'r2-platform-snow-vodafone-case',
+  'Provider case reports operational deployment. UK subset, contracting entity and present term are '
+  'unresolved.',
+  'software-02',
+  'Obtain the specific geography, customer groups and measurements for the implemented journey.'),
+ ('r2-platform-oracle-heathrow-programme',
+  'oracle',
+  'Heathrow Airport',
+  '',
+  'r2-platform-oracle-heathrow-case',
+  'Provider case identifies selection and use in finance and HR. Contract and wider scope unverified.',
+  'data-01',
+  'Which finance and workforce analyses belong to the Oracle platform and which stay in separate data '
+  'systems?'),
+ ('r2-platform-arm-aws-new-programme',
+  'arm',
+  'Amazon Web Services',
+  'aws',
+  'r2-platform-arm-aws-new-case',
+  'Partner product preview. AWS supplies the instance and uses Arm-based silicon; contract economics are '
+  'not published.',
+  'frontier-01',
+  'Which regions and application dependencies will be supported at launch, and can reproducible workload '
+  'benchmarks justify a change?'),
+ ('r2-platform-arm-google-tpu-programme',
+  'arm',
+  'Google Cloud',
+  'google-cloud',
+  'r2-platform-arm-google-tpu-case',
+  'Co-design scope reported by Arm with Google executive attribution; adoption and ordering conditions '
+  'remain open.',
+  'frontier-01',
+  'Which workloads require the new pairing, and which operating geographies or service tiers are '
+  'specified?'),
+ ('r2-platform-nvidia-bristol-programme',
+  'nvidia',
+  'University of Bristol',
+  '',
+  'r2-platform-nvidia-bristol-case',
+  'Participant reports operational launch supported by HPE and NVIDIA. Procurement values by supplier and '
+  'available capacity are not inferred.',
+  'frontier-01',
+  'Verify which procurement route, capacity allocation and primary project operating records support '
+  'further infrastructure decisions.'))
+
+# The CMA measure describes a UK market. Surface the same exact claim in the
+# industry view alongside its scoped supplier views.
+ORGANISATION_SOURCES['uk-digital-sector'] = ('r2-platform-cma-final',)
