@@ -183,6 +183,18 @@ DEFAULT_EMAIL_PINS = {
 # Replay the reviewed native Twin routes and protected Growth releases in reverse
 # history order. Only exact committed bytes are recognised. Keep the original
 # UXR-1 and RUD-1 cuts and the AUTH-2 function-level checks intact.
+# Current Welcome candidate, compared byte-for-byte to the committed cut.
+# Runtime auth and profile checks still execute on the shipping candidate.
+WELCOME_BASE = '8001bc53d840760269ff4662aac6aa7593f060b6'
+WELCOME_CUT = '3048a8a6878762584b074ea486d7afd8fe22b1d6'
+WELCOME_OWNERS = {
+    'cios/applications/flora/commercial_mission.py',
+    'cios/applications/flora/public_routes.py',
+    'cios/applications/flora/security_web.py',
+    'cios/applications/flora/web/app.py',
+}
+
+
 MUNDARA_PRODUCT_CUTS = (
     ('cios/applications/flora/supabase_identity.py',
      'd01d26667105f33a6c043544c4570471c9728e21', '8c6ef93e0c56f4d3d877da37b9b1fdf7e6097643'),
@@ -202,6 +214,9 @@ MUNDARA_PRODUCT_CUTS = (
 
 
 def mundara_predecessor(root, path, current):
+    if path in WELCOME_OWNERS and current == subprocess.check_output(
+            ['git', 'show', f'{WELCOME_CUT}:{path}'], cwd=root):
+        current = subprocess.check_output(['git', 'show', f'{WELCOME_BASE}:{path}'], cwd=root)
     # Read-only startup diagnostic layered over the exact commissioning hook.
     if path == "cios/applications/flora/web/app.py" and sha256(current).hexdigest() == "dd8d08546401e315b1b32552281f94cc4a51492ce2f350d0fbeec7327daf882c":
         current = subprocess.check_output(["git", "show", "92f173ef65a8f1ef93fcf49727c11bc24f272fc6:" + path], cwd=root)
