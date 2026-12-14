@@ -232,7 +232,7 @@ def render(view='landscape', district=None, *, compact=False):
         return ''
     from .mundara_twin_evidence import published_evidence
 
-    available = published_evidence(SUBJECT)
+    available = published_evidence(SUBJECT, include_r2=True)
     if view == 'forces':
         title = 'AI demand and the economics of adoption'
         rows = [record for record in available if record['topic'] in {'strategy', 'technology', 'market'}]

@@ -113,9 +113,11 @@ _ROWS = {
 }
 
 
-def published_evidence(enterprise):
-    """Return separately gated source projections for one exact organisation."""
-    sources = additional.ORGANISATION_SOURCES.get(enterprise, ()) + r2.sources(enterprise)
+def published_evidence(enterprise, *, include_r2=False):
+    """Read the existing owner projection, with explicit opt-in for R2 context."""
+    sources = additional.ORGANISATION_SOURCES.get(enterprise, ())
+    if include_r2:
+        sources += r2.sources(enterprise)
     if not sources:
         return ()
     current = current_revisions(published=_RELEASE_REVISIONS)

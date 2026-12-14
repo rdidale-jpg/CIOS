@@ -201,13 +201,13 @@ def statements(entity, sector, topic):
     return ()
 
 
-def organisation_evidence(entity, topic):
+def organisation_evidence(entity, topic, *, include_r2=False):
     from .mundara_twin_evidence import published_evidence
 
     topic_by_perspective = {'landscape': {'finance', 'market'}, 'inside': {'operations', 'people', 'technology', 'partners'},
                             'forces': {'strategy', 'technology'}, 'timeline': {'timeline', 'strategy', 'technology', 'operations'}, 'timeline-only': {'timeline'}}
     match = topic_by_perspective.get(topic, {topic})
-    rows = [record for record in published_evidence(entity) if record['topic'] in match]
+    rows = [record for record in published_evidence(entity, include_r2=include_r2) if record['topic'] in match]
     if not rows:
         return ''
     items = []

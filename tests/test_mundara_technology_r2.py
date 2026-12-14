@@ -34,6 +34,8 @@ def test_owner_lifecycle_withdrawal_reaches_both_relationship_ends(web):
     supplier = '/mundara/uk/technology/servicenow?view=opportunities'
     customer = '/mundara/uk/telecommunications/bt?view=opportunities'
     assert all(matching in web(path, authenticated=False)[1] for path in (supplier, customer))
+    assert 'r2-customer-bt-servicenow' not in {row['id'] for row in published_evidence('bt')}
+    assert 'r2-customer-bt-servicenow' in {row['id'] for row in published_evidence('bt', include_r2=True)}
     revisions = json.loads(_RELEASE_REVISIONS.read_text())
     original = r2.DOCUMENTS['r2-customer-bt-servicenow']
     for row in revisions['revisions']:
@@ -41,14 +43,14 @@ def test_owner_lifecycle_withdrawal_reaches_both_relationship_ends(web):
             row['lifecycle'] = 'withdrawn'
     atomic_write_json(lifecycle_path(), revisions)
     assert all(matching not in web(path, authenticated=False)[1] for path in (supplier, customer))
-    assert published_evidence('uk-digital-sector')
+    assert published_evidence('uk-digital-sector', include_r2=True)
     lifecycle_path().write_text('invalid')
-    assert not published_evidence('uk-digital-sector')
-    assert not published_evidence('servicenow')
+    assert not published_evidence('uk-digital-sector', include_r2=True)
+    assert not published_evidence('servicenow', include_r2=True)
     assert not offers.available('servicenow')
     atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': []})
-    assert not published_evidence('uk-digital-sector')
-    assert not published_evidence('servicenow')
+    assert not published_evidence('uk-digital-sector', include_r2=True)
+    assert not published_evidence('servicenow', include_r2=True)
 
 
 def test_release_pins_bind_exact_originals_without_duplicate_claim_ids():

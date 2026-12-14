@@ -744,7 +744,7 @@ def render(path, view='landscape', topic=None):
         else:
             main += mundara_r2.investigations(slug)
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
-        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view)
+        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path == connected.ARM)
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
     if topic is None and path in mundara_decisions.BRIEFS:

@@ -53,7 +53,7 @@ def live_relationships(subject=None):
         if subject is not None and subject not in {provider, customer}:
             continue
         if provider not in findings:
-            findings[provider] = {entry['id']: entry for entry in published_evidence(provider)}
+            findings[provider] = {entry['id']: entry for entry in published_evidence(provider, include_r2=True)}
         if claim in findings[provider]:
             yield row, findings[provider][claim]
 
@@ -135,7 +135,7 @@ def dashboard():
     from .mundara_twin_evidence import published_evidence
 
     foundation, _ = technology.load()
-    inventory = [(row, published_evidence(row['key'])) for row in foundation['providers']]
+    inventory = [(row, published_evidence(row['key'], include_r2=True)) for row in foundation['providers']]
     native = sum(bool(sources(row['key'])) or row['key'] in {'arm', 'ibm', 'sopra-steria'} for row, _ in inventory)
     researched = sum(any(s.startswith('r2-') for s in sources(row['key'])) for row, _ in inventory)
     current = {fact['id']: fact for _, facts in inventory for fact in facts if fact['id'].startswith('r2-')}
@@ -143,7 +143,7 @@ def dashboard():
     reviewed_ids = {row[0] for group in ROWS.values() for row in group}
     matters = sum(1 for _ in live_relationships())
     offers = sum(len(available(row['key'])) for row, _ in inventory)
-    economy = published_evidence('uk-digital-sector')
+    economy = published_evidence('uk-digital-sector', include_r2=True)
     revisions = {fact['revision']: fact['retrieved'] for fact in (*current.values(), *economy)}
     reviewed_sources = {(record[1], record[6]) for record in DOCUMENTS.values()}
     overdue = sum((date.today() - date.fromisoformat(retrieved)).days > 90 for retrieved in revisions.values())

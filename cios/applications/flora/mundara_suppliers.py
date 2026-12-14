@@ -52,7 +52,7 @@ PORTFOLIO = (
 
 
 def available(slug):
-    facts = {row['id'] for row in published_evidence(slug)}
+    facts = {row['id'] for row in published_evidence(slug, include_r2=True)}
     active = {row['id'] for row in offer_library.catalogue()['offers']
               if row['stage'] == 'deep' and row['status'] == 'active'}
     researched = tuple(Proposition(*row) for row in mundara_r2.PROPOSITIONS)
@@ -85,7 +85,7 @@ def suggestions(mission):
 
 def detail(item, *, matched):
     from .mundara_research_request import TWIN_PATHS
-    sources = {row['id']: row for row in published_evidence(item.slug)}
+    sources = {row['id']: row for row in published_evidence(item.slug, include_r2=True)}
     if not all(_claim(key) in sources for key in item.sources):
         return ''
     records = [sources[_claim(key)] for key in item.sources]
@@ -107,16 +107,16 @@ def detail(item, *, matched):
 def perspective(slug, view, topic=None):
     from . import mundara_experience as x
     from .mundara_twin_analysis import organisation_evidence
-    rows = published_evidence(slug)
+    rows = published_evidence(slug, include_r2=True)
     titles = {'landscape': 'Group and UK business', 'inside': 'Delivery and accountability',
               'forces': 'Pressures and priorities', 'opportunities': 'Offers to investigate'}
     topics = {'landscape': ('finance', 'market', 'landscape'),
               'inside': ('operations', 'people', 'technology', 'partners', 'inside'),
               'forces': ('strategy', 'timeline', 'people', 'finance', 'operations'), 'opportunities': ()}
     active_topics = (topic,) if topic in topics[view] else topics[view]
-    body = ''.join(organisation_evidence(slug, key) for key in active_topics)
+    body = ''.join(organisation_evidence(slug, key, include_r2=True) for key in active_topics)
     if view == 'landscape' and topic is None and not body and rows:
-        body = organisation_evidence(slug, rows[0]['topic'])
+        body = organisation_evidence(slug, rows[0]['topic'], include_r2=True)
     if view in ('landscape','opportunities'):
         offers = available(slug)
         body += ('<h2>Public propositions</h2><p>Buyer roles and outcomes are hypotheses. '

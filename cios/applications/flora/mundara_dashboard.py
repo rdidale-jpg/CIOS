@@ -66,7 +66,7 @@ def render(headers):
     today = date.today().isoformat()
     foundation, _ = technology.load()
     providers = foundation['providers']
-    inventory = {slug: tuple(row for row in published_evidence(slug) if not row['id'].startswith('r2-'))
+    inventory = {slug: published_evidence(slug)
                  for slug in intake.TWIN_PATHS}
     try:
         progress = intake.progress_counts(headers)

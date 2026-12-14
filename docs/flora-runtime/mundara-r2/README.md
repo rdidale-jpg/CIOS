@@ -8,7 +8,7 @@ Open Technology from Explore. Select **UK Digital Sector economics**, a district
 
 On the owner-only Twin Dashboard, the R1 compartment preserves the original scope. The R2 compartment reports separate reviewed and current findings, original Source coverage, available offers, role-level relationships and named gaps. Every retained candidate programme has a disposition. Enterprise-specific facts vary in depth across providers. A provider with one reviewed claim is not a commercial-depth or canonically accepted Twin.
 
-My Profile presents eligible researched propositions for a matched organisation. Users can choose preferences. Workspace offer approval and commercial authority remain separate. Corrections and withdrawals follow the original revision gate and affect the underlying findings, offers and relationship views. A relationship backed by a withdrawn revision will disappear from both linked ends. Existing private pursuits and profile history use their current owners.
+My Profile presents eligible researched propositions for a matched organisation. Users can choose preferences. Workspace offer approval and commercial authority remain separate. Corrections and withdrawals follow the original revision gate and affect the underlying findings, offers and relationship views. A relationship backed by a withdrawn revision will disappear from both linked ends. Existing private pursuits and profile history use their current owners. R2 relationship context is an explicit projection; existing first-party evidence callers retain their original scope.
 
 ## Continuation and rollback
 
