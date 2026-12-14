@@ -186,7 +186,7 @@ DEFAULT_EMAIL_PINS = {
 # Current Welcome candidate, compared byte-for-byte to the committed cut.
 # Runtime auth and profile checks still execute on the shipping candidate.
 WELCOME_BASE = '8001bc53d840760269ff4662aac6aa7593f060b6'
-WELCOME_CUT = '3048a8a6878762584b074ea486d7afd8fe22b1d6'
+WELCOME_CUT = '813b3ad0ad0c45e574629534b77a164f72800ccb'
 WELCOME_OWNERS = {
     'cios/applications/flora/commercial_mission.py',
     'cios/applications/flora/public_routes.py',
