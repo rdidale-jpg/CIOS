@@ -336,7 +336,18 @@ RELATIONSHIPS = (('r2-next-fujitsu-post-office-exit',
   'Which notices and award decisions establish the transition responsibilities and incumbent handover '
   'term?'),)
 
-RETRIEVED = dict.fromkeys(DOCUMENTS, '2026-12-15T06:16:00Z')
+RETRIEVED = {'r2-next-deloitte': '2026-12-15T06:15:06Z',
+ 'r2-next-equal-experts': '2026-12-15T06:15:05Z',
+ 'r2-next-fujitsu': '2026-12-15T06:15:05Z',
+ 'r2-next-ntt-data': '2026-12-15T06:15:05Z',
+ 'r2-next-version-1': '2026-12-15T06:15:05Z',
+ 'r2-next-cgi': '2026-12-15T06:20:52Z',
+ 'r2-next-po-horizon': '2026-12-15T06:17:13Z',
+ 'r2-next-ibm-cloudability': '2026-12-15T06:17:06Z',
+ 'r2-next-ibm-watsonx-data': '2026-12-15T06:16:22Z',
+ 'r2-next-ibm-turbonomic': '2026-12-15T06:17:33Z',
+ 'r2-next-sopra-mortgage': '2026-12-15T06:17:57Z',
+ 'r2-next-sopra-savings': '2026-12-15T06:18:00Z'}
 
 ROWS['r2-next-fujitsu'] += (
     (
@@ -363,7 +374,6 @@ DOCUMENTS['r2-next-cgi'] = (
     'Company-only statutory results. Management attribution does not allocate growth to individual customers.',
 )
 ORGANISATION_SOURCES['cgi'] = ('r2-next-cgi',)
-RETRIEVED['r2-next-cgi'] = '2026-12-15T06:21:00Z'
 ROWS['r2-next-cgi'] = ((
     'r2-next-cgi-finance', 'finance', 'CGI IT UK Limited reported higher revenue and lower operating profit',
     'The company reported revenue of £1,115.1m versus £1,031.2m and operating profit of £174.1m versus '
