@@ -7,9 +7,10 @@ from html import escape
 from urllib.parse import urlencode
 
 from . import mundara_r2_breadth, mundara_r2_customers, mundara_r2_economics, mundara_r2_platforms, mundara_r2_services
+from . import mundara_r22
 from .research_intelligence import technology
 
-BATCHES = (mundara_r2_services, mundara_r2_platforms, mundara_r2_customers, mundara_r2_breadth, mundara_r2_economics)
+BATCHES = (mundara_r2_services, mundara_r2_platforms, mundara_r2_customers, mundara_r2_breadth, mundara_r2_economics, mundara_r22)
 TECH = '/mundara/uk/technology'
 
 
@@ -149,7 +150,8 @@ def dashboard():
     current = {fact['id']: fact for _, facts in inventory for fact in facts if fact['id'].startswith('r2-')}
     supported = sum(any(fact['id'] in current for fact in facts) for _, facts in inventory)
     reviewed_ids = {row[0] for group in ROWS.values() for row in group}
-    matters = sum(1 for _ in live_relationships())
+    relationship_roles = [row for row, _ in live_relationships()]
+    organisation_pairs = {(row[1], row[3] or row[2].casefold()) for row in relationship_roles}
     offers = sum(len(available(row['key'])) for row, _ in inventory)
     economy = published_evidence('uk-digital-sector', include_r2=True)
     revisions = {fact['revision']: fact['retrieved'] for fact in (*current.values(), *economy)}
@@ -157,8 +159,9 @@ def dashboard():
     overdue = sum((date.today() - date.fromisoformat(retrieved)).days > 90 for retrieved in revisions.values())
     result = (f'<h2 id="r2">UK Technology · R2</h2><p>80 retained provider entries. '
               f'{researched} with new research · {supported} with current R2 findings · '
-              f'{native} native views · {offers} current researched offers · {matters} current relationships. '
+              f'{native} native views · {offers} current researched offers · {len(relationship_roles)} current relationship roles across {len(organisation_pairs)} supplier–customer pairs. '
               'R1 had three native Technology views and eight researched offers. '
+              'A supplier–customer pair can cover several programmes, and one programme can involve several suppliers. '
               'These figures describe research coverage and do not establish canonical acceptance.</p>'
               f'<p>{len(reviewed_ids)} reviewed R2 findings in the release inventory · {len(current)} current provider '
               f'findings · {len(economy)} current industry findings · {len(reviewed_sources)} reviewed Source revisions · '
