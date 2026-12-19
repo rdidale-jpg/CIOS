@@ -125,6 +125,19 @@ def render(headers):
     from .mundara_r2 import dashboard
     body += dashboard()
     nav.append(('#r2', 'UK Technology R2', False))
+    from .memory.commercial_views import commercial_change
+    reviewed = [
+        view for view in ('landscape', 'inside', 'forces')
+        if commercial_change('lloyds', view, headers)
+    ]
+    if reviewed:
+        body += '<h2 id="banking-replay">UK Banking · Isolated admission proof</h2>'
+        body += '<p>Current admitted Lloyds evidence in the selected workspace.</p>'
+        body += ''.join(
+            f'<p>{x._link(x.BANKING + "/lloyds?view=" + view, x.VIEWS[view])}</p>'
+            for view in reviewed
+        )
+        nav.append(('#banking-replay', 'Banking admission proof', False))
     nav.extend([('#providers','Providers',False),('#progress','R1 changes',False),('#queue','Priorities',False)])
     with x.navigation(headers):
         return x._document('Twin Dashboard', x._warm_banner('Research portfolio') +

@@ -747,6 +747,14 @@ def render(path, view='landscape', topic=None):
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path == connected.ARM)
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
+    if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
+        headers = _NAV_HEADERS.get()
+        if headers is not None:
+            from .memory.commercial_views import commercial_change
+            change = commercial_change('lloyds', view, headers)
+            if change:
+                label = 'Lloyds · Enterprise evidence' if path == BANKING else 'Reviewed evidence'
+                main = f'<section aria-label="{label}"><h2>{label}</h2>{change}</section>' + main
     if topic is None and path in mundara_decisions.BRIEFS:
         main = '<p>' + _link(_topic_url('forces', 'decision', path), 'Open decision brief') + '</p>' + main
     if path != ROOT and view == 'opportunities':

@@ -90,10 +90,10 @@ def stageable_rows(documents):
     ] + list(findings.values())
 
 
-def build(path, rows, folder):
+def build(path, rows, folder, *, package_id="mundara-banking-r3-research"):
     manifest = {
         "schema_version": "1.0",
-        "package_id": "mundara-banking-r3-research",
+        "package_id": package_id,
         "package_version": "1.0.0",
         "enterprise_id": "BNK-001",
         "profile_version": "1.0",
@@ -152,13 +152,15 @@ def validate(path, row_count, data_root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
+    parser.add_argument("--input", type=Path, nargs="+", help="Build a standalone R3.1 delta")
     args = parser.parse_args()
-    files = sorted((HERE / "package-inputs").glob("*.json"))
+    files = args.input or sorted((HERE / "package-inputs").glob("*.json"))
+    package_id = "mundara-banking-r31-research" if args.input else "mundara-banking-r3-research"
     rows = stageable_rows([json.loads(path.read_text(encoding="utf-8")) for path in files])
     if not rows:
         raise ValueError("No reviewed research candidates selected")
     with TemporaryDirectory(prefix="r3-build-") as build_root, TemporaryDirectory(prefix="r3-stage-") as data:
-        build(args.archive.resolve(), rows, Path(build_root))
+        build(args.archive.resolve(), rows, Path(build_root), package_id=package_id)
         result = validate(args.archive.resolve(), len(rows), Path(data))
     print(json.dumps(result | {"record_classes": Counter(row["record_class"] for row in rows)}, indent=2))
 

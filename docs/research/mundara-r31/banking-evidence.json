@@ -1,0 +1,538 @@
+{
+  "sources": {
+    "allica": {
+      "url": "https://www.allica.bank/hubfs/pdf/allica-bank_annual-report-2025.pdf",
+      "acquired_at": "2026-12-19T10:04:45.758818+00:00",
+      "sha256": "dbf4388fa760912b03cce0b152ad65e3e1e1dc68e46671d952b5c4b1b87ad5b7",
+      "bytes": 12683859,
+      "title": "Allica Bank Annual Report and Accounts 2025",
+      "publisher": "Allica Bank Limited"
+    },
+    "kriya": {
+      "url": "https://www.allica.bank/press-releases/allica-bank-acquires-fintech-kriya-in-a-move-to-deliver-1-billion-of-sme-working-capital-finance-by-2028",
+      "acquired_at": "2026-12-19T10:06:21.512092+00:00",
+      "sha256": "86894984de1107641370c3d111ec7cf055ffd5c4895991f800200226dfcf85c0",
+      "bytes": 116370,
+      "title": "Allica Bank acquires Kriya",
+      "publisher": "Allica Bank Limited"
+    },
+    "oakpillar": {
+      "url": "https://oaknorth.co.uk/wp-content/uploads/2026/04/Pillar-3-Disclosures-OakNorth-Bank-Plc-2025-1.pdf",
+      "acquired_at": "2026-12-19T10:06:21.202535+00:00",
+      "sha256": "84b5eccbe9a599659314b5e3dbc0d585fa4c817cb22ce17247acb34a50c3adff",
+      "bytes": 481823,
+      "title": "OakNorth Bank Plc Pillar 3 Disclosures 2025",
+      "publisher": "OakNorth Bank plc"
+    },
+    "oakreport": {
+      "url": "https://oaknorth.co.uk/2025-annual-report/",
+      "acquired_at": "2026-12-19T10:06:21.211509+00:00",
+      "sha256": "784e93bced2b8e5cc1ed531f5a3baf7776d691e844ba370212a93f16238e4bfd",
+      "bytes": 207845,
+      "title": "OakNorth 2025 annual report overview",
+      "publisher": "OakNorth Bank"
+    },
+    "pqc": {
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
+      "acquired_at": "2026-12-19T10:04:45.997549+00:00",
+      "sha256": "8d409bda56ea7185b89be6d81ea96d0f79b813e824952d5ded2239317bd19704",
+      "bytes": 96131,
+      "title": "Effective practices for cyber resilience relating to quantum computing",
+      "publisher": "PRA, FCA and Bank of England"
+    },
+    "skipton": {
+      "url": "https://www.skipton.co.uk/content/dam/sbs-sites/skipton-co-uk/documents/about-us/financial-results/2025/annual-reports-and-accounts-2025.pdf",
+      "acquired_at": "2026-12-19T10:04:47.996394+00:00",
+      "sha256": "8ff8d794113942507e95ad5e16280a748a8f66ac8e41c2214d19c8e787e30775",
+      "bytes": 7842619,
+      "title": "Skipton Group Annual Report and Accounts 2025",
+      "publisher": "Skipton Building Society"
+    },
+    "atom-holdco26": {
+      "url": "https://www.atombank.co.uk/~/documents/investor-information/atom-bank-holdco-2026.pdf",
+      "sha256": "59a1faca209ecf0e4b2a533c123458fc268a56146690c99e49e3d0cf15bbd95f",
+      "acquired_at": "2026-12-19T08:56:25.243300+00:00",
+      "title": "Annual report and financial statements to March 2026",
+      "publisher": "Atom Holdco Limited",
+      "bytes": 6625974,
+      "reused_capture": true
+    },
+    "metro-hy26": {
+      "url": "https://www.metrobankonline.co.uk/about-us/press-releases/news/metro-bank-holdings-plc---trading-update-h1-2026/",
+      "sha256": "5c09f96a3496717dacc0aa9b1eb014d46792b3b93c6c8536947dcae15cdb54aa",
+      "acquired_at": "2026-12-19T08:56:23.701352+00:00",
+      "title": "2026 half-year results",
+      "publisher": "Metro Bank Holdings plc",
+      "bytes": 151985,
+      "reused_capture": true
+    },
+    "aldermore-ar26": {
+      "url": "https://www.aldermore.co.uk/media/tsybnoau/ara-fy-2026-aldermore-group.pdf",
+      "sha256": "cafc2d8dacb9c59cfae4fc4edf3d4d2c66fcc582b5c226936141907018344d6f",
+      "acquired_at": "2026-12-19T08:56:40.797607+00:00",
+      "title": "Annual report for the year ended 30 June 2026",
+      "publisher": "Aldermore Group plc",
+      "bytes": 2035241,
+      "reused_capture": true
+    },
+    "oakpress": {
+      "url": "https://oaknorth.co.uk/press/oaknorth-2025-annual-results/",
+      "acquired_at": "2026-12-19T10:10:04.515744+00:00",
+      "sha256": "d3569c4ecf4a8d35e6eb59f5ac23dacbc6620542056c44f6edef7380a9e4a305",
+      "bytes": 173163,
+      "title": "OakNorth 2025 annual results",
+      "publisher": "OakNorth Bank"
+    }
+  },
+  "findings": [
+    {
+      "id": "r31-skipton-statutory",
+      "subject": "Skipton Group",
+      "statement": "Reported Group profit before tax fell from £318.6m to £275.2m.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Financial performance, summary Group income statement",
+      "limitations": "Includes property operations. The prior period is FY2024.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-skipton-income",
+      "subject": "Skipton Group",
+      "statement": "Reported Group net interest income rose from £488.4m to £514.9m.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Financial performance, summary Group income statement",
+      "limitations": "Group scope includes activities beyond the Society.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-skipton-cost",
+      "subject": "Skipton Group",
+      "statement": "Reported Group administrative expenses rose from £1,312.3m to £1,423.4m.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Financial performance, summary Group income statement",
+      "limitations": "Figures are costs, not technology budget.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-skipton-connells",
+      "subject": "Skipton Group",
+      "statement": "Connells reported £73.1m in profit before tax compared with £61.3m a year earlier.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Financial performance, segment discussion following Group income statement",
+      "limitations": "Connells is property services. Its profit cannot be labelled bank profit.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-skipton-ceo",
+      "subject": "Skipton Group",
+      "statement": "The annual report names Stuart Haire as Group Chief Executive.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Group Chief Executive’s Report, signature",
+      "limitations": "Role is as reported. Programme-level sourcing authority is unverified.",
+      "topic": "leadership"
+    },
+    {
+      "id": "r31-skipton-mortgage",
+      "subject": "Skipton Group",
+      "statement": "Skipton reported an August pilot for desktop valuations on new-build properties.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Building Society member mortgage journeys",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 17, Creating outstanding experiences",
+      "limitations": "Pilot scope. The group did not disclose a supplier in the cited passage.",
+      "topic": "operating"
+    },
+    {
+      "id": "r31-skipton-azure",
+      "subject": "Skipton Group",
+      "statement": "Skipton reports migrating its mortgage decisioning system to Microsoft Azure during 2025.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Building Society mortgage decisioning",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 17, Creating outstanding experiences",
+      "limitations": "Buyer disclosure names platform and migration. Contracting entity, partner workshare, cloud costs and residual scope remain unknown.",
+      "topic": "supplier"
+    },
+    {
+      "id": "r31-skipton-broker",
+      "subject": "Skipton Group",
+      "statement": "Skipton reports enabling brokers to sign on behalf of customers when switching products.",
+      "source_keys": [
+        "skipton"
+      ],
+      "scope": "Skipton Building Society intermediary channel",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 17, Championing the intermediary market",
+      "limitations": "The enabled broker journey does not establish uptake or a separate commercial award.",
+      "topic": "operating"
+    },
+    {
+      "id": "r31-allica-statutory",
+      "subject": "Allica Bank Group",
+      "statement": "Reported profit before tax rose from £29.9m to £36.9m.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "2025 at a glance, profit before tax",
+      "limitations": "Prior period is FY2024. The separate underlying measure is £43.7m in FY2025.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-allica-cost",
+      "subject": "Allica Bank Group",
+      "statement": "Reported total operating expenses rose from £80.3m to £108.4m.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Financial review, Total operating expenses table",
+      "limitations": "Management describes investment and one-off items. No supplier spend inferred.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-allica-loan",
+      "subject": "Allica Bank Group",
+      "statement": "Reported customer loans and advances grew to approximately £3.7bn from £3.0bn.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "2025 at a glance, Loans and advances to customers",
+      "limitations": "Reported rounded balances. Do not infer organic growth or UK market share from these figures.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-allica-ceo",
+      "subject": "Allica Bank Group",
+      "statement": "The annual report names Richard Davies as Chief Executive Officer.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Chief Executive Officer’s review, signature",
+      "limitations": "Named accountability is dated to the report. Procurement ownership is unverified.",
+      "topic": "leadership"
+    },
+    {
+      "id": "r31-allica-quickbooks",
+      "subject": "Allica Bank Group",
+      "statement": "Allica reports adding QuickBooks integration to its business current account in 2025.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 9, Full-service ESME banking",
+      "limitations": "Functional interoperability only. An agreement, fees, supplier workshare and adoption are unverified.",
+      "topic": "supplier"
+    },
+    {
+      "id": "r31-allica-engineering",
+      "subject": "Allica Bank Group",
+      "statement": "Allica reported more than 3,700 releases during 2025 by its product and engineering teams.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 9, Scalable technology",
+      "limitations": "Issuer count with no externally benchmarked release definition.",
+      "topic": "operating"
+    },
+    {
+      "id": "r31-allica-ai",
+      "subject": "Allica Bank Group",
+      "statement": "Allica reported that daily use of AI engineering tools reached 79% by January 2026.",
+      "source_keys": [
+        "allica"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "January 2026",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 9, Scalable technology",
+      "limitations": "Issuer metric refers to engineering and daily-equivalent usage. It gives no basis for autonomous credit decisions.",
+      "topic": "transformation"
+    },
+    {
+      "id": "r31-allica-kriya",
+      "subject": "Allica Bank Group",
+      "statement": "The Group completed its acquisition of all Kriya Finance Limited ordinary shares on 20 October 2025.",
+      "source_keys": [
+        "allica",
+        "kriya"
+      ],
+      "scope": "Allica Bank Group",
+      "period": "20 October 2025",
+      "status": "attributed_candidate",
+      "locator": "Note on acquisition of Kriya Finance Limited, printed p. 167",
+      "limitations": "Ownership milestone. The dated announcement separately describes a financing ambition and an acquisition plan.",
+      "topic": "strategy"
+    },
+    {
+      "id": "r31-oak-origination",
+      "subject": "OakNorth Bank plc",
+      "statement": "OakNorth reports gross originations of £2.8bn for 2025 compared with £2.1bn for 2024.",
+      "source_keys": [
+        "oakpress"
+      ],
+      "scope": "OakNorth Bank plc",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "2025 results announcement, gross origination headline and first results paragraph",
+      "limitations": "Flow, with UK and US activity. It cannot stand in for a UK lending stock.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-oak-us-share",
+      "subject": "OakNorth Bank plc",
+      "statement": "OakNorth attributes 40% of 2025 gross originations to the United States.",
+      "source_keys": [
+        "oakreport"
+      ],
+      "scope": "OakNorth Bank plc",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "2025 annual report overview, geography of originations",
+      "limitations": "Share of flow. No UK-only profit or balance sheet derived.",
+      "topic": "strategy"
+    },
+    {
+      "id": "r31-oak-cet1",
+      "subject": "OakNorth Bank plc",
+      "statement": "Reported consolidated CET1 fell from 17.3% to 15.5%.",
+      "source_keys": [
+        "oakpillar"
+      ],
+      "scope": "OakNorth Bank plc",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Section 4.2 Capital management",
+      "limitations": "Regulated consolidated perimeter and report-specific risk-weighting basis.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-oak-commitments",
+      "subject": "OakNorth Bank plc",
+      "statement": "Reported undrawn loan commitments rose from £504.2m to £644.2m.",
+      "source_keys": [
+        "oakpillar"
+      ],
+      "scope": "OakNorth Bank plc",
+      "period": "FY ended 31 December 2025",
+      "status": "attributed_candidate",
+      "locator": "Section 5.12 leverage ratio, footnote on loan commitments",
+      "limitations": "Keep committed undrawn exposure separate from uncommitted facilities and drawn originations.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-pqc-guidance",
+      "subject": "PRA, FCA and Bank of England",
+      "statement": "The joint quantum resilience practices are separate from the regulators’ formal supervisory expectations.",
+      "source_keys": [
+        "pqc"
+      ],
+      "scope": "PRA, FCA and Bank of England",
+      "period": "November 2026 publication",
+      "status": "attributed_candidate",
+      "locator": "Section 1.2",
+      "limitations": "Effective practices are a readiness input. Timing, implementation, scope and buying authority at individual firms are unverified.",
+      "topic": "regulatory"
+    },
+    {
+      "id": "r31-pqc-governance",
+      "subject": "PRA, FCA and Bank of England",
+      "statement": "The publication addresses governance, dependency discovery and migration planning for quantum-related cyber resilience.",
+      "source_keys": [
+        "pqc"
+      ],
+      "scope": "PRA, FCA and Bank of England",
+      "period": "November 2026 publication",
+      "status": "attributed_candidate",
+      "locator": "Sections on governance, existing cryptographic assets and migration planning",
+      "limitations": "Policy and resilience context. No claim about a particular cryptographic algorithm’s security or a bank’s implementation.",
+      "topic": "regulatory"
+    },
+    {
+      "id": "r31-atom-nii",
+      "subject": "Atom Holdco consolidated group",
+      "statement": "Reported net interest income increased from £102m to £110m.",
+      "source_keys": [
+        "atom-holdco26"
+      ],
+      "scope": "Atom Holdco consolidated group",
+      "period": "Year ended 31 March 2026",
+      "status": "attributed_candidate",
+      "locator": "Strategic Report, Finance review",
+      "limitations": "Consolidated reporting with separate debt, savings and lending boundaries.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-atom-nim",
+      "subject": "Atom Holdco consolidated group",
+      "statement": "Reported net interest margin on average total loans was 2.0%, compared with 2.2%.",
+      "source_keys": [
+        "atom-holdco26"
+      ],
+      "scope": "Atom Holdco consolidated group",
+      "period": "Year ended 31 March 2026",
+      "status": "attributed_candidate",
+      "locator": "Strategic Report, Finance review",
+      "limitations": "Average total loans is the reported denominator. It is not average earning assets.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-atom-cfo",
+      "subject": "Atom Holdco consolidated group",
+      "statement": "The annual report names Andrew Marshall as Executive Director and Chief Financial Officer.",
+      "source_keys": [
+        "atom-holdco26"
+      ],
+      "scope": "Atom Holdco consolidated group",
+      "period": "Year ended 31 March 2026",
+      "status": "attributed_candidate",
+      "locator": "Board director biographies",
+      "limitations": "Role as reported. Technology and procurement authority remain unverified.",
+      "topic": "leadership"
+    },
+    {
+      "id": "r31-atom-cost",
+      "subject": "Atom Holdco consolidated group",
+      "statement": "Consolidated staff and administrative expenses rose from £68.8m to £74.1m.",
+      "source_keys": [
+        "atom-holdco26"
+      ],
+      "scope": "Atom Holdco consolidated group",
+      "period": "Year ended 31 March 2026",
+      "status": "attributed_candidate",
+      "locator": "Consolidated income statement",
+      "limitations": "This is a line in the income statement. Amortisation and other charges are separate.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-metro-deposit-cost",
+      "subject": "Metro Bank Holdings consolidated group",
+      "statement": "Reported cost of deposits was 0.98%, compared with 1.16% in H1 2025.",
+      "source_keys": [
+        "metro-hy26"
+      ],
+      "scope": "Metro Bank Holdings consolidated group",
+      "period": "Six months ended 30 June 2026",
+      "status": "attributed_candidate",
+      "locator": "Key Financials table",
+      "limitations": "Interim basis. Does not establish a whole-market ranking.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-metro-revenue",
+      "subject": "Metro Bank Holdings consolidated group",
+      "statement": "Reported total underlying revenue was £301.0m, compared with £286.1m in H1 2025.",
+      "source_keys": [
+        "metro-hy26"
+      ],
+      "scope": "Metro Bank Holdings consolidated group",
+      "period": "Six months ended 30 June 2026",
+      "status": "attributed_candidate",
+      "locator": "Key Financials table",
+      "limitations": "Issuer alternative performance measure. Do not compare directly with gross revenue at a peer.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-metro-stores",
+      "subject": "Metro Bank Holdings consolidated group",
+      "statement": "Metro Bank reported signing leases for three new stores.",
+      "source_keys": [
+        "metro-hy26"
+      ],
+      "scope": "Metro Bank Holdings consolidated group",
+      "period": "Six months ended 30 June 2026",
+      "status": "attributed_candidate",
+      "locator": "Chief Executive statement in half-year results",
+      "limitations": "Lease-signing milestone. This does not establish stores were open or create a technology procurement signal.",
+      "topic": "operating"
+    },
+    {
+      "id": "r31-aldermore-nim",
+      "subject": "Aldermore Group consolidated",
+      "statement": "Reported net interest margin fell from 3.78% to 3.46%.",
+      "source_keys": [
+        "aldermore-ar26"
+      ],
+      "scope": "Aldermore Group consolidated",
+      "period": "Year ended 30 June 2026",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 18, Income",
+      "limitations": "Use the Group reporting definition. Management attributes pressure to asset yield and deposit pricing.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-aldermore-cost",
+      "subject": "Aldermore Group consolidated",
+      "statement": "Reported underlying operating costs fell from £330.4m to £321.2m.",
+      "source_keys": [
+        "aldermore-ar26"
+      ],
+      "scope": "Aldermore Group consolidated",
+      "period": "Year ended 30 June 2026",
+      "status": "attributed_candidate",
+      "locator": "Printed p. 18, Operating costs",
+      "limitations": "Underlying costs exclude motor-finance redress, restructuring and transaction charges.",
+      "topic": "financial"
+    },
+    {
+      "id": "r31-aldermore-ceo",
+      "subject": "Aldermore Group consolidated",
+      "statement": "The report records Raj Makanjee joining as Chief Executive Officer in September 2025.",
+      "source_keys": [
+        "aldermore-ar26"
+      ],
+      "scope": "Aldermore Group consolidated",
+      "period": "Year ended 30 June 2026",
+      "status": "attributed_candidate",
+      "locator": "Chief Executive Officer’s report, leadership transition",
+      "limitations": "This is dated accountability. Supplier decision rights remain unverified.",
+      "topic": "leadership"
+    }
+  ]
+}
