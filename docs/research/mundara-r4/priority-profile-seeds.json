@@ -1,0 +1,928 @@
+{
+  "record_type": "r4-priority-profile-seeds",
+  "status": "linked profile skeletons, not fully researched or native enterprise Twins",
+  "inspection_date": "2026-12-19",
+  "profile_count": 20,
+  "profiles": [
+    {
+      "research_profile_key": "r4-priority-01",
+      "name": "Defra",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DEFRA",
+      "identity_boundary": "Separate core policy/DDTS and six-body service perimeter; reconcile Defra group accounting and agency buyers.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/defras-annual-report-and-accounts-2025-to-2026",
+        "intake.md"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Environment, Food and Rural Affairs",
+          "source_locator": "L1239",
+          "fy25_26_july_outturn_gbp_m": 7313,
+          "fy26_27_july_plan_gbp_m": 7577,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DEFRA_0015_2122-Q1",
+        "DEFRA_0587_2526-Q3",
+        "DEFRA_0348_2324-Q4",
+        "DEFRA_0008_2021-Q1",
+        "DEFRA_0007_2021-Q1",
+        "march-2026-source-line-182",
+        "DEFRA_0014_2021-Q4",
+        "DEFRA_0236_2324-Q1",
+        "DEFRA_0040_2122-Q3",
+        "DEFRA_0190_2223-Q3",
+        "DEFRA_0013_2021-Q4",
+        "DEFRA_0349_2324-Q4"
+      ],
+      "contract_record_refs": [
+        "defra-fhas",
+        "defra-adms"
+      ],
+      "retained_roles": [
+        {
+          "id": "r2-platform-snow-defra-hr-programme",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        },
+        {
+          "id": "r2-platform-snow-defra-training-programme",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        },
+        {
+          "id": "r2-kainos-defra-ipaffs",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        },
+        {
+          "id": "r2-kainos-defra-adms",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": {
+        "source": "intake.md",
+        "measure": "FY26 retained group outturn £7,814m, group payroll 30,783.5 FTE and flood/coastal outcome 34,355 properties; reconcile account basis to PESA."
+      },
+      "next_deep_research_question": "FHAS, ADMS, IPAFFS, ServiceNow and RPA control changes: which work is allocated versus separately funded?",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-02",
+      "name": "DWP",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DWP",
+      "identity_boundary": "Separate departmental DEL, social security expenditure, Digital and shared-service cluster.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/dwp-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Work and Pensions",
+          "source_locator": "L1241",
+          "fy25_26_july_outturn_gbp_m": 14759,
+          "fy26_27_july_plan_gbp_m": 14890,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DWP_0028_1819-Q3",
+        "DWP_0013_2122-Q2",
+        "DWP_0217_2223-Q4",
+        "DWP_0029_2021-Q4",
+        "DWP_0304_2324-Q3",
+        "DFE_0017_2021-Q3",
+        "DWP_0042_2122-Q3"
+      ],
+      "contract_record_refs": [
+        "synergy-shared-services",
+        "dwp-future-debt",
+        "dwp-conversational-ai"
+      ],
+      "retained_roles": [
+        {
+          "id": "dwp-hpe",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": {
+        "source": "https://assets.publishing.service.gov.uk/media/6a4e43ba895317eadc3545b6/dwp_annual_report_and_accounts_2025_to_2026_print-ready.pdf#page=30",
+        "measure": "FY26 reported departmental expenditure £10.6bn, digital transformation group £1.9bn; accounts basis not PESA total DEL; no inference of supplier spend."
+      },
+      "next_deep_research_question": "Verify debt SaaS award-intention and cancelled-contact signal; identify residual Service Modernisation scope.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-03",
+      "name": "HMRC",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "HMRC",
+      "identity_boundary": "HMRC and individual CRM, contact, tax platforms; no lift of v2.54/v2.55 hold.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2025-to-2026-our-accounts-and-annexes",
+        "https://www.gov.uk/government/publications/hmrc-transformation-roadmap-progress-update-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "HM Revenue and Customs",
+          "source_locator": "L1242",
+          "fy25_26_july_outturn_gbp_m": 6727,
+          "fy26_27_july_plan_gbp_m": 7611,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "HMRC_0292_2324-Q3",
+        "HMRC_0543_2526-Q2",
+        "HMRC_0031_2122-Q3",
+        "HMRC_0164_2223-Q3",
+        "HMRC_0017_1617-Q2",
+        "HMRC_0015_1617-Q1",
+        "HMRC_0544_2526-Q2"
+      ],
+      "contract_record_refs": [
+        "hmrc-crm",
+        "hmrc-ccaas"
+      ],
+      "retained_roles": [
+        {
+          "id": "r2-equal-experts-hmrc",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Verify original UK7 CCaaS, CRM award status and independent SI scope. Never infer double contract or customer stack.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-04",
+      "name": "Home Office",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "HO",
+      "identity_boundary": "Home Office policy, UKVI/Border Force operational functions, DBS and separate buyers; public evidence only.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/home-office-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Home Office",
+          "source_locator": "L1227",
+          "fy25_26_july_outturn_gbp_m": 19622,
+          "fy26_27_july_plan_gbp_m": 22099,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "HO_0332_2324-Q4",
+        "HO_0150_2223-Q2",
+        "HO_0373_2425-Q1",
+        "HO_0183_2223-Q3",
+        "HO_0045_2122-Q1",
+        "HO_0047_2122-Q1",
+        "HO_0286_2324-Q2",
+        "HO_0330_2324-Q4",
+        "HO_0036_1617-Q2",
+        "HO_0331_2324-Q4",
+        "HO_0016_1213-Q1",
+        "HO_0042_2021-Q3",
+        "HO_0228_2223-Q4",
+        "HO_0039_1920-Q4",
+        "HO_0033_1415-Q3",
+        "HO_0149_2223-Q2"
+      ],
+      "contract_record_refs": [
+        "ho-ctb-siam",
+        "ho-protective-monitoring-exit"
+      ],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Check CtB SIAM successor award and contract boundary; separate already-allocated migration work.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-05",
+      "name": "Ministry of Defence",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "MOD",
+      "identity_boundary": "Departmental public reporting and procurement boundaries; no inferred protected supply chain.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/ministry-of-defence-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Defence",
+          "source_locator": "L1230",
+          "fy25_26_july_outturn_gbp_m": 61994,
+          "fy26_27_july_plan_gbp_m": 65106,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "MOD_0139_2122-Q1",
+        "MOD_0110_1718-Q1",
+        "MOD_0107_1617-Q1",
+        "MOD_0320_2324-Q3",
+        "MOD_0479_2425-Q4",
+        "MOD_0121_2021-Q4",
+        "MOD_0055_1112-Q1",
+        "MOD_0118_1718-Q3",
+        "MOD_0076_1213-Q1",
+        "MOD_0100_1516-Q1",
+        "MOD_0080_1213-Q1",
+        "MOD_0141_2122-Q1",
+        "MOD_0134_2122-Q1",
+        "MOD_0011_2122-Q2",
+        "MOD_0047_1112-Q1",
+        "MOD_0132_2122-Q1",
+        "MOD_0119_1920-Q2",
+        "MOD_0104_1617-Q1",
+        "MOD_0126_2021-Q4",
+        "MOD_0247_2324-Q1",
+        "MOD_0105_1617-Q1",
+        "MOD_0114_1718-Q1",
+        "MOD_0033_1112-Q1",
+        "MOD_0140_2122-Q1",
+        "MOD_0007_2122-Q2",
+        "MOD_0078_1213-Q1",
+        "MOD_0109_1617-Q2",
+        "MOD_0527_2526-Q1",
+        "MOD_0116_1718-Q2",
+        "MOD_0091_1415-Q3",
+        "MOD_0137_2122-Q1",
+        "MOD_0120_2021-Q2",
+        "MOD_0056_2122-Q3",
+        "MOD_0009_2122-Q2",
+        "MOD_0079_1213-Q1",
+        "MOD_0124_2021-Q4",
+        "MOD_0122_2021-Q4",
+        "MOD_0112_1718-Q1",
+        "MOD_0144_2122-Q1",
+        "MOD_0111_1718-Q1",
+        "MOD_0136_2122-Q1",
+        "MOD_0125_2021-Q4",
+        "MOD_0135_2122-Q1",
+        "MOD_0115_1718-Q2"
+      ],
+      "contract_record_refs": [
+        "mod-enterprise-analytics"
+      ],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Track published contract expiry and separately funded public service procurements.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-06",
+      "name": "Ministry of Justice",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "MOJ",
+      "identity_boundary": "Separate MoJ, LAA, HMCTS, HMPPS and Cafcass responsibilities; group vs agency spend.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/ministry-of-justice-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Justice",
+          "source_locator": "L1228",
+          "fy25_26_july_outturn_gbp_m": 14071,
+          "fy26_27_july_plan_gbp_m": 15056,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "MOJ_0144_2223-Q2",
+        "MOJ_0113_2122-Q2",
+        "MOJ_0058_2122-Q1",
+        "MOJ_0050_2122-Q3",
+        "MOJ_0537_2526-Q1",
+        "MOJ_0061_2122-Q3",
+        "MOJ_0062_2122-Q3",
+        "MOJ_0064_2122-Q3",
+        "MOJ_0057_2122-Q1",
+        "MOJ_0220_2223-Q4",
+        "MOJ_0049_2122-Q3",
+        "MOJ_0050_2021-Q1",
+        "MOJ_0060_2122-Q3",
+        "MOJ_0259_2324-Q1",
+        "MOJ_0111_2122-Q2",
+        "MOJ_0539_2526-Q2",
+        "MOJ_0053_2021-Q4",
+        "MOJ_0365_2425-Q1"
+      ],
+      "contract_record_refs": [
+        "synergy-shared-services"
+      ],
+      "retained_roles": [
+        {
+          "id": "r2-version1-cafcass-case",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Reconcile Evolve contracts, legacy migration and separate agency service change; Synergy contracts already allocated.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-07",
+      "name": "Department for Transport",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DFT",
+      "identity_boundary": "Distinguish DfT group, DVLA, National Highways and rail operators; avoid Families First published ID prefix collision.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/dft-annual-report-and-accounts-2025-to-2026/department-for-transport-annual-report-and-accounts-2025-to-2026-html-version"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Transport",
+          "source_locator": "L1237",
+          "fy25_26_july_outturn_gbp_m": 28974,
+          "fy26_27_july_plan_gbp_m": 30188,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DFT_0040_2021-Q1",
+        "DFT_0048_2021-Q3",
+        "DFT_0046_2021-Q2",
+        "DFT_0139_2223-Q1",
+        "DFT_0038_1920-Q4",
+        "DFT_0033_1819-Q1",
+        "DFT_0022_1415-Q4",
+        "DFT_0141_2223-Q1",
+        "DFT_0031_1819-Q1",
+        "DFT_0413_2425-Q2",
+        "DFT_0439_2425-Q3",
+        "DFT_0047_2021-Q3",
+        "DFT_0052_2122-Q1",
+        "DFT_0044_2021-Q2",
+        "DFT_0043_2021-Q2",
+        "DFT_0037_1920-Q3"
+      ],
+      "contract_record_refs": [
+        "dft-attune"
+      ],
+      "retained_roles": [
+        {
+          "id": "r2-version1-national-highways",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        },
+        {
+          "id": "r2-kainos-national-highways-lab",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        },
+        {
+          "id": "r2-kainos-dft-street-manager",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Identify public ownership and GBR technology procurement boundaries; do not extrapolate small software renewals.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-08",
+      "name": "DHSC",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DHSC",
+      "identity_boundary": "Sponsor vs NHS England national contracting authority vs local commissioners and trusts.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/dhsc-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Health and Social Care",
+          "source_locator": "L1225",
+          "fy25_26_july_outturn_gbp_m": 217409,
+          "fy26_27_july_plan_gbp_m": 226238,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DOH_0017_1112-Q1",
+        "DHSC_0071_2122-Q1",
+        "DHSC_0069_2021-Q4",
+        "DHSC_0041_2122-Q3",
+        "DHSC_0243_2324-Q1",
+        "DHSC_0066_2021-Q2",
+        "DHSC_0067_2021-Q3",
+        "DHSC_0252_2324-Q1"
+      ],
+      "contract_record_refs": [
+        "nhse-fdp"
+      ],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Check NHS workforce, screening and finance scope and FDP successor accountability.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-09",
+      "name": "NHS England",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": null,
+      "identity_boundary": "National body versus DHSC and local NHS adopters; track statutory/contracting transition.",
+      "account_or_buyer_source_locations": [
+        "https://www.england.nhs.uk/publication/nhs-england-annual-report-and-accounts-2025-to-2026/",
+        "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [],
+      "programme_refs": [],
+      "contract_record_refs": [
+        "nhse-fdp"
+      ],
+      "retained_roles": [
+        {
+          "id": "r2-kainos-nhs-uec",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": {
+        "source": "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/",
+        "measure": "Three-year initial term started March 2024; options 2+1+1 years, potential final expiry March 2031."
+      },
+      "next_deep_research_question": "Initial FDP term March 2027; confirm extension decision and separate supplier-exchange routes.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-10",
+      "name": "Cabinet Office",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "CO",
+      "identity_boundary": "Government Commercial Agency framework vs call-off authority; distinguish incoming AI policy roles.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/cabinet-office-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Cabinet Office",
+          "source_locator": "L1244",
+          "fy25_26_july_outturn_gbp_m": 1134,
+          "fy26_27_july_plan_gbp_m": 1777,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "CO_0176_2223-Q3",
+        "CO_0438_2425-Q3",
+        "CO_0027_2021-Q4",
+        "CO_0120_2223-Q1"
+      ],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Which cross-government voice/AI or service transition initiatives have a programme owner and funded buying route?",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-11",
+      "name": "Former DSIT and successor GDS/DDCMS remit (historical crosswalk)",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DSIT",
+      "identity_boundary": "DSIT historical FY26 scope cannot be treated as present DDCMS; map GDS, policy and OfDIA transfer separately.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/dsit-annual-report-and-accounts-2025-to-2026",
+        "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Science, Innovation and Technology",
+          "source_locator": "L1236",
+          "fy25_26_july_outturn_gbp_m": 14970,
+          "fy26_27_july_plan_gbp_m": 16127,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "BEIS_0005_1920-Q4",
+        "CO_0033_2122-Q1",
+        "DCMS_0019_2021-Q4",
+        "DCMS_0020_2122-Q1",
+        "BEIS_0079_2122-Q4"
+      ],
+      "contract_record_refs": [
+        "dsit-dvs-register"
+      ],
+      "retained_roles": [
+        {
+          "id": "dsit-deepmind",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Resolve digital identity and cross-government product owner; DVS historic award is not a new tender.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-12",
+      "name": "BIST / former DBT (historical crosswalk)",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DBT",
+      "identity_boundary": "Use FY26 DBT reporting group, do not allocate incoming DSIT functions by assumption; Post Office separate.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/department-for-business-and-trade-annual-report-and-accounts-for-2025-to-2026",
+        "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Business and Trade",
+          "source_locator": "L1240",
+          "fy25_26_july_outturn_gbp_m": 3413,
+          "fy26_27_july_plan_gbp_m": 3210,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DBT_0293_2324-Q3",
+        "DBT_0295_2526-Q2",
+        "BEIS_0090_2122-Q4",
+        "DBT_0296_2526-Q2"
+      ],
+      "contract_record_refs": [],
+      "retained_roles": [
+        {
+          "id": "r2-dxc-post-office",
+          "boundary": "related or direct scoped buyer as recorded; not blanket parent-level role"
+        }
+      ],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Identify successor programme authority and which service contracts transferred; DXC role remains Post Office-specific.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-13",
+      "name": "Department for Education",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DFE",
+      "identity_boundary": "Departmental programmes, schools, local authorities and student-finance bodies are different buyers.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/department-for-education-consolidated-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Education",
+          "source_locator": "L1226",
+          "fy25_26_july_outturn_gbp_m": 97262,
+          "fy26_27_july_plan_gbp_m": 102398,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DFE_0010_1819-Q1",
+        "DFT_0498_2526-Q2",
+        "DFE_0018_2021-Q3",
+        "DFE_0496_2526-Q1",
+        "DFE_0272_2324-Q2",
+        "DFE_0495_2526-Q1",
+        "DFE_0015_2021-Q3",
+        "DFE_0109_2223-Q1",
+        "march-2026-source-line-437"
+      ],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Clarify Lifelong Learning and Families First buying authority and delivery packages.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-14",
+      "name": "DESNZ",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "DESNZ",
+      "identity_boundary": "Policy/market reform vs regulator and operational grant/delivery body; no inference of an energy supplier contract.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/desnz-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "Energy Security and Net Zero",
+          "source_locator": "L1238",
+          "fy25_26_july_outturn_gbp_m": 13299,
+          "fy26_27_july_plan_gbp_m": 10568,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DESNZ_0375_2425-Q1",
+        "BEIS_0014_2021-Q4",
+        "BEIS_0008_2021-Q3",
+        "DESNZ_0542_2526-Q2",
+        "DESNZ_0333_2324-Q4",
+        "BEIS_0115_2223-Q1",
+        "DESNZ_0457_2425-Q3",
+        "DESNZ_0472_2425-Q4",
+        "BEIS_0233_2223-Q4",
+        "DECC_0005_1112-Q1",
+        "BEIS_0019_2122-Q1",
+        "DESNZ_0334_2324-Q3",
+        "DESNZ_0458_2425-Q3",
+        "BEIS_0013_2021-Q4",
+        "BEIS_0241_2324-Q1",
+        "DESNZ_0397_2425-Q2",
+        "BEIS_0153_2223-Q2",
+        "DESNZ_0471_2425-Q4",
+        "BEIS_0009_2021-Q3",
+        "DECC_0010_1112-Q1"
+      ],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Confirm Warm Homes Agency mobilisation and funded service technology.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-15",
+      "name": "HM Treasury",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "HMT",
+      "identity_boundary": "NISTA assurance and HMT sponsorship vs separately accountable delivery entities and NS&I.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "HM Treasury",
+          "source_locator": "L1243",
+          "fy25_26_july_outturn_gbp_m": 1195,
+          "fy26_27_july_plan_gbp_m": 1259,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "HMT_0004_2021-Q2"
+      ],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Use GMPP only as discovery. NS&I allocated scope remains R3 disposition.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-16",
+      "name": "MHCLG",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": "MHCLG",
+      "identity_boundary": "Two distinct PESA reporting lines; central policy and local delivery buyers must not be collapsed.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/mhclg-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [
+        {
+          "group": "MHCLG - Local Government",
+          "source_locator": "L1233",
+          "fy25_26_july_outturn_gbp_m": 13813,
+          "fy26_27_july_plan_gbp_m": 18401,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        },
+        {
+          "group": "MHCLG - Housing and Communities",
+          "source_locator": "L1234",
+          "fy25_26_july_outturn_gbp_m": 13020,
+          "fy26_27_july_plan_gbp_m": 14500,
+          "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+        }
+      ],
+      "programme_refs": [
+        "DLUHC_0135_2223-Q1",
+        "MHCLG_0001_1920-Q3",
+        "MHCLG_0004_2021-Q4",
+        "DLUHC_0364_2324-Q4",
+        "DLUHC_0181_2223-Q3",
+        "DLUHC_0250_2324-Q1",
+        "MHCLG_0008_2122-Q1",
+        "MHCLG_0005_2021-Q4",
+        "DLUHC_0138_2223-Q1"
+      ],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Determine national digital planning and local delivery scope.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-17",
+      "name": "DVLA",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": null,
+      "identity_boundary": "Executive agency in DfT perimeter; distinguish GB driver licensing, vehicle and tax responsibilities.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/dvla-annual-report-and-accounts-2025-to-2026",
+        "https://www.gov.uk/government/organisations/driver-and-vehicle-licensing-agency/about"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [],
+      "programme_refs": [],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Confirm digital customer journey baseline, incumbent support contract and independently funded next change.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-18",
+      "name": "Environment Agency",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": null,
+      "identity_boundary": "Defra sponsored body with own statutory remit and potentially separate buyer IDs.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/environment-agency-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [],
+      "programme_refs": [],
+      "contract_record_refs": [
+        "ea-telemetry"
+      ],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Reconcile EA published telemetry intended award and actual extension; compare flood outcomes to Defra perimeter.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-19",
+      "name": "Rural Payments Agency",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": null,
+      "identity_boundary": "Separate RPA accountable service and controls, Defra scheme policy and Natural England collaboration.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2025-to-2026/rural-payments-agency-annual-report-and-accounts-2025-to-2026",
+        "intake.md"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [],
+      "programme_refs": [],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": {
+        "source": "intake.md",
+        "measure": "FY26 new complaints 546 vs 391 in FY25; open year-end 38 vs 49; running costs £221.1m vs £230.2m. Compare service volumes and controls, not presumed outcome deterioration."
+      },
+      "next_deep_research_question": "Explain rising new complaints alongside falling open complaints; test causal drivers and funded remediation.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    },
+    {
+      "research_profile_key": "r4-priority-20",
+      "name": "Companies House",
+      "status": "profile seed; no gold acceptance or legal identity binding",
+      "reporting_department_at_nista_snapshot": null,
+      "identity_boundary": "Separate registrar's corporate identity verification from GDS One Login, OfDIA register and authorised corporate service providers.",
+      "account_or_buyer_source_locations": [
+        "https://www.gov.uk/government/publications/companies-house-annual-report-and-accounts-2025-to-2026/companies-house-annual-report-and-accounts-2025-to-2026"
+      ],
+      "source_inspection_scope": "publication locator inspected; full account/metric reconciliation still required unless a separate bounded observation is supplied",
+      "treasury_reporting_group_economics": [],
+      "programme_refs": [],
+      "contract_record_refs": [],
+      "retained_roles": [],
+      "bounded_account_observation": null,
+      "next_deep_research_question": "Map new statutory identity services, adoption, platform procurement and measurable service outcomes.",
+      "outstanding": [
+        "source-original lifecycle verification",
+        "audited scope and comparable service outcome reconciliation",
+        "named accountable owners, operating model and process depth",
+        "contracting authority and delivery counterpart identities",
+        "supplier/offer workshare, evidence review and isolated admission"
+      ]
+    }
+  ],
+  "links": {
+    "organisation": "organisation-census.json",
+    "economics": "departmental-economics.json",
+    "programmes": "programme-census.json",
+    "suppliers": "contract-supplier-register.json",
+    "commercial": "commercial-programme-screen.json"
+  },
+  "non_claims": [
+    "Historic reporting groups and agency accounts cannot be added without consolidation reconciliation.",
+    "The 20 entries include two historical-to-current crosswalks and distinguish sponsor bodies from operational bodies; not 20 canonical enterprises.",
+    "A programme reference is a public reporting association, not a legal buyer identity. No separate procurement requirement inferred."
+  ]
+}

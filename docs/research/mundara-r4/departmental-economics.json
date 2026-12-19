@@ -1,0 +1,757 @@
+{
+  "record_type": "r4_departmental_economics_candidate",
+  "status": "research_only_not_admitted",
+  "inspection_date": "2026-12-19",
+  "definition": "Total DEL is resource plus capital DEL, nominal GBP million. These are budgeting/reporting group values, not departmental standalone accounts, total public spending, addressable procurement or supplier revenue.",
+  "sources": [
+    {
+      "publisher": "HM Treasury",
+      "title": "Public Expenditure Statistical Analyses 2026, table 1.9",
+      "url": "https://assets.publishing.service.gov.uk/media/6a5771e2822fbe6b8245c99f/PESA_2026.pdf#page=28",
+      "locator": "printed page 25, table 1.9 and footnotes",
+      "capture_state": "original publisher PDF preview inspected; original bytes not captured",
+      "date": "2026-07",
+      "periods": [
+        "2021-22 outturn",
+        "2022-23 outturn",
+        "2023-24 outturn",
+        "2024-25 outturn",
+        "2025-26 outturn",
+        "2026-27 plan",
+        "2027-28 plan",
+        "2028-29 plan"
+      ],
+      "rows": [
+        {
+          "reporting_group": "Health and Social Care",
+          "source_locator": "L1225",
+          "period_values_gbp_m": [
+            187274,
+            182135,
+            188614,
+            204710,
+            217409,
+            226238,
+            235098,
+            245933
+          ]
+        },
+        {
+          "reporting_group": "Education",
+          "source_locator": "L1226",
+          "period_values_gbp_m": [
+            72194,
+            77979,
+            84058,
+            90453,
+            97262,
+            102398,
+            103997,
+            107654
+          ]
+        },
+        {
+          "reporting_group": "Home Office",
+          "source_locator": "L1227",
+          "period_values_gbp_m": [
+            14464,
+            17220,
+            19439,
+            19235,
+            19622,
+            22099,
+            22121,
+            22226
+          ]
+        },
+        {
+          "reporting_group": "Justice",
+          "source_locator": "L1228",
+          "period_values_gbp_m": [
+            10088,
+            10684,
+            11880,
+            12661,
+            14071,
+            15056,
+            15302,
+            15554
+          ]
+        },
+        {
+          "reporting_group": "Law Officers’ Departments",
+          "source_locator": "L1229",
+          "period_values_gbp_m": [
+            682,
+            771,
+            880,
+            936,
+            982,
+            1192,
+            1160,
+            1349
+          ]
+        },
+        {
+          "reporting_group": "Defence",
+          "source_locator": "L1230",
+          "period_values_gbp_m": [
+            45943,
+            52815,
+            53937,
+            60225,
+            61994,
+            65106,
+            70977,
+            73531
+          ]
+        },
+        {
+          "reporting_group": "Single Intelligence Account",
+          "source_locator": "L1231",
+          "period_values_gbp_m": [
+            3356,
+            3796,
+            4172,
+            4461,
+            4932,
+            5539,
+            5136,
+            5351
+          ]
+        },
+        {
+          "reporting_group": "Foreign, Commonwealth and Development Office",
+          "source_locator": "L1232",
+          "period_values_gbp_m": [
+            9142,
+            9317,
+            11108,
+            10916,
+            10890,
+            9427,
+            8652,
+            9299
+          ]
+        },
+        {
+          "reporting_group": "MHCLG - Local Government",
+          "source_locator": "L1233",
+          "period_values_gbp_m": [
+            13768,
+            7694,
+            9580,
+            11330,
+            13813,
+            18401,
+            17917,
+            17862
+          ]
+        },
+        {
+          "reporting_group": "MHCLG - Housing and Communities",
+          "source_locator": "L1234",
+          "period_values_gbp_m": [
+            9558,
+            11129,
+            10465,
+            12813,
+            13020,
+            14500,
+            12172,
+            12044
+          ]
+        },
+        {
+          "reporting_group": "Culture, Media and Sport",
+          "source_locator": "L1235",
+          "period_values_gbp_m": [
+            2185,
+            2269,
+            2038,
+            2020,
+            2206,
+            2334,
+            2391,
+            2780
+          ]
+        },
+        {
+          "reporting_group": "Science, Innovation and Technology",
+          "source_locator": "L1236",
+          "period_values_gbp_m": [
+            10186,
+            11274,
+            12899,
+            13702,
+            14970,
+            16127,
+            16569,
+            16650
+          ]
+        },
+        {
+          "reporting_group": "Transport",
+          "source_locator": "L1237",
+          "period_values_gbp_m": [
+            29604,
+            28910,
+            29989,
+            28457,
+            28974,
+            30188,
+            32703,
+            30420
+          ]
+        },
+        {
+          "reporting_group": "Energy Security and Net Zero",
+          "source_locator": "L1238",
+          "period_values_gbp_m": [
+            13159,
+            19381,
+            6425,
+            6665,
+            13299,
+            10568,
+            11953,
+            13220
+          ]
+        },
+        {
+          "reporting_group": "Environment, Food and Rural Affairs",
+          "source_locator": "L1239",
+          "period_values_gbp_m": [
+            5418,
+            5921,
+            6777,
+            7245,
+            7313,
+            7577,
+            7580,
+            7480
+          ]
+        },
+        {
+          "reporting_group": "Business and Trade",
+          "source_locator": "L1240",
+          "period_values_gbp_m": [
+            6579,
+            1257,
+            2267,
+            1974,
+            3413,
+            3210,
+            3054,
+            2958
+          ]
+        },
+        {
+          "reporting_group": "Work and Pensions",
+          "source_locator": "L1241",
+          "period_values_gbp_m": [
+            13260,
+            12610,
+            13140,
+            14069,
+            14759,
+            14890,
+            16146,
+            15619
+          ]
+        },
+        {
+          "reporting_group": "HM Revenue and Customs",
+          "source_locator": "L1242",
+          "period_values_gbp_m": [
+            6185,
+            6607,
+            6694,
+            5866,
+            6727,
+            7611,
+            7401,
+            6909
+          ]
+        },
+        {
+          "reporting_group": "HM Treasury",
+          "source_locator": "L1243",
+          "period_values_gbp_m": [
+            433,
+            324,
+            382,
+            1099,
+            1195,
+            1259,
+            503,
+            483
+          ]
+        },
+        {
+          "reporting_group": "Cabinet Office",
+          "source_locator": "L1244",
+          "period_values_gbp_m": [
+            1179,
+            942,
+            1142,
+            882,
+            1134,
+            1777,
+            2049,
+            1716
+          ]
+        },
+        {
+          "reporting_group": "Scottish Government(2)",
+          "source_locator": "L1245",
+          "period_values_gbp_m": [
+            42163,
+            41935,
+            43297,
+            45219,
+            47757,
+            50535,
+            50842,
+            52037
+          ]
+        },
+        {
+          "reporting_group": "Welsh Government(3)",
+          "source_locator": "L1246",
+          "period_values_gbp_m": [
+            19366,
+            18083,
+            19516,
+            20190,
+            21609,
+            22559,
+            22584,
+            23134
+          ]
+        },
+        {
+          "reporting_group": "Northern Ireland Executive",
+          "source_locator": "L1247",
+          "period_values_gbp_m": [
+            15940,
+            15621,
+            16913,
+            17625,
+            19115,
+            19141,
+            19417,
+            19907
+          ]
+        },
+        {
+          "reporting_group": "Small and Independent Bodies",
+          "source_locator": "L1248",
+          "period_values_gbp_m": [
+            2764,
+            2686,
+            2823,
+            3139,
+            3342,
+            3597,
+            3034,
+            2961
+          ]
+        },
+        {
+          "reporting_group": "Growth Mission Fund",
+          "source_locator": "L1249",
+          "period_values_gbp_m": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            31,
+            60,
+            60
+          ]
+        },
+        {
+          "reporting_group": "Provision for intra-governmental leases",
+          "source_locator": "L1250",
+          "period_values_gbp_m": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            742,
+            1219,
+            1150
+          ]
+        },
+        {
+          "reporting_group": "Reserves",
+          "source_locator": "L1251",
+          "period_values_gbp_m": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            5847,
+            6932,
+            7266
+          ]
+        },
+        {
+          "reporting_group": "OBR allowance for shortfall",
+          "source_locator": "L1252",
+          "period_values_gbp_m": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            -11487,
+            -5511,
+            -5636
+          ]
+        },
+        {
+          "reporting_group": "Adjustment for Budget Exchange(4)",
+          "source_locator": "L1253",
+          "period_values_gbp_m": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            -1505,
+            -601,
+            -98
+          ]
+        },
+        {
+          "reporting_group": "Total DEL",
+          "source_locator": "L1254",
+          "period_values_gbp_m": [
+            534892,
+            541362,
+            558434,
+            595892,
+            639807,
+            664958,
+            690859,
+            709820
+          ]
+        }
+      ]
+    },
+    {
+      "publisher": "HM Treasury",
+      "title": "Public spending statistics November 2026",
+      "url": "https://www.gov.uk/government/statistics/public-spending-statistics-release-november-2026/public-spending-statistics-november-2026",
+      "locator": "Total Departmental Expenditure Limits 2025-26",
+      "capture_state": "publisher HTML preview inspected; original bytes not captured",
+      "date": "2026-11",
+      "rows": [
+        {
+          "reporting_group": "Health and Social Care",
+          "fy2025_26_outturn_gbp_m": 217409,
+          "source_locator": "L103"
+        },
+        {
+          "reporting_group": "Education",
+          "fy2025_26_outturn_gbp_m": 97262,
+          "source_locator": "L104"
+        },
+        {
+          "reporting_group": "Home Office",
+          "fy2025_26_outturn_gbp_m": 19622,
+          "source_locator": "L105"
+        },
+        {
+          "reporting_group": "Justice",
+          "fy2025_26_outturn_gbp_m": 14009,
+          "source_locator": "L106"
+        },
+        {
+          "reporting_group": "Law Officers’ Departments",
+          "fy2025_26_outturn_gbp_m": 982,
+          "source_locator": "L107"
+        },
+        {
+          "reporting_group": "Defence",
+          "fy2025_26_outturn_gbp_m": 61989,
+          "source_locator": "L108"
+        },
+        {
+          "reporting_group": "Single Intelligence Account",
+          "fy2025_26_outturn_gbp_m": 4932,
+          "source_locator": "L109"
+        },
+        {
+          "reporting_group": "Foreign, Commonwealth and Development Office",
+          "fy2025_26_outturn_gbp_m": 10876,
+          "source_locator": "L110"
+        },
+        {
+          "reporting_group": "MHCLG (Ministry of Housing, Communities and Local Government) – Local Government",
+          "fy2025_26_outturn_gbp_m": 13813,
+          "source_locator": "L111"
+        },
+        {
+          "reporting_group": "MHCLG (Ministry of Housing, Communities and Local Government) – Housing and Communities",
+          "fy2025_26_outturn_gbp_m": 13020,
+          "source_locator": "L112"
+        },
+        {
+          "reporting_group": "Culture, Media and Sport",
+          "fy2025_26_outturn_gbp_m": 2206,
+          "source_locator": "L113"
+        },
+        {
+          "reporting_group": "Science, Innovation and Technology",
+          "fy2025_26_outturn_gbp_m": 14967,
+          "source_locator": "L114"
+        },
+        {
+          "reporting_group": "Transport",
+          "fy2025_26_outturn_gbp_m": 28998,
+          "source_locator": "L115"
+        },
+        {
+          "reporting_group": "Energy Security and Net Zero",
+          "fy2025_26_outturn_gbp_m": 13299,
+          "source_locator": "L116"
+        },
+        {
+          "reporting_group": "Environment, Food and Rural Affairs",
+          "fy2025_26_outturn_gbp_m": 7313,
+          "source_locator": "L117"
+        },
+        {
+          "reporting_group": "Business and Trade",
+          "fy2025_26_outturn_gbp_m": 3446,
+          "source_locator": "L118"
+        },
+        {
+          "reporting_group": "Work and Pensions",
+          "fy2025_26_outturn_gbp_m": 14743,
+          "source_locator": "L119"
+        },
+        {
+          "reporting_group": "HM Revenue and Customs",
+          "fy2025_26_outturn_gbp_m": 6727,
+          "source_locator": "L120"
+        },
+        {
+          "reporting_group": "HM Treasury",
+          "fy2025_26_outturn_gbp_m": 1195,
+          "source_locator": "L121"
+        },
+        {
+          "reporting_group": "Cabinet Office",
+          "fy2025_26_outturn_gbp_m": 1134,
+          "source_locator": "L122"
+        },
+        {
+          "reporting_group": "Scottish Government",
+          "fy2025_26_outturn_gbp_m": 47757,
+          "source_locator": "L123"
+        },
+        {
+          "reporting_group": "Welsh Government",
+          "fy2025_26_outturn_gbp_m": 21609,
+          "source_locator": "L124"
+        },
+        {
+          "reporting_group": "Northern Ireland Executive",
+          "fy2025_26_outturn_gbp_m": 19115,
+          "source_locator": "L125"
+        },
+        {
+          "reporting_group": "Small and Independent Bodies",
+          "fy2025_26_outturn_gbp_m": 3342,
+          "source_locator": "L126"
+        }
+      ],
+      "total_del_gbp_bn_reported": 639.9,
+      "total_departmental_expenditure_gbp_bn_reported": 1262.7,
+      "resource_ame_gbp_bn_reported": 563.1
+    }
+  ],
+  "comparison_of_july_and_november_outturn_labels": [
+    {
+      "reporting_group": "Health and Social Care",
+      "november_fy26_outturn_gbp_m": 217409,
+      "july_fy26_outturn_gbp_m": 217409,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Education",
+      "november_fy26_outturn_gbp_m": 97262,
+      "july_fy26_outturn_gbp_m": 97262,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Home Office",
+      "november_fy26_outturn_gbp_m": 19622,
+      "july_fy26_outturn_gbp_m": 19622,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Justice",
+      "november_fy26_outturn_gbp_m": 14009,
+      "july_fy26_outturn_gbp_m": 14071,
+      "revision_gbp_m": -62,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Law Officers’ Departments",
+      "november_fy26_outturn_gbp_m": 982,
+      "july_fy26_outturn_gbp_m": 982,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Defence",
+      "november_fy26_outturn_gbp_m": 61989,
+      "july_fy26_outturn_gbp_m": 61994,
+      "revision_gbp_m": -5,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Single Intelligence Account",
+      "november_fy26_outturn_gbp_m": 4932,
+      "july_fy26_outturn_gbp_m": 4932,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Foreign, Commonwealth and Development Office",
+      "november_fy26_outturn_gbp_m": 10876,
+      "july_fy26_outturn_gbp_m": 10890,
+      "revision_gbp_m": -14,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "MHCLG (Ministry of Housing, Communities and Local Government) – Local Government",
+      "november_fy26_outturn_gbp_m": 13813,
+      "july_fy26_outturn_gbp_m": 13813,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "MHCLG (Ministry of Housing, Communities and Local Government) – Housing and Communities",
+      "november_fy26_outturn_gbp_m": 13020,
+      "july_fy26_outturn_gbp_m": 13020,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Culture, Media and Sport",
+      "november_fy26_outturn_gbp_m": 2206,
+      "july_fy26_outturn_gbp_m": 2206,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Science, Innovation and Technology",
+      "november_fy26_outturn_gbp_m": 14967,
+      "july_fy26_outturn_gbp_m": 14970,
+      "revision_gbp_m": -3,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Transport",
+      "november_fy26_outturn_gbp_m": 28998,
+      "july_fy26_outturn_gbp_m": 28974,
+      "revision_gbp_m": 24,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Energy Security and Net Zero",
+      "november_fy26_outturn_gbp_m": 13299,
+      "july_fy26_outturn_gbp_m": 13299,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Environment, Food and Rural Affairs",
+      "november_fy26_outturn_gbp_m": 7313,
+      "july_fy26_outturn_gbp_m": 7313,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Business and Trade",
+      "november_fy26_outturn_gbp_m": 3446,
+      "july_fy26_outturn_gbp_m": 3413,
+      "revision_gbp_m": 33,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Work and Pensions",
+      "november_fy26_outturn_gbp_m": 14743,
+      "july_fy26_outturn_gbp_m": 14759,
+      "revision_gbp_m": -16,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "HM Revenue and Customs",
+      "november_fy26_outturn_gbp_m": 6727,
+      "july_fy26_outturn_gbp_m": 6727,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "HM Treasury",
+      "november_fy26_outturn_gbp_m": 1195,
+      "july_fy26_outturn_gbp_m": 1195,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Cabinet Office",
+      "november_fy26_outturn_gbp_m": 1134,
+      "july_fy26_outturn_gbp_m": 1134,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Scottish Government",
+      "november_fy26_outturn_gbp_m": 47757,
+      "july_fy26_outturn_gbp_m": 47757,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Welsh Government",
+      "november_fy26_outturn_gbp_m": 21609,
+      "july_fy26_outturn_gbp_m": 21609,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Northern Ireland Executive",
+      "november_fy26_outturn_gbp_m": 19115,
+      "july_fy26_outturn_gbp_m": 19115,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    },
+    {
+      "reporting_group": "Small and Independent Bodies",
+      "november_fy26_outturn_gbp_m": 3342,
+      "july_fy26_outturn_gbp_m": 3342,
+      "revision_gbp_m": 0,
+      "identity_note": "matched published reporting labels only; not canonical legal/authority crosswalk"
+    }
+  ],
+  "non_claims": [
+    "July plans retain July 2026 reporting groups, including legacy DSIT and DBT. Do not mechanically allocate post-MoG portfolios or values to BIST/DDCMS.",
+    "Defra ARA group net DEL and Treasury tabulation differ; reconcile perimeter, adjustments and measure before computing cross-source variance. DWP's departmental own expenditure measure is not interchangeable with the PSS reporting group DEL.",
+    "Devolved administrations and adjustment/reserve rows included for denominator and reconciliation only; not core Central Government buyer universe.",
+    "No interpolation, summing unrelated budget measures or interpretation as commercial TAM."
+  ]
+}

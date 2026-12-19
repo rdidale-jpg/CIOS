@@ -753,6 +753,10 @@ def render(path, view='landscape', topic=None):
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path in {connected.ARM, connected.BT})
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
+    if topic is None and path in {connected.GOV, connected.DEFRA}:
+        from .mundara_government_evidence import render as government_evidence
+
+        main = government_evidence(view) + main
     if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
         headers = _NAV_HEADERS.get()
         if headers is not None:
