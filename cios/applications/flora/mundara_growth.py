@@ -46,7 +46,8 @@ STYLE = """
 .growth .growth-hero img{width:100%;height:auto;max-height:180px;object-fit:cover;border-radius:6px}
 @media(max-width:600px){.growth .origination-deck,.growth .growth-hero{grid-template-columns:1fr}}
 .growth .phase-card,.growth .phase-metric{display:block;background:#fffdf6;border:1px solid var(--line);border-radius:7px;overflow:hidden;text-decoration:none}
-.growth .phase-card img{width:100%;height:auto;aspect-ratio:2.05/1;object-fit:cover;display:block}
+.growth .phase-card img{width:100%;height:clamp(145px,15.5vw,225px);object-fit:cover;display:block}
+.growth .origination-deck h2{font:32px/1.1 Georgia,serif}.growth .home-filters{margin:8px 0 14px}.growth .home-heading{margin:0}.growth .origin-total strong{font:30px/1 Georgia,serif;margin-right:6px}
 .growth .phase-copy,.growth .phase-metric{padding:12px}
 .growth .phase-copy .phase-lead{display:block;margin:10px 0}.growth .phase-lead a{text-decoration:none}
 .growth .phase-copy .phase-lead strong{font:32px/1.15 Georgia,serif;margin-right:7px;color:var(--ink)}
@@ -183,17 +184,24 @@ def _phase_data(headers, personal, industry, development, inventory=None):
     }
 
 
-def _dashboard(data, selectors):
+def _dashboard(data, selectors, inventory):
+    from .mundara_foresight import portfolio_size
+
+    sector = INDUSTRY_KEYS.get(selectors.get('industry', ''), '')
+    signal_count = len(assurance.select(inventory, (*assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER), sector))
     cards = []
-    for key, art, description in (
-        ('foresight', 'growth-foresight', 'Explore how an enterprise could change and prepare a conversation.'),
-        ('discover', 'growth-discover', 'Check buyer evidence and find questions worth pursuing.'),
+    for key, art, description, total, unit in (
+        ('foresight', 'growth-foresight', 'Imagine the future enterprise and prepare a conversation.',
+         portfolio_size(), 'scoped research hypotheses'),
+        ('discover', 'growth-discover', 'Find early signals and test addressable demand.', signal_count,
+         'retained buyer signals and tenders'),
     ):
         cards.append(
             f'<article class="phase-card"><a href="{e(url(key, **selectors), quote=True)}" aria-label="Open {VIEWS[key]}">'
             + x._art(art) + f'</a><div class="phase-copy"><h2>{_link(key, VIEWS[key], **selectors)}</h2>'
-            + f'<p>{description}</p>'
-            + (_link('foresight', 'Quantum use cases →', lens='quantum', **selectors) if key == 'foresight' else '')
+            + f'<p>{description}</p><p class="origin-total"><strong>{total}</strong> {unit}</p>'
+            + _link(key, 'Explore ' + VIEWS[key] + ' →', **selectors)
+            + (' · ' + _link('foresight', 'Quantum use cases →', lens='quantum', **selectors) if key == 'foresight' else '')
             + '</div></article>'
         )
     for phase, (purpose, labels) in PHASES.items():
@@ -609,7 +617,7 @@ def render(query, headers):
         if state['employers'] or state['owner']:
             main += '<details><summary>Company and reviewer settings</summary>'+company(state,headers)+'</details>'
     elif view == 'home':
-        main = growth_preferences(headers) + _dashboard(data, available_filters)
+        main = growth_preferences(headers) + _dashboard(data, available_filters, inventory)
         main += _context(personal, inventory, INDUSTRY_KEYS.get(industry, ''), available_filters)
         if editable:
             main += '<p>' + x._link('/mundara/profile', 'My Profile') + '</p>'
@@ -723,8 +731,12 @@ def render(query, headers):
         if offer_filter:
             filters += '<p>Offer selection applies to matching and setup. Existing Pipeline and public records remain scoped by industry.</p>'
         if view == 'home':
-            main = '<h1>My Opportunities</h1>' + main
-        main = filters + main
+            open_attr = ' open' if available_filters else ''
+            main = ('<header class="home-heading"><h1>My Opportunities</h1></header>'
+                    + f'<details class="home-filters"{open_attr}><summary>Offer and industry filters</summary>'
+                    + filters + '</details>' + main)
+        else:
+            main = filters + main
     body = f'<div class="growth">{STYLE}<p class="kicker">{e(company_name)} · {role}</p>'
     sector_art = {'Banking': 'warm-banking', 'Aviation': 'aviation', 'Central Government': 'warm-government',
                   'Technology': 'warm-technology', 'Telecommunications': 'warm-telecom', 'Energy & Utilities': 'energy'}
@@ -739,7 +751,7 @@ def render(query, headers):
             x._link(url(stage, **available_filters), VIEWS[stage], stage == view)
             for stage in ('foresight', 'discover', 'shape', 'pursue', 'close')
         ) + '</nav>'
-        body += f'<main class="warm-panel" id="content">{heading}{stages}{main}{actions}</main></div>'
+        body += f'<main class="warm-panel" id="content">{heading}{stages if view != "home" else ""}{main}{actions}</main></div>'
     else:
         body += _workspace(title,main,nav,label='Private Growth')+'</div>'
     return x._document(title, x._warm_banner('Mundara Growth · Private workspace') + body, PATH, warm=True,

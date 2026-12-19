@@ -35,6 +35,10 @@ _TRIALS = {
 }
 
 
+def portfolio_size():
+    return sum(len(entry["topics"]) for entry in _DESIGN.values())
+
+
 def _portfolio(selected, brief):
     title, workflow, baseline, _ = _TRIALS[selected]
     facts = published_evidence(selected, include_r2=True)
