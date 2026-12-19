@@ -1,0 +1,280 @@
+{
+  "investigations": [
+    {
+      "id": "R3-X01",
+      "title": "NS&I — digital integration and online service",
+      "subject_display": "NS&I",
+      "status": "Buyer transformation / awarded work",
+      "commercial_lens": "Contractual redesign and delivery assurance, with IBM perspective",
+      "source_refs": [
+        "nsi-annual",
+        "nsi-ao",
+        "nsi-nao"
+      ],
+      "outcome": "Protect savings service continuity while redesigning a multi-supplier operation.",
+      "evidence": "NS&I reports IBM A (integration/service operations) and B (digital experience/enablement) in development during FY2025–26. The revised simplified business case gained Ministerial approval on 5 October 2026 after the July Accounting Officer assessment.",
+      "challenge": "The NAO established historical delivery risks. The revised plan and existing contracts already cover much of the problem, and the status of scope after subsequent negotiations is unconfirmed. Atos has a separate core banking, payments and reporting package.",
+      "residual_hypothesis": "If any independent test or transition assurance is explicitly excluded from revised IBM scope, it could be assessed separately. The NS&I accounts directly establish the IBM integration role and reported development at the reporting date. An independent assurance team, internal or external, could make more sense where incumbent self-assurance would create a conflict.",
+      "accountability_and_buying": "NS&I transformation SRO and Accounting Officer roles are evidenced. Existing awards and programme reset are documented. New procurement, call-off, budget and timing remain unknown.",
+      "next_validation_action": "Check current employer and supplier notices for authorised re-scoping, identify package-level acceptance criteria and find the most recent assurance statement. Close this line if acceptance testing is in an existing statement of work.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": "nsi-business-transformation"
+    },
+    {
+      "id": "R3-X02",
+      "title": "NS&I — contact operations and vulnerable-customer journeys",
+      "subject_display": "NS&I",
+      "status": "Buyer transformation / awarded work",
+      "commercial_lens": "Sopra Steria perspective on the same programme as R3-X01",
+      "source_refs": [
+        "nsi-annual",
+        "nsi-ao",
+        "nsi-nao",
+        "sopra-savings"
+      ],
+      "outcome": "Protect contact and back-office service through workforce, process and system transition.",
+      "evidence": "NS&I reports Sopra Steria as the contracted Package C provider and says its solution was still in development at 31 March 2026. Its report separately places the transfer of UK-based operations from Atos to Sopra Steria in April 2025, followed by Chennai operational staff in October 2025.",
+      "challenge": "The reported operational transfer does not demonstrate Package C completion. The public plan has been simplified. Open procurement and post-reset terms remain unverified. The named savings offer illustrates general capability. It does not tell us which services are included in the revised NS&I package.",
+      "residual_hypothesis": "An unmet quality-evidence or exception-handling need might justify scoped assurance, with Sopra Steria as incumbent and internal review or customer-outcomes oversight as alternatives. Do not double-count the Package C work or treat a separate B2B role as a second retail programme.",
+      "accountability_and_buying": "Programme SRO and Accounting Officer roles are visible. Any further role must clear existing commercial commitments and approval. No new buying route or timing verified.",
+      "next_validation_action": "Find revised public package milestones and supported service outcomes, disaggregate transition versus pre-existing operations, and establish whether independent assurance is contractually open.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": "nsi-business-transformation"
+    },
+    {
+      "id": "R3-X03",
+      "title": "NatWest Retail — Cora escalation and AI control",
+      "subject_display": "NatWest Group Retail Bank",
+      "status": "Research hypothesis / existing supplier",
+      "commercial_lens": "IBM incumbent with in-house challenge",
+      "source_refs": [
+        "natwest-cora",
+        "natwest-launch",
+        "natwest-fraud",
+        "ibm-govern"
+      ],
+      "outcome": "Improve correct customer routing and demonstrate oversight of AI-assisted interactions in consumer banking.",
+      "evidence": "NatWest and IBM announced Cora enhancements using watsonx in 2023 and NatWest announced Cora+ in 2024. The later buyer disclosure says NatWest launched fraud triage within Cora and in September 2026 announced an RBS-first spending insights trial powered by a proprietary model.",
+      "challenge": "The Group attributed its proprietary spending tool to internal development. It did not identify IBM as the fraud tool supplier or say either initiative was open to vendor bids. Fraud triage concerns suspicious credit card transactions and does not prove APP control delivery.",
+      "residual_hypothesis": "Only pursue externally assured performance measurement if the bank identifies a coverage gap. IBM watsonx.governance provides a relevant named control capability, subject to contractual scope and an in-house baseline. Independent customer-journey testing is an alternative to incumbent monitoring.",
+      "accountability_and_buying": "The original release names then Retail CDIO Wendy Redshaw. Later buyer release identifies its Chief AI Research Office and RBS as the first planned spending trial brand. Current budget authority, buying route and review date are unknown.",
+      "next_validation_action": "Compare publication coverage of routing accuracy, escalation and vulnerable-customer safeguards. Confirm trial results and current ownership before attributing separate work to vendors.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X04",
+      "title": "Lloyds — responsible AI evidence across platforms",
+      "subject_display": "Lloyds Banking Group plc",
+      "status": "Research hypothesis / existing supplier",
+      "commercial_lens": "Google incumbent and a specific IBM governance alternative",
+      "source_refs": [
+        "lloyds-ai",
+        "lloyds-google",
+        "lbg-sandbox",
+        "ibm-govern"
+      ],
+      "outcome": "Improve auditability of model deployment and human escalation as AI moves from experiments to customer-impacting services.",
+      "evidence": "Buyer announced a platform using Google Cloud Vertex AI in 2025. The later responsible AI guide identifies an internal Data & AI Ethics Committee. The older natural-language-to-query example states it used an isolated innovation environment.",
+      "challenge": "The declared governance process and incumbent platform can already address much of the question. A sandbox use case provides no evidence of production deployment or of a cross-platform controls gap.",
+      "residual_hypothesis": "If evidence points to heterogeneous inventories, evaluate IBM watsonx.governance alongside existing Google-native governance and internal controls against portability, validation and customer-outcome requirements. This is offer fit only.",
+      "accountability_and_buying": "The committee is a disclosed review mechanism, not verified buying authority. Buyer route, balance of platform responsibilities, external scope and timing unknown.",
+      "next_validation_action": "Trace one source-reported production workflow from model inventory to customer outcomes. Test whether residual work is internal engineering or a demonstrable independent assurance requirement.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X05",
+      "title": "Barclays — colleague productivity adoption",
+      "subject_display": "Barclays Bank PLC, global programme",
+      "status": "Committed technology / evidence-limited adoption",
+      "commercial_lens": "Microsoft deployment, independent adoption assurance hypothesis",
+      "source_refs": [
+        "barclays-plan"
+      ],
+      "outcome": "Improve governed employee use of existing productivity tooling and measure actual outcomes.",
+      "evidence": "The joint June 2025 announcement set out a worldwide intention to roll Microsoft 365 Copilot to 100,000 colleagues after a reported initial deployment to 15,000. Existing named product scope is already with Microsoft.",
+      "challenge": "The headline is a rollout target tied to global scope. It provides no UK deployment denominator or verified realised savings. Independent adoption and controls gaps are unconfirmed.",
+      "residual_hypothesis": "Only evaluate residual adoption design or independent outcome testing where the bank confirms a gap. Compare in-house learning and risk teams with Microsoft’s own enablement. Additional Microsoft seats would be unrelated to that potential assurance scope.",
+      "accountability_and_buying": "The joint notice identifies Barclays’ technology leadership at announcement. Current UK ownership, renewal and tender route unknown.",
+      "next_validation_action": "Check buyer-side business-unit evidence before representing deployment or results. Use controlled measures such as eligible-user active use, accuracy and time saved with a comparison cohort.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X06",
+      "title": "Nationwide / Virgin Money — dual-brand service transition",
+      "subject_display": "Nationwide Building Society, transferred Clydesdale Bank activities",
+      "status": "Buyer transformation / legal transfer complete",
+      "commercial_lens": "Conditional independent migration and operating-controls work",
+      "source_refs": [
+        "nationwide-transfer",
+        "nationwide-allocation",
+        "sopra-lending"
+      ],
+      "outcome": "Deliver safe integration of service journeys while maintaining experience across two brands.",
+      "evidence": "The 2 April 2026 transfer was completed before Nationwide's October customer update. The annual report identifies the in-place Integration Management Office, material process and technology changes and second-line risk oversight. The customer update directs users to continue using existing brand channels.",
+      "challenge": "Legal transfer leaves systems migration open as a question. Named internal risk and integration controls may already cover the residual. Product scope and customer communication provide no bid, platform replacement or supplier-of-record evidence.",
+      "residual_hypothesis": "Conditional fit for Sopra Steria mortgage and loan servicing if an unassigned process redesign or temporary transition service emerges. Compare bank-led dual-brand operations and existing providers. Verify FSCS and any broader product or channel claims against dated current notices.",
+      "accountability_and_buying": "IMO and risk oversight established. Vendor assignment, tender route and workstream timings unavailable.",
+      "next_validation_action": "Request dated migration-wave and control milestones from published investor updates and assess one product journey against measurable service continuity and complaints.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X07",
+      "title": "Santander UK / TSB — transfer transition",
+      "subject_display": "Santander UK plc and TSB banking business",
+      "status": "Buyer transformation / scheduled legal milestone",
+      "commercial_lens": "Operational readiness, not greenfield core replacement",
+      "source_refs": [
+        "sant-close",
+        "sant-transfer",
+        "sant-ceo"
+      ],
+      "outcome": "Incorporate TSB customers while safeguarding access and achieving targeted efficiencies.",
+      "evidence": "Santander UK completed the acquisition on 30 April 2026. The customer notice proposes a court hearing on 15 February 2027 and legal transfer on 22 March 2027 if approved. Santander UK disclosed an estimated synergy objective and named CEO Mahesh Aditya.",
+      "challenge": "Acquisition completion differs from legal transfer and channel cutover. Synergies are management estimates, not external budget. Santander says its own platform and integration experience can support the combination.",
+      "residual_hypothesis": "Test whether customer communications, backlog clearing, accessibility and contingency rehearsals have a separately unassigned scope. Consider internal integration crews and incumbent integrators before treating external assurance as addressable.",
+      "accountability_and_buying": "CEO oversight disclosed. Court hearing and proposed effective date are legal milestones. No provider solicitation, funds or vendor-selection date evidenced.",
+      "next_validation_action": "Confirm court outcome and public transfer documentation. Seek published evidence on actual system milestones, MI and supplier allocations before proposing a delivery role.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X08",
+      "title": "Coventry / Co-operative Bank — member and account boundaries",
+      "subject_display": "Coventry Building Society and The Co-operative Bank plc",
+      "status": "Buyer transformation / court approval",
+      "commercial_lens": "Mutual combination with post-legal service follow-through",
+      "source_refs": [
+        "coventry-transfer",
+        "coventry-rns",
+        "sopra-lending"
+      ],
+      "outcome": "Align customer account and membership boundaries while sustaining service and savings protections.",
+      "evidence": "Ownership changed on 1 January 2025. The bank's RNS records High Court approval on 2 December 2026 for transfer including smile, with legal effectiveness expected 1 January 2027.",
+      "challenge": "The Society's older acquisition page estimated multiyear integration and separate channels. Latest court approval supersedes the legal uncertainty in earlier content. It does not resolve systems, branch or product migration.",
+      "residual_hypothesis": "Sopra Steria's servicing offer may fit product-level workflow change if the Society evidences a specific outsourcing requirement. In-house integration using existing systems is a credible alternative. Do not count smile as a separate buyer.",
+      "accountability_and_buying": "Coventry Chief Executive Steve Hughes was named in the acquisition update. The RNS supplies the legal milestone. Business owner and procurement are unverified.",
+      "next_validation_action": "Check effective transfer and dated group reporting. Trace distinct deposit, mortgage and current-account scope and obtain evidence on who owns transition servicing.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X09",
+      "title": "UK Payments Initiative — utility and government collection",
+      "subject_display": "UK Payments Initiative Ltd and scheme participants",
+      "status": "Scheme live / participant adoption hypothesis",
+      "commercial_lens": "Open Banking cVRP and incremental biller roll-out",
+      "source_refs": [
+        "cvrp-fca",
+        "cvrp-ukpi"
+      ],
+      "outcome": "Reduce payment failures and improve consumer control for repeat account-to-account collections across eligible biller categories.",
+      "evidence": "FCA welcomed scheme launch in June 2026. A later UKPI submission identifies June go-live under an ASPSP–PISP multilateral agreement. The scheme framework is voluntary and a source of options for eligible billers.",
+      "challenge": "A live scheme does not establish adoption at a named utility, local authority or regulated finance firm. Direct Debit incumbency, customer consent/revocation and reconciliation are material constraints.",
+      "residual_hypothesis": "Compare an enrolled PISP service to Direct Debit and bank-led tooling on merchant onboarding, matching exceptions, disputes and refunds. Test one qualified utility collection need before assigning external scope.",
+      "accountability_and_buying": "UKPI is scheme operator. A named biller, provider selection, sponsored channel and commercial terms need direct evidence.",
+      "next_validation_action": "Find current participating and enabled firm lists, published sector pilots and a named biller's confirmation. Reject candidates supported solely by a provider logo or operator membership.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X10",
+      "title": "Bank of England — extended CHAPS operating day",
+      "subject_display": "Bank of England RTGS/CHAPS service and direct participants",
+      "status": "Implementation underway / future service retained",
+      "commercial_lens": "Wholesale operations and treasury readiness",
+      "source_refs": [
+        "rt2-live",
+        "rt2-hours",
+        "rt2-lab"
+      ],
+      "outcome": "Prepare participant operations, intraday liquidity and exception handling for a longer settlement window.",
+      "evidence": "Bank of England reports RT2 went live on 28 April 2025. The October 2026 Forum minutes record work on a 01:30 CHAPS start and a planned early-2027 response to a wider hours consultation.",
+      "challenge": "A functioning renewed ledger rules out claiming it is awaiting replacement. The Bank's Synchronisation Lab is non-live and independent of the 01:30 extension. An unfinalised wider-hours design does not show a 24/7 commitment.",
+      "residual_hypothesis": "Potential bank-side work concerns operational readiness and service assurance, conditional on a gap in participant coverage. Compare incumbent payment-hub configuration, shared testing and an in-house treasury operations redesign.",
+      "accountability_and_buying": "The Bank owns central service change, and participants own their own readiness. No individual participant buying route or systems spend evidenced here.",
+      "next_validation_action": "Check the final schedule and participant change packs. Separate day-boundary, liquidity and staffing effects before assigning residual provider work.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X11",
+      "title": "Great British Tokenised Deposit — remortgage completion",
+      "subject_display": "UK Finance-led GBTD member banks",
+      "status": "Completed limited pilot / future-scale hypothesis",
+      "commercial_lens": "Housing transaction workflow with Quant platform role",
+      "source_refs": [
+        "gbtd",
+        "rt2-lab",
+        "pound"
+      ],
+      "outcome": "Reduce delay and manual reconciliation at completion in selected mortgage workflows.",
+      "evidence": "UK Finance reports September 2026 live retail pilots, including two remortgage completions. It identifies Quant as shared platform developer and reports exploration with HM Land Registry.",
+      "challenge": "Limited live pilot differs from the Bank of England's non-live Synchronisation Lab and a commercial roll-out. Membership does not establish each bank's role per transaction. Tokenised deposits are commercial bank money, distinct from an undecided digital pound.",
+      "residual_hypothesis": "Residual commercial work could lie in conveyancer integration, customer exception handling or interoperability if lenders expand the service. Compare incumbent payment workflows and treasury/settlement rails. Treat Quant as an evidenced participant within disclosed pilot scope.",
+      "accountability_and_buying": "UK Finance convenes the initiative. Per-lender budget, procurement, scale approval and transaction parties remain unverified.",
+      "next_validation_action": "Seek lender-side confirmation of repeat volumes, completion exceptions and conveyancer process acceptance, and verify any specific post-pilot buying route.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X12",
+      "title": "UK retail payments — next-generation infrastructure",
+      "subject_display": "Retail Payments Infrastructure Board and Payments Vision Delivery Committee",
+      "status": "Design consultation / procurement route monitor",
+      "commercial_lens": "Retail infrastructure distinct from wholesale RTGS",
+      "source_refs": [
+        "rpib",
+        "rpib-response",
+        "retail-pvdc",
+        "retail-strategy"
+      ],
+      "outcome": "Advance retail account-to-account capability and resilience without assuming immediate replacement of Faster Payments or Bacs.",
+      "evidence": "Authorities published a strategy in November 2025. RPIB published a design consultation on 25 June 2026, the July PVDC update describes proposed ecosystem roles and an RPIB response was published on 4 November. The design handover to the delivery company was expected in spring 2027 in the published meeting material.",
+      "challenge": "Consultation and delivery governance precede award and production cutover. Scheme operation, core infrastructure and overlay services are distinct. Existing rails remain important and wider use depends on business cases.",
+      "residual_hypothesis": "An addressable path requires an official industry delivery notice or buying route. Evaluate incumbent rail upgrades versus new core services, participant testing and separate payment overlay functions.",
+      "accountability_and_buying": "RPIB governs design and oversight. Confirm the separately authorised delivery entity, process, funding and package boundaries against current documents.",
+      "next_validation_action": "Monitor final design consultations and official notices, identifying contract entity and stage before naming a bidder or procurement opportunity.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    },
+    {
+      "id": "R3-X13",
+      "title": "Finance cloud resilience — concentration and exit readiness",
+      "subject_display": "PRA-regulated firms and designated critical third parties",
+      "status": "Regulatory condition / account hypothesis",
+      "commercial_lens": "IBM governance and cloud economics offer fit across incumbent platforms",
+      "source_refs": [
+        "ctp-designation",
+        "ctp-law",
+        "legislation-amend",
+        "ctp-boe",
+        "lloyds-google"
+      ],
+      "outcome": "Translate sector concentration and supplier designations into testable readiness for each material service.",
+      "evidence": "The UK named four cloud and technology entities in July 2026. November rules added five named financial technology entities including Bottomline, Broadridge and Form3, and updated Oracle’s designation commencement wording. Neither list maps each firm’s exposure. The Bank of England confirms the regime complements firms' existing operational resilience and third-party risk expectations. Lloyds' named Google platform provides a UK buyer example with limited scope.",
+      "challenge": "Designation names legal entities and imposes oversight. It proves neither firm-level exposure severity nor buying intent. Existing controls, supplier test rights and in-house assurance could satisfy the need.",
+      "residual_hypothesis": "Conditional fit for IBM Cloudability analytics from R2.2 to clarify costs across estates, separate from continuity evidence. Compare incumbent cloud tooling and bank-led exit tests. Cost tooling alone cannot validate exit or recovery.",
+      "accountability_and_buying": "Regulators supervise the regime. Technology risk and third-party owners at each bank must be verified. No single cross-bank procurement or timing evidenced.",
+      "next_validation_action": "Validate one provider dependency against an identified important service and documented recovery objectives. Seek materiality-specific evidence before classifying a buyer need.",
+      "canonical_binding": "requires_existing_target_verification",
+      "commercial_disposition": "research_only",
+      "programme_group": null
+    }
+  ]
+}
