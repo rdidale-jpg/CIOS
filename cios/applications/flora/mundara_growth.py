@@ -24,8 +24,8 @@ VIEWS = {
 }
 SELECTORS = {
     'evidence': {'record'}, 'close': {'scope'}, 'setup': {'search'}, 'editor': {'offer', 'parent', 'template'},
-    'foresight': {'enterprise'}, 'shape': {'signal'},
-    'discover': {'mode', 'selected', 'cutoff', 'assessment', 'industry', 'signal'},
+    'foresight': {'enterprise', 'lens'}, 'shape': {'signal'},
+    'discover': {'mode', 'selected', 'cutoff', 'assessment', 'industry', 'signal', 'strength'},
     'shortlists': {'shortlist'}, 'development': {'candidate'},
 }
 CLOSED = frozenset({'Won', 'Lost'})
@@ -41,7 +41,10 @@ PHASE_STAGES = {'shape': {'Discovered', 'Researching'}, 'pursue': {'Validating',
 STYLE = """
 <style>
 .growth .phase-deck,.growth .phase-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.growth .phase-deck{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.growth .origination-deck{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}
+.growth .growth-hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center;gap:14px;margin-block:12px;background:#edf0e1;padding:12px;border-radius:7px}
+.growth .growth-hero img{width:100%;height:auto;max-height:180px;object-fit:cover;border-radius:6px}
+@media(max-width:600px){.growth .origination-deck,.growth .growth-hero{grid-template-columns:1fr}}
 .growth .phase-card,.growth .phase-metric{display:block;background:#fffdf6;border:1px solid var(--line);border-radius:7px;overflow:hidden;text-decoration:none}
 .growth .phase-card img{width:100%;height:auto;aspect-ratio:2.05/1;object-fit:cover;display:block}
 .growth .phase-copy,.growth .phase-metric{padding:12px}
@@ -183,13 +186,15 @@ def _phase_data(headers, personal, industry, development, inventory=None):
 def _dashboard(data, selectors):
     cards = []
     for key, art, description in (
-        ('foresight', 'warm-banking', 'Explore how an enterprise could change and prepare a conversation.'),
-        ('discover', 'warm-government', 'Check buyer evidence and find questions worth pursuing.'),
+        ('foresight', 'growth-foresight', 'Explore how an enterprise could change and prepare a conversation.'),
+        ('discover', 'growth-discover', 'Check buyer evidence and find questions worth pursuing.'),
     ):
         cards.append(
             f'<article class="phase-card"><a href="{e(url(key, **selectors), quote=True)}" aria-label="Open {VIEWS[key]}">'
             + x._art(art) + f'</a><div class="phase-copy"><h2>{_link(key, VIEWS[key], **selectors)}</h2>'
-            + f'<p>{description}</p></div></article>'
+            + f'<p>{description}</p>'
+            + (_link('foresight', 'Quantum use cases →', lens='quantum', **selectors) if key == 'foresight' else '')
+            + '</div></article>'
         )
     for phase, (purpose, labels) in PHASES.items():
         lead_index = 1 if phase == 'shape' else 0
@@ -205,7 +210,8 @@ def _dashboard(data, selectors):
                      + f'<p><strong>{e(purpose)}</strong></p><div class="phase-lead">{lead}</div>'
                      + '<div class="phase-secondary">' + secondary + '</div>'
                      + x._link(stage_url, f'Open {phase.title()} →') + '</div></article>')
-    return '<div class="phase-deck">' + ''.join(cards) + '</div>'
+    return ('<div class="phase-deck origination-deck">' + ''.join(cards[:2]) + '</div>'
+            + '<div class="phase-deck">' + ''.join(cards[2:]) + '</div>')
 
 
 def _phase_header(view, metrics, rows, selectors, selected):
@@ -313,18 +319,95 @@ def _signal_inventory(industry):
     return inventory
 
 
-def _radar(q, filters):
+def _signal_checks(row, record):
+    retained = bool(row.scope and row.source and row.revision and row.locator)
+    bound = bool(record and record.original_sha256 == row.revision)
+    statuses = (*assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER)
+    catalyst = retained and (row.key == 'r4-rpa-service' or bound and row.disposition in statuses)
+    host = urlsplit(record.source_url).hostname if bound else None
+    route = bool(bound and row.key in assurance.DECISIONS
+                 and row.disposition in {assurance.ENGAGE, assurance.PARTICIPATE, assurance.TENDER}
+                 and host in {'www.find-tender.service.gov.uk', 'www.contractsfinder.service.gov.uk'})
+    return (
+        ('Named buyer or delivery body and retained reference', retained),
+        ('Specific reported catalyst', bool(catalyst)),
+        ('Published engagement route', route),
+        ('Independently established funded, unallocated need', False),
+    )
+
+
+def _signal_intelligence(row, filters, record, checks):
+    score = sum(value for _, value in checks)
+    checklist = ''.join(f'<li>{e(label)} · <strong>{"Retained evidence" if value else "Unproven"}</strong></li>'
+                        for label, value in checks)
+    timing = record.stage_label(date.today()) if record else 'No buyer date established'
+    return (
+        '<header class="growth-hero">' + x._art('growth-discover')
+        + f'<div><p class="kicker">Signal intelligence · {e(row.scope)}</p><h2>{e(row.title)}</h2>'
+        f'<p>{e(row.published or "Reporting date in evidence")} · {e(timing)}</p>'
+        '<p>Seller contract value unestablished.</p></div></header>'
+        '<div class="phase-work"><section class="growth-record"><h3>Why this matters</h3>'
+        f'<p>{e(record.summary if record else row.reason)}</p><h3>Addressability</h3>'
+        '<p>Confirm the external route, residual scope and funding before progressing.</p></section>'
+        '<section class="growth-record"><h3>Why this signal has this strength</h3>'
+        f'<p><strong>{score}/4 · {e(row.disposition)}</strong></p><ul>{checklist}</ul>'
+        '<p>The rating measures retained evidence. Win probability and customer funding remain separate.</p>'
+        '</section></div><h3>How to turn this signal into a conversation</h3>'
+        f'<p>{e(row.test)}</p><h3>Evidence and interpretation</h3>' + assurance.card(row)
+        + '<nav class="warm-tabs" aria-label="Signal actions">'
+        + _link('shape', 'Open private shaping', signal=row.key, **filters)
+        + _link('discover', 'Back to signals and offer matching', **filters) + '</nav>'
+    )
+
+
+def _radar(q, filters, state, headers):
+    from .mundara_growth_evidence import published_records
+
+    if q.get('industry') and q['industry'] not in INDUSTRY_KEYS:
+        raise ValueError('Industry unavailable')
     inventory = _signal_inventory(q.get('industry', ''))
+    records = published_records()
+    if offer := filters.get('offer_filter'):
+        selected = next((row for row in state['offers'] if row['id'] == offer and row['eligible']), None)
+        strategic = bool(selected and selected.get('template_source', {}).get('id') in research.OFFER_DIMENSIONS)
+        matches = offers.discover('offer', offer, date.today().isoformat(), intelligence=True, headers=headers) if strategic else ()
+        references = {
+            (assessment['enterprise_name'], fact['source_url'])
+            for assessment in matches for fact in assessment.get('buying_trigger', {}).get('timeline', ())
+        }
+        inventory = [row for row in inventory if row.key in records
+                     and (row.scope, records[row.key].source_url) in references]
+    checks = {row.key: _signal_checks(row, records.get(row.key)) for row in inventory}
+    counts = {key: sum(value for _, value in rules) for key, rules in checks.items()}
+    strength = q.get('strength', '')
+    if strength not in {'', '0', '1', '2', '3', '4'}:
+        raise ValueError('Unknown signal strength')
     if identifier := q.get('signal'):
         matches = [row for row in inventory if row.key == identifier]
         if len(matches) != 1:
             return '<h2>Signal unavailable</h2><p>See the radar for current evidence.</p>' + _link('discover', 'Back to signals', **filters)
         row, = matches
-        return ('<h2>Signal intelligence</h2>' + assurance.card(row)
-                + '<p>Check the buyer, the part of the work still open, the timing and an external route '
-                'before using this in a shaping plan.</p>'
-                + _link('shape', 'Open private shaping', signal=row.key, **filters) + ' · '
-                + _link('discover', 'Back to signals and offer matching', **filters))
+        return _signal_intelligence(row, filters, records.get(row.key), checks[row.key])
+    inventory.sort(key=lambda row: (-counts[row.key], row.title.casefold()))
+    if strength:
+        inventory = [row for row in inventory if counts[row.key] == int(strength)]
+    industry_options = ''.join(
+        f'<option{" selected" if q.get("industry") == name else ""} value="{e(name, quote=True)}">{e(name or "All industries")}</option>'
+        for name in ('', *INDUSTRY_KEYS)
+    )
+    offer_options = ''.join(
+        f'<option{" selected" if identifier == filters.get("offer_filter") else ""} value="{e(identifier, quote=True)}">{e(label)}</option>'
+        for identifier, label in [('', 'All offers'), *((row['id'], row['content']['name'])
+            for row in state['offers'] if row['current'] and row['eligible'])]
+    )
+    controls = (f'<form class="growth-filters" action="{PATH}" method="get">{hidden("view", "discover")}'
+                f'<label>Buyer industry<select name="industry">{industry_options}</select></label>'
+                f'<label>Available offer fit<select name="offer_filter">{offer_options}</select></label>'
+                f'{hidden("strength", strength)}<button>Apply filters</button></form>')
+    controls += '<nav class="warm-tabs" aria-label="Signal strength">' + ''.join(
+        _link('discover', label, strength=value, **filters)
+        for value, label in (('', 'All strengths'), ('3', '3 checks'), ('2', '2 checks'), ('1', '1 check'))
+    ) + '</nav>'
     sections = []
     for label, statuses in (
         ('Open tender and potential opportunity', (assurance.TENDER, assurance.POTENTIAL)),
@@ -335,13 +418,15 @@ def _radar(q, filters):
         rows = assurance.select(inventory, statuses)
         if rows:
             cells = ''.join(
-                '<li>' + _link('discover', row.title, signal=row.key, **filters)
-                + f' <small>{e(row.disposition)}</small></li>' for row in rows
+                f'<article class="offer-card"><p class="kicker">{e(row.scope)} · {counts[row.key]}/4</p>'
+                f'<h3>{_link("discover", row.title, signal=row.key, **filters)}</h3>'
+                f'<small>{e(row.disposition)}</small></article>' for row in rows
             )
             sections.append(f'<details{"" if label == "Existing or allocated work" else " open"}>'
-                            f'<summary>{label} · {len(rows)}</summary><ul>{cells}</ul></details>')
-    return ('<section class="growth-record"><h2>Signal radar</h2><p>Priority reflects what the buyer has '
-            'published and the work still available. Open an assessment for its rationale and next check.</p>'
+                            f'<summary>{label} · {len(rows)}</summary><div class="offer-grid">{cells}</div></details>')
+    return ('<header class="growth-hero">' + x._art('growth-discover')
+            + '<div><h2>Discover the next opportunity</h2><p>Find buyer evidence and test addressable demand.</p></div></header>'
+            '<section class="growth-record"><h2>Signal radar</h2>' + controls
             + (''.join(sections) or '<p>No current signals in this selection.</p>') + '</section>')
 
 
@@ -568,9 +653,9 @@ def render(query, headers):
     elif view == 'foresight':
         from .mundara_foresight import render as foresight
 
-        main = foresight(headers, offers._actor(headers).workspace, q.get('enterprise', ''), available_filters)
+        main = foresight(headers, offers._actor(headers).workspace, q.get('enterprise', ''), available_filters, q.get('lens', 'blueprint'))
     elif view == 'discover':
-        main = _radar(q, available_filters)
+        main = _radar(q, available_filters, state, headers)
         if not q.get('signal'):
             if not state['selected']:
                 main += '<p>Select an authorised company to use private offer matching.</p>'

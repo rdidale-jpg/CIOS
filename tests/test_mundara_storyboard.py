@@ -98,3 +98,36 @@ def test_g1_shaping_deliverables_resave_without_price_or_stage_promotion(actor):
     summary = storyboard.export(row['id'], headers)
     assert 'Ask how success would be measured.' in summary
     assert 'Costs depend on the verified scope.' in summary
+
+
+def test_isolated_synthetic_defra_pursuit_journey(actor, pilot, monkeypatch):
+    from cios.applications.flora.research_intelligence import registry
+    from cios.applications.flora.security_store import canonical
+
+    # Only this isolated fixture has a Defra pursuit binding.
+    ref = registry.EnterpriseReference(
+        'SYNTHETIC-DEFRA', 'defra', 'Synthetic Defra', 'Central Government', '/mundara/uk/central-government/defra',
+    )
+    real_reference, real_url = registry.enterprise_reference, registry.landscape_url
+    monkeypatch.setattr(registry, 'enterprise_reference', lambda slug: ref if slug == 'defra' else real_reference(slug))
+    monkeypatch.setattr(registry, 'landscape_url', lambda slug: ref.origin_url if slug == 'defra' else real_url(slug))
+    with actor[0].transaction() as db:
+        db.execute('UPDATE memberships SET enterprises=? WHERE user_id=?',
+                   (canonical([ref.id]), 'synthetic-human'))
+    headers = actor[3]
+    record = sales_pipeline.create_opportunity(
+        'defra', values={'title': 'Synthetic CSDP journey', 'problem': 'Isolated test hypothesis'}, headers=headers,
+    )
+    assert 'Develop win strategy and themes' in storyboard.tools(record['id'], headers)
+    for section, draft in [('win_strategy', 'Synthetic test of alternative delivery approaches'),
+                           ('case_studies', 'Synthetic proof awaiting permission'),
+                           ('pricing_review', 'Synthetic assumptions awaiting review')]:
+        current = sales_pipeline.get_opportunity(record['id'], headers)
+        payload = {'version': [str(current['version'])], 'csrf': ['fixture'], 'section': [section]}
+        payload.update({section + '_' + field: [draft if field == 'content' else ''] for field in storyboard.FIELDS})
+        storyboard.submit(record['id'], payload, headers)
+    output = storyboard.export(record['id'], headers)
+    assert all(value in output for value in ('Synthetic test of alternative', 'Synthetic proof awaiting', 'Synthetic assumptions awaiting'))
+    assert sales_pipeline.get_opportunity(record['id'], headers)['amount'] == ''
+    with pytest.raises(PermissionError):
+        storyboard.export(record['id'], pilot['foreign'])

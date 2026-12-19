@@ -22,3 +22,13 @@ Inspect the effective production lifecycle read-only before release. Verify inte
 ## Verification
 
 Focused hosted workflows run on the exact PR head. G1 checks use isolated workspace fixtures, both browser engines and desktop, portrait and landscape tablet and phone viewport widths. This is separate from owner evaluation on a physical iPad. Core rollback restores the main Git tree and preserves the private Pipeline records. Legacy storyboard saves preserve any newer shaping sections. Browser results cannot verify the live authority store.
+
+## V25 parity increment
+
+The owner supplied the private V25 G1 Product Parity Reference after the first draft. The native application now uses its two origination watercolours above the three existing stage cards. It follows the reference's enterprise-first navigation and separate blueprint and quantum lenses. The 25 use-case titles and capability maps are design hypotheses. The prototype HTML, buyer assertions and displayed scores are excluded from the runtime. Current evidence remains a separate Source-owned projection.
+
+Signal Intelligence recomputes four readable evidence checks from the current lifecycle and retained buyer review. The funded-scope check remains unproven wherever independent funding and residual scope have not been established. Verified offer filtering requires a match on the buyer and an exact current reference from the existing strategic matcher. The numeric result measures evidence maturity. Seller price and buying intent remain separate.
+
+The existing storyboard persists executive conversations, win strategy, win themes, proof references, pricing assumptions and review. A synthetic test binds an isolated Defra record using test-only authority and verifies protected export and cross-workspace denial. This is separate from the confidential CSDP pursuit. An actual CSDP record was not available.
+
+For owner acceptance on physical devices, check the two-plus-three dashboard layout, the Quantum shortcut, Lloyds capability map and saved conversation, the RPA signal and Shape return journey, and Pursue and Close drafts and export on iPad in both orientations and on mobile. Check the evidence and private-data distinctions together. Keep production release on hold until an authorised read-only operator has verified the 301 current pins and the three superseded predecessors against the live Source file.

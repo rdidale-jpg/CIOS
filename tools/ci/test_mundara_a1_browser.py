@@ -98,7 +98,7 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                 for stage in ('Foresight', 'Discover', 'Shape', 'Pursue', 'Close'):
                     assert page.get_by_role('link', name=f'Open {stage}', exact=True).first.is_visible()
                 page.get_by_role('link', name='Open Foresight', exact=True).click()
-                page.get_by_role('button', name='Open enterprise').wait_for()
+                page.get_by_role('link', name='Lloyds Banking Group', exact=True).first.click()
                 assert page.get_by_text('Can Lloyds modernise platforms', exact=False).first.is_visible()
                 assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
                 page.get_by_role('link', name='Review signals and offer fit').click()

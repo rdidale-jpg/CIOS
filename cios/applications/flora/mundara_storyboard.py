@@ -37,6 +37,12 @@ SECTIONS = CORE_SECTIONS + (
      'Draft a question and a short letter grounded in the observed issue. Keep claims the customer has yet to confirm visible.', ('buyer', 'relationship')),
     ('event', 'Stakeholder event design',
      'Record the purpose, invited roles, evidence to bring and follow-up. Keep invitation and attendance status separate.', ('relationship', 'decision')),
+    ('win_strategy', 'Win strategy and themes',
+     'Write the decision you seek, alternatives the buyer can choose and how you will prove each theme.',
+     ('decision', 'competition', 'differentiation')),
+    ('case_studies', 'Case studies and proof',
+     'Record the comparable customer outcome, the evidence reference and what needs permission before sharing.',
+     ('problem', 'differentiation')),
     ('pricing_review', 'Pricing assumptions and proposal review',
      'Record the pricing basis, known inputs and unresolved approvals. Check claims against requirements before the internal review.', ('funding', 'differentiation')),
 )
@@ -220,6 +226,8 @@ def tools(identifier, headers):
             + x._link(route + '#draft-shaping', 'Develop the shaping plan and value proposition') + '</li><li>'
             + x._link(route + '#draft-conversation', 'Draft an executive letter') + '</li><li>'
             + x._link(route + '#draft-event', 'Plan a stakeholder event') + '</li><li>'
+            + x._link(route + '#draft-win_strategy', 'Develop win strategy and themes') + '</li><li>'
+            + x._link(route + '#draft-case_studies', 'Record case-study evidence') + '</li><li>'
             + x._link(route + '#draft-pricing_review', 'Review pricing assumptions') + '</li><li>'
             + x._link(route, 'Open proposal storyboard') + f' · {saved} sections with draft text</li><li>'
             + x._link(route + '/export', 'Export saved draft') + '</li>' + research

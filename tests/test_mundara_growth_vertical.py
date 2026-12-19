@@ -186,13 +186,15 @@ def test_g1_foresight_is_scoped_and_rpa_withdrawal_preserves_private_work(web, a
     status, foresight, _ = web(growth + '?view=foresight&enterprise=lloyds')
     assert status == 200 and 'Can Lloyds modernise platforms' in foresight
     assert 'Executive conversation' in foresight and 'Future enterprise blueprint' in foresight
+    assert 'Choose an Enterprise Twin' in web(growth + '?view=foresight')[1]
+    assert 'Quantum portfolio' in web(growth + '?view=foresight&enterprise=lloyds&lens=quantum')[1]
     assert web(growth + '?view=foresight&enterprise=unknown')[0] == 403
 
     revision = {'url': _RPA[0], 'sha256': _RPA[1], 'lifecycle': 'current'}
     atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': [revision]})
     signal = growth + '?view=discover&signal=r4-rpa-service'
     status, intelligence, _ = web(signal)
-    assert status == 200 and '1,038,656' in intelligence and 'Watch for a decision' in intelligence
+    assert status == 200 and '1,038,656' in intelligence and 'Watch for a decision' in intelligence and '2/4' in intelligence
     status, shape, _ = web(growth + '?view=shape&signal=r4-rpa-service')
     assert status == 200 and 'Record a private Defra research question about RPA' in shape
     work = sales_pipeline.create_opportunity(
