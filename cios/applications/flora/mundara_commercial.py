@@ -78,7 +78,7 @@ def valid_selection(selection):
                 and industry in {'', record}) or (
                 tab == 'new' and record in ANNOUNCEMENT_INDUSTRIES
                 and industry in {'', ANNOUNCEMENT_INDUSTRIES[record]}) or (
-                fact is not None and fact.valid_tab(tab) and industry in {'', fact.industry})))
+                fact is not None and fact.valid_tab(tab) and industry in {'', fact.industry, fact.service_category})))
 
 
 def url(tab, industry='', record=''):
@@ -163,9 +163,9 @@ def _source_detail(tab, industry, key, record, review):
     from .mundara_assurance import describe
     scope = record.stage_label(date.today()) + ' · ' + record.organisation
     timing = []
-    if key == 's1-gbr-retail':
-        timing.append('<p>Retained participation date superseded. Check the current process.</p>')
-    elif record.deadline:
+    if record.buyer_context:
+        timing.append('<p>Buyer classification · '+escape(record.buyer_context)+'</p>')
+    if record.deadline:
         timing.append(f'<p>Published {escape(record.deadline_kind)} date · {escape(record.deadline)}</p>')
     if record.end_date:
         timing.append(f'<p>Stated contract end · {escape(record.end_date)}</p>')
@@ -189,7 +189,7 @@ def _public_rows(tab, industry, records, reviews):
     for key, row in evidence.selected_records(records, tab, industry):
         stage = reviews[key].disposition + ' · ' + row.stage_label(date.today())
         values = {
-            'buying': (row.organisation, row.published, 'Amended' if key == 's1-gbr-retail' else row.deadline or '—', stage),
+            'buying': (row.organisation, row.published, row.deadline or '—', stage),
             'expiring': (row.organisation, row.end_date, stage),
             'new': (row.organisation, row.published, stage),
         }[tab]
@@ -210,12 +210,21 @@ def _register(tab, title, industry, available, announcements, records, reviews):
             rows += ('<tr><th scope="row">'+x._link(url('new', industry, key), item.title)+'</th>'
                      + ''.join(f'<td>{escape(value)}</td>' for value in
                                (item.organisation, item.statement.period, item.kind))+'</tr>')
+    related = [(url(tab, row.industry, key), row.title, row.buyer_context)
+               for key, row in evidence.selected_records(records, tab, '')
+               if industry and industry == row.service_category and industry != row.industry]
+    relevance = ''
+    if related:
+        relevance = ('<details><summary>Related purchases by other sectors</summary>'
+                     '<p>Service category only. These records count once under the buyer’s sector.</p>'
+                     + ''.join('<p>'+x._link(href, name)+' · '+escape(scope)+'</p>'
+                               for href, name, scope in related) + '</details>')
     return (_filter(tab, industry, available) +
             f'<div class="commercial-register" role="region" aria-label="{title}" tabindex="0"><table class="fiscal-table">'
             f'<caption>{escape(caption)} · {rows.count("<tr>")} records</caption><thead><tr>{cells}</tr></thead><tbody>'
             + (rows or f'<tr><td colspan="{len(headings)}">{empty}</td></tr>')
-            + '</tbody></table></div>'
-            f'<details><summary>Publication criteria</summary><p>{rule}</p></details>'
+            + '</tbody></table></div>' + relevance
+            + f'<details><summary>Publication criteria</summary><p>{rule}</p></details>'
             '<p>'+x._link(url('programmes', industry), 'Explore related research questions')+'</p>')
 
 

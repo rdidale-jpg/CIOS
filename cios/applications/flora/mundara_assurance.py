@@ -1,11 +1,19 @@
 """A1. Derive commercial judgements from eligible evidence. No persistence or authority."""
 
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
+from hashlib import sha256
+import json
+from pathlib import Path
+from types import MappingProxyType
 from datetime import date
 from html import escape
 
 from . import mundara_growth_evidence as growth
 from .mundara_twin_evidence import published_evidence
+from .blueprint_import.atomicity import validate_atomic_statement
+from .enterprise_intelligence.models import stable_hash
+from .research_intelligence.commercial_factory import active, usable_url
+from .research_intelligence.source_import import working_restricted
 
 
 TENDER = 'Tender submission'
@@ -23,8 +31,9 @@ REJECT = 'Unsupported match'
 POTENTIAL = 'Potential opportunity'
 PLANNING = 'Buyer planning'
 SIGNALS = (PARTICIPATE, ENGAGE, EARLY, PLANNING)
-VERSION = 'A1.1'
-REVIEWED = date(2026, 12, 19)
+VERSION = 'A1.2'
+_PACKAGE = Path(__file__).with_name('research_intelligence') / 'mundara_commercial_reviews.json'
+_PIN = '236565c08480fa5f5a1f0d19bd2a2c61b3d1f899a0079546de8afbb269f2ce25'
 
 
 @dataclass(frozen=True)
@@ -36,6 +45,7 @@ class Decision:
     reason: str
     test: str
     through: date
+    reviewed: date
     residual: str = ''
     external_route: str = ''
     committed: bool = False
@@ -43,12 +53,66 @@ class Decision:
     response: str = ''
 
 
+def _read_reviews(path, pin):
+    """Read interpretations only. Publication and seller access stay with their original owners."""
+    try:
+        if path.is_symlink():
+            return {}, {}
+        raw = path.read_bytes()
+        if sha256(raw).hexdigest() != pin:
+            return {}, {}
+        package = json.loads(raw)
+        if (
+            package['authority'] != 'candidate_intelligence'
+            or package['canonical_mutation'] is not False
+            or package['version'] != VERSION
+            or working_restricted(package)
+        ):
+            return {}, {}
+        reviewed = date.fromisoformat(package['reviewed'])
+        decisions = {}
+        for key, item in package['market'].items():
+            if 'decision' not in item:
+                continue
+            fields = dict(item['decision'])
+            if (
+                'restriction' in item
+                or not active(item)
+                or working_restricted(item)
+                or not active(fields)
+                or working_restricted(fields)
+                or any(
+                    not isinstance(fields.get(k, ''), str)
+                    for k in ('reason', 'test', 'buyer', 'scope', 'response', 'residual', 'external_route')
+                )
+                or any(type(fields.get(k, False)) is not bool for k in ('committed', 'contradiction'))
+                or not validate_atomic_statement(item.get('observation')).atomic
+            ):
+                continue
+            start = date.fromisoformat(fields.pop('reviewed', package['reviewed']))
+            through = date.fromisoformat(fields.pop('through'))
+            if start <= reviewed and 0 <= (through - start).days <= 45:
+                decisions[key] = Decision(**fields, reviewed=start, through=through)
+        return package, MappingProxyType(decisions)
+    except (OSError, KeyError, TypeError, ValueError, AttributeError):
+        return {}, {}
+
+
+_PACKAGE_DATA, DECISIONS = _read_reviews(_PACKAGE, _PIN)
+REVIEWED = date.fromisoformat(_PACKAGE_DATA.get('reviewed', '0001-01-01'))
+TWIN_QUESTIONS = _PACKAGE_DATA.get('twins', {})
+ENTERPRISE_RECORDS = _PACKAGE_DATA.get('enterprises', {})
+CROSS_REFERENCES = {k: frozenset(v) for k, v in _PACKAGE_DATA.get('offers', {}).items()}
+
+
 def qualify(decision, row, today):
     if (
         decision.buyer != row.organisation
         or decision.scope != row.source_url
-        or not decision.reason
-        or not decision.test
+        or not usable_url(decision.scope)
+        or not decision.reason.strip()
+        or not decision.test.strip()
+        or row.published > decision.reviewed.isoformat()
         or decision.contradiction
     ):
         return HOLD
@@ -56,23 +120,32 @@ def qualify(decision, row, today):
         return HISTORY
     if row.deadline and row.deadline <= today.isoformat():
         return HISTORY if row.deadline < today.isoformat() else MONITOR
-    if decision.committed:
+    if decision.committed or row.stage in {'Completed', 'Delivered', 'Awarded', 'Pending award'}:
         return DELIVERY
-    if today > decision.through or today < REVIEWED:
+    if today > decision.through or today < decision.reviewed:
         return MONITOR
     if row.kind == 'procurement' and row.deadline_kind == 'tender submission':
         if (
             row.stage == 'Tender notice'
             and row.deadline
             and decision.response
-            and decision.residual
-            and decision.external_route
+            and decision.residual.strip()
+            and decision.external_route.strip()
         ):
             return TENDER
         return MONITOR
-    if row.kind in {'award', 'partnership'}:
+    if row.kind == 'procurement':
+        if (
+            row.stage == 'Participation notice'
+            and row.deadline_kind == 'expression of interest'
+            and row.deadline
+            and decision.response
+        ):
+            return PARTICIPATE
+        return MONITOR
+    if row.kind not in {'programme', 'pipeline'}:
         return CONTEXT
-    if decision.residual and decision.external_route:
+    if decision.residual.strip() and decision.external_route.strip():
         return POTENTIAL
     if row.kind == 'pipeline' and row.deadline_kind == 'engagement':
         return ENGAGE
@@ -81,105 +154,6 @@ def qualify(decision, row, today):
 
 # These bounds are review checkpoints for this decision, never inferred buyer deadlines.
 OCDS = 'https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-'
-DECISIONS = {
-    'bc-alumni': Decision(
-        'British Council',
-        OCDS + '07c736',
-        'Alumni UK needs discovery and delivery on its existing digital service.',
-        'Confirm access, HubSpot constraints and amendments before deciding to bid.',
-        date(2027, 1, 18),
-        'Review journeys and data architecture before implementing changes.',
-        'Open procedure',
-        response='12:00 GMT',
-    ),
-    'invest-ni': Decision(
-        'Invest Northern Ireland',
-        OCDS + '07c792',
-        'The agency seeks a CRM supplier. Existing Microsoft services require interoperability without prescribing a product.',
-        'Check specification 6539628 and eligibility on eTendersNI.',
-        date(2027, 1, 18),
-        'Implement and support CRM, subject to integration and security requirements.',
-        'Competitive flexible procedure',
-        response='15:00 GMT',
-    ),
-    's1-ho-saru': Decision(
-        'Home Office',
-        OCDS + '06ef6e',
-        'The Subject Access Request Unit plans a secure case platform and managed service. Stage 1 was anticipated in early January.',
-        'Check for a tender notice and Jaggaer event itt_2022. Final assurance could change scope or stop the plan.',
-        date(2027, 1, 15),
-        'Test submission, case handling and managed-service boundaries.',
-        'UK3 planned competition, subject to approval. No response window established.',
-    ),
-    'moj-probate': Decision(
-        'Ministry of Justice',
-        OCDS + '058ea0',
-        'HMCTS is defining its next probate records service. The RFI requests responses by 6 January 2027.',
-        'Check PQQ_641 in Jaggaer and which digital services could be separated from incumbent storage.',
-        date(2027, 1, 5),
-        'Secure retrieval, hosting and records management may be sourced together.',
-        'UK2 market engagement only. July is the engagement horizon.',
-    ),
-    'home-office': Decision(
-        'Home Office',
-        OCDS + '07c591',
-        'A data delivery plan covers governance and embedded capability across Migration & Borders.',
-        'Identify eligible framework suppliers and remaining scope after internal handover.',
-        date(2027, 1, 31),
-    ),
-    'nhs-fdp': Decision(
-        'NHS England',
-        OCDS + '07c7c7',
-        'The 11 December UK2 update invites market input and announces a 19 January 2027 webinar. July is an engagement milestone.',
-        'Verify the interest form, market questionnaire and incumbent transition scope. No contract period established.',
-        date(2027, 1, 19),
-    ),
-    'nc-ip': Decision(
-        'Government Commercial Agency',
-        OCDS + '07c86c',
-        'Cloud infrastructure registration was due 18 December. Written input is due 31 January for participants.',
-        'Check whether registration is still possible before preparing a response.',
-        date(2027, 1, 30),
-    ),
-}
-
-CHALLENGES = {
-    'hmrc-itsa-poc': (
-        HISTORY,
-        'The tender closed. Later award activity needs Source review.',
-        'Verify notice 119365-2026 and signature before assessing any remaining work.',
-    ),
-    's1-gbr-retail': (
-        MONITOR,
-        'A later participation amendment makes the retained January date unsafe.',
-        'Reconcile notice 120045-2026 before relying on any participation date.',
-    ),
-    'dwp-dasi': (
-        MONITOR,
-        'The initial feedback deadline was 16 November 2026. The estate contract has extension options.',
-        'Verify any 2027 sessions. The 2028 engagement milestone does not reopen responses.',
-    ),
-    'ho-scbp': (
-        MONITOR,
-        'The supplier event was in May. The December milestone does not confirm another invitation.',
-        'Find a current platform notice and separate modernisation from contracted support.',
-    ),
-    'll-frontier': (
-        DELIVERY,
-        'The supplier reports deployment. Seat adoption cannot establish a new licence requirement.',
-        'Seek a buyer-confirmed gap outside the existing rollout.',
-    ),
-    'ej-growth': (
-        MONITOR,
-        'The operations centre and Jetstream are already in use.',
-        'Check disruption outcomes and limits of existing tools before proposing changes.',
-    ),
-    'ba': (
-        MONITOR,
-        'BA reported progress and investment in an existing transformation.',
-        'Find an outstanding Heathrow operational bottleneck and check delivery ownership.',
-    ),
-}
 
 
 @dataclass(frozen=True)
@@ -196,73 +170,6 @@ class Review:
     scope: str = ''
     revision: str = ''
     locator: str = ''
-
-
-# Named decisions that can be tested before a tender exists. A broad policy,
-# acquisition, saving, investment or incumbent alone is insufficient.
-QUESTIONS = {
-    'bank-payments': (
-        'Synchronisation is a future service target beyond the RTGS renewal.',
-        'Check the Bank’s onboarding roadmap and which interfaces participants must change.',
-    ),
-    'nats': (
-        'The proposed NR28 plan faces regulatory review.',
-        'Which airspace work packages survive the CAA determination and require external delivery?',
-    ),
-    'defra-rpa-controls': (
-        'Future scheme design depends on operating evidence.',
-        'Confirm which assurance controls change and who will deliver them.',
-    ),
-}
-
-# References into the existing Twin source projection, never copied evidence.
-TWIN_QUESTIONS = {
-    'easyjet-h126-fleet': (
-        'aviation',
-        'easyjet',
-        'Fleet retirement could change maintenance and training demand.',
-        'Which handovers remain unallocated after existing maintenance arrangements?',
-    ),
-    'grid-h127-projects': (
-        'energy',
-        'national-grid',
-        'Sea Link consent and pending Eastern Green Links applications imply different decisions.',
-        'Check the consent conditions, delivery packages and incumbent allocations for each link.',
-    ),
-    'bt-transformation': (
-        'telecommunications',
-        'bt',
-        'An extended savings target leaves delivery choices to test.',
-        'Which FY30 workstreams still have a measurable gap after internal delivery and existing partners?',
-    ),
-    'arm-oci-roadmap': (
-        'technology',
-        'arm',
-        'A planned OCI introduction could require workload readiness testing.',
-        'Verify the launch gate, UK demand and who funds compatibility testing.',
-    ),
-    'r2-next-po-horizon': (
-        'central-government',
-        'fujitsu',
-        'A buyer business case separates transition and replacement responsibilities.',
-        'Check each lot for awards and remaining scope. The exit does not establish a new Fujitsu sale.',
-    ),
-}
-
-
-# Replacing the fact pack alone must not transfer a positive review to new evidence.
-REVIEWED_ORIGINALS = {
-    'bc-alumni': 'cec21adb6f4cb6b055b7e270347eae0473028ceb9f7309de45da0384d889be8b',
-    'invest-ni': 'd6f04a4261189ebee12af588c7d667744daba42f8c38440ae71ef329b223c4f7',
-    's1-ho-saru': 'dd1f95540469c4cb7cb935cdcd9358d98aa62e776bf0bbc7d94f4575bf48fd48',
-    'moj-probate': '8ed380aba3a5661d8672fe53f362d202dfee54708a9eb24599eca08a918f0ea0',
-    'home-office': '9ad324c2abe9d06d740b046a10ce9b8b443baf34cd560932fc1e696492ac18a6',
-    'nhs-fdp': '78c0fde696d1e88afee30c9f399098e314aee4e88a5889522decbd63b5e153bc',
-    'nc-ip': 'a0c35ce64b04f867ed8643c26e02b1bcba37afb61ca3bdf1d8400670d0d612b8',
-    'bank-payments': '95fe497ddb19f534e4d5ad2e5b0cdd60d2da162af92047825295a3f9bd63ecf9',
-    'nats': '5e84b3aebaa61492f72301015407091b5a08d9a5fb1c9d9360315cc3f2a032a4',
-    'defra-rpa-controls': '17029992f88dfd04bc75064d0c8bd1b3e3ac620f56f932ae8933cb0a0c9f3924',
-}
 
 
 def assess(key, row, today):
@@ -304,28 +211,22 @@ def assess(key, row, today):
         return result(HOLD, 'Source scope or sequence is unresolved.', 'Verify the buyer and dates.')
     if row.stage in {'Cancelled', 'Withdrawn', 'Superseded', 'Terminated'}:
         return result(HISTORY, row.stage, 'Verify the replacement scope and procedure.')
-    if key in CHALLENGES:
-        return result(*CHALLENGES[key])
-    if key == 'renew-dft-street':
-        return result(
-            DELIVERY if end and end >= today else HISTORY,
-            'The reported Kainos agreement has a conditional extension. A later performance report needs review.',
-            'Check notice 119665-2026 and the extension decision before considering replacement.',
-        )
-    if row.kind == 'award' or key in {
-        'ej-dhl',
-        'ej-milan',
-        'stansted-skylinks',
-        'synergy',
-        'defra-migration-gap',
-    }:
-        if end and end < today:
-            return result(HISTORY, 'The stated term passed.', 'Check for an extension or successor award.')
-        return result(
-            DELIVERY,
-            row.stage + '. Allocated or proposed scope limits new access.',
-            'Verify remaining scope, signature and extension options before assuming a renewal.',
-        )
+    entry = _PACKAGE_DATA.get('market', {}).get(key)
+    if not _PACKAGE_DATA:
+        return result(HOLD, 'Review package unavailable.', 'Check the reviewed release.')
+    if entry is not None and (
+        stable_hash(asdict(row)) != entry['record_digest'] or not active(entry) or working_restricted(entry)
+    ):
+        return result(HOLD, 'The reviewed record changed.', 'Reconcile the latest publication.')
+    if end and end < today:
+        return result(HISTORY, 'The stated term passed.', 'Check for an extension or successor award.')
+    if entry and 'restriction' in entry:
+        status, why, task = entry['restriction']
+        if status in {CONTEXT, HISTORY, DELIVERY, MONITOR}:
+            return result(status, why, task)
+        return result(HOLD, 'Invalid review.', 'Recheck the evidence.')
+    if row.kind == 'award':
+        return result(DELIVERY, row.stage, 'Verify any unallocated follow-on scope.')
     if row.kind in {'procurement', 'pipeline'} and deadline:
         if deadline < today:
             return result(
@@ -339,39 +240,22 @@ def assess(key, row, today):
                 'The stated date is today. The response window may already have closed.',
                 'Check the exact local cutoff and amendments immediately.',
             )
-    if key in DECISIONS:
+    if entry and key in DECISIONS:
         decision = DECISIONS[key]
-        # A new source, date, identity or scope needs its own review.
-        if row != growth.RECORDS.get(key) or row.original_sha256 != REVIEWED_ORIGINALS.get(key):
-            return result(HOLD, 'The reviewed record changed.', 'Reconcile the latest publication.')
         status = qualify(decision, row, today)
+        if status == DELIVERY:
+            return result(status, 'The reviewed work is already allocated.', decision.test)
         if status in {HOLD, MONITOR}:
             return result(status, 'The decision needs a fresh buyer check.', decision.test)
-        timing = f'Submit by {row.deadline} at {decision.response}.' if decision.response else ''
+        timing = (
+            f'{row.deadline_kind.capitalize()} by {row.deadline} at {decision.response}.'
+            if decision.response
+            else ''
+        )
         why = ' '.join(filter(None, (decision.reason, decision.residual, decision.external_route, timing)))
         return result(status, why, decision.test)
-    if key in QUESTIONS:
-        if row != growth.RECORDS.get(key) or row.original_sha256 != REVIEWED_ORIGINALS.get(key):
-            return result(HOLD, 'Buyer or programme changed.', 'Reassess the underlying source.')
-        return result(EARLY if REVIEWED <= today <= date(2027, 1, 31) else MONITOR, *QUESTIONS[key])
-    if key.startswith('renew-moj-'):
-        return result(
-            HISTORY,
-            'An old pipeline entry is the only timing evidence.',
-            'Find an updated competition notice.',
-        )
-    if key in {
-        'odf5-tsb-integration',
-        'odf5-virgin-money-integration',
-        'odf5-telehouse',
-        'odf5-luton',
-        'dft-rail-reform',
-    }:
-        return result(
-            MONITOR,
-            'A completed milestone could lead to a separate delivery decision.',
-            'Establish a specific outstanding work package and responsible buyer.',
-        )
+    if entry:
+        return result(HOLD, 'No usable review.', 'Recheck the evidence.')
     return result(
         CONTEXT,
         row.stage + ' does not identify an outstanding external requirement.',
@@ -387,12 +271,16 @@ def rollup(records, today):
 
     groups = defaultdict(list)
     for key, row in records.items():
-        identity = row.source_url if row.source_url.startswith(OCDS) else key
+        identity = (
+            row.source_url
+            if row.source_url.startswith(OCDS)
+            else (row.organisation, row.source_url, row.locator)
+        )
         groups[identity].append((key, row))
     for rows in groups.values():
         latest = max(row.published for _, row in rows)
         revisions = [(key, row) for key, row in rows if row.published == latest]
-        key, row = min(revisions, key=lambda pair: (pair[0] not in DECISIONS, pair[0]))
+        key, row = min(revisions, key=lambda pair: (pair[0] not in _PACKAGE_DATA.get('market', {}), pair[0]))
         review = assess(key, row, today)
         if len({record for _, record in revisions}) > 1:
             review = replace(
@@ -410,15 +298,15 @@ def market(today=None):
 
     today = today or date.today()
     rows = list(rollup(growth.published_records(), today))
-    for key, (industry, slug, why, task) in TWIN_QUESTIONS.items():
+    for key, (industry, slug, why, task, destination) in TWIN_QUESTIONS.items():
         fact = next((r for r in published_evidence(slug, include_r2=True) if r['id'] == key), None)
         if fact and date.fromisoformat(fact['date']) <= today:
             path = TWIN_PATHS.get(slug) or provider_path(slug)
             view = {'partners': 'inside', 'timeline': 'forces', 'strategy': 'forces'}.get(
                 fact['topic'], 'inside'
             )
-            if key == 'r2-next-po-horizon':
-                view = 'opportunities'
+            if destination:
+                view = destination
             rows.append(
                 Review(
                     key,
@@ -464,15 +352,6 @@ def card(row):
 
 # Exact cross-document links supplement shared claim IDs. An archetype match
 # alone is useful for reviewing rejected pairs, never for asserting relevance.
-CROSS_REFERENCES = {
-    'r2-platform-oracle-lloyds-programme': {'r2-platform-oracle-lloyds-product'},
-    'r2-platform-cisco-united-network': {'r2-platform-cisco-sdwan-offer'},
-    'r2-platform-cisco-nestle-network': {'r2-platform-cisco-sdwan-offer'},
-    'r2-platform-sap-harrods-integration': {'r2-platform-sap-btp-integration'},
-    'r2-ibm-bbc-turbonomic': {'r2-next-ibm-turbonomic'},
-}
-
-
 def match(role, item):
     """Both inputs must have independently cleared the source lifecycle."""
     identifier, supplier, _, _, claim, _, _, _ = role
@@ -485,56 +364,9 @@ def role_industry(role):
     # Provider evidence without a reviewed UK buyer-sector link stays in
     # Technology. This is a directory attribution, not a UK delivery claim.
     key, _, _, customer = role[:4]
-    if customer in {'lloyds', 'bt', 'national-grid', 'defra', 'easyjet'}:
-        return {
-            'lloyds': 'banking',
-            'bt': 'telecommunications',
-            'national-grid': 'energy',
-            'defra': 'central-government',
-            'easyjet': 'aviation',
-        }[customer]
-    if key in {
-        'r2-accenture-boe-rtgs',
-        'r2-cognizant-natwest-tyl',
-        'r2-platform-snow-natwest-programme',
-        'natwest-openai',
-        'barclays-anthropic',
-        'r2-breadth-quantexa-hsbc',
-        'r2-breadth-quantexa-standard-chartered',
-    }:
-        return 'banking'
-    if key in {
-        'r2-ntt-british-airways',
-        'r2-platform-salesforce-heathrow-programme',
-        'r2-platform-oracle-heathrow-programme',
-    }:
-        return 'aviation'
-    if key in {
-        'r2-equal-experts-hmrc',
-        'r2-version1-cafcass-case',
-        'r2-version1-national-highways',
-        'r2-kainos-national-highways-lab',
-        'r2-kainos-dft-street-manager',
-        'dwp-hpe',
-        'dsit-deepmind',
-        'r2-next-fujitsu-post-office-exit',
-        'r2-dxc-post-office',
-        'r2-node4-acas-case',
-        'r2-kainos-nhs-uec',
-        'nhs-sbs-oracle',
-    }:
-        return 'central-government'
-    if key in {
-        'r2-wipro-electricity-northwest',
-        'r2-platform-sap-centrica-programme',
-        'r2-platform-sap-serica-programme',
-        'r2-breadth-rubrik-harbour',
-        'r2-infosys-bp',
-    }:
-        return 'energy'
-    if key in {'r2-platform-snow-vodafone-programme', 'r2-platform-microsoft-vodafone-copilot'}:
-        return 'telecommunications'
-    return 'technology'
+    return _PACKAGE_DATA.get('accounts', {}).get(
+        customer, _PACKAGE_DATA.get('roles', {}).get(key, 'technology')
+    )
 
 
 def offer_checks(roles, offers):
@@ -575,6 +407,7 @@ def candidate_checks():
     for industry in capture.DOMAINS:
         data = capture.model.load_assessment(industry)
         eligible = {row['id'] for row, _ in capture._eligible_rows(industry)}
+        commercial = {r['id']: r['commercial'] for r in capture.model.commercial_candidates(data)}
         for row in data['candidates']:
             key = row['id']
             if key not in eligible:
@@ -595,7 +428,12 @@ def candidate_checks():
                 row['problem'],
                 'Validate residual demand, external delivery, authority and timing with the buyer.',
                 link='/mundara/workspace/growth?view=evidence&record=' + key,
-                scope='Access subject to account permissions',
+                scope=(
+                    'Shortlisted research'
+                    if commercial.get(key, {}).get('shortlisted')
+                    else 'Research candidate'
+                )
+                + ' · Access subject to account permissions',
             )
 
 
@@ -605,7 +443,7 @@ def trigger_checks(today):
 
     for slug, account in buying_evidence.accounts({}).items():
         research = account['trigger_research']
-        industry = 'telecommunications' if slug == 'bt' else research['identity']['industry']
+        industry = _PACKAGE_DATA.get('accounts', {}).get(slug, research['identity']['industry'])
         visible = {f['id']: f for f in buying_evidence.available_facts(research, today.isoformat())}
         for original in research['facts']:
             key = original['id']
@@ -645,12 +483,8 @@ def trigger_checks(today):
 
 
 def signal_status(identifier):
-    return {
-        'lloyds-q326-curve': DISCOVERY,
-        'grid-h127-connections': MONITOR,
-        'defra-fy26-remit': DELIVERY,
-        'bt-business-ai-ops': DELIVERY,
-    }.get(identifier, CONTEXT)
+    status = _PACKAGE_DATA.get('signals', {}).get(identifier)
+    return status if status in {DISCOVERY, DELIVERY, MONITOR} else CONTEXT
 
 
 def direct_checks(portfolio):
@@ -707,7 +541,7 @@ def template_checks(today, *, strategic):
         for slug, account in accounts.items():
             result = offers.assess_fit({}, offer, account, today.isoformat(), policy)
             if not strategic:
-                sector = {'lloyds': 'banking', 'easyjet': 'aviation', 'equinix': 'technology'}[slug]
+                sector = _PACKAGE_DATA.get('accounts', {}).get(slug, 'technology')
                 yield Review(
                     slug + '/' + identifier,
                     sector,
@@ -719,7 +553,7 @@ def template_checks(today, *, strategic):
                 )
                 continue
             trigger = result['buying_trigger']
-            sector = 'telecommunications' if slug == 'bt' else trigger['identity_scope']['industry']
+            sector = _PACKAGE_DATA.get('accounts', {}).get(slug, trigger['identity_scope']['industry'])
             yield Review(
                 slug + '/' + identifier,
                 sector,
@@ -876,7 +710,7 @@ def dashboard():
         f'<p>{len(early)} signals to investigate · {len(potential)} potential opportunities · {len(notices)} future submission deadlines · '
         f'{sum(r.disposition == DISCOVERY for r in candidates)} evidence-supported discovery questions</p>'
         '<p>Counts reflect separate research populations. A programme can support several roles or offers. '
-        'No private pursuits, forecasts or seller values enter these totals. Account permissions can reduce personal views. Supplier roles without a reviewed UK sector mapping remain under Technology. Strategic checks use unapproved templates and no private seller inputs.</p>'
+        'No private pursuits, forecasts or seller values enter these totals. Account permissions can reduce personal views. Central Government includes public authorities and devolved agencies. Supplier roles without a reviewed UK sector mapping remain under Technology. Strategic checks use unapproved templates and no private seller inputs.</p>'
         '<details><summary>How we decide</summary><p>Check source permission, revision, buyer, scope and date before testing '
         'the next decision. Separate planning, engagement and requests to participate from tenders. '
         'Pause at the deadline until the exact time is confirmed. Completed delivery and supplier claims need '
@@ -913,6 +747,8 @@ def dashboard():
         exceptions = [row for row in missing if row.industry == key]
         if exceptions:
             content += group(exceptions, name + ' · Source exceptions')
+    if not _PACKAGE_DATA:
+        content += '<p>Commercial review unavailable. Check the release before interpreting counts.</p>'
     if not growth.RECORDS:
         content += '<p>Register unavailable. Verify the release digest before interpreting zeros.</p>'
     return content + '</section>'
@@ -955,11 +791,3 @@ def overview(industry='', enterprise='', *, rows=None):
             + '</details>'
         )
     return html + '</section>'
-
-
-ENTERPRISE_RECORDS = {
-    'lloyds': {'ll-frontier'},
-    'easyjet': {'ej-growth', 'ej-dhl', 'ej-milan'},
-    'arm': {'arm-cobalt'},
-    'defra': {'defra-migration-gap', 'defra-mel'},
-}

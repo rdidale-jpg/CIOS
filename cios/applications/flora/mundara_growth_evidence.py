@@ -12,7 +12,7 @@ from .research_intelligence.source_lifecycle import current_revisions
 _SOURCE_DIR = Path(__file__).with_name('research_intelligence')
 _FACTS = _SOURCE_DIR / 'mundara_growth_facts.json'
 RELEASE_REVISIONS = _SOURCE_DIR / 'mundara_public_revisions.json'
-_SNAPSHOT_DIGEST = 'be06c91dd8d5407e38a32a59fc112e4a7bdbfe5f9eaba27d9285c2a8f41ab924'
+_SNAPSHOT_DIGEST = '5c0ed0c01ffc13070adf1e97fa2c39f50f1e798aac3ea476d7c01ce4c0de8a49'
 _TABS = {
     'programmes': {'programme'},
     'buying': {'procurement', 'pipeline'},
@@ -43,6 +43,8 @@ class Record:
     reporting_period: str = ''
     source_category: str = ''
     retrieved_at: str = ''
+    service_category: str = ''
+    buyer_context: str = ''
 
     def valid_tab(self, tab):
         return self.kind in _TABS.get(tab, ())

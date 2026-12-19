@@ -383,6 +383,7 @@ def _boe_inputs(selection: str) -> InputBundle:
     source registry. All other sources/adapters remain closed in F1.
     """
     from ..research_intelligence import model
+    from ..research_intelligence.historical_review import reviewed
     from ..research_intelligence.registry import snapshot_boundary
     if selection != 'boe-household-deposit-stocks':
         raise PermissionError('No source-use decision for this financial analysis')
@@ -394,7 +395,9 @@ def _boe_inputs(selection: str) -> InputBundle:
             or package.get('authority') != 'candidate_intelligence'
             or package.get('canonical_mutation') is not False
             or presentation.restricted_metadata(package)
-            or not date(2026, 11, 16) <= date.today() <= date.fromisoformat(package['review_until'])):
+            or date.today() < date(2026, 11, 16)
+            or (date.today() > date.fromisoformat(package['review_until'])
+                and not reviewed('financial', stable_hash(package), package['review_until'], date.today()))):
         raise PermissionError('Source unavailable')
     source = package['source']
     if (presentation.restricted_metadata(source)

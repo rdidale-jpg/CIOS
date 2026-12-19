@@ -34,6 +34,7 @@ def test_dispositions_and_paths(web):
     assert {r.key for r in a.select(rows, (a.TENDER,))} == {'invest-ni', 'bc-alumni'}
     assert {r.key for r in a.select(rows, a.SIGNALS)} == {
         'home-office',
+        's1-gbr-retail',
         'defra-rpa-controls',
         'nats',
         'bank-payments',
@@ -42,7 +43,8 @@ def test_dispositions_and_paths(web):
     }
     assert all(r.source and r.revision and r.test for r in rows)
     statuses = {r.key: r.disposition for r in rows}
-    for key in ('ho-scbp', 's1-gbr-retail', 'dwp-dasi', 'odf5-tsb-integration', 'bt-transformation'):
+    assert statuses['s1-gbr-retail'] == a.PARTICIPATE
+    for key in ('ho-scbp', 'dwp-dasi', 'odf5-tsb-integration', 'bt-transformation'):
         assert statuses[key] == a.MONITOR
     for key in ('ll-frontier', 'renew-dwp-actian', 'ej-dhl', 'renew-dft-street'):
         assert statuses[key] == a.DELIVERY
@@ -216,3 +218,148 @@ def test_all_industry_drills_and_privacy(web, actor):
         assert status == 200 and 'Local confidential test' not in page
         assert 'Commercial evidence' in page
     assert sales_pipeline.get_opportunity(private['id'], actor[3]) == private
+
+
+def test_new_bank_phase_is_admitted_as_data_only(tmp_path, monkeypatch):
+    """An isolated buyer original and review, never an R3 publication."""
+    from hashlib import sha256
+    from dataclasses import asdict
+
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    key = 'fixture-bank-second-phase'
+    original = b'Fixture Bank requests independent phase two settlement testing.'
+    digest = sha256(original).hexdigest()
+    url = 'https://example.org/bank/settlement'
+    row = replace(
+        evidence.RECORDS['bank-payments'],
+        title='Phase two testing',
+        organisation='Fixture Bank',
+        source_url=url,
+        evidence_url=url,
+        original_sha256=digest,
+        locator='Buyer release, paragraph 1',
+        source_title='Fixture release',
+        stage='Programme submission',
+        summary=original.decode(),
+    )
+    facts = tmp_path / 'facts.json'
+    facts.write_text(json.dumps({key: asdict(row)}))
+    monkeypatch.setattr(evidence, '_FACTS', facts)
+    monkeypatch.setattr(evidence, '_SNAPSHOT_DIGEST', sha256(facts.read_bytes()).hexdigest())
+    monkeypatch.setattr(evidence, 'RECORDS', evidence._load())
+    release = {'schema_version': '1.0', 'revisions': [{'url': url, 'sha256': digest, 'lifecycle': 'current'}]}
+    atomic_write_json(lifecycle_path(), release)
+    assert evidence.published_records()[key] == row
+    assert not a.select(a.market(a.REVIEWED), (a.POTENTIAL,), 'banking')
+    package = json.loads(a._PACKAGE.read_bytes())
+    entry = dict(
+        record_digest=a.stable_hash(asdict(row)),
+        observation=original.decode(),
+        decision=dict(
+            buyer=row.organisation,
+            scope=url,
+            reason='Phase one completed. New release requires verification.',
+            test='Check whether an incumbent change order already covers testing.',
+            residual='Phase two settlement tests',
+            external_route='Independent testing requested',
+            through='2027-01-03',
+        ),
+    )
+    package['market'] = {key: entry}
+    path = tmp_path / 'reviews.json'
+
+    def load():
+        path.write_text(json.dumps(package))
+        data, decisions = a._read_reviews(path, sha256(path.read_bytes()).hexdigest())
+        monkeypatch.setattr(a, '_PACKAGE_DATA', data)
+        monkeypatch.setattr(a, 'DECISIONS', decisions)
+        return [r.key for r in a.select(a.market(a.REVIEWED), (a.POTENTIAL,), 'banking')]
+
+    assert load() == [key]
+    assert a.assess(key, row, date(2027, 1, 4)).disposition == a.MONITOR
+    assert a.assess(key, replace(row, summary='Changed'), a.REVIEWED).disposition == a.HOLD
+    assert not a._read_reviews(path, '0' * 64)[1]
+    for field, change in [
+        ('external_route', ' '),
+        ('buyer', 'Another bank'),
+        ('committed', True),
+        ('contradiction', True),
+    ]:
+        before = entry['decision'].copy()
+        entry['decision'][field] = change
+        assert not load()
+        entry['decision'] = before
+    entry['observation'] = 'The bank might need testing.'
+    assert not load()
+    entry['observation'] = original.decode()
+    assert load() == [key]
+    for state in ('withdrawn', 'superseded', 'corrected', 'restricted', 'current'):
+        release['revisions'][0]['lifecycle'] = state
+        atomic_write_json(lifecycle_path(), release)
+        assert bool(a.select(a.market(a.REVIEWED), (a.POTENTIAL,), 'banking')) == (state == 'current')
+
+
+def test_buyer_sector_and_amendment_lineage(web):
+    market = a.market(a.REVIEWED)
+    assert {r.key for r in a.select(market, (a.TENDER,), 'central-government')} == {'invest-ni', 'bc-alumni'}
+    assert not a.select(market, (a.TENDER,), 'technology')
+    _, tech, _ = web(commercial.url('buying', 'technology'), authenticated=False)
+    _, public, _ = web(commercial.url('buying', 'central-government'), authenticated=False)
+    for key in ('invest-ni', 'bc-alumni', 'school-lms', 'ea-resources'):
+        assert 'record=' + key not in tech.partition('</table>')[0]
+        assert 'record=' + key in tech.partition('</table>')[2]
+        assert public.count('record=' + key) == 1
+        assert web(commercial.url('buying', 'technology', key), authenticated=False)[0] == 200
+    revisions = json.loads(evidence.RELEASE_REVISIONS.read_bytes())['revisions']
+    for key in ('hmrc-itsa-poc', 'renew-dft-street', 's1-gbr-retail'):
+        row = evidence.RECORDS[key]
+        states = {r['lifecycle']: r['sha256'] for r in revisions if r['url'] == row.source_url}
+        assert states['current'] == row.original_sha256 != states['superseded']
+    row = evidence.RECORDS['s1-gbr-retail']
+    assert row.deadline == '2027-02-01' and '12:00 GMT' in a.assess('s1-gbr-retail', row, a.REVIEWED).reason
+    assert a.assess('s1-gbr-retail', row, date(2027, 2, 2)).disposition == a.HISTORY
+
+
+def test_owner_comparison_is_read_only_and_rejects_ambiguity(tmp_path):
+    from tools.research.mundara_a1_compare import compare
+    from cios.applications.flora.research_intelligence.source_lifecycle import parse_revisions
+
+    doc = json.loads(evidence.RELEASE_REVISIONS.read_bytes())
+    expected = parse_revisions(doc)
+    path = tmp_path / 'owner.json'
+    with pytest.raises(ValueError):
+        compare(path, expected)
+    path.write_text(json.dumps(doc))
+    assert compare(path, expected)['compatible']
+    doc['revisions'][0]['lifecycle'] = 'withdrawn'
+    doc['revisions'].append(dict(url='https://example.org/private', sha256='0' * 64, lifecycle='current'))
+    path.write_text(json.dumps(doc))
+    before = path.read_bytes()
+    result = compare(path, expected)
+    assert not result['compatible'] and result['counts']['withdrawn'] == 1
+    assert 'https://' not in json.dumps(result) and path.read_bytes() == before
+    doc['revisions'].append(doc['revisions'][0])
+    path.write_text(json.dumps(doc))
+    with pytest.raises(ValueError):
+        compare(path, expected)
+
+
+def test_review_boundaries_and_independent_permission(tmp_path, monkeypatch):
+    from cios.applications.flora import leadership_agenda as agenda
+    from cios.applications.flora.financial_intelligence import candidate_analytics as financial
+    from cios.applications.flora.research_intelligence import historical_review as history
+
+    for owner, dependency, previous in [
+        ('agenda', agenda.fingerprint(agenda._pins()), agenda.REVIEW_UNTIL),
+        ('financial', financial.SOURCE_PIN, '2026-12-16'),
+    ]:
+        assert history.reviewed(owner, dependency, previous, a.REVIEWED)
+        assert not history.reviewed(owner, dependency, previous, date(2026, 12, 18))
+        assert not history.reviewed(owner, dependency, previous, date(2027, 1, 19))
+        assert not history.reviewed(owner, '0' * 64, previous, a.REVIEWED)
+    path = tmp_path / 'changed.json'
+    path.write_text(history.REVIEW.read_text().replace('2027-01-18', '2030-01-18'))
+    monkeypatch.setattr(history, 'REVIEW', path)
+    assert not agenda.agenda('banking')
+    with pytest.raises(PermissionError):
+        financial._current_inputs('boe-household-deposit-stocks')

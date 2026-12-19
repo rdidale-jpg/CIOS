@@ -176,7 +176,7 @@ if __name__ == '__main__':
             'industry',
             'id',
             'previous basis',
-            'A1.1 disposition',
+            a.VERSION + ' disposition',
             'challenge',
             'next check',
             'scope',

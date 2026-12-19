@@ -57,7 +57,33 @@ PREVIEW_BASE = '97d316c640c96d99c2301819f8aac00b3b9c1398'
 PREVIEW_CUTS = {'cios/applications/flora/visual_panels.py': ('592ecfbbc2b0d70baf1019c839981d62ddce23b137afbeacc2c2dc5fdf75400d', ('_frame',))}
 
 
+# The only financial owner change is the bounded historical-use re-review.
+A1_BASE = '274d4f43b35feda77a75d7bca37983926d7e5bb7'
+A1_FINANCIAL = 'cios/applications/flora/financial_intelligence/candidate_analytics.py'
+A1_DIGEST = 'f0c5b5ecc72c8ee9c2f654afcd5ffe3d2f41a3afd8add7444b59bb1772d22551'
+
+
+def financial_predecessor(root, path, current):
+    if path != A1_FINANCIAL or sha256(current).hexdigest() != A1_DIGEST:
+        return current
+    previous = subprocess.check_output(['git', 'show', A1_BASE + ':' + path], cwd=root)
+    # Require byte equality including the original adapter except for this precise date gate.
+    expected = previous.replace(
+        b'    from ..research_intelligence.registry import snapshot_boundary',
+        b'    from ..research_intelligence.historical_review import reviewed\n'
+        b'    from ..research_intelligence.registry import snapshot_boundary',
+    ).replace(
+        b"or not date(2026, 11, 16) <= date.today() <= date.fromisoformat(package['review_until'])):",
+        b"or date.today() < date(2026, 11, 16)\n"
+        b"            or (date.today() > date.fromisoformat(package['review_until'])\n"
+        b"                and not reviewed('financial', stable_hash(package), package['review_until'], date.today()))):",
+    )
+    assert current == expected, 'Unexpected financial owner change'
+    return previous
+
+
 def predecessor(root, path, current):
+    current = financial_predecessor(root, path, current)
     from .ux_unify_compatibility import ceo_predecessor
     current = ceo_predecessor(root,path,current)
     current = checked_cut(root, path, current, PREVIEW_BASE, PREVIEW_CUTS)
