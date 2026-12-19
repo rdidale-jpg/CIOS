@@ -67,8 +67,14 @@ def financial_predecessor(root, path, current):
     if path != A1_FINANCIAL or sha256(current).hexdigest() != A1_DIGEST:
         return current
     previous = subprocess.check_output(['git', 'show', A1_BASE + ':' + path], cwd=root)
+    expected = financial_review_delta(previous)
+    assert current == expected, 'Unexpected financial owner change'
+    return previous
+
+
+def financial_review_delta(previous):
     # Require byte equality including the original adapter except for this precise date gate.
-    expected = previous.replace(
+    return previous.replace(
         b'    from ..research_intelligence.registry import snapshot_boundary',
         b'    from ..research_intelligence.historical_review import reviewed\n'
         b'    from ..research_intelligence.registry import snapshot_boundary',
@@ -78,8 +84,6 @@ def financial_predecessor(root, path, current):
         b"            or (date.today() > date.fromisoformat(package['review_until'])\n"
         b"                and not reviewed('financial', stable_hash(package), package['review_until'], date.today()))):",
     )
-    assert current == expected, 'Unexpected financial owner change'
-    return previous
 
 
 def predecessor(root, path, current):

@@ -53,6 +53,9 @@ def main():
         baseline = None
         if args.baseline_root:
             source = Path(args.baseline_root).resolve()
+            if args.scenario == 'bie3':
+                from tools.research.historical_browser_review import BIE3, compare_layout
+                source = compare_layout(source, root, output, BIE3)
             baseline = subprocess.Popen([sys.executable,'-c','from http.server import ThreadingHTTPServer; from cios.applications.flora.web.app import FloraWebHandler; ThreadingHTTPServer(("127.0.0.1",8997),FloraWebHandler).serve_forever()'],cwd=source,env=dict(os.environ,PYTHONPATH=str(source),FLORA_DATA_DIR=str(root/'baseline')),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
             for _ in range(100):
                 try:
