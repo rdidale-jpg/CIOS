@@ -132,6 +132,10 @@ def crumbs(parts):
 
 
 def pipeline_link(scope='industry'):
+    from ..mundara_experience import commercial_navigation
+
+    if not commercial_navigation():
+        return ''
     if ds.active():
         ds.context_link(url('/pipeline', scope=scope), 'Illustrative Technology Pipeline')
         return ''
@@ -139,6 +143,8 @@ def pipeline_link(scope='industry'):
 
 
 def support():
+    from ..mundara_experience import commercial_navigation
+
     if ds.active():
         return ds.source_note('<h2>Technology reference</h2>' + ''.join('<p>' + link(href, label) + '</p>' for href, label in (
             (research.BASE + '?lens=how', 'Original functional prototype'),
@@ -152,7 +158,8 @@ def support():
             + link(research.BASE + '?lens=uses', 'Programmes & relationships')
             + link(research.BASE + '?lens=work', 'Commercial themes')
             + link(research.BASE + '/evidence', 'Sources & specialist research')
-            + link('/macro', 'Shared Macro reference') + link('/flora/sales/pipeline', 'Live Pipeline (sign-in required)')
+            + link('/macro', 'Shared Macro reference')
+            + (link('/flora/sales/pipeline', 'Live Pipeline') if commercial_navigation() else '')
             + '</nav></details>')
 
 
@@ -359,6 +366,17 @@ def statement_detail(key, query):
 
 @ds.view_scope
 def render(path, query, headers=None):
+    from ..mundara_experience import commercial_navigation, navigation
+
+    with navigation(headers):
+        if path in {BASE + '/pipeline', BASE + '/opportunity'} and not commercial_navigation():
+            raise PermissionError('Commercial workspace access required')
+        return _render(path, query, headers)
+
+
+def _render(path, query, headers):
+    from ..mundara_experience import commercial_navigation
+
     if path not in PATHS:
         raise ValueError('Unknown Technology experience view')
     validate(query)
@@ -405,7 +423,7 @@ def render(path, query, headers=None):
     body = (f'<link rel="stylesheet" href="{ASSET_BASE}styles"><div class="experience" id="content">'
             + body + '<p id="preview-status" class="exp-subtle" role="status"></p>' + support() + '</div>'
             + f'<script type="application/json" id="experience-config">{config}</script>'
-            + f'<script type="application/json" id="experience-demo">{demo_json()}</script>'
+            + f'<script type="application/json" id="experience-demo">{demo_json() if commercial_navigation() else '[]'}</script>'
             + f'<script src="{ASSET_BASE}interactions" defer></script>')
     html = page('UK Technology — Flora visual experience', body, headers, 'pipeline' if suffix in ('/pipeline', '/opportunity') else 'enterprises' if suffix in ('/enterprise','/operating-model') else 'industries', path)
     return html

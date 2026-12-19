@@ -36,23 +36,27 @@ class Navigation(HTMLParser):
 
 def test_primary_navigation_is_consistent_and_specialist_tools_are_contextual(web,inspection_web):
     for path in ['/flora','/industries','/enterprises','/opportunities','/industries/banking','/enterprises/lloyds','/flora/banking','/flora/banking/research/sources']:
-        status,html=(inspection_web(path)if owner_inspection_request_target(path)else web(path));assert status==200,path
-        assert Navigation(html).labels==['Home','Industries','Enterprises','Opportunities','Pipeline']
-        assert html.count('aria-label="Primary product navigation"')==1
-        assert '/flora/sales/pipeline' in Navigation(html).urls
-        if path in {'/flora','/industries/banking','/enterprises/lloyds'}:
+        owner_route = owner_inspection_request_target(path)
+        status, html = inspection_web(path) if owner_route else web(path)
+        assert status == 200, path
+        assert html.count('aria-label="Primary product navigation"') == 1
+        if not owner_route:
+            assert Navigation(html).labels == ['News', 'Explore', 'Sign in']
+            assert '/flora/sales/pipeline' not in Navigation(html).urls
             assert 'Research &amp; specialist tools' not in html and 'Research & specialist tools' not in html
-            owner_status,owner_html=inspection_web(path)
-            assert owner_status==200
-            assert 'Research &amp; specialist tools' in owner_html or 'Research & specialist tools' in owner_html
-            assert Navigation(owner_html).labels==Navigation(html).labels
+        owner_status, owner_html = inspection_web(path)
+        assert owner_status == 200
+        # The static historical Banking landing has no account context.
+        if path == '/flora/banking':
+            assert Navigation(owner_html).labels == ['News', 'Explore', 'Sign in']
         else:
-            assert 'Research &amp; specialist tools' in html or 'Research & specialist tools' in html
+            assert Navigation(owner_html).labels == ['Home', 'Industries', 'Enterprises', 'Opportunities', 'Pipeline'], path
+            assert '/flora/sales/pipeline' in Navigation(owner_html).urls
     assert not public_request_target('/flora/sales/pipeline')
 
 
 def test_canonical_home_industry_enterprise_opportunity_journey(web,inspection_web):
-    for path,required in [('/flora', '/industries'),('/industries','/industries/banking'),('/industries/banking','/enterprises/lloyds'),('/enterprises/lloyds','/opportunities')]:
+    for path,required in [('/flora', '/mundara/uk'),('/industries','/industries/banking'),('/industries/banking','/enterprises/lloyds'),('/enterprises/lloyds','/mundara/uk')]:
         status,html=(inspection_web(path)if owner_inspection_request_target(path)else web(path));assert status==200 and required in Navigation(html).urls
     html=web('/opportunities')[1]
     for row in model.commercial_candidates(shortlisted_only=True):

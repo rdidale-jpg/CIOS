@@ -124,7 +124,7 @@ def perspective(slug, view, topic=None):
                  'Only a workspace approver can authorise an offer.</p>')
         body += ''.join(f'<article><h3>{e(item.name)}</h3>{detail(item, matched=not item.sources[0].startswith("r2-"))}</article>'
                         for item in offers.values()) or '<p>No eligible offers.</p>'
-        if x.signed_in():
+        if x.commercial_navigation():
             body += x._link('/mundara/profile?section=offers', 'Choose personal offers in My Profile')
     if slug not in SUPPLIERS:
         if view in {'inside', 'opportunities'}:
@@ -142,7 +142,7 @@ def perspective(slug, view, topic=None):
     question = {'ibm': 'Can services grow profitably alongside software and infrastructure?',
                 'sopra-steria': 'Can repeatable platforms offset contract transitions and consulting constraints?'}
     question = question.get(slug, 'Which reported change could alter a customer decision, and what evidence would confirm it?')
-    if slug in SUPPLIERS and x.signed_in():
+    if slug in SUPPLIERS and x.commercial_navigation():
         body += f'<p><a href="/mundara/workspace/research?enterprise={slug}&amp;perspective={view}">Submit a private research requirement</a></p>'
     return titles[view], body, x._desk(
         question, 'Test group priorities against UK delivery capacity and named contracts.',

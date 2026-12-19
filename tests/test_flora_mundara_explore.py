@@ -1,6 +1,7 @@
 """Exercise the anonymous journey through the actual HTTP dispatcher."""
 from contextlib import closing
 from http.client import HTTPConnection
+from html.parser import HTMLParser
 from http.server import ThreadingHTTPServer
 from threading import Thread
 
@@ -8,6 +9,17 @@ from cios.applications.flora import mundara_experience as experience, mundara_in
 from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
 from cios.applications.flora.storage import atomic_write_json
 from cios.applications.flora.web.app import FloraWebHandler
+
+
+class Links(HTMLParser):
+    def __init__(self, body):
+        super().__init__()
+        self.hrefs = []
+        self.feed(body.decode())
+
+    def handle_starttag(self, tag, attributes):
+        if tag == 'a' and (href := dict(attributes).get('href')):
+            self.hrefs.append(href)
 
 
 def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
@@ -33,13 +45,18 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             navigation = home.split(b'<nav aria-label="Primary">',1)[1].split(b'</nav>',1)[0]
             import re
             assert re.findall(rb'>([^<>]+)</a>', navigation) == [b'News', b'Explore', b'Sign in']
-            for route in ('/mundara/uk', '/mundara/opportunities', '/mundara/profile', '/mundara/scenarios', '/mundara/growth', '/flora'):
+            for route in ('/mundara/uk', '/mundara/opportunities', '/mundara/profile', '/mundara/growth', '/flora'):
                 assert request(route)[0] == 200
+            for route in ('/', '/mundara/editions?period=monthly', '/mundara/editions?period=weekly&story=gdp',
+                          '/mundara/uk?topic=fiscal'):
+                assert all(experience.visitor_link(href) for href in Links(request(route)[2]).hrefs), route
+            assert b'Sign in to personalise News' in home
+            assert request('/mundara/opportunities?tab=pipeline')[0] == 403
             assert b'invitation only' in request('/auth/register')[2]
             assert request('/mundara/manage-users')[0] == 403
             assert request('/mundara/workspace/growth')[0] == 403
             assert b'The shape of the UK economy' in request('/flora')[2]
-            assert b'H3' in request('/mundara/opportunities')[2]
+            assert b'Public commercial evidence' in request('/mundara/opportunities')[2]
             guest_profile = request('/mundara/profile')[2]
             assert b'Sign in to manage your preferences' in guest_profile
             assert b'My saved pursuits' not in guest_profile
@@ -51,21 +68,21 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'The month in intelligence' in request('/mundara/editions?period=monthly')[2]
             story = request('/mundara/editions?period=weekly&story=gdp')[2]
             assert b'Services led UK growth' in story and b'Return to the edition' in story
-            assert b'Return to National Grid' in request(experience.GRID+'?view=tools&back=inside')[2]
-            tools = request(experience.ROOT+'?view=tools&back=landscape.production')[2]
-            assert b'view=landscape&amp;topic=production' in tools
+            for method in ('GET', 'HEAD'):
+                assert request(experience.GRID+'?view=tools&back=inside', method=method)[0] == 403
+            assert request(experience.ROOT+'?view=tools&back=landscape.production')[0] == 403
             assert request(experience.GRID+'?view=tools&back=landscape.production')[0] == 403
             assert b'Contribution by SIC section' in request(experience.ROOT + '?topic=production')[2]
-            assert b'Illustrative net margin' in request('/mundara/scenarios?cost=1.5')[2]
-            assert b'0.5%' in request('/mundara/scenarios?cost=1.5')[2]
+            assert request('/mundara/scenarios?cost=1.5')[0] == 403
             assert b'Investment reconciliation' in request(experience.GRID + '?topic=investment')[2]
             assert request(experience.ROOT + '?view=forces&topic=production')[0] == 403
             assert request('/mundara/scenarios?cost=99')[0] == 403
             status, _, catalogue = request('/industries')
             assert status == 200
             assert b'href="/mundara/uk"' in catalogue
+            visitor_views = ('landscape', 'forces', 'inside')
             for path in experience.PLACES:
-                for view in mundara_views.VIEWS:
+                for view in visitor_views:
                     status, headers, body = request(path + '?view=' + view)
                     assert status == 200
                     assert ('Cache-Control', 'no-store') in headers
@@ -73,7 +90,9 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                     if (path,view) != (experience.ROOT,'landscape'):
                         assert b'Intelligence Desk' in body
                     assert b'NRG-001' not in body
-            for view in mundara_views.VIEWS:
+                    assert all(experience.visitor_link(href) for href in Links(body).hrefs), (path, view)
+                assert request(path + '?view=opportunities')[0] == 403
+            for view in visitor_views:
                 body = request(experience.ROOT + '?view=' + view)[2]
                 assert '£3.722bn'.encode() not in body
                 assert '£28.1bn'.encode() not in body
@@ -96,9 +115,8 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 industry_html = request(industry + '?view=inside')[2]
                 assert f'href="{enterprise}?view=inside"'.encode() in industry_html
                 status, _, detail = request(enterprise + '?view=opportunities&topic=qualification')
-                assert status == 200 and b'Buyer, budget and award remain unconfirmed' in detail
-                assert f'href="{industry}?view=opportunities"'.encode() in detail
-                assert request(enterprise + '?view=tools&back=opportunities.qualification')[0] == 200
+                assert status == 403 and b'Buyer, budget and award remain unconfirmed' not in detail
+                assert request(enterprise + '?view=tools&back=opportunities.qualification')[0] == 403
             directory = request(connections.TECH + '?topic=frontier')[2]
             assert f'href="{connections.ARM}"'.encode() in directory
             legacy = '/industries/technology/experience/operating-model'
@@ -107,6 +125,12 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 assert status == 200 and b'Inside Arm' in arm and b'Equinix' not in arm
             assert b'Inside Equinix' in request(legacy + '?enterprise=equinix')[2]
             assert request(legacy + '?enterprise=nvidia')[0] == 404
+            for suffix in ('pipeline', 'opportunity'):
+                assert request('/industries/technology/experience/' + suffix)[0] == 403
+            for suffix in ('participants', 'enterprise?enterprise=nvidia', 'enterprise?enterprise=equinix'):
+                html = request('/industries/technology/experience/' + suffix)[2]
+                assert b'href="/flora/sales/pipeline"' not in html
+                assert not any('/experience/pipeline' in href for href in Links(html).hrefs)
             assert request('/digital-twins/bt-group-plc')[0] == 403
             assert request('/enterprises/defra')[0] == 403
             assert request('/mundara/uk', method='HEAD')[0] == 200
