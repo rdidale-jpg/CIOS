@@ -23,8 +23,8 @@ from ..security import verified_service_read, verified_service_write
 from ..enterprise_intelligence.models import stable_hash
 
 WORKFLOW = 'financial_candidate_analytics_v1'
-SOURCE_FILE = 'F1-BOE-LPMZ598-Candidate.json'
-SOURCE_PIN = 'e3e590854f31a4559e2bb75ded79fd2aad94b59de0adba336cd5d75d22805533'
+SOURCE_FILE = 'F1-BOE-LPMZ598-Review-20261219.json'
+SOURCE_PIN = '82dd97760582ce94dd00cc1c620da83111ec2cc752ef33c59f3b9c0d194804c4' if date.today() >= date(2026, 12, 19) else ''
 
 
 class Contract(BaseModel):

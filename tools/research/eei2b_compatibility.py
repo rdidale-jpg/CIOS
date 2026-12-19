@@ -57,7 +57,27 @@ PREVIEW_BASE = '97d316c640c96d99c2301819f8aac00b3b9c1398'
 PREVIEW_CUTS = {'cios/applications/flora/visual_panels.py': ('592ecfbbc2b0d70baf1019c839981d62ddce23b137afbeacc2c2dc5fdf75400d', ('_frame',))}
 
 
+# A1 adds one pinned re-review. Both the archived adapter and the current
+# adapter retain every function, including the original review-expiry guard.
+A1_BASE = '274d4f43b35feda77a75d7bca37983926d7e5bb7'
+A1_HISTORY = {'tools/research/history_integrity.py': ('7c9abff66c73f7074315245cff987f0d2c5d3007ef3a68417a3c7042f8adbae7', ('verify_history',))}
+A1_FINANCIAL = 'cios/applications/flora/financial_intelligence/candidate_analytics.py'
+A1_DIGEST = '0f83538f2f51f00f7e9dff3a715322cbcecb99bbfda75090892e0df7b9939c6f'
+
+
+def financial_review_delta(previous):
+    return previous.replace(
+        b"SOURCE_FILE = 'F1-BOE-LPMZ598-Candidate.json'\nSOURCE_PIN = 'e3e590854f31a4559e2bb75ded79fd2aad94b59de0adba336cd5d75d22805533'",
+        b"SOURCE_FILE = 'F1-BOE-LPMZ598-Review-20261219.json'\nSOURCE_PIN = '82dd97760582ce94dd00cc1c620da83111ec2cc752ef33c59f3b9c0d194804c4' if date.today() >= date(2026, 12, 19) else ''",
+    )
+
+
 def predecessor(root, path, current):
+    current = checked_cut(root, path, current, A1_BASE, A1_HISTORY)
+    if path == A1_FINANCIAL and sha256(current).hexdigest() == A1_DIGEST:
+        original = subprocess.check_output(['git', 'show', A1_BASE + ':' + path], cwd=root)
+        assert current == financial_review_delta(original), 'Unexpected financial owner change'
+        current = original
     from .ux_unify_compatibility import ceo_predecessor
     current = ceo_predecessor(root,path,current)
     current = checked_cut(root, path, current, PREVIEW_BASE, PREVIEW_CUTS)

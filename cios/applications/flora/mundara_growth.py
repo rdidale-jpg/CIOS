@@ -3,6 +3,7 @@ from datetime import date
 from html import escape as e
 from urllib.parse import parse_qs, urlencode, urlsplit
 
+from . import mundara_assurance as assurance
 from . import mundara_experience as x, offers, sales_pipeline, seller_development
 from .access import require_capability
 from .buying_trigger_views import permitted_targets
@@ -28,9 +29,9 @@ SELECTORS = {
 }
 CLOSED = frozenset({'Won', 'Lost'})
 PHASES = {
-    'shape': ('Convert signals into opportunities', ('Buying signals', 'Potential opportunities', 'My shaping')),
+    'shape': ('Convert signals into opportunities', ('Buying signals to investigate', 'Potential opportunities', 'My shaping')),
     'pursue': ('Develop customer opportunities', ('Developing opportunities', 'My pursuits', 'Pipeline value')),
-    'close': ('Turn decisions into business', ('Active buying', 'Closing forecast', 'Business won')),
+    'close': ('Turn decisions into business', ('Tender submissions', 'Closing forecast', 'Business won')),
 }
 INDUSTRY_KEYS = {'Banking': 'banking', 'Aviation': 'aviation', 'Central Government': 'central-government',
                  'Technology': 'technology', 'Telecommunications': 'telecommunications', 'Energy & Utilities': 'energy'}
@@ -140,46 +141,39 @@ def _money(rows):
     return ' / '.join(labelled) or 'No supported amount', f'{totals["unknown"]} open records unvalued'
 
 
-def _market_rows(sector, active=False):
-    from .mundara_growth_evidence import published_records
-
-    return [(key, row) for key, row in published_records().items() if (not sector or row.industry == sector)
-            and (not active or (row.kind == 'procurement' and row.deadline_kind == 'tender submission'
-                               and row.deadline >= date.today().isoformat()))]
+def _market_rows(sector, active=False, *, inventory=None):
+    stages = (assurance.TENDER,) if active else assurance.SIGNALS
+    rows = assurance.market() if inventory is None else inventory
+    return assurance.select(rows, stages, sector)
 
 
-def _market_list(sector, active=False, mission=None):
-    from .mundara_commercial import url as public_url
-
-    rows = _market_rows(sector, active)
+def _market_list(sector, active=False, mission=None, *, inventory=None):
+    rows = _market_rows(sector, active, inventory=inventory)
     if mission:
         from .mundara_profile import relevance
-        rows.sort(key=lambda item: -relevance(mission, item[1].industry, item[1].title))
-    items = []
-    for key, row in rows:
-        tab = {'programme': 'programmes', 'award': 'new', 'partnership': 'new'}.get(row.kind, 'buying')
-        items.append('<li>' + x._link(public_url(tab, row.industry, key), row.title)
-                     + f' · {e(row.stage_label(date.today()))}</li>')
-    return '<ul>' + ''.join(items) + '</ul>' if items else '<p>No eligible public records.</p>'
+        rows.sort(key=lambda row: -relevance(mission, row.industry, row.title))
+    from .mundara_commercial import url as public_url
+    archive = x._link(public_url('buying', sector), 'Check buyer notices and earlier dates')
+    return (''.join(assurance.card(row) for row in rows) or '<p>No qualifying records in this selection.</p>') + archive
 
 
-def _phase_data(headers, personal, industry, development):
-    from .mundara_growth_capture import _available
+def _phase_data(headers, personal, industry, development, inventory=None):
+    inventory = assurance.market() if inventory is None else inventory
 
     sector = INDUSTRY_KEYS.get(industry, '')
-    market = _market_rows(sector)
-    active = _market_rows(sector, active=True)
-    candidates = list(_available(headers, sector))
+    market = _market_rows(sector, inventory=inventory)
+    active = _market_rows(sector, active=True, inventory=inventory)
+    potential = assurance.select(inventory, (assurance.POTENTIAL,), sector)
     shaping = [row for row in personal if row['stage'] in PHASE_STAGES['shape']]
     pursuing = [row for row in personal if row['stage'] in PHASE_STAGES['pursue']]
     closing = [row for row in personal if row['stage'] in {'Proposal', 'Negotiation'}]
     won = [row for row in personal if row['stage'] == 'Won']
     return {
-        'shape': ((len(market), 'Dated public records'), (len(candidates), 'Eligible research candidates'),
+        'shape': ((len(market), 'Buyer engagement, participation and early questions'), (len(potential), 'Buyer scope with plausible external work'),
                   (len(shaping), 'My early-stage records')),
         'pursue': ((len(development), 'Private development records'), (len(pursuing), 'My qualified and working records'),
                    _money([row for row in personal if row['stage'] not in CLOSED])),
-        'close': ((len(active), 'Open public tender submissions'), _money(closing),
+        'close': ((len(active), 'Published deadline ahead. Check amendments.'), _money(closing),
                   (len(won), 'Recorded personal wins')),
     }
 
@@ -211,16 +205,39 @@ def _phase_header(view, metrics, rows, selectors, selected):
         for i, (label, (value, note)) in enumerate(zip(PHASES[view][1], metrics))
     )
     working = [row for row in rows if row['stage'] not in CLOSED and
-               (not row.get('next_action') or not row.get('evidence_reviewed'))][:3]
+               (not row.get('next_action') or not row.get('evidence_reviewed'))]
     attention = ''.join('<li>' + x._link('/mundara/pursuits/' + row['id'] + '/storyboard?view=tools', row['title'])
                         + (' · Review supporting evidence' if not row.get('evidence_reviewed') else ' · Agree the next action')
-                        + '</li>' for row in working)
+                        + '</li>' for row in working[:3])
     return ('<p>' + PHASES[view][0] + '</p><div class="phase-metrics">' + links + '</div>'
-            '<section class="phase-attention"><h2>Needs your attention</h2>'
+            '<section class="phase-attention"><h2>Needs your attention · up to three records</h2>'
             + (f'<ul>{attention}</ul>' if attention else '<p>No open records need these checks.</p>') + '</section>')
 
 
+def _context(personal, rows, sector, selectors):
+    """Use genuine links so a choice opens exactly one authorised object, without a write."""
+    from .mundara_growth_capture import needs_reassessment
+    private = []
+    for row in personal:
+        label = 'Personal entry · unverified' if not row['origin_id'] else 'Saved hypothesis'
+        if needs_reassessment(row):
+            label = 'Evidence changed · review required'
+        private.append('<li>' + x._link('/mundara/pursuits/'+row['id']+'/storyboard?view=tools',
+                       row['enterprise']+' · '+row['title']) + ' · '+e(row['stage'])+' · '+label+'</li>')
+    options = assurance.select(rows, (assurance.POTENTIAL, assurance.TENDER), sector)
+    public = ''.join('<li>'+x._link(item.link, item.scope+' · '+item.title)+' · '+e(item.disposition)+'</li>'
+                     for item in options)
+    return ('<section id="choose-opportunity"><h2>Choose an opportunity</h2>'
+            f'<details><summary>My saved pursuits · {len(private)}</summary>'
+            + ('<ul>'+''.join(private)+'</ul>' if private else '<p>No saved pursuits in this selection.</p>') + '</details>'
+            f'<details><summary>Public opportunities and tenders · {len(options)}</summary>'
+            + ('<ul>'+public+'</ul>' if public else '<p>No qualifying public opportunities. Review signals in Shape.</p>')
+            + '</details><p>'+_link('shape', 'Investigate buying signals', focus='0', **selectors)
+            + ' · '+_link('shape', 'Review research hypotheses', **selectors)+'</p></section>')
+
+
 def _pipeline(rows):
+    from .mundara_growth_capture import needs_reassessment
     if not rows:
         return '<p>No Pipeline records are visible in this workspace.</p>'
     lanes = ''.join(f'<section><h3>{e(stage)}</h3><span class="amount">{sum(row["stage"]==stage for row in rows)}</span></section>'
@@ -237,7 +254,9 @@ def _pipeline(rows):
                + f'<p>{totals["unknown"]} open records without a supported value</p></section>')
     cards = ''.join('<article class="growth-record"><h3>'+x._link('/flora/sales/'+row['id'], row['title'])+'</h3>'
                     '<p>'+e(row['enterprise'])+' · '+e(row['stage'])+'</p>'
-                    '<p>'+e(row['next_action'] or 'No next action recorded')+'</p>'
+                    + ('<p>Review required · supporting evidence changed.</p>' if needs_reassessment(row)
+                       else '<p>Personal entry · unverified</p>' if not row['origin_id'] else '<p>Saved hypothesis</p>')
+                    + '<p>'+e(row['next_action'] or 'No next action recorded')+'</p>'
                     '<div class="warm-links">'+x._link('/mundara/pursuits/'+row['id']+'/storyboard?view=tools','Tools')
                     + x._link('/flora/sales/'+row['id'],'Explore Pipeline record')+'</div></article>' for row in rows)
     return '<div class="growth-board">'+lanes+'</div>'+summary+cards
@@ -264,7 +283,10 @@ def _sources(assessment):
 
 
 def _industry(row):
-    return 'Banking' if row['industry'] == 'UK Banking' else row['industry']
+    if row.get('slug') == 'bt' or row.get('enterprise_slug') == 'bt':
+        return 'Telecommunications'
+    label = row['industry'].removeprefix('UK ')
+    return 'Aviation' if label == 'Commercial Aviation' else label
 
 
 def _discovery(state, q, headers, editable):
@@ -278,6 +300,8 @@ def _discovery(state, q, headers, editable):
     industries = sorted({_industry(row) for row in targets.values()})
     industry = q.get('industry', '')
     if industry and industry not in industries:
+        if industry in INDUSTRY_KEYS:
+            return '<p>No authorised matching accounts in this industry.</p>'+_link('discover','Review other industries')
         raise ValueError('Industry unavailable')
     if mode == 'offer':
         labels = {identifier: r['content']['name'] for identifier, r in choices.items()}
@@ -409,7 +433,8 @@ def render(query, headers):
             targets = permitted_targets(headers)
             names = {entry['name'] for entry in targets.values() if _industry(entry) == industry}
             development = [row for row in development if row['enterprise'] in names]
-        data = _phase_data(headers, personal, industry, development)
+        inventory = assurance.market()
+        data = _phase_data(headers, personal, industry, development, inventory)
     if view == 'evidence':
         from .mundara_growth_capture import inspect
         main = inspect(q.get('record', ''), headers)
@@ -430,8 +455,9 @@ def render(query, headers):
         main += x._link(url('close',scope='workspace',**available_filters),'Visible workspace records',scope=='workspace')+'</nav>'
         main += ('<p>Shows records you own.</p>' if scope=='personal' else '<p>Shows records you are authorised to see in this workspace.</p>')
         if focus == '0':
+            main = '<p>Public buyer notices across the selected industry. No personal forecast is inferred.</p>'
             sector = INDUSTRY_KEYS.get(industry, '')
-            main += _market_list(sector, active=True, mission=mission)
+            main += _market_list(sector, active=True, mission=mission, inventory=inventory)
         else:
             main += _pipeline(pipeline)
         main += '<p>'+x._link('/flora/sales/pipeline','Open protected Pipeline')+'</p>'
@@ -441,13 +467,19 @@ def render(query, headers):
             main += '<details><summary>Company and reviewer settings</summary>'+company(state,headers)+'</details>'
     elif view == 'home':
         main = growth_preferences(headers) + _dashboard(data, available_filters)
+        main += _context(personal, inventory, INDUSTRY_KEYS.get(industry, ''), available_filters)
         if editable:
             main += '<p>' + x._link('/mundara/profile', 'My Profile') + '</p>'
     elif view in {'shape', 'pursue'}:
         from .mundara_growth_capture import intake_panel, panel
         sector = INDUSTRY_KEYS.get(industry, '')
         if view == 'shape' and focus == '0':
-            main = _market_list(sector, mission=mission)
+            main = _market_list(sector, mission=mission, inventory=inventory)
+        elif view == 'shape' and focus == '1':
+            potential = assurance.select(inventory, (assurance.POTENTIAL,), sector)
+            main = ''.join(assurance.card(row) for row in potential) or (
+                '<p>No supported potential opportunities. Check buyer signals or the research watchlist.</p>'
+                + _link('shape', 'Review the watchlist', **available_filters))
         elif view == 'shape' and focus == '2':
             main = _pipeline([row for row in personal if row['stage'] in PHASE_STAGES['shape']])
         elif view == 'pursue' and focus == '0':
@@ -456,7 +488,13 @@ def render(query, headers):
             stages = PHASE_STAGES['pursue'] if focus == '1' else set(sales_pipeline.STAGES) - CLOSED
             main = _pipeline([row for row in personal if row['stage'] in stages])
         else:
-            main = panel(headers, sector)
+            from .mundara_growth_capture import _available
+            candidates = list(_available(headers, sector))
+            main = '<h2>Research hypotheses · '+str(len(candidates))+'</h2>' + panel(headers, sector, rows=candidates)
+            if view == 'shape':
+                main += assurance.group(assurance.select(inventory, (assurance.MONITOR,), sector), 'Research watchlist')
+            if view == 'shape' and not candidates:
+                main += '<p>No supported discovery questions. Check early signals or submit a private referral.</p>'
             if view == 'pursue':
                 main += _development(development, editable)
         if editable and view == 'shape':
@@ -467,9 +505,12 @@ def render(query, headers):
         main = '<p>Choose an authorised company to access Offers and customer development.</p>'
         main += _link('setup', 'Set up company and offers') if editable else ''
     elif view == 'discover':
-        if offer_filter and q.get('mode', 'offer') == 'offer' and current_offers[offer_filter]['eligible']:
+        if offer_filter and q.get('mode', 'offer') == 'offer':
             q.setdefault('selected', offer_filter)
-        main = _discovery(state,q,headers,editable)
+        if offer_filter and not current_offers[offer_filter]['eligible']:
+            main = '<p>The selected offer is unavailable for matching.</p>' + _link('discover', 'Choose an eligible offer')
+        else:
+            main = _discovery(state,q,headers,editable)
     elif view == 'shortlists':
         main = _shortlists(offers.shortlist_snapshot(headers=headers),q,editable)
     elif view == 'development':
@@ -511,6 +552,7 @@ def render(query, headers):
     if view in {'home', 'shape', 'pursue', 'close'}:
         filters = (f'<form class="growth-filters" method="get" action="{PATH}">{hidden("view", view)}'
                    + (hidden('scope', scope) if view == 'close' else '')
+                   + (hidden('focus', focus) if focus else '')
                    + '<label>Offer<select name="offer_filter">'
                    + options([('', 'All offers'), *((key, row['content']['name']) for key, row in current_offers.items())], offer_filter)
                    + '</select></label><label>Industry<select name="industry">'

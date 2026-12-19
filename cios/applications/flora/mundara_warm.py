@@ -182,7 +182,10 @@ def editorial(edition='weekly', story_id=None):
     else:
         top = '<p>No eligible dated stories remain in this edition.</p>'
     personal = '<section class="eng-personal"><h2>Your commercial briefing</h2><p>Private priorities and saved pursuits are available in your workspace.</p><div class="warm-links">'
-    personal += x._link(OPPORTUNITIES,'My Opportunities')+x._link('/flora/sales/pipeline','My Pipeline')+x._link(PROFILE,'My Profile')
+    if x.signed_in():
+        personal += x._link(OPPORTUNITIES,'My Opportunities')+x._link('/flora/sales/pipeline','My Pipeline')+x._link(PROFILE,'My Profile')
+    else:
+        personal += x._link('/auth/sign-in', 'Sign in for your workspace')
     personal += '</div><h3>Priority investigations</h3><p>'+x._link(OPPORTUNITIES+'?tab=programmes','Browse public programme research')+'</p><h3>Buying milestones</h3><p>'+x._link(OPPORTUNITIES+'?tab=buying','Inspect the buying evidence coverage')+'</p></section>'
     developments = ''.join(_story_tile(row,edition) for row in rows)
     milestone = ''
@@ -387,8 +390,10 @@ def fiscal(coverage=False, selected=''):
 
 def opportunities(selection=None):
     title, body, nav = commercial.content(selection or {})
-    nav.append(('/mundara/workspace/growth', 'Private Growth workspace', False))
-    body += '<p>' + x._link('/auth/sign-in', 'Sign in for private Growth') + '</p>'
+    if x.signed_in():
+        nav.append(('/mundara/workspace/growth', 'Private Growth workspace', False))
+    else:
+        body += '<p>' + x._link('/auth/sign-in', 'Sign in for private Growth') + '</p>'
     return x._document(title, x._warm_banner('United Kingdom · Commercial intelligence') +
                        _workspace(title, body, nav, label='Commercial intelligence'), OPPORTUNITIES, warm=True)
 
@@ -482,7 +487,7 @@ def profile(headers=None, section=None):
     mission = resolve_commercial_mission(headers)
     active = section or unfinished(mission) or 'about'
     body = fields(headers, active)
-    body += '<details><summary>Account settings</summary><p><a href="/auth/sign-out">Sign out</a></p>'
+    body += '<details><summary>Account settings</summary><p>Use the primary navigation to sign out.</p>'
     try:
         owner(headers)
         body = '<p><a href="/mundara/twins">Twin Dashboard</a></p>' + body
