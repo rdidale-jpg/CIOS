@@ -1451,7 +1451,7 @@ def _flora_opportunities_page(headers=None, query=None) -> str:
 
     with mundara_experience.navigation(headers):
         if not mundara_experience.commercial_navigation():
-            return _flora_v2_page("Public commercial evidence", "industries", opportunities_body(),
+            return _flora_v2_page("Public commercial evidence", "industries", opportunities_body(public=True),
                                   _account_context_html(blueprint_upload_authorisation(headers or {})))
     pipeline = _opportunity_pipeline(); requested = ((query or {}).get("tab") or ["horizon_1"])[0]
     tabs = [("horizon_1", "Horizon 1", "/opportunities?tab=horizon_1"), ("horizon_2", "Horizon 2", "/opportunities?tab=horizon_2"), ("horizon_3", "Horizon 3", "/opportunities?tab=horizon_3"), ("procurement", "Procurement Activity", "/opportunities?tab=procurement"), ("hypotheses", "Opportunity Hypotheses", "/opportunities?tab=hypotheses"), ("pipeline", "Estimated Pipeline", "/opportunities?tab=pipeline")]
