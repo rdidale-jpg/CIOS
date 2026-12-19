@@ -1,0 +1,258 @@
+{
+  "sources": {
+    "card-fees": {
+      "url": "https://www.psr.org.uk/publications/market-reviews/mr22110-market-review-of-card-scheme-and-processing-fees-final-report/",
+      "sha256": "fc998c864ca37f490c7600cbba7cdc06ac927004c0736f525985d6ad558eea45",
+      "acquired_at": "2026-12-19T08:56:01.988866+00:00",
+      "bytes": 136162,
+      "media_type": "text/html; charset=utf-8",
+      "publisher": "Payment Systems Regulator",
+      "title": "MR22/1.10 final report landing page",
+      "published": "2025-03"
+    },
+    "card-remedies": {
+      "url": "https://www.psr.org.uk/media/nmghz3un/cp25-1-sp-fees-remedies-consultation-april-2025-v2.pdf",
+      "sha256": "2f2dfbf7211eb1f5598f995a30a91d67fde45ac76319b972f4d94ca8bb27f3ba",
+      "acquired_at": "2026-12-19T08:56:02.172999+00:00",
+      "bytes": 1830068,
+      "media_type": "application/pdf",
+      "publisher": "Payment Systems Regulator",
+      "title": "CP25/1 card scheme and processing fees remedies consultation",
+      "published": "2025-04"
+    },
+    "retail-infra": {
+      "url": "https://www.gov.uk/government/publications/national-payments-vision/payments-vision-delivery-committee-update-roles-and-responsibilities-in-the-future-retail-payments-ecosystem",
+      "sha256": "af87e02796ac6006605e564c67578447b3c0e369552a72557a971e84929ef5c2",
+      "acquired_at": "2026-12-19T08:56:02.123743+00:00",
+      "bytes": 135170,
+      "media_type": "text/html; charset=utf-8",
+      "publisher": "HM Treasury and UK payments authorities",
+      "title": "Future retail payments ecosystem roles and responsibilities",
+      "published": "2026-07-02"
+    },
+    "rpib-response": {
+      "publisher": "Bank of England",
+      "title": "Response to the RPIB consultation",
+      "published": "2026-11-04",
+      "url": "https://www.bankofengland.co.uk/paper/2026/cp/response-to-the-rpib-consultation",
+      "sha256": "62a36139904d2322558302d8f135ea3568258249893472bcd748ea79b6593cc3",
+      "acquired_at": "2026-12-19T08:58:03.518886+00:00",
+      "bytes": 118368,
+      "media_type": "text/html; charset=utf-8"
+    },
+    "psr-reporting": {
+      "publisher": "Payment Systems Regulator",
+      "title": "PS26/3 final regulatory financial reporting decision",
+      "published": "2026-12-01",
+      "url": "https://www.psr.org.uk/publications/policy-statements/ps263-market-review-of-card-scheme-and-processing-fees-final-decision-regulatory-financial-reporting-remedy/",
+      "sha256": "57d211dbd2fac52e208c328146ac023c5726a4224118859b77e00d5cbefd8316",
+      "acquired_at": "2026-12-19T08:58:03.736370+00:00",
+      "bytes": 111921,
+      "media_type": "text/html; charset=utf-8"
+    },
+    "psr-implementation": {
+      "publisher": "Payment Systems Regulator",
+      "title": "PSR strengthens oversight of Mastercard and Visa",
+      "published": "2026-07-30",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-strengthens-oversight-of-mastercard-and-visa-as-card-fees-review-moves-to-implementation/",
+      "sha256": "ccc2584b9c43d6b2a402162f62bbe3b54ef1f13ea70590b9618f5d1ec5ed3faa",
+      "acquired_at": "2026-12-19T08:58:03.926697+00:00",
+      "bytes": 112863,
+      "media_type": "text/html; charset=utf-8"
+    },
+    "psr-other-review": {
+      "publisher": "Payment Systems Regulator",
+      "title": "MR22/2.9 Interim cap decision",
+      "published": "2025-10-10",
+      "url": "https://www.psr.org.uk/publications/market-reviews/mr2229-decision-not-to-proceed-with-interim-cap-on-cross-border-interchange-fees-statement-of-reasons/",
+      "sha256": "231b8c4006514ca6cc782e881a0269838d692b6f1c6329865fc3f9de02180980",
+      "acquired_at": "2026-12-19T08:58:04.126558+00:00",
+      "bytes": 110493,
+      "media_type": "text/html; charset=utf-8"
+    }
+  },
+  "findings": [
+    {
+      "id": "card-fee-real-increase",
+      "subject": "Payment Systems Regulator",
+      "statement": "Average Mastercard and Visa core scheme and processing fees charged to acquirers for UK scheme services rose by at least 25% in real terms between 2017 and 2021.",
+      "source_keys": [
+        "card-remedies"
+      ],
+      "scope": "UK services assessed by PSR. Average fees to acquirers for core services.",
+      "period": "2017–2021",
+      "locator": "Paragraph 2.7, Market outcomes",
+      "limitations": "Each merchant’s realised cost depends on its acquirer agreement and mix. No estimate of an individual scheme’s share or UK profit.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "card-fee-annual-estimate",
+      "subject": "Payment Systems Regulator",
+      "statement": "The regulator described the rise in core fees to acquirers as costing businesses at least £170 million extra per year.",
+      "source_keys": [
+        "card-fees"
+      ],
+      "scope": "UK market review aggregate estimate, GBP per year.",
+      "period": "2025 final report",
+      "locator": "Why are we publishing this document?",
+      "limitations": "No evidence of a buyer budget, contract value or per-merchant allocation.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "card-fee-pricing-transparency",
+      "subject": "Payment Systems Regulator",
+      "statement": "The PSR found that fee information that was difficult to understand imposed costs on acquirers and merchants.",
+      "source_keys": [
+        "card-fees"
+      ],
+      "scope": "UK Mastercard and Visa scheme and processing fees.",
+      "period": "2025 final report",
+      "locator": "Why are we publishing this document?",
+      "limitations": "This is a regulator finding on the market. An individual merchant’s fee-control gap is untested.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "card-fee-acquisition-exposure",
+      "subject": "Payment Systems Regulator",
+      "statement": "The PSR said the balance of scheme and processing fees fell heavily on acquirers rather than issuers.",
+      "source_keys": [
+        "card-remedies"
+      ],
+      "scope": "UK fees, with different source periods for Mastercard and Visa.",
+      "period": "Mastercard 2017–2023 and Visa 2018–2023",
+      "locator": "Paragraph 2.7, Market outcomes",
+      "limitations": "Redacted issuer-specific percentages remain unknown. Applies to the fee balance studied.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "retail-clearing-vs-products",
+      "subject": "HM Treasury and UK payments authorities",
+      "statement": "The authorities describe separate roles for shared core retail payment clearing and for the competitive products delivered on top of that core.",
+      "source_keys": [
+        "retail-infra"
+      ],
+      "scope": "Proposed UK future retail payments ecosystem design.",
+      "period": "2026-07-02",
+      "locator": "Role of the core infrastructure scheme and operator, and product level arrangements",
+      "limitations": "Policy direction alongside consultation. No named award, operator selection, delivery mandate or launch date established by this statement.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "retail-settlement-bank-money",
+      "subject": "HM Treasury and UK payments authorities",
+      "statement": "The authorities describe final settlement between customers of different money issuers as ultimately taking place in central bank money at the Bank of England.",
+      "source_keys": [
+        "retail-infra"
+      ],
+      "scope": "Proposed arrangement for UK systemic retail payments.",
+      "period": "2026-07-02",
+      "locator": "Role of the core infrastructure scheme and operator",
+      "limitations": "Distinguish the policy model and present arrangements from implementation status.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "retail-addressing-optional",
+      "subject": "HM Treasury and UK payments authorities",
+      "statement": "The consultation-dependent core design could include utility services such as directories.",
+      "source_keys": [
+        "retail-infra"
+      ],
+      "scope": "Proposed shared UK retail payment infrastructure.",
+      "period": "2026-07-02",
+      "locator": "Role of the core infrastructure scheme and operator",
+      "limitations": "Optional scope. A proposal does not establish an approved specification, supplier or budget.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "rpib-next-design-handoff",
+      "subject": "Retail Payments Infrastructure Board",
+      "statement": "The board says it intends to hand a high-level blueprint to the industry Delivery Company in spring 2027.",
+      "source_keys": [
+        "rpib-response"
+      ],
+      "scope": "Planned UK core retail payments infrastructure.",
+      "period": "2026-11-04 response, spring 2027 planned milestone",
+      "locator": "Foreword",
+      "limitations": "Check later Board or Delivery Company updates. Plan is not a contract, confirmed handoff or supplier award.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "rpib-consultation-responses",
+      "subject": "Retail Payments Infrastructure Board",
+      "statement": "The Board recorded 121 responses to its design consultation.",
+      "source_keys": [
+        "rpib-response"
+      ],
+      "scope": "Direct UK design consultation responses in scope of Table A.",
+      "period": "2026-11-04",
+      "locator": "Foreword and Table A",
+      "limitations": "Response count is neither a consensus measure nor a market share measure.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "rpib-delivery-company-remit",
+      "subject": "Retail Payments Infrastructure Board",
+      "statement": "The consultation response places detailed design, procurement and build with the Delivery Company after the blueprint handover.",
+      "source_keys": [
+        "rpib-response"
+      ],
+      "scope": "Planned UK retail core delivery work.",
+      "period": "2026-11-04",
+      "locator": "Foreword",
+      "limitations": "Does not resolve the eventual buying procedure, eligibility, contract separation or supplier access.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "card-reg-fin-reporting-decision",
+      "subject": "Payment Systems Regulator",
+      "statement": "The PSR issued a final decision requiring Mastercard and Visa to provide financial reporting on their UK card operations.",
+      "source_keys": [
+        "psr-reporting"
+      ],
+      "scope": "UK card operations of the two schemes in the SDD24 reporting scope.",
+      "period": "2026-12-01",
+      "locator": "Decision summary and Specific Direction 24 link",
+      "limitations": "The regulator describes a potential profitability concern. It did not reach a firm conclusion with previous data.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "card-price-governance-timing",
+      "subject": "Payment Systems Regulator",
+      "statement": "The PSR announced a four-month implementation period for its pricing governance remedy.",
+      "source_keys": [
+        "psr-implementation"
+      ],
+      "scope": "UK scheme fee pricing decisions by Mastercard and Visa.",
+      "period": "2026-07-30",
+      "locator": "Regulator announcement, implementation timing",
+      "limitations": "Read underlying directions for effective dates, exact legal addressees and variations.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "card-fee-transparency-timing",
+      "subject": "Payment Systems Regulator",
+      "statement": "The PSR announced a twelve-month implementation period for clearer fee information provided to acquirers.",
+      "source_keys": [
+        "psr-implementation"
+      ],
+      "scope": "UK scheme fee transparency for acquirers.",
+      "period": "2026-07-30",
+      "locator": "Regulator announcement, implementation timing",
+      "limitations": "Implementation is a distinct requirement from pricing governance and regulatory financial reporting.",
+      "status": "reviewed_candidate"
+    },
+    {
+      "id": "eea-interim-cap-held",
+      "subject": "Payment Systems Regulator",
+      "statement": "The PSR decided in October 2025 against proceeding with the proposed interim UK–EEA interchange cap at that point.",
+      "source_keys": [
+        "psr-other-review"
+      ],
+      "scope": "UK–EEA card-not-present interchange review MR22/2.",
+      "period": "2025-10-10",
+      "locator": "Decision and statement of reasons",
+      "limitations": "Separate review from UK scheme and processing fees. This historical decision does not establish final disposition of the litigation or current interchange rates.",
+      "status": "reviewed_candidate"
+    }
+  ]
+}

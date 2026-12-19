@@ -1,0 +1,65 @@
+{
+  "sources": {
+    "NSI-SPEND-AUG26": {
+      "url": "https://assets.publishing.service.gov.uk/media/6aaa99000420ac660805f8ef/2026-nsandi-spending-over-25000-august2026.csv",
+      "acquired_at": "2026-12-19T09:03:31.440113+00:00",
+      "sha256": "5954d500cc6efacc60505583138c85f771fb8ce8320d0be0e0400fb6dfe89bca",
+      "byte_count": 16457,
+      "media_type": "text/csv",
+      "publisher": "National Savings and Investments",
+      "title": "NS&I spending over £25,000 for August 2026"
+    },
+    "NSI-SPEND-SEP26": {
+      "url": "https://assets.publishing.service.gov.uk/media/6b08557f44b16eb36a9dc010/2026-nsandi-spending-over-25000-september-2026.csv",
+      "acquired_at": "2026-12-19T09:03:31.821254+00:00",
+      "sha256": "9312f6d15800e4054d527397c0abb2d52ec359e681e0e25230d48c8ed1cf9c49",
+      "byte_count": 16602,
+      "media_type": "text/csv",
+      "publisher": "National Savings and Investments",
+      "title": "NS&I spending over £25,000 for September 2026"
+    }
+  },
+  "findings": [
+    {
+      "id": "nsi-ibm-dede-diso-payment-2026",
+      "subject": "IBM United Kingdom Ltd",
+      "statement": "NS&I records September 2026 invoices to IBM United Kingdom Ltd for Digital Experience and Digital Enablement and for Digital Integration and Service Operations.",
+      "source_keys": [
+        "NSI-SPEND-SEP26"
+      ],
+      "scope": "Buyer-published invoices over £25,000 for UK government savings provider",
+      "period": "September 2026 invoice dates",
+      "status": "reviewed_candidate",
+      "limitations": "Purchased work in a dated reporting period. No total contract value, acceptance milestone or revised scope after the October programme decision is inferred.",
+      "locator": "Invoice references 4035000 and 4034900"
+    },
+    {
+      "id": "nsi-project-alpha-sopra-2026",
+      "subject": "Sopra Steria Limited",
+      "statement": "NS&I records operational remediation support invoices to Sopra Steria Limited under Project Alpha in August and September 2026.",
+      "source_keys": [
+        "NSI-SPEND-AUG26",
+        "NSI-SPEND-SEP26"
+      ],
+      "scope": "Buyer-published invoices over £25,000 for UK government savings provider",
+      "period": "August and September 2026 invoice dates",
+      "status": "reviewed_candidate",
+      "limitations": "Shows work invoiced under a buyer workstream. Does not identify a separate contract or attribute every remediation outcome to this supplier.",
+      "locator": "Invoice references 4034606 and 4034845"
+    },
+    {
+      "id": "nsi-project-alpha-ey-2026",
+      "subject": "Ernst & Young LLP",
+      "statement": "NS&I records operational remediation support invoices to Ernst & Young LLP under Project Alpha in August and September 2026.",
+      "source_keys": [
+        "NSI-SPEND-AUG26",
+        "NSI-SPEND-SEP26"
+      ],
+      "scope": "Buyer-published invoices over £25,000 for UK government savings provider",
+      "period": "August and September 2026 invoice dates",
+      "status": "reviewed_candidate",
+      "limitations": "Shows a second provider with invoiced work under the same workstream, not a joint award or remaining addressable work.",
+      "locator": "Invoice references 4034599 and 4034766"
+    }
+  ]
+}
