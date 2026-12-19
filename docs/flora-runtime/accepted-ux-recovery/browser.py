@@ -46,7 +46,13 @@ with TemporaryDirectory() as directory, sync_playwright() as playwright:
 
             assert page.goto('/flora' if phase == 'after' else '/').status == 200
             primary = page.get_by_role('navigation', name='Primary product navigation')
-            primary.get_by_role('link', name='Industries', exact=True).click()
+            if phase == 'after':
+                expect(primary.get_by_role('link')).to_have_text(['News', 'Explore', 'Sign in'])
+            else:
+                primary.get_by_role('link', name='Industries', exact=True).click()
+            compact_map = page.locator('.compact-scene > summary:visible')
+            if compact_map.count():
+                compact_map.click()
             page.locator('a[href="/industries/banking"]:visible').first.click()
             capture('banking')
             page.locator('a[href="/enterprises/lloyds"]:visible').first.click()
@@ -107,7 +113,11 @@ with TemporaryDirectory() as directory, sync_playwright() as playwright:
             page.get_by_role('navigation', name='Current scope').get_by_role('link', name='Banking', exact=True).click()
             assert page.url.endswith('/industries/banking')
             assert page.goto('/flora' if phase == 'after' else '/').status == 200
-            page.get_by_role('navigation', name='Primary product navigation').get_by_role('link', name='Industries', exact=True).click()
+            if phase == 'before':
+                page.get_by_role('navigation', name='Primary product navigation').get_by_role('link', name='Industries', exact=True).click()
+            compact_map = page.locator('.compact-scene > summary:visible')
+            if compact_map.count():
+                compact_map.click()
             page.locator('a[href="/industries/aviation"]:visible').first.click()
             page.locator('a[href="/enterprises/easyjet"]:visible').first.click()
             capture('easyjet')
@@ -116,7 +126,10 @@ with TemporaryDirectory() as directory, sync_playwright() as playwright:
                 expect(page.locator('main')).to_contain_text('easyJet')
                 if phase == 'after':expect(page.get_by_role('navigation', name='Reading mode')).to_have_count(0)
             for enterprise in ['lloyds', 'easyjet']:
-                page.get_by_role('navigation', name='Primary product navigation').get_by_role('link', name='Enterprises', exact=True).click()
+                if phase == 'after':
+                    assert page.goto('/enterprises').status == 200
+                else:
+                    page.get_by_role('navigation', name='Primary product navigation').get_by_role('link', name='Enterprises', exact=True).click()
                 page.locator(f'a[href="/enterprises/{enterprise}"]:visible').first.click()
                 assert page.url.split('?')[0].endswith('/enterprises/' + enterprise)
             assert not errors and not failed, (errors, failed)

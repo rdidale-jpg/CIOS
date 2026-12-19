@@ -41,3 +41,22 @@ Matched local Chromium captures use the exact deployed #776 baseline and the can
 | News · desktop | [Before](screenshots/news-before.jpg) | [After](screenshots/news-after.jpg) |
 | UK Explore · iPad portrait | [Before](screenshots/explore-before.jpg) | [After](screenshots/explore-after.jpg) |
 | Defra Inside · iPad landscape | [Before](screenshots/defra-before.jpg) | [After](screenshots/defra-after.jpg) |
+
+## Hosted validation reconciliation
+
+This follow-up keeps the reviewed application's runtime tree unchanged.
+
+| Previously failing cases | Reconciled proof |
+| --- | --- |
+| Technology journey, three direct Pipeline and opportunity variants | Visitors receive 403. A verified workspace session receives the expected page and retains finite links and unique element IDs. |
+| Technology operating model | Conceptual-model and macro context assertions remain. The Equinix Pipeline link appears for a verified workspace session. |
+| Equinix scoped demo | Visitors receive 403. The verified session sees the original empty scoped demo. Research hypotheses remain absent from the illustrative rows. |
+| Technology isolation journey | Public pages remain readable without a session. Scoped demo routes require a session. Both journeys run with private Pipeline and promotion calls forbidden. |
+| Technology detail without JavaScript | Public financial and operating links still work. The verified session opens the Cooling optimisation detail. |
+| Four Technology Pipeline entry scopes | Verified sessions retain one scoped demo link and the existing live Pipeline link. Visitors see neither. |
+| Technology refinement, NVIDIA direct Pipeline, profile and isolation | Visitors retain substantive NVIDIA intelligence. Verified sessions retain the scoped demo, with private reads, writes and promotion forbidden by the existing assertions. |
+| Technology integration, banner exclusion | The original banner boundary is checked on the public enterprise page and the authorised demo. |
+| Living Enterprise exact cut and Gold Standard byte preservation | Reverse the earlier exact, function-scoped public navigation cut before applying the original byte and hash assertions. Unknown changes remain ineligible. |
+| Archived browser journeys | Preserve their public arrival and content checks. Current navigation uses the visitor menu and existing map links. Historical body comparisons account for the exact removed commercial hypothesis link, and the full HTML comparison excludes only the reviewed masthead and the optional preview entry. |
+
+The browser commercial journey also opens the Technology demo from its authorised menu and follows the original opportunity detail. No application roles, Source lifecycle data or production configuration are involved.

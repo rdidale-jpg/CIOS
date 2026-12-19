@@ -202,7 +202,17 @@ def test_preview_compatibility_cut_is_exact_and_preserves_every_historical_cut()
     from tools.research import eei2b_compatibility as compatibility
     root=Path(__file__).resolve().parents[1]
     for path,(expected,functions) in compatibility.PREVIEW_CUTS.items():
-        current=(root/path).read_bytes()
+        actual = (root / path).read_bytes()
+        current = compatibility.checked_cut(
+            root, path, actual, compatibility.PUBLIC_ALPHA_BASE, compatibility.PUBLIC_ALPHA_CUTS,
+        )
+        assert current == subprocess.check_output(
+            ['git', 'show', compatibility.PUBLIC_ALPHA_BASE + ':' + path], cwd=root,
+        )
+        unreviewed = actual + b'\n# Unreviewed navigation mutation\n'
+        assert compatibility.checked_cut(
+            root, path, unreviewed, compatibility.PUBLIC_ALPHA_BASE, compatibility.PUBLIC_ALPHA_CUTS,
+        ) == unreviewed
         assert sha256(current).hexdigest()==expected and functions==('_frame',)
         previous=compatibility.checked_cut(root,path,current,compatibility.PREVIEW_BASE,compatibility.PREVIEW_CUTS)
         assert previous==subprocess.check_output(['git','show',compatibility.PREVIEW_BASE+':'+path],cwd=root)

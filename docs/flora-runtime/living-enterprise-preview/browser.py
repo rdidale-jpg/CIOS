@@ -46,7 +46,14 @@ with TemporaryDirectory(prefix='flora-living-preview-') as directory, sync_playw
                 proof['screenshots'][name]=sha256((out/name).read_bytes()).hexdigest()
             # The ordinary public journey, not a direct preview-only URL.
             assert page.goto('/flora' if args.phase == 'after' else '/').status==200
-            page.get_by_role('navigation',name='Primary product navigation').get_by_role('link',name='Industries',exact=True).click()
+            primary = page.get_by_role('navigation', name='Primary product navigation')
+            if args.phase == 'after':
+                expect(primary.get_by_role('link')).to_have_text(['News', 'Explore', 'Sign in'])
+            else:
+                primary.get_by_role('link', name='Industries', exact=True).click()
+            compact_map = page.locator('.compact-scene > summary:visible')
+            if compact_map.count():
+                compact_map.click()
             page.locator('a[href="/industries/banking"]:visible').first.click()
             page.locator('a[href="/enterprises/lloyds"]:visible').first.click()
             legacy = '/enterprises/lloyds/legacy' if '/enterprises/lloyds/legacy' in v.ROUTES else '/enterprises/lloyds'
@@ -57,15 +64,32 @@ with TemporaryDirectory(prefix='flora-living-preview-') as directory, sync_playw
             capture('current-lloyds')
             for stream in ('landscape','inside','forces'):
                 page.goto(legacy+'?stream='+stream)
-                text=re.sub(r'\s+',' ',page.locator('main').inner_text().replace('Preview New Experience','')).strip()
+                main = page.locator('main')
+                commercial = main.locator('a[href="/opportunities#opportunities-banking"]')
+                if args.phase == 'after':
+                    expect(commercial).to_have_count(0)
+                else:
+                    for link in commercial.all():
+                        expect(link).to_have_text('Commercial hypotheses')
+                text = main.inner_text().replace('Preview New Experience', '')
+                if commercial.count():
+                    text = text.replace('Commercial hypotheses', '', 1)
+                text = re.sub(r'\s+', ' ', text).strip()
                 proof['baseline_content'][device+':'+stream]=text
                 html=v.render(legacy,{'stream':[stream]})
                 entry='<p class="reading-context" data-preview-entry><a href="/enterprises/lloyds/preview">Preview New Experience</a></p>'
-                proof['baseline_html_sha256'][stream]=sha256(html.replace(entry,'').encode()).hexdigest()
+                # Compare every rendered byte outside the approved product masthead,
+                # optional preview entry, and the one exact historical commercial link.
+                html, mastheads = re.subn(r'<div class="product-header vex-global">.*?</nav></div>', '', html, flags=re.S)
+                assert mastheads == 1
+                commercial_link = '<a href="/opportunities#opportunities-banking">Commercial hypotheses</a>'
+                if args.phase == 'after':
+                    assert commercial_link not in html
+                proof['baseline_html_sha256'][stream] = sha256(html.replace(entry, '').replace(commercial_link, '').encode()).hexdigest()
                 if args.phase=='after':
                     previous=json.loads((out/'Browser-before.json').read_text())
                     assert previous['baseline_content'][device+':'+stream]==text,(device,stream,'Default content changed')
-                    assert previous['baseline_html_sha256'][stream]==proof['baseline_html_sha256'][stream],(stream,'Default renderer changed outside the entry link')
+                    assert previous['baseline_html_sha256'][stream]==proof['baseline_html_sha256'][stream],(stream,'Default renderer changed outside the reviewed navigation and preview entry')
             if args.phase=='after':
                 from cios.applications.flora import living_enterprise_preview as preview
                 page.get_by_role('link',name='Preview New Experience',exact=True).click()

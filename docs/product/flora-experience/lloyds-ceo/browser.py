@@ -38,13 +38,29 @@ def run(phase,output):
       target=route.replace(PATH,PATH+'/legacy',1) if phase=='after' and key in {'landscape','inside','forces'} else route
       assert page.goto(target).status==200
       if key!='gold':
-       text=re.sub(r'\s+',' ',page.locator('main').inner_text()).strip();proof['predecessor'][device+':'+key]=text
+       main = page.locator('main')
+       commercial = main.locator('a[href="/opportunities#opportunities-banking"]')
+       if phase == 'after':
+        expect(commercial).to_have_count(0)
+       else:
+        for link in commercial.all():
+         expect(link).to_have_text('Commercial hypotheses')
+       text = main.inner_text()
+       if commercial.count():
+        text = text.replace('Commercial hypotheses', '', 1)
+       proof['predecessor'][device+':'+key] = re.sub(r'\s+', ' ', text).strip()
+       text = proof['predecessor'][device+':'+key]
        if phase=='after':assert json.loads((output/'Browser-before.json').read_text())['predecessor'][device+':'+key]==text,(device,key)
       if phase=='before' and key in {'landscape','inside','forces'}:capture(key)
      if phase=='after':
       from cios.applications.flora import lloyds_gold as g
       assert page.goto('/flora').status==200
-      page.get_by_role('navigation',name='Primary product navigation').get_by_role('link',name='Industries',exact=True).click();page.locator('a[href="/industries/banking"]:visible').first.click();page.locator('a[href="/enterprises/lloyds"]:visible').first.click()
+      expect(page.get_by_role('navigation', name='Primary product navigation').get_by_role('link')).to_have_text(['News', 'Explore', 'Sign in'])
+      compact_map = page.locator('.compact-scene > summary:visible')
+      if compact_map.count():
+          compact_map.click()
+      page.locator('a[href="/industries/banking"]:visible').first.click()
+      page.locator('a[href="/enterprises/lloyds"]:visible').first.click()
       expect(page.locator('main h1')).to_have_text('Overview');assert not page.locator('[data-preview]').count();expect(page.get_by_role('navigation',name='Reading mode')).to_have_count(0);capture('group')
       for stream,regions in g.REGIONS.items():
        page.get_by_role('navigation',name='Insight streams').get_by_role('link',name=stream.title(),exact=True).click()

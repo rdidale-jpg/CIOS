@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 import pytest
 from cios.applications.flora.research_intelligence import technology_experience as x
 from tests.test_flora_research_intelligence import web
+from tests.test_flora_sales_pipeline import actor, authority, web as workspace_web
 
 
 class DOM(HTMLParser):
@@ -24,7 +25,12 @@ def test_banner_has_native_keyboard_link_and_preserves_comparison(web, route):
     assert 'aria-sort=' in html
 
 
-def test_banner_does_not_enter_enterprise_or_pipeline_views(web):
-    for route in ['/enterprise?enterprise=nvidia', '/pipeline?scope=nvidia']:
-        status, html = web(x.BASE + route)
+def test_banner_does_not_enter_enterprise_or_pipeline_views(web, workspace_web):
+    path = x.BASE + '/enterprise?enterprise=nvidia'
+    status, html = web(path)
+    assert status == 200 and 'class="commercial-sector-banner"' not in html
+    demo = x.BASE + '/pipeline?scope=nvidia'
+    assert web(demo)[0] == 403
+    for path in (path, demo):
+        status, html, _ = workspace_web(path)
         assert status == 200 and 'class="commercial-sector-banner"' not in html
