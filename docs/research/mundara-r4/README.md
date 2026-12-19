@@ -1,8 +1,8 @@
 # Mundara R4 — Central Government
 
-**Research cut:** 19 December 2026  
-**Starting branch commit:** 421d18556d2dac8004a0776770e9b2d31a574958  
-**Main baseline:** 2d157524f9f28dc4b9e34c1b2447e1952270d64c  
+**Research cut:** 19 December 2026
+**Starting branch commit:** 421d18556d2dac8004a0776770e9b2d31a574958
+**Main baseline:** 2d157524f9f28dc4b9e34c1b2447e1952270d64c
 **Status:** Draft research and integration for governed review.
 
 ## Coverage delivered
