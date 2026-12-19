@@ -82,6 +82,54 @@
       "bytes": 173163,
       "title": "OakNorth 2025 annual results",
       "publisher": "OakNorth Bank"
+    },
+    "trade360": {
+      "url": "https://www.cgi.com/uk/en-gb/CGI-Trade360",
+      "acquired_at": "2026-12-19T10:15:30.985583+00:00",
+      "sha256": "ed8a4ac9a023240fcce8cff73b1765551109386186fe470facc0e789148c7040",
+      "bytes": 118178,
+      "publisher": "CGI",
+      "title": "CGI Trade360"
+    },
+    "barclaystrade": {
+      "url": "https://www.cgi.com/uk/en-gb/news/banking-and-financial-markets/cgi-partners-barclays-integrate-multi-bank-trade-finance",
+      "acquired_at": "2026-12-19T10:15:31.114809+00:00",
+      "sha256": "f6539745b5e4793560efa4f2ee1e1639c0f1fd7863dbaae20d82ae9b5d27cc16",
+      "bytes": 97856,
+      "publisher": "CGI",
+      "title": "CGI and Barclays integrate trade finance platforms"
+    },
+    "hsbctrade": {
+      "url": "https://www.cgi.com/uk/en-gb/news/banking-and-financial-markets/hsbc-launches-digital-platform-revolutionises-trade-finance",
+      "acquired_at": "2026-12-19T10:15:31.186683+00:00",
+      "sha256": "fe82afa993344dd8a5960ac70280348f90aeadc1af2e2962cf5ae53138cb995a",
+      "bytes": 97005,
+      "publisher": "CGI",
+      "title": "HSBC launches digital trade platform"
+    },
+    "hsbctradecorr": {
+      "url": "https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2023/interim/pdfs/hsbc-uk-bank-plc/230801-interim-report-2023.pdf",
+      "acquired_at": "2026-12-19T10:15:32.844423+00:00",
+      "sha256": "e3b601b52275a3ea888b76357d80df5133115b9519c7f991bc6352b6a9c3ad31",
+      "bytes": 577583,
+      "publisher": "HSBC UK Bank plc",
+      "title": "HSBC UK Bank plc Interim Report 2023"
+    },
+    "finacle": {
+      "url": "https://www.finacle.com/news-room/press-release/investec-selects-finacle-saas-platform-microsoft-azure-digital-banking-transformation/",
+      "acquired_at": "2026-12-19T10:15:31.272865+00:00",
+      "sha256": "0bf9027b6d6dcdcf068495d78fec23277ad0847407bf6c5695d7d67a16b4d774",
+      "bytes": 270014,
+      "publisher": "Infosys Finacle",
+      "title": "Investec selects Finacle on Azure"
+    },
+    "oraclefccm": {
+      "url": "https://www.oracle.com/uk/financial-services/aml-financial-crime-compliance/",
+      "acquired_at": "2026-12-19T10:15:30.335634+00:00",
+      "sha256": "3c20d071581ba7d25e0e8c5b2977c2566f6bfb2bb8ae79e810c6245e3e9b3fe4",
+      "bytes": 72919,
+      "publisher": "Oracle UK",
+      "title": "Financial Crime and Compliance Management"
     }
   },
   "findings": [
@@ -533,6 +581,140 @@
       "locator": "Chief Executive Officer’s report, leadership transition",
       "limitations": "This is dated accountability. Supplier decision rights remain unverified.",
       "topic": "leadership"
+    },
+    {
+      "id": "r31-offer-cgi-trade360",
+      "subject": "CGI",
+      "statement": "CGI markets Trade360 as a trade-finance SaaS platform for banks.",
+      "source_keys": [
+        "trade360"
+      ],
+      "scope": "Global trade operations, marketed through CGI UK",
+      "period": "Undated product page, retrieved December 2026",
+      "status": "attributed_candidate",
+      "locator": "UK Trade360 product introduction",
+      "limitations": "Supplier proposition. Contract terms and applicability to a particular institution need review.",
+      "topic": "offer",
+      "record_kind": "offer",
+      "label": "CGI Trade360"
+    },
+    {
+      "id": "r31-offer-finacle-banking-suite",
+      "subject": "Infosys Finacle",
+      "statement": "Finacle describes its Digital Banking Solution Suite on Azure as a SaaS offering for banking modernisation.",
+      "source_keys": [
+        "finacle"
+      ],
+      "scope": "Infosys Finacle suite as scoped in the Investec multi-market selection",
+      "period": "30 July 2026 supplier announcement",
+      "status": "attributed_candidate",
+      "locator": "Announcement heading and selection description",
+      "limitations": "Named suite. Its suite components are not counted as separate offers. UK legal buyer boundary is unresolved.",
+      "topic": "offer",
+      "record_kind": "offer",
+      "label": "Finacle Digital Banking Solution Suite on Azure"
+    },
+    {
+      "id": "r31-offer-oracle-fccm",
+      "subject": "Oracle",
+      "statement": "Oracle markets a financial crime and compliance management cloud suite for anti-money-laundering operations.",
+      "source_keys": [
+        "oraclefccm"
+      ],
+      "scope": "UK-marketed Financial Crime and Compliance Management suite",
+      "period": "Undated product page, retrieved December 2026",
+      "status": "attributed_candidate",
+      "locator": "FCCM Cloud Service summary and AML section",
+      "limitations": "UK availability evidence from the supplier catalogue. No named UK buyer or adoption inferred. Submodules are not counted separately.",
+      "topic": "offer",
+      "record_kind": "offer",
+      "label": "Oracle FCCM Cloud Service"
+    },
+    {
+      "id": "r31-role-cgi-barclays-trade",
+      "subject": "CGI",
+      "statement": "CGI announced integration of Trade360 with Komgo Konsole for Barclays global trade finance.",
+      "source_keys": [
+        "barclaystrade"
+      ],
+      "scope": "Barclays global trade finance",
+      "period": "29 September 2025",
+      "status": "attributed_candidate",
+      "locator": "Opening announcement and quotation attributed to Barclays trade leadership",
+      "limitations": "Supplier-hosted statement with a named buyer quotation, not a separate buyer publication. The scope does not establish component contract values or successful implementation.",
+      "topic": "supplier",
+      "record_kind": "role",
+      "programme": "barclays-global-trade-konsole",
+      "buyer": "Barclays global trade finance"
+    },
+    {
+      "id": "r31-role-komgo-barclays-trade",
+      "subject": "Komgo",
+      "statement": "CGI identified Komgo Konsole as the multi-bank platform integrated in its Barclays programme announcement.",
+      "source_keys": [
+        "barclaystrade"
+      ],
+      "scope": "Barclays global trade finance",
+      "period": "29 September 2025",
+      "status": "attributed_candidate",
+      "locator": "Opening announcement",
+      "limitations": "Same programme as the CGI role. The component role does not demonstrate a separate direct Komgo award.",
+      "topic": "supplier",
+      "record_kind": "role",
+      "programme": "barclays-global-trade-konsole",
+      "buyer": "Barclays global trade finance"
+    },
+    {
+      "id": "r31-role-cgi-hsbc-trade",
+      "subject": "CGI",
+      "statement": "CGI attributed HSBC Trade Solutions development to its partnership with HSBC.",
+      "source_keys": [
+        "hsbctrade",
+        "hsbctradecorr"
+      ],
+      "scope": "HSBC global programme with UK and Hong Kong rollout",
+      "period": "Supplier launch report and HSBC UK 2023 interim follow-up",
+      "status": "attributed_candidate",
+      "locator": "CGI opening launch paragraphs and HSBC UK Interim Report business review on p. 8",
+      "limitations": "The buyer corroborates platform adoption in its own UK reporting scope. CGI is attributed to the supplier announcement. The legal contract owner and current workshare remain unknown.",
+      "topic": "supplier",
+      "record_kind": "role",
+      "programme": "hsbc-trade-solutions",
+      "buyer": "HSBC group"
+    },
+    {
+      "id": "r31-role-infosys-investec-banking",
+      "subject": "Infosys Finacle",
+      "statement": "Infosys announced Investec’s selection of Finacle SaaS for a banking modernisation that includes the UK.",
+      "source_keys": [
+        "finacle"
+      ],
+      "scope": "Multi-market Investec programme including UK, South Africa, Mauritius and Channel Islands",
+      "period": "30 July 2026",
+      "status": "attributed_candidate",
+      "locator": "Opening selection paragraph",
+      "limitations": "Supplier-attributed selection. It does not establish implementation, legal contracting entity or UK-specific residual scope.",
+      "topic": "supplier",
+      "record_kind": "role",
+      "programme": "investec-finacle-modernisation",
+      "buyer": "Investec programme"
+    },
+    {
+      "id": "r31-role-azure-investec-banking",
+      "subject": "Microsoft Azure",
+      "statement": "Infosys describes Azure as the hosting platform for Investec’s selected Finacle SaaS suite.",
+      "source_keys": [
+        "finacle"
+      ],
+      "scope": "Multi-market Investec programme including UK operations",
+      "period": "30 July 2026",
+      "status": "attributed_candidate",
+      "locator": "Announcement heading and platform description",
+      "limitations": "Platform dependency in the same programme. No separate direct Microsoft contract or workloads are established.",
+      "topic": "supplier",
+      "record_kind": "role",
+      "programme": "investec-finacle-modernisation",
+      "buyer": "Investec programme"
     }
   ]
 }

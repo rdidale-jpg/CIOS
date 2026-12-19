@@ -9,10 +9,10 @@ The starting GitHub main and Flora Current both reported `274d4f43b35feda77a75d7
 | Operating identity census | 44 | 44 |
 | Payments/infrastructure participant views | 29 | 29 |
 | Priority enterprise research | 9 scopes | Six more operating profiles strengthened below. Full 20–25 deep scope is still open. |
-| Reviewed research Evidence candidates | 285 | 32 additional staged candidates |
-| Source metadata | 219 R3 staged references | 10 delta references, three reused verified R3 captures |
-| UK Banking relationship roles | 60 | One additional buyer-confirmed platform role. Allica interoperability is a separate observation. |
-| Distinct scoped offers | 43 | 43. Platform-use evidence supports validation of existing offers. |
+| Reviewed research Evidence candidates | 285 | 40 additional staged candidates |
+| Source metadata | 219 R3 staged references | 16 delta references, three reused verified R3 captures |
+| UK Banking relationship roles | 60 | 66, including the buyer-confirmed Skipton Azure role and five attributed component roles across three other programmes. |
+| Distinct scoped offers | 43 | 46, adding CGI Trade360, Finacle Digital Banking Solution Suite on Azure and Oracle FCCM Cloud Service. |
 | Commercial investigations | 14 | All 14 dispositioned again against retained evidence, plus three bounded company investigations |
 
 | Scope | What changed and why it matters | Next question |
@@ -23,6 +23,8 @@ The starting GitHub main and Flora Current both reported `274d4f43b35feda77a75d7
 | Atom Holdco | Net interest income rose to £110m while its NIM fell to 2.0% on the average total loan basis. The report names the Group CFO. | Test funding mix, mortgage repricing, and ownership of returns by lending segment. Keep Atom’s disclosed lending technology relationship scoped to the existing programme. |
 | Metro Bank Holdings | H1 2026 underlying revenue rose to £301m and deposit cost fell to 0.98%. Signed store leases are a distinct capacity milestone. | Compare store-led origination and deposits against existing supplier commitments. Lease signing does not establish delivery or procurement for related technology. |
 | Aldermore Group | NIM fell to 3.46% while underlying operating costs fell. Motor-finance redress and restructuring materially separate statutory from underlying costs. | Validate whether deposit repricing, servicing efficiency or redress dominates the operating challenge. The reported CEO transition gives group-level accountability, with programme ownership unresolved. |
+
+The supplier extension distinguishes Barclays’ CGI and Komgo roles in a single trade programme, and Infosys Finacle and Microsoft Azure roles in the same multi-market Investec selection. HSBC UK corroborates trade-platform rollout and adoption at its reporting perimeter. CGI remains the source for its own development role. Barclays’ voice appears in a supplier-hosted statement. That is single-document attribution. The Oracle FCCM product page supports a UK-marketed offer, with no verified buyer in this wave.
 
 The [Evidence ledger](banking-evidence.json) preserves original-byte digests, issuer attribution, exact scopes and locators. The R3 captures of Atom, Metro and Aldermore were rehashed before use. A fresh regulator original distinguishes quantum-related resilience effective practices from supervisory expectations. Allica’s developer usage, Skipton’s cloud migration, tokenised-deposit pilots and sector regulatory readiness are different evidence types. Cloud workload unit costs, named approval owners, adoption outcomes and technical supplier workshare remain incomplete. [Identity quarantine and reviewed investigations](identity-and-commercial.md)
 
