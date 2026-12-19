@@ -72,22 +72,28 @@ def test_verified_change_route(result, tmp_path, monkeypatch, verified_flora_tes
     set_source_revisions()
     actor = 'isolated-proof-approver'
     headers = {'X-Flora-User': actor, 'X-Flora-Enterprises': enterprise,
-               'X-Flora-Roles': 'package.review,candidate.promote'}
+               'X-Flora-Roles': 'package.review,candidate.promote,commercial_context.view'}
     access = EnterpriseCanvasAccessRepository()
     access.save(EnterpriseCanvasAccessRecord('1.0', alias, enterprise, enterprise, actor,
                 acl=({'principal_id': actor, 'role': 'owner', 'grant_source': 'test-binding'},)))
 
-    def render(request_headers):
+    def render(request_headers, destination=route):
         handler = object.__new__(FloraWebHandler)
-        handler.path = route
+        handler.path = destination
         handler.headers = request_headers
-        handler.requestline = f'GET {route} HTTP/1.1'
+        handler.requestline = f'GET {destination} HTTP/1.1'
         handler.storage_status = {'ready': True}
         output = []
         handler._body = lambda *args, **kwargs: output.append(args)
         handler.send_error = lambda code, message: output.append((code, message.encode()))
         handler.do_GET()
         return next(item.decode() for item in output[0] if isinstance(item, bytes))
+
+    native_destinations = (
+        '/mundara/uk/banking?view=forces', '/mundara/uk/banking/lloyds?view=forces'
+    ) if alias == 'lloyds' else ()
+    for destination in native_destinations:
+        assert headline not in render(headers, destination)
 
     before = render(headers)
     assert 'data-commercial-change' not in before
@@ -120,8 +126,20 @@ def test_verified_change_route(result, tmp_path, monkeypatch, verified_flora_tes
     assert 'data-commercial-change' not in render({})
     other = dict(headers, **{'X-Flora-User': 'unauthorised-member'})
     assert 'data-commercial-change' not in render(other)
+    if native_destinations:
+        monkeypatch.setenv('FLORA_AUTH_PROVIDER', 'supabase')
+        owner_headers = dict(headers, **{'X-Flora-Roles': 'cios_owner,commercial_context.view'})
+        assert 'Banking admission proof' in render(owner_headers, '/mundara/twins')
+        assert 'Banking admission proof' not in render({}, '/mundara/twins')
+        monkeypatch.delenv('FLORA_AUTH_PROVIDER')
+    for destination in native_destinations:
+        assert headline in render(headers, destination)
+        assert headline not in render({}, destination)
+        assert headline not in render(other, destination)
     monkeypatch.setenv('FLORA_ENVIRONMENT', 'pilot')
     assert 'data-commercial-change' not in render(headers)
+    for destination in native_destinations:
+        assert headline not in render(headers, destination)
     monkeypatch.setenv('FLORA_ENVIRONMENT', 'development')
     if output := os.getenv('CIOS_VERIFIED_ROUTE_OUTPUT'):
         Path(output).mkdir(parents=True, exist_ok=True)
@@ -137,6 +155,8 @@ def test_verified_change_route(result, tmp_path, monkeypatch, verified_flora_tes
     assert not fixture_handoff(degraded, enterprise)['eligible_for_isolated_handoff']
     assert repository.get(row['evidence_id'])['status'] == 'withdrawn'
     assert 'data-commercial-change' not in render(headers)
+    for destination in native_destinations:
+        assert headline not in render(headers, destination)
     assert repository.path.read_bytes() == stored_bytes
     assert EnterpriseModelRepository().get(enterprise) == model
     lifecycle_path().unlink()
