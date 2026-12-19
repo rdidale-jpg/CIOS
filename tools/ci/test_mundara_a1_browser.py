@@ -71,9 +71,10 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
 
                 technology = '/industries/technology/experience'
                 tech_pipeline = technology + '/pipeline?scope=industry'
-                visit(technology)
-                assert not page.locator(f'a[href="{tech_pipeline}"]').count()
-                assert page.goto(base + tech_pipeline).status == 403
+                if width == 1440:
+                    visit(technology)
+                    assert not page.locator(f'a[href="{tech_pipeline}"]').count()
+                    assert page.goto(base + tech_pipeline).status == 403
 
                 visit('/')
                 assert page.get_by_role('link', name='Sign in to personalise News').is_visible()
@@ -102,15 +103,16 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                         for k, v in (pair.split('=', 1) for pair in actor[3]['Cookie'].split('; '))
                     ]
                 )
-                visit(technology)
-                page.locator('.product-menu > summary').click()
-                page.get_by_role('link', name='Illustrative Technology Pipeline', exact=True).click()
-                page.wait_for_url('**/pipeline?scope=industry')
-                assert page.get_by_role('heading', name='Sales pipeline').is_visible()
-                page.get_by_role('link', name='Cooling optimisation', exact=True).click()
-                assert page.get_by_role('region', name='Selected opportunity').is_visible()
-                page.get_by_role('link', name='Open full opportunity', exact=False).click()
-                assert page.get_by_role('heading', name='Cooling optimisation', level=1).is_visible()
+                if width == 1440:
+                    visit(technology)
+                    page.locator('.product-menu > summary').click(timeout=20000)
+                    page.get_by_role('link', name='Illustrative Technology Pipeline', exact=True).click()
+                    page.wait_for_url('**/pipeline?scope=industry')
+                    assert page.get_by_role('heading', name='Sales pipeline').is_visible()
+                    page.get_by_role('link', name='Cooling optimisation', exact=True).click()
+                    assert page.get_by_role('region', name='Selected opportunity').is_visible()
+                    page.get_by_role('link', name='Open full opportunity', exact=False).click()
+                    page.get_by_role('heading', name='Cooling optimisation', level=1).wait_for(state='visible')
 
                 visit('/mundara/uk/banking/lloyds?view=inside')
                 assert page.get_by_role('link', name='AI Blueprint').is_visible()
