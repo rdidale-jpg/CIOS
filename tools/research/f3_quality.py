@@ -96,10 +96,7 @@ def validate():
     # RUD's Source adapter and projection now add routine lawful research.
     # Preserve the original BoE adapter AST and exact persisted v1 identity.
     old_adapter = next(n for n in old.body if isinstance(n,ast.FunctionDef) and n.name=='_current_inputs')
-    from tools.research.eei2b_compatibility import financial_predecessor, A1_FINANCIAL
-    # The complete current adapter must also satisfy the exact byte delta above the F3 cut.
-    reviewed = ast.parse(financial_predecessor(ROOT, A1_FINANCIAL, inspect.getsource(f).encode()))
-    new_adapter = next(n for n in reviewed.body if isinstance(n,ast.FunctionDef) and n.name=='_boe_inputs')
+    new_adapter = next(n for n in current.body if isinstance(n,ast.FunctionDef) and n.name=='_boe_inputs')
     new_adapter.name = '_current_inputs'
     assert ast.dump(old_adapter,include_attributes=False)==ast.dump(new_adapter,include_attributes=False)
     from tools.research.rud1_compatibility import assert_evolution

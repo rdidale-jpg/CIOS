@@ -349,9 +349,18 @@ def test_review_boundaries_and_independent_permission(tmp_path, monkeypatch):
     from cios.applications.flora.financial_intelligence import candidate_analytics as financial
     from cios.applications.flora.research_intelligence import historical_review as history
 
+    from cios.applications.flora.research_intelligence import model
+    from cios.applications.flora.research_intelligence.registry import snapshot_boundary
+
+    folder = snapshot_boundary('banking', model.REPO)
+    original = json.loads((folder / 'F1-BOE-LPMZ598-Candidate.json').read_bytes())
+    updated = json.loads((folder / financial.SOURCE_FILE).read_bytes())
+    record = json.loads(history.REVIEW.read_bytes())['financial']
+    assert updated == dict(original, review_until=record['through'], revalidation=record)
+    assert financial.stable_hash(updated) == financial.SOURCE_PIN
     for owner, dependency, previous in [
         ('agenda', agenda.fingerprint(agenda._pins()), agenda.REVIEW_UNTIL),
-        ('financial', financial.SOURCE_PIN, '2026-12-16'),
+        ('financial', financial.stable_hash(original), '2026-12-16'),
     ]:
         assert history.reviewed(owner, dependency, previous, a.REVIEWED)
         assert not history.reviewed(owner, dependency, previous, date(2026, 12, 18))
@@ -361,5 +370,14 @@ def test_review_boundaries_and_independent_permission(tmp_path, monkeypatch):
     path.write_text(history.REVIEW.read_text().replace('2027-01-18', '2030-01-18'))
     monkeypatch.setattr(history, 'REVIEW', path)
     assert not agenda.agenda('banking')
+    # The historical financial adapter reads the separately pinned release on every request.
+    actual_path = folder / financial.SOURCE_FILE
+    read = type(path).read_text
+    updated['revalidation']['through'] = '2030-01-18'
+    monkeypatch.setattr(
+        type(path),
+        'read_text',
+        lambda p, *args, **kwargs: json.dumps(updated) if p == actual_path else read(p, *args, **kwargs),
+    )
     with pytest.raises(PermissionError):
         financial._current_inputs('boe-household-deposit-stocks')

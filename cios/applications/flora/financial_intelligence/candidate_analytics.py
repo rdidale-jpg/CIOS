@@ -23,8 +23,8 @@ from ..security import verified_service_read, verified_service_write
 from ..enterprise_intelligence.models import stable_hash
 
 WORKFLOW = 'financial_candidate_analytics_v1'
-SOURCE_FILE = 'F1-BOE-LPMZ598-Candidate.json'
-SOURCE_PIN = 'e3e590854f31a4559e2bb75ded79fd2aad94b59de0adba336cd5d75d22805533'
+SOURCE_FILE = 'F1-BOE-LPMZ598-Review-20261219.json'
+SOURCE_PIN = '82dd97760582ce94dd00cc1c620da83111ec2cc752ef33c59f3b9c0d194804c4' if date.today() >= date(2026, 12, 19) else ''
 
 
 class Contract(BaseModel):
@@ -383,7 +383,6 @@ def _boe_inputs(selection: str) -> InputBundle:
     source registry. All other sources/adapters remain closed in F1.
     """
     from ..research_intelligence import model
-    from ..research_intelligence.historical_review import reviewed
     from ..research_intelligence.registry import snapshot_boundary
     if selection != 'boe-household-deposit-stocks':
         raise PermissionError('No source-use decision for this financial analysis')
@@ -395,9 +394,7 @@ def _boe_inputs(selection: str) -> InputBundle:
             or package.get('authority') != 'candidate_intelligence'
             or package.get('canonical_mutation') is not False
             or presentation.restricted_metadata(package)
-            or date.today() < date(2026, 11, 16)
-            or (date.today() > date.fromisoformat(package['review_until'])
-                and not reviewed('financial', stable_hash(package), package['review_until'], date.today()))):
+            or not date(2026, 11, 16) <= date.today() <= date.fromisoformat(package['review_until'])):
         raise PermissionError('Source unavailable')
     source = package['source']
     if (presentation.restricted_metadata(source)

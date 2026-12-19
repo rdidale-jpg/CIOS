@@ -61,6 +61,10 @@ else:
         )
         before = path.read_bytes()
         after = financial_review_delta(before)
+        from cios.applications.flora.financial_intelligence import candidate_analytics as financial
+
+        release = Path('enterprise-knowledge/banking/research-model/source-snapshots') / financial.SOURCE_FILE
+        shutil.copyfile(Path(__file__).resolve().parents[2] / release, root / release)
         positive = (
             probe + "assert [str(m.value.amount) for m in load().measurements] == ['1884726','1886281']"
         )
