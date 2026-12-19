@@ -63,6 +63,21 @@ def preserved_research_cut():
     current_facts=json.loads((ROOT/'enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json').read_text())['fact_bindings']
     for a,b in zip(original_facts,current_facts):
         assert a['key']==b['key'] and all(b['facts'][k]==v for k,v in a['facts'].items())
+    # One separately reviewed BoE vintage. Preserve every original claim,
+    # source, right, numeric input, cutoff and private run identity.
+    from hashlib import sha256
+    folder='enterprise-knowledge/banking/research-model/source-snapshots/'
+    prior=folder+'F1-BOE-LPMZ598-Candidate.json'
+    release=folder+'F1-BOE-LPMZ598-Review-20261219.json'
+    original=(ROOT/prior).read_bytes()
+    reviewed=(ROOT/release).read_bytes()
+    assert not (ROOT/release).is_symlink()
+    assert sha256(original).hexdigest()=='f783bdb4b671c8539e02f69a0fab765a12ecf74ad3bc2ec6c191fb900bfa79d2'
+    assert sha256(reviewed).hexdigest()=='c29b704d500eb403e8298fa47d899b06ebeb7100b267e1b635546f1fff8b801c'
+    review=json.loads((ROOT/'cios/applications/flora/research_intelligence/historical_review.json').read_bytes())['financial']
+    assert review['previous_until']==json.loads(original)['review_until']
+    assert json.loads(reviewed)==dict(json.loads(original),revalidation=review,review_until=review['through'])
+    allowed.add(release)
     assert set(changed)<=allowed,changed
     # Original source files, asset identities, prior research rights and
     # historical records are preserved; this returns the immutable prior cut

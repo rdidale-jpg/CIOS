@@ -248,7 +248,7 @@ def page(identifier, headers, error=''):
     <p>Section owners are working labels. References are entered by the workspace and require review before sharing.</p>
     <p><strong>Suggested next activity</strong> {recommendation} {research_link}</p>
     {_reassessment_notice(record)}{_blue_sheet(record)}{error_message}{sections}</main>{desk}</div>"""
-    return x._document('Proposal storyboard', body, '/mundara/opportunities', warm=True)
+    return x._document('Proposal storyboard', body, '/mundara/opportunities', warm=True, growth_url='/mundara/workspace/growth')
 
 
 def export(identifier, headers):

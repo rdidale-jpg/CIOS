@@ -50,7 +50,7 @@ jobs:
         run: |
           git worktree add --detach "$RUNNER_TEMP/gold-approved-cut" 1c13e6962516dbb071b2133f2c1a3de87647e2ac
           cd "$RUNNER_TEMP/gold-approved-cut"
-          python docs/flora-runtime/lloyds-gold-standard/audit.py --check
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" gold-inventory
       - name: Verify the A1 historical cut and its reverse-tree rollback
         run: |
           # The A1 exact-cut audit includes source paths that later PRs may
@@ -60,7 +60,7 @@ jobs:
             git worktree add --detach "$RUNNER_TEMP/economics-a1-cut" "$a1_merge"
             cd "$RUNNER_TEMP/economics-a1-cut"
           fi
-          python tools/research/enterprise_economics_quality.py > "$RUNNER_TEMP/economics-quality.json"
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" economics > "$RUNNER_TEMP/economics-quality.json"
       - name: Install isolated Chromium
         run: |
           python -m pip install playwright==1.62.0
@@ -77,30 +77,30 @@ jobs:
         run: |
           git worktree add --detach "$RUNNER_TEMP/living-preview-baseline" 97d316c640c96d99c2301819f8aac00b3b9c1398
           cd "$RUNNER_TEMP/living-preview-baseline"
-          python "$GITHUB_WORKSPACE/docs/flora-runtime/living-enterprise-preview/browser.py" "$RUNNER_TEMP/living-preview-browser" before
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" living "$RUNNER_TEMP/living-preview-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/flora-runtime/living-enterprise-preview/browser.py "$RUNNER_TEMP/living-preview-browser" after
       - name: Gold Standard actual runtime, preserved previews, touch, history and withdrawal
         run: |
           git worktree add --detach "$RUNNER_TEMP/gold-baseline" eaca26f2b31c3c9227bb797d60f7d3492a8313d1
           cd "$RUNNER_TEMP/gold-baseline"
-          python "$GITHUB_WORKSPACE/docs/flora-runtime/lloyds-gold-standard/browser.py" "$RUNNER_TEMP/gold-browser" before
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" gold "$RUNNER_TEMP/gold-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/flora-runtime/lloyds-gold-standard/browser.py "$RUNNER_TEMP/gold-browser" after
       - name: Gold scope, source inventory, capture hashes and reverse-tree rollback
         run: |
           cd "$RUNNER_TEMP/gold-approved-cut"
-          python docs/flora-runtime/lloyds-gold-standard/validate.py
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" gold-validation
       - name: CEO current-head default, predecessor, responsive, source and rollback proof
         run: |
           cd "$RUNNER_TEMP/gold-approved-cut"
-          python "$GITHUB_WORKSPACE/docs/product/flora-experience/lloyds-ceo/browser.py" before "$RUNNER_TEMP/ceo-browser"
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" ceo "$RUNNER_TEMP/ceo-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/product/flora-experience/lloyds-ceo/browser.py after "$RUNNER_TEMP/ceo-browser"
           # The CEO exact-scope/capture audit remains an immutable historical cut.
           git worktree add --detach "$RUNNER_TEMP/ceo-approved-cut" cc8d93fe7183fdd86fd4c4e81907a2a0764227a5
           cd "$RUNNER_TEMP/ceo-approved-cut"
-          python docs/product/flora-experience/lloyds-ceo/validate.py
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" ceo-validation
           python "$GITHUB_WORKSPACE/docs/product/flora-experience/main-canvas/browser.py" before "$RUNNER_TEMP/canvas-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/product/flora-experience/main-canvas/browser.py after "$RUNNER_TEMP/canvas-browser"

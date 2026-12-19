@@ -206,7 +206,7 @@ def organisation_evidence(entity, topic, *, include_r2=False):
 
     topic_by_perspective = {'landscape': {'finance', 'market'}, 'inside': {'operations', 'people', 'technology', 'partners'},
                             'forces': {'strategy', 'technology'}, 'timeline': {'timeline', 'strategy', 'technology', 'operations'}, 'timeline-only': {'timeline'}}
-    match = topic_by_perspective.get(topic, {topic})
+    match = set(topic) if isinstance(topic, tuple) else topic_by_perspective.get(topic, {topic})
     rows = [record for record in published_evidence(entity, include_r2=include_r2) if record['topic'] in match]
     if not rows:
         return ''
