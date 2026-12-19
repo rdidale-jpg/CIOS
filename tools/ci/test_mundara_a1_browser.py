@@ -101,7 +101,7 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                 visit('/mundara/uk/banking/lloyds?view=tools&back=inside')
                 assert page.get_by_role('heading', name='Tools Library').is_visible()
                 visit('/mundara/uk/banking/lloyds?view=opportunities&topic=qualification')
-                assert page.get_by_role('heading', name='Commercial investigation').is_visible()
+                assert page.get_by_role('heading', name='Commercial investigation', exact=True).is_visible()
                 visit('/mundara/twins')
                 assert nav.locator('a').all_text_contents() == [
                     'News',
