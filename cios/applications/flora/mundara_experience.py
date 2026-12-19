@@ -148,6 +148,10 @@ _SIGNED_IN = ContextVar('mundara_authenticated_navigation', default=False)
 _NAV_HEADERS = ContextVar('mundara_preference_headers', default=None)
 
 
+def signed_in():
+    return _SIGNED_IN.get()
+
+
 def personal_mission():
     from .commercial_mission import resolve_commercial_mission
     headers = _NAV_HEADERS.get()
@@ -172,8 +176,8 @@ def navigation(headers):
 
 def _document(title, body, current, *, warm=False, growth_url=''):
     links = (('/', 'News'), (ROOT, 'Explore'))
-    if growth_url or _SIGNED_IN.get():
-        links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'))
+    if growth_url or signed_in():
+        links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'), ('/auth/sign-out', 'Sign out'))
     else:
         links += (('/auth/sign-in', 'Sign in'),)
     nav = ''.join(_link(url, label, url == current) for url, label in links)
@@ -678,7 +682,9 @@ def _section_links(path, place, view):
     links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)
              if (path, key) != (GRID, 'financial-performance')]
     links.append((place.parent, PLACES[place.parent].title))
-    if path != connected.TECH:
+    if path == connected.TECH:
+        links.append((connected.ARM + '?view=' + view, 'Arm'))
+    else:
         links.extend((route + '?view=' + view, child.title) for route, child in PLACES.items() if child.parent == path)
     return links
 
@@ -733,20 +739,24 @@ def render(path, view='landscape', topic=None):
             main += '<p>' + _link(_topic_url('landscape', 'enterprises', path), 'Browse the Technology provider directory') + '</p>'
     if place.enterprise and view == 'opportunities' and (place.parent != connected.TECH or path == connected.ARM):
         slug = path.rsplit('/', 1)[-1]
-        if path == connected.ARM:
+        if path in {connected.ARM, connected.BT}:
             from .mundara_suppliers import available, detail
             offers = available(slug).values()
             if offers:
-                main += '<section><h2>Researched Arm propositions</h2>' + ''.join(
+                main += f'<section><h2>Researched {e(place.title)} propositions</h2>' + ''.join(
                     f'<article><h3>{e(item.name)}</h3>{detail(item, matched=False)}</article>' for item in offers
                 ) + '</section>'
             main += mundara_r2.investigations(slug, offers)
         else:
             main += mundara_r2.investigations(slug)
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
-        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path == connected.ARM)
+        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path in {connected.ARM, connected.BT})
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
+    if topic is None and path in {connected.GOV, connected.DEFRA}:
+        from .mundara_government_evidence import render as government_evidence
+
+        main = government_evidence(view) + main
     if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
         headers = _NAV_HEADERS.get()
         if headers is not None:
@@ -757,6 +767,14 @@ def render(path, view='landscape', topic=None):
                 main = f'<section aria-label="{label}"><h2>{label}</h2>{change}</section>' + main
     if topic is None and path in mundara_decisions.BRIEFS:
         main = '<p>' + _link(_topic_url('forces', 'decision', path), 'Open decision brief') + '</p>' + main
+    if view == 'opportunities' and topic is None:
+        from .mundara_assurance import overview
+        from .mundara_research_request import TWIN_PATHS
+        slug = path.rsplit('/', 1)[-1]
+        if not place.enterprise:
+            main = overview('' if path == ROOT else slug) + main
+        elif slug in TWIN_PATHS or slug == 'fujitsu':
+            main = overview(enterprise=slug) + main
     if path != ROOT and view == 'opportunities':
         from .mundara_commercial import url as commercial_url
         domain = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
@@ -772,7 +790,7 @@ def render(path, view='landscape', topic=None):
         main += _deck([(child.title, route+'?view='+view, 'Explore the enterprise in this perspective')
                        for route, child in PLACES.items() if child.parent == path])
     if place.enterprise:
-        if brief := mundara_decisions.BRIEFS.get(path):
+        if signed_in() and (brief := mundara_decisions.BRIEFS.get(path)):
             from .mundara_research_request import PATH as RESEARCH
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
@@ -898,8 +916,8 @@ def tools(path, back='landscape'):
               for route in mundara_decisions.BRIEFS if route == path or PLACES[route].parent == path]
     centre = (
         _deck(briefs + [('Scenario Lab', tools_url, 'Compare cost assumptions against the same global airline forecast'),
-               ('Commercial qualification', qualification, 'Check what is known and which buying questions remain open'),
-               ('Proposal storyboard', '/flora/sales/pipeline', 'Open a saved opportunity in your protected workspace to draft or export a proposal')])
+               ('Commercial qualification', qualification, 'Check what is known and which buying questions remain open')]
+              + ([('Proposal storyboard', '/mundara/workspace/growth#choose-opportunity', 'Choose a saved pursuit to draft or export a proposal')] if signed_in() else []))
         + '<article id="financial-comparisons"><h2>Financial comparisons</h2>'
         + '<p>Each comparison uses a stated scope and period. The different measures describe different economic questions.</p>'
         + _deck(comparisons) + '</article>'

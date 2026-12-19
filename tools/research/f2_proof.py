@@ -93,6 +93,11 @@ def run(output,preview=False,baseline_root=None,*,baseline_sha=BASE,baseline_fin
                 if baseline_root:
                     baseline_path=Path(baseline_root).resolve()
                     assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=baseline_path,text=True).strip()==baseline_sha
+                    if baseline_financial_main:
+                        from tools.research.historical_browser_review import compare_layout
+                        baseline_path = compare_layout(baseline_path, root, output, baseline_sha)
+                        proof['historical_layout_review'] = json.loads((output/'Historical-Layout-Review.json').read_text())
+                        (output/'Proof.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2)+'\n')
                     code='''import ssl,sys
 from http.server import ThreadingHTTPServer
 from cios.applications.flora.web.app import FloraWebHandler

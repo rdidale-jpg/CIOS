@@ -1,0 +1,33 @@
+name: Mundara G1 commercial journeys
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'cios/applications/flora/**'
+      - 'tests/test_mundara*'
+      - 'tools/ci/test_mundara_a1_browser.py'
+      - '.github/workflows/mundara-g1-commercial.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  commercial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt -r requirements-browser.txt
+      - run: python -m playwright install --with-deps chromium webkit
+      - name: Verify evidence, authority, pipeline and deliverables
+        run: python -m pytest -q tests/test_mundara_assurance_a1.py tests/test_mundara_growth_vertical.py tests/test_mundara_storyboard.py tests/test_mundara_technology_r2.py
+      - name: Exercise private and public routes at desktop, tablet and mobile widths
+        run: python -m pytest -q tools/ci/test_mundara_a1_browser.py

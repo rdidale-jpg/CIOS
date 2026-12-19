@@ -14,7 +14,7 @@ from pathlib import Path
 from types import MappingProxyType
 
 from . import intelligence_presentation as p, visual_v2
-from .research_intelligence import model
+from .research_intelligence import model, historical_review
 from .research_intelligence.source_import import official_url
 
 POLICY = 'BIE-3/1.0'
@@ -140,9 +140,15 @@ def fingerprint(value):
     return sha256(json.dumps(value,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
 
 
+def _dependency_manifest():
+    try:
+        return json.loads(PINS.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
 def _pins():
-    try:return json.loads(PINS.read_text())
-    except (OSError,ValueError):return {}
+    return _dependency_manifest()
 
 
 @dataclass(frozen=True)
@@ -359,7 +365,13 @@ def agenda(scope,data=None,*,selected=''):
     Public repository candidates only. Private records can never enter this
     projection; future private intelligence requires its existing ACL owner.
     """
-    if scope not in KEYS or not date.fromisoformat(CUTOFF)<=date.today()<=date.fromisoformat(REVIEW_UNTIL):return ()
+    if scope not in KEYS or date.today() < date.fromisoformat(CUTOFF):
+        return ()
+    # Editorial validity is independent of permission to inspect the archived sources.
+    if date.today() > date.fromisoformat(REVIEW_UNTIL) and not historical_review.reviewed(
+        'agenda', fingerprint(_dependency_manifest()), REVIEW_UNTIL, date.today()
+    ):
+        return ()
     rows=[]
     if scope=='uk':
         pins=_pins()
@@ -372,7 +384,7 @@ def agenda(scope,data=None,*,selected=''):
             fact=p.Statement(row['text'],'reported','United Kingdom',basis['growth']['period'],
                 (p.Source(s['title'],s['url'],'Office for National Statistics',s['publication_date'],basis['growth']['period'],locator=s['locator']),),
                 'reviewed_excerpt','existing_frozen_public_view',caveats=('Preliminary volume estimate, subject to revision.',))
-            rows.append(_issue('growth-mix','Services lead the latest UK expansion',
+            rows.append(_issue('growth-mix','Services led UK growth in the three months to September 2026',
                 'Services led the 0.7% UK real GDP expansion in the three months to September 2026; the aggregate does not establish growth in every industry.',
                 (fact,),'The existing GDP release identifies services as the leading contributor; national and sector performance are different scopes.',
                 ('A preliminary national volume measure does not establish productivity improvement, company pain or buying demand.',),

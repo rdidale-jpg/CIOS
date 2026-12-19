@@ -20,13 +20,31 @@ DETAILS = {
     'review': ('Internal review status', 24),
 }
 REVIEW_STATES = ('Draft', 'Ready for review', 'Reviewed')
-SECTIONS = (
+CORE_SECTIONS = (
     ('outcomes', 'Customer outcomes', 'State the problem and the result the customer would judge.', ('problem', 'priority')),
     ('approach', 'Proposed approach', 'Describe the work, boundaries and test of success.', ('decision', 'differentiation')),
     ('proof', 'Evidence and differentiation', 'Record the supporting proof and how alternatives will be assessed.', ('competition', 'differentiation')),
     ('delivery', 'Delivery and commercial assumptions', 'Describe milestones, dependencies and what the commercial model assumes.', ('funding', 'timing')),
     ('blue_sheet', 'Blue Sheet strategy', 'Record private goals, alternatives, influence and actions. Distinguish working assumptions from customer evidence.', ('buyer', 'relationship', 'competition')),
     ('decision', 'Decision and next steps', 'Record the buyer decision, people involved and agreed next conversation.', ('buyer', 'relationship', 'next_action')),
+)
+
+
+SECTIONS = CORE_SECTIONS + (
+    ('shaping', 'Shaping plan and value proposition',
+     'Write the buyer problem you want to test, whose support you need and what would change your mind.', ('problem', 'priority', 'next_action')),
+    ('conversation', 'Executive provocation and letter',
+     'Draft a question and a short letter grounded in the observed issue. Keep claims the customer has yet to confirm visible.', ('buyer', 'relationship')),
+    ('event', 'Stakeholder event design',
+     'Record the purpose, invited roles, evidence to bring and follow-up. Keep invitation and attendance status separate.', ('relationship', 'decision')),
+    ('win_strategy', 'Win strategy and themes',
+     'Write the decision you seek, alternatives the buyer can choose and how you will prove each theme.',
+     ('decision', 'competition', 'differentiation')),
+    ('case_studies', 'Case studies and proof',
+     'Record the comparable customer outcome, the evidence reference and what needs permission before sharing.',
+     ('problem', 'differentiation')),
+    ('pricing_review', 'Pricing assumptions and proposal review',
+     'Record the pricing basis, known inputs and unresolved approvals. Check claims against requirements before the internal review.', ('funding', 'differentiation')),
 )
 
 
@@ -66,8 +84,9 @@ def _save_sections(identifier, version, sections, headers=None):
     pipeline._scope(headers, record, 'commercial_context.edit')
     if record['version'] != version:
         raise pipeline.SalesValidationError('This record changed. Reload before saving your update.')
-    checked = validate_sections(sections)
     previous = record.get('storyboard')
+    retained = {key: value for key, value in (previous or {}).items() if key not in sections}
+    checked = validate_sections({**retained, **sections})
     if checked == (previous or {}):
         raise pipeline.SalesValidationError('No storyboard changes to save.')
     record['storyboard'] = checked
@@ -76,16 +95,30 @@ def _save_sections(identifier, version, sections, headers=None):
 
 
 def submit(identifier, form, headers):
-    names = {key + '_' + field for key, *_ in SECTIONS for field in FIELDS}
-    extras = {key + '_' + field for key, *_ in SECTIONS for field in DETAILS}
-    if not names | {'version', 'csrf'} <= set(form) <= names | extras | {'version', 'csrf'} or any(len(items) != 1 for items in form.values()):
+    required_sections = CORE_SECTIONS
+    allowed_sections = SECTIONS
+    metadata = {'version', 'csrf'}
+    if 'section' in form:
+        selected = form['section']
+        if len(selected) != 1 or selected[0] not in {key for key, *_ in SECTIONS[len(CORE_SECTIONS):]}:
+            raise pipeline.SalesValidationError('Choose an available working draft.')
+        required_sections = allowed_sections = tuple(section for section in SECTIONS if section[0] == selected[0])
+        metadata.add('section')
+    required = {key + '_' + field for key, *_ in required_sections for field in FIELDS}
+    allowed = {key + '_' + field for key, *_ in allowed_sections for field in (*FIELDS, *DETAILS)}
+    if (not required | metadata <= set(form) <= allowed | metadata
+            or any(len(items) != 1 for items in form.values())):
         raise pipeline.SalesValidationError('Submit one complete storyboard form.')
     try:
         version = int(form['version'][0])
     except ValueError as exc:
         raise pipeline.SalesValidationError('Reload before saving your update.') from exc
-    sections = {key: {field: form[key + '_' + field][0] for field in (*FIELDS, *DETAILS)
-                      if key + '_' + field in form} for key, *_ in SECTIONS}
+    sections = {}
+    for key, *_ in SECTIONS:
+        provided = {field: form[key + '_' + field][0] for field in (*FIELDS, *DETAILS)
+                    if key + '_' + field in form}
+        if provided:
+            sections[key] = provided
     _save_sections(identifier, version, sections, headers=headers)
 
 
@@ -190,6 +223,12 @@ def tools(identifier, headers):
             + _reassessment_notice(record) + '<section><h2>Suggested next activity</h2><p>' + recommendation + '</p></section>'
             + '<ul><li>' + x._link(sales + '#qualification', 'Edit qualification') + '</li><li>'
             + x._link(route + '#blue_sheet', 'Work on Blue Sheet strategy') + '</li><li>'
+            + x._link(route + '#draft-shaping', 'Develop the shaping plan and value proposition') + '</li><li>'
+            + x._link(route + '#draft-conversation', 'Draft an executive letter') + '</li><li>'
+            + x._link(route + '#draft-event', 'Plan a stakeholder event') + '</li><li>'
+            + x._link(route + '#draft-win_strategy', 'Develop win strategy and themes') + '</li><li>'
+            + x._link(route + '#draft-case_studies', 'Record case-study evidence') + '</li><li>'
+            + x._link(route + '#draft-pricing_review', 'Review pricing assumptions') + '</li><li>'
             + x._link(route, 'Open proposal storyboard') + f' · {saved} sections with draft text</li><li>'
             + x._link(route + '/export', 'Export saved draft') + '</li>' + research
             + '<li>' + x._link(sales, 'Explore opportunity and evidence') + '</li></ul></main>')
@@ -213,14 +252,24 @@ def page(identifier, headers, error=''):
     route = url(identifier)
     sales = '/flora/sales/' + identifier
     links = [(key, label) for key, label, *_ in SECTIONS]
-    navigation = ''.join(x._link('#'+key, label) for key, label in links)
-    sections = ''.join(_section(*section, record, editable) for section in SECTIONS)
+    core_keys = {key for key, *_ in CORE_SECTIONS}
+    navigation = ''.join(x._link('#' + (key if key in core_keys else 'draft-' + key), label) for key, label in links)
+    sections = ''.join(_section(*section, record, editable) for section in CORE_SECTIONS)
     if editable:
         sections = (f'<form class="storyboard-form" action="{route}/save" method="post">'
                     f'<input type="hidden" name="version" value="{record["version"]}">'
                     + sections + '<p><button type="submit">Save storyboard</button></p></form>')
     else:
         sections = '<p>Read-only workspace access.</p>' + sections
+    for section in SECTIONS[len(CORE_SECTIONS):]:
+        key, label, *_ = section
+        content = _section(*section, record, editable)
+        if editable:
+            content = (f'<form class="storyboard-form" action="{route}/save" method="post">'
+                       f'<input type="hidden" name="version" value="{record["version"]}">'
+                       f'<input type="hidden" name="section" value="{key}">'
+                       + content + '<p><button type="submit">Save working draft</button></p></form>')
+        sections += f'<details id="draft-{key}"><summary>{label}</summary>{content}</details>'
     error_message = '<p role="alert">' + escape(error) + '</p>' if error else ''
     desk = x._desk(
         'Review the proposal against saved qualification.', 'A named owner and source make the reasoning reviewable.',
@@ -248,7 +297,7 @@ def page(identifier, headers, error=''):
     <p>Section owners are working labels. References are entered by the workspace and require review before sharing.</p>
     <p><strong>Suggested next activity</strong> {recommendation} {research_link}</p>
     {_reassessment_notice(record)}{_blue_sheet(record)}{error_message}{sections}</main>{desk}</div>"""
-    return x._document('Proposal storyboard', body, '/mundara/opportunities', warm=True)
+    return x._document('Proposal storyboard', body, '/mundara/opportunities', warm=True, growth_url='/mundara/workspace/growth')
 
 
 def export(identifier, headers):

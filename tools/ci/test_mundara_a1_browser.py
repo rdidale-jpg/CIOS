@@ -1,0 +1,149 @@
+from http.server import ThreadingHTTPServer
+from threading import Thread
+from shutil import which
+import ssl
+import subprocess
+
+import pytest
+from playwright.sync_api import sync_playwright
+from cios.applications.flora.web.app import FloraWebHandler
+from tests.test_mundara_colleague_alpha import actor, authority, provider
+
+
+@pytest.mark.parametrize('engine', ['chromium', 'webkit'])
+def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
+    from cios.applications.flora import sales_pipeline
+
+    record = sales_pipeline.create_opportunity(
+        'lloyds',
+        values={'title': 'Local selection', 'problem': 'Unverified local test only'},
+        headers=actor[3],
+    )
+    server = ThreadingHTTPServer(('127.0.0.1', 0), FloraWebHandler)
+    key, crt = tmp_path / 'key', tmp_path / 'cert'
+    subprocess.run(
+        [
+            'openssl',
+            'req',
+            '-x509',
+            '-newkey',
+            'rsa:2048',
+            '-nodes',
+            '-subj',
+            '/CN=localhost',
+            '-keyout',
+            str(key),
+            '-out',
+            str(crt),
+            '-days',
+            '1',
+        ],
+        capture_output=True,
+        check=True,
+    )
+    tls = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+    tls.load_cert_chain(crt, key)
+    server.socket = tls.wrap_socket(server.socket, server_side=True)
+    Thread(target=server.serve_forever, daemon=True).start()
+    base = f'https://localhost:{server.server_port}'
+    monkeypatch.setenv('FLORA_PUBLIC_ORIGIN', base)
+    try:
+        with sync_playwright() as p:
+            browser = getattr(p, engine).launch(
+                **({'executable_path': which('chromium')} if engine == 'chromium' and which('chromium') else {})
+            )
+
+            def session(width, height):
+                return browser.new_page(
+                    viewport={'width': width, 'height': height},
+                    has_touch=width < 1200,
+                    ignore_https_errors=True,
+                )
+
+            for width, height in ((1440, 900), (834, 1194), (1194, 834), (390, 844)):
+                page = session(width, height)
+                page.set_default_timeout(8000)
+                nav = page.get_by_role('navigation', name='Primary', exact=True)
+
+                def visit(path):
+                    assert page.goto(base + path, wait_until='domcontentloaded', timeout=30000).status == 200
+                    assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
+
+                visit('/mundara/uk')
+                assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                assert page.goto(base + '/mundara/twins').status == 403
+                page.context.add_cookies(
+                    [
+                        dict(name=k, value=v, url=base + '/', secure=True)
+                        for k, v in (pair.split('=', 1) for pair in actor[3]['Cookie'].split('; '))
+                    ]
+                )
+                visit('/mundara/twins')
+                assert nav.locator('a').all_text_contents() == [
+                    'News',
+                    'Explore',
+                    'My Profile',
+                    'My Opportunities',
+                    'Sign out',
+                ]
+                sector = page.locator('#commercial-quality > details', has_text='Energy & Utilities').first
+                sector.locator('summary').first.click()
+                sector.locator('summary', has_text='Market evidence').first.click()
+                sector.locator('summary', has_text='Watch for a decision').first.click()
+                assert sector.locator('[data-review="grid-h127-projects"]').is_visible()
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                nav.get_by_text('My Opportunities', exact=True).click()
+                page.wait_for_url('**/workspace/growth*')
+                assert page.locator('h1').first.inner_text() == 'My Opportunities'
+                for stage in ('Foresight', 'Discover', 'Shape', 'Pursue', 'Close'):
+                    assert page.get_by_role('link', name=f'Open {stage}', exact=True).first.is_visible()
+                page.get_by_role('link', name='Open Foresight', exact=True).click()
+                page.locator('a[href*="enterprise=lloyds"][href*="view=foresight"]').first.click()
+                assert page.get_by_text('Can Lloyds modernise platforms', exact=False).first.is_visible()
+                assert page.get_by_role('heading', name='Enterprise capability map').is_visible()
+                page.get_by_role('link', name='Quantum readiness and use cases').click()
+                assert page.get_by_role('heading', name='Lloyds Banking Group · Quantum portfolio').is_visible()
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                page.get_by_role('link', name='Future blueprints').click()
+
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                page.get_by_role('link', name='Review signals and offer fit').click()
+                assert page.get_by_role('heading', name='Signal radar').is_visible()
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                visit('/mundara/workspace/growth')
+
+                chooser = page.locator('#choose-opportunity')
+                chooser.get_by_text('My saved pursuits', exact=False).first.click()
+                chooser.get_by_role('link', name='Local selection', exact=False).click()
+                page.wait_for_url('**/pursuits/' + record['id'] + '/storyboard?view=tools')
+                visit('/mundara/workspace/growth')
+                chooser.locator('summary').nth(1).click()
+                if chooser.locator('details').nth(1).locator('a').count():
+                    chooser.locator('details').nth(1).locator('a').first.click()
+                    page.locator('summary', has_text='Sources and scope').first.click()
+                    assert 'ocds-h6vhtk-' in page.locator('main').inner_text()
+                for view in ('shape', 'pursue', 'close'):
+                    for index in range(3):
+                        visit(f'/mundara/workspace/growth?view={view}&focus={index}')
+                        metric = page.locator('.phase-metric[aria-current="true"] strong')
+                        assert metric.count() == 1
+                        if (view, index) in {('shape', 0), ('shape', 1), ('close', 0)}:
+                            assert page.locator('article[data-review]').count() == int(metric.inner_text())
+                visit('/mundara/workspace/growth?view=shape&focus=0')
+                page.locator('select[name="industry"]').select_option('Energy & Utilities')
+                page.get_by_role('button', name='Apply filters').click()
+                page.get_by_text('No qualifying records', exact=False).first.wait_for()
+                assert page.locator('article[data-review]').count() == 0
+                assert page.locator('.phase-metric[aria-current="true"] strong').inner_text() == '0'
+                assert len(sales_pipeline.list_opportunities(headers=actor[3])) == 1
+                if width == 390:
+                    nav.get_by_text('Sign out', exact=True).click()
+                    page.get_by_role('button', name='Sign out').click()
+                    visit('/')
+                    assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                    assert page.goto(base + '/mundara/workspace/growth').status == 403
+                page.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()

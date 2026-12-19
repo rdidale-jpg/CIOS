@@ -7,9 +7,10 @@ from html import escape
 from urllib.parse import urlencode
 
 from . import mundara_r2_breadth, mundara_r2_customers, mundara_r2_economics, mundara_r2_platforms, mundara_r2_services
+from . import mundara_r22
 from .research_intelligence import technology
 
-BATCHES = (mundara_r2_services, mundara_r2_platforms, mundara_r2_customers, mundara_r2_breadth, mundara_r2_economics)
+BATCHES = (mundara_r2_services, mundara_r2_platforms, mundara_r2_customers, mundara_r2_breadth, mundara_r2_economics, mundara_r22)
 TECH = '/mundara/uk/technology'
 
 
@@ -62,17 +63,17 @@ def investigations(subject, offers=(), *, only_matches=False):
     """Join an eligible offer and a dated relationship on its reviewed capability."""
     from . import mundara_experience as x
 
-    available = defaultdict(list)
-    for offer in offers:
-        available[offer.archetype].append(offer)
+    from .mundara_assurance import match as supported
+    offers = tuple(offers)
     cards = []
-    for (_, provider, customer, customer_slug, _, status, capability, question), fact in live_relationships(subject):
+    for role, fact in live_relationships(subject):
+        _, provider, customer, customer_slug, _, status, _, question = role
         provider_url = provider_path(provider)
         customer_text = _customer_link(customer_slug, customer)
-        options = available.get(capability, ())
+        options = [offer for offer in offers if supported(role, offer)]
         if only_matches and not options:
             continue
-        match = ('<p>Relevant researched offers: ' + ', '.join(escape(offer.name) for offer in options) + '.</p>') if options else ''
+        match = ('<p>Capability references · ' + ', '.join(escape(offer.name) for offer in options) + '.</p>') if options else ''
         cards.append(f'<article><h3>{escape(fact["title"])}</h3><p>{customer_text} · '
                      f'{x._link(provider_url, x.PLACES[provider_url].title)} · {escape(status)}</p>'
                      f'<p>{escape(fact["summary"])}</p>{match}<p>{escape(question)}</p>'
@@ -99,7 +100,7 @@ def industry_opportunities():
              'An existing delivery relationship may limit the scope for another supplier.</p>')
     if not groups:
         return '<section><h2>Technology programme investigations</h2><p>No current evidence is available.</p></section>'
-    items = ''.join(f'<details><summary>{escape(district)} · {len(records)} research leads</summary>'
+    items = ''.join(f'<details><summary>{escape(district)} · {len(records)} documented roles</summary>'
                     '<ul>' + ''.join(records) + '</ul></details>' for district, records in sorted(groups.items()))
     return '<section><h2>Technology programme investigations</h2>' + intro + items + '</section>'
 
@@ -149,7 +150,8 @@ def dashboard():
     current = {fact['id']: fact for _, facts in inventory for fact in facts if fact['id'].startswith('r2-')}
     supported = sum(any(fact['id'] in current for fact in facts) for _, facts in inventory)
     reviewed_ids = {row[0] for group in ROWS.values() for row in group}
-    matters = sum(1 for _ in live_relationships())
+    relationship_roles = [row for row, _ in live_relationships()]
+    organisation_pairs = {(row[1], row[3] or row[2].casefold()) for row in relationship_roles}
     offers = sum(len(available(row['key'])) for row, _ in inventory)
     economy = published_evidence('uk-digital-sector', include_r2=True)
     revisions = {fact['revision']: fact['retrieved'] for fact in (*current.values(), *economy)}
@@ -157,8 +159,9 @@ def dashboard():
     overdue = sum((date.today() - date.fromisoformat(retrieved)).days > 90 for retrieved in revisions.values())
     result = (f'<h2 id="r2">UK Technology · R2</h2><p>80 retained provider entries. '
               f'{researched} with new research · {supported} with current R2 findings · '
-              f'{native} native views · {offers} current researched offers · {matters} current relationships. '
+              f'{native} native views · {offers} current researched offers · {len(relationship_roles)} current relationship roles across {len(organisation_pairs)} supplier–customer pairs. '
               'R1 had three native Technology views and eight researched offers. '
+              'A supplier–customer pair can cover several programmes, and one programme can involve several suppliers. '
               'These figures describe research coverage and do not establish canonical acceptance.</p>'
               f'<p>{len(reviewed_ids)} reviewed R2 findings in the release inventory · {len(current)} current provider '
               f'findings · {len(economy)} current industry findings · {len(reviewed_sources)} reviewed Source revisions · '
@@ -177,7 +180,10 @@ def dashboard():
                    f'{sum(bool(facts) for facts in cohort)} with current findings · '
                    f'{sum("finance" in domains for domains in topics)} with reported economics · '
                    f'{sum("partners" in domains for domains in topics)} with partner or customer evidence</li>')
-    result += '</ul>'
+    depth = sum(len({fact['topic'] for fact in facts}) >= 4 for row, facts in inventory if row['key'] in priority)
+    union = set(current) | {fact['id'] for fact in economy}
+    result += (f'</ul><p>{depth} of {len(priority)} priority providers with at least four topics. '
+               f'{len(union)} distinct current findings across providers and industry after shared claims are counted once.</p>')
     categories = Counter(row['primary_group'] for row, _ in inventory)
     for category, count in categories.items():
         result += f'<details><summary>{escape(category)} · {count} entries</summary><ul>'
