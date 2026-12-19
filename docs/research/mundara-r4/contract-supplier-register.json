@@ -1,0 +1,759 @@
+{
+  "record_type": "r4-contract-and-supplier-candidate-register",
+  "status": "research only; primary previews not original-byte capture; no canonical identity or admission",
+  "inspection_date": "2026-12-19",
+  "contract_chains_and_allocated_programmes": [
+    {
+      "id": "synergy-shared-services",
+      "buyer_scope": "DWP-led Synergy cluster (DWP, Defra, MoJ, Home Office)",
+      "scope": "Shared HR, finance and commercial operating model",
+      "stage": "allocated; separate technology and BPS contracts, incumbent transition",
+      "evidence_sources": [
+        "https://hansard.parliament.uk/commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentForWorkAndPensionsSynergyContract"
+      ],
+      "roles": [
+        {
+          "supplier": "IBM",
+          "role": "Technology and SI consortium member",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Deloitte",
+          "role": "Technology and SI consortium member",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Oracle",
+          "role": "Technology consortium and SaaS ERP",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Capita",
+          "role": "BPS provider; minister confirmed signed 2 March 2026",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Shared Services Connected Ltd (SSCL)",
+          "role": "Incumbent shared services; wholly owned by Sopra Steria per minister",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Track transition milestones and hub-owned work; check separate unallocated order or contract. Do not multiply roles by four departments.",
+      "technology_award_date": "2024-08-30",
+      "bps_signed_date": "2026-03-02",
+      "reported_service_population_approx": 250000,
+      "source_locator": "ministerial statement 17 November 2026"
+    },
+    {
+      "id": "nhse-fdp",
+      "buyer_scope": "NHS England",
+      "scope": "Federated Data Platform",
+      "stage": "allocated; initial term renewal decision to monitor",
+      "evidence_sources": [
+        "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/",
+        "https://www.england.nhs.uk/long-read/federated-data-platform-update/"
+      ],
+      "roles": [
+        {
+          "supplier": "Palantir Technologies",
+          "role": "Consortium lead",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Accenture",
+          "role": "Consortium participant",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "PwC",
+          "role": "Consortium participant",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Carnall Farrar",
+          "role": "Consortium participant",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "NECS",
+          "role": "Consortium participant",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Verify extension decision, future contracting authority and solution exchange packages; no inference of displacement.",
+      "award_month": "2023-11",
+      "start_month": "2024-03",
+      "initial_end_month": "2027-03",
+      "potential_final_end_month": "2031-03",
+      "source_locator": "contract explainer: supplier selection, timings and government position"
+    },
+    {
+      "id": "mod-enterprise-analytics",
+      "buyer_scope": "Ministry of Defence",
+      "scope": "Enterprise analytics licensing and support",
+      "stage": "signed contract; allocated; renewal watch",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/083874-2025/PDF",
+        "https://www.find-tender.service.gov.uk/Notice/006344-2026/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "PALANTIR TECHNOLOGIES UK, LTD.",
+          "role": "Named contracting supplier, Companies House 07042994",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Track public contractual renewal or separately procured services only.",
+      "ocid": "ocds-h6vhtk-05f7e9",
+      "value_gbp_ex_vat": 240600000,
+      "signed": "2025-12-30",
+      "start": "2026-04-01",
+      "end": "2029-03-31",
+      "source_locator": "UK7 pp.1–2, supplier identity p.5"
+    },
+    {
+      "id": "dwp-future-debt",
+      "buyer_scope": "DWP",
+      "scope": "SaaS debt management and migration support",
+      "stage": "later award signal in mirror; official award notice not retrieved; withhold open status",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/000698-2026/PDF",
+        "https://opencontracts.uk/contract/future-debt-solution-051b05",
+        "https://www.stotles.com/tenders/2026/W48/future-debt-solution"
+      ],
+      "roles": [
+        {
+          "supplier": "Netcompany",
+          "role": "Mirror-reported intended awardee",
+          "state": "unverified discovery lead; not an admitted supplier role"
+        }
+      ],
+      "commercial_next_check": "Retrieve original UK6 112210-2026 and any UK7; separate award intention from signature and downstream work.",
+      "ocid": "ocds-h6vhtk-051b05",
+      "initial_tender_estimate_gbp_ex_vat": 47000000,
+      "max_tender_estimate_gbp_ex_vat": 79800000,
+      "mirror_reported_award_notice": "2026-11-26",
+      "mirror_max_gbp_ex_vat": 72877500,
+      "unretrieved_primary_url": "https://www.find-tender.service.gov.uk/Notice/112210-2026"
+    },
+    {
+      "id": "dwp-conversational-ai",
+      "buyer_scope": "DWP",
+      "scope": "Conversational AI contact steering",
+      "stage": "mirror reports terminated; official cancellation not retrieved; withhold open status",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/000007-2026/PDF",
+        "https://tendernotify.co.uk/tenders/234183"
+      ],
+      "roles": [],
+      "commercial_next_check": "Retrieve UK12/termination original; investigate the distinct cross-government voice capability and actual accountable buyer without treating this as live.",
+      "ocid": "ocds-h6vhtk-0547fa",
+      "historical_estimate_gbp_ex_vat": 19500000,
+      "mirror_reported_termination_date": "2026-11-05",
+      "unretrieved_primary_url": "https://www.find-tender.service.gov.uk/Notice/105091-2026"
+    },
+    {
+      "id": "hmrc-crm",
+      "buyer_scope": "HMRC",
+      "scope": "Enterprise CRM platform",
+      "stage": "historic plan/tender; current stage unresolved; retained HMRC human-validation hold",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/036824-2025/PDF",
+        "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=MAY621125"
+      ],
+      "roles": [],
+      "commercial_next_check": "Retrieve latest tender/award and distinct intelligent client/SI procurements. Do not waive v2.54/v2.55 hold.",
+      "ocid": "ocds-h6vhtk-050568",
+      "historical_estimate_gbp_ex_vat": 2000000000
+    },
+    {
+      "id": "hmrc-ccaas",
+      "buyer_scope": "HMRC",
+      "scope": "Contact centre platform and implementation",
+      "stage": "mirror indicates a signed single contract; official UK7 not retrieved; HMRC hold",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/024333-2025/PDF",
+        "https://opencontracts.uk/contract/hmrc-contact-centre-as-a-service-ccaas-05085d"
+      ],
+      "roles": [
+        {
+          "supplier": "Capgemini UK PLC",
+          "role": "Mirror-reported awardee",
+          "state": "unverified discovery lead; not an admitted supplier role"
+        }
+      ],
+      "commercial_next_check": "Retrieve original UK7 and redacted contract, reconcile duplicate publication. Do not double-count £500m; no supplier product inferred.",
+      "ocid": "ocds-h6vhtk-05085d",
+      "historical_estimate_gbp_ex_vat": 500000000,
+      "mirror_single_contract_value_gbp_ex_vat": 500000000,
+      "unretrieved_primary_urls": [
+        "https://www.find-tender.service.gov.uk/Notice/051827-2026",
+        "https://www.find-tender.service.gov.uk/Notice/080494-2026"
+      ],
+      "identity_hold": "HMRC validation required"
+    },
+    {
+      "id": "ho-ctb-siam",
+      "buyer_scope": "Home Office",
+      "scope": "Crossing the Border service integration and management",
+      "stage": "historic F02 contract notice; award/stage refresh required",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/033814-2024/PDF"
+      ],
+      "roles": [],
+      "commercial_next_check": "Resolve buyer's successor contract, scope and transition timing; no open competition claim.",
+      "ocid": "ocds-h6vhtk-04addf",
+      "historic_estimate_gbp_ex_vat": 25000000
+    },
+    {
+      "id": "ho-protective-monitoring-exit",
+      "buyer_scope": "Home Office",
+      "scope": "Historical protective monitoring transition",
+      "stage": "UK6 award intent; stated estimated end elapsed",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/081214-2025/PDF",
+        "https://www.find-tender.service.gov.uk/Notice/085967-2025/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "IBM UK Ltd",
+          "role": "Named intended supplier in UK6",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Check signed contract and any subsequent revision; no incumbent beyond stated scope.",
+      "ocid": "ocds-h6vhtk-05f22c",
+      "uk5_value_gbp_ex_vat": 261000,
+      "uk6_value_gbp_ex_vat": 337664.64,
+      "estimated_end": "2026-05-30",
+      "contradiction": "UK6 predecessor description differs from original UK5 value; retain both, count one notice chain."
+    },
+    {
+      "id": "ea-telemetry",
+      "buyer_scope": "Environment Agency",
+      "scope": "Legacy telemetry system support",
+      "stage": "UK5 intended direct award; elapsed base term, extension unverified",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/043453-2025/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "Schneider Electric",
+          "role": "Intended support contractor",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Ovarro",
+          "role": "Existing system provider mentioned; not the same support contract",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Retrieve UK7 and actual extension; reconcile successor service ownership.",
+      "ocid": "ocds-h6vhtk-05670d",
+      "value_gbp_ex_vat": 400000,
+      "estimated_base_end": "2026-03-31",
+      "estimated_option_end": "2027-03-31",
+      "contradiction": "Narrative and structured estimated start dates differ."
+    },
+    {
+      "id": "dsit-dvs-register",
+      "buyer_scope": "Historical DSIT buyer",
+      "scope": "Digital Verification Service Register public beta",
+      "stage": "UK5 proposed award; estimated term elapsed; agency identity and contract transfer unresolved",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/076245-2025/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "EY LLP",
+          "role": "Named intended supplier and existing delivery role",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Resolve legal buyer, template historic BEIS wording, updated DSIT/GDS/OfDIA ownership and UK7.",
+      "ocid": "ocds-h6vhtk-05e6ca",
+      "value_gbp_ex_vat": 833333,
+      "estimated_end": "2026-06-09"
+    },
+    {
+      "id": "nh-kportal",
+      "buyer_scope": "National Highways",
+      "scope": "K-Portal licence renewal",
+      "stage": "signed contract; renewal watch, small licence",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/017277-2026/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "Survey Supplies Limited t/a KOREC",
+          "role": "Named licence supplier",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Confirm renewal mechanism, actual demand and whether a competitive route exists.",
+      "ocid": "ocds-h6vhtk-065b0c",
+      "value_gbp_ex_vat": 350000,
+      "signed": "2026-02-25",
+      "end": "2028-03-01"
+    },
+    {
+      "id": "nh-miro",
+      "buyer_scope": "National Highways",
+      "scope": "Miro collaborative tooling",
+      "stage": "signed contract; renewal watch, small licence",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/071339-2025/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "RealtimeBoard Inc., dba Miro",
+          "role": "Named licence supplier",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Confirm renewal terms and competitive route; no strategic deal claim.",
+      "ocid": "ocds-h6vhtk-05db2d",
+      "value_gbp_ex_vat": 32000,
+      "signed": "2025-11-05",
+      "end": "2027-11-10"
+    },
+    {
+      "id": "nh-jira",
+      "buyer_scope": "National Highways",
+      "scope": "JIRA software licence renewal",
+      "stage": "signed contract; renewal watch, small licence",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/031733-2025/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "Eficode Limited",
+          "role": "Named licence supplier; distinguish from product owner",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Confirm subsequent notices and actual renewal requirement.",
+      "ocid": "ocds-h6vhtk-05472f",
+      "value_gbp_ex_vat": 33086.7,
+      "signed": "2025-06-02",
+      "end": "2027-06-26"
+    },
+    {
+      "id": "dft-attune",
+      "buyer_scope": "Department for Transport",
+      "scope": "ATTUne software",
+      "stage": "signed per older UK7 version; refresh latest before expiry watch",
+      "evidence_sources": [
+        "https://www.find-tender.service.gov.uk/Notice/001975-2026/PDF"
+      ],
+      "roles": [
+        {
+          "supplier": "Bellvedi Limited",
+          "role": "Named software supplier in old notice",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Check newer notice version and actual expiry; small licence, not strategic deal.",
+      "ocid": "ocds-h6vhtk-060300",
+      "historic_value_gbp_ex_vat": 57876,
+      "signed_as_reported": "2026-01-08",
+      "end_as_reported": "2027-01-08"
+    },
+    {
+      "id": "defra-fhas",
+      "buyer_scope": "Defra DDTS six-body scope (see intake)",
+      "scope": "Future hosting and associated services",
+      "stage": "UK6 award intention, not signed in inspected record",
+      "evidence_sources": [
+        "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=NOV679723&catID="
+      ],
+      "roles": [
+        {
+          "supplier": "IBM United Kingdom Limited",
+          "role": "Named intended supplier",
+          "state": "publisher-reported role; legal identity not bound"
+        }
+      ],
+      "commercial_next_check": "Check signed record and separately funded demand; application transformation/migration excluded from stated scope, not necessarily unallocated.",
+      "ocid": "ocds-h6vhtk-051e88",
+      "value_gbp_ex_vat": 156036387.43,
+      "estimated_end": "2031-12-02",
+      "estimated_option_end_year": 2033
+    },
+    {
+      "id": "defra-adms",
+      "buyer_scope": "Defra",
+      "scope": "Application Development Maintenance and Support Plus",
+      "stage": "supplier-reported allocated scope; remaining two awards require primary verification",
+      "evidence_sources": [
+        "https://www.kainos.com/insights/news/kainos-and-defras-digital-first-ambitions",
+        "https://www.winacontract.co.uk/contracts/615255",
+        "https://reyda.ai/tenders/2026/W26/application-development-maintenance-and-support-adms-plus-equal-experts-5722798e",
+        "https://bidsonar.com/contracts/95XenBrgnmEjK7PMi8lX2"
+      ],
+      "roles": [
+        {
+          "supplier": "Kainos",
+          "role": "Supplier-reported award; same role as retained R2, not a second role",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "TPXimpact",
+          "role": "Named in Kainos partner ecosystem; workshare unverified",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Envitia",
+          "role": "Named in Kainos partner ecosystem; workshare unverified",
+          "state": "publisher-reported role; legal identity not bound"
+        },
+        {
+          "supplier": "Equal Experts UK Limited",
+          "role": "Mirror-reported awardee",
+          "state": "unverified discovery lead; not an admitted supplier role"
+        },
+        {
+          "supplier": "i10",
+          "role": "Mirror-reported awardee",
+          "state": "unverified discovery lead; legal entity and original award unverified"
+        }
+      ],
+      "commercial_next_check": "Verify three separate original records, contract ceilings, work packages and supplier workshare. No fresh opportunity for allocated scope.",
+      "reported_kainos_ceiling_gbp": 150000000,
+      "reported_term": "4+1 years",
+      "dedup": "Kainos retained R2 role counted once"
+    }
+  ],
+  "retained_r2_role_references": [
+    {
+      "retained_relationship_id": "r2-platform-snow-defra-hr-programme",
+      "supplier": "servicenow",
+      "buyer_scope": "Defra",
+      "retained_evidence_id": "r2-platform-snow-defra-hr-case",
+      "bounded_role": "Supplier case reports in-service cross-body workflows; exact legal and agency scope, pricing and expiry unverified.",
+      "offer_reference": "software-01",
+      "next_check": "Which agency deployments and service operations fall within the managed platform’s current scope?",
+      "source": {
+        "document_id": "r2-platform-snow-defra-hr",
+        "publisher": "ServiceNow",
+        "url": "https://www.servicenow.com/customers/defra-hrsd.html",
+        "title": "Defra service platform case",
+        "published": null,
+        "period": "Undated customer case inspected",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "375a9f7d93211b28aa8fdea76fd1c803afca5a07bdd362c2d84c0d3a054be163",
+        "locator": "Protecting citizens through automation and products list"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-platform-snow-defra-training-programme",
+      "supplier": "servicenow",
+      "buyer_scope": "Defra",
+      "retained_evidence_id": "r2-platform-snow-defra-training-case",
+      "bounded_role": "Reported workforce enablement programme. No supplier selection, placement terms or future cohort scope inferred.",
+      "offer_reference": "",
+      "next_check": "Which capabilities stay internal and what would lead to a separately approved external service?",
+      "source": {
+        "document_id": "r2-platform-snow-defra-training",
+        "publisher": "ServiceNow",
+        "url": "https://www.servicenow.com/customers/defra-servicenow-university.html",
+        "title": "Defra RiseUp workforce programme",
+        "published": null,
+        "period": "Undated customer training case inspected",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "ea8e405f949041cb82d8b2de411efeca8630c532e8514771f12dd1461d9ae931",
+        "locator": "Resourcing challenges and graduate outcomes"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-equal-experts-hmrc",
+      "supplier": "equal-experts",
+      "buyer_scope": "HMRC",
+      "retained_evidence_id": "r2-service-equal-hmrc-hmrc",
+      "bounded_role": "Supplier case study of an existing platform extended with several providers; role and financial terms unconfirmed.",
+      "offer_reference": "data-02",
+      "next_check": "Which delivery activities and commercial dates can HMRC or procurement disclosures corroborate?",
+      "source": {
+        "document_id": "r2-service-equal-hmrc",
+        "publisher": "Equal Experts",
+        "url": "https://www.equalexperts.com/case-study/how-equal-experts-helped-hmrc-safely-deepen-its-use-of-ai-with-built-in-cost-control/",
+        "title": "Equal Experts’ HMRC generative AI landing zone case study",
+        "published": null,
+        "period": "March 2026 launch described in supplier case study",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "d9fcdd81408a7cf25e8829cf019e2905c09ee947e83fc5218950b2c26db6d1f5",
+        "locator": "Keeping data secure; costs and token usage; March 2026 launch"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-version1-cafcass-case",
+      "supplier": "version-1",
+      "buyer_scope": "Cafcass",
+      "retained_evidence_id": "r2-service-version1-cafcass-case",
+      "bounded_role": "Supplier-reported proof of concept; production rollout not verified.",
+      "offer_reference": "data-02",
+      "next_check": "Who approves letters, how are language and accessibility tested, and was the proof authorised for production?",
+      "source": {
+        "document_id": "r2-service-version1-cafcass-case",
+        "publisher": "Version 1",
+        "url": "https://www.version1.com/case-studies/transforming-communication-for-better-child-and-family-support-with-cafcass/",
+        "title": "Version 1 describes Cafcass proof of concept for accessible letters",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "7e30dd467f825680f1f0af0e30a28bcd75c1c86e0708940913c121aee11a9c7c",
+        "locator": "The challenge and Scribe proof of concept"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-version1-national-highways",
+      "supplier": "version-1",
+      "buyer_scope": "National Highways",
+      "retained_evidence_id": "r2-service-version1-national-highways",
+      "bounded_role": "Supplier-reported award with customer quote; current terms unverified.",
+      "offer_reference": "managed-01",
+      "next_check": "What exact buyer entity and contract identifier confirm the term, ceiling and supplier obligations?",
+      "source": {
+        "document_id": "r2-service-version1-national-highways",
+        "publisher": "Version 1",
+        "url": "https://www.version1.com/case-studies/national-highways-and-version-1/",
+        "title": "Version 1 reports a National Highways cloud managed-services award",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "821d9b2a1629d1baf93d25d0de3515b658a3743aa3977971e80a52a0daf4e56a",
+        "locator": "Challenge and contract award sections"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-dxc-post-office",
+      "supplier": "dxc",
+      "buyer_scope": "Post Office",
+      "retained_evidence_id": "r2-service-dxc-post-office",
+      "bounded_role": "Supplier-reported completed rollout; customer delivery statement quoted.",
+      "offer_reference": "workplace-01",
+      "next_check": "What counter-device support and service continuity obligations remain under the current arrangements?",
+      "source": {
+        "document_id": "r2-service-dxc-post-office",
+        "publisher": "DXC Technology",
+        "url": "https://dxc.com/insights/customer-stories/uk-post-office-digital-transformation",
+        "title": "DXC reports deployment of updated Post Office branch technology",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "9e0818c66743411cb49624707e77e3765d0f6316d3639e738daf082fca0b6cee",
+        "locator": "Modernising technology and delivery sections"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-node4-acas-case",
+      "supplier": "node4",
+      "buyer_scope": "Acas",
+      "retained_evidence_id": "r2-service-node4-acas-case",
+      "bounded_role": "Supplier-reported delivery and historical G-Cloud extension.",
+      "offer_reference": "software-01",
+      "next_check": "What customer or procurement source establishes the current support agreement and route?",
+      "source": {
+        "document_id": "r2-service-node4-acas-case",
+        "publisher": "Node4",
+        "url": "https://node4.co.uk/case-studies/acas",
+        "title": "Node4 describes modernising Acas conciliation case management",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "a41f7077e92e2048b788e81970e31bf3b555d59102c76018ef3529d31cf27795",
+        "locator": "The solution and results"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-kainos-defra-ipaffs",
+      "supplier": "kainos",
+      "buyer_scope": "Defra",
+      "retained_evidence_id": "r2-service-kainos-defra-ipaffs",
+      "bounded_role": "Supplier account of delivery with attributed customer leadership statement.",
+      "offer_reference": "data-01",
+      "next_check": "Which inspection data, operating authorities and service standards remain within the delivered platform?",
+      "source": {
+        "document_id": "r2-service-kainos-defra-ipaffs",
+        "publisher": "Kainos",
+        "url": "https://www.kainos.com/insights/news/defra-award-win-news-2025",
+        "title": "Kainos describes Defra’s Azure-based border inspection platform",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "e236a59af3195dd320fe687d9a532ef1fc0149ab4432d3a829e8bd77a17b0169",
+        "locator": "Project account and Defra delivery director statement"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-kainos-defra-adms",
+      "supplier": "kainos",
+      "buyer_scope": "Defra",
+      "retained_evidence_id": "r2-service-kainos-defra-adms",
+      "bounded_role": "Supplier-reported award with duration and ceiling; customer-side scope needs corroboration.",
+      "offer_reference": "managed-02",
+      "next_check": "Which award notice, work packages and subcontract boundaries establish the services actually committed?",
+      "source": {
+        "document_id": "r2-service-kainos-defra-adms",
+        "publisher": "Kainos",
+        "url": "https://www.kainos.com/insights/news/kainos-and-defras-digital-first-ambitions",
+        "title": "Kainos reports a Defra application development and maintenance award",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "02bff096ae311dad41b5625a4e6727867c01fb25f4b664b684e4aa785ba1e00e",
+        "locator": "Announcement and About the contract"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-kainos-national-highways-lab",
+      "supplier": "kainos",
+      "buyer_scope": "National Highways",
+      "retained_evidence_id": "r2-service-kainos-national-highways-lab",
+      "bounded_role": "Supplier-reported selection with a named delivery partner; current status unverified.",
+      "offer_reference": "data-01",
+      "next_check": "Where do Kainos and Arup responsibilities meet, and which deliverables were subsequently accepted?",
+      "source": {
+        "document_id": "r2-service-kainos-national-highways-lab",
+        "publisher": "Kainos",
+        "url": "https://www.kainos.com/insights/news/national-highways-selects-kainos-as-data-science-partner-for-digital-lab",
+        "title": "Kainos and Arup were named in a National Highways Digital Lab relationship",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "63379aeea67734dbb4a2d561a614bba4bc880e2dc9329728b424b6bade5989d1",
+        "locator": "Project announcement"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-kainos-dft-street-manager",
+      "supplier": "kainos",
+      "buyer_scope": "Department for Transport",
+      "retained_evidence_id": "r2-service-kainos-dft-street-manager",
+      "bounded_role": "Supplier-reported service launch; contractual continuity and terms unverified.",
+      "offer_reference": "data-01",
+      "next_check": "Who now operates each service, and which local-authority interfaces sit outside the central contract?",
+      "source": {
+        "document_id": "r2-service-kainos-dft-street-manager",
+        "publisher": "Kainos",
+        "url": "https://www.kainos.com/insights/news/kainos-and-department-for-transport-partner-to-revolutionise-roadworks-across-england",
+        "title": "Kainos reports delivery of Street Manager with the Department for Transport",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "f65ccb935b0c1f49e4365ed5ddb77ce255592f2479c64a01845a585a9145e2ea",
+        "locator": "Delivery model and reported launch"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "r2-kainos-nhs-uec",
+      "supplier": "kainos",
+      "buyer_scope": "NHS England",
+      "retained_evidence_id": "r2-service-kainos-nhs-uec",
+      "bounded_role": "Supplier-reported selection and work plan; clinical outcomes and release milestones unverified.",
+      "offer_reference": "engineering-01",
+      "next_check": "Which clinical safety, triage and regression approvals are required before rollout?",
+      "source": {
+        "document_id": "r2-service-kainos-nhs-uec",
+        "publisher": "Kainos",
+        "url": "https://www.kainos.com/insights/news/NHS-England-and-Kainos-partner-to-transform-digital-in-urgent-and-emergency-care",
+        "title": "Kainos reports selection for NHS England urgent and emergency care transformation",
+        "published": null,
+        "period": "Case study inspected December 2026",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "af30a28e6023f35e10794a4814b74f2a8e3de3938a7d64297ac84d85dacffde4",
+        "locator": "Partnership focus and NHS Pathways section"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "dwp-hpe",
+      "supplier": "hpe",
+      "buyer_scope": "DWP Digital",
+      "retained_evidence_id": "r2-customer-dwp-hpe",
+      "bounded_role": "Procurement-body case and potential savings",
+      "offer_reference": "cloud-01",
+      "next_check": "What was the measured consumption and actual spend over the contract term?",
+      "source": {
+        "document_id": "r2-customer-dwp-hpe",
+        "publisher": "Government Commercial Agency",
+        "url": "https://www.gca.gov.uk/news/dwp-digital-make-savings-on-digital-transformation-with-pay-as-you-use-model",
+        "title": "DWP Digital evaluated consumption-based HPE infrastructure",
+        "published": "2023-08-03",
+        "period": "August 2023 procurement-body case",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "5d5a7a1e84078f476cf479931ebacb494a4fe761e1db097cd6d144872bccd3c8",
+        "locator": "Challenge and solution, 60-month case"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "dsit-deepmind",
+      "supplier": "google-deepmind",
+      "buyer_scope": "DSIT",
+      "retained_evidence_id": "r2-customer-dsit-deepmind",
+      "bounded_role": "Non-binding memorandum",
+      "offer_reference": "",
+      "next_check": "Which activities have a separate funding or procurement decision?",
+      "source": {
+        "document_id": "r2-customer-dsit-deepmind",
+        "publisher": "Department for Science, Innovation and Technology",
+        "url": "https://www.gov.uk/government/publications/memorandum-of-understanding-between-the-uk-and-google-deepmind-on-ai-opportunities-and-security/memorandum-of-understanding-between-the-uk-and-google-deepmind-on-ai-opportunities-and-security",
+        "title": "DSIT and Google DeepMind published a non-binding collaboration",
+        "published": "2025-12-11",
+        "period": "December 2025 memorandum",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "ed49641a8c4ec6be7d9c1587138ecb92266c91eb5217ca46b8109a037b04b343",
+        "locator": "Terms and governance clauses"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    },
+    {
+      "retained_relationship_id": "nhs-sbs-oracle",
+      "supplier": "oracle",
+      "buyer_scope": "NHS Shared Business Services",
+      "retained_evidence_id": "r2-customer-nhs-sbs-oracle",
+      "bounded_role": "Delivery-body reported use",
+      "offer_reference": "engineering-02",
+      "next_check": "Which NHS organisations use the finance suite and which implementation boundaries remain?",
+      "source": {
+        "document_id": "r2-customer-nhs-sbs-oracle",
+        "publisher": "NHS Shared Business Services",
+        "url": "https://www.sbs.nhs.uk/news/nhs-shared-business-services-instils-financial-excellence-across-the-nhs-with-oracle-fusion-cloud-applications/",
+        "title": "NHS SBS reports using Oracle Fusion in NHS finance services",
+        "published": "2026-05-21",
+        "period": "May 2026 delivery-body case",
+        "source_class": "issuer_announcement",
+        "retained_source_sha256": "61d34e4f2d195563af0fb523fc0f522e997e37382627f33660f5042b6a455247",
+        "locator": "Customer publication, platform and financial operations"
+      },
+      "state": "retained R2 attribution; no new source capture, active term or legal-ID binding established"
+    }
+  ],
+  "counts": {
+    "new_records": 17,
+    "role_rows_in_records": 27,
+    "non_mirror_only_role_rows": 23,
+    "retained_role_rows": 15,
+    "overlap_dedup_kainos_adms": 1,
+    "distinct_non_mirror_role_rows_including_retained": 37
+  },
+  "rules": [
+    "A role row is not a canonical supplier identity, procurement award, offer or active term. No multiply-by-beneficiary expansion.",
+    "One record per procurement chain, or per explicitly scoped programme where multiple contracts require subdivision. Values are not additive.",
+    "Mirror only observations are provisional; suppress open opportunity when later stage contradiction is present.",
+    "Signed published end dates within three years of 2026-12-19 are renewal watches, not forecast pipeline; dates from UK5/UK6 or superseded notices not actual expiry."
+  ],
+  "no_canonical_mutations": true
+}
