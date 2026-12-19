@@ -20,13 +20,15 @@ from tools.research.eei2b_compatibility import financial_review_delta
 
 F3 = '45f7e32676769a5829d8a9399c0b8c4f3ddb7b0b'
 BIE3 = 'c295e056cbae0f1adebc1070eb272d79b650a45f'
+LIVING = '97d316c640c96d99c2301819f8aac00b3b9c1398'
+GOLD_BEFORE = 'eaca26f2b31c3c9227bb797d60f7d3492a8313d1'
 GOLD = '1c13e6962516dbb071b2133f2c1a3de87647e2ac'
 CEO = 'cc8d93fe7183fdd86fd4c4e81907a2a0764227a5'
 FLORA = Path('cios/applications/flora')
 
 
 def compare_layout(source, scratch, output, revision):
-    if revision not in {F3, BIE3, GOLD, CEO}:
+    if revision not in {F3, BIE3, GOLD, CEO, LIVING, GOLD_BEFORE}:
         raise ValueError('Unknown comparison')
     assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=source, text=True).strip() == revision
     root = scratch / 'reviewed-layout'
@@ -93,7 +95,7 @@ else:
         assert before.count(original.encode()) == 1
         after = before.replace(original.encode(), guard.encode())
         positive = probe + "assert 'service-landscape' in [row.key for row in agenda('banking')]"
-        if revision in {GOLD, CEO}:
+        if revision in {GOLD, CEO, LIVING, GOLD_BEFORE}:
             assert current == pins
             positive = (
                 probe + "assert {'service-recovery','funding-base'} <= {row.key for row in agenda('lloyds')}"

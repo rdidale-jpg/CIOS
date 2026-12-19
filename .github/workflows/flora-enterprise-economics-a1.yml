@@ -77,14 +77,14 @@ jobs:
         run: |
           git worktree add --detach "$RUNNER_TEMP/living-preview-baseline" 97d316c640c96d99c2301819f8aac00b3b9c1398
           cd "$RUNNER_TEMP/living-preview-baseline"
-          python "$GITHUB_WORKSPACE/docs/flora-runtime/living-enterprise-preview/browser.py" "$RUNNER_TEMP/living-preview-browser" before
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" living "$RUNNER_TEMP/living-preview-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/flora-runtime/living-enterprise-preview/browser.py "$RUNNER_TEMP/living-preview-browser" after
       - name: Gold Standard actual runtime, preserved previews, touch, history and withdrawal
         run: |
           git worktree add --detach "$RUNNER_TEMP/gold-baseline" eaca26f2b31c3c9227bb797d60f7d3492a8313d1
           cd "$RUNNER_TEMP/gold-baseline"
-          python "$GITHUB_WORKSPACE/docs/flora-runtime/lloyds-gold-standard/browser.py" "$RUNNER_TEMP/gold-browser" before
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" gold "$RUNNER_TEMP/gold-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/flora-runtime/lloyds-gold-standard/browser.py "$RUNNER_TEMP/gold-browser" after
       - name: Gold scope, source inventory, capture hashes and reverse-tree rollback
@@ -94,7 +94,7 @@ jobs:
       - name: CEO current-head default, predecessor, responsive, source and rollback proof
         run: |
           cd "$RUNNER_TEMP/gold-approved-cut"
-          python "$GITHUB_WORKSPACE/docs/product/flora-experience/lloyds-ceo/browser.py" before "$RUNNER_TEMP/ceo-browser"
+          python "$GITHUB_WORKSPACE/tools/research/historical_evidence_audit.py" ceo "$RUNNER_TEMP/ceo-browser"
           cd "$GITHUB_WORKSPACE"
           python docs/product/flora-experience/lloyds-ceo/browser.py after "$RUNNER_TEMP/ceo-browser"
           # The CEO exact-scope/capture audit remains an immutable historical cut.

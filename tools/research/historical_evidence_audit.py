@@ -11,7 +11,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from tools.research.historical_browser_review import CEO, GOLD, compare_layout
+from tools.research.historical_browser_review import CEO, GOLD, LIVING, GOLD_BEFORE, compare_layout
 
 ECONOMICS = '088275e75365f1f251537d21e2601f10aa8e861a'
 PROGRAMS = {
@@ -76,7 +76,44 @@ runpy.run_path(program,run_name='__main__')
     )
 
 
+BROWSERS = {
+    'living': (LIVING, 'docs/flora-runtime/living-enterprise-preview/browser.py'),
+    'gold': (GOLD_BEFORE, 'docs/flora-runtime/lloyds-gold-standard/browser.py'),
+    'ceo': (GOLD, 'docs/product/flora-experience/lloyds-ceo/browser.py'),
+}
+
+
+def browser_before(action, output):
+    # Use the same verified evidence window on both sides of the exact
+    # text and HTML comparisons. Keep the original comparison script intact.
+    revision, program = BROWSERS[action]
+    source = Path.cwd()
+    output.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        copy = compare_layout(source, Path(tmp), output, revision)
+        # Start in the actual archived checkout for Git provenance, loading
+        # its temporary re-reviewed owner before the browser imports Flora.
+        script = """
+import sys,runpy
+from pathlib import Path
+sys.path.insert(0,sys.argv[1])
+from cios.applications.flora import leadership_agenda
+assert Path(leadership_agenda.__file__).is_relative_to(Path(sys.argv[1]))
+sys.argv=sys.argv[2:]
+runpy.run_path(sys.argv[0],run_name='__main__')
+"""
+        args = ['before', str(output)] if action == 'ceo' else [str(output), 'before']
+        subprocess.run(
+            [sys.executable, '-B', '-c', script, str(copy), str(ROOT / program), *args],
+            cwd=source,
+            env=dict(os.environ, PYTHONPATH=str(copy)),
+            check=True,
+        )
+
+
 def main(action):
+    if action in BROWSERS:
+        return browser_before(action, Path(sys.argv[2]).resolve())
     revision, *command = PROGRAMS[action]
     source = Path.cwd()
     assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip() == revision
