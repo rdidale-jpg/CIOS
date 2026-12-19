@@ -320,8 +320,9 @@ def _signal_inventory(industry):
 
 
 def _signal_checks(row, record):
-    retained = bool(row.scope and row.source and row.revision and row.locator)
-    bound = bool(record and record.original_sha256 == row.revision)
+    bound = bool(record and record.original_sha256 == row.revision and record.organisation == row.scope)
+    retained = bool((bound or row.key == 'r4-rpa-service')
+                    and row.scope and row.source and row.revision and row.locator)
     statuses = (*assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER)
     catalyst = retained and (row.key == 'r4-rpa-service' or bound and row.disposition in statuses)
     host = urlsplit(record.source_url).hostname if bound else None
@@ -373,7 +374,8 @@ def _radar(q, filters, state, headers):
         matches = offers.discover('offer', offer, date.today().isoformat(), intelligence=True, headers=headers) if strategic else ()
         references = {
             (assessment['enterprise_name'], fact['source_url'])
-            for assessment in matches for fact in assessment.get('buying_trigger', {}).get('timeline', ())
+            for assessment in matches if assessment.get('buying_trigger', {}).get('shortlist_eligible')
+            for fact in assessment['buying_trigger'].get('timeline', ())
         }
         inventory = [row for row in inventory if row.key in records
                      and (row.scope, records[row.key].source_url) in references]
