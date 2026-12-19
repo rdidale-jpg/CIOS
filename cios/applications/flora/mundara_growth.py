@@ -17,14 +17,15 @@ from .seller_development_views import body as development_body
 
 PATH = '/mundara/workspace/growth'
 VIEWS = {
-    'home': 'My Opportunities', 'shape': 'Shape', 'pursue': 'Pursue', 'close': 'Close',
+    'home': 'My Opportunities', 'foresight': 'Foresight', 'shape': 'Shape', 'pursue': 'Pursue', 'close': 'Close',
     'setup': 'Company and offer setup', 'offers': 'My offers', 'editor': 'Shape an offer',
-    'discover': 'Discover customers', 'shortlists': 'Reviewed shortlists',
+    'discover': 'Discover', 'shortlists': 'Reviewed shortlists',
     'development': 'Develop opportunity', 'review': 'Offer reviews', 'evidence': 'Research evidence',
 }
 SELECTORS = {
     'evidence': {'record'}, 'close': {'scope'}, 'setup': {'search'}, 'editor': {'offer', 'parent', 'template'},
-    'discover': {'mode', 'selected', 'cutoff', 'assessment', 'industry'},
+    'foresight': {'enterprise'}, 'shape': {'signal'},
+    'discover': {'mode', 'selected', 'cutoff', 'assessment', 'industry', 'signal'},
     'shortlists': {'shortlist'}, 'development': {'candidate'},
 }
 CLOSED = frozenset({'Won', 'Lost'})
@@ -40,6 +41,7 @@ PHASE_STAGES = {'shape': {'Discovered', 'Researching'}, 'pursue': {'Validating',
 STYLE = """
 <style>
 .growth .phase-deck,.growth .phase-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.growth .phase-deck{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
 .growth .phase-card,.growth .phase-metric{display:block;background:#fffdf6;border:1px solid var(--line);border-radius:7px;overflow:hidden;text-decoration:none}
 .growth .phase-card img{width:100%;height:auto;aspect-ratio:2.05/1;object-fit:cover;display:block}
 .growth .phase-copy,.growth .phase-metric{padding:12px}
@@ -180,6 +182,15 @@ def _phase_data(headers, personal, industry, development, inventory=None):
 
 def _dashboard(data, selectors):
     cards = []
+    for key, art, description in (
+        ('foresight', 'warm-banking', 'Explore how an enterprise could change and prepare a conversation.'),
+        ('discover', 'warm-government', 'Check buyer evidence and find questions worth pursuing.'),
+    ):
+        cards.append(
+            f'<article class="phase-card"><a href="{e(url(key, **selectors), quote=True)}" aria-label="Open {VIEWS[key]}">'
+            + x._art(art) + f'</a><div class="phase-copy"><h2>{_link(key, VIEWS[key], **selectors)}</h2>'
+            + f'<p>{description}</p></div></article>'
+        )
     for phase, (purpose, labels) in PHASES.items():
         lead_index = 1 if phase == 'shape' else 0
         lead_label = labels[lead_index]
@@ -287,6 +298,51 @@ def _industry(row):
         return 'Telecommunications'
     label = row['industry'].removeprefix('UK ')
     return 'Aviation' if label == 'Commercial Aviation' else label
+
+
+def _signal_inventory(industry):
+    from .mundara_government_evidence import rural_payments_signal
+
+    sector = INDUSTRY_KEYS.get(industry, '')
+    inventory = assurance.select(assurance.market(), (
+        *assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER,
+        assurance.DELIVERY, assurance.MONITOR,
+    ), sector)
+    if sector in {'', 'central-government'} and (rpa := rural_payments_signal()):
+        inventory.append(rpa)
+    return inventory
+
+
+def _radar(q, filters):
+    inventory = _signal_inventory(q.get('industry', ''))
+    if identifier := q.get('signal'):
+        matches = [row for row in inventory if row.key == identifier]
+        if len(matches) != 1:
+            return '<h2>Signal unavailable</h2><p>See the radar for current evidence.</p>' + _link('discover', 'Back to signals', **filters)
+        row, = matches
+        return ('<h2>Signal intelligence</h2>' + assurance.card(row)
+                + '<p>Check the buyer, the part of the work still open, the timing and an external route '
+                'before using this in a shaping plan.</p>'
+                + _link('shape', 'Open private shaping', signal=row.key, **filters) + ' · '
+                + _link('discover', 'Back to signals and offer matching', **filters))
+    sections = []
+    for label, statuses in (
+        ('Open tender and potential opportunity', (assurance.TENDER, assurance.POTENTIAL)),
+        ('Buyer planning and engagement', assurance.SIGNALS),
+        ('Research watchlist', (assurance.MONITOR,)),
+        ('Existing or allocated work', (assurance.DELIVERY,)),
+    ):
+        rows = assurance.select(inventory, statuses)
+        if rows:
+            cells = ''.join(
+                '<li>' + _link('discover', row.title, signal=row.key, **filters)
+                + f' <small>{e(row.disposition)}</small></li>' for row in rows
+            )
+            sections.append(f'<details{"" if label == "Existing or allocated work" else " open"}>'
+                            f'<summary>{label} · {len(rows)}</summary><ul>{cells}</ul></details>')
+    return ('<section class="growth-record"><h2>Signal radar</h2><p>Priority reflects what the buyer has '
+            'published and the work still available. Open an assessment for its rationale and next check.</p>'
+            + (''.join(sections) or '<p>No current signals in this selection.</p>') + '</section>')
 
 
 def _discovery(state, q, headers, editable):
@@ -415,7 +471,7 @@ def render(query, headers):
     if offer_filter and offer_filter not in current_offers:
         raise PermissionError('Offer unavailable')
     available_filters = {key: q[key] for key in ('industry', 'offer_filter') if q.get(key)}
-    nav = [(url(key, **available_filters), VIEWS[key], key==view) for key in ('home','shape','pursue','close')]
+    nav = [(url(key, **available_filters), VIEWS[key], key==view) for key in ('home','foresight','discover','shape','pursue','close')]
     if assessor:
         nav.append((url('review'),VIEWS['review'],view=='review'))
     nav.append(('/mundara/growth','Public Growth research',False))
@@ -497,20 +553,38 @@ def render(query, headers):
                 main += '<p>No supported discovery questions. Check early signals or submit a private referral.</p>'
             if view == 'pursue':
                 main += _development(development, editable)
-        if editable and view == 'shape':
-            main += intake_panel(headers)
+        if view == 'shape':
+            selected = next((row for row in _signal_inventory(industry) if row.key == q.get('signal')), None) if q.get('signal') else None
+            if q.get('signal'):
+                main = ((assurance.card(selected) if selected else '<p>This signal is unavailable for shaping.</p>')
+                        + main)
+            if editable:
+                main += intake_panel(headers)
+            if selected and selected.key == 'r4-rpa-service':
+                main += '<p>' + x._link('/mundara/workspace/research?enterprise=defra&perspective=forces',
+                                       'Record a private Defra research question about RPA') + '</p>'
         if state['selected']:
             main += '<p>' + _link('discover', 'Match with an offer', **available_filters) + ' · ' + _link('shortlists', 'My shortlist') + '</p>'
+    elif view == 'foresight':
+        from .mundara_foresight import render as foresight
+
+        main = foresight(headers, offers._actor(headers).workspace, q.get('enterprise', ''), available_filters)
+    elif view == 'discover':
+        main = _radar(q, available_filters)
+        if not q.get('signal'):
+            if not state['selected']:
+                main += '<p>Select an authorised company to use private offer matching.</p>'
+                if editable:
+                    main += _link('setup', 'Set up company and offers')
+            elif offer_filter and not current_offers[offer_filter]['eligible']:
+                main += '<p>The selected offer is unavailable for matching.</p>' + _link('discover', 'Choose an eligible offer')
+            else:
+                if offer_filter and q.get('mode', 'offer') == 'offer':
+                    q.setdefault('selected', offer_filter)
+                main += '<h2>Match against a documented need</h2>' + _discovery(state,q,headers,editable)
     elif not state['selected']:
         main = '<p>Choose an authorised company to access Offers and customer development.</p>'
         main += _link('setup', 'Set up company and offers') if editable else ''
-    elif view == 'discover':
-        if offer_filter and q.get('mode', 'offer') == 'offer':
-            q.setdefault('selected', offer_filter)
-        if offer_filter and not current_offers[offer_filter]['eligible']:
-            main = '<p>The selected offer is unavailable for matching.</p>' + _link('discover', 'Choose an eligible offer')
-        else:
-            main = _discovery(state,q,headers,editable)
     elif view == 'shortlists':
         main = _shortlists(offers.shortlist_snapshot(headers=headers),q,editable)
     elif view == 'development':

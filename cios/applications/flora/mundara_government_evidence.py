@@ -94,3 +94,29 @@ def render(perspective):
             f'<p>Reviewed revision <code>{revision}</code></p></details></article>'
         )
     return '<section aria-label="Central Government research"><h2>What the evidence shows</h2>' + ''.join(articles) + '</section>'
+
+
+_RPA = (
+    'https://www.gov.uk/api/content/government/publications/rural-payments-agency-annual-report-and-accounts-2025-to-2026/rural-payments-agency-annual-report-and-accounts-2025-to-2026',
+    'e3c7f71b823cb3dc5488c60113800bfd0e1d1d15e291e96273e1da1a4d9fd273',
+    'Rural Payments Agency annual report and accounts 2025 to 2026',
+    'Rural Payments Agency', '2026-12-19T13:27:00+00:00', 'regulatory_filing',
+    'https://www.gov.uk/government/organisations/rural-payments-agency',
+)
+
+
+def rural_payments_signal():
+    """A service question supported by a public operating outcome, with no buyer mandate."""
+    from .mundara_assurance import MONITOR, Review
+
+    if not _eligible(_RPA, current_revisions(), 'Financial year ended 31 March 2026'):
+        return None
+    return Review(
+        'r4-rpa-service', 'central-government', 'Rural Payments Agency · payment service workload', MONITOR,
+        'RPA reported 1,038,656 land parcel updates in 2025–26. New complaints rose from 391 to 546, '
+        'while outstanding complaints fell from 49 to 38. These measures cover different activities.',
+        'Ask which scheme journeys drive demand. Check volumes, complaint causes, existing remediation '
+        'and a named service owner before proposing work.',
+        _RPA[6], '', '/mundara/uk/central-government/defra', _RPA[3], _RPA[1],
+        '2025–26 annual accounts, Mapping and geospatial services and Complaints table',
+    )

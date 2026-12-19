@@ -1,5 +1,6 @@
 from http.server import ThreadingHTTPServer
 from threading import Thread
+from shutil import which
 import ssl
 import subprocess
 
@@ -49,7 +50,7 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
     try:
         with sync_playwright() as p:
             browser = getattr(p, engine).launch(
-                **({'executable_path': '/usr/bin/chromium'} if engine == 'chromium' else {})
+                **({'executable_path': which('chromium')} if engine == 'chromium' and which('chromium') else {})
             )
 
             def session(width, height):
@@ -94,6 +95,17 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                 nav.get_by_text('My Opportunities', exact=True).click()
                 page.wait_for_url('**/workspace/growth*')
                 assert page.locator('h1').first.inner_text() == 'My Opportunities'
+                for stage in ('Foresight', 'Discover', 'Shape', 'Pursue', 'Close'):
+                    assert page.get_by_role('link', name=f'Open {stage}', exact=True).first.is_visible()
+                page.get_by_role('link', name='Open Foresight', exact=True).click()
+                page.get_by_role('button', name='Open enterprise').wait_for()
+                assert page.get_by_text('Can Lloyds modernise platforms', exact=False).first.is_visible()
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                page.get_by_role('link', name='Review signals and offer fit').click()
+                assert page.get_by_role('heading', name='Signal radar').is_visible()
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                visit('/mundara/workspace/growth')
+
                 chooser = page.locator('#choose-opportunity')
                 chooser.get_by_text('My saved pursuits', exact=False).first.click()
                 chooser.get_by_role('link', name='Local selection', exact=False).click()
