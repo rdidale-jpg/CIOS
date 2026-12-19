@@ -74,7 +74,7 @@ def public_route_catalog(include_owner_inspection=False):
     add((path for path in PLACES if path != '/mundara/uk'), 'mundara_journey', 'Approved public Source-backed intelligence', ('view','topic','back'))
     add(('/mundara/uk',), 'mundara_journey', 'Public UK perspectives and industry coverage', ('view','topic','back','find','domain','coverage'))
     add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost','context','back'))
-    add((OPPORTUNITIES, GROWTH), 'mundara_commercial', 'Public research and protected workspace links only', ('tab', 'industry', 'record', 'years'))
+    add((OPPORTUNITIES, GROWTH), 'mundara_commercial', 'Public research and protected workspace links only', ('tab', 'industry', 'record'))
     add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story'))
     add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')

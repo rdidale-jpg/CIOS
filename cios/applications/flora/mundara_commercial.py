@@ -48,6 +48,8 @@ class Announcement:
 
 
 ANNOUNCEMENT_INDUSTRIES = {'easyjet-channel': 'aviation'}
+EXPIRY_TABS = {'expiring' if years == evidence.DEFAULT_EXPIRY_HORIZON else f'expiring-{years}': years
+               for years in evidence.EXPIRY_HORIZONS}
 
 
 def _announcements():
@@ -66,11 +68,10 @@ def sectors():
 
 
 def valid_selection(selection):
-    tab = selection.get('tab', 'funnel')
+    selected_tab = selection.get('tab', 'funnel')
+    tab = 'expiring' if selected_tab in EXPIRY_TABS else selected_tab
     industry = selection.get('industry', '')
     record = selection.get('record')
-    if 'years' in selection and (tab != 'expiring' or selection['years'] not in map(str, evidence.EXPIRY_HORIZONS)):
-        return False
     available = sectors()
     fact = evidence.RECORDS.get(record)
     return (tab in TABS and (industry == '' or industry in available)
@@ -84,13 +85,11 @@ def valid_selection(selection):
 
 
 def url(tab, industry='', record='', *, years=evidence.DEFAULT_EXPIRY_HORIZON):
-    args = {'tab': tab}
+    args = {'tab': f'expiring-{years}' if tab == 'expiring' and years != evidence.DEFAULT_EXPIRY_HORIZON else tab}
     if industry:
         args['industry'] = industry
     if record:
         args['record'] = record
-    if tab == 'expiring' and years != evidence.DEFAULT_EXPIRY_HORIZON:
-        args['years'] = years
     return OPPORTUNITIES + '?' + urlencode(args)
 
 
@@ -98,13 +97,13 @@ def _filter(tab, industry, available, years=evidence.DEFAULT_EXPIRY_HORIZON):
     options = [('', 'All industries'), *((key, title) for key, (_, title) in available.items())]
     choices = ''.join(f'<option value="{escape(key)}"{" selected" if industry == key else ""}>'
                       f'{escape(label)}</option>' for key, label in options)
-    horizon = ''
+    horizon = f'<input type="hidden" name="tab" value="{tab}">'
     if tab == 'expiring':
-        options = ''.join(f'<option value="{value}"{" selected" if value == years else ""}>{value}</option>'
-                          for value in evidence.EXPIRY_HORIZONS)
-        horizon = f'<label for="expiry-years">Years ahead</label><select id="expiry-years" name="years">{options}</select>'
+        options = ''.join(f'<option value="{key}"{" selected" if value == years else ""}>{value}</option>'
+                          for key, value in EXPIRY_TABS.items())
+        horizon = f'<label for="expiry-years">Years ahead</label><select id="expiry-years" name="tab">{options}</select>'
     return (f'<form class="commercial-filters" method="get" action="{OPPORTUNITIES}">'
-            f'<input type="hidden" name="tab" value="{tab}"><div class="commercial-sector">'
+            f'<div class="commercial-sector">'
             f'<label for="commercial-industry">Industry</label><select id="commercial-industry" name="industry">{choices}'
             f'</select>{horizon}</div><button type="submit">Apply filter</button>{x._link(url(tab), "Clear filter")}</form>')
 
@@ -246,7 +245,8 @@ def content(selection):
     """Render only public context and links. The Pipeline owner handles access and mutations."""
     if not valid_selection(selection):
         return 'Commercial view unavailable', '<p>Choose an industry or register from the navigation.</p>', []
-    tab = selection.get('tab', 'funnel')
+    selected_tab = selection.get('tab', 'funnel')
+    tab = 'expiring' if selected_tab in EXPIRY_TABS else selected_tab
     industry = selection.get('industry', '')
     record = selection.get('record')
     available = sectors()
@@ -257,7 +257,7 @@ def content(selection):
     available_records = evidence.published_records()
     reviews = {review.key: review for review in rollup(available_records, date.today())}
     records = {key: available_records[key] for key in reviews if tab != 'expiring' or reviews[key].disposition != HOLD}
-    years = int(selection.get('years', evidence.DEFAULT_EXPIRY_HORIZON))
+    years = EXPIRY_TABS.get(selected_tab, evidence.DEFAULT_EXPIRY_HORIZON)
     if record in evidence.RECORDS:
         title, body = _source_detail(tab, industry, record, records.get(record), reviews.get(record), years)
     elif tab == 'new':

@@ -31,7 +31,7 @@ def test_renewal_horizon_is_bounded_and_does_not_infer_buyer_intent():
     assert [key for key, _ in evidence.selected_records(records, 'expiring', '', today=today)] == ['near']
     assert [key for key, _ in evidence.selected_records(records, 'expiring', '', today=today, years=5)] == ['near', 'later']
     assert public_request_target(mundara_commercial.url('expiring', 'central-government', years=5))
-    assert not public_request_target('/mundara/opportunities?tab=expiring&years=999')
+    assert not public_request_target('/mundara/opportunities?tab=expiring-999')
     assert not public_request_target('/mundara/opportunities?tab=buying&years=3')
     assert mundara_assurance.assess('near', records['near'], today).disposition == mundara_assurance.DELIVERY
 

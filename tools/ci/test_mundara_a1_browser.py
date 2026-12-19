@@ -71,10 +71,10 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
 
                 visit('/mundara/uk')
                 visit('/mundara/opportunities?tab=expiring')
-                page.get_by_label('Years ahead').select_option('5')
+                page.get_by_label('Years ahead').select_option('expiring-5')
                 page.get_by_role('button', name='Apply filter').click()
-                page.wait_for_url('**years=5')
-                assert page.get_by_label('Years ahead').input_value() == '5'
+                page.wait_for_url('**tab=expiring-5')
+                assert page.get_by_label('Years ahead').input_value() == 'expiring-5'
                 assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
                 visit('/mundara/uk/central-government/defra?view=inside')
                 assert page.get_by_role('heading', name='How the business works').is_visible()
