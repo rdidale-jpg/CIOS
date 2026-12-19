@@ -33,7 +33,7 @@ REVIEWED = {"reviewed_candidate", "attributed_candidate", "unknown", "contradict
 CLASSES = {"unknown": "unknown", "contradiction": "contradiction"}
 
 
-def revision_key(source):
+def revision_key(source, namespace="R3"):
     url = urlsplit(source["url"])
     if url.scheme != "https" or not url.hostname or url.username or url.password:
         raise ValueError("Invalid public source URL")
@@ -42,19 +42,19 @@ def revision_key(source):
     if datetime.fromisoformat(source["acquired_at"]).utcoffset() is None:
         raise ValueError("Source capture time must include a time zone")
     identity = url._replace(fragment="").geturl() + "\n" + source["sha256"]
-    return "R3-SRC-" + sha256(identity.encode()).hexdigest()[:24]
+    return namespace + "-SRC-" + sha256(identity.encode()).hexdigest()[:24]
 
 
-def stageable_rows(documents):
+def stageable_rows(documents, namespace="R3"):
     sources, findings = {}, {}
     for document in documents:
         identifiers = {}
         for key, source in document["sources"].items():
-            revision = revision_key(source)
+            revision = revision_key(source, namespace)
             identifiers[key] = revision
             sources.setdefault(revision, source)
         for fact in document["findings"]:
-            fact_id = "R3-" + fact["id"]
+            fact_id = namespace + "-" + fact["id"] if namespace == "R3" else fact["id"]
             if fact_id in findings:
                 raise ValueError(f"Duplicate finding identifier {fact_id}")
             if fact["status"] not in REVIEWED:
@@ -90,12 +90,12 @@ def stageable_rows(documents):
     ] + list(findings.values())
 
 
-def build(path, rows, folder, *, package_id="mundara-banking-r3-research"):
+def build(path, rows, folder, *, package_id="mundara-banking-r3-research", enterprise_id="BNK-001"):
     manifest = {
         "schema_version": "1.0",
         "package_id": package_id,
         "package_version": "1.0.0",
-        "enterprise_id": "BNK-001",
+        "enterprise_id": enterprise_id,
         "profile_version": "1.0",
         "files": [],
         "record_sets": [
