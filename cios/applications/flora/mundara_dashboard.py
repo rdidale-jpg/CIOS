@@ -123,7 +123,9 @@ def render(headers):
              'Effort and spend unmetered. Review ages above follow the assessment cycle. Other deadlines unknown. '
              'Requests require human review. No automatic execution.</p>')
     from .mundara_r2 import dashboard
-    body += dashboard()
+    from .mundara_assurance import dashboard as commercial_quality
+    body += commercial_quality() + dashboard()
+    nav.insert(0, ('#commercial-quality', 'Commercial quality', False))
     nav.append(('#r2', 'UK Technology R2', False))
     nav.extend([('#providers','Providers',False),('#progress','R1 changes',False),('#queue','Priorities',False)])
     with x.navigation(headers):
