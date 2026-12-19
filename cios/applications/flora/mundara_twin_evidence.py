@@ -6,7 +6,7 @@ lifecycle envelope can hide any of the dated projections at request time.
 """
 from pathlib import Path
 
-from . import mundara_public_evidence as additional, mundara_r2 as r2
+from . import mundara_banking_research as banking, mundara_public_evidence as additional, mundara_r2 as r2
 from .research_intelligence.source_import import routine_factual_use
 from .research_intelligence.source_lifecycle import current_revisions
 
@@ -118,14 +118,19 @@ def published_evidence(enterprise, *, include_r2=False):
     sources = additional.ORGANISATION_SOURCES.get(enterprise, ())
     if include_r2:
         sources += r2.sources(enterprise)
+    banking_sources = banking.ORGANISATION_SOURCES.get(enterprise, ())
+    if banking_sources:
+        current = current_revisions()
+        return tuple(entry for key in banking_sources for entry in _published_source(key, current, banking))
     if not sources:
         return ()
     current = current_revisions(published=_RELEASE_REVISIONS)
     return tuple(entry for key in sources for entry in _published_source(key, current))
 
 
-def _published_source(key, current):
-    batch = r2 if key in r2.DOCUMENTS else additional
+def _published_source(key, current, batch=None):
+    if batch is None:
+        batch = r2 if key in r2.DOCUMENTS else additional
     recent = key in batch.DOCUMENTS
     document = batch.DOCUMENTS[key] if recent else _DOCUMENTS[key]
     publisher, url, title, published, period, category, revision, home, notes = document

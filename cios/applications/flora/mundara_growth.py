@@ -315,21 +315,16 @@ def _industry(row):
 
 
 def _signal_inventory(industry):
-    from .mundara_government_evidence import rural_payments_signal
-
     sector = INDUSTRY_KEYS.get(industry, '')
-    inventory = assurance.select(assurance.market(), (
+    return assurance.select(assurance.market(), (
         *assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER,
         assurance.DELIVERY, assurance.MONITOR,
     ), sector)
-    if sector in {'', 'central-government'} and (rpa := rural_payments_signal()):
-        inventory.append(rpa)
-    return inventory
 
 
 def _signal_checks(row, record):
     bound = bool(record and record.original_sha256 == row.revision and record.organisation == row.scope)
-    retained = bool((bound or row.key == 'r4-rpa-service')
+    retained = bool((bound or row.key == 'r4-rpa-service' or row.key in assurance.R2_TWIN_QUESTIONS)
                     and row.scope and row.source and row.revision and row.locator)
     statuses = (*assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER)
     catalyst = retained and (row.key == 'r4-rpa-service' or bound and row.disposition in statuses)
@@ -338,7 +333,7 @@ def _signal_checks(row, record):
                  and row.disposition in {assurance.ENGAGE, assurance.PARTICIPATE, assurance.TENDER}
                  and host in {'www.find-tender.service.gov.uk', 'www.contractsfinder.service.gov.uk'})
     return (
-        ('Named buyer or delivery body and retained reference', retained),
+        ('Named source or delivery body and retained reference', retained),
         ('Specific reported catalyst', bool(catalyst)),
         ('Published engagement route', route),
         ('Independently established funded, unallocated need', False),
@@ -414,6 +409,10 @@ def _radar(q, filters, state, headers):
                 f'<label>Buyer industry<select name="industry">{industry_options}</select></label>'
                 f'<label>Available offer fit<select name="offer_filter">{offer_options}</select></label>'
                 f'{hidden("strength", strength)}<button>Apply filters</button></form>')
+    from .mundara_commercial import url as public_register_url
+
+    controls += '<p>' + x._link(public_register_url('expiring', INDUSTRY_KEYS.get(q.get('industry'), '')),
+                               'Review contract end dates') + '</p>'
     controls += '<nav class="warm-tabs" aria-label="Signal strength">' + ''.join(
         _link('discover', label, strength=value, **filters)
         for value, label in (('', 'All strengths'), ('3', '3 checks'), ('2', '2 checks'), ('1', '1 check'))

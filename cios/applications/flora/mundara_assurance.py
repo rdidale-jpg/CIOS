@@ -101,6 +101,23 @@ def _read_reviews(path, pin):
 _PACKAGE_DATA, DECISIONS = _read_reviews(_PACKAGE, _PIN)
 REVIEWED = date.fromisoformat(_PACKAGE_DATA.get('reviewed', '0001-01-01'))
 TWIN_QUESTIONS = _PACKAGE_DATA.get('twins', {})
+R2_TWIN_QUESTIONS = {
+    'r2-customer-lloyds-platforms': (
+        'banking', 'lloyds', 'Lloyds described distinct roles for Microsoft tools and Google Cloud.',
+        'Ask which workloads still face delivery constraints and who owns those decisions.',
+        'inside',
+    ),
+    'r2-customer-easyjet-contact': (
+        'aviation', 'easyjet', 'Microsoft reported a contact-centre deployment at easyJet.',
+        'Check the customer’s adoption measures and whether residual work has a buyer.',
+        'inside',
+    ),
+    'r2-customer-bt-servicenow': (
+        'telecommunications', 'bt', 'BT announced a wider ServiceNow scope in 2024.',
+        'Check which components actually rolled out before inferring a renewal or further work.',
+        'inside',
+    ),
+}
 ENTERPRISE_RECORDS = _PACKAGE_DATA.get('enterprises', {})
 CROSS_REFERENCES = {k: frozenset(v) for k, v in _PACKAGE_DATA.get('offers', {}).items()}
 
@@ -295,10 +312,11 @@ def rollup(records, today):
 def market(today=None):
     from .mundara_research_request import TWIN_PATHS
     from .mundara_r2 import provider_path
+    from .mundara_government_evidence import rural_payments_signal
 
     today = today or date.today()
     rows = list(rollup(growth.published_records(), today))
-    for key, (industry, slug, why, task, destination) in TWIN_QUESTIONS.items():
+    for key, (industry, slug, why, task, destination) in {**TWIN_QUESTIONS, **R2_TWIN_QUESTIONS}.items():
         fact = next((r for r in published_evidence(slug, include_r2=True) if r['id'] == key), None)
         if fact and date.fromisoformat(fact['date']) <= today:
             path = TWIN_PATHS.get(slug) or provider_path(slug)
@@ -317,12 +335,14 @@ def market(today=None):
                     task,
                     fact['url'],
                     fact['date'],
-                    path + '?view=' + view,
+                    path + '?view=' + view + ('&topic=partners' if key in R2_TWIN_QUESTIONS else ''),
                     fact['publisher'],
                     fact['revision'],
                     fact['locator'],
                 )
             )
+    if rpa := rural_payments_signal():
+        rows.append(rpa)
     return rows
 
 
@@ -771,6 +791,7 @@ def overview(industry='', enterprise='', *, rows=None):
             row
             for row in records
             if row.link.partition('?')[0] == (TWIN_PATHS.get(enterprise) or provider_path(enterprise))
+            or enterprise == 'defra' and row.key == 'r4-defra-monitoring-award'
             or enterprise in ENTERPRISE_RECORDS
             and row.key in ENTERPRISE_RECORDS[enterprise]
         ]
@@ -780,6 +801,7 @@ def overview(industry='', enterprise='', *, rows=None):
         ('Potential opportunities', (POTENTIAL,)),
         ('Active buying · tender submissions', (TENDER,)),
         ('Research watchlist', (MONITOR,)),
+        ('Existing or allocated work', (DELIVERY,)),
     ):
         selected = select(records, states, industry)
         html += (

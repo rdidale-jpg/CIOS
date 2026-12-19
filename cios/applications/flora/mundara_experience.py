@@ -71,6 +71,7 @@ a[aria-current]{background:#dce7d4;font-weight:700}.mast nav{gap:4px}.hero{isola
 .perspective{padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:10px;gap:4px}.perspective .place-label{font:1.2rem Georgia,serif;margin-right:auto}.perspective a{min-height:36px}.perspective a{background:#efeee4;border:1px solid var(--line)}.perspective a[aria-current]{background:#dce7d4}
 .shell{display:grid;grid-template-columns:minmax(150px, .75fr) minmax(0,2.65fr) minmax(215px,1fr);gap:16px;align-items:start}
 .shell>*{min-width:0}.left,.desk,.centre article,.entry{padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.centre article{padding:20px}
+.operating-map .flow small{display:block;margin-top:4px;overflow-wrap:anywhere}
 .left img{height:clamp(120px,15vw,225px);border-radius:4px;margin:0 0 12px}.left nav{display:grid}.left nav a{padding:8px 0;border-bottom:1px solid var(--line)}
 .desk{background:var(--desk)}.desk h2{font-size:1.35rem}.desk dl{margin:0}.desk dt,.kicker{font-size:.72rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:#536b56}.desk dd{margin:2px 0 12px}
 .centre article{margin:0 0 12px}.centre details{margin-top:12px}summary{cursor:pointer}.centre ul{padding-left:24px}
@@ -749,11 +750,18 @@ def render(path, view='landscape', topic=None):
             main += mundara_r2.investigations(slug, offers)
         else:
             main += mundara_r2.investigations(slug)
+    if topic is None and place.enterprise and view in {'landscape', 'inside'}:
+        slug = path.rsplit('/', 1)[-1]
+        main = twin_analysis.operating_map(path, slug, view) + main
+    if path in {BANKING, BANKING + '/lloyds'} and (topic is None or topic in {'finance', 'market', 'operations', 'partners', 'strategy'}):
+        peers = twin_analysis.banking_context(view, 'finance' if topic == 'market' else topic)
+        if peers:
+            main += peers
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path in {connected.ARM, connected.BT})
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
-    if topic is None and path in {connected.GOV, connected.DEFRA}:
+    if path in {connected.GOV, connected.DEFRA} and (topic is None or topic in {'finance', 'operations', 'strategy'}):
         from .mundara_government_evidence import render as government_evidence
 
         main = government_evidence(view) + main
@@ -778,6 +786,7 @@ def render(path, view='landscape', topic=None):
     if path != ROOT and view == 'opportunities':
         from .mundara_commercial import url as commercial_url
         domain = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
+        main += '<p>' + _link(commercial_url('expiring', domain), 'Review contract end dates') + '</p>'
         if domain in connected.QUALIFICATION:
             main += '<p>' + _link(commercial_url('programmes', domain, domain), 'Open commercial detail') + '</p>'
         investigation = _topic_url(view, 'qualification', path)
@@ -814,10 +823,15 @@ def render(path, view='landscape', topic=None):
                    for url, label in _section_links(path, place, view))
     side_art = f'aviation-{view}' if path == AVIATION and view != 'forces' else place.art
     banner_art = 'home' if path == ROOT else place.art
+    sector = place.parent if place.enterprise else path
+    sector_links = ''.join('<li>' + _link(route + '?view=' + view, label, route == sector) + '</li>'
+                           for label, route, _ in INDUSTRIES)
+    switcher = ('<details class="place-switcher"><summary>Explore another industry</summary>'
+                '<ul>' + sector_links + '</ul></details>') if path != ROOT else ''
     body = f"""<div class="hero">{_art(banner_art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>
     <nav class="perspective" aria-label="Perspectives"><span class="place-label">{e(place.title)}</span>{tabs}</nav><div class="shell">
     <aside class="left" aria-label="Context">{_art(side_art)}<p class="kicker">{e(VIEWS[view])}</p>
-    <h2>{e(place.title)}</h2><nav aria-label="Related intelligence">{side}</nav><details><summary>Tools Library</summary>
+    <h2>{e(place.title)}</h2><nav aria-label="Related intelligence">{side}</nav>{switcher}<details><summary>Tools Library</summary>
     <p>{_link(links['tools'], 'Open contextual Tools Library')}</p><p>{_link('/macro?market=GB', 'UK macro context')}</p></details><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
     <main class="centre" id="content" tabindex="-1">{mundara_warm.country_landscape('economy') if path == ROOT and view == 'landscape' else ''}<p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
     {desk}</div>"""
