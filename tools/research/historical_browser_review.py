@@ -20,11 +20,13 @@ from tools.research.eei2b_compatibility import financial_review_delta
 
 F3 = '45f7e32676769a5829d8a9399c0b8c4f3ddb7b0b'
 BIE3 = 'c295e056cbae0f1adebc1070eb272d79b650a45f'
+GOLD = '1c13e6962516dbb071b2133f2c1a3de87647e2ac'
+CEO = 'cc8d93fe7183fdd86fd4c4e81907a2a0764227a5'
 FLORA = Path('cios/applications/flora')
 
 
 def compare_layout(source, scratch, output, revision):
-    if revision not in {F3, BIE3}:
+    if revision not in {F3, BIE3, GOLD, CEO}:
         raise ValueError('Unknown comparison')
     assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=source, text=True).strip() == revision
     root = scratch / 'reviewed-layout'
@@ -91,6 +93,11 @@ else:
         assert before.count(original.encode()) == 1
         after = before.replace(original.encode(), guard.encode())
         positive = probe + "assert 'service-landscape' in [row.key for row in agenda('banking')]"
+        if revision in {GOLD, CEO}:
+            assert current == pins
+            positive = (
+                probe + "assert {'service-recovery','funding-base'} <= {row.key for row in agenda('lloyds')}"
+            )
     assert before != after
     path.write_bytes(after)
     target = root / FLORA / 'research_intelligence'
@@ -105,6 +112,6 @@ else:
         original_owner=sha256(before).hexdigest(),
         comparison_owner=sha256(after).hexdigest(),
     )
-    print(json.dumps(result), flush=True)
+    print(json.dumps(result), file=sys.stderr, flush=True)
     (output / 'Historical-Layout-Review.json').write_text(json.dumps(result, indent=2) + '\n')
     return root
