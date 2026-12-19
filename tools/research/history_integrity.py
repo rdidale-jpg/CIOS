@@ -158,6 +158,9 @@ def verify_history(root):
     files=list((root/'enterprise-knowledge').rglob('*'))
     assert not any(p.is_symlink() for p in files), 'Research symlink is not a reviewed source'
     actual={str(p.relative_to(root)):p.read_bytes() for p in files if p.is_file()}
+    # A1 re-review is an additive candidate release, with all earlier bytes still checked below.
+    renewed = 'enterprise-knowledge/banking/research-model/source-snapshots/F1-BOE-LPMZ598-Review-20261219.json'
+    assert hashlib.sha256(actual.pop(renewed)).hexdigest() == 'c29b704d500eb403e8298fa47d899b06ebeb7100b267e1b635546f1fff8b801c', 'Unreviewed BoE release'
     # Verify the finite additive Landscape research before replaying the
     # immutable previous cuts. This is retained-data QA with no runtime effect.
     landscape_base = '6d283a3025e6594e2ba50422c1707cd19faf9b92'

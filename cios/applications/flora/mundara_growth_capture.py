@@ -133,12 +133,12 @@ def _available(headers, industry=''):
 
 
 @verified_service_read('commercial_context.view')
-def panel(headers, industry=''):
+def panel(headers, industry='', *, rows=None):
     from .mundara_experience import _link
 
     from .mundara_profile import relevance, resolve_commercial_mission
     mission = resolve_commercial_mission(headers)
-    rows = list(_available(headers, industry))
+    rows = list(_available(headers, industry)) if rows is None else list(rows)
     if mission:
         rows.sort(key=lambda item: -relevance(mission, enterprise_reference(item[0]).name,
                                               item[1]['title'], item[1]['problem'], industry))
@@ -151,13 +151,13 @@ def panel(headers, industry=''):
             action = (f'<form method="post" action="{PATH}">'
                       f'<input type="hidden" name="record" value="{identifier}">'
                       '<label><input type="checkbox" name="confirm" value="yes" required> '
-                      'Save this research candidate to my Pipeline</label>'
+                      'Save this unverified hypothesis to my Pipeline</label>'
                       '<button type="submit">Accept as a discovery</button></form>')
         except PermissionError:
             pass
         title = 'Travel discovery channel' if identifier == LEGACY_ORIGIN else row['title']
         from .mundara_growth import url
-        cards.append('<section class="growth-record"><p class="kicker">Research candidate</p>'
+        cards.append('<section class="growth-record"><p class="kicker">Research candidate · discovery only</p>'
                      '<h2>' + escape(title) + '</h2><p>' + escape(row['problem']) + '</p>'
                      '<p>Buyer need, timing and budget remain unconfirmed.</p>'
                      + (evidence.render(fact) if fact else '')

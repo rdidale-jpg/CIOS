@@ -1,0 +1,577 @@
+{
+  "accounts": {
+    "bt": "telecommunications",
+    "defra": "central-government",
+    "easyjet": "aviation",
+    "equinix": "technology",
+    "lloyds": "banking",
+    "national-grid": "energy"
+  },
+  "authority": "candidate_intelligence",
+  "canonical_mutation": false,
+  "enterprises": {
+    "arm": [
+      "arm-cobalt"
+    ],
+    "defra": [
+      "defra-mel",
+      "defra-migration-gap"
+    ],
+    "easyjet": [
+      "ej-dhl",
+      "ej-growth",
+      "ej-milan"
+    ],
+    "lloyds": [
+      "ll-frontier"
+    ]
+  },
+  "market": {
+    "arm-cobalt": {
+      "record_digest": "1234ae1b5a5378b74f6f991ad6f7b45d9bce351f331d1b7ae314716125116133",
+      "restriction": [
+        "Context only",
+        "Named partner product milestone does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "ba": {
+      "record_digest": "32d478ee0264831e483edc87f06ab3e30bc7420f7d9a6907955dafe58885857a",
+      "restriction": [
+        "Watch for a decision",
+        "BA reported progress and investment in an existing transformation.",
+        "Find an outstanding Heathrow operational bottleneck and check delivery ownership."
+      ]
+    },
+    "bank-ai-risk": {
+      "record_digest": "4ef1cbe85310267628750c0df74580993350dfc992a6a8289fad4254c39ed5ce",
+      "restriction": [
+        "Context only",
+        "Regulatory research does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "bank-payments": {
+      "decision": {
+        "buyer": "Bank of England",
+        "reason": "Synchronisation is a future service target beyond the RTGS renewal.",
+        "scope": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+        "test": "Check the Bank’s onboarding roadmap and which interfaces participants must change.",
+        "through": "2027-01-31"
+      },
+      "observation": "The Bank described a synchronisation service target.",
+      "record_digest": "e91fe1f9a51781bafead7afd5316bbb1e3e6129b93f16ec6964d5e4128562313"
+    },
+    "bc-alumni": {
+      "decision": {
+        "buyer": "British Council",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "Open procedure",
+        "reason": "Alumni UK needs discovery and delivery on its existing digital service.",
+        "residual": "Review journeys and data architecture before implementing changes.",
+        "response": "12:00 GMT",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07c736",
+        "test": "Confirm access, HubSpot constraints and amendments before deciding to bid.",
+        "through": "2027-01-18"
+      },
+      "observation": "The British Council issued an Alumni UK tender.",
+      "record_digest": "f7d2c901d01dda786f6c637e816ff59d35c3d1baab7abc9711f1cd883131c726"
+    },
+    "defra-mel": {
+      "record_digest": "47dfff06febba09c1fabbded596b9079a5cb6b8ddab2f1ccbe2e10af0555de9a",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-17.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "defra-migration-gap": {
+      "record_digest": "7d71bf68b9a4e38855ecccdd052e002d11ff7889cfe50a370af390691e0ca415",
+      "restriction": [
+        "Existing or allocated work",
+        "Published award intent. Allocated or proposed scope limits new access.",
+        "Verify remaining scope, signature and extension options before assuming a renewal."
+      ]
+    },
+    "defra-rpa-controls": {
+      "decision": {
+        "buyer": "Rural Payments Agency",
+        "reason": "Future scheme design depends on operating evidence.",
+        "scope": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2025-to-2026/rural-payments-agency-annual-report-and-accounts-2025-to-2026",
+        "test": "Confirm which assurance controls change and who will deliver them.",
+        "through": "2027-01-31"
+      },
+      "observation": "RPA reported implementation experience.",
+      "record_digest": "525c0ca0fe926a91c795aaa2e4bdfcf7d729e59c291be85957d142d176299844"
+    },
+    "dft-esm-watch": {
+      "record_digest": "b19bf7aa4dfc2b27d461b8e1f868cd2dd729acaf72716345070dfa8a0f9731be",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-11-06.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "dft-rail-reform": {
+      "record_digest": "31f2ef31379b2d0c1fa1fb7c6199a9ddaf682fd323ba1852a172718d973c3d90",
+      "restriction": [
+        "Watch for a decision",
+        "A completed milestone could lead to a separate delivery decision.",
+        "Establish a specific outstanding work package and responsible buyer."
+      ]
+    },
+    "dwp-dasi": {
+      "record_digest": "22a9b5b9d7808e3dc5558c4755d69224289b494cd7028d5201fc2fbc0540f680",
+      "restriction": [
+        "Watch for a decision",
+        "The initial feedback deadline was 16 November 2026. The estate contract has extension options.",
+        "Verify any 2027 sessions. The 2028 engagement milestone does not reopen responses."
+      ]
+    },
+    "ea-resources": {
+      "record_digest": "960007292c73fd114d2adef0e22d6721033f9b72e24562a2d4bc673396438afb",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-18.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "eam": {
+      "record_digest": "88a31bb67c791023397534a3766eb7462d6f1741d7b7c57fdfc2933e28f7244e",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-05-07.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "ej-dhl": {
+      "record_digest": "d751455cb68f12ebce8fe7c5ab36c0bcf60678b393f2c3817c798bf645f5f185",
+      "restriction": [
+        "Existing or allocated work",
+        "Supplier-reported signed contract. Allocated or proposed scope limits new access.",
+        "Verify remaining scope, signature and extension options before assuming a renewal."
+      ]
+    },
+    "ej-growth": {
+      "record_digest": "6198d55809bc57111343370434632039adc315225e08ae42b2d94c0e50746f28",
+      "restriction": [
+        "Watch for a decision",
+        "The operations centre and Jetstream are already in use.",
+        "Check disruption outcomes and limits of existing tools before proposing changes."
+      ]
+    },
+    "ej-milan": {
+      "record_digest": "74c142c8b6db6811c709924eaa13d3bdc2b022c3f8098816a9840a51c7ce66d4",
+      "restriction": [
+        "Existing or allocated work",
+        "Supplier-reported signed extension. Allocated or proposed scope limits new access.",
+        "Verify remaining scope, signature and extension options before assuming a renewal."
+      ]
+    },
+    "fca-dcf": {
+      "record_digest": "f560b418b45be45200af5f434d7ecdd814247a84dbd817f59c84123de14e8081",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-08.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "hmrc-itsa-poc": {
+      "record_digest": "e8118a895e6a4c864ed7d27ee5d6034a41aa9e753cbc42fd58812e65e5763fcc",
+      "restriction": [
+        "Historical milestone",
+        "The competition closed. HMRC names UT TAX LTD in a pending award.",
+        "Check signature and successor scope. No open submissions established."
+      ]
+    },
+    "hmrc-rules-code": {
+      "record_digest": "7a03c3cb8f9f3d9141fb2cc54d84177164bb9cadd68129c463ab3301575b9bb5",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-09.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "ho-cloud-2027": {
+      "record_digest": "d753daeabd7e5747f8b88990f133936eeadfa374957e2e7fa500f9e0a61f2340",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-08.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "ho-passport-watch": {
+      "record_digest": "8a8b97f7f85ddb589665e424fa132e8112fd78a84a3809e0ce166c03395bd4c8",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-08.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "ho-scbp": {
+      "record_digest": "8e64555e0455b7dfcddd0d718e9e243040f7d1976e4ad06409565ca9a5bc47d4",
+      "restriction": [
+        "Watch for a decision",
+        "The supplier event was in May. The December milestone does not confirm another invitation.",
+        "Find a current platform notice and separate modernisation from contracted support."
+      ]
+    },
+    "home-office": {
+      "decision": {
+        "buyer": "Home Office",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "",
+        "reason": "A data delivery plan covers governance and embedded capability across Migration & Borders.",
+        "residual": "",
+        "response": "",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07c591",
+        "test": "Identify eligible framework suppliers and remaining scope after internal handover.",
+        "through": "2027-01-31"
+      },
+      "observation": "The Home Office published a data delivery plan.",
+      "record_digest": "333c81ec3f99f85f8fa35e5cfb1be2feb3913c79607e73275b216e5e9de2a482"
+    },
+    "invest-ni": {
+      "decision": {
+        "buyer": "Invest Northern Ireland",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "Competitive flexible procedure",
+        "reason": "The agency seeks a CRM supplier. Existing Microsoft services require interoperability without prescribing a product.",
+        "residual": "Implement and support CRM, subject to integration and security requirements.",
+        "response": "15:00 GMT",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07c792",
+        "test": "Check specification 6539628 and eligibility on eTendersNI.",
+        "through": "2027-01-18"
+      },
+      "observation": "Invest NI seeks a CRM service.",
+      "record_digest": "ef8ea4e5d8ef3d9db62fe9010e5abf656b5a2b2c9022e36dcd977282d9541e23"
+    },
+    "ll-frontier": {
+      "record_digest": "bc538cf628265dea2c5a6d54fff31316d89536573d4965e4f864333fc8c73b99",
+      "restriction": [
+        "Existing or allocated work",
+        "The supplier reports deployment. Seat adoption cannot establish a new licence requirement.",
+        "Seek a buyer-confirmed gap outside the existing rollout."
+      ]
+    },
+    "moj-digital": {
+      "record_digest": "7fbe881a3ec567dfe8d48ce6d99150f7803b87ad79898664a507ae867f2a67dd",
+      "restriction": [
+        "Context only",
+        "Department-reported delivery and investment does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "moj-probate": {
+      "decision": {
+        "buyer": "Ministry of Justice",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "UK2 market engagement only. July is the engagement horizon.",
+        "reason": "HMCTS is defining its next probate records service. The RFI requests responses by 6 January 2027.",
+        "residual": "Secure retrieval, hosting and records management may be sourced together.",
+        "response": "",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-058ea0",
+        "test": "Check PQQ_641 in Jaggaer and which digital services could be separated from incumbent storage.",
+        "through": "2027-01-05"
+      },
+      "observation": "HMCTS requested supplier input for probate records.",
+      "record_digest": "e890da7ba566cb8f6e0341aff23b5d6e72cbea6d5257ebe011bc06ad94089473"
+    },
+    "nats": {
+      "decision": {
+        "buyer": "NATS",
+        "reason": "The proposed NR28 plan faces regulatory review.",
+        "scope": "https://www.nats.aero/investors/business-plan/",
+        "test": "Which airspace work packages survive the CAA determination and require external delivery?",
+        "through": "2027-01-31"
+      },
+      "observation": "NATS submitted its NR28 plan.",
+      "record_digest": "10687e388dbfab000fe3ff906c5ec15645ba8a2fb1c2f0d809bb63b6774856bb"
+    },
+    "nc-ip": {
+      "decision": {
+        "buyer": "Government Commercial Agency",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "",
+        "reason": "Cloud infrastructure registration was due 18 December. Written input is due 31 January for participants.",
+        "residual": "",
+        "response": "",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07c86c",
+        "test": "Check whether registration is still possible before preparing a response.",
+        "through": "2027-01-30"
+      },
+      "observation": "Government Commercial Agency invited written input.",
+      "record_digest": "012d906ee07c448fb6462131b25c4c14757ac406bc2b034f717c9e4f9d0b29cd"
+    },
+    "nhs-fdp": {
+      "decision": {
+        "buyer": "NHS England",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "",
+        "reason": "The 11 December UK2 update invites market input and announces a 19 January 2027 webinar. July is an engagement milestone.",
+        "residual": "",
+        "response": "",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07c7c7",
+        "test": "Verify the interest form, market questionnaire and incumbent transition scope. No contract period established.",
+        "through": "2027-01-19"
+      },
+      "observation": "NHS England announced a January engagement webinar.",
+      "record_digest": "c70cf7e9dff3e50a66e84986a581d75a1683e32d6fddc243c41f18b1f84a21dd"
+    },
+    "odf4-hsbc": {
+      "record_digest": "1c17cbf9efacb44b0106ed3895c71591477544a8057055d76401051cfbf13c24",
+      "restriction": [
+        "Context only",
+        "Issuer-announced partnership does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "odf4-vodafone": {
+      "record_digest": "9d16b2265554c6dd6264481672fe270bcdaaa7ecf813c1c2ad37790a3528a670",
+      "restriction": [
+        "Context only",
+        "Issuer-announced partnership does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "odf5-dhsc-health": {
+      "record_digest": "0008ee04d9f0c5724bbec41eff19388ff6e1df4d08058cb1033b9e11b9ea5651",
+      "restriction": [
+        "Context only",
+        "Government programme does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "odf5-dsit-digital": {
+      "record_digest": "d22f70dfa6e9eee10310763f48f06f8f8b60e9595ffae49e7509c46f30c1bdaa",
+      "restriction": [
+        "Context only",
+        "Government programme does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "odf5-luton": {
+      "record_digest": "729bde965df075b425689cc3da0dc9ca0f03b2a5ff30f37914535995488f2d79",
+      "restriction": [
+        "Watch for a decision",
+        "A completed milestone could lead to a separate delivery decision.",
+        "Establish a specific outstanding work package and responsible buyer."
+      ]
+    },
+    "odf5-telehouse": {
+      "record_digest": "82526de02be2de244b363c3e47169efc91956dfbbe077acd4c2373dd85330f98",
+      "restriction": [
+        "Watch for a decision",
+        "A completed milestone could lead to a separate delivery decision.",
+        "Establish a specific outstanding work package and responsible buyer."
+      ]
+    },
+    "odf5-tsb-integration": {
+      "record_digest": "a27e48d0c2089459179e308ddd1f8b86f039e2334e84da278ab6fbf1c96c00e8",
+      "restriction": [
+        "Watch for a decision",
+        "A completed milestone could lead to a separate delivery decision.",
+        "Establish a specific outstanding work package and responsible buyer."
+      ]
+    },
+    "odf5-virgin-money-integration": {
+      "record_digest": "5eedf2b7d025ad2967adb8ab5e6a0a0dc4366b30337c35bc1b0d3ccafb06e054",
+      "restriction": [
+        "Watch for a decision",
+        "A completed milestone could lead to a separate delivery decision.",
+        "Establish a specific outstanding work package and responsible buyer."
+      ]
+    },
+    "renew-dft-street": {
+      "record_digest": "625c0e168a7d433861ca34fb489ac7d1e2fb6a5cef5285eff6e71cf106ca5c3b",
+      "restriction": [
+        "Existing or allocated work",
+        "The performance notice concerns the existing Kainos contract.",
+        "Check the conditional extension before considering any renewal."
+      ]
+    },
+    "renew-dwp-actian": {
+      "record_digest": "2eae6e7398f28b30da209bd02c6b9ee06b6ea366ce92cc98a94587d3abb622a9",
+      "restriction": [
+        "Existing or allocated work",
+        "Signed contract. Allocated or proposed scope limits new access.",
+        "Verify remaining scope, signature and extension options before assuming a renewal."
+      ]
+    },
+    "renew-moj-aws27": {
+      "record_digest": "5b8aa50b77f6f9847173d199ea7adcf8c58ffa6aa934537d3a0a46d61baff26d",
+      "restriction": [
+        "Historical milestone",
+        "An old pipeline entry is the only timing evidence.",
+        "Find an updated competition notice."
+      ]
+    },
+    "renew-moj-ms27": {
+      "record_digest": "527c2866624599ca7fb1db51e63d8647a60915e1460aebbe662894aa744dc370",
+      "restriction": [
+        "Historical milestone",
+        "An old pipeline entry is the only timing evidence.",
+        "Find an updated competition notice."
+      ]
+    },
+    "rpa": {
+      "record_digest": "355b9053efe5fe6aa0e7a4cf11a9d236daecb15a238068f4bab3d7cc21d086f7",
+      "restriction": [
+        "Context only",
+        "Agency-reported outcomes does not identify an outstanding external requirement.",
+        "Seek a named decision, unmet outcome and delivery route."
+      ]
+    },
+    "s1-gbr-retail": {
+      "decision": {
+        "buyer": "DfT Operator Limited",
+        "reason": "The retail service amendment invites requests to participate.",
+        "response": "12:00 GMT",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cb40",
+        "test": "Check selection conditions and further changes on the buyer portal. A tender submission is a separate step.",
+        "through": "2027-01-31"
+      },
+      "observation": "DfT Operator extended the participation deadline.",
+      "record_digest": "7cd07e032fc5173aa5795a19018d5aab97155667ee69a602b504b023174193f9"
+    },
+    "s1-ho-saru": {
+      "decision": {
+        "buyer": "Home Office",
+        "committed": false,
+        "contradiction": false,
+        "external_route": "UK3 planned competition, subject to approval. No response window established.",
+        "reason": "The Subject Access Request Unit plans a secure case platform and managed service. Stage 1 was anticipated in early January.",
+        "residual": "Test submission, case handling and managed-service boundaries.",
+        "response": "",
+        "scope": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-06ef6e",
+        "test": "Check for a tender notice and Jaggaer event itt_2022. Final assurance could change scope or stop the plan.",
+        "through": "2027-01-15"
+      },
+      "observation": "The Home Office published a planned SARU competition.",
+      "record_digest": "2cc71c0355b5effa10ba912e19d60893e5f47acf464ee175c49fc0ec0acb3998"
+    },
+    "school-lms": {
+      "record_digest": "2b1cf3cc9c86d7efe39f0091f62e8af7cdea8b21476b19c09f220dbcc64d0dca",
+      "restriction": [
+        "Historical milestone",
+        "The engagement date passed on 2026-12-04.",
+        "Find an amendment, successor notice or award before reopening."
+      ]
+    },
+    "stansted-skylinks": {
+      "record_digest": "9b2d3caff9d6879380ac028c25e8a26ce82d8f936bd78d39873012494077836b",
+      "restriction": [
+        "Existing or allocated work",
+        "Named construction appointment. Allocated or proposed scope limits new access.",
+        "Verify remaining scope, signature and extension options before assuming a renewal."
+      ]
+    },
+    "synergy": {
+      "record_digest": "c8fd8e1839a0b98d6c941389be37327d7fcfd5384a25f69a9c08d073e8b7cca0",
+      "restriction": [
+        "Existing or allocated work",
+        "Supplier-reported selection. Allocated or proposed scope limits new access.",
+        "Verify remaining scope, signature and extension options before assuming a renewal."
+      ]
+    }
+  },
+  "offers": {
+    "r2-ibm-bbc-turbonomic": [
+      "r2-next-ibm-turbonomic"
+    ],
+    "r2-platform-cisco-nestle-network": [
+      "r2-platform-cisco-sdwan-offer"
+    ],
+    "r2-platform-cisco-united-network": [
+      "r2-platform-cisco-sdwan-offer"
+    ],
+    "r2-platform-oracle-lloyds-programme": [
+      "r2-platform-oracle-lloyds-product"
+    ],
+    "r2-platform-sap-harrods-integration": [
+      "r2-platform-sap-btp-integration"
+    ]
+  },
+  "reviewed": "2026-12-19",
+  "roles": {
+    "barclays-anthropic": "banking",
+    "dsit-deepmind": "central-government",
+    "dwp-hpe": "central-government",
+    "natwest-openai": "banking",
+    "nhs-sbs-oracle": "central-government",
+    "r2-accenture-boe-rtgs": "banking",
+    "r2-breadth-quantexa-hsbc": "banking",
+    "r2-breadth-quantexa-standard-chartered": "banking",
+    "r2-breadth-rubrik-harbour": "energy",
+    "r2-cognizant-natwest-tyl": "banking",
+    "r2-dxc-post-office": "central-government",
+    "r2-equal-experts-hmrc": "central-government",
+    "r2-infosys-bp": "energy",
+    "r2-kainos-dft-street-manager": "central-government",
+    "r2-kainos-national-highways-lab": "central-government",
+    "r2-kainos-nhs-uec": "central-government",
+    "r2-next-fujitsu-post-office-exit": "central-government",
+    "r2-node4-acas-case": "central-government",
+    "r2-ntt-british-airways": "aviation",
+    "r2-platform-microsoft-vodafone-copilot": "telecommunications",
+    "r2-platform-oracle-heathrow-programme": "aviation",
+    "r2-platform-salesforce-heathrow-programme": "aviation",
+    "r2-platform-sap-centrica-programme": "energy",
+    "r2-platform-sap-serica-programme": "energy",
+    "r2-platform-snow-natwest-programme": "banking",
+    "r2-platform-snow-vodafone-programme": "telecommunications",
+    "r2-version1-cafcass-case": "central-government",
+    "r2-version1-national-highways": "central-government",
+    "r2-wipro-electricity-northwest": "energy"
+  },
+  "signals": {
+    "bt-business-ai-ops": "Existing or allocated work",
+    "defra-fy26-remit": "Existing or allocated work",
+    "grid-h127-connections": "Watch for a decision",
+    "lloyds-q326-curve": "Discovery question"
+  },
+  "twins": {
+    "arm-oci-roadmap": [
+      "technology",
+      "arm",
+      "A planned OCI introduction could require workload readiness testing.",
+      "Verify the launch gate, UK demand and who funds compatibility testing.",
+      ""
+    ],
+    "bt-transformation": [
+      "telecommunications",
+      "bt",
+      "An extended savings target leaves delivery choices to test.",
+      "Which FY30 workstreams still have a measurable gap after internal delivery and existing partners?",
+      ""
+    ],
+    "easyjet-h126-fleet": [
+      "aviation",
+      "easyjet",
+      "Fleet retirement could change maintenance and training demand.",
+      "Which handovers remain unallocated after existing maintenance arrangements?",
+      ""
+    ],
+    "grid-h127-projects": [
+      "energy",
+      "national-grid",
+      "Sea Link consent and pending Eastern Green Links applications imply different decisions.",
+      "Check the consent conditions, delivery packages and incumbent allocations for each link.",
+      ""
+    ],
+    "r2-next-po-horizon": [
+      "central-government",
+      "fujitsu",
+      "A buyer business case separates transition and replacement responsibilities.",
+      "Check each lot for awards and remaining scope. The exit does not establish a new Fujitsu sale.",
+      "opportunities"
+    ]
+  },
+  "version": "A1.2"
+}

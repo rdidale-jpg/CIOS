@@ -88,7 +88,7 @@ def page(query, headers):
             '<h2>Your requests</h2>' + (f'<ul>{saved}</ul>' if saved else '<p>No requests for this perspective.</p>')
             + '<p>' + x._link(TWIN_PATHS[enterprise]+'?view='+perspective, 'Return to the twin') + '</p>')
     return x._document('Research requirement', x._warm_banner('Protected workspace') +
-                       f'<main class="warm-panel" id="content" tabindex="-1">{body}</main>', '', warm=True)
+                       f'<main class="warm-panel" id="content" tabindex="-1">{body}</main>', '', warm=True, growth_url='/mundara/workspace/growth')
 
 
 @verified_service_write('commercial_context.edit')
