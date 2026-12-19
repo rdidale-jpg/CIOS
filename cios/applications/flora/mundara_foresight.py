@@ -40,6 +40,11 @@ def render(headers, workspace, enterprise, filters):
     )
     research = '/mundara/workspace/research?' + urlencode({'enterprise': selected, 'perspective': 'forces'})
     _, evidence, _ = decisions.render(path)
+    bank_scenarios = (
+        '<p>' + experience._link('/flora/banking/ai-native', 'Compare UK banking scenarios') + '</p>'
+        '<p>' + experience._link('/flora/banking/ai-native/capability-model', 'Inspect the AI capability model') + '</p>'
+        if selected == 'lloyds' else ''
+    )
     return (
         f'<form method="get" action="{PATH}"><input type="hidden" name="view" value="foresight">{inputs}'
         f'<label>Enterprise<select name="enterprise">{options}</select></label><button>Open enterprise</button></form>'
@@ -52,7 +57,8 @@ def render(headers, workspace, enterprise, filters):
         '<section class="offer-card"><h2>AI and competitor questions</h2>'
         '<p>Compare a disclosed workflow, its adoption and the reported outcome. Check that the peer '
         'and the selected enterprise measure the same activity before proposing a benchmark.</p>'
-        f'<p>{experience._link(experience._topic_url("forces", "decision", path), "Open evidence and alternatives")}</p></section>'
+        f'<p>{experience._link(experience._topic_url("forces", "decision", path), "Open evidence and alternatives")}</p>'
+        + bank_scenarios + '</section>'
         '<section class="offer-card"><h2>Quantum readiness questions</h2>'
         '<p>Identify a business problem, its current methods, usable data and a measurable improvement. '
         'Ask which teams would own a trial and how they would compare its cost and results. '

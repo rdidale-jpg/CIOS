@@ -66,7 +66,7 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                 nav = page.get_by_role('navigation', name='Primary', exact=True)
 
                 def visit(path):
-                    assert page.goto(base + path).status == 200
+                    assert page.goto(base + path, wait_until='domcontentloaded', timeout=30000).status == 200
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
 
                 visit('/mundara/uk')

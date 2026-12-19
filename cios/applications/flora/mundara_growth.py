@@ -648,7 +648,11 @@ def render(query, headers):
         if assessor:
             actions = '<p>' + _link('review', 'Offer reviews') + '</p>'
         heading = '' if view == 'home' else f'<h1>{e(title)}</h1>'
-        body += f'<main class="warm-panel" id="content">{heading}{main}{actions}</main></div>'
+        stages = '<nav class="warm-tabs" aria-label="My Opportunities stages">' + ''.join(
+            x._link(url(stage, **available_filters), VIEWS[stage], stage == view)
+            for stage in ('foresight', 'discover', 'shape', 'pursue', 'close')
+        ) + '</nav>'
+        body += f'<main class="warm-panel" id="content">{heading}{stages}{main}{actions}</main></div>'
     else:
         body += _workspace(title,main,nav,label='Private Growth')+'</div>'
     return x._document(title, x._warm_banner('Mundara Growth · Private workspace') + body, PATH, warm=True,
