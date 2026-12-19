@@ -103,3 +103,36 @@ def test_directory_keeps_all_provider_entries_and_bt_identity(web):
         assert provider_label['label'].split()[0] in contents
     assert r2.provider_path('bt') == '/mundara/uk/telecommunications/bt'
     assert web('/mundara/uk/technology/bt', authenticated=False)[0] in {403, 404}
+
+
+def test_r22_supplier_economics_and_buyer_scope(web):
+    for slug, text in (
+        ('deloitte', '5.809bn'),
+        ('equal-experts', '13.9%'),
+        ('ntt-data', '0.7%'),
+        ('version-1', '199.1m'),
+        ('fujitsu', 'return to operating profit'),
+    ):
+        assert text in web('/mundara/uk/technology/'+slug, authenticated=False)[1]
+    case = 'Post Office set out two lots for the Fujitsu Horizon exit'
+    supplier = '/mundara/uk/technology/fujitsu?view=opportunities'
+    assert case in web(supplier, authenticated=False)[1]
+    revisions = json.loads(_RELEASE_REVISIONS.read_text())
+    source = r2.DOCUMENTS['r2-next-po-horizon']
+    for row in revisions['revisions']:
+        if (row['url'], row['sha256']) == (source[1], source[6]):
+            row['lifecycle'] = 'withdrawn'
+    atomic_write_json(lifecycle_path(), revisions)
+    assert case not in web(supplier, authenticated=False)[1]
+    assert 'return to operating profit' in web('/mundara/uk/technology/fujitsu', authenticated=False)[1]
+
+
+def test_r22_bt_and_researched_offer_delivery(web):
+    bt = '/mundara/uk/telecommunications/bt'
+    assert 'BT Business Broadband' in web(bt+'?view=opportunities', authenticated=False)[1]
+    assert 'BT distinguishes customer-facing units and Openreach' in web(bt+'?view=inside', authenticated=False)[1]
+    for slug, name in (
+        ('ibm', 'IBM Cloudability · Cloud cost allocation'),
+        ('sopra-steria', 'Sopra Steria · Savings operations'),
+    ):
+        assert name in web('/mundara/uk/technology/'+slug+'?view=opportunities', authenticated=False)[1]

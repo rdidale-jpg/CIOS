@@ -739,18 +739,18 @@ def render(path, view='landscape', topic=None):
             main += '<p>' + _link(_topic_url('landscape', 'enterprises', path), 'Browse the Technology provider directory') + '</p>'
     if place.enterprise and view == 'opportunities' and (place.parent != connected.TECH or path == connected.ARM):
         slug = path.rsplit('/', 1)[-1]
-        if path == connected.ARM:
+        if path in {connected.ARM, connected.BT}:
             from .mundara_suppliers import available, detail
             offers = available(slug).values()
             if offers:
-                main += '<section><h2>Researched Arm propositions</h2>' + ''.join(
+                main += f'<section><h2>Researched {e(place.title)} propositions</h2>' + ''.join(
                     f'<article><h3>{e(item.name)}</h3>{detail(item, matched=False)}</article>' for item in offers
                 ) + '</section>'
             main += mundara_r2.investigations(slug, offers)
         else:
             main += mundara_r2.investigations(slug)
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
-        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path == connected.ARM)
+        briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path in {connected.ARM, connected.BT})
         if briefing:
             main = '<section aria-label="Reported evidence">' + briefing + '</section>' + main
     if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
