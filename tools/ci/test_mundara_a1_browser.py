@@ -98,8 +98,14 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                 for stage in ('Foresight', 'Discover', 'Shape', 'Pursue', 'Close'):
                     assert page.get_by_role('link', name=f'Open {stage}', exact=True).first.is_visible()
                 page.get_by_role('link', name='Open Foresight', exact=True).click()
-                page.get_by_role('link', name='Lloyds Banking Group', exact=True).first.click()
+                page.locator('a[href*="enterprise=lloyds"][href*="view=foresight"]').first.click()
                 assert page.get_by_text('Can Lloyds modernise platforms', exact=False).first.is_visible()
+                assert page.get_by_role('heading', name='Enterprise capability map').is_visible()
+                page.get_by_role('link', name='Quantum readiness and use cases').click()
+                assert page.get_by_role('heading', name='Lloyds Banking Group · Quantum portfolio').is_visible()
+                assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
+                page.get_by_role('link', name='Future blueprints').click()
+
                 assert page.evaluate('document.body.scrollWidth <= innerWidth + 1')
                 page.get_by_role('link', name='Review signals and offer fit').click()
                 assert page.get_by_role('heading', name='Signal radar').is_visible()

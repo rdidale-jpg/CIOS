@@ -2,7 +2,7 @@
 
 The integration starts at main 2d157524f9f28dc4b9e34c1b2447e1952270d64c (R3 and R3.1) and incorporates reviewed heads 267da44092ba4b52f0ff9a559bbad31ed41775c1 (R2.2), 5ca219f296d498e4b85ab9e7209d847dd13d5191 (A1), and a946c02213a3e390524f705dea888146ca42c696 (R4). All are ancestors of the G1 candidate, with no commissioning or authentication draft included.
 
-The named private v25 HTML was unavailable in the supplied workspace. This matrix measures the delivered application against the requirements in the commission. Exact artwork, layout and interaction parity remains unverified.
+The initial G1 draft predated access to the private v25 HTML. The matrix describes that baseline. The owner-reference reconciliation and release limits appear in the V25 parity increment below.
 
 | Area | Application delivery | Remaining |
 |---|---|---|
