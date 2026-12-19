@@ -145,6 +145,11 @@ def test_guest_forged_and_authenticated_public_values_do_not_discover_runs(monke
     guest = main(path)
     forged = main(path, headers={'X-Flora-User': 'owner', 'X-Flora-Roles': 'owner', 'X-Flora-Active-Workspace': 'private'})
     authorised = main(path, headers=permitted[1])
+    if path == AIR:
+        commercial_link = '<a href="/opportunities#opportunities-aviation">Commercial hypotheses</a>'
+        assert authorised.count(commercial_link) == 1
+        assert commercial_link not in guest
+        authorised = authorised.replace(commercial_link, '', 1)
     assert guest == forged == authorised
     assert 'fi-private' not in guest
 
