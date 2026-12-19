@@ -94,7 +94,8 @@ def detail(item, *, matched):
         customer, identifier, reason = item.signal
         signal = next((r for r in published_evidence(customer) if r['id'] == identifier), None)
         if signal:
-            body += (f'<p><strong>Investigate</strong> · <a href="{TWIN_PATHS[customer]}">{e(signal["title"])}</a>'
+            from .mundara_assurance import signal_status
+            body += (f'<p><strong>{signal_status(identifier)}</strong> · <a href="{TWIN_PATHS[customer]}">{e(signal["title"])}</a>'
                      f' · {e(signal["date"])}</p><p>{e(reason)} No buyer intent or deal value established.</p>')
             records.append(signal)
     if matched and item.sources[0].startswith('r2-'):
@@ -114,7 +115,7 @@ def perspective(slug, view, topic=None):
               'inside': ('operations', 'people', 'technology', 'partners', 'inside'),
               'forces': ('strategy', 'timeline', 'people', 'finance', 'operations'), 'opportunities': ()}
     active_topics = (topic,) if topic in topics[view] else topics[view]
-    body = ''.join(organisation_evidence(slug, key, include_r2=True) for key in active_topics)
+    body = organisation_evidence(slug, active_topics, include_r2=True)
     if view == 'landscape' and topic is None and not body and rows:
         body = organisation_evidence(slug, rows[0]['topic'], include_r2=True)
     if view in ('landscape','opportunities'):
@@ -123,7 +124,8 @@ def perspective(slug, view, topic=None):
                  'Only a workspace approver can authorise an offer.</p>')
         body += ''.join(f'<article><h3>{e(item.name)}</h3>{detail(item, matched=not item.sources[0].startswith("r2-"))}</article>'
                         for item in offers.values()) or '<p>No eligible offers.</p>'
-        body += x._link('/mundara/profile?section=offers', 'Choose personal offers in My Profile')
+        if x.signed_in():
+            body += x._link('/mundara/profile?section=offers', 'Choose personal offers in My Profile')
     if slug not in SUPPLIERS:
         if view in {'inside', 'opportunities'}:
             body += mundara_r2.investigations(slug, available(slug).values())
@@ -140,7 +142,7 @@ def perspective(slug, view, topic=None):
     question = {'ibm': 'Can services grow profitably alongside software and infrastructure?',
                 'sopra-steria': 'Can repeatable platforms offset contract transitions and consulting constraints?'}
     question = question.get(slug, 'Which reported change could alter a customer decision, and what evidence would confirm it?')
-    if slug in SUPPLIERS:
+    if slug in SUPPLIERS and x.signed_in():
         body += f'<p><a href="/mundara/workspace/research?enterprise={slug}&amp;perspective={view}">Submit a private research requirement</a></p>'
     return titles[view], body, x._desk(
         question, 'Test group priorities against UK delivery capacity and named contracts.',

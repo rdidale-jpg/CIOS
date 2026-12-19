@@ -62,17 +62,17 @@ def investigations(subject, offers=(), *, only_matches=False):
     """Join an eligible offer and a dated relationship on its reviewed capability."""
     from . import mundara_experience as x
 
-    available = defaultdict(list)
-    for offer in offers:
-        available[offer.archetype].append(offer)
+    from .mundara_assurance import match as supported
+    offers = tuple(offers)
     cards = []
-    for (_, provider, customer, customer_slug, _, status, capability, question), fact in live_relationships(subject):
+    for role, fact in live_relationships(subject):
+        _, provider, customer, customer_slug, _, status, _, question = role
         provider_url = provider_path(provider)
         customer_text = _customer_link(customer_slug, customer)
-        options = available.get(capability, ())
+        options = [offer for offer in offers if supported(role, offer)]
         if only_matches and not options:
             continue
-        match = ('<p>Relevant researched offers: ' + ', '.join(escape(offer.name) for offer in options) + '.</p>') if options else ''
+        match = ('<p>Capability references · ' + ', '.join(escape(offer.name) for offer in options) + '.</p>') if options else ''
         cards.append(f'<article><h3>{escape(fact["title"])}</h3><p>{customer_text} · '
                      f'{x._link(provider_url, x.PLACES[provider_url].title)} · {escape(status)}</p>'
                      f'<p>{escape(fact["summary"])}</p>{match}<p>{escape(question)}</p>'
@@ -99,7 +99,7 @@ def industry_opportunities():
              'An existing delivery relationship may limit the scope for another supplier.</p>')
     if not groups:
         return '<section><h2>Technology programme investigations</h2><p>No current evidence is available.</p></section>'
-    items = ''.join(f'<details><summary>{escape(district)} · {len(records)} research leads</summary>'
+    items = ''.join(f'<details><summary>{escape(district)} · {len(records)} documented roles</summary>'
                     '<ul>' + ''.join(records) + '</ul></details>' for district, records in sorted(groups.items()))
     return '<section><h2>Technology programme investigations</h2>' + intro + items + '</section>'
 
@@ -177,7 +177,10 @@ def dashboard():
                    f'{sum(bool(facts) for facts in cohort)} with current findings · '
                    f'{sum("finance" in domains for domains in topics)} with reported economics · '
                    f'{sum("partners" in domains for domains in topics)} with partner or customer evidence</li>')
-    result += '</ul>'
+    depth = sum(len({fact['topic'] for fact in facts}) >= 4 for row, facts in inventory if row['key'] in priority)
+    union = set(current) | {fact['id'] for fact in economy}
+    result += (f'</ul><p>{depth} of {len(priority)} priority providers with at least four topics. '
+               f'{len(union)} distinct current findings across providers and industry after shared claims are counted once.</p>')
     categories = Counter(row['primary_group'] for row, _ in inventory)
     for category, count in categories.items():
         result += f'<details><summary>{escape(category)} · {count} entries</summary><ul>'
