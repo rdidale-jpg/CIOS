@@ -75,7 +75,7 @@ def financial_review_delta(previous):
 # Exact public alpha navigation cut. Preserve historical presentation tests
 # only after checking that functions outside the bounded change are identical.
 PUBLIC_ALPHA_BASE = '689376b22df518c2f81569f5984697bdddcfc04b'
-PUBLIC_ALPHA_CUTS = {'cios/applications/flora/design_system.py': ('3b468f5a0385458c0ac659e8db340ae1334c7cfb949626c2657b0e76f319c94e', ('header',)), 'cios/applications/flora/visual_panels.py': ('1ccd855444fb06cae66ef094fd8e810e97f24ed4d66f5641a0ab2eb77877ab0e', ('_frame', '_enterprise_arrival'))}
+PUBLIC_ALPHA_CUTS = {'cios/applications/flora/design_system.py': ('2805131065f908e1acd82d7707d8d0a8e1f7284eca4e7eaa23199189167de22e', ('header',)), 'cios/applications/flora/visual_panels.py': ('1ccd855444fb06cae66ef094fd8e810e97f24ed4d66f5641a0ab2eb77877ab0e', ('_frame', '_enterprise_arrival'))}
 
 
 def predecessor(root, path, current):

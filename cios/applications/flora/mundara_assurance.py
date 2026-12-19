@@ -353,10 +353,10 @@ def describe(row):
     )
 
 
-def card(row):
-    from .mundara_experience import _link
+def card(row, *, public=False):
+    from .mundara_experience import _link, visitor_link
 
-    title = _link(row.link, row.title) if row.link else escape(row.title)
+    title = _link(row.link, row.title) if row.link and (not public or visitor_link(row.link)) else escape(row.title)
     source = _link(row.source, row.scope or 'Source') if row.source else escape(row.scope)
     proof = ''
     if row.revision:
@@ -780,7 +780,7 @@ def select(rows, dispositions, industry=''):
     ]
 
 
-def overview(industry='', enterprise='', *, rows=None):
+def overview(industry='', enterprise='', *, rows=None, public=False):
     """Keep UK, sector, enterprise, and seller views on one buyer-scope projection."""
     records = market() if rows is None else rows
     if enterprise:
@@ -807,7 +807,7 @@ def overview(industry='', enterprise='', *, rows=None):
         html += (
             f'<details><summary>{title} · {len(selected)}</summary>'
             + (
-                ''.join(card(r) for r in selected)
+                ''.join(card(r, public=public) for r in selected)
                 or '<p>No qualifying evidence. Check programme updates and buyer notices.</p>'
             )
             + '</details>'

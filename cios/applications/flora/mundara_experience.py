@@ -5,11 +5,12 @@ from dataclasses import dataclass
 from decimal import Decimal
 from html import escape as e
 from pathlib import Path
-from urllib.parse import parse_qs, urlencode, urlsplit
+from urllib.parse import urlencode
 
 from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2, mundara_r2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
+from .mundara_navigation import visitor_link
 from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
 
 
@@ -164,24 +165,6 @@ def perspectives(choices):
 
 def public_deck(rows):
     return _deck(row for row in rows if commercial_navigation() or visitor_link(row[1]))
-
-
-def visitor_link(href):
-    """Filter contextual entry points. Existing service guards own access."""
-    target = urlsplit(href)
-    if target.netloc:
-        return True
-    path = target.path
-    if path in {'/opportunities', '/mundara/profile', '/mundara/scenarios', '/mundara/growth',
-                '/mundara/opportunities', '/industries/technology/experience/pipeline',
-                '/industries/technology/experience/opportunity', '/digital-twins', '/financial-intelligence'}:
-        return False
-    if path.startswith(('/mundara/workspace/', '/mundara/pursuits/', '/flora/offers', '/flora/sales/',
-                        '/blueprint-import', '/settings', '/operations/', '/digital-twins/')):
-        return False
-    query = parse_qs(target.query)
-    return (not set(query.get('view', ())) & {'tools', 'opportunities'}
-            and not set(query.get('lens', ())) & {'commercial', 'opportunities'})
 
 
 def personal_mission():
@@ -761,17 +744,19 @@ def render(path, view='landscape', topic=None):
         title, main, desk = _sector(path, place, view, topic)
     else:
         title, main, desk = _energy(path, view, topic)
+    public_inside = view == 'inside' and topic is None and not commercial_navigation()
     if path == connected.TECH:
         from .mundara_r2_economics import render as economics
         if topic in connected.LABELS:
             main = economics(district=topic) + main
         elif topic in {None, 'economics'} and view != 'opportunities':
             main = economics(view, compact=(view == 'landscape' and topic is None)) + main
-        if view == 'opportunities':
-            main = mundara_r2.industry_opportunities() + main
+        if view == 'opportunities' or public_inside:
+            programmes = mundara_r2.industry_opportunities(public=public_inside)
+            main = main + programmes if public_inside else programmes + main
         if view != 'landscape':
             main += '<p>' + _link(_topic_url('landscape', 'enterprises', path), 'Browse the Technology provider directory') + '</p>'
-    if place.enterprise and view == 'opportunities' and (place.parent != connected.TECH or path == connected.ARM):
+    if place.enterprise and (view == 'opportunities' or public_inside) and (place.parent != connected.TECH or path == connected.ARM):
         slug = path.rsplit('/', 1)[-1]
         if path in {connected.ARM, connected.BT}:
             from .mundara_suppliers import available, detail
@@ -808,14 +793,16 @@ def render(path, view='landscape', topic=None):
                 main = f'<section aria-label="{label}"><h2>{label}</h2>{change}</section>' + main
     if topic is None and path in mundara_decisions.BRIEFS:
         main = '<p>' + _link(_topic_url('forces', 'decision', path), 'Open decision brief') + '</p>' + main
-    if view == 'opportunities' and topic is None:
+    if (view == 'opportunities' and topic is None) or public_inside:
         from .mundara_assurance import overview
         from .mundara_research_request import TWIN_PATHS
         slug = path.rsplit('/', 1)[-1]
         if not place.enterprise:
-            main = overview('' if path == ROOT else slug) + main
+            evidence = overview('' if path == ROOT else slug, public=public_inside)
+            main = main + evidence if public_inside else evidence + main
         elif slug in TWIN_PATHS or slug == 'fujitsu':
-            main = overview(enterprise=slug) + main
+            evidence = overview(enterprise=slug, public=public_inside)
+            main = main + evidence if public_inside else evidence + main
     if path != ROOT and view == 'opportunities':
         from .mundara_commercial import url as commercial_url
         domain = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]

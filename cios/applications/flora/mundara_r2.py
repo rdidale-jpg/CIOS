@@ -85,7 +85,7 @@ def investigations(subject, offers=(), *, only_matches=False):
 
 
 
-def industry_opportunities():
+def industry_opportunities(*, public=False):
     from . import mundara_experience as x
 
     groups = defaultdict(list)
@@ -93,7 +93,8 @@ def industry_opportunities():
     for relationship, fact in live_relationships():
         _, supplier, customer, customer_slug, _, status, _, question = relationship
         district = directory[supplier]['primary_group']
-        link = x._link(provider_path(supplier) + '?view=opportunities', directory[supplier]['label'])
+        path = provider_path(supplier)
+        link = x._link(path if public else path + '?view=opportunities', directory[supplier]['label'])
         groups[district].append(f'<li>{link} · {_customer_link(customer_slug, customer)} · {escape(status)} '
                                 f'<p>{escape(question)} {x._link(fact["url"], fact["publisher"])}</p></li>')
     intro = ('<p>Supplier and customer disclosures identify work to investigate. '

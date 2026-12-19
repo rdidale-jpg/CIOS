@@ -65,8 +65,12 @@ def test_dispositions_and_paths(web):
     assert len(groups['Documented supplier roles']) == len(r2.RELATIONSHIPS)
     assert all(r.industry in commercial.sectors() for records in groups.values() for r in records)
     assert all(len(records) == len({r.key for r in records}) for records in groups.values())
+    from urllib.parse import parse_qs, urlsplit
     for row in rows:
-        status, page, _ = web(row.link, authenticated=False)
+        workspace_view = parse_qs(urlsplit(row.link).query).get('view') == ['opportunities']
+        if workspace_view:
+            assert web(row.link, authenticated=False)[0] == 403
+        status, page, _ = web(row.link, authenticated=workspace_view)
         assert status == 200
         if row.key in evidence.RECORDS:
             assert row.locator in page or row.locator.replace('&', '&amp;') in page
@@ -214,7 +218,8 @@ def test_all_industry_drills_and_privacy(web, actor):
                 in page
             )
         place = commercial.sectors()[key][0]
-        status, page, _ = web(place + '?view=opportunities', authenticated=False)
+        assert web(place + '?view=opportunities', authenticated=False)[0] == 403
+        status, page, _ = web(place + '?view=inside', authenticated=False)
         assert status == 200 and 'Local confidential test' not in page
         assert 'Commercial evidence' in page
     assert sales_pipeline.get_opportunity(private['id'], actor[3]) == private

@@ -93,7 +93,7 @@ def header(active='home', account_html='', headers=None, compact=False, embedded
         account_html = _account_context_html(blueprint_upload_authorisation(headers or {}))
     state = _view.get() or {'sources': [], 'context': []}
     if account_html == guest:
-        from .mundara_experience import visitor_link
+        from .mundara_navigation import visitor_link
 
         tag = 'div' if embedded else 'header'
         links = '<a data-product-link="true" href="/">News</a><a data-product-link="true" href="/mundara/uk">Explore</a><a data-product-link="true" href="/auth/sign-in">Sign in</a>'

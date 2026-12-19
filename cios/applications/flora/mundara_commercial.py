@@ -274,7 +274,7 @@ def content(selection):
         title, body = _detail(record, industry, available)
     elif tab == 'funnel':
         from .mundara_assurance import overview
-        body = (_funnel() if workspace else '') + overview()
+        body = (_funnel() if workspace else '') + overview(public=not workspace)
     elif tab == 'pipeline':
         body = ('<p>Personal pursuits and Pipeline actions belong to the protected workspace.</p>'
                 '<div class="warm-links">' + x._link(PIPELINE, 'Open My Pipeline') +

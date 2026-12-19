@@ -253,9 +253,8 @@ def test_native_government_sources_follow_operational_lifecycle(tmp_path, monkey
         inside = page(path, 'inside')
         assert '34,355 properties' in inside and defra[1] in inside
         assert '277 projects' in inside and drainage[1] in inside
-        opportunities = page(path, 'opportunities')
-        assert 'Out-of-hours monitoring is allocated' in opportunities
-        assert '078606-2026' in opportunities
+        assert 'Out-of-hours monitoring is allocated' in inside
+        assert '078606-2026' in inside
 
     corrected = (defra[0], 'f' * 64, *defra[2:])
     pin((defra, 'superseded'), (corrected, 'current'), (drainage, 'current'), (monitoring, 'withdrawn'))
@@ -263,7 +262,7 @@ def test_native_government_sources_follow_operational_lifecycle(tmp_path, monkey
         assert '£7,814m' not in page(path, 'landscape')
         inside = page(path, 'inside')
         assert '34,355 properties' not in inside and '277 projects' in inside
-        assert 'Out-of-hours monitoring is allocated' not in page(path, 'opportunities')
+        assert 'Out-of-hours monitoring is allocated' not in inside
 
     owned = lifecycle_path()
     invalid = b'{"schema_version":"1.0","revisions":{}}'
