@@ -78,3 +78,23 @@ def test_storyboard_edits_exact_requirements_and_private_strategy(actor):
     assert saved['storyboard']['blue_sheet']['content'] == 'Confirm the decision maker directly.'
     exported = storyboard.export(record['id'], actor[3])
     assert 'Word limit: 250' in exported and 'Internal review status: Ready for review' in exported
+
+
+def test_g1_shaping_deliverables_resave_without_price_or_stage_promotion(actor):
+    headers = actor[3]
+    row = sales_pipeline.create_opportunity('lloyds', values={'title': 'Independent workspace study', 'problem': 'Unverified service hypothesis'}, headers=headers)
+    payload = form(row['version'])
+    payload['shaping_content'] = ['Scope the service question with the buyer.']
+    payload['conversation_content'] = ['Ask how success would be measured.']
+    payload['event_content'] = ['Invite the process owner after consent.']
+    payload['pricing_review_content'] = ['Costs depend on the verified scope.']
+    storyboard.submit(row['id'], payload, headers)
+    saved = sales_pipeline.get_opportunity(row['id'], headers=headers)
+    assert saved['stage'] == row['stage'] and saved['amount'] == row['amount']
+    legacy = {key: value for key, value in form(saved['version']).items()
+              if not key.startswith(('shaping_', 'conversation_', 'event_', 'pricing_review_'))}
+    legacy['outcomes_content'] = ['Legacy editor can still update its sections.']
+    storyboard.submit(row['id'], legacy, headers)
+    summary = storyboard.export(row['id'], headers)
+    assert 'Ask how success would be measured.' in summary
+    assert 'Costs depend on the verified scope.' in summary
