@@ -46,7 +46,9 @@ def test_candidate_canonical_home_uses_approved_world_without_private_or_old_mod
     assert html.count('data-research=')==6 and '£2.62tn' in html
     assert all(s not in body(html) for s in ['My Commercial Focus','What’s Changing','Recommended Sales Plays','More from','Explore industries'])
     assert '2024 · current basic prices' in html
-    assert '/flora/sales/pipeline' in html  # Same protected owner, never a demo replacement.
+    from tests.test_flora_unified_experience import Navigation
+    assert Navigation(html).labels == ['News', 'Explore', 'Sign in']
+    assert '/flora/sales/pipeline' not in html
 
 
 @pytest.mark.parametrize('path,query',[(x.BASE,{}),(x.BASE+'/district',{'district':'frontier'}),
@@ -108,7 +110,7 @@ def test_nvidia_material_financial_relationship_programme_and_buyer_facts_preser
     assert 'Global group · FY2026 ended 25 January 2026 · USD' in main
     assert main.count('Potential buyer:')==3 and main.count('commercial-hypothesis">Hypothesis')==3
     assert '/flora/sales/capture' not in html
-    assert 'scope=nvidia' in html and '/flora/sales/pipeline' in html
+    assert 'scope=nvidia' not in html and '/flora/sales/pipeline' not in html
 
 
 def test_technology_and_pestle_use_exact_approved_art_and_economic_basis():
@@ -126,7 +128,7 @@ def test_conceptual_model_uses_existing_questions_and_native_image_reveal_only()
         assert 'ds-model-insight' in main and question in main
         assert html.index('id="operating-area"')<html.index('</section>',html.index('class="ds-model ds-image-surface"'))
         assert 'not a disclosed organisation chart' in html and 'demand and budget not established' in html
-        assert 'macro=cyber' in html and 'scope=equinix' in html
+        assert 'scope=equinix' not in html
         assert '/flora/sales/capture' not in html
 
 
@@ -252,6 +254,9 @@ def test_protected_intelligence_security_permissions_matching_and_pipeline_bytes
         elif path in {'cios/applications/flora/access.py', 'cios/applications/flora/commercial_mission.py'}:
             from tools.research.ux_unify_compatibility import predecessor
             assert hashlib.sha256(predecessor(root,path)).hexdigest()==digest, path
+        elif path=='tests/test_flora_security_review_closure.py':
+            from tests.flora_f2_owner_contract import visitor_security_predecessor
+            assert hashlib.sha256(visitor_security_predecessor(root, path)).hexdigest()==digest,path
         elif path=='cios/applications/flora/security_store.py':
             import subprocess
             from tools.research.auth1_quality import assert_store_evolution,BASE as AUTH_BASE

@@ -28,9 +28,27 @@ if 'analysis'in query:
 def dump(node): return ast.dump(node,include_attributes=False)
 
 
+def visitor_security_predecessor(root, path):
+    # Compare the exact historical test after reversing only the documented
+    # new 403 expectations. All private-read and no-mutation assertions remain.
+    actual = (root / path).read_bytes()
+    reviewed = b'''        workspace_only = {
+            '/mundara/scenarios',
+            '/industries/technology/experience/pipeline',
+            '/industries/technology/experience/opportunity',
+        }
+        assert status == (403 if path in workspace_only else 200), (path, status)
+'''
+    assert actual.count(reviewed) == 1
+    return actual.replace(reviewed, b'        assert status==200,(path,status)\n', 1)
+
+
 def assert_owner_compatible(root,path,expected):
     actual=(root/path).read_bytes()
     if actual==expected:
+        return
+    if path == 'tests/test_flora_security_review_closure.py':
+        assert visitor_security_predecessor(root, path) == expected
         return
     if path == 'cios/applications/flora/access.py':
         from tools.research.ux_unify_compatibility import predecessor

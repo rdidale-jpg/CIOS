@@ -38,7 +38,9 @@ def test_three_named_regions_current_role_and_single_header_h1(scope,stream):
  nav=html.split('aria-label="Insight streams"',1)[1].split('</nav>',1)[0]
  assert all(x not in nav for x in ['News','Topic Cards','Tools'])
  assert nav.count('aria-current="page"')==1
- assert '/flora/offers'in html and '/flora/sales/pipeline'in html
+ assert '/flora/offers' not in html and '/flora/sales/pipeline' not in html
+ from tests.test_flora_unified_experience import Navigation
+ assert Navigation(html).labels == ['News', 'Explore', 'Sign in']
  assert 'Source supported'not in nav
 
 

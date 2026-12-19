@@ -36,7 +36,8 @@ def test_scope_identity_exact_native_streams_and_single_title(scope,stream):
   assert f'href="{expected}"'in nav
  assert 'Sources & method</summary>'not in html
  assert 'Primary product navigation'in html and 'Sources & detail</summary>'in html
- assert 'name="flora-header"'in html
+ from tests.test_flora_unified_experience import Navigation
+ assert Navigation(html).labels == ['News', 'Explore', 'Sign in']
  assert all(x not in nav for x in ('News','Topic Cards','Tools','<select','<button'))
  assert 'data-identity="'+('GB'if scope=='uk'else 'BK-IND-002'if scope=='banking'else 'BK-ENT-001')+'"'in html
 
