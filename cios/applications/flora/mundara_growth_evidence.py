@@ -1,4 +1,5 @@
 """Read-only public Growth projections over existing Source lifecycle and use policy."""
+from calendar import monthrange
 from dataclasses import dataclass
 from datetime import date
 from hashlib import sha256
@@ -12,7 +13,10 @@ from .research_intelligence.source_lifecycle import current_revisions
 _SOURCE_DIR = Path(__file__).with_name('research_intelligence')
 _FACTS = _SOURCE_DIR / 'mundara_growth_facts.json'
 RELEASE_REVISIONS = _SOURCE_DIR / 'mundara_public_revisions.json'
-_SNAPSHOT_DIGEST = '5c0ed0c01ffc13070adf1e97fa2c39f50f1e798aac3ea476d7c01ce4c0de8a49'
+_SNAPSHOT_DIGEST = '4bf8624ec3ef5dfd57edb4e1128e0f78888cdce5008193625350488df9e2d08f'
+DEFAULT_EXPIRY_HORIZON = 3
+EXPIRY_HORIZONS = (1, 2, 3, 5)
+R4_PROPOSED_TERMS = ('r4-mod-analytics-term', 'r4-dft-attune-term', 'r4-nh-kportal-term')
 _TABS = {
     'programmes': {'programme'},
     'buying': {'procurement', 'pipeline'},
@@ -122,9 +126,18 @@ def research_support(claim, source, revisions):
     return None
 
 
-def selected_records(records, tab, industry):
-    today = date.today().isoformat()
+def expiry_window(today, years=DEFAULT_EXPIRY_HORIZON):
+    if years not in EXPIRY_HORIZONS:
+        raise ValueError('Unsupported contract expiry horizon')
+    year = today.year + years
+    return today.replace(year=year, day=min(today.day, monthrange(year, today.month)[1]))
+
+
+def selected_records(records, tab, industry, *, years=DEFAULT_EXPIRY_HORIZON, today=None):
+    today = today or date.today()
+    first, last = today.isoformat(), expiry_window(today, years).isoformat()
     matching = ((key, row) for key, row in records.items()
                 if row.valid_tab(tab) and industry in ('', row.industry)
-                and (tab != 'expiring' or row.end_date and row.end_date >= today))
+                and (tab != 'expiring' or first <= row.end_date <= last
+                     and row.stage not in {'Cancelled', 'Withdrawn', 'Superseded', 'Terminated'}))
     return sorted(matching, key=lambda item: ((item[1].end_date if tab == 'expiring' else ''), item[0]))

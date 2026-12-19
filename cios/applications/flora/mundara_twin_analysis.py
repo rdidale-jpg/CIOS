@@ -92,6 +92,75 @@ ENTERPRISE_MODELS = {
     ),
 }
 
+# Links define a reading sequence. Evidence for each step is owned by its view.
+OPERATING_LINKS = {
+    'lloyds': (
+        ('Fund and allocate', 'landscape', 'finance', 'Compare income, impairment and divisional profit.'),
+        ('Deliver banking services', 'inside', 'operations', 'Follow origination, payments and servicing.'),
+        ('Manage change', 'inside', 'technology', 'Check disclosed technology and outcomes.'),
+    ),
+    'defra': (
+        ('Set policy and spend limits', 'landscape', 'finance', 'Compare funding and actual outturn.'),
+        ('Deliver through accountable bodies', 'inside', 'operations', 'Distinguish Defra, the Environment Agency and Ofwat.'),
+        ('Measure outcomes', 'forces', 'strategy', 'Compare flood protection results and targets.'),
+    ),
+    'arm': (
+        ('Develop and license IP', 'landscape', 'finance', 'Separate licensing from royalty economics.'),
+        ('Integrate designs', 'inside', 'partners', 'Inspect partner roles in documented programmes.'),
+        ('Follow product milestones', 'inside', 'technology', 'Separate scheduled delivery from realised shipments.'),
+    ),
+    'easyjet': (
+        ('Plan capacity', 'inside', 'fleet-operations', 'Check fleet and maintenance evidence.'),
+        ('Operate the network', 'inside', 'operations', 'Explore aircraft, crew and airport dependencies.'),
+        ('Convert flying to returns', 'landscape', 'finance', 'Inspect reported income and cost evidence.'),
+    ),
+    'bt': (
+        ('Build access networks', 'inside', 'operations', 'Distinguish premises passed from active connections.'),
+        ('Deliver services', 'inside', 'partners', 'Inspect customer and partner programme roles.'),
+        ('Track transformation', 'forces', 'strategy', 'Separate reported savings from targets.'),
+    ),
+    'national-grid': (
+        ('Plan and fund capacity', 'landscape', 'finance', 'Reconcile company investment by geography and business.'),
+        ('Build and energise', 'inside', 'operations', 'Explore delivery and sequencing.'),
+        ('Track investment decisions', 'forces', 'strategy', 'Distinguish regulatory allowances from company investment.'),
+    ),
+}
+
+
+def operating_map(path, entity, view, topic=None):
+    from .mundara_experience import _link, _topic_url
+
+    steps = OPERATING_LINKS.get(entity, ())
+    if not steps:
+        return ''
+    cells = ''.join(
+        f'<li><strong>{_link(_topic_url(perspective, key, path), label, (view, topic) == (perspective, key))}</strong>'
+        f'<small>{e(question)}</small></li>'
+        for label, perspective, key, question in steps
+    )
+    return ('<article class="operating-map"><h2>How the business works</h2>'
+            '<p>Follow each step to its evidence and open questions.</p>'
+            f'<ol class="flow">{cells}</ol></article>')
+
+
+def banking_context(view, topic=None):
+    topics = {'landscape': ('finance', 'strategy'), 'inside': ('partners', 'operations'), 'forces': ('strategy',)}
+    names = {'skipton': 'Skipton', 'allica': 'Allica', 'oaknorth': 'OakNorth',
+             'hsbc-uk': 'HSBC UK', 'santander-uk': 'Santander UK'}
+    selected = (topic,) if topic else topics.get(view, ())
+    if not selected:
+        return ''
+    sections = ''.join(
+        f'<section aria-label="{e(name)}"><h3>{e(name)}</h3>{proof}</section>'
+        for entity, name in names.items() if (proof := organisation_evidence(entity, selected))
+    )
+    if not sections:
+        return ''
+    return ('<section aria-label="Banking peer disclosures"><h2>Banking peer disclosures</h2>'
+            '<p>Check each reporting perimeter and period before comparing results.</p>'
+            f'{sections}</section>')
+
+
 QUESTIONS = {
     'finance': ('Which measures explain performance?', 'Compare compatible periods, units and reporting scope.'),
     'market': ('Where is the real point of comparison?', 'Check the same market, role and reporting boundary.'),
@@ -211,7 +280,14 @@ def organisation_evidence(entity, topic, *, include_r2=False):
     if not rows:
         return ''
     items = []
-    comparable = {'bt-ee', 'defra-workforce'}
+    charts = {
+        'bt-ee': ('5G+ population coverage', None),
+        'defra-workforce': ('Payrolled workforce', None),
+        'r31-skipton-statutory': ('Group profit before tax', None),
+        'r31-oak-cet1': ('Common Equity Tier 1 ratio', None),
+        'r31-oak-commitments': ('Undrawn loan commitments', None),
+        'arm-revenue': ('Reported revenue components', {'Licensing and other revenue', 'Royalty revenue'}),
+    }
     for row in rows:
         evidence = (f'<details><summary>Source, basis and limits</summary><p>{e(row["perimeter"])} · {e(row["period"])}</p>'
                     f'<p><a href="{e(row["url"], quote=True)}">{e(row["source_title"])}</a> · {e(row["publisher"])} · '
@@ -221,13 +297,17 @@ def organisation_evidence(entity, topic, *, include_r2=False):
             for metric in row['metrics']
         )
         heading = f'<time datetime="{e(row["date"], quote=True)}">{e(row["date"])}</time>' if topic == 'timeline' else ''
-        if row['id'] in comparable:
+        if row['id'] in charts:
+            title, labels = charts[row['id']]
             chart = comparison(
-                'Reported comparison',
+                title,
                 [Measure(metric['label'], Decimal(str(metric['value']).replace(',', '')),
-                         f'{metric["value"]} {metric["unit"]}') for metric in row['metrics']],
+                         f'{metric["value"]} {metric["unit"]}') for metric in row['metrics']
+                 if labels is None or metric['label'] in labels],
                 row['perimeter'], '',
             )
+            if labels is not None:
+                chart = f'<dl class="twin-measures">{metrics}</dl>' + chart
         else:
             chart = f'<dl class="twin-measures">{metrics}</dl>' if metrics else ''
         items.append(f'<article>{heading}<h3>{e(row["title"])}</h3><p>{e(row["summary"])}</p>'
@@ -281,7 +361,7 @@ def render(path, place, view, topic):
             _, policy = investment(public=True)
             proof = _policy(policy) + _evidence(None, policy, public=True)
         if entity:
-            proof += organisation_evidence(entity, topic)
+            proof += organisation_evidence(entity, topic, include_r2=True)
         facts = statements(entity, sector, topic)
         if sector == 'aviation' and not entity and topic == 'finance' and facts:
             proof = x._aviation_economics(facts[0])
@@ -291,6 +371,8 @@ def render(path, place, view, topic):
     coverage = ('<p class="twin-coverage">No eligible measurement or disclosure is available for this selection. '
                 'The operating sequence is an analytical lens.</p>')
     main = f'<article class="twin-analysis"><h2>{e(question)}</h2><p>{e(scope)}</p>{visual}</article>'
+    if topic == "operations" and entity in OPERATING_LINKS:
+        main = operating_map(path, entity, view, topic)
     main += f'<section id="twin-evidence"><h2>Reported evidence</h2>{proof or coverage}</section>'
     related = [(label, x._topic_url(other_view, key, path), QUESTIONS[key][0])
                for other_view, choices in TOPICS.items() for key, label in choices if key != topic and

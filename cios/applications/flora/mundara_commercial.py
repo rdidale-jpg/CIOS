@@ -48,6 +48,8 @@ class Announcement:
 
 
 ANNOUNCEMENT_INDUSTRIES = {'easyjet-channel': 'aviation'}
+EXPIRY_TABS = {'expiring' if years == evidence.DEFAULT_EXPIRY_HORIZON else f'expiring-{years}': years
+               for years in evidence.EXPIRY_HORIZONS}
 
 
 def _announcements():
@@ -66,7 +68,8 @@ def sectors():
 
 
 def valid_selection(selection):
-    tab = selection.get('tab', 'funnel')
+    selected_tab = selection.get('tab', 'funnel')
+    tab = 'expiring' if selected_tab in EXPIRY_TABS else selected_tab
     industry = selection.get('industry', '')
     record = selection.get('record')
     available = sectors()
@@ -81,8 +84,8 @@ def valid_selection(selection):
                 fact is not None and fact.valid_tab(tab) and industry in {'', fact.industry, fact.service_category})))
 
 
-def url(tab, industry='', record=''):
-    args = {'tab': tab}
+def url(tab, industry='', record='', *, years=evidence.DEFAULT_EXPIRY_HORIZON):
+    args = {'tab': f'expiring-{years}' if tab == 'expiring' and years != evidence.DEFAULT_EXPIRY_HORIZON else tab}
     if industry:
         args['industry'] = industry
     if record:
@@ -90,14 +93,19 @@ def url(tab, industry='', record=''):
     return OPPORTUNITIES + '?' + urlencode(args)
 
 
-def _filter(tab, industry, available):
+def _filter(tab, industry, available, years=evidence.DEFAULT_EXPIRY_HORIZON):
     options = [('', 'All industries'), *((key, title) for key, (_, title) in available.items())]
     choices = ''.join(f'<option value="{escape(key)}"{" selected" if industry == key else ""}>'
                       f'{escape(label)}</option>' for key, label in options)
+    horizon = f'<input type="hidden" name="tab" value="{tab}">'
+    if tab == 'expiring':
+        options = ''.join(f'<option value="{key}"{" selected" if value == years else ""}>{value}</option>'
+                          for key, value in EXPIRY_TABS.items())
+        horizon = f'<label for="expiry-years">Years ahead</label><select id="expiry-years" name="tab">{options}</select>'
     return (f'<form class="commercial-filters" method="get" action="{OPPORTUNITIES}">'
-            f'<input type="hidden" name="tab" value="{tab}"><div class="commercial-sector">'
+            f'<div class="commercial-sector">'
             f'<label for="commercial-industry">Industry</label><select id="commercial-industry" name="industry">{choices}'
-            f'</select></div><button type="submit">Apply filter</button>{x._link(url(tab), "Clear filter")}</form>')
+            f'</select>{horizon}</div><button type="submit">Apply filter</button>{x._link(url(tab), "Clear filter")}</form>')
 
 
 def _funnel():
@@ -156,8 +164,8 @@ def _announcement_detail(key, industry, announcements):
     return item.title, body
 
 
-def _source_detail(tab, industry, key, record, review):
-    back = '<p>'+x._link(url(tab, industry), 'Return to the register')+'</p>'
+def _source_detail(tab, industry, key, record, review, years):
+    back = '<p>'+x._link(url(tab, industry, years=years), 'Return to the register')+'</p>'
     if record is None:
         return 'Public record unavailable', '<p>No eligible source is available for this record.</p>'+back
     from .mundara_assurance import describe
@@ -184,9 +192,9 @@ def _source_detail(tab, industry, key, record, review):
     return record.title, body
 
 
-def _public_rows(tab, industry, records, reviews):
+def _public_rows(tab, industry, records, reviews, years):
     rows = []
-    for key, row in evidence.selected_records(records, tab, industry):
+    for key, row in evidence.selected_records(records, tab, industry, years=years):
         stage = reviews[key].disposition + ' · ' + row.stage_label(date.today())
         values = {
             'buying': (row.organisation, row.published, row.deadline or '—', stage),
@@ -194,15 +202,15 @@ def _public_rows(tab, industry, records, reviews):
             'new': (row.organisation, row.published, stage),
         }[tab]
         cells = ''.join(f'<td>{escape(value)}</td>' for value in values)
-        rows.append(f'<tr><th scope="row">{x._link(url(tab, industry, key), row.title)}</th>{cells}</tr>')
+        rows.append(f'<tr><th scope="row">{x._link(url(tab, industry, key, years=years), row.title)}</th>{cells}</tr>')
     return ''.join(rows)
 
 
-def _register(tab, title, industry, available, announcements, records, reviews):
+def _register(tab, title, industry, available, announcements, records, reviews, years):
     headings, empty, rule = REGISTERS[tab]
     caption = available[industry][1] if industry else 'All industries'
     cells = ''.join(f'<th scope="col">{heading}</th>' for heading in headings)
-    rows = _public_rows(tab, industry, records, reviews)
+    rows = _public_rows(tab, industry, records, reviews, years)
     if tab == 'new':
         for key, item in announcements.items():
             if industry and industry != item.industry:
@@ -210,8 +218,8 @@ def _register(tab, title, industry, available, announcements, records, reviews):
             rows += ('<tr><th scope="row">'+x._link(url('new', industry, key), item.title)+'</th>'
                      + ''.join(f'<td>{escape(value)}</td>' for value in
                                (item.organisation, item.statement.period, item.kind))+'</tr>')
-    related = [(url(tab, row.industry, key), row.title, row.buyer_context)
-               for key, row in evidence.selected_records(records, tab, '')
+    related = [(url(tab, row.industry, key, years=years), row.title, row.buyer_context)
+               for key, row in evidence.selected_records(records, tab, '', years=years)
                if industry and industry == row.service_category and industry != row.industry]
     relevance = ''
     if related:
@@ -219,7 +227,12 @@ def _register(tab, title, industry, available, announcements, records, reviews):
                      '<p>Service category only. These records count once under the buyer’s sector.</p>'
                      + ''.join('<p>'+x._link(href, name)+' · '+escape(scope)+'</p>'
                                for href, name, scope in related) + '</details>')
-    return (_filter(tab, industry, available) +
+    scope = ''
+    if tab == 'expiring':
+        through = evidence.expiry_window(date.today(), years)
+        scope = (f'<p>Stated end dates through <time>{through}</time>. '
+                 'Check amendments, extensions and successor notices before treating a date as a buying signal.</p>')
+    return (_filter(tab, industry, available, years) + scope +
             f'<div class="commercial-register" role="region" aria-label="{title}" tabindex="0"><table class="fiscal-table">'
             f'<caption>{escape(caption)} · {rows.count("<tr>")} records</caption><thead><tr>{cells}</tr></thead><tbody>'
             + (rows or f'<tr><td colspan="{len(headings)}">{empty}</td></tr>')
@@ -232,25 +245,27 @@ def content(selection):
     """Render only public context and links. The Pipeline owner handles access and mutations."""
     if not valid_selection(selection):
         return 'Commercial view unavailable', '<p>Choose an industry or register from the navigation.</p>', []
-    tab = selection.get('tab', 'funnel')
+    selected_tab = selection.get('tab', 'funnel')
+    tab = 'expiring' if selected_tab in EXPIRY_TABS else selected_tab
     industry = selection.get('industry', '')
     record = selection.get('record')
     available = sectors()
     nav = [(url(key, industry if key in REGISTERS or key == 'programmes' else ''),
             label, key == tab) for key, label in TABS.items()]
     title = TABS[tab]
-    from .mundara_assurance import rollup
+    from .mundara_assurance import HOLD, rollup
     available_records = evidence.published_records()
     reviews = {review.key: review for review in rollup(available_records, date.today())}
-    records = {key: available_records[key] for key in reviews}
+    records = {key: available_records[key] for key in reviews if tab != 'expiring' or reviews[key].disposition != HOLD}
+    years = EXPIRY_TABS.get(selected_tab, evidence.DEFAULT_EXPIRY_HORIZON)
     if record in evidence.RECORDS:
-        title, body = _source_detail(tab, industry, record, records.get(record), reviews.get(record))
+        title, body = _source_detail(tab, industry, record, records.get(record), reviews.get(record), years)
     elif tab == 'new':
         announcements = dict(_announcements())
         if record:
             title, body = _announcement_detail(record, industry, announcements)
         else:
-            body = _register(tab, title, industry, available, announcements, records, reviews)
+            body = _register(tab, title, industry, available, announcements, records, reviews, years)
     elif record:
         title, body = _detail(record, industry, available)
     elif tab == 'funnel':
@@ -266,7 +281,7 @@ def content(selection):
         publications = '<h2>Published programmes and changes</h2>'+published if published else ''
         body = _filter(tab, industry, available) + publications + _investigations(industry, available)
     else:
-        body = _register(tab, title, industry, available, {}, records, reviews)
+        body = _register(tab, title, industry, available, {}, records, reviews, years)
     if not x.signed_in() and tab == 'pipeline':
         body = '<p>Sign in to see your private Pipeline.</p>'
     return title, body, nav
