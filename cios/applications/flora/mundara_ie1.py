@@ -185,7 +185,7 @@ QUESTIONS = {
                       'Request a service-owner-confirmed recovery baseline, override data and the in-house versus '
                       'supplier responsibility split before suggesting assurance work.', ''),
     'ie1-air-recovery': ('aviation', 'easyjet',
-                        'The airline reports a mature automated pathway. The commercial question is whether '
+                        'The commercial question is whether '
                         'remaining assisted cases are an addressable gap after incumbent scope is checked.',
                         'Ask for comparable exception and repeat-contact rates by airport and booking channel. '
                         'Verify the incumbent service boundary and any current buyer instruction.', ''),

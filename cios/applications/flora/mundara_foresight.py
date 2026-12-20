@@ -179,7 +179,8 @@ def render(headers, workspace, enterprise, filters, lens="blueprint"):
     )
     research = '/mundara/workspace/research?' + urlencode({'enterprise': selected, 'perspective': 'forces'})
     facts = published_evidence(selected, include_r2=True)
-    context = _operating_context(facts, _financial_context(selected) if lens == 'blueprint' else '')
+    context_facts = facts if lens == 'quantum' else tuple(fact for fact in facts if fact['id'] not in CASES)
+    context = _operating_context(context_facts, _financial_context(selected) if lens == 'blueprint' else '')
     decision_link = experience._link(experience._topic_url('forces', 'decision', path),
                                      'Open the full Enterprise Twin decision brief and evidence')
     if lens == 'quantum':

@@ -353,6 +353,8 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
     checklist = ''.join(f'<li>{e(label)} · <strong>{"Retained evidence" if value else "Unproven"}</strong></li>'
                         for label, value in checks)
     timing = [record.stage_label(today)] if record else ['No buyer date established']
+    if not record and row.published:
+        timing.insert(0, f'Source published {row.published}')
     if record and record.deadline:
         timing.append(f'{record.deadline_kind.capitalize()} {record.deadline}')
     if record and record.end_date:

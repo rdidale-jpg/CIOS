@@ -328,6 +328,8 @@ def market(today=None, *, records=None):
             )
             if destination:
                 view = destination
+            if key in ie1.QUESTIONS:
+                why = f"{fact['summary']} {why}"
             rows.append(
                 Review(
                     key,
