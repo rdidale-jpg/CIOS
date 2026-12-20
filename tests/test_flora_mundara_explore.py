@@ -31,14 +31,21 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
         thread = Thread(target=server.serve_forever)
         thread.start()
 
-        def request(path, method='GET'):
+        def request(path, method='GET', headers=None):
             with closing(HTTPConnection('127.0.0.1', server.server_port, timeout=20)) as connection:
-                connection.request(method, path)
+                connection.request(method, path, headers=headers or {})
                 response = connection.getresponse()
                 return response.status, response.getheaders(), response.read()
 
         try:
             assert request('/health')[0] == 200
+            art_status, art_headers, artwork = request('/mundara/art/uk')
+            assert art_status == 200 and artwork
+            art_headers = dict(art_headers)
+            assert art_headers['Cache-Control'] == 'public, no-cache'
+            status, headers, body = request('/mundara/art/uk', headers={'If-None-Match': art_headers['ETag']})
+            assert status == 304 and body == b'' and dict(headers)['ETag'] == art_headers['ETag']
+
             status, _, home = request('/')
             assert status == 200 and b'Mundara Today' in home
             assert b'Understand the changes that matter' in home
@@ -54,7 +61,9 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert request('/mundara/opportunities?tab=pipeline')[0] == 403
             assert b'invitation only' in request('/auth/register')[2]
             assert request('/mundara/manage-users')[0] == 403
-            assert request('/mundara/workspace/growth')[0] == 403
+            denied, _, recovery = request('/mundara/workspace/growth')
+            assert denied == 403 and b'Workspace unavailable' in recovery and b'Explore Mundara' in recovery
+            assert b'My Opportunities' not in recovery
             assert b'The shape of the UK economy' in request('/flora')[2]
             assert b'Public commercial evidence' in request('/mundara/opportunities')[2]
             guest_profile = request('/mundara/profile')[2]

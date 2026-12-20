@@ -29,6 +29,26 @@ IDLE = 30 * 60
 RECENT = 5 * 60
 HASHER = PasswordHasher(time_cost=3, memory_cost=65536, parallelism=2)
 _ACTIVE: ContextVar[tuple | None] = ContextVar("flora_security_transaction", default=None)
+_PAGE_VERIFICATIONS = ContextVar("flora_page_provider_verifications", default=None)
+
+
+@contextmanager
+def page_provider_verification():
+    """Coalesce verification for a single read-only page response."""
+    reset = _PAGE_VERIFICATIONS.set({})
+    try:
+        yield
+    finally:
+        _PAGE_VERIFICATIONS.reset(reset)
+
+
+def end_page_provider_verification():
+    """Discard the rendering proof before the final response authority check."""
+    page = _PAGE_VERIFICATIONS.get()
+    if page is not None:
+        _PAGE_VERIFICATIONS.set(None)
+    return bool(page)
+
 SCHEMA = """
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 INSERT INTO meta VALUES ('schema','1');
@@ -259,15 +279,25 @@ class SecurityStore:
                 if identity.read_binding(db, provider, subject) != row['user_id']:
                     raise PermissionError('Sign-in unavailable')
                 access = provider.open(entry['sealed'], session=digest(token), subject=subject)
-                # One live check within this exact locked transaction only. A
-                # subsequent request always rechecks provider + current CIOS ACL.
-                state = _ACTIVE.get()[2]
-                verified = state.setdefault('supabase_verified', {})
-                if digest(token) not in verified:
-                    actual, expires = provider.verify(access)
-                    if actual != subject or expires < row['expires']:
+                # Local token, principal and binding checks above always run.
+                # Only identical live getUser proofs can be reused during a
+                # protected page read, for at most one second. Writes and the
+                # next HTTP request obtain their own provider proof.
+                transaction = _ACTIVE.get()[2].setdefault('supabase_verified', {})
+                session_ref = digest(token)
+                if session_ref not in transaction:
+                    page = _PAGE_VERIFICATIONS.get()
+                    key = (self.path, session_ref, provider.issuer, subject, digest(access))
+                    proof = page.get(key) if page is not None else None
+                    if proof is None or time.monotonic() - proof[0] >= 1:
+                        actual, expires = provider.verify(access)
+                        proof = (time.monotonic(), actual, expires)
+                    _, actual, expires = proof
+                    if actual != subject or expires < row['expires'] or expires <= now:
                         raise PermissionError('Sign-in unavailable')
-                    verified[digest(token)] = True
+                    if page is not None:
+                        page[key] = proof
+                    transaction[session_ref] = True
             elif external or not user['password']:
                 raise PermissionError('Sign-in unavailable')
         return row

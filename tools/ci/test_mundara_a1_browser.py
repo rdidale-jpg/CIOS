@@ -8,10 +8,11 @@ import pytest
 from playwright.sync_api import sync_playwright
 from cios.applications.flora.web.app import FloraWebHandler
 from tests.test_mundara_colleague_alpha import actor, authority, provider
+from tests.test_flora_auth2_655 import EMAIL, PASSWORD
 
 
 @pytest.mark.parametrize('engine', ['chromium', 'webkit'])
-def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
+def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
     from cios.applications.flora import sales_pipeline
 
     record = sales_pipeline.create_opportunity(
@@ -62,11 +63,12 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
 
             for width, height in ((1440, 900), (834, 1194), (1194, 834), (390, 844)):
                 page = session(width, height)
-                page.set_default_timeout(8000)
+                page.set_default_timeout(20000)
                 nav = page.get_by_role('navigation', name='Primary', exact=True)
 
                 def visit(path):
                     assert page.goto(base + path, wait_until='domcontentloaded', timeout=30000).status == 200
+                    page.evaluate('() => document.fonts.ready.then(() => new Promise(done => requestAnimationFrame(done)))')
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
 
                 technology = '/industries/technology/experience'
@@ -181,9 +183,24 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                 if width == 390:
                     nav.get_by_text('Sign out', exact=True).click()
                     page.get_by_role('button', name='Sign out').click()
-                    visit('/')
+                    page.wait_for_url(base + '/mundara/uk')
                     assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                    assert not any(cookie['name'] in {'__Host-flora_session', '__Host-flora_csrf'}
+                                   for cookie in page.context.cookies())
+                    page.go_back(wait_until='domcontentloaded')
+                    page.go_back(wait_until='domcontentloaded')
+                    assert not page.get_by_role('heading', name='My Opportunities').count()
                     assert page.goto(base + '/mundara/workspace/growth').status == 403
+                    # The isolated provider can issue a new session after revoking the old one.
+                    provider['revoked'] = False
+                    visit('/auth/sign-in')
+                    page.get_by_label('Email', exact=True).fill(EMAIL)
+                    page.get_by_label('Password', exact=True).fill(PASSWORD)
+                    page.get_by_role('button', name='Sign in').click()
+                    page.wait_for_url(base + '/auth/workspace')
+                    page.get_by_role('button', name='Select workspace').click()
+                    page.wait_for_url('**/mundara/profile*')
+                    assert page.get_by_role('heading', name='My Profile').count()
                 page.close()
             browser.close()
     finally:

@@ -249,6 +249,27 @@ def test_public_outage_with_existing_cookie_has_no_repeated_provider_wait(author
     assert store.resolve(token).verified_human  # No cross-request negative cache.
 
 
+def test_page_provider_verification_does_not_reuse_authority(authority, provider):
+    store = authority[0]
+    bind(store)
+    token, _ = login(store)
+    provider['calls'].clear()
+    with ss.page_provider_verification():
+        assert store.resolve(token).verified_human
+        assert store.resolve(token).verified_human
+        assert provider['calls'] == [('GET', '/user')]
+        with store.transaction() as db:
+            db.execute('UPDATE memberships SET active=0')
+        with pytest.raises(PermissionError):
+            store.resolve(token)
+    with store.transaction() as db:
+        db.execute('UPDATE memberships SET active=1')
+    provider['revoked'] = True
+    with ss.page_provider_verification(), pytest.raises(PermissionError):
+        store.resolve(token)
+    assert provider['calls'] == [('GET', '/user'), ('GET', '/user')]
+
+
 def test_expired_provider_ban_does_not_block_verified_individual(authority,provider):
     provider['user']['banned_until']='2020-01-01T00:00:00Z'
     store=authority[0];bind(store);token,csrf=login(store)

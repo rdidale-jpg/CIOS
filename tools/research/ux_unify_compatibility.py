@@ -220,7 +220,53 @@ MUNDARA_PRODUCT_CUTS = (
 )
 
 
+# E1 preserves the deployed #778 owner cut. Only the exact request,
+# browser-auth presentation and provider coalescing routines may differ.
+E1_BASE = 'b2fa0140aa75e0206dea954dd6311ba472bf5238'
+E1_CUTS = {
+    'cios/applications/flora/security_store.py': (
+        '4087420bb4dc56b1193cd74d091780f722a39b4720cedc03a289db436e857114',
+        {'page_provider_verification', 'end_page_provider_verification'}, 'SecurityStore', {'_token'},
+    ),
+    'cios/applications/flora/security_web.py': (
+        '52133565fee4b610fda82887ff34de96a69437f29cc52a30cdb7d12fbd5ee906',
+        {'auth_get', 'auth_post'}, None, set(),
+    ),
+    'cios/applications/flora/web/app.py': (
+        'aa162dc41072ebd6bd7cbcab9d0ce28e8985debfda285634cf15bb7410d27014',
+        set(), 'FloraWebHandler', {'do_GET', '_dispatch_get', 'do_POST', '_mundara_art', '_body', '_redirect'},
+    ),
+}
+
+
+def e1_predecessor(root, path, current):
+    import ast
+
+    cut = E1_CUTS.get(path)
+    if cut is None or sha256(current).hexdigest() != cut[0]:
+        return current
+    previous = subprocess.check_output(['git', 'show', f'{E1_BASE}:{path}'], cwd=root)
+
+    def retained(raw):
+        tree = ast.parse(raw)
+        tree.body = [node for node in tree.body if not (
+            isinstance(node, ast.FunctionDef) and node.name in cut[1]
+            or path.endswith('/security_store.py') and isinstance(node, ast.Assign)
+            and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name)
+            and node.targets[0].id == '_PAGE_VERIFICATIONS'
+        )]
+        for node in tree.body:
+            if isinstance(node, ast.ClassDef) and node.name == cut[2]:
+                node.body = [item for item in node.body
+                             if not isinstance(item, ast.FunctionDef) or item.name not in cut[3]]
+        return ast.dump(tree, include_attributes=False)
+
+    assert retained(current) == retained(previous), 'Unexpected change outside the E1 boundary'
+    return previous
+
+
 def mundara_predecessor(root, path, current):
+    current = e1_predecessor(root, path, current)
     # Public legacy Opportunities now uses the read-only register. Compare
     # every other runtime function against the exact deployed predecessor.
     from .eei2b_compatibility import checked_cut
