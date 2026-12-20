@@ -239,17 +239,20 @@ def valid_gallery(selection):
             and len(selection.get('find','')) <= 80)
 
 
-def country_landscape(current):
-    return _tabs([(GALLERY,'Industries',current=='industries'),
-                  (GALLERY+'?topic=economy','UK Economy',current=='economy'),
-                  (GALLERY+'?topic=fiscal','Fiscal History',current=='fiscal')])
-
-
-def country_perspectives(view):
-    links = [(GALLERY if key=='landscape' else GALLERY+'?view='+key,label,key==view)
-             for key,label in x.perspectives(x.PERSPECTIVES)]
-    links.append((GALLERY+'?topic=coverage','Explainability & Coverage',False))
-    return _tabs(links)
+def country_heading(path, name, current, *, banner=''):
+    """Shared country identity and navigation above the selected perspective."""
+    routes = (
+        ('industries', '', 'Industries'),
+        ('economy', '?topic=economy', 'Economy'),
+        ('forces', '?view=forces', 'Forces & Future'),
+        ('inside', '?view=inside', 'Inside'),
+        ('fiscal', '?topic=fiscal', 'Fiscal History'),
+    )
+    links = ''.join(x._link(path + query, label, key == current) for key, query, label in routes)
+    coverage = x._link(path + '?topic=coverage', 'Explainability & Coverage', current == 'coverage')
+    return (f'{banner}<header class="country-heading"><h1>{e(name)}</h1>'
+            f'<nav class="warm-tabs" aria-label="{e(name, quote=True)} navigation">{links}</nav>'
+            f'<nav class="country-secondary" aria-label="Coverage and methodology">{coverage}</nav></header>')
 
 
 def gallery(selection):
@@ -268,12 +271,12 @@ def gallery(selection):
     def options(values, current):
         return ''.join(f'<option value="{e(key,quote=True)}"{" selected" if key==current else ""}>{e(label)}</option>' for key,label in values)
 
-    toolbar = f"""<div class="eng-gallery-toolbar"><h1>Industry landscape</h1>
+    toolbar = f"""<div class="eng-gallery-toolbar"><h2>Industry landscape</h2>
     <form class="eng-gallery-controls" action="{GALLERY}">
     <label>Find an industry<input name="find" maxlength="80" value="{e(find,quote=True)}"></label>
-    <label>Economic domain<select name="domain">{options([('', 'All domains')]+[(d,d) for d in sorted({r[2] for r in rows})],domain)}</select></label>
-    <label>Coverage<select name="coverage">{options((('','All coverage'),('developed','Reference experiences'),('planned','Planned')),coverage)}</select></label>
-    <button type="submit">Apply filters</button><a href="{GALLERY}">Clear</a></form></div>"""
+    <details class="gallery-refine"{" open" if domain or coverage else ""}><summary>More filters</summary><div><label>Economic domain<select name="domain">{options([('', 'All domains')]+[(d,d) for d in sorted({r[2] for r in rows})],domain)}</select></label>
+    <label>Coverage<select name="coverage">{options((('','All coverage'),('developed','Reference experiences'),('planned','Planned')),coverage)}</select></label></div></details>
+    <button type="submit">Apply filters</button>{x._link(GALLERY, "Clear filters") if find or domain or coverage else ""}</form></div>"""
     sections = []
     for status, heading in (('developed','Reference industry experiences'),('planned','Planned coverage')):
         cards = []
@@ -292,8 +295,9 @@ def gallery(selection):
                 cards.append(f'<article class="eng-industry-tile is-planned"><div class="eng-gallery-card"><div class="eng-domain-label">{e(group)} · Planned</div><h3>{e(title)}</h3><p>{e(description)}</p><small>Research not yet developed</small></div></article>')
         if cards:
             sections.append(f'<h2 class="gallery-status-heading">{heading}</h2><div class="industry-cards">{"".join(cards)}</div>')
-    content = f'<main class="warm-panel" id="content" tabindex="-1"><section id="uk-explore">{country_perspectives("landscape")}{country_landscape("industries")}{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></main>'
-    return x._document('Industry landscape', x._warm_banner('United Kingdom · Economic world')+content,GALLERY,warm=True)
+    content = f'<main class="warm-panel" id="content" tabindex="-1"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></main>'
+    heading = country_heading(GALLERY, 'United Kingdom', 'industries', banner=x._warm_banner('Economic world'))
+    return x._document('United Kingdom · Industries', heading + content, GALLERY, warm=True)
 
 
 def _fiscal_url(key=''):
@@ -366,7 +370,7 @@ def _fiscal_history(selected):
         ('Central Government', x.connected.GOV+'?view=inside', 'Follow funding through delivery and outcomes'),
         ('Contextual tools', GALLERY+'?view=tools&back=landscape.fiscal-'+key, 'Open the Tools Library and return to this measure'),
     ))
-    nav = country_perspectives('landscape') + country_landscape('fiscal')
+    nav = country_heading(GALLERY, 'United Kingdom', 'fiscal', banner=x._warm_banner('Economic world'))
     main = f'<main class="centre" id="content" tabindex="-1"><h1>{title}</h1>{initial}{cards_html}<article id="fiscal-series">{plot}<p>{e(measure.definition)}</p>{table}{limits}</article>{destinations}</main>'
     desk = x._desk(
         measure.title, measure.definition,
@@ -379,7 +383,7 @@ def _fiscal_history(selected):
         x._link(_fiscal_url(slug), item.title, slug == key and selected in MEASURES) for slug, item in MEASURES.items()
     )
     side = f'<aside class="left" aria-label="Context">{x._art("uk")}<h2>Fiscal measures</h2><nav aria-label="Fiscal measures">{side_links}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>'
-    body = x._warm_banner('United Kingdom · Economic world') + nav + f'<div class="shell warm-panel">{side}{main}{desk}</div>'
+    body = nav + f'<div class="shell warm-panel">{side}{main}{desk}</div>'
     return x._document(title, body, GALLERY, warm=True)
 
 
@@ -390,8 +394,8 @@ def fiscal(coverage=False, selected=''):
     data = ('<p>The gallery shows reference and planned coverage. Published observations retain their existing provenance. '
             'Some industry references have artwork and descriptive context while intelligence remains unavailable.</p>')
     data += '<p>'+x._link(GALLERY,'Review gallery coverage')+'</p>'
-    return x._document(title, x._warm_banner('United Kingdom · Economic world') +
-                       _panel(title, country_perspectives('landscape') + country_landscape('') + data), GALLERY, warm=True)
+    heading = country_heading(GALLERY, 'United Kingdom', 'coverage', banner=x._warm_banner('Economic world'))
+    return x._document(title, heading + _panel(title, data), GALLERY, warm=True)
 
 
 def opportunities(selection=None):

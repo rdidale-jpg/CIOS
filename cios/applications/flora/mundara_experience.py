@@ -836,8 +836,6 @@ def render(path, view='landscape', topic=None):
     back = view + ('.'+topic if topic else '')
     links = {'blueprint':path+'?'+urlencode({'view':'tools','back':back})+'#ai-blueprint', 'tools':path+'?'+urlencode({'view':'tools','back':back})}
     tabs = ''.join(_link(links.get(key,path+'?view='+key),label,key==view) for key,label in tabs_to_show)
-    if path == ROOT:
-        tabs += _link(ROOT+'?topic=coverage', 'Explainability & Coverage')
     side = ''.join(_link(url, label, topic is not None and url == _topic_url(view, topic, path))
                    for url, label in _section_links(path, place, view))
     side_art = f'aviation-{view}' if path == AVIATION and view != 'forces' else place.art
@@ -852,11 +850,16 @@ def render(path, view='landscape', topic=None):
         tools_panel = ('<details><summary>Tools Library</summary><p>'
                        + _link(links['tools'], 'Open contextual Tools Library')
                        + '</p><p>' + _link('/macro?market=GB', 'UK macro context') + '</p></details>')
-    body = f"""<div class="hero">{_art(banner_art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>
-    <nav class="perspective" aria-label="Perspectives"><span class="place-label">{e(place.title)}</span>{tabs}</nav><div class="shell">
+    banner = f'<div class="hero">{_art(banner_art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>'
+    if path == ROOT:
+        current = 'economy' if view == 'landscape' else view
+        heading = mundara_warm.country_heading(path, place.title, current, banner=banner)
+    else:
+        heading = banner + f'<nav class="perspective" aria-label="Perspectives"><span class="place-label">{e(place.title)}</span>{tabs}</nav>'
+    body = f"""{heading}<div class="shell">
     <aside class="left" aria-label="Context">{_art(side_art)}<p class="kicker">{e(VIEWS[view])}</p>
     <h2>{e(place.title)}</h2><nav aria-label="Related intelligence">{side}</nav>{switcher}{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
-    <main class="centre" id="content" tabindex="-1">{mundara_warm.country_landscape('economy') if path == ROOT and view == 'landscape' else ''}<p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
+    <main class="centre" id="content" tabindex="-1"><p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
     {desk}</div>"""
     return _document(place.title, body, ROOT, warm=True)
 
