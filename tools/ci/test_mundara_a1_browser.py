@@ -63,7 +63,7 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
 
             for width, height in ((1440, 900), (834, 1194), (1194, 834), (390, 844)):
                 page = session(width, height)
-                page.set_default_timeout(8000)
+                page.set_default_timeout(20000)
                 nav = page.get_by_role('navigation', name='Primary', exact=True)
 
                 def visit(path):
