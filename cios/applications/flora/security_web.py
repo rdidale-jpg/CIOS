@@ -98,7 +98,7 @@ def auth_get(handler, path):
             try:
                 Provider.configured()
             except PermissionError:
-                handler._html(welcome_page('Sign in unavailable','<p>Public intelligence remains available.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
+                handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
                 return
         if path in {'/auth/sign-in','/auth/enroll','/pilot-sign-in'}:
             token, csrf = store.preauth()
@@ -126,7 +126,7 @@ def auth_get(handler, path):
             handler._html(welcome_page('Sign out',form('/auth/sign-out',cookie_token(handler.headers,CSRF_COOKIE),'','Sign out'),path))
     except (OSError,sqlite3.Error):
         if external:
-            handler._html(welcome_page('Sign in unavailable','<p>Public intelligence remains available.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
+            handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
             return
         handler._html(page('Privileged operations disabled','<p>Security storage unavailable. Public Banking remains readable.</p><a href="/auth/sign-in">Sign In</a>'),status=200 if path == '/pilot-sign-in' else 503)
     except PermissionError:

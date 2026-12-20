@@ -229,7 +229,7 @@ E1_CUTS = {
         {'page_provider_verification', 'end_page_provider_verification'}, 'SecurityStore', {'_token'},
     ),
     'cios/applications/flora/security_web.py': (
-        '76e63672455ec4d79de0aa17f289f1a77e97dcce9db872a7736540edae185dda',
+        'ff1b39372eb9bfe514c31c536ed21135586452cd505fd0d91d830a6d25fb70eb',
         {'auth_get', 'auth_post'}, None, set(),
     ),
     'cios/applications/flora/web/app.py': (
