@@ -4,7 +4,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlencode
 
-from . import mundara_decisions as decisions, sales_pipeline
+from . import mundara_decisions as decisions, mundara_executive as executive, sales_pipeline
 from .mundara_twin_evidence import published_evidence
 from .access import require_resource_scope
 from .research_intelligence.registry import enterprise_reference
@@ -39,30 +39,62 @@ def portfolio_size():
     return sum(len(entry["topics"]) for entry in _DESIGN.values())
 
 
+def _fact_card(fact):
+    metrics = executive.measures((metric['label'], f"{metric['value']} {metric['unit']}".strip())
+                                 for metric in fact['metrics']) if fact['metrics'] else ''
+    return (f'<section><h4>{escape(fact["title"])}</h4><p>{escape(fact["summary"])}</p>{metrics}'
+            f'<p><small>{escape(fact["publisher"])} · {escape(fact["period"])} · {escape(fact["perimeter"])}</small></p>'
+            f'<details><summary>Source and scope</summary><p>{escape(fact["locator"])}</p>'
+            f'<p><a href="{escape(fact["url"], quote=True)}">{escape(fact["source_title"])}</a></p>'
+            f'<p style="overflow-wrap:anywhere"><code>{escape(fact["revision"])}</code></p></details></section>')
+
+
+def _financial_context(selected):
+    if selected != 'lloyds':
+        return ''
+    from . import lloyds_gold as gold
+
+    lines = gold.economic_lines(gold.economic_research('lloyds-h1'))
+    reported = [(label, lines[key]) for label, key in (
+        ('Net operating income', 'group-net_operating_income-2026'),
+        ('Underlying profit before tax', 'group-underlying_profit_before_tax-2026'),
+    ) if key in lines]
+    if not reported:
+        return ''
+    return ('<h4>Lloyds Banking Group · H1 2026</h4>'
+            + executive.measures((label, gold.economic_money(line)) for label, line in reported)
+            + gold.economic_source_note([line for _, line in reported]))
+
+
+def _operating_context(facts, financial=''):
+    topics = (('Economics and scale', {'finance', 'economics', 'market', 'landscape'}),
+              ('Operating model and dependencies', {'operations', 'capabilities', 'technology', 'partners', 'organisation'}),
+              ('Transformation and strategy', {'strategy', 'timeline', 'programmes', 'change'}))
+    visible = []
+    for _, choices in topics:
+        match = next((fact for fact in facts if fact['topic'] in choices and fact not in visible), None)
+        if match:
+            visible.append(match)
+    if not visible:
+        visible = list(facts[:2])
+    support = [fact for fact in facts if fact not in visible]
+    return ('<section><h3>Reported enterprise context</h3>'
+            + financial + ''.join(_fact_card(fact) for fact in visible)
+            + ('' if visible or financial else '<p>No eligible operating disclosures are visible for this enterprise.</p>')
+            + ('<details><summary>Additional dated disclosures</summary>'
+               + ''.join(_fact_card(fact) for fact in support) + '</details>' if support else '') + '</section>')
+
+
 def _portfolio(selected, brief):
     title, workflow, baseline, _ = _TRIALS[selected]
-    facts = published_evidence(selected, include_r2=True)
-    facts = [fact for fact in facts if fact['topic'] in {'operations', 'technology', 'strategy', 'partners'}][:3]
-    context = ''.join(
-        f'<li>{escape(fact["title"])} · {escape(fact["publisher"])} · {escape(fact["period"])}'
-        f'<details><summary>Provenance</summary><p>{escape(fact["locator"])}</p>'
-        f'<p>{escape(fact["perimeter"])}</p><code>{escape(fact["revision"])}</code></details></li>'
-        for fact in facts
-    )
     return (
-        '<section class="growth-record"><h2>AI-native challenger blueprint</h2>'
-        f'<h3>{escape(title)}</h3><p><strong>Working hypothesis</strong> {escape(brief.hypothesis)}</p>'
-        f'<dl><dt>Candidate use case</dt><dd>{escape(workflow)}</dd>'
-        f'<dt>Control and outcome test</dt><dd>{escape(baseline)}</dd>'
-        f'<dt>Accountability to verify</dt><dd>{escape(brief.accountability)}</dd>'
-        '<dt>Stop condition</dt><dd>Pause if the owner, lawful input access or measurable improvement cannot be established.</dd></dl>'
-        + '<h3>Enterprise capability map</h3><dl class="twin-measures">'
-        + ''.join(f'<div><dt>{escape(name)}</dt><dd>{escape(change)}</dd></div>'
-                  for name, change in _DESIGN[selected]['capabilities'])
-        + '</dl><p><strong>What must remain</strong> ' + escape(_DESIGN[selected]['guard']) + '</p>'
-        '<h3>Current evidence to inspect</h3>'
-        + (f'<ul>{context}</ul>' if context else '<p>No eligible operating disclosures are available in this evidence view.</p>')
-        + '</section>'
+        '<section class="growth-record"><h3>AI-native challenger blueprint</h3>'
+        f'<h4>{escape(title)}</h4>'
+        + executive.measures((('Proposed workflow', workflow), ('Control and outcome test', baseline),
+                              ('Accountability to verify', brief.accountability),
+                              ('Stop condition', 'Pause if the owner, lawful input access or measurable improvement cannot be established.')))
+        + '<h3>Enterprise capability map</h3>' + executive.measures(_DESIGN[selected]['capabilities'])
+        + '<p><strong>What must remain</strong> ' + escape(_DESIGN[selected]['guard']) + '</p></section>'
     )
 
 
@@ -127,7 +159,10 @@ def render(headers, workspace, enterprise, filters, lens="blueprint"):
         for key, value in filters.items()
     )
     research = '/mundara/workspace/research?' + urlencode({'enterprise': selected, 'perspective': 'forces'})
-    _, evidence, _ = decisions.render(path)
+    facts = published_evidence(selected, include_r2=True)
+    context = _operating_context(facts, _financial_context(selected) if lens == 'blueprint' else '')
+    decision_link = experience._link(experience._topic_url('forces', 'decision', path),
+                                     'Open the full Enterprise Twin decision brief and evidence')
     if lens == 'quantum':
         topics = []
         for title in _DESIGN[selected]['topics']:
@@ -137,33 +172,36 @@ def render(headers, workspace, enterprise, filters, lens="blueprint"):
             label = 'Defensive migration planning' if defensive else 'Research hypothesis'
             topics.append(f'<article class="offer-card"><small>{label}</small><h3>{escape(title)}</h3><p>{detail}</p>'
                           '<p>Enterprise readiness remains unverified.</p></article>')
-        return (tabs + f'<h2>{escape(experience.PLACES[path].title)} · Quantum portfolio</h2>'
-                + f'<p>{escape(_TRIALS[selected][3])}</p><div class="offer-grid">' + ''.join(topics) + '</div>'
-                + '<details><summary>Current evidence and its limits</summary>' + evidence + '</details>'
-                + '<p>' + experience._link(research, 'Record a private research question') + '</p>')
+        return tabs + executive.brief(
+            'Foresight · Trial hypotheses', f'{experience.PLACES[path].title} · Quantum portfolio',
+            _TRIALS[selected][3],
+            '<p>Start with a classical baseline. Proceed only when a bounded comparison can measure an outcome.</p>'
+            + '<div class="offer-grid">' + ''.join(topics) + '</div>'
+            + '<details><summary>Current evidence and its limits</summary>' + context + decision_link + '</details>',
+            action=(research, 'Record a private research question'),
+        )
     bank_scenarios = (
         '<p>' + experience._link('/flora/banking/ai-native', 'Compare UK banking scenarios') + '</p>'
         '<p>' + experience._link('/flora/banking/ai-native/capability-model', 'Inspect the AI capability model') + '</p>'
         if selected == 'lloyds' else ''
     )
-    return (
-        tabs + '<p>' + experience._link(path, 'Open Enterprise Twin') + '</p>'
-        + f'<form method="get" action="{PATH}"><input type="hidden" name="view" value="foresight">{inputs}'
-        f'<label>Enterprise<select name="enterprise">{options}</select></label><button>Open enterprise</button></form>'
-        '<section class="growth-record"><h2>Executive conversation</h2>'
-        f'<p>{escape(brief.challenge)}</p><p>{escape(brief.next_step)}</p>'
-        + _conversation_links(headers, selected)
-        + f'<p>{experience._link(research, "Record a private research question")}</p></section>'
-        '<div class="offer-grid">'
-        f'<section class="offer-card"><h2>Future enterprise blueprint</h2><p>{escape(brief.hypothesis)}</p>'
-        f'<p>{escape(brief.accountability)}</p><p>{escape(brief.boundary)}</p></section>'
-        '<section class="offer-card"><h2>AI and competitor questions</h2>'
-        '<p>Compare a disclosed workflow, its adoption and the reported outcome. Check that the peer '
-        'and the selected enterprise measure the same activity before proposing a benchmark.</p>'
-        f'<p>{experience._link(experience._topic_url("forces", "decision", path), "Open evidence and alternatives")}</p>'
-        + bank_scenarios + '</section>'
-        '</div>'
-        + _portfolio(selected, brief)
-        + f'<p>{experience._link(url("discover", **filters), "Review signals and offer fit")}</p>'
-        + "<details><summary>Enterprise decision brief and dated evidence</summary>" + evidence + "</details>"
-    )
+    navigation = (tabs
+                  + f'<form method="get" action="{PATH}"><input type="hidden" name="view" value="foresight">{inputs}'
+                  f'<label>Enterprise<select name="enterprise">{options}</select></label><button>Open enterprise</button></form>')
+    forecast = ('<h3>Future enterprise blueprint</h3><p><strong>Working hypothesis</strong> '
+                + escape(brief.hypothesis) + '</p>'
+                + executive.measures((('Economic and operating implication', brief.implications),
+                                     ('Technology and supplier context', brief.technology)))
+                + _portfolio(selected, brief))
+    conversation = ('<section><h3>Executive conversation</h3>'
+                    f'<p>{escape(brief.next_step)}</p>'
+                    f'<p><strong>Assumption to test</strong> {escape(brief.boundary)}</p>'
+                    '<details><summary>Open an existing conversation in a pursuit</summary>'
+                    + _conversation_links(headers, selected) + '</details></section>')
+    support = ('<details><summary>Enterprise drill-throughs and comparisons</summary>'
+               + '<p>' + experience._link(path, 'Open Enterprise Twin') + '</p>'
+               + decision_link + bank_scenarios + '</details>')
+    return (navigation + executive.brief('Foresight · Executive decision brief', brief.challenge,
+                                        brief.implications, context + forecast + conversation + support,
+                                        action=(research, 'Record a private research question'))
+            + f'<p>{experience._link(url("discover", **filters), "Review signals and offer fit")}</p>')
