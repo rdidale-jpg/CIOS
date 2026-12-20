@@ -144,7 +144,7 @@ def editorial(edition='weekly', story_id=None):
         if story.value:
             body += f'<p class="amount">{e(story.value)}</p><p>{e(story.basis)}</p>'
         body += '<p>'+x._link(story.destination,'Explore connected intelligence →')+'</p>'
-        body += '<h2>Follow the story</h2>' + x._deck(story.connections)
+        body += '<h2>Follow the story</h2>' + x.public_deck(story.connections)
         desk = x._desk(story.title,story.summary,'The result applies to its stated period and reporting scope.','Evidence of a subsequent change.',story.question,story.evidence)
         content = f'<div class="shell warm-panel"><aside class="left" aria-label="Edition context">{x._art(story.art)}<h2>{e(label)}</h2><nav>{x._link(_edition_url(edition),"More from this edition")}{x._link(EDITION+"?period=monthly","Monthly edition")}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside><main class="centre" id="content" tabindex="-1">{body}</main>{desk}</div>'
         return x._document(story.title,_cover(label)+content,'/',warm=True)
@@ -181,12 +181,18 @@ def editorial(edition='weekly', story_id=None):
         top = '<div class="eng-top-stories">'+feature+'<div class="eng-side-stories">'+supporting+'</div></div>'
     else:
         top = '<p>No eligible dated stories remain in this edition.</p>'
-    personal = '<section class="eng-personal"><h2>Your commercial briefing</h2><p>Private priorities and saved pursuits are available in your workspace.</p><div class="warm-links">'
-    if x.signed_in():
-        personal += x._link(OPPORTUNITIES,'My Opportunities')+x._link('/flora/sales/pipeline','My Pipeline')+x._link(PROFILE,'My Profile')
-    else:
-        personal += x._link('/auth/sign-in', 'Sign in for your workspace')
-    personal += '</div><h3>Priority investigations</h3><p>'+x._link(OPPORTUNITIES+'?tab=programmes','Browse public programme research')+'</p><h3>Buying milestones</h3><p>'+x._link(OPPORTUNITIES+'?tab=buying','Inspect the buying evidence coverage')+'</p></section>'
+    personal = ''
+    if x.commercial_navigation():
+        personal = ('<section class="eng-personal"><h2>Your commercial briefing</h2>'
+                    '<p>Private priorities and saved pursuits are available in your workspace.</p><div class="warm-links">'
+                    + x._link(OPPORTUNITIES, 'My Opportunities') + x._link('/flora/sales/pipeline', 'My Pipeline')
+                    + x._link(PROFILE, 'My Profile') + '</div><h3>Priority investigations</h3><p>'
+                    + x._link(OPPORTUNITIES+'?tab=programmes', 'Browse public programme research')
+                    + '</p><h3>Buying milestones</h3><p>'
+                    + x._link(OPPORTUNITIES+'?tab=buying', 'Inspect the buying evidence coverage') + '</p></section>')
+    preferences = (x._link(PROFILE+'?section=display', 'Configure news preferences')
+                   if x.commercial_navigation() else
+                   x._link('/auth/sign-in', 'Sign in to personalise News') if not x.signed_in() else '')
     developments = ''.join(_story_tile(row,edition) for row in rows)
     milestone = ''
     try:
@@ -205,7 +211,7 @@ def editorial(edition='weekly', story_id=None):
         for key, (name, _, _) in edition_archive
     )+'</ul></details>'
     body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
-    <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{x._link(PROFILE+'#news','Configure news preferences →')}</div>
+    <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{preferences}</div>
     {primary}<p><small>Retained Source coverage · {e(label)}. Edition coverage is incomplete.</small></p></div>
     <p class="kicker">UK edition · {e(label)}</p><h2>What’s changed</h2><p>{title}</p>{top}{personal}<h2>Across the economy</h2><div class="mx-editorial-grid">{developments}</div>
     {coming}{disclosure}{archive}</section></main>"""
@@ -241,7 +247,7 @@ def country_landscape(current):
 
 def country_perspectives(view):
     links = [(GALLERY if key=='landscape' else GALLERY+'?view='+key,label,key==view)
-             for key,label in x.PERSPECTIVES.items()]
+             for key,label in x.perspectives(x.PERSPECTIVES)]
     links.append((GALLERY+'?topic=coverage','Explainability & Coverage',False))
     return _tabs(links)
 
@@ -355,7 +361,7 @@ def _fiscal_history(selected):
     )
     data_key = '<ul>' + ''.join(f'<li>{e(item.title)} · ONS {e(item.series)}</li>' for item in MEASURES.values()) + '</ul>'
     limits = '<details id="fiscal-sources"><summary>Sources, scope &amp; evidence</summary>' + context + evidence + data_key + '</details>'
-    destinations = x._deck((
+    destinations = x.public_deck((
         ('Inside the UK economy', GALLERY+'?view=inside', 'Trace economic activity, income and demand'),
         ('Central Government', x.connected.GOV+'?view=inside', 'Follow funding through delivery and outcomes'),
         ('Contextual tools', GALLERY+'?view=tools&back=landscape.fiscal-'+key, 'Open the Tools Library and return to this measure'),
@@ -390,10 +396,8 @@ def fiscal(coverage=False, selected=''):
 
 def opportunities(selection=None):
     title, body, nav = commercial.content(selection or {})
-    if x.signed_in():
+    if x.commercial_navigation():
         nav.append(('/mundara/workspace/growth', 'Private Growth workspace', False))
-    else:
-        body += '<p>' + x._link('/auth/sign-in', 'Sign in for private Growth') + '</p>'
     return x._document(title, x._warm_banner('United Kingdom · Commercial intelligence') +
                        _workspace(title, body, nav, label='Commercial intelligence'), OPPORTUNITIES, warm=True)
 
@@ -483,7 +487,7 @@ def profile(headers=None, section=None):
         require_capability(headers or {}, 'commercial_context.view')
     except PermissionError:
         body = '<p>Sign in to manage your preferences.</p>'+x._link('/auth/sign-in','Sign in')
-        return x._document('My Profile', x._warm_banner('Personal workspace')+_panel('My Profile',body), PATH,warm=True)
+        return x._document('Sign in', x._warm_banner('Mundara')+_panel('Sign in',body), PATH,warm=True)
     mission = resolve_commercial_mission(headers)
     active = section or unfinished(mission) or 'about'
     body = fields(headers, active)
@@ -512,7 +516,19 @@ def profile(headers=None, section=None):
     return x._document('My Profile',banner+'<div class="profile-grid">'+rail+main+'</div>',PATH,warm=True)
 
 
+def workspace_view(path, selection):
+    """Known commercial selectors, shared by GET and HEAD."""
+    view = selection.get('view', 'landscape')
+    return (path == '/mundara/scenarios'
+            or path in x.PLACES and view in {'tools', 'opportunities'}
+            or path in {OPPORTUNITIES, commercial.GROWTH} and selection.get('tab') == 'pipeline'
+            or path in {'/industries/technology/experience/pipeline', '/industries/technology/experience/opportunity'})
+
+
 def serve(path, selection, headers=None):
+    if workspace_view(path, selection) and not x.commercial_navigation():
+        raise PermissionError('Commercial navigation requires an authorised workspace')
+    view = selection.get('view', 'landscape')
     if path == EDITION:
         return editorial(selection.get('period','weekly'), selection.get('story'))
     if path in {OPPORTUNITIES, commercial.GROWTH}:
@@ -521,7 +537,6 @@ def serve(path, selection, headers=None):
         return profile(headers, selection.get("section"))
     if path == '/mundara/scenarios':
         return x.workbench(path, selection.get('cost','1'), selection.get('context'), selection.get('back','landscape'))
-    view = selection.get('view','landscape')
     topic = selection.get('topic')
     if path == GALLERY and view == 'landscape' and topic in {None,'industries'}:
         return gallery(selection)

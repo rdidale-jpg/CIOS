@@ -69,7 +69,20 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                     assert page.goto(base + path, wait_until='domcontentloaded', timeout=30000).status == 200
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
 
+                technology = '/industries/technology/experience'
+                tech_pipeline = technology + '/pipeline?scope=industry'
+                if width == 1440:
+                    visit(technology)
+                    assert not page.locator(f'a[href="{tech_pipeline}"]').count()
+                    assert page.goto(base + tech_pipeline).status == 403
+
+                visit('/')
+                assert page.get_by_role('link', name='Sign in to personalise News').is_visible()
+                assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
                 visit('/mundara/uk')
+                assert not page.get_by_role('link', name='Tools Library', exact=True).count()
+                assert not page.get_by_role('link', name='Opportunities', exact=True).count()
+                assert page.goto(base + '/mundara/uk?view=tools').status == 403
                 visit('/mundara/opportunities?tab=expiring')
                 page.get_by_label('Years ahead').select_option('expiring-5')
                 page.get_by_role('button', name='Apply filter').click()
@@ -90,6 +103,23 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
                         for k, v in (pair.split('=', 1) for pair in actor[3]['Cookie'].split('; '))
                     ]
                 )
+                if width == 1440:
+                    visit(technology)
+                    page.locator('.product-menu > summary').click(timeout=20000)
+                    page.get_by_role('link', name='Illustrative Technology Pipeline', exact=True).click()
+                    page.wait_for_url('**/pipeline?scope=industry')
+                    assert page.get_by_role('heading', name='Sales pipeline').is_visible()
+                    page.get_by_role('link', name='Cooling optimisation', exact=True).click()
+                    assert page.get_by_role('region', name='Selected opportunity').is_visible()
+                    page.get_by_role('link', name='Open full opportunity', exact=False).click()
+                    page.get_by_role('heading', name='Cooling optimisation', level=1).wait_for(state='visible')
+
+                visit('/mundara/uk/banking/lloyds?view=inside')
+                assert page.get_by_role('link', name='AI Blueprint').is_visible()
+                visit('/mundara/uk/banking/lloyds?view=tools&back=inside')
+                assert page.get_by_role('heading', name='Tools Library').is_visible()
+                visit('/mundara/uk/banking/lloyds?view=opportunities&topic=qualification')
+                assert page.get_by_role('heading', name='Commercial investigation', exact=True).is_visible()
                 visit('/mundara/twins')
                 assert nav.locator('a').all_text_contents() == [
                     'News',

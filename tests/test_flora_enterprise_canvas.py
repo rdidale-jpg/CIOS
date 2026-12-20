@@ -185,7 +185,8 @@ def test_home_page_does_not_expose_synthetic_canvas_route(monkeypatch):
 
     html = _flora_home_page({})
     assert "/digital-twins/synthetic-enterprise/canvas" not in html
-    assert "/blueprint-import/history" in html
+    assert "/blueprint-import/history" not in html
+    assert "/auth/sign-in" in html
 
 def test_enterprise_canvas_lineage_inspection_read_only_accessible_and_complete(tmp_path, monkeypatch):
     monkeypatch.setenv("FLORA_DATA_DIR", str(tmp_path))

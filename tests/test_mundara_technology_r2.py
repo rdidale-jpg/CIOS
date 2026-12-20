@@ -13,14 +13,15 @@ def test_r2_rendered_journey_and_dashboard(web, actor):
     main = '/mundara/uk/technology'
     assert '£177.2 billion' in web(main + '?topic=economics', authenticated=False)[1]
     assert 'AI demand and the economics of adoption' in web(main + '?view=forces', authenticated=False)[1]
-    opportunities = web(main + '?view=opportunities', authenticated=False)[1]
+    assert web(main + '?view=opportunities', authenticated=False)[0] == 403
+    opportunities = web(main + '?view=inside', authenticated=False)[1]
     assert 'Technology programme investigations' in opportunities
     assert 'href="/mundara/uk/technology/aws">Amazon Web Services</a>' in opportunities
     assert 'How the districts earn and spend' in web(main + '?topic=services', authenticated=False)[1]
     for path, title in (
-        (main + '/servicenow?view=opportunities', 'BT expands ServiceNow scope'),
+        (main + '/servicenow?view=inside', 'BT expands ServiceNow scope'),
         (main + '/openai?view=inside', 'NatWest describes collaboration with OpenAI'),
-        ('/mundara/uk/aviation/easyjet?view=opportunities', 'Microsoft reports easyJet contact-centre adoption'),
+        ('/mundara/uk/aviation/easyjet?view=inside', 'Microsoft reports easyJet contact-centre adoption'),
     ):
         status, body, _ = web(path, authenticated=False)
         assert status == 200 and title in body
@@ -33,8 +34,8 @@ def test_r2_rendered_journey_and_dashboard(web, actor):
 
 def test_owner_lifecycle_withdrawal_reaches_both_relationship_ends(web):
     matching = 'BT expands ServiceNow scope'
-    supplier = '/mundara/uk/technology/servicenow?view=opportunities'
-    customer = '/mundara/uk/telecommunications/bt?view=opportunities'
+    supplier = '/mundara/uk/technology/servicenow?view=inside'
+    customer = '/mundara/uk/telecommunications/bt?view=inside'
     assert all(matching in web(path, authenticated=False)[1] for path in (supplier, customer))
     assert 'r2-customer-bt-servicenow' not in {row['id'] for row in published_evidence('bt')}
     assert 'r2-customer-bt-servicenow' in {row['id'] for row in published_evidence('bt', include_r2=True)}
@@ -115,7 +116,7 @@ def test_r22_supplier_economics_and_buyer_scope(web):
     ):
         assert text in web('/mundara/uk/technology/'+slug, authenticated=False)[1]
     case = 'Post Office set out two lots for the Fujitsu Horizon exit'
-    supplier = '/mundara/uk/technology/fujitsu?view=opportunities'
+    supplier = '/mundara/uk/technology/fujitsu?view=inside'
     assert case in web(supplier, authenticated=False)[1]
     revisions = json.loads(_RELEASE_REVISIONS.read_text())
     source = r2.DOCUMENTS['r2-next-po-horizon']
@@ -129,10 +130,10 @@ def test_r22_supplier_economics_and_buyer_scope(web):
 
 def test_r22_bt_and_researched_offer_delivery(web):
     bt = '/mundara/uk/telecommunications/bt'
-    assert 'BT Business Broadband' in web(bt+'?view=opportunities', authenticated=False)[1]
+    assert 'BT Business Broadband' in web(bt+'?view=inside', authenticated=False)[1]
     assert 'BT distinguishes customer-facing units and Openreach' in web(bt+'?view=inside', authenticated=False)[1]
     for slug, name in (
         ('ibm', 'IBM Cloudability · Cloud cost allocation'),
         ('sopra-steria', 'Sopra Steria · Savings operations'),
     ):
-        assert name in web('/mundara/uk/technology/'+slug+'?view=opportunities', authenticated=False)[1]
+        assert name in web('/mundara/uk/technology/'+slug+'?view=landscape', authenticated=False)[1]

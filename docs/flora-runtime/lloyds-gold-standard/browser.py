@@ -31,7 +31,18 @@ with TemporaryDirectory(prefix='flora-gold-browser-') as runtime,sync_playwright
    for path,name in [('/enterprises/lloyds','default'),('/enterprises/lloyds/preview','original-preview'),('/enterprises/lloyds/preview?stream=forces&focus=renewal','original-forces')]:
     target='/enterprises/lloyds/legacy' if path=='/enterprises/lloyds' and '/enterprises/lloyds/legacy' in v.ROUTES else path
     assert page.goto(target).status==200
-    content=re.sub(r'\s+',' ',page.locator('main').inner_text().replace('Gold Standard evaluation','')).strip();proof['baseline'][device+':'+name]=content
+    main = page.locator('main')
+    commercial = main.locator('a[href="/opportunities#opportunities-banking"]')
+    if args.phase == 'after':
+     expect(commercial).to_have_count(0)
+    else:
+     for link in commercial.all():
+      expect(link).to_have_text('Commercial hypotheses')
+    text = main.inner_text().replace('Gold Standard evaluation', '')
+    if commercial.count():
+     text = text.replace('Commercial hypotheses', '', 1)
+    content = re.sub(r'\s+', ' ', text).strip()
+    proof['baseline'][device+':'+name] = content
     if args.phase=='after':assert json.loads((out/'Browser-before.json').read_text())['baseline'][device+':'+name]==content,(device,name,'Preserved content changed')
     else:capture(name)
    if args.phase=='after':

@@ -75,7 +75,7 @@ def render(perspective):
             'This is a different programme and unit of measure from properties protected. '
             'Track local delivery and programme evaluation before claiming that the outcomes overlap.',
         ))
-    if perspective == 'opportunities' and _eligible(_MONITORING, revisions, 'Award signed 27 July 2026'):
+    if perspective in {'inside', 'opportunities'} and _eligible(_MONITORING, revisions, 'Award signed 27 July 2026'):
         rows.append((
             'Out-of-hours monitoring is allocated', _MONITORING, 'Notice 078606-2026, award 1', 'Signed 27 July 2026',
             'Cyber Security Associates Ltd was named for out-of-hours monitoring to supplement Defra’s internal team. '

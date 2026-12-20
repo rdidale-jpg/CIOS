@@ -10,6 +10,7 @@ from urllib.parse import urlencode
 from . import easyjet_capabilities, intelligence_presentation as presentation, visual_v2, mundara_r2
 from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
+from .mundara_navigation import visitor_link
 from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
 
 
@@ -153,6 +154,19 @@ def signed_in():
     return _SIGNED_IN.get()
 
 
+def commercial_navigation():
+    return _NAV_HEADERS.get() is not None
+
+
+def perspectives(choices):
+    return tuple((key, label) for key, label in choices.items()
+                 if commercial_navigation() or key not in {'opportunities', 'tools'})
+
+
+def public_deck(rows):
+    return _deck(row for row in rows if commercial_navigation() or visitor_link(row[1]))
+
+
 def personal_mission():
     from .commercial_mission import resolve_commercial_mission
     headers = _NAV_HEADERS.get()
@@ -162,12 +176,15 @@ def personal_mission():
 @contextmanager
 def navigation(headers):
     from .access import require_capability
+    from .security import verified_context
+
+    context = verified_context(headers) if headers else None
     try:
-        authenticated = bool(require_capability(headers, 'commercial_context.view')) if headers else False
+        commercial = bool(context and require_capability(headers, 'commercial_context.view'))
     except (PermissionError, OSError):
-        authenticated = False
-    token = _SIGNED_IN.set(authenticated)
-    preferences = _NAV_HEADERS.set(headers if authenticated else None)
+        commercial = False
+    token = _SIGNED_IN.set(bool(context and context.verified_human))
+    preferences = _NAV_HEADERS.set(headers if commercial else None)
     try:
         yield
     finally:
@@ -177,10 +194,9 @@ def navigation(headers):
 
 def _document(title, body, current, *, warm=False, growth_url=''):
     links = (('/', 'News'), (ROOT, 'Explore'))
-    if growth_url or signed_in():
-        links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'), ('/auth/sign-out', 'Sign out'))
-    else:
-        links += (('/auth/sign-in', 'Sign in'),)
+    if growth_url or commercial_navigation():
+        links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'))
+    links += (('/auth/sign-out', 'Sign out'),) if growth_url or signed_in() else (('/auth/sign-in', 'Sign in'),)
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'
@@ -728,17 +744,19 @@ def render(path, view='landscape', topic=None):
         title, main, desk = _sector(path, place, view, topic)
     else:
         title, main, desk = _energy(path, view, topic)
+    public_inside = view == 'inside' and topic is None and not commercial_navigation()
     if path == connected.TECH:
         from .mundara_r2_economics import render as economics
         if topic in connected.LABELS:
             main = economics(district=topic) + main
         elif topic in {None, 'economics'} and view != 'opportunities':
             main = economics(view, compact=(view == 'landscape' and topic is None)) + main
-        if view == 'opportunities':
-            main = mundara_r2.industry_opportunities() + main
+        if view == 'opportunities' or public_inside:
+            programmes = mundara_r2.industry_opportunities(public=public_inside)
+            main = main + programmes if public_inside else programmes + main
         if view != 'landscape':
             main += '<p>' + _link(_topic_url('landscape', 'enterprises', path), 'Browse the Technology provider directory') + '</p>'
-    if place.enterprise and view == 'opportunities' and (place.parent != connected.TECH or path == connected.ARM):
+    if place.enterprise and (view == 'opportunities' or public_inside) and (place.parent != connected.TECH or path == connected.ARM):
         slug = path.rsplit('/', 1)[-1]
         if path in {connected.ARM, connected.BT}:
             from .mundara_suppliers import available, detail
@@ -775,14 +793,16 @@ def render(path, view='landscape', topic=None):
                 main = f'<section aria-label="{label}"><h2>{label}</h2>{change}</section>' + main
     if topic is None and path in mundara_decisions.BRIEFS:
         main = '<p>' + _link(_topic_url('forces', 'decision', path), 'Open decision brief') + '</p>' + main
-    if view == 'opportunities' and topic is None:
+    if (view == 'opportunities' and topic is None) or public_inside:
         from .mundara_assurance import overview
         from .mundara_research_request import TWIN_PATHS
         slug = path.rsplit('/', 1)[-1]
         if not place.enterprise:
-            main = overview('' if path == ROOT else slug) + main
+            evidence = overview('' if path == ROOT else slug, public=public_inside)
+            main = main + evidence if public_inside else evidence + main
         elif slug in TWIN_PATHS or slug == 'fujitsu':
-            main = overview(enterprise=slug) + main
+            evidence = overview(enterprise=slug, public=public_inside)
+            main = main + evidence if public_inside else evidence + main
     if path != ROOT and view == 'opportunities':
         from .mundara_commercial import url as commercial_url
         domain = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
@@ -799,7 +819,7 @@ def render(path, view='landscape', topic=None):
         main += _deck([(child.title, route+'?view='+view, 'Explore the enterprise in this perspective')
                        for route, child in PLACES.items() if child.parent == path])
     if place.enterprise:
-        if signed_in() and (brief := mundara_decisions.BRIEFS.get(path)):
+        if commercial_navigation() and (brief := mundara_decisions.BRIEFS.get(path)):
             from .mundara_research_request import PATH as RESEARCH
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
@@ -810,13 +830,12 @@ def render(path, view='landscape', topic=None):
     if place.parent and place.parent != ROOT:
         crumbs.append((PLACES[place.parent].title, place.parent))
     trail = ' <span aria-hidden="true">/</span> '.join(_link(url, label) for label, url in crumbs) + ' / ' + e(place.title)
-    perspectives = list(VIEWS.items())
-    if path != ROOT:
-        perspectives.append(('blueprint', 'AI Blueprint'))
-    perspectives.append(('tools', 'Tools Library'))
+    tabs_to_show = list(perspectives(PERSPECTIVES))
+    if commercial_navigation() and path != ROOT:
+        tabs_to_show.insert(-1, ('blueprint', 'AI Blueprint'))
     back = view + ('.'+topic if topic else '')
     links = {'blueprint':path+'?'+urlencode({'view':'tools','back':back})+'#ai-blueprint', 'tools':path+'?'+urlencode({'view':'tools','back':back})}
-    tabs = ''.join(_link(links.get(key,path+'?view='+key),label,key==view) for key,label in perspectives)
+    tabs = ''.join(_link(links.get(key,path+'?view='+key),label,key==view) for key,label in tabs_to_show)
     if path == ROOT:
         tabs += _link(ROOT+'?topic=coverage', 'Explainability & Coverage')
     side = ''.join(_link(url, label, topic is not None and url == _topic_url(view, topic, path))
@@ -828,11 +847,15 @@ def render(path, view='landscape', topic=None):
                            for label, route, _ in INDUSTRIES)
     switcher = ('<details class="place-switcher"><summary>Explore another industry</summary>'
                 '<ul>' + sector_links + '</ul></details>') if path != ROOT else ''
+    tools_panel = ''
+    if commercial_navigation():
+        tools_panel = ('<details><summary>Tools Library</summary><p>'
+                       + _link(links['tools'], 'Open contextual Tools Library')
+                       + '</p><p>' + _link('/macro?market=GB', 'UK macro context') + '</p></details>')
     body = f"""<div class="hero">{_art(banner_art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>
     <nav class="perspective" aria-label="Perspectives"><span class="place-label">{e(place.title)}</span>{tabs}</nav><div class="shell">
     <aside class="left" aria-label="Context">{_art(side_art)}<p class="kicker">{e(VIEWS[view])}</p>
-    <h2>{e(place.title)}</h2><nav aria-label="Related intelligence">{side}</nav>{switcher}<details><summary>Tools Library</summary>
-    <p>{_link(links['tools'], 'Open contextual Tools Library')}</p><p>{_link('/macro?market=GB', 'UK macro context')}</p></details><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
+    <h2>{e(place.title)}</h2><nav aria-label="Related intelligence">{side}</nav>{switcher}{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
     <main class="centre" id="content" tabindex="-1">{mundara_warm.country_landscape('economy') if path == ROOT and view == 'landscape' else ''}<p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
     {desk}</div>"""
     return _document(place.title, body, ROOT, warm=True)

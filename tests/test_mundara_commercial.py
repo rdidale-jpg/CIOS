@@ -10,7 +10,7 @@ def test_native_investigations_keep_industry_selection_and_private_handoff():
             'tab': 'programmes', 'industry': industry, 'record': industry,
         })
         assert 'Buyer, budget and award remain unconfirmed.' in html
-        assert path + '?view=opportunities&amp;topic=qualification' in html
+        assert path + '?view=opportunities&amp;topic=qualification' not in html
         assert commercial.url('programmes', industry).replace('&', '&amp;') in html
 
     assert not public_request_target(commercial.url('programmes', 'technology', 'aviation'))

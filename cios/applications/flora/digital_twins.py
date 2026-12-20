@@ -367,6 +367,8 @@ def digital_twins_landing_page(headers=None) -> str:
     import_enabled = decision.decision == "allowed" or pilot_import_bypass_enabled()
     import_access = ("<p><a class='button primary' href='/blueprint-import'>Import Twin</a></p>" if import_enabled else
                      "<p>Twin import is unavailable: package.upload in the active workspace is required.</p>" if authenticated_flora_user(headers) else "")
+    if decision.owner_recognised:
+        import_access += "<p><a href='/blueprint-import/history'>Import history</a></p>"
     body = ("<section class='hero'><h1>Digital Twins</h1><p>Discover curated Industry context, imported Industry workspaces "
             "and existing Enterprise Canvas views. Each retains its own identity, source and acceptance boundary. "
             "Model presence alone does not establish complete Commercial Digital Twin assurance.</p>"

@@ -106,8 +106,8 @@ def test_726_navigation_arrival_and_industry_specific_economics_survive():
     lloyds=v.render('/enterprises/lloyds/legacy',{})
     air=v.render(v.EASYJET_ROUTE,{})
     for html in (lloyds,air):
-        for label in ('Home','Industries','Enterprises','Opportunities','Pipeline'):
-            assert label in html
+        from tests.test_flora_unified_experience import Navigation
+        assert Navigation(html).labels == ['News', 'Explore', 'Sign in']
         assert 'aria-label="Explore this enterprise"' in html and 'What’s changed' in html
     assert 'From funding to earnings' in lloyds and 'From seats to earnings' in air
     assert 'href="/industries/banking"' in lloyds
@@ -116,14 +116,19 @@ def test_726_navigation_arrival_and_industry_specific_economics_survive():
 
 
 def test_compatibility_cut_is_exact_and_does_not_accept_unreviewed_functions():
-    from tools.research.eei2b_compatibility import checked_cut, UX_RECOVERY_BASE, UX_RECOVERY_CUTS, PREVIEW_BASE, PREVIEW_CUTS
+    from tools.research.eei2b_compatibility import (
+        checked_cut, UX_RECOVERY_BASE, UX_RECOVERY_CUTS, PREVIEW_BASE,
+        PREVIEW_CUTS, PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS,
+    )
     from tools.research.ux_unify_compatibility import mundara_predecessor
     root=Path(__file__).resolve().parents[1]
     for path,(_,functions) in UX_RECOVERY_CUTS.items():
         actual=(root/path).read_bytes()
         mutation=actual+b"\n# Unreviewed Mundara owner change\n"
         assert mundara_predecessor(root,path,mutation)==mutation
-        current=mundara_predecessor(root,path,actual)
+        assert checked_cut(root,path,mutation,PUBLIC_ALPHA_BASE,PUBLIC_ALPHA_CUTS)==mutation
+        current=checked_cut(root,path,actual,PUBLIC_ALPHA_BASE,PUBLIC_ALPHA_CUTS)
+        current=mundara_predecessor(root,path,current)
         # Retain the original recovery proof after the separately exact-checked
         # optional-preview frame extension; all historical cut bytes stay pinned.
         current=checked_cut(root,path,current,PREVIEW_BASE,PREVIEW_CUTS)

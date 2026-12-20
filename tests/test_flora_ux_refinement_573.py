@@ -13,6 +13,7 @@ from cios.applications.flora.research_intelligence import technology_commercial 
 from cios.applications.flora.research_intelligence import technology_commercial_views as v
 from cios.applications.flora.public_routes import public_request_target
 from tests.test_flora_research_intelligence import web
+from tests.test_flora_sales_pipeline import actor, authority, web as workspace_web
 
 
 class DOM(HTMLParser):
@@ -35,8 +36,15 @@ def test_industry_has_eight_labelled_native_embedded_regions_without_intermediat
 
 @pytest.mark.parametrize('suffix', ['/participants', '/district?district=ai', '/district?district=channels&sort=uk_revenue&direction=desc',
                                   '/enterprise?enterprise=nvidia&district=ai', '/pipeline?scope=nvidia'])
-def test_finite_public_sprint_routes_and_links(web,suffix):
-    status,html=web(x.BASE+suffix); assert status==200
+def test_finite_public_sprint_routes_and_links(web, workspace_web, suffix):
+    path = x.BASE + suffix
+    if suffix.startswith('/pipeline?'):
+        assert web(path)[0] == 403
+        status, html, _ = workspace_web(path)
+    else:
+        status, html = web(path)
+        assert x.BASE + '/pipeline' not in html
+    assert status == 200
     for tag,a in DOM(html).nodes:
         if tag=='a' and a.get('href','').startswith(x.BASE):
             assert public_request_target(a['href'].split('#')[0]), a['href']
@@ -121,7 +129,7 @@ def test_metrics_cannot_be_unsupported_estimates_or_cross_scope_values(mutation)
     with pytest.raises(ValueError):c.validate_metric(metric,d['sources'],uk=True)
 
 
-def test_nvidia_profile_is_commercially_substantial_and_not_a_large_diagram(web):
+def test_nvidia_profile_is_commercially_substantial_and_not_a_large_diagram(web, workspace_web):
     _,html=web(x.BASE+'/enterprise?enterprise=nvidia&district=ai')
     for section in ('At a glance','Strategic priorities','Commercial pressures','Commercial ecosystem','UK programmes & activity','Potential sales plays'):
         assert section in unescape(html)
@@ -132,7 +140,10 @@ def test_nvidia_profile_is_commercially_substantial_and_not_a_large_diagram(web)
     assert '$215.938bn' in html and '$120.067bn' in html and '71.1%' in html and 'c. 42,000' in html
     assert 'Q2 FY2027 ended 26 July 2026' in html and '$96.221bn' in html
     assert html.count('class="commercial-hypothesis">Hypothesis')==3
-    assert 'scope=nvidia' in html and '/flora/sales/capture' not in html
+    assert 'scope=nvidia' not in html and '/flora/sales/capture' not in html
+    status, authorised, _ = workspace_web(x.BASE + '/enterprise?enterprise=nvidia&district=ai')
+    assert status == 200
+    assert x.url('/pipeline', scope='nvidia') in authorised and '/flora/sales/capture' not in authorised
 
 
 def test_nvidia_relationships_preserve_roles_scope_anonymity_and_event_status():
@@ -174,14 +185,16 @@ def test_search_and_source_labels_are_escaped_without_markup_execution(web):
     assert '<img' not in v.metric_cell(metric,d)
 
 
-def test_refined_views_never_read_or_mutate_private_pipeline_or_promote(web,monkeypatch):
+def test_refined_views_never_read_or_mutate_private_pipeline_or_promote(web, workspace_web, monkeypatch):
     from cios.applications.flora import sales_pipeline
     from cios.applications.flora.blueprint_import import views
     def forbidden(*args,**kwargs):raise AssertionError('Private owner called')
     for name in ('list_opportunities','create_opportunity'):monkeypatch.setattr(sales_pipeline,name,forbidden)
     monkeypatch.setattr(views,'approve_and_promote',forbidden)
     for suffix in ('/participants','/enterprise?enterprise=nvidia','/pipeline?scope=nvidia'):
-        assert web(x.BASE+suffix)[0]==200
+        path = x.BASE + suffix
+        assert web(path)[0] == (403 if suffix.startswith('/pipeline?') else 200)
+        assert workspace_web(path)[0] == 200
     assert all(r['enterprise']!='NVIDIA' for r in x.DEMO_ROWS)
     assert t.handoff()['accepted']==t.handoff()['eligible']==0
 

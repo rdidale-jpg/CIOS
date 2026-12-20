@@ -392,7 +392,7 @@ def _legal_notice(ctx,data):
     return '<footer class="legal-notice" aria-label="Legal attribution">'+text+'</footer>'
 
 
-def _enterprise_arrival(ctx, data, replay):
+def _enterprise_arrival(ctx, data, replay, headers=None):
     """Editorial links to existing views and individually eligible disclosures."""
     if ctx.scope == 'lloyds':
         from .lloyds_flagship import reviewed_change
@@ -417,6 +417,10 @@ def _enterprise_arrival(ctx, data, replay):
             ('Commercial hypotheses', '/opportunities#opportunities-aviation'),
         )
         change = ''
+    from .mundara_experience import commercial_navigation, navigation, visitor_link
+
+    with navigation(headers):
+        links = tuple((label, href) for label, href in links if commercial_navigation() or visitor_link(href))
     links = (*links[:2], ('What’s changed', '#enterprise-change'), *links[2:])
     navigation = ''.join('<a href="' + e(url, quote=True) + '">' + e(label) + '</a>' for label, url in links)
     change = replay or change or '<p>No recent change is available for this view under the current evidence rules.</p>'
@@ -450,7 +454,7 @@ def _frame(ctx,headers,data,issues,entries,body,*,show_commercial=False,top=None
         from .memory.commercial_views import commercial_change
         change = commercial_change(ctx.scope, ctx.stream, headers)
         if ctx.stream == 'landscape':
-            change = _enterprise_arrival(ctx, data, change)
+            change = _enterprise_arrival(ctx, data, change, headers)
     if ctx.scope=='lloyds' and left is None:
         body='<p class="reading-context" data-preview-entry><a href="/enterprises/lloyds/preview">Preview New Experience</a></p>'+body
     return ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+e(title)+' · '+ctx.stream.title()+' · FLORA</title>'+"<link rel='canonical' href='"+binding['route']+"'>"+head+'</head><body class="ds-page vp-page">'+(top if top is not None else _top(ctx,headers))+(left if left is not None else _left(scene,data,entries,issues))+'<main id="visual-content" tabindex="-1" data-region="main" data-market="GB" data-scope="'+ctx.scope+'" data-identity="'+e(identity,quote=True)+'" data-stream="'+ctx.stream+'" data-layer="'+ctx.layer+'">'+watermark+'<article class="workspace editorial-workspace">'+change+body+layers+_legal_notice(ctx,data)+'</article></main></body></html>')

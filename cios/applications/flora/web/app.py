@@ -136,6 +136,14 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             self.send_error(403, ACCESS_UNAVAILABLE)
             return
         try:
+            if parsed.path.startswith(('/mundara/', '/industries/technology/experience')):
+                from cios.applications.flora import mundara_experience, mundara_warm
+
+                if mundara_warm.workspace_view(parsed.path, dict(parse_qsl(parsed.query, keep_blank_values=True))):
+                    with mundara_experience.navigation(self.headers):
+                        if not mundara_experience.commercial_navigation():
+                            self.send_error(403, ACCESS_UNAVAILABLE)
+                            return
             if parsed.path == '/enterprises/lloyds/preview':
                 from cios.applications.flora.living_enterprise_preview import resolve
                 resolve(parse_qs(parsed.query, keep_blank_values=True))
@@ -1438,6 +1446,13 @@ def _flora_intelligence_page(headers=None, query=None) -> str:
 @ds.view_scope
 def _flora_opportunities_page(headers=None, query=None) -> str:
     from html import escape
+    from cios.applications.flora import mundara_experience
+    from cios.applications.flora.research_intelligence.unified_views import opportunities_body
+
+    with mundara_experience.navigation(headers):
+        if not mundara_experience.commercial_navigation():
+            return _flora_v2_page("Public commercial evidence", "industries", opportunities_body(public=True),
+                                  _account_context_html(blueprint_upload_authorisation(headers or {})))
     pipeline = _opportunity_pipeline(); requested = ((query or {}).get("tab") or ["horizon_1"])[0]
     tabs = [("horizon_1", "Horizon 1", "/opportunities?tab=horizon_1"), ("horizon_2", "Horizon 2", "/opportunities?tab=horizon_2"), ("horizon_3", "Horizon 3", "/opportunities?tab=horizon_3"), ("procurement", "Procurement Activity", "/opportunities?tab=procurement"), ("hypotheses", "Opportunity Hypotheses", "/opportunities?tab=hypotheses"), ("pipeline", "Estimated Pipeline", "/opportunities?tab=pipeline")]
     selected = [o for o in pipeline.opportunities if o.horizon == requested]
@@ -1445,7 +1460,6 @@ def _flora_opportunities_page(headers=None, query=None) -> str:
     if requested not in {"horizon_1", "horizon_2", "horizon_3"}: cards = "<section class='card'><h2>Summary not available</h2><p>The current runtime does not provide a separate governed summary for this view. Existing opportunity intelligence remains available in the Horizon views.</p><a href='/focus'>Open the full opportunity pipeline</a></section>"
     elif not cards: cards = "<section class='card'><h2>No opportunities currently classified here</h2><p>Flora does not force unsupported candidates into a Horizon.</p></section>"
     body = f"<section class='workspace-heading'><p class='eyebrow'>Opportunities</p><h2>Commercial Pipeline Workspace</h2><p class='lead'>Understand the customer problem, commercial timing and evidence behind every Horizon decision.</p></section>{_workspace_tabs(requested, tabs)}<div class='priority-grid'>{cards}</div>"
-    from cios.applications.flora.research_intelligence.unified_views import opportunities_body
     body=opportunities_body()+ds.source_note("<details class='context-tools'><summary>Historical Horizon scenarios & supporting views</summary>"+body+"</details>")
     ds.context_link('/flora/offers/discover','Discover from your offers')
     return _flora_v2_page("Opportunities", "opportunities", body, _account_context_html(blueprint_upload_authorisation(headers or {})))

@@ -142,7 +142,8 @@ def _detail(key, industry, available):
         f'<p>{escape(checks)}</p><p>Buyer, budget and award remain unconfirmed.</p></details>'
         '</article><div class="warm-links">'
         + x._link(path+'?view='+view, 'Explore the supporting perspective')
-        + x._link(x._topic_url('opportunities', 'qualification', path), 'Open the industry investigation')
+        + (x._link(x._topic_url('opportunities', 'qualification', path), 'Open the industry investigation')
+           if x.commercial_navigation() else '')
         + x._link(url('buying', key), 'Check buying activity')
         + x._link(url('programmes', industry), 'Return to programme research')
         + '</div>'
@@ -160,7 +161,7 @@ def _announcement_detail(key, industry, announcements):
             + disclosure.render(item.statement)
             + '<p>This announcement establishes a service integration. Contract award, terms and buying intent remain unconfirmed.</p></article>'
             + '<p>'+x._link(x.AVIATION+'/easyjet', 'Explore easyJet')+'</p>'
-            + ('<p>'+x._link('/mundara/workspace/growth?view=shape', 'Review research hypotheses')+'</p>' if x.signed_in() else '')+back)
+            + ('<p>'+x._link('/mundara/workspace/growth?view=shape', 'Review research hypotheses')+'</p>' if x.commercial_navigation() else '')+back)
     return item.title, body
 
 
@@ -187,7 +188,8 @@ def _source_detail(tab, industry, key, record, review, years):
         + '<details><summary>Sources and scope</summary><p>' + links + '</p><p>' + escape(record.locator)
         + '</p><p style="overflow-wrap:anywhere">Revision '+escape(record.original_sha256)+'</p><p>This dated public evidence does not establish a qualified pursuit. '
         'Check the buyer publication for subsequent amendments.</p></details></article>'
-        + '<p>' + x._link(sector+'?view=opportunities', 'Explore this industry’s commercial context') + '</p>'+back
+        + '<p>' + (x._link(sector+'?view=opportunities', 'Explore this industry’s commercial context')
+                   if x.commercial_navigation() else x._link(sector, 'Explore this industry')) + '</p>'+back
     )
     return record.title, body
 
@@ -250,9 +252,11 @@ def content(selection):
     industry = selection.get('industry', '')
     record = selection.get('record')
     available = sectors()
+    workspace = x.commercial_navigation()
+    labels = TABS if workspace else {**TABS, 'funnel': 'Public commercial evidence'}
     nav = [(url(key, industry if key in REGISTERS or key == 'programmes' else ''),
-            label, key == tab) for key, label in TABS.items()]
-    title = TABS[tab]
+            label, key == tab) for key, label in labels.items() if workspace or key != 'pipeline']
+    title = labels[tab]
     from .mundara_assurance import HOLD, rollup
     available_records = evidence.published_records()
     reviews = {review.key: review for review in rollup(available_records, date.today())}
@@ -270,7 +274,7 @@ def content(selection):
         title, body = _detail(record, industry, available)
     elif tab == 'funnel':
         from .mundara_assurance import overview
-        body = _funnel() + overview()
+        body = (_funnel() if workspace else '') + overview(public=not workspace)
     elif tab == 'pipeline':
         body = ('<p>Personal pursuits and Pipeline actions belong to the protected workspace.</p>'
                 '<div class="warm-links">' + x._link(PIPELINE, 'Open My Pipeline') +
@@ -279,9 +283,9 @@ def content(selection):
         published = x._deck([(row.title, url(tab, industry, key), row.organisation + ' · ' + reviews[key].disposition)
                              for key, row in evidence.selected_records(records, tab, industry)])
         publications = '<h2>Published programmes and changes</h2>'+published if published else ''
-        body = _filter(tab, industry, available) + publications + _investigations(industry, available)
+        body = _filter(tab, industry, available) + publications + (_investigations(industry, available) if workspace else '')
     else:
         body = _register(tab, title, industry, available, {}, records, reviews, years)
-    if not x.signed_in() and tab == 'pipeline':
+    if not workspace and tab == 'pipeline':
         body = '<p>Sign in to see your private Pipeline.</p>'
     return title, body, nav

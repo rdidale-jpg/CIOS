@@ -221,6 +221,25 @@ MUNDARA_PRODUCT_CUTS = (
 
 
 def mundara_predecessor(root, path, current):
+    # Public legacy Opportunities now uses the read-only register. Compare
+    # every other runtime function against the exact deployed predecessor.
+    from .eei2b_compatibility import checked_cut
+    if path == 'cios/applications/flora/web/app.py' and sha256(current).hexdigest() == '12c5056484c82be9a882bd1e7a67a3a8c2e05f9753066d8c32c6cd66b914269c':
+        head_guard = b'''
+            if parsed.path.startswith(('/mundara/', '/industries/technology/experience')):
+                from cios.applications.flora import mundara_experience, mundara_warm
+
+                if mundara_warm.workspace_view(parsed.path, dict(parse_qsl(parsed.query, keep_blank_values=True))):
+                    with mundara_experience.navigation(self.headers):
+                        if not mundara_experience.commercial_navigation():
+                            self.send_error(403, ACCESS_UNAVAILABLE)
+                            return
+'''
+        assert current.count(head_guard[1:]) == 1
+        current = current.replace(head_guard[1:], b'', 1)
+    current = checked_cut(root, path, current, '689376b22df518c2f81569f5984697bdddcfc04b', {
+        'cios/applications/flora/web/app.py': ('aa4f4373a47031fcef96be15683d895a1266e6c86755713e206d97463925f19f', ('_flora_opportunities_page',)),
+    })
     # R1 adds one GET beside Manage Users using the identical owner check.
     # Match the entire dispatcher and require its exact pre-R1 predecessor.
     if (path == 'cios/applications/flora/web/app.py'

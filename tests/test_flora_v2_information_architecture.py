@@ -48,8 +48,11 @@ def test_new_workspaces_compose_existing_capability_routes():
     governance = _flora_governance_page({})
 
     assert "/digital-twins" in intelligence
-    assert "Horizon 1" in opportunities
-    assert "/focus?opportunity=" in _flora_opportunities_page({}, {"tab": ["horizon_2"]})
+    assert "Public commercial evidence" in opportunities
+    assert "Horizon 1" not in opportunities
+    owner = {"X-Flora-User": "owner", "X-Flora-Roles": "owner", "X-Flora-Enterprises": "CIOS"}
+    assert "Horizon 1" in _flora_opportunities_page(owner, {})
+    assert "/focus?opportunity=" in _flora_opportunities_page(owner, {"tab": ["horizon_2"]})
     assert "/blueprint-import" in research and "/live/evidence" in research
     assert "/blueprint-import/history" in governance and "/deployment" in governance
 
@@ -59,7 +62,7 @@ def test_primary_workspace_routes_are_served_without_replacing_deep_links():
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     try:
-        for path, expected in (("/", "Mundara Today"), ("/flora", 'data-scope="uk"'), ("/intelligence", "Explore the enterprise intelligence estate"), ("/opportunities", "Sales opportunities"), ("/research", "Research Workspace"), ("/governance", "Governed Intelligence Workspace"), ("/digital-twins", "Digital Twins"), ("/explore", "What is changing in Banking"), ("/focus", "Banking Opportunity Pipeline"), ("/shape", "Strategic Sales Brief")):
+        for path, expected in (("/", "Mundara Today"), ("/flora", 'data-scope="uk"'), ("/intelligence", "Explore the enterprise intelligence estate"), ("/opportunities", "Public commercial evidence"), ("/research", "Research Workspace"), ("/governance", "Governed Intelligence Workspace"), ("/digital-twins", "Digital Twins"), ("/explore", "What is changing in Banking"), ("/focus", "Banking Opportunity Pipeline"), ("/shape", "Strategic Sales Brief")):
             connection = http.client.HTTPConnection("127.0.0.1", server.server_port)
             connection.request("GET", path)
             response = connection.getresponse()

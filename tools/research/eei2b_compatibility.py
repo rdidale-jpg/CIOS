@@ -72,7 +72,14 @@ def financial_review_delta(previous):
     )
 
 
+# Exact public alpha navigation cut. Preserve historical presentation tests
+# only after checking that functions outside the bounded change are identical.
+PUBLIC_ALPHA_BASE = '689376b22df518c2f81569f5984697bdddcfc04b'
+PUBLIC_ALPHA_CUTS = {'cios/applications/flora/design_system.py': ('2805131065f908e1acd82d7707d8d0a8e1f7284eca4e7eaa23199189167de22e', ('header',)), 'cios/applications/flora/visual_panels.py': ('1ccd855444fb06cae66ef094fd8e810e97f24ed4d66f5641a0ab2eb77877ab0e', ('_frame', '_enterprise_arrival'))}
+
+
 def predecessor(root, path, current):
+    current = checked_cut(root, path, current, PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS)
     current = checked_cut(root, path, current, A1_BASE, A1_HISTORY)
     if path == A1_FINANCIAL and sha256(current).hexdigest() == A1_DIGEST:
         original = subprocess.check_output(['git', 'show', A1_BASE + ':' + path], cwd=root)

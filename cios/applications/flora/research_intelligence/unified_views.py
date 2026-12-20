@@ -202,7 +202,7 @@ def enterprise_page(slug='lloyds',lens='operating-model',headers=None):
     return page(d['enterprise_name']+' Enterprise Twin',body,headers,'enterprises',r['enterprise'])
 
 
-def opportunities_body(domain=None):
+def opportunities_body(domain=None, *, public=False):
     from .registry import DOMAINS
     if domain is not None and domain not in DOMAINS:raise ValueError('Unknown industry')
     blocks=[]
@@ -210,8 +210,11 @@ def opportunities_body(domain=None):
         d=load_assessment() if key=='banking' else load_assessment(key);r=routes_for(d)
         from .intelligence_depth import decision_register
         cards=decision_register(d) if key=='banking' else opportunity_cards(d)
-        blocks.append(f"<section id='opportunities-{key}'><h2>{e(d['industry_name'])} / {e(d['enterprise_name'])}</h2><p>Within-enterprise research rank; no cross-industry aggregate score.</p>{cards}<details class='ux-fold'><summary>Full ranked opportunity landscape ({len(d['candidates'])} hypotheses)</summary>{render_visual(specs(d)['opportunities'])}</details><p><a href='{r['enterprise']}'>Return to {e(d['enterprise_name'])} →</a> · <a href='{r['evidence'].rsplit('/',1)[0]}/gaps'>Qualification and research gaps</a></p></section>")
+        research_gaps = ("" if public else f" · <a href='{r['evidence'].rsplit('/',1)[0]}/gaps'>Qualification and research gaps</a>")
+        blocks.append(f"<section id='opportunities-{key}'><h2>{e(d['industry_name'])} / {e(d['enterprise_name'])}</h2><p>Within-enterprise research rank; no cross-industry aggregate score.</p>{cards}<details class='ux-fold'><summary>Full ranked opportunity landscape ({len(d['candidates'])} hypotheses)</summary>{render_visual(specs(d)['opportunities'])}</details><p><a href='{r['enterprise']}'>Return to {e(d['enterprise_name'])} →</a>{research_gaps}</p></section>")
     tabs="<nav class='ux-tabs' aria-label='Opportunity sectors'>"+''.join(f"<a href='#opportunities-{k}'>{e(DOMAINS[k][0])}</a>" for k in ([domain] if domain else DOMAINS))+"</nav>"
     for k in ([domain] if domain else DOMAINS): ds.context_link('/opportunities#opportunities-'+k,DOMAINS[k][0])
     ds.source_note('<p>Public research supports relevance. Customer evidence establishes need, access and a qualified opportunity. No budget or buying intent is inferred.</p>')
-    return f"<style>{STYLE}{VISUAL_STYLE}</style><div class='ux'><section class='ux-hero' id='content'><h1>Sales opportunities</h1><p>Research hypotheses for a useful first conversation.</p></section>{''.join(blocks)}</div>"
+    title = 'Public commercial evidence' if public else 'Sales opportunities'
+    summary = 'Public research and supporting evidence.' if public else 'Research hypotheses for a useful first conversation.'
+    return f"<style>{STYLE}{VISUAL_STYLE}</style><div class='ux'><section class='ux-hero' id='content'><h1>{title}</h1><p>{summary}</p></section>{''.join(blocks)}</div>"

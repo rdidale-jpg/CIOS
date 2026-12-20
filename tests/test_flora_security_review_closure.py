@@ -96,7 +96,12 @@ def test_every_public_route_uses_declared_handler_without_private_reads(server,m
                 status,body=get(server,path)
             assert seen,(path,route.handler)
         else:status,body=get(server,path)
-        assert status==200,(path,status)
+        workspace_only = {
+            '/mundara/scenarios',
+            '/industries/technology/experience/pipeline',
+            '/industries/technology/experience/opportunity',
+        }
+        assert status == (403 if path in workspace_only else 200), (path, status)
         assert 'SYNTHETIC_PRIVATE_MARKER' not in body,path
         assert route.source_boundary and route.query_keys is not None
     assert hashes(isolate)==before

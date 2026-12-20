@@ -189,8 +189,11 @@ def test_public_private_equivalence_without_financial_run_discovery(authority,tm
 
 
 def test_original_assets_and_default_renderers_are_byte_unchanged_except_optional_preview_link():
-    from cios.applications.flora import visual_panels
-    assert (ROOT/'cios/applications/flora/visual_panels.py').read_bytes()==subprocess.check_output(['git','show',BASE+':cios/applications/flora/visual_panels.py'],cwd=ROOT)
+    from tools.research.eei2b_compatibility import PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS, checked_cut
+
+    path = 'cios/applications/flora/visual_panels.py'
+    current = checked_cut(ROOT, path, (ROOT / path).read_bytes(), PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS)
+    assert current == subprocess.check_output(['git', 'show', BASE + ':' + path], cwd=ROOT)
     art=ROOT/'cios/applications/flora/visual_stream_assets'/(gold.twin.ART+'.webp')
     assert sha256(art.read_bytes()).hexdigest()=='13827db67c3077e5a390965499c38ec2a93d3003cde580895d86eac82140d80f'
     current=(ROOT/'cios/applications/flora/living_enterprise_preview.py').read_text()

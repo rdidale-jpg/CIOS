@@ -208,3 +208,19 @@ def test_g1_foresight_is_scoped_and_rpa_withdrawal_preserves_private_work(web, a
     assert web(tools)[0] == 200
     with pytest.raises(PermissionError):
         mundara_storyboard.tools(work['id'], pilot['foreign'])
+
+
+def test_login_without_workspace_cannot_open_commercial_navigation(actor):
+    from cios.applications.flora import mundara_experience as experience, mundara_warm
+
+    store = actor[0]
+    preauth, csrf = store.preauth()
+    token, _ = store.login('synthetic-human', PASSWORD, preauth, csrf)
+    with experience.navigation({'Cookie': f'{COOKIE}={token}'}):
+        assert not experience.signed_in()
+        assert not experience.commercial_navigation()
+        gallery = mundara_warm.serve(experience.ROOT, {})
+        assert 'Sign in' in gallery and 'My Opportunities' not in gallery
+        with pytest.raises(PermissionError):
+            mundara_warm.serve(experience.ROOT, {'view': 'tools'})
+    assert not experience.signed_in()

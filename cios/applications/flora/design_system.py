@@ -85,11 +85,29 @@ def section_scale(sic):
 
 
 def header(active='home', account_html='', headers=None, compact=False, embedded=False, research_tools=True):
+    from .access import blueprint_upload_authorisation
+    from .web.app import _account_context_html
+
+    guest = _account_context_html(blueprint_upload_authorisation({}))
     if not account_html:
-        from .access import blueprint_upload_authorisation
-        from .web.app import _account_context_html
         account_html = _account_context_html(blueprint_upload_authorisation(headers or {}))
     state = _view.get() or {'sources': [], 'context': []}
+    if account_html == guest:
+        from .mundara_navigation import visitor_link
+
+        tag = 'div' if embedded else 'header'
+        links = '<a data-product-link="true" href="/">News</a><a data-product-link="true" href="/mundara/uk">Explore</a><a data-product-link="true" href="/auth/sign-in">Sign in</a>'
+        context = ''.join('<a href="' + e(href, quote=True) + '">' + e(label) + '</a>'
+                          for href, label in state['context'] if visitor_link(href))
+        details = ('<details class="product-menu"><summary>In this view</summary>'
+                   '<div class="menu-sheet">' + context + '</div></details>') if context else ''
+        sources = ''.join(state['sources'])
+        evidence = ('<details class="sources-menu"><summary>Sources & method</summary>'
+                    '<section class="menu-sheet source-sheet" aria-label="Sources and methodology">'
+                    + sources + '</section></details>') if sources and not compact else ''
+        return ('<' + tag + ' class="product-header' + (' vex-global' if compact else '') + '">'
+                '<a class="wordmark" href="/">MUNDARA</a><nav aria-label="Primary product navigation">'
+                + links + details + evidence + '</nav></' + tag + '>')
     primary_keys = {'home', 'industries', 'enterprises', 'opportunities', 'pipeline'}
     primary = ''.join(
         '<a data-product-link="true" href="' + e(href, quote=True) + '"'
