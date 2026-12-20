@@ -364,11 +364,12 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
                   else 'Confirm any incumbent scope and supplier allocation in the original notice.')
     offer = (f'{offer_name} is in the current evidence-matched selection. Confirm the buyer and scope before qualifying.'
              if offer_name else 'No specific offer is confirmed. Test the evidenced need against an eligible workspace offer.')
+    context = ('<h3>Why this matters now</h3>' + f'<p>{e(row.reason)}</p>'
+               if record and record.summary != row.reason else '')
     explanation = (
-        '<h3>Why this matters now</h3>' + f'<p>{e(row.reason)}</p>'
-        + executive.measures((('Affected organisation', row.scope),
+        context + executive.measures((('Affected organisation', row.scope),
                               ('Timing and buyer route', ' · '.join(timing)),
-                              ('Funding', 'Check the original buyer evidence. Seller contract value is unestablished.'),
+                              ('Funding', 'Funding for separate external work is unconfirmed. Seller contract value is unestablished.'),
                               ('Existing work and suppliers', allocation),
                               ('Potential remaining scope', residual),
                               ('Proposition fit', offer)))
