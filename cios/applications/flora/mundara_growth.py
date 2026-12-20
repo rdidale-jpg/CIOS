@@ -342,7 +342,11 @@ def _signal_checks(row, record):
 
 def _signal_intelligence(row, filters, record, checks, offer_name=''):
     from . import mundara_executive as executive
+    from .research_intelligence.registry import enterprise_reference
 
+    question = assurance.TWIN_QUESTIONS.get(row.key) or assurance.R2_TWIN_QUESTIONS.get(row.key)
+    subject = enterprise_reference(question[1]) if question else None
+    affected = subject.name if subject else record.organisation if record else row.scope
     today = date.today()
     score = sum(value for _, value in checks)
     checklist = ''.join(f'<li>{e(label)} · <strong>{"Retained evidence" if value else "Unproven"}</strong></li>'
@@ -367,7 +371,7 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
     context = ('<h3>Why this matters now</h3>' + f'<p>{e(row.reason)}</p>'
                if record and record.summary != row.reason else '')
     explanation = (
-        context + executive.measures((('Affected organisation', row.scope),
+        context + executive.measures((('Affected organisation', affected),
                               ('Timing and buyer route', ' · '.join(timing)),
                               ('Funding', 'Funding for separate external work is unconfirmed. Seller contract value is unestablished.'),
                               ('Existing work and suppliers', allocation),

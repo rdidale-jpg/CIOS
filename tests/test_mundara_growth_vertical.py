@@ -225,6 +225,17 @@ def test_g1_foresight_is_scoped_and_rpa_withdrawal_preserves_private_work(web, a
         mundara_storyboard.tools(work['id'], pilot['foreign'])
 
 
+def test_signal_brief_keeps_supplier_attribution_separate_from_customer():
+    from cios.applications.flora import mundara_assurance, mundara_growth
+
+    row = mundara_assurance.Review('r2-customer-easyjet-contact', 'aviation', 'Contact-centre adoption',
+                                   mundara_assurance.MONITOR, 'A supplier described deployment.',
+                                   'Confirm adoption with the customer.', scope='Microsoft')
+    brief = mundara_growth._signal_intelligence(row, {}, None, ())
+    assert '<dt>Affected organisation</dt><dd>easyJet' in brief
+    assert 'Microsoft' in brief  # Existing source attribution remains inspectable.
+
+
 def test_login_without_workspace_cannot_open_commercial_navigation(actor):
     from cios.applications.flora import mundara_experience as experience, mundara_warm
 
