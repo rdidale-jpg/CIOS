@@ -373,6 +373,13 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
              if offer_name else 'No specific offer is confirmed. Test the evidenced need against an eligible workspace offer.')
     context = ('<h3>Why this matters now</h3>' + f'<p>{e(row.reason)}</p>'
                if record and record.summary != row.reason else '')
+    if row.key == 'r4-rpa-service':
+        from .mundara_twin_analysis import organisation_evidence
+
+        awarded = organisation_evidence('defra', 'partners', identifiers={assurance.ie1.RPA_AWARD_ID})
+        if awarded:
+            context += '<h3>Existing allocation to investigate around</h3>' + awarded
+            allocation = 'The portal and land system support is allocated. Verify the workshare beyond that award.'
     explanation = (
         context + executive.measures((('Affected organisation', affected),
                               ('Timing and buyer route', ' · '.join(timing)),

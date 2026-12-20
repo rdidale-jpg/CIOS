@@ -277,11 +277,15 @@ def test_ie1_decisions_follow_exact_sources_without_creating_pursuits(web, actor
         assert status == 200 and 'Record a private' in page
     assert not sales_pipeline.list_opportunities(headers=actor[3])
 
+    rpa_investigation = growth + '?view=discover&signal=r4-rpa-service'
+    assert 'Version 1 Solutions Limited' in web(rpa_investigation)[1]
     for row in rows:
-        if row['sha256'] == ie1.FRAUD_REVISION:
+        if row['sha256'] == ie1.FRAUD_REVISION or row['url'] == ie1.RPA_AWARD_URL:
             row['lifecycle'] = 'withdrawn'
     atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
     assert 'Signal unavailable' in web(growth + '?view=discover&signal=ie1-bank-fraud')[1]
     assert 'This signal is unavailable for shaping' in web(growth + '?view=shape&signal=ie1-bank-fraud')[1]
     assert 'Compare the assisted pathway' in web(growth + '?view=foresight&enterprise=lloyds')[1]
     assert '87' in web(growth + '?view=foresight&enterprise=easyjet')[1]
+    rpa_page = web(rpa_investigation)[1]
+    assert 'SFI 2024 closure' in rpa_page and 'Version 1 Solutions Limited' not in rpa_page

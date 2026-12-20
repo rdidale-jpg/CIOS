@@ -6,6 +6,9 @@ FRAUD_URL = ('https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyd
              'lloyds-banking-group-deploys-agentic-ai-to-strengthen-real-time-.html')
 AIR_FY_URL = 'https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf'
 SFI_PATH = '/government/publications/sustainable-farming-incentive-2026-sfi26/sfi26-scheme-rules-and-guidance'
+RPA_AWARD_URL = ('https://www.contractsfinder.service.gov.uk/Published/Notice/Releases/'
+                 '4359c472-9ddb-4b32-a05e-a6d43646e2a3-890945.json')
+RPA_AWARD_ID = 'ie1-rpa-portal-award'
 FRAUD_REVISION = '4dc7629ef2273cb1e6e6740d61277e4f4e9a2733cb195822c58d54074b29bd73'
 DOCUMENTS = {
     'ie1-bank': EXISTING['lloyds-q326'],
@@ -21,19 +24,24 @@ DOCUMENTS = {
     'ie1-fraud': ('Lloyds Banking Group plc', FRAUD_URL, 'Lloyds real-time fraud protection announcement',
                   '2026-06-08', 'Announcement on 8 June 2026', 'issuer_announcement', FRAUD_REVISION,
                   'https://www.lloydsbankinggroup.com/', 'Original buyer announcement. Homepage attribution only.'),
+    'ie1-rpa-award': ('Rural Payments Agency', RPA_AWARD_URL, 'RPA Land Management System and Customer Portal award',
+                      '2026-03-31', 'Reported term 1 April 2026 to 31 March 2028', 'issuer_announcement',
+                      '80531fd2cdcca1c30fe6e5de50f082f827d159bf5a16c5c715d197991290f21d',
+                      'https://www.contractsfinder.service.gov.uk/', 'Original Contracts Finder award release, OGL v3.0.'),
     'ie1-rpa': (_RPA[3], _RPA[0], _RPA[2], '2026-08-25', 'Year ended 31 March 2026', _RPA[5],
                 _RPA[1], 'https://www.gov.uk/', 'Official annual account. OGL v3.0 subject to stated exclusions.'),
 }
 RETRIEVED = {
     'ie1-bank': '2026-12-20T13:32:44Z', 'ie1-air': '2026-12-20T13:32:44Z',
     'ie1-rpa': '2026-12-20T13:32:43Z', 'ie1-fraud': '2026-12-20T13:33:27Z',
-    'ie1-air-fy': '2026-12-20T13:36:52Z', 'ie1-sfi26': '2026-12-20T13:36:54Z',
+    'ie1-air-fy': '2026-12-20T13:36:52Z', 'ie1-sfi26': '2026-12-20T13:36:54Z', 'ie1-rpa-award': '2026-12-20T13:43:19Z',
 }
 PUBLIC_LINKS = {'ie1-air': 'https://corporate.easyjet.com/investors',
                 'ie1-air-fy': 'https://corporate.easyjet.com/investors',
-                'ie1-rpa': _RPA[6], 'ie1-sfi26': 'https://www.gov.uk' + SFI_PATH}
+                'ie1-rpa': _RPA[6], 'ie1-sfi26': 'https://www.gov.uk' + SFI_PATH,
+                'ie1-rpa-award': RPA_AWARD_URL}
 SOURCES = {'lloyds': ('ie1-bank', 'ie1-fraud'), 'easyjet': ('ie1-air', 'ie1-air-fy'),
-           'defra': ('ie1-rpa', 'ie1-sfi26')}
+           'defra': ('ie1-rpa', 'ie1-sfi26', 'ie1-rpa-award')}
 
 
 def pins():
@@ -116,6 +124,15 @@ ROWS = {
          'and messaging tests. This public guidance does not identify technology procurement or residual funding.',
          'SFI26 scheme · September 2026 guidance revision',
          'Management of your SFI26 agreement, payments', ()),
+    ),
+    'ie1-rpa-award': (
+        (RPA_AWARD_ID, 'partners', 'Version 1 was awarded RPA portal and land system support',
+         'RPA named Version 1 Solutions Limited for application management and support covering the Land Management '
+         'System and Customer Portal. The published term is 1 April 2026 to 31 March 2028. It establishes allocated '
+         'support. It does not assign scheme policy, SFI closure remediation or new payables work to the supplier.',
+         'Rural Payments Agency buyer · scope and term of one call-off',
+         'OCDS release 4359c472-9ddb-4b32-a05e-a6d43646e2a3-890945, awards and tender description',
+         (('Published award value', '4564162.28', 'GBP'),)),
     ),
     'ie1-rpa': (
         ('ie1-rpa-closure', 'operations', 'An SFI closure exposed a failure in application messaging',
