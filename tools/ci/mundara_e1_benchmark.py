@@ -22,6 +22,8 @@ from tests.test_mundara_colleague_alpha import actor, authority, provider
 
 
 def test_click_to_usable_content(actor, provider, monkeypatch, tmp_path):
+    with actor[0].transaction() as store:
+        store.execute('UPDATE memberships SET enterprises=?', ('["workspace:all"]',))
     original = supabase_identity.Provider.request
     provider_samples = []
 
@@ -83,15 +85,22 @@ def test_click_to_usable_content(actor, provider, monkeypatch, tmp_path):
                 ]
                 for name, start, control, usable in cases:
                     _measure(page, origin, name, start, control, usable, provider_samples)
+                _measure(page, origin, 'Switch Lloyds → easyJet',
+                         url('foresight', enterprise='lloyds'),
+                         'role=button[name="Open enterprise"]',
+                         'role=heading[name="Future enterprise blueprint"]', provider_samples,
+                         enterprise='easyjet')
                 browser.close()
         finally:
             server.shutdown()
 
 
-def _measure(page, origin, name, start, control, usable, provider_samples):
+def _measure(page, origin, name, start, control, usable, provider_samples, *, enterprise=None):
     # The first sample warms this journey; it is reported separately.
     for sample in range(7):
         assert page.goto(origin + start, wait_until='load').ok
+        if enterprise:
+            page.locator('select[name=enterprise]').select_option(enterprise)
         control_element = page.locator(control).first
         control_element.wait_for()
         provider_samples.clear()
@@ -101,6 +110,8 @@ def _measure(page, origin, name, start, control, usable, provider_samples):
         with page.expect_navigation(wait_until='domcontentloaded') as navigation:
             control_element.click()
         assert navigation.value.ok
+        if enterprise:
+            assert f'enterprise={enterprise}' in page.url
         page.locator(usable).first.wait_for()
         elapsed = page.evaluate('''() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(() => {
           const started = Number(sessionStorage.getItem('e1-click'));
