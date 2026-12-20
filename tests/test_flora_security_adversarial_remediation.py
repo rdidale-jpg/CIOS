@@ -239,7 +239,7 @@ def test_visible_logout_clears_cookies_and_old_session_is_rejected_over_http(aut
     assert "href='/settings/general'" in body
     forms=Forms();forms.feed(body);action=next(f for f in forms.forms if 'Sign out' in f['text'])
     status,headers,_=browser.request('POST',action['action'],action['fields'])
-    assert status==303 and headers['Location']=='/mundara/uk'
+    assert status==303 and headers['Location']=='/flora'
     assert COOKIE not in browser.cookies and '__Host-flora_csrf' not in browser.cookies
     assert len(browser.last_response_cookies)==2
     assert all('Max-Age=0' in c for c in browser.last_response_cookies)

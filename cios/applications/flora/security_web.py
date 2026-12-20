@@ -123,7 +123,9 @@ def auth_get(handler, path):
             content=form(path,csrf,fields,'Select workspace') if choices else '<p>No active workspace membership. Contact your deployment operator.</p>'
             handler._html(welcome_page('Select workspace',content+form('/auth/sign-out',csrf,'','Sign out'),path))
         else:
-            handler._html(welcome_page('Sign out',form('/auth/sign-out',cookie_token(handler.headers,CSRF_COOKIE),'','Sign out'),path))
+            destination = '<input type="hidden" name="return_to_explore" value="1">'
+            handler._html(welcome_page('Sign out',
+                form('/auth/sign-out', cookie_token(handler.headers, CSRF_COOKIE), destination, 'Sign out'), path))
     except (OSError,sqlite3.Error):
         if external:
             handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
@@ -190,7 +192,10 @@ def auth_post(handler,path):
         handler._redirect(destination,set_cookie=[session_cookie(token),session_cookie(csrf,CSRF_COOKIE)])
     elif path == '/auth/sign-out':
         store.logout(cookie_token(handler.headers),csrf)
-        handler._redirect('/mundara/uk',set_cookie=[session_cookie('',COOKIE,0),session_cookie('',CSRF_COOKIE,0)])
+        from .supabase_identity import selected
+        # The archived local Flora form still returns to its legacy home.
+        destination = '/mundara/uk' if selected() or fields.get('return_to_explore') == ['1'] else '/flora'
+        handler._redirect(destination,set_cookie=[session_cookie('',COOKIE,0),session_cookie('',CSRF_COOKIE,0)])
     else:
         raise PermissionError('Route unavailable')
 
