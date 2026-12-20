@@ -43,9 +43,16 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                 page.get_by_role('heading',name='Welcome to Mundara').wait_for()
                 password = page.get_by_label('Password', exact=True)
                 password.fill(PASSWORD)
-                page.get_by_role('button', name='Show password', exact=True).click()
-                assert password.get_attribute('type') == 'text' and password.input_value() == PASSWORD
-                page.get_by_role('button', name='Hide password', exact=True).click()
+                show = page.get_by_role('button', name='Show password', exact=True)
+                hide = page.get_by_role('button', name='Hide password', exact=True)
+                if width < 1200:
+                    show.tap()
+                    assert password.get_attribute('type') == 'text' and password.input_value() == PASSWORD
+                    hide.tap()
+                else:
+                    show.click()
+                    assert password.get_attribute('type') == 'text' and password.input_value() == PASSWORD
+                    hide.click()
                 assert password.get_attribute('type') == 'password' and password.input_value() == PASSWORD
                 page.get_by_role('button', name='Show password', exact=True).focus()
                 page.keyboard.press('Space')

@@ -67,12 +67,13 @@ def _financial_context(selected):
 
 
 def _operating_context(facts, financial=''):
-    topics = (('Economics and scale', {'finance', 'economics', 'market', 'landscape'}),
-              ('Operating model and dependencies', {'operations', 'capabilities', 'technology', 'partners', 'organisation'}),
-              ('Transformation and strategy', {'strategy', 'timeline', 'programmes', 'change'}))
+    topics = (('finance', 'economics', 'market', 'landscape'),
+              ('operations', 'capabilities', 'technology', 'partners', 'organisation'),
+              ('strategy', 'timeline', 'programmes', 'change'))
     visible = []
-    for _, choices in topics:
-        match = next((fact for fact in facts if fact['topic'] in choices and fact not in visible), None)
+    for choices in topics:
+        match = next((fact for topic in choices for fact in facts
+                      if fact['topic'] == topic and fact not in visible), None)
         if match:
             visible.append(match)
     if not visible:
