@@ -181,9 +181,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         if parsed.path in AUTH_PATHS and not parsed.query and clean_target(self):
             auth_get(self, parsed.path)
             return
+        private_mundara = parsed.path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
+            r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path)
         try:
-            private_mundara = parsed.path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
-                r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path)
             if parsed.path in {'/mundara/manage-users', '/mundara/twins'}:
                 from cios.applications.flora.mundara_users import owner
                 allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))
@@ -195,7 +195,14 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         except PermissionError:
             allowed = False
         if not allowed:
-            self.send_error(403, ACCESS_UNAVAILABLE)
+            if private_mundara:
+                from cios.applications.flora.mundara_welcome import page as welcome_page
+                self._html(welcome_page('Workspace unavailable',
+                    '<p>Sign in and select an authorised workspace to continue.</p>'
+                    '<p><a href="/auth/sign-in">Sign in</a> · <a href="/mundara/uk">Explore Mundara</a></p>',
+                    parsed.path), status=403)
+            else:
+                self.send_error(403, ACCESS_UNAVAILABLE)
             return
         try:
             pilot_mode = pilot_import_mode()

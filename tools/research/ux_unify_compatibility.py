@@ -233,7 +233,7 @@ E1_CUTS = {
         {'auth_get', 'auth_post'}, None, set(),
     ),
     'cios/applications/flora/web/app.py': (
-        '690b371d0728f368cca32e514ac2d64535afc6457e9a5201765ec34af0e1b914',
+        'aa162dc41072ebd6bd7cbcab9d0ce28e8985debfda285634cf15bb7410d27014',
         set(), 'FloraWebHandler', {'do_GET', '_dispatch_get', 'do_POST', '_mundara_art', '_body', '_redirect'},
     ),
 }

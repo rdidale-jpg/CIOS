@@ -61,7 +61,9 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert request('/mundara/opportunities?tab=pipeline')[0] == 403
             assert b'invitation only' in request('/auth/register')[2]
             assert request('/mundara/manage-users')[0] == 403
-            assert request('/mundara/workspace/growth')[0] == 403
+            denied, _, recovery = request('/mundara/workspace/growth')
+            assert denied == 403 and b'Workspace unavailable' in recovery and b'Explore Mundara' in recovery
+            assert b'My Opportunities' not in recovery
             assert b'The shape of the UK economy' in request('/flora')[2]
             assert b'Public commercial evidence' in request('/mundara/opportunities')[2]
             guest_profile = request('/mundara/profile')[2]
