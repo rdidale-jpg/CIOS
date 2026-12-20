@@ -38,14 +38,24 @@ def proposal(raw, additions):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('snapshot', type=Path, help='Authorised read-only lifecycle snapshot')
+    parser.add_argument('--ie1', action='store_true', help='Compare the IE1 evidence dependencies only')
+    parser.add_argument('--base-digest', help='Expected SHA-256 of the authorised lifecycle snapshot')
     parser.add_argument('--output', type=Path, help='Write a new private review file outside the production data root')
     args = parser.parse_args()
     if args.snapshot.is_symlink() or args.snapshot.parent.is_symlink() or not args.snapshot.is_file():
         raise SystemExit('Source snapshot missing or linked')
     original = args.snapshot.read_bytes()
-    awards = {key: RECORDS[key] for key in R4_PROPOSED_TERMS}
-    contract_pins = {(row.source_url, row.original_sha256) for row in awards.values()}
-    prepared, counts = proposal(original, pins() | contract_pins)
+    base_digest = sha256(original).hexdigest()
+    if (args.ie1 or args.base_digest) and args.base_digest != base_digest:
+        raise SystemExit('The authorised base digest is required and must match the snapshot')
+    if args.ie1:
+        from cios.applications.flora.mundara_ie1 import pins as ie1_pins
+
+        additions = ie1_pins()
+    else:
+        awards = {key: RECORDS[key] for key in R4_PROPOSED_TERMS}
+        additions = pins() | {(row.source_url, row.original_sha256) for row in awards.values()}
+    prepared, counts = proposal(original, additions)
     if args.snapshot.read_bytes() != original:
         raise SystemExit('Source snapshot changed during comparison')
     raw = (json.dumps(prepared, ensure_ascii=False, sort_keys=True, indent=2) + '\n').encode()
@@ -58,7 +68,7 @@ def main():
         fd = os.open(target, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600)
         with os.fdopen(fd, 'wb') as stream:
             stream.write(raw)
-    print(json.dumps({'base_sha256': sha256(original).hexdigest(),
+    print(json.dumps({'base_sha256': base_digest,
                       'proposal_sha256': sha256(raw).hexdigest(), 'counts': counts,
                       'lifecycle_counts': dict(Counter(parse_revisions(prepared).values()))}, sort_keys=True))
 

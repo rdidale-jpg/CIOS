@@ -8,7 +8,7 @@ from types import MappingProxyType
 from datetime import date
 from html import escape
 
-from . import mundara_growth_evidence as growth
+from . import mundara_growth_evidence as growth, mundara_ie1 as ie1
 from .mundara_twin_evidence import published_evidence
 from .blueprint_import.atomicity import validate_atomic_statement
 from .enterprise_intelligence.models import stable_hash
@@ -316,7 +316,7 @@ def market(today=None, *, records=None):
 
     today = today or date.today()
     rows = list(rollup(growth.published_records() if records is None else records, today))
-    questions = {**TWIN_QUESTIONS, **R2_TWIN_QUESTIONS}
+    questions = {**TWIN_QUESTIONS, **R2_TWIN_QUESTIONS, **ie1.QUESTIONS}
     evidence = {slug: published_evidence(slug, include_r2=True)
                 for slug in dict.fromkeys(question[1] for question in questions.values())}
     for key, (industry, slug, why, task, destination) in questions.items():
@@ -328,6 +328,8 @@ def market(today=None, *, records=None):
             )
             if destination:
                 view = destination
+            if key in ie1.QUESTIONS:
+                why = f"{fact['summary']} {why}"
             rows.append(
                 Review(
                     key,

@@ -6,6 +6,7 @@ from urllib.parse import urlencode
 
 from . import mundara_decisions as decisions, mundara_executive as executive, sales_pipeline
 from .mundara_twin_evidence import published_evidence
+from .mundara_ie1 import CASES
 from .access import require_resource_scope
 from .research_intelligence.registry import enterprise_reference
 
@@ -86,6 +87,23 @@ def _operating_context(facts, financial=''):
                + ''.join(_fact_card(fact) for fact in support) + '</details>' if support else '') + '</section>')
 
 
+def _decision_tests(selected, facts):
+    panels = []
+    for fact in facts:
+        case = CASES.get(fact['id'])
+        if case is None or case[0] != selected:
+            continue
+        _, decision, *analysis = case
+        panels.append(
+            f'<section><h3>{escape(decision)}</h3>'
+            + _fact_card(fact)
+            + '<p><strong>Decision hypothesis and proposed measures</strong></p>'
+            + executive.measures(analysis)
+            + '</section>'
+        )
+    return ''.join(panels)
+
+
 def _portfolio(selected, brief):
     title, workflow, baseline, _ = _TRIALS[selected]
     return (
@@ -161,7 +179,8 @@ def render(headers, workspace, enterprise, filters, lens="blueprint"):
     )
     research = '/mundara/workspace/research?' + urlencode({'enterprise': selected, 'perspective': 'forces'})
     facts = published_evidence(selected, include_r2=True)
-    context = _operating_context(facts, _financial_context(selected) if lens == 'blueprint' else '')
+    context_facts = facts if lens == 'quantum' else tuple(fact for fact in facts if fact['id'] not in CASES)
+    context = _operating_context(context_facts, _financial_context(selected) if lens == 'blueprint' else '')
     decision_link = experience._link(experience._topic_url('forces', 'decision', path),
                                      'Open the full Enterprise Twin decision brief and evidence')
     if lens == 'quantum':
@@ -203,6 +222,6 @@ def render(headers, workspace, enterprise, filters, lens="blueprint"):
                + '<p>' + experience._link(path, 'Open Enterprise Twin') + '</p>'
                + decision_link + bank_scenarios + '</details>')
     return (navigation + executive.brief('Foresight · Executive decision brief', brief.challenge,
-                                        brief.implications, context + forecast + conversation + support,
+                                        brief.implications, _decision_tests(selected, facts) + context + forecast + conversation + support,
                                         action=(research, 'Record a private research question'))
             + f'<p>{experience._link(url("discover", **filters), "Review signals and offer fit")}</p>')

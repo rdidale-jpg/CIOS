@@ -324,10 +324,11 @@ def _signal_inventory(industry, *, records=None):
 
 def _signal_checks(row, record):
     bound = bool(record and record.original_sha256 == row.revision and record.organisation == row.scope)
-    retained = bool((bound or row.key == 'r4-rpa-service' or row.key in assurance.R2_TWIN_QUESTIONS)
+    source_watch = row.key == 'r4-rpa-service' or row.key in assurance.ie1.QUESTIONS
+    retained = bool((bound or source_watch or row.key in assurance.R2_TWIN_QUESTIONS)
                     and row.scope and row.source and row.revision and row.locator)
     statuses = (*assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER)
-    catalyst = retained and (row.key == 'r4-rpa-service' or bound and row.disposition in statuses)
+    catalyst = retained and (source_watch or bound and row.disposition in statuses)
     host = urlsplit(record.source_url).hostname if bound else None
     route = bool(bound and row.key in assurance.DECISIONS
                  and row.disposition in {assurance.ENGAGE, assurance.PARTICIPATE, assurance.TENDER}
@@ -344,7 +345,7 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
     from . import mundara_executive as executive
     from .research_intelligence.registry import enterprise_reference
 
-    question = assurance.TWIN_QUESTIONS.get(row.key) or assurance.R2_TWIN_QUESTIONS.get(row.key)
+    question = assurance.TWIN_QUESTIONS.get(row.key) or assurance.R2_TWIN_QUESTIONS.get(row.key) or assurance.ie1.QUESTIONS.get(row.key)
     subject = enterprise_reference(question[1]) if question else None
     affected = subject.name if subject else record.organisation if record else row.scope
     today = date.today()
@@ -352,6 +353,8 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
     checklist = ''.join(f'<li>{e(label)} · <strong>{"Retained evidence" if value else "Unproven"}</strong></li>'
                         for label, value in checks)
     timing = [record.stage_label(today)] if record else ['No buyer date established']
+    if not record and row.published:
+        timing.insert(0, f'Source published {row.published}')
     if record and record.deadline:
         timing.append(f'{record.deadline_kind.capitalize()} {record.deadline}')
     if record and record.end_date:
@@ -370,6 +373,13 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
              if offer_name else 'No specific offer is confirmed. Test the evidenced need against an eligible workspace offer.')
     context = ('<h3>Why this matters now</h3>' + f'<p>{e(row.reason)}</p>'
                if record and record.summary != row.reason else '')
+    if row.key == 'r4-rpa-service':
+        from .mundara_twin_analysis import organisation_evidence
+
+        awarded = organisation_evidence('defra', 'partners', identifiers={assurance.ie1.RPA_AWARD_ID})
+        if awarded:
+            context += '<h3>Existing allocation to investigate around</h3>' + awarded
+            allocation = 'The portal and land system support is allocated. Verify the workshare beyond that award.'
     explanation = (
         context + executive.measures((('Affected organisation', affected),
                               ('Timing and buyer route', ' · '.join(timing)),
@@ -686,6 +696,12 @@ def render(query, headers):
             if selected and selected.key == 'r4-rpa-service':
                 main += '<p>' + x._link('/mundara/workspace/research?enterprise=defra&perspective=forces',
                                        'Record a private Defra research question about RPA') + '</p>'
+            elif selected and selected.key in assurance.ie1.QUESTIONS:
+                enterprise = assurance.ie1.QUESTIONS[selected.key][1]
+                research_url = '/mundara/workspace/research?' + urlencode(
+                    {'enterprise': enterprise, 'perspective': 'forces'}
+                )
+                main += '<p>' + x._link(research_url, 'Record a private research question') + '</p>'
         if state['selected']:
             main += '<p>' + _link('discover', 'Match with an offer', **available_filters) + ' · ' + _link('shortlists', 'My shortlist') + '</p>'
     elif view == 'foresight':
