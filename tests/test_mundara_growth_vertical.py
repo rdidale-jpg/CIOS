@@ -250,3 +250,38 @@ def test_login_without_workspace_cannot_open_commercial_navigation(actor):
         with pytest.raises(PermissionError):
             mundara_warm.serve(experience.ROOT, {'view': 'tools'})
     assert not experience.signed_in()
+
+
+def test_ie1_decisions_follow_exact_sources_without_creating_pursuits(web, actor, pilot):
+    from cios.applications.flora import mundara_ie1 as ie1
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+
+    growth = '/mundara/workspace/growth'
+    rows = [{'url': url, 'sha256': revision, 'lifecycle': 'current'} for url, revision in ie1.pins()]
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
+    samples = (
+        ('lloyds', 'banking/lloyds', 'Compare the assisted pathway', 'Lloyds earned more', 'ie1-bank-fraud'),
+        ('easyjet', 'aviation/easyjet', 'Measure completion within', 'Holidays grew', 'ie1-air-recovery'),
+        ('defra', 'central-government/defra', '1,000 eligible applications', 'An SFI closure', 'r4-rpa-service'),
+    )
+    for enterprise, twin, brief, fact, signal in samples:
+        status, page, _ = web(f'{growth}?view=foresight&enterprise={enterprise}')
+        assert status == 200 and brief in page
+        perspective = 'inside' if enterprise == 'defra' else 'landscape'
+        status, page, _ = web(f'/mundara/uk/{twin}?view={perspective}', authenticated=False)
+        assert status == 200 and fact in page
+        status, page, _ = web(f'{growth}?view=discover&signal={signal}')
+        assert status == 200 and 'Signal unavailable' not in page and 'Watch for a decision' in page
+        status, page, _ = web(f'{growth}?view=shape&signal={signal}')
+        assert status == 200 and 'Record a private' in page
+    assert not sales_pipeline.list_opportunities(headers=actor[3])
+
+    for row in rows:
+        if row['sha256'] == ie1.FRAUD_REVISION:
+            row['lifecycle'] = 'withdrawn'
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
+    assert 'Signal unavailable' in web(growth + '?view=discover&signal=ie1-bank-fraud')[1]
+    assert 'This signal is unavailable for shaping' in web(growth + '?view=shape&signal=ie1-bank-fraud')[1]
+    assert 'Compare the assisted pathway' in web(growth + '?view=foresight&enterprise=lloyds')[1]
+    assert '87' in web(growth + '?view=foresight&enterprise=easyjet')[1]

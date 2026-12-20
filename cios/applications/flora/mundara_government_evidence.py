@@ -114,9 +114,11 @@ def rural_payments_signal():
     return Review(
         'r4-rpa-service', 'central-government', 'Rural Payments Agency · payment service workload', MONITOR,
         'RPA reported 1,038,656 land parcel updates in 2025–26. New complaints rose from 391 to 546, '
-        'while outstanding complaints fell from 49 to 38. These measures cover different activities.',
-        'Ask which scheme journeys drive demand. Check volumes, complaint causes, existing remediation '
-        'and a named service owner before proposing work.',
+        'while outstanding complaints fell from 49 to 38. Separately, RPA describes increased enquiries '
+        'and complaints after the SFI 2024 closure and erroneous messaging to unfinished applicants. It '
+        'does not give the share of annual complaints attributable to this episode.',
+        'Ask the RPA scheme delivery owner which closure-message checks are in place, who owns exceptions, '
+        'and whether a funded, unallocated change exists. Check RPA and Defra roles separately.',
         _RPA[6], '', '/mundara/uk/central-government/defra', _RPA[3], _RPA[1],
-        '2025–26 annual accounts, Mapping and geospatial services and Complaints table',
+        '2025–26 annual accounts, Mapping and geospatial services, SFI 2024 closure and reopening, and Complaints table',
     )

@@ -775,6 +775,16 @@ def render(path, view='landscape', topic=None):
         peers = twin_analysis.banking_context(view, 'finance' if topic == 'market' else topic)
         if peers:
             main += peers
+    if topic is None and view in {'landscape', 'inside', 'forces'}:
+        from .mundara_ie1 import identifiers
+
+        example = {BANKING: 'lloyds', AVIATION: 'easyjet', connected.GOV: 'defra',
+                   BANKING + '/lloyds': 'lloyds', AVIATION + '/easyjet': 'easyjet'}.get(path)
+        if example:
+            evidence = twin_analysis.organisation_evidence(example, view, identifiers=identifiers(example))
+            if evidence:
+                label = 'Enterprise example' if not place.enterprise else 'Reported enterprise evidence'
+                main += f'<section aria-label="{label}"><h2>{label}</h2>{evidence}</section>'
     if topic is None and place.enterprise and path in {connected.ARM, connected.BT, connected.DEFRA}:
         briefing = twin_analysis.organisation_evidence(path.rsplit('/', 1)[-1], view, include_r2=path in {connected.ARM, connected.BT})
         if briefing:
