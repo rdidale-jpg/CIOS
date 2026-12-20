@@ -83,7 +83,12 @@ def assert_owner_compatible(root,path,expected):
         diagnostic = added.replace(b' tests/test_mundara_owner_commissioning.py -q',
                                    b' tests/test_mundara_owner_commissioning.py tests/test_mundara_commissioning_preflight.py -q')
         assert diagnostic != added
-        assert actual in {approved, extended, added, diagnostic}, 'Unreviewed validation workflow change'
+        # IE1 reached the 45-minute limit twice, including after every step
+        # succeeded. Allow only the exact budget change on the IE1 predecessor.
+        assert sha256(diagnostic).hexdigest() == '6bc8eddb58bce51dcaab2533e531d95738133ea106e55216b8010d873259fa6d'
+        assert diagnostic.count(b'timeout-minutes: 45') == 1
+        ie1 = diagnostic.replace(b'timeout-minutes: 45', b'timeout-minutes: 60', 1)
+        assert actual in {approved, extended, added, diagnostic, ie1}, 'Unreviewed validation workflow change'
         return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution

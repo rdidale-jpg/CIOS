@@ -150,7 +150,7 @@ def test_legacy_workflow_retirement_compatibility_is_exact_and_rejects_other_cha
     elif mutation=='permissions':actual=actual.replace(b'contents: read',b'contents: write')
     elif mutation=='extra_path':actual=actual.replace(b"      - 'tests/**'\n",b'')
     elif mutation=='previous_cut':previous+=b'\n'
-    elif mutation=='unbounded_timeout':actual=actual.replace(b'timeout-minutes: 45',b'timeout-minutes: 46')
+    elif mutation=='unbounded_timeout':actual=actual.replace(b'timeout-minutes: 60',b'timeout-minutes: 61')
     target=tmp_path/path;target.parent.mkdir(parents=True);target.write_bytes(actual)
     if mutation=='none':assert_owner_compatible(tmp_path,path,previous)
     else:
