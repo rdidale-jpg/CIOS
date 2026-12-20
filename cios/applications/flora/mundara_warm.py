@@ -494,7 +494,7 @@ def profile(headers=None, section=None):
         return x._document('Sign in', x._warm_banner('Mundara')+_panel('Sign in',body), PATH,warm=True)
     mission = resolve_commercial_mission(headers)
     active = section or unfinished(mission) or 'about'
-    body = fields(headers, active)
+    body = fields(headers, active, mission=mission)
     body += '<details><summary>Account settings</summary><p>Use the primary navigation to sign out.</p>'
     try:
         owner(headers)
@@ -504,20 +504,31 @@ def profile(headers=None, section=None):
         pass
     body += '</details>'
     completed = set(mission.profile_sections if mission else ())
-    steps = []
-    for number, (key, (title, _)) in enumerate(SECTIONS.items(), 1):
-        current = ' aria-current="step"' if key == active else ''
-        marker = '✓' if key in completed else str(number)
-        label = 'Complete' if key in completed else 'In progress' if key == active else ''
-        steps.append(f'<a href="{PATH}?section={key}" class="profile-step"{current}>'
-                     f'<span aria-hidden="true">{marker}</span><div>{e(title)}'
-                     f'<small>{label}</small></div></a>')
+    groups = (
+        ('About me', ('about',)),
+        ('My organisation', ('organisation',)),
+        ('My commercial focus', ('offers', 'ambitions')),
+        ('Preferences', ('display',)),
+    )
+    sections = []
+    for group, keys in groups:
+        links = []
+        for key in keys:
+            current = ' aria-current="step"' if key == active else ''
+            label = 'Saved' if key in completed else 'In progress' if key == active else 'To do'
+            links.append(f'<a href="{PATH}?section={key}" class="profile-step"{current}>'
+                         f'<div>{e(SECTIONS[key][0])}<small>{e(label)}</small></div></a>')
+        title = f'<h3>{e(group)}</h3>' if len(keys) > 1 or SECTIONS[keys[0]][0] != group else ''
+        sections.append(f'<div class="profile-section-group">{title}{"".join(links)}</div>')
+    from .mundara_welcome import ACCOUNT_STYLE
     banner = '<header class="hero profile-banner">'+x._art('home')+'<span>United Kingdom</span></header>'
     rail = ('<aside class="profile-rail">'+x._art('uk')+
-            '<nav aria-label="Profile sections"><h2>My Profile</h2>'+''.join(steps)+'</nav></aside>')
-    main = (f'<main id="content" tabindex="-1" class="profile-panel">'
-            f'<p class="profile-progress">{len(completed)} of {len(SECTIONS)} sections complete</p>{body}</main>')
-    return x._document('My Profile',banner+'<div class="profile-grid">'+rail+main+'</div>',PATH,warm=True)
+            '<nav aria-label="Profile sections">' + ''.join(sections) + '</nav></aside>')
+    main = (f'<main id="content" tabindex="-1" class="profile-panel"><header class="profile-summary">'
+            f'<h1>My Profile</h1><p class="profile-progress">{len(completed)} of {len(SECTIONS)} sections saved</p>'
+            f'</header>{body}</main>')
+
+    return x._document('My Profile',banner+ACCOUNT_STYLE+'<div class="profile-grid">'+rail+main+'</div>',PATH,warm=True)
 
 
 def workspace_view(path, selection):

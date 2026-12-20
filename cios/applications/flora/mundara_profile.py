@@ -95,14 +95,14 @@ def _field(key, values):
     return f'<label>{LABELS[key]}{control}</label>'
 
 
-def fields(headers, section=None):
+def fields(headers, section, *, mission):
     from .security_store import cookie_token
     from .security_web import CSRF_COOKIE
-    mission = resolve_commercial_mission(headers)
     values = asdict(mission) if mission else {}
-    employer = resolve_employer_context(headers)
-    if employer and not values.get('employer'):
-        values['employer'] = employer.organisation
+    if section == 'organisation' and not values.get('employer'):
+        employer = resolve_employer_context(headers)
+        if employer:
+            values['employer'] = employer.organisation
     key = section or unfinished(mission) or 'about'
     if key not in SECTIONS:
         raise ValueError('Profile section unavailable')
@@ -110,11 +110,14 @@ def fields(headers, section=None):
     status = 'New profile' if mission is None else 'Continue your profile' if unfinished(mission) else 'Your saved profile'
     csrf = e(cookie_token(headers, CSRF_COOKIE) or '', quote=True)
     body = f'<p class="kicker">{status}</p><h2>{title}</h2>'
+    if mission and key in mission.profile_sections:
+        body += '<p>Showing your saved values. Edit any field and save to update this section.</p>'
     if key == 'display':
         body += '<p>Mundara will prioritise your selections. The wider economic world remains available.</p>'
     if key == 'organisation':
+        choices_by_reference = organisations()
         body += '<p>Match an organisation or enter its name yourself. This is a personal declaration.</p>'
-        place = organisations().get(values.get('organisation_reference'))
+        place = choices_by_reference.get(values.get('organisation_reference'))
         if place:
             from urllib.parse import parse_qs, urlsplit
             from .mundara_r2 import provider_path, sources
@@ -139,7 +142,7 @@ def fields(headers, section=None):
         body += '<p>Catalogue suggestions and personal propositions are separate from employer-approved offers.</p>'
     if key == 'organisation':
         choices = ''.join(f'<option value="{e(place.title,quote=True)}" data-reference="{e(ref,quote=True)}" data-sector="{e(place.detail if ref.startswith('/industries/technology/providers?') else 'Enterprise research',quote=True)}">'
-                          for ref, place in organisations().items())
+                          for ref, place in choices_by_reference.items())
         inputs = (f'<label>Organisation<input name="employer" list="profile-organisations" '
                   f'value="{e(values.get("employer",""),quote=True)}" maxlength="300" autocomplete="off"></label>'
                   f'<datalist id="profile-organisations">{choices}</datalist>'
@@ -396,11 +399,18 @@ SAVE_FORM = """<script>(() => {
   const form = document.querySelector('.profile-form');
   if (!window.fetch || !window.SubmitEvent) return;
   let saving = false;
+  const status = form.querySelector('[role=status]');
+  try {
+    const saved = sessionStorage.getItem('mundara-profile-saved');
+    if (saved === location.pathname + location.search) {
+      sessionStorage.removeItem('mundara-profile-saved');
+      status.textContent = 'Profile changes saved.';
+    }
+  } catch (_) { /* Saving works without browser storage. */ }
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (saving) return;
     saving = true;
-    const status = form.querySelector('[role=status]');
     const entries = new URLSearchParams(new FormData(form));
     entries.set('intent', event.submitter?.value || 'save');
     form.setAttribute('aria-busy','true');
@@ -411,6 +421,8 @@ SAVE_FORM = """<script>(() => {
           headers: {'X-Mundara-Profile-Save':'1'}});
         const result = await response.json();
         if (response.ok && result.destination) {
+          status.textContent = 'Profile changes saved.';
+          try { sessionStorage.setItem('mundara-profile-saved', result.destination); } catch (_) {}
           location.assign(result.destination);
           return;
         }

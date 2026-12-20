@@ -314,9 +314,9 @@ def _industry(row):
     return 'Aviation' if label == 'Commercial Aviation' else label
 
 
-def _signal_inventory(industry):
+def _signal_inventory(industry, *, records=None):
     sector = INDUSTRY_KEYS.get(industry, '')
-    return assurance.select(assurance.market(), (
+    return assurance.select(assurance.market(records=records), (
         *assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER,
         assurance.DELIVERY, assurance.MONITOR,
     ), sector)
@@ -340,27 +340,53 @@ def _signal_checks(row, record):
     )
 
 
-def _signal_intelligence(row, filters, record, checks):
+def _signal_intelligence(row, filters, record, checks, offer_name=''):
+    from . import mundara_executive as executive
+    from .research_intelligence.registry import enterprise_reference
+
+    question = assurance.TWIN_QUESTIONS.get(row.key) or assurance.R2_TWIN_QUESTIONS.get(row.key)
+    subject = enterprise_reference(question[1]) if question else None
+    affected = subject.name if subject else record.organisation if record else row.scope
+    today = date.today()
     score = sum(value for _, value in checks)
     checklist = ''.join(f'<li>{e(label)} · <strong>{"Retained evidence" if value else "Unproven"}</strong></li>'
                         for label, value in checks)
-    timing = record.stage_label(date.today()) if record else 'No buyer date established'
+    timing = [record.stage_label(today)] if record else ['No buyer date established']
+    if record and record.deadline:
+        timing.append(f'{record.deadline_kind.capitalize()} {record.deadline}')
+    if record and record.end_date:
+        timing.append(f'Reported end date {record.end_date}')
+    if record and record.buyer_context:
+        timing.append(record.buyer_context)
+    decision = assurance.DECISIONS.get(row.key)
+    supports_residual = (record and decision and row.revision == record.original_sha256
+                         and assurance.qualify(decision, record, today) == row.disposition
+                         and row.disposition in (*assurance.SIGNALS, assurance.POTENTIAL, assurance.TENDER))
+    residual = (decision.residual if supports_residual and decision.residual
+                else 'No separate external work has been established.')
+    allocation = ('The reviewed scope is already allocated.' if row.disposition == assurance.DELIVERY
+                  else 'Confirm any incumbent scope and supplier allocation in the original notice.')
+    offer = (f'{offer_name} is in the current evidence-matched selection. Confirm the buyer and scope before qualifying.'
+             if offer_name else 'No specific offer is confirmed. Test the evidenced need against an eligible workspace offer.')
+    context = ('<h3>Why this matters now</h3>' + f'<p>{e(row.reason)}</p>'
+               if record and record.summary != row.reason else '')
+    explanation = (
+        context + executive.measures((('Affected organisation', affected),
+                              ('Timing and buyer route', ' · '.join(timing)),
+                              ('Funding', 'Funding for separate external work is unconfirmed. Seller contract value is unestablished.'),
+                              ('Existing work and suppliers', allocation),
+                              ('Potential remaining scope', residual),
+                              ('Proposition fit', offer)))
+        + '<h3>Next qualification question</h3>' + f'<p>{e(row.test)}</p>'
+        + f'<details><summary>Signal strength · {score}/4 evidence checks</summary><ul>{checklist}</ul>'
+          '<p>The checks measure retained evidence. Funding and win probability remain separate.</p></details>'
+        + '<details><summary>Source, revision and supporting links</summary>' + assurance.card(row) + '</details>'
+    )
     return (
-        '<header class="growth-hero">' + x._art('growth-discover')
-        + f'<div><p class="kicker">Signal intelligence · {e(row.scope)}</p><h2>{e(row.title)}</h2>'
-        f'<p>{e(row.published or "Reporting date in evidence")} · {e(timing)}</p>'
-        '<p>Seller contract value unestablished.</p></div></header>'
-        '<div class="phase-work"><section class="growth-record"><h3>Why this matters</h3>'
-        f'<p>{e(record.summary if record else row.reason)}</p><h3>Addressability</h3>'
-        '<p>Confirm the external route, residual scope and funding before progressing.</p></section>'
-        '<section class="growth-record"><h3>Why this signal has this strength</h3>'
-        f'<p><strong>{score}/4 · {e(row.disposition)}</strong></p><ul>{checklist}</ul>'
-        '<p>The rating measures retained evidence. Win probability and customer funding remain separate.</p>'
-        '</section></div><h3>How to turn this signal into a conversation</h3>'
-        f'<p>{e(row.test)}</p><h3>Evidence and interpretation</h3>' + assurance.card(row)
-        + '<nav class="warm-tabs" aria-label="Signal actions">'
-        + _link('shape', 'Open private shaping', signal=row.key, **filters)
-        + _link('discover', 'Back to signals and offer matching', **filters) + '</nav>'
+        executive.brief(f'Signal intelligence · {row.disposition}', row.title,
+                        record.summary if record else row.reason, explanation,
+                        action=(url('shape', signal=row.key, **filters), 'Open private shaping'))
+        + '<p>' + _link('discover', 'Back to signals and offer matching', **filters) + '</p>'
     )
 
 
@@ -369,10 +395,12 @@ def _radar(q, filters, state, headers):
 
     if q.get('industry') and q['industry'] not in INDUSTRY_KEYS:
         raise ValueError('Industry unavailable')
-    inventory = _signal_inventory(q.get('industry', ''))
     records = published_records()
+    inventory = _signal_inventory(q.get('industry', ''), records=records)
+    offer_name = ''
     if offer := filters.get('offer_filter'):
         selected = next((row for row in state['offers'] if row['id'] == offer and row['eligible']), None)
+        offer_name = selected['content']['name'] if selected else ''
         strategic = bool(selected and selected.get('template_source', {}).get('id') in research.OFFER_DIMENSIONS)
         matches = offers.discover('offer', offer, date.today().isoformat(), intelligence=True, headers=headers) if strategic else ()
         references = {
@@ -392,7 +420,7 @@ def _radar(q, filters, state, headers):
         if len(matches) != 1:
             return '<h2>Signal unavailable</h2><p>See the radar for current evidence.</p>' + _link('discover', 'Back to signals', **filters)
         row, = matches
-        return _signal_intelligence(row, filters, records.get(row.key), checks[row.key])
+        return _signal_intelligence(row, filters, records.get(row.key), checks[row.key], offer_name)
     inventory.sort(key=lambda row: (-counts[row.key], row.title.casefold()))
     if strength:
         inventory = [row for row in inventory if counts[row.key] == int(strength)]
@@ -429,7 +457,8 @@ def _radar(q, filters, state, headers):
             cells = ''.join(
                 f'<article class="offer-card"><p class="kicker">{e(row.scope)} · {counts[row.key]}/4</p>'
                 f'<h3>{_link("discover", row.title, signal=row.key, **filters)}</h3>'
-                f'<small>{e(row.disposition)}</small></article>' for row in rows
+                f'<small>{e(row.disposition)}</small><p>{e(row.reason)}</p>'
+                f'<p><strong>Next check</strong> {e(row.test)}</p></article>' for row in rows
             )
             sections.append(f'<details{"" if label == "Existing or allocated work" else " open"}>'
                             f'<summary>{label} · {len(rows)}</summary><div class="offer-grid">{cells}</div></details>')

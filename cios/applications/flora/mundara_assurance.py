@@ -309,15 +309,18 @@ def rollup(records, today):
         yield review
 
 
-def market(today=None):
+def market(today=None, *, records=None):
     from .mundara_research_request import TWIN_PATHS
     from .mundara_r2 import provider_path
     from .mundara_government_evidence import rural_payments_signal
 
     today = today or date.today()
-    rows = list(rollup(growth.published_records(), today))
-    for key, (industry, slug, why, task, destination) in {**TWIN_QUESTIONS, **R2_TWIN_QUESTIONS}.items():
-        fact = next((r for r in published_evidence(slug, include_r2=True) if r['id'] == key), None)
+    rows = list(rollup(growth.published_records() if records is None else records, today))
+    questions = {**TWIN_QUESTIONS, **R2_TWIN_QUESTIONS}
+    evidence = {slug: published_evidence(slug, include_r2=True)
+                for slug in dict.fromkeys(question[1] for question in questions.values())}
+    for key, (industry, slug, why, task, destination) in questions.items():
+        fact = next((r for r in evidence[slug] if r['id'] == key), None)
         if fact and date.fromisoformat(fact['date']) <= today:
             path = TWIN_PATHS.get(slug) or provider_path(slug)
             view = {'partners': 'inside', 'timeline': 'forces', 'strategy': 'forces'}.get(

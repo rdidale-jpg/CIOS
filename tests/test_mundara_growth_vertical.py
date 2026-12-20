@@ -186,6 +186,17 @@ def test_g1_foresight_is_scoped_and_rpa_withdrawal_preserves_private_work(web, a
     status, foresight, _ = web(growth + '?view=foresight&enterprise=lloyds')
     assert status == 200 and 'Can Lloyds modernise platforms' in foresight
     assert 'Executive conversation' in foresight and 'Future enterprise blueprint' in foresight
+    assert 'Reported enterprise context' in foresight and 'Working hypothesis' in foresight
+    assert 'Enterprise drill-throughs and comparisons' in foresight
+    assert foresight.count('class="executive-action"') == 1
+    for enterprise, context in (
+        ('easyjet', 'Net cash rose while available liquidity declined'),
+        ('defra', 'Defra group spent £7.81bn against an £8.26bn net DEL budget'),
+    ):
+        status, brief, _ = web(growth + '?view=foresight&enterprise=' + enterprise)
+        assert status == 200 and context in brief
+        assert 'Source and scope' in brief and 'Accountability to verify' in brief
+
     assert 'Choose an Enterprise Twin' in web(growth + '?view=foresight')[1]
     assert 'Quantum portfolio' in web(growth + '?view=foresight&enterprise=lloyds&lens=quantum')[1]
     assert web(growth + '?view=foresight&enterprise=unknown')[0] == 403
@@ -195,6 +206,10 @@ def test_g1_foresight_is_scoped_and_rpa_withdrawal_preserves_private_work(web, a
     signal = growth + '?view=discover&signal=r4-rpa-service'
     status, intelligence, _ = web(signal)
     assert status == 200 and '1,038,656' in intelligence and 'Watch for a decision' in intelligence and '2/4' in intelligence
+    assert 'Affected organisation' in intelligence and 'Potential remaining scope' in intelligence
+    assert 'No separate external work has been established.' in intelligence
+    assert '2025–26 annual accounts' in intelligence and intelligence.count('class="executive-action"') == 1
+
     status, shape, _ = web(growth + '?view=shape&signal=r4-rpa-service')
     assert status == 200 and 'Record a private Defra research question about RPA' in shape
     work = sales_pipeline.create_opportunity(
@@ -208,6 +223,17 @@ def test_g1_foresight_is_scoped_and_rpa_withdrawal_preserves_private_work(web, a
     assert web(tools)[0] == 200
     with pytest.raises(PermissionError):
         mundara_storyboard.tools(work['id'], pilot['foreign'])
+
+
+def test_signal_brief_keeps_supplier_attribution_separate_from_customer():
+    from cios.applications.flora import mundara_assurance, mundara_growth
+
+    row = mundara_assurance.Review('r2-customer-easyjet-contact', 'aviation', 'Contact-centre adoption',
+                                   mundara_assurance.MONITOR, 'A supplier described deployment.',
+                                   'Confirm adoption with the customer.', scope='Microsoft')
+    brief = mundara_growth._signal_intelligence(row, {}, None, ())
+    assert '<dt>Affected organisation</dt><dd>easyJet' in brief
+    assert 'Microsoft' in brief  # Existing source attribution remains inspectable.
 
 
 def test_login_without_workspace_cannot_open_commercial_navigation(actor):
