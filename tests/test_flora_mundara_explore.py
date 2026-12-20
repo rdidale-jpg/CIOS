@@ -61,6 +61,16 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Sign in to manage your preferences' in guest_profile
             assert b'My saved pursuits' not in guest_profile
             assert b'Industry landscape' in request(experience.ROOT)[2]
+            facets = {'': b'Industries', '?topic=economy': b'Economy', '?view=forces': b'Forces &amp; Future',
+                      '?view=inside': b'Inside', '?topic=fiscal': b'Fiscal History', '?topic=coverage': None}
+            for query, selected in facets.items():
+                status, _, country = request(experience.ROOT + query)
+                assert status == 200
+                assert country.count(b'aria-label="United Kingdom navigation"') == 1
+                country_nav = country.split(b'aria-label="United Kingdom navigation">', 1)[1].split(b'</nav>', 1)[0]
+                assert re.findall(rb'>([^<>]+)</a>', country_nav) == [item for item in facets.values() if item]
+                assert re.findall(rb'aria-current="page"[^>]*>([^<>]+)</a>', country_nav) == ([selected] if selected else [])
+                assert b'aria-label="Coverage and methodology"' in country
             assert request(experience.ROOT)[2].count(b'Research not yet developed') == 19
             filtered = request(experience.ROOT+'?find=Banking&domain=&coverage=developed')[2]
             assert b'Lloyds Banking Group' in filtered and b'easyJet' not in filtered
