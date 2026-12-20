@@ -41,15 +41,25 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                 assert not nav.get_by_role('link',name='Register').count()
                 nav.get_by_role('link',name='Sign in',exact=True).click()
                 page.get_by_role('heading',name='Welcome to Mundara').wait_for()
-                page.get_by_label('Password',exact=True).fill(PASSWORD)
-                page.get_by_role('button',name='Show password').click()
-                assert page.get_by_label('Password',exact=True).get_attribute('type')=='text'
+                password = page.get_by_label('Password', exact=True)
+                password.fill(PASSWORD)
+                page.get_by_role('button', name='Show password', exact=True).click()
+                assert password.get_attribute('type') == 'text' and password.input_value() == PASSWORD
+                page.get_by_role('button', name='Hide password', exact=True).click()
+                assert password.get_attribute('type') == 'password' and password.input_value() == PASSWORD
+                page.get_by_role('button', name='Show password', exact=True).focus()
+                page.keyboard.press('Space')
+                assert password.get_attribute('type') == 'text'
+                assert page.get_by_role('button', name='Hide password', exact=True).get_attribute('aria-pressed') == 'true'
                 page.get_by_role('link',name='Forgot your password?').click()
                 assert page.url.endswith('/auth/forgot-password')
                 assert page.locator('input[type=password]').count()==0
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
                 login(page)
                 page.get_by_role('heading',name='About me').wait_for()
+                assert page.get_by_role('heading', name='My Profile', exact=True).is_visible()
+                assert page.get_by_role('navigation', name='Profile sections').get_by_role('heading', name='My commercial focus').is_visible()
+                assert page.get_by_role('navigation', name='Profile sections').get_by_role('heading', name='Preferences').is_visible()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
                 page.wait_for_function("[...document.querySelectorAll('.profile-banner img,.profile-rail img')].every(i => i.complete && i.naturalWidth>0)")
                 if width == 834:
