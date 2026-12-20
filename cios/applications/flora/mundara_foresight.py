@@ -4,7 +4,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlencode
 
-from . import mundara_decisions as decisions, mundara_executive as executive, sales_pipeline
+from . import mundara_decisions as decisions, mundara_executive as executive, mundara_reinvention as reinvention, sales_pipeline
 from .mundara_twin_evidence import published_evidence
 from .mundara_ie1 import CASES
 from .access import require_resource_scope
@@ -221,7 +221,12 @@ def render(headers, workspace, enterprise, filters, lens="blueprint"):
     support = ('<details><summary>Enterprise drill-throughs and comparisons</summary>'
                + '<p>' + experience._link(path, 'Open Enterprise Twin') + '</p>'
                + decision_link + bank_scenarios + '</details>')
+    scenario = reinvention.foresight(selected, facts, _fact_card)
+    operating_detail = _decision_tests(selected, facts) + context + forecast + conversation + support
+    if scenario:
+        operating_detail = (scenario + '<details><summary>Supporting service tests and enterprise context</summary>'
+                            + operating_detail + '</details>')
     return (navigation + executive.brief('Foresight · Executive decision brief', brief.challenge,
-                                        brief.implications, _decision_tests(selected, facts) + context + forecast + conversation + support,
+                                        brief.implications, operating_detail,
                                         action=(research, 'Record a private research question'))
             + f'<p>{experience._link(url("discover", **filters), "Review signals and offer fit")}</p>')
