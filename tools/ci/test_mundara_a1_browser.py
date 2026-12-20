@@ -12,7 +12,7 @@ from tests.test_flora_auth2_655 import EMAIL, PASSWORD
 
 
 @pytest.mark.parametrize('engine', ['chromium', 'webkit'])
-def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
+def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
     from cios.applications.flora import sales_pipeline
 
     record = sales_pipeline.create_opportunity(
@@ -68,6 +68,7 @@ def test_commercial_journey(actor, monkeypatch, tmp_path, engine):
 
                 def visit(path):
                     assert page.goto(base + path, wait_until='domcontentloaded', timeout=30000).status == 200
+                    page.evaluate('() => document.fonts.ready.then(() => new Promise(done => requestAnimationFrame(done)))')
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
 
                 technology = '/industries/technology/experience'
