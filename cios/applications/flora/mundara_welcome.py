@@ -9,9 +9,14 @@ ACCOUNT_STYLE = """
 .account-entry .mundara-welcome{padding:clamp(18px,4vw,44px)}
 .account-entry h1,.profile-panel h1{font:clamp(1.9rem,4vw,3.25rem)/1.06 Georgia,serif;margin:.2em 0 .55em}
 .account-entry .welcome-side>img{height:clamp(145px,26vw,310px)}
+.account-entry form{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.7rem}
+.account-entry form>label,.account-entry form>p{grid-column:1/-1}
+.account-entry form input:not([type=hidden]),.account-entry form select{width:100%;min-height:46px;border:1px solid #a9b9a6;border-radius:7px;background:#fffefa;padding:.55rem .7rem;font-size:1rem}
+.account-entry form>button[type=submit]{grid-column:2;justify-self:end;min-height:44px;padding:.55rem 1.1rem;border:1px solid #174d3f;border-radius:7px;background:#174d3f;color:#fff;font-weight:650}
+.account-entry form>button[type=submit]:focus-visible,.account-entry .account-password-toggle:focus-visible{outline:3px solid #70539b;outline-offset:3px}
 .account-entry .welcome-links{border-top:1px solid #d6dfd2;padding-top:1rem;gap:.6rem}
 .account-entry .welcome-links a{display:inline-flex;align-items:center;min-height:44px}
-.account-password-toggle{min-height:44px;touch-action:manipulation;justify-self:start;margin:.2rem 0 .8rem}
+.account-password-toggle{min-height:44px;touch-action:manipulation;justify-self:start;padding:.45rem .8rem;border-radius:7px}
 .account-entry .account-password-toggle{background:#eaf0e5;color:#173e32;border:1px solid #9aae9c}
 .profile-section-group{display:grid;gap:.2rem;min-width:0}
 .profile-section-group h3{font-size:.86rem;margin:.35rem .5rem 0;color:#47634f}
