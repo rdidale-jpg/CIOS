@@ -289,3 +289,46 @@ def test_ie1_decisions_follow_exact_sources_without_creating_pursuits(web, actor
     assert '87' in web(growth + '?view=foresight&enterprise=easyjet')[1]
     rpa_page = web(rpa_investigation)[1]
     assert 'SFI 2024 closure' in rpa_page and 'Version 1 Solutions Limited' not in rpa_page
+
+
+def test_ie2_enterprise_scenarios_keep_commercial_and_source_boundaries(web, actor, pilot):
+    from cios.applications.flora import mundara_ie1 as ie1, mundara_reinvention as reinvention
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+
+    growth = '/mundara/workspace/growth'
+    unavailable = {ie1.FRAUD_URL, ie1.AIR_FY_URL, ie1.RPA_AWARD_URL}
+    rows = [{'url': url, 'sha256': revision, 'lifecycle': 'current'}
+            for url, revision in sorted(ie1.pins()) if url not in unavailable]
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
+    samples = (
+        ('lloyds', '60,000 GBP gross effort equivalent'),
+        ('easyjet', '40,000 GBP gross handling cost equivalent'),
+        ('defra', '59 additional on-time payments'),
+    )
+    for enterprise, sensitivity in samples:
+        url = f'{growth}?view=foresight&enterprise={enterprise}'
+        assert web(url, authenticated=False)[0] == 403
+        status, page, _ = web(url)
+        assert status == 200
+        assert reinvention.SCENARIOS[enterprise].title in page and sensitivity in page
+        assert 'Programme cost is unpriced' in page
+        assert page.count('class="executive-action"') == 1
+
+    for signal, enterprise in (('ie1-air-recovery', 'easyjet'), ('r4-rpa-service', 'defra')):
+        status, page, _ = web(f'{growth}?view=discover&signal={signal}')
+        assert status == 200 and reinvention.SCENARIOS[enterprise].title in page
+        assert 'Watch for a decision' in page and 'Open private shaping' in page
+        assert 'no additional funded scope' in page
+    assert 'Signal unavailable' in web(f'{growth}?view=discover&signal=ie1-bank-fraud')[1]
+    assert not sales_pipeline.list_opportunities(headers=actor[3])
+
+    # One withdrawal suppresses the whole dependent scenario, including its
+    # calculation and the related Discover interpretation, without touching other Twins.
+    for row in rows:
+        if row['url'] == ie1.DOCUMENTS['ie1-air'][1]:
+            row['lifecycle'] = 'withdrawn'
+    atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
+    assert reinvention.SCENARIOS['easyjet'].title not in web(growth+'?view=foresight&enterprise=easyjet')[1]
+    assert reinvention.SCENARIOS['defra'].title in web(growth+'?view=foresight&enterprise=defra')[1]
+    assert 'Signal unavailable' in web(growth+'?view=discover&signal=ie1-air-recovery')[1]

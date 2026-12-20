@@ -342,7 +342,8 @@ def _signal_checks(row, record):
 
 
 def _signal_intelligence(row, filters, record, checks, offer_name=''):
-    from . import mundara_executive as executive
+    from . import mundara_executive as executive, mundara_reinvention as reinvention
+    from .mundara_twin_evidence import published_evidence
     from .research_intelligence.registry import enterprise_reference
 
     question = assurance.TWIN_QUESTIONS.get(row.key) or assurance.R2_TWIN_QUESTIONS.get(row.key) or assurance.ie1.QUESTIONS.get(row.key)
@@ -380,8 +381,10 @@ def _signal_intelligence(row, filters, record, checks, offer_name=''):
         if awarded:
             context += '<h3>Existing allocation to investigate around</h3>' + awarded
             allocation = 'The portal and land system support is allocated. Verify the workshare beyond that award.'
+    enterprise = reinvention.SIGNALS.get(row.key)
+    strategy = reinvention.discover(row.key, {fact['id'] for fact in published_evidence(enterprise)}) if enterprise else ''
     explanation = (
-        context + executive.measures((('Affected organisation', affected),
+        context + strategy + executive.measures((('Affected organisation', affected),
                               ('Timing and buyer route', ' · '.join(timing)),
                               ('Funding', 'Funding for separate external work is unconfirmed. Seller contract value is unestablished.'),
                               ('Existing work and suppliers', allocation),

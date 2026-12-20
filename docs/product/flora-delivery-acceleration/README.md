@@ -96,3 +96,9 @@ Further semantic extraction, parsing and model/provider experiments are deferred
 Use the existing PR for material blockers and owner feedback. Add no telemetry service, maturity score or reporting ceremony.
 
 The [original PR #727 assessment and validation](Assessment-and-Validation.md) is historical evidence; its former five-step/draft-only/merge-approval wording is superseded by this contract. Repository pack instructions scope specialist assurance to the relevant mission. External GPT and session configuration is managed separately. Apply this contract to future FLORA increments within existing authority.
+
+## Mundara intelligence product direction
+
+Mundara owns its enterprise knowledge, evidence, commercial memory and workflows. Replaceable AI models can supply reasoning through defined capability boundaries. Product identities, facts, evidence lineage, commercial authority and workflow state remain application-owned and independent of any model provider. Develop and test the product vision before investing at scale in autonomous intelligence infrastructure.
+
+IE2 uses externally researched and reviewed evidence, deterministic financial and scenario calculations, and clearly attributable Researcher or Codex-authored working hypotheses. Model APIs, autonomous research, independent recommendation execution and automatic commercial qualification are outside the demonstrator. The [Mundara Growth implementation notes](../../flora-runtime/mundara-g1/README.md#ie2-enterprise-reinvention) describe the division of responsibilities and future requirements.
