@@ -6,7 +6,7 @@ from contextlib import closing
 import subprocess
 
 import pytest
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 from cios.applications.flora.web.app import FloraWebHandler
 from tests.test_mundara_colleague_alpha import actor, authority, provider, EMAIL, PASSWORD
 
@@ -47,13 +47,15 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                 hide = page.get_by_role('button', name='Hide password', exact=True)
                 if width < 1200:
                     show.tap()
-                    assert password.get_attribute('type') == 'text' and password.input_value() == PASSWORD
+                    expect(password).to_have_attribute('type', 'text')
+                    expect(password).to_have_value(PASSWORD)
                     hide.tap()
                 else:
                     show.click()
                     assert password.get_attribute('type') == 'text' and password.input_value() == PASSWORD
                     hide.click()
-                assert password.get_attribute('type') == 'password' and password.input_value() == PASSWORD
+                expect(password).to_have_attribute('type', 'password')
+                expect(password).to_have_value(PASSWORD)
                 page.get_by_role('button', name='Show password', exact=True).focus()
                 page.keyboard.press('Space')
                 assert password.get_attribute('type') == 'text'

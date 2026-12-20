@@ -46,9 +46,6 @@ PASSWORD_CONTROL = """
   }
   display(false);
   toggle.hidden = false;
-  toggle.addEventListener('pointerdown', event => {
-    if (document.activeElement === password) event.preventDefault();
-  });
   toggle.addEventListener('click', () => {
     const value = password.value;
     const show = password.type === 'password';
