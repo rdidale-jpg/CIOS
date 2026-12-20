@@ -166,6 +166,16 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             self.send_error(404, str(exc))
 
     def do_GET(self) -> None:  # noqa: N802
+        # The provider proof is restricted to Mundara document GETs. POST,
+        # auth and direct domain-service entry points retain their own checks.
+        if urlparse(self.path).path.startswith(('/mundara/', '/flora/sales/')):
+            from cios.applications.flora.security_store import page_provider_verification
+            with page_provider_verification():
+                self._dispatch_get()
+        else:
+            self._dispatch_get()
+
+    def _dispatch_get(self) -> None:
         from cios.applications.flora.security_web import auth_get, AUTH_PATHS, clean_target, private_read
         parsed = urlparse(self.path)
         if parsed.path in AUTH_PATHS and not parsed.query and clean_target(self):
@@ -239,7 +249,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                         return
                 from cios.applications.flora import mundara_experience, mundara_views, mundara_warm
                 if parsed.path in mundara_views.ART_ROUTES:
-                    self._body(mundara_views.artwork(parsed.path), 'image/webp', 200)
+                    self._mundara_art(mundara_views.artwork(parsed.path))
                 elif parsed.path in mundara_experience.PLACES or parsed.path in mundara_warm.PAGES:
                     selection = dict(parse_qsl(parsed.query, keep_blank_values=True))
                     with mundara_experience.navigation(self.headers):
@@ -913,7 +923,13 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             self._html(error_page(self.path, str(exc), self.headers, draft=fields), status=422)
         except (PermissionError, ValueError, UnicodeError):
             self.close_connection = True
-            self._html(page('Access unavailable', '<p>Authentication or request verification failed. Sign in again if your session expired.</p>'), status=403)
+            if self.path in AUTH_PATHS:
+                from cios.applications.flora.mundara_welcome import page as welcome_page
+                self._html(welcome_page('Access unavailable',
+                    '<p>Open a fresh sign-in page and try again.</p><a href="/auth/sign-in">Sign in</a>'
+                    '<p><a href="/mundara/uk">Continue exploring as a guest</a></p>', self.path), status=403)
+            else:
+                self._html(page('Access unavailable', '<p>Authentication or request verification failed. Sign in again if your session expired.</p>'), status=403)
         except (OSError, sqlite3.Error):
             self.close_connection = True
             self._html(page('Storage unavailable', '<p>Privileged operations are disabled. Try again when security storage is available.</p>'), status=503)
@@ -1179,13 +1195,39 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _mundara_art(self, body: bytes) -> None:
+        # Exact named public artwork is independent of the requesting account.
+        # URLs are stable across releases, so clients revalidate before reuse.
+        from hashlib import sha256
+        etag = '"' + sha256(body).hexdigest() + '"'
+        unchanged = self.headers.get('If-None-Match') == etag
+        self.send_response(304 if unchanged else 200)
+        self.send_header('Content-Type', 'image/webp')
+        self.send_header('Cache-Control', 'public, no-cache')
+        self.send_header('ETag', etag)
+        self.send_header('X-Content-Type-Options', 'nosniff')
+        if not unchanged:
+            self.send_header('Content-Length', str(len(body)))
+        self.end_headers()
+        if not unchanged:
+            self.wfile.write(body)
+
     def _body(self, body: bytes, content_type: str, status: int, set_cookie: str = "") -> None:
         self._protected_status = status
         if self.command == 'GET' and 200 <= status < 400:
             from cios.applications.flora.security import verified_context
-            from cios.applications.flora.security_store import SecurityStore, cookie_token
-            if verified_context(self.headers) is not None:
+            from cios.applications.flora.security_store import SecurityStore, cookie_token, end_page_provider_verification
+            used_provider_proof = end_page_provider_verification()
+            if used_provider_proof or verified_context(self.headers) is not None:
                 SecurityStore().resolve(cookie_token(self.headers), touch=True)
+                if content_type.startswith('text/html') and urlparse(self.path).path.startswith(('/mundara/', '/flora/sales/')):
+                    # A history snapshot must be concealed until the server
+                    # checks the session again, including after sign-out.
+                    history_guard = (
+                        b'<script>addEventListener("pagehide",e=>{if(e.persisted)document.body.replaceChildren()});'
+                        b'addEventListener("pageshow",e=>{if(e.persisted)location.reload()});</script>'
+                    )
+                    body = body.replace(b'</body>', history_guard + b'</body>', 1)
         self.send_response(status)
         self.send_header("Content-Type", content_type)
         self.send_header("Cache-Control", "no-store")
@@ -1204,6 +1246,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         self.send_response(303)
         self.send_header("Location", location)
         if set_cookie:
+            self.send_header("Cache-Control", "no-store")
             for value in (set_cookie if isinstance(set_cookie, list) else [set_cookie]):
                 self.send_header("Set-Cookie", value)
         self.end_headers()

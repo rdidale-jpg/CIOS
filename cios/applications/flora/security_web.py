@@ -49,6 +49,7 @@ def email_redirect_script():
 
 
 def auth_get(handler, path):
+    from .mundara_welcome import page as welcome_page
     store = SecurityStore()
     external = False
     try:
@@ -59,7 +60,6 @@ def auth_get(handler, path):
             request = (f'<p><a href="mailto:{escape(address, quote=True)}">Request access</a></p>'
                        if re.fullmatch(r'[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+', address)
                        else '<p>Contact your Mundara workspace owner to request access.</p>')
-            from .mundara_welcome import page as welcome_page
             handler._html(welcome_page('Request access', '<p>Mundara Alpha is invitation only. If you already have an invitation, open the link in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Back to sign in</a>','/auth/register'))
             return
         if path in PASSWORD_LINKS or path == '/auth/forgot-password':
@@ -89,7 +89,6 @@ def auth_get(handler, path):
                              'if(standard)form.elements.access_token.value=access;'
                              'if(custom)field.value=hash;'
                              'if(!form.hidden)document.getElementById("link-status").hidden=true;})();</script>')
-            from .mundara_welcome import page as welcome_page
             handler._html(welcome_page(title,content+'<p><a href="/auth/sign-in">Back to sign in</a></p>', path),set_cookie=[session_cookie(token,PREAUTH,600),session_cookie(csrf,CSRF_COOKIE,600)])
             return
         if external and path == '/auth/enroll':
@@ -99,7 +98,7 @@ def auth_get(handler, path):
             try:
                 Provider.configured()
             except PermissionError:
-                handler._html(page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/flora">Explore FLORA</a>'),status=503)
+                handler._html(welcome_page('Sign in unavailable','<p>Public intelligence remains available.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
                 return
         if path in {'/auth/sign-in','/auth/enroll','/pilot-sign-in'}:
             token, csrf = store.preauth()
@@ -122,16 +121,16 @@ def auth_get(handler, path):
             choices=store.choices(cookie_token(handler.headers))
             fields='<label for="flora-workspace">Workspace</label><select id="flora-workspace" name="workspace_id" required>'+''.join(f'<option value="{escape(w)}">{escape(w)}</option>' for w in choices)+'</select>'
             content=form(path,csrf,fields,'Select workspace') if choices else '<p>No active workspace membership. Contact your deployment operator.</p>'
-            handler._html(page('Select workspace',content+form('/auth/sign-out',csrf,'','Sign out')))
+            handler._html(welcome_page('Select workspace',content+form('/auth/sign-out',csrf,'','Sign out'),path))
         else:
-            handler._html(page('Sign out',form('/auth/sign-out',cookie_token(handler.headers,CSRF_COOKIE),'','Sign out')))
+            handler._html(welcome_page('Sign out',form('/auth/sign-out',cookie_token(handler.headers,CSRF_COOKIE),'','Sign out'),path))
     except (OSError,sqlite3.Error):
         if external:
-            handler._html(page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/flora">Explore FLORA</a>'),status=503)
+            handler._html(welcome_page('Sign in unavailable','<p>Public intelligence remains available.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
             return
         handler._html(page('Privileged operations disabled','<p>Security storage unavailable. Public Banking remains readable.</p><a href="/auth/sign-in">Sign In</a>'),status=200 if path == '/pilot-sign-in' else 503)
     except PermissionError:
-        handler._html(page('Session unavailable','<p>Your session is unavailable or expired. <a href="/auth/sign-in">Sign in</a></p>'),status=403)
+        handler._html(welcome_page('Session unavailable','<p>Your session is unavailable or expired. <a href="/auth/sign-in">Sign in</a></p>',path),status=403)
 
 
 def read_form(handler, maximum=1024*1024):
@@ -187,11 +186,11 @@ def auth_post(handler,path):
             context = store.resolve(token)
             from .mundara_profile import landing
             destination = (landing({'Cookie': COOKIE+'='+token})
-                           if 'commercial_context.view' in context.effective_capabilities else '/flora')
+                           if 'commercial_context.view' in context.effective_capabilities else '/mundara/uk')
         handler._redirect(destination,set_cookie=[session_cookie(token),session_cookie(csrf,CSRF_COOKIE)])
     elif path == '/auth/sign-out':
         store.logout(cookie_token(handler.headers),csrf)
-        handler._redirect('/flora',set_cookie=[session_cookie('',COOKIE,0),session_cookie('',CSRF_COOKIE,0)])
+        handler._redirect('/mundara/uk',set_cookie=[session_cookie('',COOKIE,0),session_cookie('',CSRF_COOKIE,0)])
     else:
         raise PermissionError('Route unavailable')
 
