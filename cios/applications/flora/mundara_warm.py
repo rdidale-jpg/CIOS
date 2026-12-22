@@ -160,8 +160,9 @@ def _retained_developments():
 
 
 def _development(row, destination):
+    published = date.fromisoformat(row['date'])
     return (
-        f'<article><time datetime="{e(row["date"], quote=True)}">{e(row["date"])}</time>'
+        f'<article><time datetime="{published.isoformat()}">{published:%d %B %Y}</time>'
         f'<h3>{e(row["title"])}</h3><p>{e(row["summary"])}</p>'
         f'<p>{x._link(destination, "Explore the enterprise and its evidence")}</p>'
         f'<details><summary>Source and reporting basis</summary><p>{e(row["period"])} · '
@@ -180,7 +181,7 @@ def _public_front_page(top, primary, preferences, coming, archive, label):
         feature = '<div class="ed-news-lead">' + x._art(art[lead[0]['id']]) + _development(*lead) + coming + '</div>'
         archive_panel = f'<details><summary>Open the archived edition</summary>{top}</details>'
         support = ''.join(_development(*record) for record in secondary)
-        heading = 'Developments in the retained research'
+        heading = 'Published developments'
     else:
         feature = top
         archive_panel = ''
@@ -364,7 +365,7 @@ def gallery(selection):
     <label>Coverage<select name="coverage">{options((('','All coverage'),('developed','Reference experiences'),('planned','Planned')),coverage)}</select></label></div></details>
     <button type="submit">Apply filters</button>{x._link(GALLERY, "Clear filters") if find or domain or coverage else ""}</form></div>"""
     sections = []
-    for status, heading in (('developed','Reference industry experiences'),('planned','Planned coverage')):
+    for status, heading in (('developed','Industries to explore'),('planned','Planned coverage')):
         cards = []
         for key,title,group,kind,description in displayed:
             if kind != status:
