@@ -563,12 +563,13 @@ def _sector(path, place, view, topic=None):
     outlook = None
     if not place.enterprise and place.domain == 'aviation' and view == 'landscape':
         outlook = next((item for item in facts if all(value in item.text for value in ('USD1.165trn', 'USD23bn', '2.0%'))), None)
+        if topic is None and not signed_in():
+            main = mundara_free.opening(path, view) + main
         if outlook is not None:
-            main = _aviation_economics(outlook) + main
-        if market is not None:
+            main = _aviation_economics(outlook, market) + main
+        elif market is not None:
             main = ('<article><h2>UK airport throughput</h2>' + presentation.render(market, compact=True)
-                    + '<p>Airport throughput measures journeys. The global outlook below measures earnings across a wider population.</p></article>'
-                    + main)
+                    + '</article>' + main)
     main += '<article id="evidence"><h2>Reported evidence</h2>' + (facts_html or '<p>No matching eligible disclosure is available for this view.</p>') + '</article>'
     children = [(p.title, route + '?view=' + view, 'Explore the enterprise in context')
                 for route, p in PLACES.items() if p.parent == path]
@@ -586,19 +587,22 @@ def _sector(path, place, view, topic=None):
     return title, main, desk
 
 
-def _aviation_economics(outlook):
+def _aviation_economics(outlook, market=None):
     measures = '<div class="measure-strip"><div><strong>$1.165tn</strong>Global revenue</div><div><strong>$23bn</strong>Net profit</div><div><strong>2.0%</strong>Net margin</div></div>'
     basis = '<details><summary>Forecast basis and source</summary>' + presentation.render(outlook, compact=True) + '</details>'
+    traffic = ('<h3>UK airport throughput</h3>' + presentation.render(market, compact=True)
+               + '<p>The UK and Crown Dependency traffic series and global forecast cover different populations.</p>'
+               if market is not None else '')
     return (
         '<article><p class="kicker">Global airline outlook · June 2026 forecast</p>'
         + measures + '<h2>From passenger spend to profit and cash</h2>'
         + _flow('Passenger and ancillary revenue', 'Fuel, labour, airport and asset costs', 'Earnings and reinvestment')
         + '<p><strong>Test a cost shock.</strong> At a 2% net margin, a cost increase equal to 1% of revenue would halve earnings if revenue, tax and all other costs were unchanged.</p>'
         + '<p>That is a sensitivity example. A carrier’s network mix, hedging and ability to reprice can change the result.</p>'
-        + basis + '</article>')
+        + basis + traffic + '</article>')
 
 
-def _lloyds_comparisons():
+def _lloyds_comparisons(*, enterprise_example=False):
     from . import lloyds_gold as gold
     from .supabase_identity import public_read
 
@@ -616,7 +620,8 @@ def _lloyds_comparisons():
             for label, line in rows
         )
         note = gold.economic_source_note([line for _, line in rows])
-    return f'<article><h2>Different businesses, different returns</h2><p>Underlying profit before tax · six months to 30 June 2026. Bar lengths show absolute amounts. Signed values distinguish profit and loss.</p><ul class="bars">{chart}</ul>{note}</article>'
+    title = 'Lloyds example · returns differ across business models' if enterprise_example else 'Different businesses, different returns'
+    return f'<article><h2>{title}</h2><p>Lloyds Banking Group underlying profit before tax · six months to 30 June 2026. Bar lengths show absolute amounts. Signed values distinguish profit and loss.</p><ul class="bars">{chart}</ul>{note}</article>'
 
 
 def _telecommunications(view):
@@ -891,7 +896,11 @@ def render(path, view='landscape', topic=None):
                        + f'<nav class="perspective" aria-label="Perspectives">{public_tabs}</nav>')
             subject = f'<h2>{e(title)}</h2>' if title != place.title else ''
         if topic is None:
-            main = mundara_free.opening(path, view) + main
+            opening = mundara_free.opening(path, view)
+            if path == BANKING and view == 'landscape':
+                opening += _lloyds_comparisons(enterprise_example=True)
+            if (path, view) != (AVIATION, 'landscape'):
+                main = opening + main
             if view == 'forces' and path != ROOT:
                 sector_key = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
                 changes = twin_analysis.statements('' if not place.enterprise else path.rsplit('/', 1)[-1],
