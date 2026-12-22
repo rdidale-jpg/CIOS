@@ -82,6 +82,22 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 assert page.get_by_role('link', name='Sign in to personalise News').is_visible()
                 assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
                 visit('/mundara/uk')
+                country_nav = page.get_by_role('navigation', name='United Kingdom navigation')
+                assert country_nav.locator('a').all_text_contents() == ['Economy', 'Industries', 'What’s changing']
+                country_nav.get_by_role('link', name='Economy').click()
+                assert page.get_by_role('heading', name='How output, income and demand connect').is_visible()
+                for industry, opening in (
+                    ('banking', 'Different banking models'),
+                    ('aviation', 'What makes a route profitable?'),
+                ):
+                    visit(f'/mundara/uk/{industry}')
+                    assert page.get_by_role('heading', name=opening).is_visible()
+                    tabs = page.get_by_role('navigation', name='Perspectives')
+                    assert tabs.locator('a').all_text_contents() == ['Overview', 'How it works', 'What’s changing']
+                    tabs.get_by_role('link', name='How it works').click()
+                    assert tabs.get_by_role('link', name='How it works').get_attribute('aria-current') == 'page'
+                    assert not page.get_by_role('heading', name='Intelligence Desk').count()
+                visit('/mundara/uk')
                 assert not page.get_by_role('link', name='Tools Library', exact=True).count()
                 assert not page.get_by_role('link', name='Opportunities', exact=True).count()
                 assert page.goto(base + '/mundara/uk?view=tools').status == 403

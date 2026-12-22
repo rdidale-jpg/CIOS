@@ -301,6 +301,13 @@ def test_ie2_enterprise_scenarios_keep_commercial_and_source_boundaries(web, act
     rows = [{'url': url, 'sha256': revision, 'lifecycle': 'current'}
             for url, revision in sorted(ie1.pins()) if url not in unavailable]
     atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
+    lloyds = '/mundara/uk/banking/lloyds'
+    easyjet = '/mundara/uk/aviation/easyjet'
+    assert 'Income grew faster than operating costs' in web(lloyds, authenticated=False)[1]
+    assert 'Holidays earned a higher headline margin' in web(easyjet, authenticated=False)[1]
+    news = web('/', authenticated=False)[1]
+    assert 'Developments in the retained research' in news
+    assert 'easyJet reports wider automated disruption recovery' in news
     samples = (
         ('lloyds', '60,000 GBP gross effort equivalent'),
         ('easyjet', '40,000 GBP gross handling cost equivalent'),
@@ -332,3 +339,6 @@ def test_ie2_enterprise_scenarios_keep_commercial_and_source_boundaries(web, act
     assert reinvention.SCENARIOS['easyjet'].title not in web(growth+'?view=foresight&enterprise=easyjet')[1]
     assert reinvention.SCENARIOS['defra'].title in web(growth+'?view=foresight&enterprise=defra')[1]
     assert 'Signal unavailable' in web(growth+'?view=discover&signal=ie1-air-recovery')[1]
+    assert 'Holidays earned a higher headline margin' not in web(easyjet, authenticated=False)[1]
+    assert 'easyJet reports wider automated disruption recovery' not in web('/', authenticated=False)[1]
+    assert 'Income grew faster than operating costs' in web(lloyds, authenticated=False)[1]
