@@ -194,6 +194,8 @@ def navigation(headers):
 
 
 def _document(title, body, current, *, warm=False, growth_url=''):
+    from . import mundara_editorial
+
     links = (('/', 'News'), (ROOT, 'Explore'))
     if growth_url or commercial_navigation():
         links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'))
@@ -213,7 +215,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
-    <style>{STYLE}{warm_style}{mundara_free.STYLE if free else ''}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
+    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
     <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
     </header><div class="frame">{body}</div></body></html>"""
 
@@ -346,6 +348,28 @@ def _output_rows(rows):
     return '<ul class="bars">' + ''.join(bars) + '</ul>'
 
 
+def _policy_timeline(factors):
+    """Index milestones only when their dated disclosures are available."""
+    reviewed = dict(factors)
+    milestones = (
+        ('environmental', 'January 2027', 'FCA reporting periods begin for specified listed issuers', 'January 2027'),
+        ('environmental', '2028', 'First reporting under those FCA rules', '2028'),
+    )
+    from .mundara_warm import pra_milestone
+
+    entries = []
+    for key, when, label, date_marker in milestones:
+        item = reviewed.get(key)
+        if item and item['sources'] and date_marker in item['text']:
+            entries.append(f'<li><strong>{e(when)}</strong><br>{_link(_topic_url("forces", key), label)}</li>')
+            if when == 'January 2027' and pra_milestone():
+                entries.append('<li><strong>March 2027</strong><br>'
+                               + _link(BANKING + '?view=forces', 'PRA incident and third-party reporting') + '</li>')
+    if not entries:
+        return ''
+    return '<aside class="ed-rail"><h3>Policy timetable</h3><ol class="ed-timeline">' + ''.join(entries) + '</ol></aside>'
+
+
 def _country(view, topic=None):
     data = visual_v2.basis()
     growth = data['growth']
@@ -373,9 +397,15 @@ def _country(view, topic=None):
                 f'{label} is one part of UK value added.', 'The section breakdown identifies where activity is concentrated.',
                 'A large share of current-price output does not establish faster growth or higher productivity.',
                 'Volume changes and revised national accounts.', 'Which section has the most exposure to the change you are investigating?', evidence)
-        main = f"""<div class="metrics"><div><strong>{e(data['display_total'])}</strong><br>2024 UK GVA · current basic prices</div>
+        indicators = f"""<div class="metrics"><div><strong>{e(data['display_total'])}</strong><br>2024 UK GVA · current basic prices</div>
         <div><strong>{growth['value_pct']:.1f}%</strong><br>Real GDP change · {e(growth['period'])}<br><small>vs {e(growth['comparison'])}</small></div></div>
-        {_output_map(districts)}
+        {_output_map(districts)}"""
+        if not signed_in() and topic == 'economy':
+            from .mundara_warm import fiscal_summary
+
+            indicators = ('<div class="ed-columns ed-economy"><div>' + indicators + '</div>'
+                          + fiscal_summary() + '</div>')
+        main = indicators + f"""
         {mundara_free.operating_sequence('How output, income and demand connect', (
             ('Production', 'Labour and capital turn intermediate inputs into value added. The sector chart shows where this happened.'),
             ('Income', 'Production creates wages and operating surplus. Taxes and transfers change the income available to spend.'),
@@ -402,6 +432,10 @@ def _country(view, topic=None):
                 'Which industry or enterprise has evidence of this effect?', _sources(item['sources']))
         desk = ('Growth and resilience pressures reach different enterprises through different channels.', 'A capacity bottleneck and a demand shortfall imply different commercial responses.',
                 'An aggregate movement establishes no enterprise impact.', 'Policy timing and actual capacity evidence.', 'Which dependency would first constrain delivery?')
+        if not signed_in():
+            main = ('<div class="ed-columns"><div class="ed-ledger">' + main + '</div>'
+                    + _policy_timeline(factors) + '</div>')
+            return 'Forces shaping the UK', main, _desk(*desk, evidence)
         return 'What is changing the UK?', main, _desk(*desk, evidence)
 
     if view == 'inside':
@@ -887,7 +921,10 @@ def render(path, view='landscape', topic=None):
     if not signed_in():
         if path == ROOT:
             current = 'economy' if view in {'inside', 'landscape'} else view
-            heading = mundara_warm.country_heading(path, place.title, current, banner=banner)
+            heading = mundara_warm.country_heading(
+                path, place.title, current, banner=banner,
+                editorial=(view == 'landscape' and topic == 'economy') or (view == 'forces' and topic is None),
+            )
             subject = f'<h2>{e(title)}</h2>'
         else:
             public_tabs = ''.join(_link(path+'?view='+key, label, key==view)
@@ -908,7 +945,7 @@ def render(path, view='landscape', topic=None):
                 if changes:
                     main = ('<section aria-label="Published developments"><h2>Published developments</h2>'
                             + ''.join(presentation.render(item, compact=True) for item in changes) + '</section>' + main)
-        open_topics = ' open' if topic is not None else ''
+        open_topics = ' open' if topic is not None and (path != ROOT or topic != 'economy') else ''
         context = (f'<details class="public-context"{open_topics}><summary>Topics and related places</summary>'
                    f'<nav class="public-subnav" aria-label="Related intelligence">{side}</nav>{switcher}</details>')
         return _document(place.title, heading + context +

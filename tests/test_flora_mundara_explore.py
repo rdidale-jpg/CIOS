@@ -58,6 +58,15 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                           '/mundara/uk?topic=fiscal'):
                 assert all(experience.visitor_link(href) for href in Links(request(route)[2]).hrefs), route
             assert b'Sign in to personalise News' in home
+            assert b'ed-news-heading' in home and b'Intelligence editions' in home
+            economy = request(experience.ROOT + '?topic=economy')[2]
+            assert b'ed-country-art' in economy
+            assert b'How output, income and demand connect' in economy
+            assert b'Explore fiscal history' in economy
+            forces = request(experience.ROOT + '?view=forces')[2]
+            assert b'Forces shaping the UK' in forces and b'Policy timetable' in forces
+            assert b'Evidence and limits' in forces
+            assert experience.ROOT + '?view=forces&topic=environmental' in Links(forces).hrefs
             assert request('/mundara/opportunities?tab=pipeline')[0] == 403
             assert b'invitation only' in request('/auth/register')[2]
             assert request('/mundara/manage-users')[0] == 403
