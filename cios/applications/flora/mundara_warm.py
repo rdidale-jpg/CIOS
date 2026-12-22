@@ -120,7 +120,7 @@ def _workspace(title, body, items, *, label='Personal workspace'):
 
 def _cover(edition_label):
     return f"""<header class="hero weekly-cover">{x._art('home')}<div class="weekly-cover-copy">
-    <span class="weekly-date"><strong>Research edition</strong><br>{e(edition_label)}</span>
+    <span class="weekly-date"><strong>Research archive</strong><br>{e(edition_label)}</span>
     <div><h1>Mundara Today</h1><p>Understand the changes that matter</p></div></div></header>"""
 
 
@@ -128,6 +128,49 @@ def _story_tile(story, edition):
     return (f'<a class="heat-tile" href="{e(_edition_url(edition,story.key),quote=True)}">'
             f'<time datetime="{story.published.isoformat()}">{story.published:%d %b %Y}</time> · {e(story.sector)}'
             f'<h3>{e(story.title)}</h3><p>{e(story.summary)}</p></a>')
+
+
+STORY_CONTEXT = {
+    'gdp': ('Services led the reported growth. Compare output by activity before applying the national rate to a customer market. '
+            'The GDP growth observation and the current-price industry weights describe different measures and periods.'),
+    'grid': ('Transmission accounted for most of the increase in the two reported UK electricity segments. '
+             'Assess the milestones for the affected network before inferring new capacity or wider UK investment.'),
+    'airline': ('A new discovery channel changes the booking path. Check completed bookings and acquisition cost to assess whether '
+                'it attracts additional demand or shifts customers between channels.'),
+    'fiscal': ('Compare borrowing on the same calendar-year basis. A movement in national borrowing does not identify a change in '
+               'a specific department’s budget or a new procurement commitment.'),
+}
+
+
+def _retained_developments():
+    from .mundara_twin_evidence import published_evidence
+
+    choices = (
+        ('lloyds', 'ie1-bank-investment', x.BANKING + '/lloyds?view=forces'),
+        ('easyjet', 'ie1-air-recovery', x.AVIATION + '/easyjet?view=inside'),
+        ('defra', 'ie1-rpa-closure', x.connected.DEFRA + '?view=inside'),
+    )
+    items = []
+    for enterprise, finding, destination in choices:
+        for row in published_evidence(enterprise, include_r2=False):
+            if row['id'] == finding:
+                items.append((row, destination))
+                break
+    if not items:
+        return ''
+    items.sort(key=lambda item: item[0]['date'], reverse=True)
+    return ('<section class="centre public-main"><h2>Developments in the retained research</h2>'
+            '<p>Dates refer to the underlying reports. The editions below are archived.</p>'
+            + ''.join(
+                f'<article><time datetime="{e(row["date"], quote=True)}">{e(row["date"])}</time>'
+                f'<h3>{e(row["title"])}</h3><p>{e(row["summary"])}</p>'
+                f'<p>{x._link(destination, "Explore the enterprise and its evidence")}</p>'
+                f'<details><summary>Source and reporting basis</summary><p>{e(row["period"])} · '
+                f'{e(row["perimeter"])} · {e(row["locator"])}</p>'
+                f'<p>{x._link(row["url"], row["source_title"])}</p>'
+                f'<p>Reviewed revision <code>{e(row["revision"])}</code></p></details></article>'
+                for row, destination in items
+            ) + '</section>')
 
 
 def editorial(edition='weekly', story_id=None):
@@ -143,12 +186,13 @@ def editorial(edition='weekly', story_id=None):
         body += x._article(story.title, story.summary)
         if story.value:
             body += f'<p class="amount">{e(story.value)}</p><p>{e(story.basis)}</p>'
+        body += x._article('Why it matters', STORY_CONTEXT[story.key])
+        body += f'<details><summary>Source and reporting basis</summary>{story.evidence}</details>'
         body += '<p>'+x._link(story.destination,'Explore connected intelligence →')+'</p>'
         body += '<h2>Follow the story</h2>' + x.public_deck(story.connections)
-        desk = x._desk(story.title,story.summary,'The result applies to its stated period and reporting scope.','Evidence of a subsequent change.',story.question,story.evidence)
-        content = f'<div class="shell warm-panel"><aside class="left" aria-label="Edition context">{x._art(story.art)}<h2>{e(label)}</h2><nav>{x._link(_edition_url(edition),"More from this edition")}{x._link(EDITION+"?period=monthly","Monthly edition")}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside><main class="centre" id="content" tabindex="-1">{body}</main>{desk}</div>'
+        content = f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{body}</main>'
         return x._document(story.title,_cover(label)+content,'/',warm=True)
-    title = 'The month in intelligence' if edition in {'monthly','october'} else 'The week in intelligence'
+    title = 'Monthly archive' if edition in {'monthly','october'} else 'Weekly archive'
     edition_options = (('weekly','Weekly'),('monthly','Monthly'),('previous','Previous week'),('october','Previous month'))
     options = ''.join(
         f'<a href="{e(_edition_url(key),quote=True)}"'+(' aria-current="page"' if key==edition else '')+
@@ -166,7 +210,8 @@ def editorial(edition='weekly', story_id=None):
                    f'<a class="heat-tile eng-feature-lead" href="{e(_edition_url(edition,lead.key),quote=True)}">'
                    f'<small>{lead.published:%d %b %Y} · {e(lead.sector)}</small><h3 class="heat-title">{e(lead.title)}</h3>'
                    f'<strong class="heat-value">{e(lead.value)}</strong><p>{e(lead.basis)}</p><p>{e(lead.summary)}</p>'
-                   '<span>Read the analysis →</span></a><div class="eng-story-connections">'
+                   '<span>Read the analysis →</span></a>'
+                   f'<p><strong>Why it matters.</strong> {e(STORY_CONTEXT[lead.key])}</p><div class="eng-story-connections">'
                    +x._link(lead.destination,'Explore connected intelligence')+'</div></article>')
         supporting = ''.join(_story_tile(row,edition) for row in secondary)
         if not secondary:
@@ -193,7 +238,6 @@ def editorial(edition='weekly', story_id=None):
     preferences = (x._link(PROFILE+'?section=display', 'Configure news preferences')
                    if x.commercial_navigation() else
                    x._link('/auth/sign-in', 'Sign in to personalise News') if not x.signed_in() else '')
-    developments = ''.join(_story_tile(row,edition) for row in rows)
     milestone = ''
     try:
         sector = x.PLACES[x.BANKING]
@@ -203,18 +247,18 @@ def editorial(edition='weekly', story_id=None):
         item = None
     if item:
         milestone = '<h3>March 2027 · PRA incident and third-party reporting</h3>' + x.presentation.render(item,compact=True)
-    coming = '<div class="heat-diary"><h2>Coming up</h2>' + (milestone or '<p>No sourced future events are scheduled in this edition.</p>') + '</div>'
-    disclosure = '<details class="heat-more"><summary>Further context and executive lens</summary><p>Track changes from the national economy to specific decisions. Check whether a company announcement describes a plan, delivery or measured outcome.</p></details>'
+    coming = '<div class="heat-diary"><h2>Published timetable</h2>' + milestone + '</div>' if milestone else ''
     edition_archive = sorted(EDITIONS.items(), key=lambda item: item[1][1], reverse=True)
     archive = '<details class="eng-archive"><summary>Browse the dated editions</summary><ul>' + ''.join(
         '<li>'+x._link(_edition_url(key), name, key == edition)+'</li>'
         for key, (name, _, _) in edition_archive
     )+'</ul></details>'
-    body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
+    developments = _retained_developments() if edition == 'weekly' and not x.signed_in() else ''
+    body = f"""<main class="warm-panel" id="content" tabindex="-1">{developments}<section id="this-week">
     <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{preferences}</div>
-    {primary}<p><small>Retained Source coverage · {e(label)}. Edition coverage is incomplete.</small></p></div>
-    <p class="kicker">UK edition · {e(label)}</p><h2>What’s changed</h2><p>{title}</p>{top}{personal}<h2>Across the economy</h2><div class="mx-editorial-grid">{developments}</div>
-    {coming}{disclosure}{archive}</section></main>"""
+    {primary}<p><small>Selected, dated research. This archive is updated through reviewed editions.</small></p></div>
+    <p class="kicker">UK edition · {e(label)}</p><h2>{title}</h2>{top}{personal}
+    {coming}{archive}</section></main>"""
     return x._document('Mundara Today',_cover(label)+body,'/',warm=True)
 
 GALLERY_FILE = Path(__file__).with_name('mundara_art') / 'warm-gallery.json'
@@ -248,6 +292,13 @@ def country_heading(path, name, current, *, banner=''):
         ('inside', '?view=inside', 'Inside'),
         ('fiscal', '?topic=fiscal', 'Fiscal History'),
     )
+    if not x.signed_in():
+        current = {'inside': 'economy', 'fiscal': 'economy'}.get(current, current)
+        routes = (
+            ('economy', '?topic=economy', 'Economy'),
+            ('industries', '', 'Industries'),
+            ('forces', '?view=forces', 'What’s changing'),
+        )
     links = ''.join(x._link(path + query, label, key == current) for key, query, label in routes)
     coverage = x._link(path + '?topic=coverage', 'Explainability & Coverage', current == 'coverage')
     return (f'{banner}<header class="country-heading"><h1>{e(name)}</h1>'
@@ -294,7 +345,12 @@ def gallery(selection):
             else:
                 cards.append(f'<article class="eng-industry-tile is-planned"><div class="eng-gallery-card"><div class="eng-domain-label">{e(group)} · Planned</div><h3>{e(title)}</h3><p>{e(description)}</p><small>Research not yet developed</small></div></article>')
         if cards:
-            sections.append(f'<h2 class="gallery-status-heading">{heading}</h2><div class="industry-cards">{"".join(cards)}</div>')
+            if status == 'planned' and not (find or domain or coverage or x.signed_in()):
+                entries = ''.join(f'<li><strong>{e(title)}</strong> · {e(description)}</li>'
+                                  for _, title, _, kind, description in displayed if kind == status)
+                sections.append(f'<details class="planned-index"><summary>{heading} ({len(cards)})</summary><ul>{entries}</ul></details>')
+            else:
+                sections.append(f'<h2 class="gallery-status-heading">{heading}</h2><div class="industry-cards">{"".join(cards)}</div>')
     content = f'<main class="warm-panel" id="content" tabindex="-1"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></main>'
     heading = country_heading(GALLERY, 'United Kingdom', 'industries', banner=x._warm_banner('Economic world'))
     return x._document('United Kingdom · Industries', heading + content, GALLERY, warm=True)
@@ -383,7 +439,8 @@ def _fiscal_history(selected):
         x._link(_fiscal_url(slug), item.title, slug == key and selected in MEASURES) for slug, item in MEASURES.items()
     )
     side = f'<aside class="left" aria-label="Context">{x._art("uk")}<h2>Fiscal measures</h2><nav aria-label="Fiscal measures">{side_links}</nav><a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>'
-    body = nav + f'<div class="shell warm-panel">{side}{main}{desk}</div>'
+    body = (nav + f'<div class="shell warm-panel">{side}{main}{desk}</div>' if x.signed_in()
+            else nav + f'<nav class="public-subnav" aria-label="Fiscal measures">{side_links}</nav>{main}')
     return x._document(title, body, GALLERY, warm=True)
 
 

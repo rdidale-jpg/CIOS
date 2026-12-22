@@ -70,21 +70,21 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Sign in to manage your preferences' in guest_profile
             assert b'My saved pursuits' not in guest_profile
             assert b'Industry landscape' in request(experience.ROOT)[2]
-            facets = {'': b'Industries', '?topic=economy': b'Economy', '?view=forces': b'Forces &amp; Future',
-                      '?view=inside': b'Inside', '?topic=fiscal': b'Fiscal History', '?topic=coverage': None}
+            facets = {'': b'Industries', '?topic=economy': b'Economy', '?view=forces': 'What’s changing'.encode(),
+                      '?view=inside': b'Economy', '?topic=fiscal': b'Economy', '?topic=coverage': None}
             for query, selected in facets.items():
                 status, _, country = request(experience.ROOT + query)
                 assert status == 200
                 assert country.count(b'aria-label="United Kingdom navigation"') == 1
                 country_nav = country.split(b'aria-label="United Kingdom navigation">', 1)[1].split(b'</nav>', 1)[0]
-                assert re.findall(rb'>([^<>]+)</a>', country_nav) == [item for item in facets.values() if item]
+                assert re.findall(rb'>([^<>]+)</a>', country_nav) == [b'Economy', b'Industries', 'What’s changing'.encode()]
                 assert re.findall(rb'aria-current="page"[^>]*>([^<>]+)</a>', country_nav) == ([selected] if selected else [])
                 assert b'aria-label="Coverage and methodology"' in country
-            assert request(experience.ROOT)[2].count(b'Research not yet developed') == 19
+            assert request(experience.ROOT)[2].count(b'Planned coverage (19)') == 1
             filtered = request(experience.ROOT+'?find=Banking&domain=&coverage=developed')[2]
             assert b'Lloyds Banking Group' in filtered and b'easyJet' not in filtered
             assert b'Fiscal history' in request(experience.ROOT+'?topic=fiscal')[2]
-            assert b'The month in intelligence' in request('/mundara/editions?period=monthly')[2]
+            assert b'Monthly archive' in request('/mundara/editions?period=monthly')[2]
             story = request('/mundara/editions?period=weekly&story=gdp')[2]
             assert b'Services led UK growth' in story and b'Return to the edition' in story
             for method in ('GET', 'HEAD'):
@@ -106,8 +106,11 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                     assert status == 200
                     assert ('Cache-Control', 'no-store') in headers
                     assert not any(key == 'Set-Cookie' for key, _ in headers)
-                    if (path,view) != (experience.ROOT,'landscape'):
-                        assert b'Intelligence Desk' in body
+                    assert b'Intelligence Desk' not in body
+                    if path != experience.ROOT:
+                        tabs = body.split(b'aria-label="Perspectives">', 1)[1].split(b'</nav>', 1)[0]
+                        assert re.findall(rb'>([^<>]+)</a>', tabs) == [
+                            b'Overview', b'How it works', 'What’s changing'.encode()]
                     assert b'NRG-001' not in body
                     assert all(experience.visitor_link(href) for href in Links(body).hrefs), (path, view)
                 assert request(path + '?view=opportunities')[0] == 403

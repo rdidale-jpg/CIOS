@@ -86,8 +86,18 @@ def render(perspective):
     articles = []
     for heading, document, locator, measured_period, analysis in rows:
         _, revision, title, publisher, _, _, homepage = document
+        visual = ''
+        if perspective == 'landscape':
+            visual = (
+                '<dl class="twin-measures"><div><dt>Net spending limit</dt><dd>£8,262m</dd></div>'
+                '<div><dt>Group spend</dt><dd>£7,814m</dd></div>'
+                '<div><dt>Difference outside ringfences</dt><dd>£144m</dd></div></dl>'
+                '<p><strong>Calculation.</strong> £8,262m less £7,814m gives £448m. '
+                'Removing the £304m ringfenced difference leaves £144m.</p>'
+            )
         articles.append(
             f'<article><h3>{escape(heading)}</h3><p>{escape(analysis)}</p>'
+            + visual +
             '<details><summary>Evidence and limits</summary>'
             f'<p>{escape(title)} · {escape(locator)} · {escape(measured_period)}</p>'
             f'<p><a href="{escape(homepage, quote=True)}">{escape(publisher)}</a></p>'

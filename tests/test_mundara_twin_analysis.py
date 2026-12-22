@@ -16,10 +16,10 @@ def test_shared_lenses_keep_entity_context_and_reject_unknown_selectors():
                 url = experience._topic_url(view, topic, path)
                 assert public_request_target(url)
                 html = experience.render(path, view, topic)
-                assert f'<h1>{title.replace("&", "&amp;")}</h1>' in html
+                assert f'<h2>{title.replace("&", "&amp;")}</h2>' in html
                 assert f'<title>{place.title.replace("&", "&amp;")} · Mundara</title>' in html
                 assert 'id="twin-evidence"' in html
-                assert 'Intelligence Desk' in html
+                assert 'Intelligence Desk' not in html
                 assert public_request_target(path + f'?view=tools&back={view}.{topic}')
         assert not public_request_target(path + '?view=inside&topic=finance')
         assert not public_request_target(path + '?view=landscape&topic=operations&enterprise=other')

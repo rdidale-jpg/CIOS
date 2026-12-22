@@ -12,6 +12,7 @@ from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
 from .mundara_navigation import visitor_link
 from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
+from . import mundara_free
 
 
 @dataclass(frozen=True)
@@ -205,13 +206,14 @@ def _document(title, body, current, *, warm=False, growth_url=''):
         head, close, rest = body.partition('</header>')
     else:
         head, close, rest = body.partition('</div>')
-    if close:
+    free = not signed_in() and not growth_url
+    if close and not free:
         body = head + primary + close + rest
         primary = ''
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
-    <style>{STYLE}{warm_style}</style></head><body><a class="skip" href="#content">Skip to intelligence</a>
+    <style>{STYLE}{warm_style}{mundara_free.STYLE if free else ''}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
     <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
     </header><div class="frame">{body}</div></body></html>"""
 
@@ -228,6 +230,9 @@ def _deck(rows):
 
 
 def _desk(take, why, challenge, watch, question, evidence):
+    if not signed_in():
+        return (f'<details id="intelligence-desk"><summary>Supporting evidence</summary>{evidence}</details>'
+                if evidence else '')
     rows = (('What matters', take), ('Why it matters', why), ('Challenge the conclusion', challenge),
             ('What to watch', watch), ('Next question', question))
     return '<aside class="desk" id="intelligence-desk" aria-labelledby="desk-title"><h2 id="desk-title">Intelligence Desk</h2><dl>' + ''.join(
@@ -371,8 +376,13 @@ def _country(view, topic=None):
         main = f"""<div class="metrics"><div><strong>{e(data['display_total'])}</strong><br>2024 UK GVA · current basic prices</div>
         <div><strong>{growth['value_pct']:.1f}%</strong><br>Real GDP change · {e(growth['period'])}<br><small>vs {e(growth['comparison'])}</small></div></div>
         {_output_map(districts)}
-        <article><h2>Follow the national accounts into industry</h2>
-        {_flow('Compare UK output and income', 'Find the affected economic activity', 'Test the industry or company evidence')}
+        {mundara_free.operating_sequence('How output, income and demand connect', (
+            ('Production', 'Labour and capital turn intermediate inputs into value added. The sector chart shows where this happened.'),
+            ('Income', 'Production creates wages and operating surplus. Taxes and transfers change the income available to spend.'),
+            ('Demand', 'Consumption, investment, government spending and exports determine demand. Imports serve demand without adding UK output.'),
+        ))}
+        <article><h2>Public finances and shared infrastructure</h2>
+        <p>Use the fiscal series for comparable annual spending, taxes, debt and borrowing. Debt is a stock. Spending and borrowing are flows.</p>
         <div class="warm-links">{_link(ROOT+'?topic=fiscal', 'Compare GDP with public finances')}{_link(ROOT+'?view=forces', 'Investigate UK forces')}{_link(ROOT+'?view=inside&topic=infrastructure', 'Trace infrastructure dependencies')}</div></article>
         <h2>Explore the industries</h2>{_deck(INDUSTRIES)}
         <details><summary>All industry contributions</summary>{_output_rows(districts)}</details>"""
@@ -543,15 +553,23 @@ def _sector(path, place, view, topic=None):
             'The comparison uses underlying profit before tax for the same half year. It does not measure statutory profit or risk-adjusted returns.',
             'Income, operating costs and impairment by division.', 'Which line explains the principal difference?',
             _link('/enterprises/lloyds?stream=landscape&focus=economics&detail=divisions', 'Inspect the financial reconciliation'))
-    facts_html = ''.join(presentation.render(item, compact=True) for item in facts)
+    market = None
+    if path == AVIATION and view == 'landscape' and topic is None and not signed_in():
+        market = next((item for item in facts if '302m passenger journeys' in item.text), None)
+    facts_html = ''.join(presentation.render(item, compact=True) for item in facts if item is not market)
     main = f'<article id="mechanism"><h2>{e(title)}</h2><p>{e(text)}</p>{_flow(*steps)}</article>'
     if place.enterprise and place.domain == 'banking' and view == 'landscape':
         main += _lloyds_comparisons()
     outlook = None
     if not place.enterprise and place.domain == 'aviation' and view == 'landscape':
         outlook = next((item for item in facts if all(value in item.text for value in ('USD1.165trn', 'USD23bn', '2.0%'))), None)
+        if topic is None and not signed_in():
+            main = mundara_free.opening(path, view) + main
         if outlook is not None:
-            main = _aviation_economics(outlook) + main
+            main = _aviation_economics(outlook, market) + main
+        elif market is not None:
+            main = ('<article><h2>UK airport throughput</h2>' + presentation.render(market, compact=True)
+                    + '</article>' + main)
     main += '<article id="evidence"><h2>Reported evidence</h2>' + (facts_html or '<p>No matching eligible disclosure is available for this view.</p>') + '</article>'
     children = [(p.title, route + '?view=' + view, 'Explore the enterprise in context')
                 for route, p in PLACES.items() if p.parent == path]
@@ -569,19 +587,22 @@ def _sector(path, place, view, topic=None):
     return title, main, desk
 
 
-def _aviation_economics(outlook):
+def _aviation_economics(outlook, market=None):
     measures = '<div class="measure-strip"><div><strong>$1.165tn</strong>Global revenue</div><div><strong>$23bn</strong>Net profit</div><div><strong>2.0%</strong>Net margin</div></div>'
     basis = '<details><summary>Forecast basis and source</summary>' + presentation.render(outlook, compact=True) + '</details>'
+    traffic = ('<h3>UK airport throughput</h3>' + presentation.render(market, compact=True)
+               + '<p>The UK and Crown Dependency traffic series and global forecast cover different populations.</p>'
+               if market is not None else '')
     return (
         '<article><p class="kicker">Global airline outlook · June 2026 forecast</p>'
         + measures + '<h2>From passenger spend to profit and cash</h2>'
         + _flow('Passenger and ancillary revenue', 'Fuel, labour, airport and asset costs', 'Earnings and reinvestment')
         + '<p><strong>Test a cost shock.</strong> At a 2% net margin, a cost increase equal to 1% of revenue would halve earnings if revenue, tax and all other costs were unchanged.</p>'
         + '<p>That is a sensitivity example. A carrier’s network mix, hedging and ability to reprice can change the result.</p>'
-        + basis + '</article>')
+        + basis + traffic + '</article>')
 
 
-def _lloyds_comparisons():
+def _lloyds_comparisons(*, enterprise_example=False):
     from . import lloyds_gold as gold
     from .supabase_identity import public_read
 
@@ -599,7 +620,8 @@ def _lloyds_comparisons():
             for label, line in rows
         )
         note = gold.economic_source_note([line for _, line in rows])
-    return f'<article><h2>Different businesses, different returns</h2><p>Underlying profit before tax · six months to 30 June 2026. Bar lengths show absolute amounts. Signed values distinguish profit and loss.</p><ul class="bars">{chart}</ul>{note}</article>'
+    title = 'Lloyds example · returns differ across business models' if enterprise_example else 'Different businesses, different returns'
+    return f'<article><h2>{title}</h2><p>Lloyds Banking Group underlying profit before tax · six months to 30 June 2026. Bar lengths show absolute amounts. Signed values distinguish profit and loss.</p><ul class="bars">{chart}</ul>{note}</article>'
 
 
 def _telecommunications(view):
@@ -698,7 +720,8 @@ def _section_links(path, place, view):
     # opens the common financial view while retaining the reported investment.
     links = [(_topic_url(view, key, path), label) for key, label in _topics(path, view)
              if (path, key) != (GRID, 'financial-performance')]
-    links.append((place.parent, PLACES[place.parent].title))
+    parent_view = view if place.parent != ROOT else ('forces' if view == 'forces' else 'landscape')
+    links.append((place.parent + '?view=' + parent_view, PLACES[place.parent].title))
     if path == connected.TECH:
         links.append((connected.ARM + '?view=' + view, 'Arm'))
     else:
@@ -774,7 +797,7 @@ def render(path, view='landscape', topic=None):
     if path in {BANKING, BANKING + '/lloyds'} and (topic is None or topic in {'finance', 'market', 'operations', 'partners', 'strategy'}):
         peers = twin_analysis.banking_context(view, 'finance' if topic == 'market' else topic)
         if peers:
-            main += peers
+            main = (peers + main) if not signed_in() and path == BANKING and view == 'landscape' else main + peers
     if topic is None and view in {'landscape', 'inside', 'forces'}:
         from .mundara_ie1 import identifiers
 
@@ -861,6 +884,36 @@ def render(path, view='landscape', topic=None):
                        + _link(links['tools'], 'Open contextual Tools Library')
                        + '</p><p>' + _link('/macro?market=GB', 'UK macro context') + '</p></details>')
     banner = f'<div class="hero">{_art(banner_art)}<nav class="breadcrumbs" aria-label="Economic world">{trail}</nav></div>'
+    if not signed_in():
+        if path == ROOT:
+            current = 'economy' if view in {'inside', 'landscape'} else view
+            heading = mundara_warm.country_heading(path, place.title, current, banner=banner)
+            subject = f'<h2>{e(title)}</h2>'
+        else:
+            public_tabs = ''.join(_link(path+'?view='+key, label, key==view)
+                                  for key, label in mundara_free.TWIN_TABS.items())
+            heading = (banner + f'<h1 class="public-heading">{e(place.title)}</h1>'
+                       + f'<nav class="perspective" aria-label="Perspectives">{public_tabs}</nav>')
+            subject = f'<h2>{e(title)}</h2>' if title != place.title else ''
+        if topic is None:
+            opening = mundara_free.opening(path, view)
+            if path == BANKING and view == 'landscape':
+                opening += _lloyds_comparisons(enterprise_example=True)
+            if (path, view) != (AVIATION, 'landscape'):
+                main = opening + main
+            if view == 'forces' and path != ROOT:
+                sector_key = (place.parent if place.enterprise else path).rsplit('/', 1)[-1]
+                changes = twin_analysis.statements('' if not place.enterprise else path.rsplit('/', 1)[-1],
+                                                    sector_key, 'timeline')
+                if changes:
+                    main = ('<section aria-label="Published developments"><h2>Published developments</h2>'
+                            + ''.join(presentation.render(item, compact=True) for item in changes) + '</section>' + main)
+        open_topics = ' open' if topic is not None else ''
+        context = (f'<details class="public-context"{open_topics}><summary>Topics and related places</summary>'
+                   f'<nav class="public-subnav" aria-label="Related intelligence">{side}</nav>{switcher}</details>')
+        return _document(place.title, heading + context +
+                         f'<main class="centre public-main" id="content" tabindex="-1">{subject}{main}{desk}</main>',
+                         ROOT, warm=True)
     if path == ROOT:
         current = 'economy' if view == 'landscape' else view
         heading = mundara_warm.country_heading(path, place.title, current, banner=banner)
