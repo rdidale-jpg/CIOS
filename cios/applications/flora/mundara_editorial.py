@@ -3,7 +3,7 @@
 STYLE = """
 .ed-country{display:grid;grid-template-columns:1.4fr 1fr;isolation:isolate;background:#f3eee4;
 border:1px solid #ded4c2;border-radius:14px;overflow:hidden;margin:0 0 1rem}
-.ed-country-copy{padding:clamp(.8rem,2vw,1.5rem);align-self:center;min-width:0}
+.ed-country-copy{padding:clamp(.7rem,1.3vw,1.05rem);align-self:center;min-width:0}
 .ed-country h1,.ed-news-heading h1{margin:0;font-size:clamp(1.75rem,4vw,3.1rem);line-height:1.1}
 .ed-country .warm-tabs{margin:.65rem 0 .25rem;padding:0;gap:.35rem;flex-wrap:wrap}
 .ed-country .country-secondary{margin:0;padding:0}
@@ -33,9 +33,9 @@ border-bottom:1px solid #d9d0bf;padding-bottom:.75rem;margin-bottom:1rem}
 .ed-gallery #uk-explore .industry-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:0}
 .ed-gallery #uk-explore .eng-gallery-card{min-height:0;display:block;padding:0 0 .45rem}
 .ed-gallery #uk-explore .eng-gallery-card>:not(img){margin:.28rem .65rem}
-.ed-gallery #uk-explore .eng-gallery-card img.industry-art{margin:0;aspect-ratio:auto;height:clamp(68px,9vw,105px);width:100%;object-fit:cover;display:block}
+.ed-gallery #uk-explore .eng-gallery-card img.industry-art{margin:0;aspect-ratio:auto;height:clamp(68px,7.6vw,88px);width:100%;object-fit:cover;display:block}
 .ed-gallery #uk-explore .eng-anchor{padding:.35rem .65rem;gap:.25rem}
-.ed-gallery #uk-explore .eng-anchor span{font-size:.78rem}
+.ed-gallery #uk-explore .eng-anchor span{font-size:.7rem}
 .ed-gallery #uk-explore .eng-gallery-card h3{font-size:clamp(1.05rem,6cqi,1.45rem)}
 .ed-economy .metrics{margin-top:0}
 .ed-economy .fiscal-chart{margin:.55rem 0}
