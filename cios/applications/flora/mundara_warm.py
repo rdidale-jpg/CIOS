@@ -159,12 +159,17 @@ def _retained_developments():
     return sorted(items, key=lambda item: item[0]['date'], reverse=True)
 
 
-def _development(row, destination):
+def _development(row, destination, *, art=None):
     published = date.fromisoformat(row['date'])
-    return (
-        f'<article><time datetime="{published.isoformat()}">{published:%d %B %Y}</time>'
+    copy = (
+        f'<time datetime="{published.isoformat()}">{published:%d %B %Y}</time>'
         f'<h3>{e(row["title"])}</h3><p>{e(row["summary"])}</p>'
         f'<p>{x._link(destination, "Explore the enterprise and its evidence")}</p>'
+    )
+    if art:
+        copy = f'<div class="ed-feature">{x._art(art)}<div class="ed-feature-copy">{copy}</div></div>'
+    return (
+        f'<article>{copy}'
         f'<details><summary>Source and reporting basis</summary><p>{e(row["period"])} · '
         f'{e(row["perimeter"])} · {e(row["locator"])}</p>'
         f'<p>{x._link(row["url"], row["source_title"])}</p>'
@@ -178,7 +183,8 @@ def _public_front_page(top, primary, preferences, coming, archive, label):
         lead, *secondary = developments
         art = {'ie1-bank-investment': 'warm-banking', 'ie1-air-recovery': 'aviation',
                'ie1-rpa-closure': 'warm-government'}
-        feature = '<div class="ed-news-lead">' + x._art(art[lead[0]['id']]) + _development(*lead) + coming + '</div>'
+        feature = ('<div class="ed-news-lead">' + _development(*lead, art=art[lead[0]['id']])
+                   + coming + '</div>')
         archive_panel = f'<details><summary>Open the archived edition</summary>{top}</details>'
         support = ''.join(_development(*record) for record in secondary)
         heading = 'Published developments'

@@ -19,7 +19,20 @@ border-bottom:1px solid #d9d0bf;padding-bottom:.75rem;margin-bottom:1rem}
 .ed-rail article+article,.ed-ledger article+article{border-top:1px solid #d9d0bf}
 .ed-ledger article,.ed-rail article{margin:0;padding:.75rem 0;background:transparent;border:0;border-radius:0}
 .ed-ledger h2,.ed-news h2{margin:.35rem 0 .5rem}
-.ed-news-lead>img{width:100%;height:clamp(8rem,17vw,15rem);object-fit:cover;border-radius:10px}
+.ed-feature{overflow:hidden;border-radius:10px;background:#e9e8dc}
+.ed-feature img{display:block;width:100%;height:clamp(8rem,17vw,15rem);object-fit:cover}
+.ed-feature-copy{padding:.8rem 1rem}
+.ed-feature-copy p{margin:.55rem 0}
+.ed-news-lead article{margin-bottom:.65rem}
+.ed-news-lead article>details{margin-top:.6rem}
+@media(min-width:900px){
+.ed-feature{position:relative;isolation:isolate;display:grid;align-items:end;min-height:19rem}
+.ed-feature img{position:absolute;height:100%;inset:0;z-index:-2}
+.ed-feature::before{content:"";position:absolute;inset:0;z-index:-1;
+background:linear-gradient(180deg,transparent 8%,#112d2380 38%,#112d23 93%)}
+.ed-feature-copy{padding:3rem 1rem .65rem;color:#fffdf4;background:linear-gradient(transparent,#112d23e8 33%)}
+.ed-feature-copy :is(h3,a){color:inherit}
+}
 .ed-news-lead h2,.ed-news-lead h3{font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.15}
 .ed-news .heat-diary{padding:.7rem .9rem;background:#f4efe5;border-top:1px solid #d9d0bf}
 .ed-news .eng-edition-tabs{margin-top:.6rem}
@@ -36,6 +49,9 @@ border-bottom:1px solid #d9d0bf;padding-bottom:.75rem;margin-bottom:1rem}
 .ed-gallery #uk-explore .eng-gallery-card img.industry-art{margin:0;aspect-ratio:auto;height:clamp(68px,7.6vw,88px);width:100%;object-fit:cover;display:block}
 .ed-gallery #uk-explore .eng-anchor{padding:.35rem .65rem;gap:.25rem}
 .ed-gallery #uk-explore .eng-anchor span{font-size:.7rem}
+@media(min-width:900px) and (max-height:900px){
+.ed-gallery #uk-explore .eng-gallery-card img.industry-art{height:79px}
+}
 .ed-gallery #uk-explore .eng-gallery-card h3{font-size:clamp(1.05rem,6cqi,1.45rem)}
 .ed-economy .metrics{margin-top:0}
 .ed-economy .fiscal-chart{margin:.55rem 0}
