@@ -355,19 +355,16 @@ def _policy_timeline(factors):
         ('environmental', 'January 2027', 'FCA reporting periods begin for specified listed issuers', 'January 2027'),
         ('environmental', '2028', 'First reporting under those FCA rules', '2028'),
     )
-    from .mundara_warm import pra_milestone
-
     entries = []
     for key, when, label, date_marker in milestones:
         item = reviewed.get(key)
         if item and item['sources'] and date_marker in item['text']:
             entries.append(f'<li><strong>{e(when)}</strong><br>{_link(_topic_url("forces", key), label)}</li>')
-            if when == 'January 2027' and pra_milestone():
-                entries.append('<li><strong>March 2027</strong><br>'
-                               + _link(BANKING + '?view=forces', 'PRA incident and third-party reporting') + '</li>')
     if not entries:
         return ''
-    return '<aside class="ed-rail"><h3>Policy timetable</h3><ol class="ed-timeline">' + ''.join(entries) + '</ol></aside>'
+    return ('<aside class="ed-rail"><h3>Policy timetable</h3><ol class="ed-timeline">'
+            + ''.join(entries) + '</ol><p>'
+            + _link(BANKING + '?view=forces', 'Banking regulation and reporting') + '</p></aside>')
 
 
 def _country(view, topic=None):

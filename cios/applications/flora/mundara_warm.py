@@ -204,16 +204,6 @@ def _public_front_page(top, primary, preferences, coming, archive, label):
     <p>Publication dates refer to the underlying reports. Browse previous weekly and monthly editions.</p>{primary}{archive_panel}{archive}</details></main>'''
 
 
-def pra_milestone():
-    try:
-        sector = x.PLACES[x.BANKING]
-        facts = x._industry_facts(x.BANKING, sector, x.ECONOMIC_MODELS['banking'], 'forces')
-        item = next((row for row in facts if 'PRA' in row.text and 'March 2027' in row.text), None)
-    except (OSError, ValueError, KeyError):
-        item = None
-    return item
-
-
 def editorial(edition='weekly', story_id=None):
     label, start, end = EDITIONS[edition]
     available = tuple(_stories())
@@ -280,7 +270,12 @@ def editorial(edition='weekly', story_id=None):
                    if x.commercial_navigation() else
                    x._link('/auth/sign-in', 'Sign in to personalise News') if not x.signed_in() else '')
     milestone = ''
-    item = pra_milestone()
+    try:
+        sector = x.PLACES[x.BANKING]
+        facts = x._industry_facts(x.BANKING, sector, x.ECONOMIC_MODELS['banking'], 'forces')
+        item = next((row for row in facts if 'PRA' in row.text and 'March 2027' in row.text), None)
+    except (OSError, ValueError, KeyError):
+        item = None
     if item:
         milestone = '<h3>March 2027 · PRA incident and third-party reporting</h3>' + x.presentation.render(item,compact=True)
     coming = '<div class="heat-diary"><h2>Published timetable</h2>' + milestone + '</div>' if milestone else ''
