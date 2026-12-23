@@ -65,7 +65,7 @@ def directory(topic):
     )
     overview = '<article><h2>Eight technology districts</h2><nav class="district-map" aria-label="Technology districts">' + links + '</nav></article>'
     if not topic:
-        return overview + '<p>' + _link(_topic_url('landscape', 'enterprises', TECH), 'Browse the provider directory') + '</p>'
+        return overview
     providers = [provider for provider in foundation['providers'] if not district or district in provider['memberships']]
     rows = []
     for provider in providers:
@@ -95,9 +95,15 @@ def perspective(path, view, topic):
         extra += '<p>' + x._link('/industries/technology/experience/enterprise?enterprise=arm', 'Detailed Arm company profile') + '</p>'
     if path in {ARM, DEFRA, BT}:
         extra += '<p>Use the topic links to distinguish organisation disclosures from UK context and analytical questions.</p>'
-    main = x._article(title, copy) + '<article><h2>' + ('Qualification steps' if view == 'opportunities' else 'How the parts connect') + '</h2>' + x._flow(*steps) + '</article>' + extra
+    industry_default = path in {TECH, GOV} and topic is None and view in {'landscape', 'inside'}
+    if industry_default and view == 'inside':
+        operations = x.mundara_p41.OPERATIONS.get('technology') if path == TECH else x.mundara_free.GOVERNMENT
+        main = x.mundara_free.operating_sequence(title, operations)
+    else:
+        main = x._article(title, copy) + '<article><h2>' + ('Qualification steps' if view == 'opportunities' else 'How the parts connect') + '</h2>' + x._flow(*steps) + '</article>' + extra
     label = 'UK economic context' if government else 'UK technology context'
-    main += '<article><h2>' + label + '</h2><p>' + escape(item['text']) + '</p><details><summary>Sources and limits</summary><p>' + escape(item['details']) + '</p>' + evidence + '</details></article>'
+    if not industry_default:
+        main += '<article><h2>' + label + '</h2><p>' + escape(item['text']) + '</p><details><summary>Sources and limits</summary><p>' + escape(item['details']) + '</p>' + evidence + '</details></article>'
     desk = x._desk(copy, item['text'], 'The UK evidence does not establish outcomes for the selected organisation.',
                    'A dated disclosure for the named organisation and activity.',
                    'Which source would confirm the next step?', evidence)
@@ -123,3 +129,4 @@ def inquiry(path):
             _article(title, question) + _flow('Confirm scope', 'Check dated evidence', 'Establish buying intent independently') +
             '<p>' + escape(checks) + '</p><p><strong>Research question</strong> · Buyer, budget and award remain unconfirmed.</p><p>' +
             _link(path + '?view=' + view, 'Check the supporting perspective') + '</p></section>')
+
