@@ -159,12 +159,11 @@ def _retained_developments():
     return sorted(items, key=lambda item: item[0]['date'], reverse=True)
 
 
-def _development(row, destination, *, art=None):
+def _development(row, *, art=None):
     published = date.fromisoformat(row['date'])
     copy = (
         f'<time datetime="{published.isoformat()}">{published:%d %B %Y}</time>'
         f'<h3>{e(row["title"])}</h3><p>{e(row["summary"])}</p>'
-        f'<p>{x._link(destination, "Explore the enterprise and its evidence")}</p>'
     )
     if art:
         copy = f'<div class="ed-feature">{x._art(art)}<div class="ed-feature-copy">{copy}</div></div>'
@@ -177,7 +176,7 @@ def _development(row, destination, *, art=None):
     )
 
 
-def _public_front_page(top, primary, preferences, coming, archive, label, available):
+def _public_front_page(coming, edition_archive, label, available):
     # News represents the latest reviewed publications, never the current day
     # merely because this route is the home page. Existing editions and older
     # enterprise developments remain accessible in their archive.
@@ -187,11 +186,10 @@ def _public_front_page(top, primary, preferences, coming, archive, label, availa
         copy = (f'<article><time datetime="{story.published.isoformat()}">{story.published:%d %B %Y} · {e(story.sector)}</time>'
                 f'<h3>{e(story.title)}</h3><p>{e(story.summary)}</p>'
                 f'<p><strong>Why it matters.</strong> {e(STORY_CONTEXT[story.key])}</p>'
-                f'<p>{x._link(story.destination, "Explore connected intelligence")}</p>'
                 f'<details><summary>Source and reporting basis</summary>{story.evidence}</details></article>')
         entries.append((story.published, copy))
-    for row, destination in developments:
-        entries.append((date.fromisoformat(row['date']), _development(row, destination)))
+    for row, _ in developments:
+        entries.append((date.fromisoformat(row['date']), _development(row)))
     entries.sort(key=lambda item: item[0], reverse=True)
     if entries:
         cutoff = entries[0][0]
@@ -203,17 +201,17 @@ def _public_front_page(top, primary, preferences, coming, archive, label, availa
                    '<div class="p41-news-list">' + ''.join(recent) + '</div>')
         if older:
             feature += '<details><summary>Earlier reviewed developments</summary><div class="p41-news-list">' + ''.join(older) + '</div></details>'
-        archive_panel = f'<details><summary>Open the archived edition</summary>{top}</details>'
     else:
         feature = '<p>No eligible reviewed developments are available.</p>'
-        archive_panel = ''
+    editions = ''.join('<li>'+x._link(_edition_url(key), name)+'</li>'
+                       for key, (name, _, _) in edition_archive)
     return f'''<main class="ed-news" id="content" tabindex="-1">
     <header class="ed-news-heading"><div><h1>Mundara Today</h1>
-    <p>Understand the changes that matter</p></div>{preferences}</header>
+    <p>Understand the changes that matter</p></div></header>
     <section id="this-week"><h2>Published developments</h2>{feature}</section>
     {coming}
     <details class="eng-archive"><summary>Intelligence editions · {e(label)}</summary>
-    <p>Publication dates refer to the underlying reports. Browse previous weekly and monthly editions.</p>{primary}{archive_panel}{archive}</details></main>'''
+    <ul>{editions}</ul></details></main>'''
 
 def editorial(edition='weekly', story_id=None):
     label, start, end = EDITIONS[edition]
@@ -230,8 +228,9 @@ def editorial(edition='weekly', story_id=None):
             body += f'<p class="amount">{e(story.value)}</p><p>{e(story.basis)}</p>'
         body += x._article('Why it matters', STORY_CONTEXT[story.key])
         body += f'<details><summary>Source and reporting basis</summary>{story.evidence}</details>'
-        body += '<p>'+x._link(story.destination,'Explore connected intelligence →')+'</p>'
-        body += '<h2>Follow the story</h2>' + x.public_deck(story.connections)
+        # A story is a dated analysis, not another Explore navigation menu.
+        if x.commercial_navigation():
+            body += '<h2>Follow the story</h2>' + x.public_deck(story.connections)
         content = f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{body}</main>'
         return x._document(story.title,_cover(label)+content,'/',warm=True)
     title = 'Monthly archive' if edition in {'monthly','october'} else 'Weekly archive'
@@ -253,8 +252,7 @@ def editorial(edition='weekly', story_id=None):
                    f'<small>{lead.published:%d %b %Y} · {e(lead.sector)}</small><h3 class="heat-title">{e(lead.title)}</h3>'
                    f'<strong class="heat-value">{e(lead.value)}</strong><p>{e(lead.basis)}</p><p>{e(lead.summary)}</p>'
                    '<span>Read the analysis →</span></a>'
-                   f'<p><strong>Why it matters.</strong> {e(STORY_CONTEXT[lead.key])}</p><div class="eng-story-connections">'
-                   +x._link(lead.destination,'Explore connected intelligence')+'</div></article>')
+                   f'<p><strong>Why it matters.</strong> {e(STORY_CONTEXT[lead.key])}</p></article>')
         supporting = ''.join(_story_tile(row,edition) for row in secondary)
         if not secondary:
             related = []
@@ -278,8 +276,7 @@ def editorial(edition='weekly', story_id=None):
                     + '</p><h3>Buying milestones</h3><p>'
                     + x._link(OPPORTUNITIES+'?tab=buying', 'Inspect the buying evidence coverage') + '</p></section>')
     preferences = (x._link(PROFILE+'?section=display', 'Configure news preferences')
-                   if x.commercial_navigation() else
-                   x._link('/auth/sign-in', 'Sign in to personalise News') if not x.signed_in() else '')
+                   if x.commercial_navigation() else '')
     milestone = ''
     try:
         sector = x.PLACES[x.BANKING]
@@ -296,7 +293,7 @@ def editorial(edition='weekly', story_id=None):
         for key, (name, _, _) in edition_archive
     )+'</ul></details>'
     if edition == 'weekly' and not x.signed_in():
-        body = _public_front_page(top, primary, preferences, coming, archive, label, available)
+        body = _public_front_page(coming, edition_archive, label, available)
         return x._document('Mundara Today', body, '/', warm=True)
     body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
     <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{preferences}</div>
@@ -346,8 +343,9 @@ def country_heading(path, name, current, *, banner='', editorial=False):
     links = ''.join(x._link(path + query, label, key == current) for key, query, label in routes)
     coverage = x._link(path + '?topic=coverage', 'Explainability & Coverage', current == 'coverage')
     navigation = f'<nav class="warm-tabs" aria-label="{e(name, quote=True)} navigation">{links}</nav>'
-    methodology = f'<nav class="country-secondary" aria-label="Coverage and methodology">{coverage}</nav>'
-    trail = x._link('/', 'Home') + ' <span aria-hidden="true">/</span> Explore'
+    methodology = (f'<nav class="country-secondary" aria-label="Coverage and methodology">{coverage}</nav>'
+                   if x.commercial_navigation() else '')
+    trail = ''
     return x.mundara_p41.industry_header(path, x.PLACES[path], trail, navigation, methodology)
 
 
@@ -367,14 +365,14 @@ def gallery(selection):
     def options(values, current):
         return ''.join(f'<option value="{e(key,quote=True)}"{" selected" if key==current else ""}>{e(label)}</option>' for key,label in values)
 
-    toolbar = f"""<div class="eng-gallery-toolbar"><h2>Industry landscape</h2>
+    toolbar = f"""<div class="eng-gallery-toolbar">
     <form class="eng-gallery-controls" action="{GALLERY}">
     <label>Find an industry<input name="find" maxlength="80" value="{e(find,quote=True)}"></label>
     <details class="gallery-refine"{" open" if domain or coverage else ""}><summary>More filters</summary><div><label>Economic domain<select name="domain">{options([('', 'All domains')]+[(d,d) for d in sorted({r[2] for r in rows})],domain)}</select></label>
     <label>Coverage<select name="coverage">{options((('','All coverage'),('developed','Reference experiences'),('planned','Planned')),coverage)}</select></label></div></details>
     <button type="submit">Apply filters</button>{x._link(GALLERY, "Clear filters") if find or domain or coverage else ""}</form></div>"""
     sections = []
-    for status, heading in (('developed','Developed reference industries'),('planned','Planned coverage')):
+    for status, heading in (('developed','Industry landscape'),('planned','Planned coverage')):
         cards = []
         for key,title,group,kind,description in displayed:
             if kind != status:
@@ -385,8 +383,9 @@ def gallery(selection):
                 image = f'<img class="industry-art" src="/mundara/art/{art}" alt="">'
                 info = f'{image}<div class="eng-domain-label">{e(group)}</div><h3>{e(title)}</h3><p>{e(description)}</p>'
                 tag = f'<a class="eng-gallery-card" href="{e(route,quote=True)}">{info}</a>' if route else f'<div class="eng-gallery-card">{info}</div>'
-                anchor_html = x._link(anchor_route,anchor) if anchor_route else e(anchor)
-                cards.append(f'<article class="eng-industry-tile">{tag}<div class="eng-anchor">{anchor_html}<span>{e(note)}</span></div></article>')
+                # One tile, one destination. Reference enterprises are reached
+                # from the industry's Enterprises tab, not a second tile link.
+                cards.append(f'<article class="eng-industry-tile">{tag}</article>')
             else:
                 cards.append(f'<article class="eng-industry-tile is-planned"><div class="eng-gallery-card"><div class="eng-domain-label">{e(group)} · Planned</div><h3>{e(title)}</h3><p>{e(description)}</p><small>Research not yet developed</small></div></article>')
         if cards:
@@ -462,13 +461,13 @@ def fiscal_summary():
     row = observations().get('deficit')
     if not row:
         return ('<aside class="ed-rail"><h3>Public finances</h3>'
-                + x._link(_fiscal_url(), 'Explore fiscal history') + '</aside>')
+                + x._link(_fiscal_url(), 'Fiscal history') + '</aside>')
     values, source = row
     return ('<aside class="ed-rail"><h3>Public finances</h3>' + _fiscal_chart(measure, values)
             + f'<details><summary>Source and reporting basis</summary><p>{e(measure.definition)} '
             f'ONS series {e(measure.series)} · {e(source["publication_date"])}.</p>'
             + x._link(source['url'], source['title']) + '</details><p>'
-            + x._link(_fiscal_url(), 'Explore fiscal history') + '</p></aside>')
+            + x._link(_fiscal_url(), 'Fiscal history') + '</p></aside>')
 
 
 def _fiscal_history(selected):
