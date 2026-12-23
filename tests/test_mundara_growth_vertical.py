@@ -306,7 +306,7 @@ def test_ie2_enterprise_scenarios_keep_commercial_and_source_boundaries(web, act
     assert 'Income grew faster than operating costs' in web(lloyds, authenticated=False)[1]
     assert 'Holidays earned a higher headline margin' in web(easyjet, authenticated=False)[1]
     news = web('/', authenticated=False)[1]
-    assert 'Developments in the retained research' in news
+    assert '<h2>Published developments</h2>' in news
     assert 'easyJet reports wider automated disruption recovery' in news
     samples = (
         ('lloyds', '60,000 GBP gross effort equivalent'),

@@ -92,3 +92,18 @@ P2 is based on IE2 `c82d162f04de9a82c1ddda84f83b7f2c88c3c3d4`. P1’s three publ
 | Basic, Professional and legacy routes | Keeps public deep links, source evidence and existing protected actions. No new subscriptions, entitlements, billing or permission changes. No IE2 Foresight, Discover, Shape, Pursue, Close, Pipeline or authentication changes. | Basic and Professional packaging remain future product decisions. |
 
 The public ratios and News additions disappear if their source is withdrawn. Older available routes, source disclosures and eligible independent comparisons are preserved. The only removed material is duplicated editorial tiles and compulsory generic visitor commentary. Country fiscal history remains available by its existing route and from Economy. No prototype fact has been promoted.
+
+### P4 public Editorial Desk
+
+P3 (#785) is accepted in principle. P4 applies its executive-level Free standard to the four existing public calibration routes. News, Explore and Sign in remain the public primary navigation. Economy, Industries and What’s changing remain the UK navigation. Existing Twin labels, access, evidence and deep links carry forward while the deeper Inside journey is designed. [P3 proposal](https://github.com/rdidale-jpg/CIOS/pull/785)
+
+V1 Concept A supplies the Editorial Desk hierarchy, compact illustrated gallery and source-linked economic and policy views. Concept B’s exposure matrix and analytical workspace patterns are candidates for Basic Inside and Professional analysis using the same presentation language and governed intelligence. Exposure requires comparable evidence for each sector. The next increment is detailed Inside and My Intelligence. The final tier placement of existing public Inside material, entitlement mapping and alert delivery remain decisions for that increment. P4 grants no new authority.
+
+| Surface | Treatment of existing intelligence |
+| --- | --- |
+| News | Lead with dated, eligible developments and a published milestone. Retain archived editions, comparisons, story links and source disclosures. |
+| UK Economy | Pair existing ONS output measures and the production, income and demand explanation with eligible public-sector borrowing. Retain SIC breakdowns, fiscal series and sources. |
+| UK Industries | Keep the six illustrated industry-to-enterprise journeys, search, filters and planned coverage. Compress the gallery artwork and card layout. |
+| UK What’s changing | Keep the current evidence and uncertainties, with a timeline for evidenced milestones and linked policy context. The Concept B exposure matrix remains deferred. |
+
+Release rollback is an application-only return to the P2 baseline. This change introduces no storage migration.
