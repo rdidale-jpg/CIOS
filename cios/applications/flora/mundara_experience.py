@@ -357,8 +357,7 @@ def _policy_timeline(factors):
     if not entries:
         return ''
     return ('<aside class="ed-rail"><h3>Policy timetable</h3><ol class="ed-timeline">'
-            + ''.join(entries) + '</ol><p>'
-            + _link(BANKING + '?view=forces', 'Banking regulation and reporting') + '</p></aside>')
+            + ''.join(entries) + '</ol></aside>')
 
 
 def _country(view, topic=None):
@@ -366,6 +365,8 @@ def _country(view, topic=None):
     growth = data['growth']
     districts = sorted(data['districts'], key=lambda row: row['weight_per_thousand'], reverse=True)
     evidence = _sources(data['sources']) + '<p>' + _link('/visual-v2?market=GB', 'Full national accounts view') + '</p>'
+    if not signed_in():
+        evidence += '<p>' + _link(ROOT+'?topic=coverage', 'Explainability & Coverage') + '</p>'
     if view == 'landscape':
         from . import leadership_agenda as agenda
         if agenda.fingerprint(data) != agenda._pins().get('existing_economy'):
@@ -791,10 +792,9 @@ def _section_links(path, place, view):
 
 
 def _context_heading(path, place, view, topic=None):
-    crumbs = [('Home', '/'), ('United Kingdom', ROOT)]
-    if place.parent and place.parent != ROOT:
-        crumbs.append((PLACES[place.parent].title, place.parent))
-    # Title supplies the current subject: do not repeat it in the breadcrumb.
+    # The primary Explore link already returns to the country. Only a deeper
+    # enterprise needs its immediate industry parent, not a second Home link.
+    crumbs = [(PLACES[place.parent].title, place.parent)] if place.parent and place.parent != ROOT else []
     trail = ' <span aria-hidden="true">/</span> '.join(_link(url, label) for label, url in crumbs)
     choices = list(mundara_free.TWIN_TABS.items())
     industry = place.parent == ROOT
@@ -818,7 +818,6 @@ def _p41_special(path, place, view, topic):
     slug = path.rsplit('/', 1)[-1]
     if topic == 'enterprises':
         main = mundara_p41.directory(path)
-        context = ''
     else:
         main = mundara_p41.forces(slug)
         # Keep the existing scoped Factory projection. It remains separate from
@@ -828,14 +827,7 @@ def _p41_special(path, place, view, topic):
             change = commercial_change('lloyds', view, headers)
             if change:
                 main += '<details><summary>Reviewed Lloyds strategic evidence</summary>' + change + '</details>'
-        side = ''.join(_link(url, label) for url, label in _section_links(path, place, view))
-        context = ('<details class="public-context"><summary>Explore related strategic evidence</summary>'
-                   f'<nav class="public-subnav" aria-label="Related intelligence">{side}</nav></details>')
-    suffix = '?view=landscape&topic=enterprises' if topic == 'enterprises' else '?view=forces'
-    switches = ''.join('<li>' + _link(route + suffix, label, route == path) + '</li>' for label, route, _ in INDUSTRIES)
-    context += ('<details class="public-context place-switcher"><summary>Explore another industry</summary>'
-                '<ul>' + switches + '</ul></details>')
-    return _document(place.title, heading + context +
+    return _document(place.title, heading +
                      f'<main class="centre public-main" id="content" tabindex="-1">{main}</main>', ROOT, warm=True)
 
 
@@ -963,23 +955,6 @@ def render(path, view='landscape', topic=None):
             from .mundara_research_request import PATH as RESEARCH
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
-    if place.parent == ROOT and view == 'inside' and topic is None:
-        anchor, name, _ = mundara_p41.ANCHORS[path.rsplit('/', 1)[-1]]
-        main += '<p class="p41-example">' + _link(path + '/' + anchor + '?view=inside', 'Explore ' + name + ' operating evidence') + '</p>'
-    back = view + ('.'+topic if topic else '')
-    links = {'tools':path+'?'+urlencode({'view':'tools','back':back})}
-    side = ''.join(_link(url, label, topic is not None and url == _topic_url(view, topic, path))
-                   for url, label in _section_links(path, place, view))
-    sector = place.parent if place.enterprise else path
-    sector_links = ''.join('<li>' + _link(route + '?view=' + view, label, route == sector) + '</li>'
-                           for label, route, _ in INDUSTRIES)
-    switcher = ('<details class="place-switcher"><summary>Explore another industry</summary>'
-                '<ul>' + sector_links + '</ul></details>') if path != ROOT else ''
-    tools_panel = ''
-    if commercial_navigation():
-        tools_panel = ('<details><summary>Tools Library</summary><p>'
-                       + _link(links['tools'], 'Open contextual Tools Library')
-                       + '</p><p>' + _link('/macro?market=GB', 'UK macro context') + '</p></details>')
     if not signed_in():
         if path == ROOT:
             current = 'economy' if view in {'inside', 'landscape'} else view
@@ -995,19 +970,27 @@ def render(path, view='landscape', topic=None):
             opening = mundara_free.opening(path, view)
             if (path, view) not in {(AVIATION, 'landscape'), (AVIATION, 'inside'), (BANKING, 'landscape'), (BANKING, 'inside'), (connected.GOV, 'inside')}:
                 main = opening + main
-        open_topics = ' open' if topic is not None and (path != ROOT or topic != 'economy') else ''
-        context = (f'<details class="public-context"{open_topics}><summary>Topics and related places</summary>'
-                   f'<nav class="public-subnav" aria-label="Related intelligence">{side}</nav>{switcher}</details>')
-        return _document(place.title, heading + context +
+        # Public perspectives start with the intelligence, not a collection
+        # of extra navigation. Deep-link selectors remain valid in the router.
+        return _document(place.title, heading +
                          f'<main class="centre public-main" id="content" tabindex="-1">{subject}{main}{desk}</main>',
                          ROOT, warm=True)
+    back = view + ('.'+topic if topic else '')
+    links = {'tools':path+'?'+urlencode({'view':'tools','back':back})}
+    side = ''.join(_link(url, label, topic is not None and url == _topic_url(view, topic, path))
+                   for url, label in _section_links(path, place, view))
+    tools_panel = ''
+    if commercial_navigation():
+        tools_panel = ('<details><summary>Tools Library</summary><p>'
+                       + _link(links['tools'], 'Open contextual Tools Library')
+                       + '</p><p>' + _link('/macro?market=GB', 'UK macro context') + '</p></details>')
     if path == ROOT:
         current = 'economy' if view == 'landscape' else view
         heading = mundara_warm.country_heading(path, place.title, current)
     else:
         heading = _context_heading(path, place, view, topic)
     body = f"""{heading}<div class="shell">
-    <aside class="left" aria-label="Context"><h2>Related intelligence</h2><nav aria-label="Related intelligence">{side}</nav>{switcher}{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
+    <aside class="left" aria-label="Context"><h2>Related intelligence</h2><nav aria-label="Related intelligence">{side}</nav>{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
     <main class="centre" id="content" tabindex="-1"><p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
     {desk}</div>"""
     return _document(place.title, body, ROOT, warm=True)
