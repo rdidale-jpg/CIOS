@@ -821,6 +821,13 @@ def _p41_special(path, place, view, topic):
         context = ''
     else:
         main = mundara_p41.forces(slug)
+        # Keep the existing scoped Factory projection. It remains separate from
+        # the public analysis and uses its original authority and Source gates.
+        if path == BANKING and (headers := _NAV_HEADERS.get()) is not None:
+            from .memory.commercial_views import commercial_change
+            change = commercial_change('lloyds', view, headers)
+            if change:
+                main += '<details><summary>Reviewed Lloyds strategic evidence</summary>' + change + '</details>'
         side = ''.join(_link(url, label) for url, label in _section_links(path, place, view))
         context = ('<details class="public-context"><summary>Explore related strategic evidence</summary>'
                    f'<nav class="public-subnav" aria-label="Related intelligence">{side}</nav></details>')
