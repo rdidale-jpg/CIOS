@@ -107,3 +107,57 @@ V1 Concept A supplies the Editorial Desk hierarchy, compact illustrated gallery 
 | UK What’s changing | Keep the current evidence and uncertainties, with a timeline for evidenced milestones and linked policy context. The Concept B exposure matrix remains deferred. |
 
 Release rollback is an application-only return to the P2 baseline. This change introduces no storage migration.
+
+
+## P4.1 — Beautiful simplicity and editorial coherence
+
+Owner feedback on live P4 (23 December 2026) identified inconsistent navigation,
+oversized subject banners, repeated navigation and evidence, missing industry
+enterprise navigation, and news-like strategic views. P4.1 treats these as one
+shared experience change, not six separately designed pages.
+
+| View | Question | Content contract |
+|---|---|---|
+| News | What happened? | Chronological reviewed releases, explicit latest publication date and earlier material in the archive; no implied live refresh |
+| UK Economy / Industry Overview | What does it look like today? | Scoped scale, structure, performance, economics and available comparable facts |
+| How it works | How is value created? | Industry operating sequence, operational constraints and relevant organisation example; commercial detail disclosed separately |
+| Enterprises | Who participates? | Distinct landscape selector, connected native reference Twins and eligible identified participants; no inferred ranking or unsupported participant completeness |
+| What's changing | What is shaping tomorrow? | Six structural PESTLE lenses, explicitly analytical SWOT hypotheses, evidence/limits and future questions, not a replay of News |
+
+All six developed industries share the compact subject header and persistent
+Mundara global mast. The existing public and authorised navigation guards remain
+the authority. The new Enterprises tab uses the **existing landscape view and
+validated `topic=enterprises` selector**; no new write endpoint, entitlement or
+protected-data route was introduced. The old Technology provider directory URL,
+Energy enterprise selector, industry and company deep links, detailed related
+topics, commercial tools and Growth permissions remain reachable through their
+existing routes. The product's read-only enterprise roster reuses the existing
+public identity/taxonomy and eligible evidence owners. It deliberately does not
+invent profiles for unresearched operators.
+
+The economic dashboard reuses the current-revision fiscal owner for nominal GDP,
+expenditure, taxes, debt and borrowing, alongside existing real GDP growth/GVA.
+It keeps the distinct bases, periods and stock/flow distinctions visible. Current
+inflation, labour-market and like-for-like real-growth histories remain evidence
+gaps, not manufactured values. Earlier News stories are discoverable in their
+archive with their original source and period. No December news acquisition is
+claimed.
+
+Sector PESTLE and SWOT text is explicitly a mechanism/hypothesis layer, not a
+canonical forecast or enterprise buying assertion. Evidence is rendered through
+the existing eligible claim, company/regulated-investment or public organisation
+projections and remains scope/period qualified. Remaining factor gaps are labelled;
+a withdrawn revision does not become a new observation via a SWOT statement.
+Country political and social forces use the existing UK macro owner. Full
+market-wide coverage and matched competitor comparisons are not implied merely
+by the existence of a directory or reference company.
+
+**Release acceptance:** Exercise all six industry Overview → How it works →
+Enterprises → What's changing journeys in Chromium and WebKit at desktop, both
+iPad orientations and mobile; assert the primary header remains fixed on scroll,
+compact subject identity, no horizontal overflow, visible selected tabs, native
+enterprise links, six PESTLE factors, SWOT, no repeated news headline, and
+anonymous commercial access denial. Existing HTTP tests also cover the legacy
+deep links, evidence withdrawal, public access and selector boundaries. Physical
+iPad usability is owner acceptance; no subscription, source-lifecycle changes,
+new market research, or P5 delivery are in this increment.
