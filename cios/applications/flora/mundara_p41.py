@@ -108,10 +108,11 @@ ANCHORS = {
 
 
 def industry_header(path, place, trail, tabs, coverage=''):
-    """One identity block: compact art, breadcrumb, title and visible tabs."""
+    """One identity block: compact art, title, optional enterprise parent and visible tabs."""
     from .mundara_experience import _art
+    parent = f'<nav class="p41-crumbs" aria-label="Parent industry">{trail}</nav>' if trail else ''
     return (f'<header class="p41-context"><div class="p41-subject">{_art(place.art)}'
-            f'<div class="p41-identity"><nav class="p41-crumbs" aria-label="Economic world">{trail}</nav>'
+            f'<div class="p41-identity">{parent}'
             f'<h1>{e(place.title)}</h1></div>{coverage}</div>{tabs}</header>')
 
 
