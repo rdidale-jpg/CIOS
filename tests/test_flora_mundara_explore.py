@@ -72,6 +72,9 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             forces = request(experience.ROOT + '?view=forces')[2]
             assert b'Forces shaping the UK' in forces and b'Policy timetable' in forces
             assert b'Evidence and limits' in forces
+            assert b'The strategic shifts' in forces
+            assert b'class="p43-evidence"' in forces
+            assert b'Trace infrastructure dependencies' not in economy
             assert experience.ROOT + '?view=forces&topic=environmental' in Links(forces).hrefs
             assert request('/mundara/opportunities?tab=pipeline')[0] == 403
             assert b'invitation only' in request('/auth/register')[2]
@@ -182,10 +185,21 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 assert b'<h2>Published developments</h2>' not in strategic
                 assert b'<h2>Future outlook</h2>' in strategic
                 assert strategic.count(b'class="p41-force"') == 6
+                assert b'class="p43-shifts"' in strategic and b'class="p43-evidence"' in strategic
+                assert b'Evidence and limitations' in strategic
+                assert strategic.count(b'<strong>Watch:</strong>') == 6
+                opening = request(industry)[2]
+                for label in (b'Explore UK Digital Sector economics', b'Compare providers in detail',
+                              b'Trace infrastructure dependencies', b'>Inspect evidence</a>'):
+                    assert label not in opening
+
                 assert request(industry + '?view=inside&topic=enterprises')[0] == 403
                 status, _, detail = request(enterprise + '?view=opportunities&topic=qualification')
                 assert status == 403 and b'Buyer, budget and award remain unconfirmed' not in detail
                 assert request(enterprise + '?view=tools&back=opportunities.qualification')[0] == 403
+            assert request(connections.TECH + '?topic=economics')[0] == 200
+            assert request('/industries/technology/experience/participants')[0] == 200
+            assert b'class="p43-districts"' in request(connections.TECH)[2]
             directory = request(connections.TECH + '?topic=frontier')[2]
             assert f'href="{connections.ARM}"'.encode() in directory
             legacy = '/industries/technology/experience/operating-model'
@@ -226,6 +240,9 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Story unavailable' in blocked and '£3.722bn'.encode() not in blocked
             lifecycle_path().write_text('invalid lifecycle')
             assert '£28.1bn'.encode() not in request(experience.GRID + '?view=forces')[2]
+            withdrawn = request(experience.ENERGY + '?view=forces')[2]
+            assert '£28.1bn'.encode() not in withdrawn and b'class="p43-reported"' not in withdrawn.split(b'<main', 1)[1]
+            assert b'Evidence gap' in withdrawn
         finally:
             server.shutdown()
             thread.join()

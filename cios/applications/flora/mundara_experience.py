@@ -207,7 +207,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
-    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
+    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
     <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
     </header><div class="frame">{body}</div></body></html>"""
 
@@ -353,7 +353,7 @@ def _policy_timeline(factors):
     for key, when, label, date_marker in milestones:
         item = reviewed.get(key)
         if item and item['sources'] and date_marker in item['text']:
-            entries.append(f'<li><strong>{e(when)}</strong><br>{_link(_topic_url("forces", key), label)}</li>')
+            entries.append(f'<li><strong>{e(when)}</strong><br>{e(label)}</li>')
     if not entries:
         return ''
     return ('<aside class="ed-rail"><h3>Policy timetable</h3><ol class="ed-timeline">'
@@ -367,6 +367,8 @@ def _country(view, topic=None):
     evidence = _sources(data['sources']) + '<p>' + _link('/visual-v2?market=GB', 'Full national accounts view') + '</p>'
     if not signed_in():
         evidence += '<p>' + _link(ROOT+'?topic=coverage', 'Explainability & Coverage') + '</p>'
+        if view == 'landscape' and topic == 'economy':
+            evidence += '<p>' + _link(ROOT+'?view=inside&topic=infrastructure', 'Infrastructure dependencies') + '</p>'
     if view == 'landscape':
         from . import leadership_agenda as agenda
         if agenda.fingerprint(data) != agenda._pins().get('existing_economy'):
@@ -404,8 +406,8 @@ def _country(view, topic=None):
             ('Demand', 'Consumption, investment, government spending and exports determine demand. Imports serve demand without adding UK output.'),
         ))}
         <article><h2>Public finances and shared infrastructure</h2>
-        <p>Use the fiscal series for comparable annual spending, taxes, debt and borrowing. Debt is a stock. Spending and borrowing are flows.</p>
-        <div class="warm-links">{_link(ROOT+'?view=inside&topic=infrastructure', 'Trace infrastructure dependencies')}</div></article>
+        <p>Use the fiscal series for comparable annual spending, taxes, debt and borrowing. Debt is a stock. Spending and borrowing are flows. Energy and connectivity can constrain delivery at a specific site.</p></article>
+        {("<p>" + _link(ROOT+"?view=inside&topic=infrastructure", "Infrastructure dependencies") + "</p>") if signed_in() else ""}
         <details><summary>All industry contributions</summary>{_output_rows(districts)}</details>"""
         desk = ('The output base is broad and recent growth was services-led.', 'Sector mix gives a better starting point for commercial questions than the national average.',
                 'The GDP growth period and GVA structure year differ. Broad sectors are wider than the industry twins.',
@@ -424,14 +426,32 @@ def _country(view, topic=None):
         desk = ('Growth and resilience pressures reach different enterprises through different channels.', 'A capacity bottleneck and a demand shortfall imply different commercial responses.',
                 'An aggregate movement establishes no enterprise impact.', 'Policy timing and actual capacity evidence.', 'Which dependency would first constrain delivery?')
         if not signed_in():
-            main = ('<section aria-label="PESTLE analysis"><h2>PESTLE · External forces</h2>'
+            shifts = (
+                ('Demand and growth', 'Sector mix determines how changes in aggregate demand translate into individual business performance.'),
+                ('Capacity and resilience', 'Infrastructure, skills and technology can constrain delivery even when demand exists.'),
+                ('Policy and obligations', 'Timing, scope and accountable bodies determine which requirements actually affect a service.'),
+            )
+            cards = ''.join(
+                f'<article class="p41-force"><p class="p41-factor">{e(visual_v2.FACTORS[key][0])}</p>'
+                f'<h3>{e(item["title"])}</h3><p>{e(item["text"])}</p></article>'
+                for key, item in factors)
+            support = ''.join(
+                f'<section><h3>{e(visual_v2.FACTORS[key][0])}</h3><p>{e(item["effect"])}</p>'
+                f'<p>{e(item["details"])}</p>{_sources(item["sources"])}'
+                f'<p>{_link(_topic_url("forces", key), "Detailed " + visual_v2.FACTORS[key][0].lower() + " context")}</p></section>'
+                for key, item in factors)
+            main = (mundara_p41.strategic_brief(shifts)
+                    + '<section class="p43-pestle" aria-label="PESTLE analysis"><h2>PESTLE · External forces</h2>'
                     '<p>Reviewed UK context, not an inference about a particular industry or company.</p>'
-                    '<div class="ed-columns"><div class="ed-ledger">' + main + '</div>'
-                    + _policy_timeline(factors) + '</div></section>'
-                    '<section><h2>Future outlook</h2><ul><li>Will real growth broaden across the economy?</li>'
+                    f'<div class="p41-force-grid">{cards}</div></section>'
+                    '<div class="p43-country-outlook"><section class="p43-outlook"><h2>Future outlook</h2>'
+                    '<ul><li>Will real growth broaden across the economy?</li>'
                     '<li>Where do infrastructure or skills constrain delivery?</li>'
-                    '<li>Which obligations are effective, and what are the measured outcomes?</li></ul></section>')
-            return 'Forces shaping the UK', main, _desk(*desk, evidence)
+                    '<li>Which obligations are effective, and what are the measured outcomes?</li></ul></section>'
+                    + _policy_timeline(factors) + '</div>'
+                    '<details class="p43-evidence"><summary>Evidence and limits</summary>'
+                    + support + '<section><h3>National accounts</h3>' + evidence + '</section></details>')
+            return 'Forces shaping the UK', main, '' 
         return 'What is changing the UK?', main, _desk(*desk, evidence)
 
     if view == 'inside':
@@ -727,12 +747,12 @@ def _energy(path, view, topic=None):
     title = 'Where National Grid is investing' if enterprise else 'How network investment becomes capacity'
     if view == 'forces':
         title = 'Funding and delivery are different milestones'
-        main = _policy(policy) + _flow('Regulatory allowance', 'Network delivery', 'Available connections')
+        main = _policy(policy, evidence_jump=signed_in() or topic is not None) + _flow('Regulatory allowance', 'Network delivery', 'Available connections')
     elif view == 'inside':
         title = 'Transmission and distribution'
         if enterprise:
             main = _article(title, 'Transmission moves electricity across the high-voltage network. Local distribution connects it to homes and businesses. The two regulated activities have different delivery constraints.')
-            main += _flow('Power enters the network', 'Transmission carries it across regions', 'Distribution connects customers') + _company(company)
+            main += _flow('Power enters the network', 'Transmission carries it across regions', 'Distribution connects customers') + _company(company, evidence_jump=signed_in() or topic is not None)
         else:
             main = mundara_free.operating_sequence('From network planning to usable connections', mundara_p41.OPERATIONS['energy'])
     elif view == 'opportunities':
@@ -740,7 +760,7 @@ def _energy(path, view, topic=None):
         main = _article(title, 'Match a customer’s location and timetable to a named network project. Verify the operator, connection date and any public procurement before treating the dependency as a buying signal.')
         main += _flow('Identify the site', 'Check the network milestone', 'Confirm buying intent separately')
     else:
-        main = _company(company)
+        main = _company(company, evidence_jump=signed_in() or topic is not None)
     if topic == 'allowance':
         return 'Regulatory allowance', _policy(policy) + evidence, _desk(
             'The allowance applies to specified Great Britain activities.', 'Allowances and delivery milestones answer different questions.',
@@ -819,7 +839,7 @@ def _p41_special(path, place, view, topic):
     if topic == 'enterprises':
         main = mundara_p41.directory(path)
     else:
-        main = mundara_p41.forces(slug)
+        main = mundara_p41.forces(slug, editorial=not signed_in())
         # Keep the existing scoped Factory projection. It remains separate from
         # the public analysis and uses its original authority and Source gates.
         if path == BANKING and (headers := _NAV_HEADERS.get()) is not None:
@@ -855,7 +875,10 @@ def render(path, view='landscape', topic=None):
             if path == connected.GOV:
                 context.append(('UK Fiscal History', ROOT+'?topic=fiscal', 'Compare national receipts, spending, debt and borrowing'))
             if context:
-                main += '<h2>Economic context</h2>' + _deck(context)
+                if path == connected.GOV and not signed_in():
+                    main += '<details><summary>UK public spending and receipts</summary>' + _deck(context) + '</details>'
+                else:
+                    main += '<h2>Economic context</h2>' + _deck(context)
     elif place.parent == connected.TECH and path != connected.ARM:
         from .mundara_suppliers import perspective
         title, main, desk = perspective(path.rsplit('/', 1)[-1], view, topic)

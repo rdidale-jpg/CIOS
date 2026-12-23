@@ -108,7 +108,7 @@ ANCHORS = {
 
 
 def industry_header(path, place, trail, tabs, coverage=''):
-    """One identity block: compact art, title, optional enterprise parent and visible tabs."""
+    """One identity block: illustrated subject, optional enterprise parent and visible tabs."""
     from .mundara_experience import _art
     parent = f'<nav class="p41-crumbs" aria-label="Parent industry">{trail}</nav>' if trail else ''
     return (f'<header class="p41-context"><div class="p41-subject">{_art(place.art)}'
@@ -145,7 +145,10 @@ def directory(path):
                 f'<li>{x._link(route, provider["label"])} · <small>{status}</small></li>')
         directory_body = '<section><h2>Technology providers by primary district</h2>' + ''.join(
             f'<details><summary>{e(connected.LABELS.get(group, group))} · {len(rows)}</summary>'
-            f'<ul>{"".join(rows)}</ul></details>' for group, rows in sorted(groups.items())) + '</section>'
+            f'<ul>{"".join(rows)}</ul>'
+            + (f'<p>{e(connected.DESCRIPTIONS[group])} {x._link(x._topic_url("landscape", group, path), "District evidence and scope")}</p>'
+               if group in connected.LABELS and group in connected.DESCRIPTIONS else '')
+            + '</details>' for group, rows in sorted(groups.items())) + '<details><summary>Provider comparisons</summary><p>' + x._link('/industries/technology/experience/participants', 'Provider comparison by disclosed scope') + '</p></details></section>'
     if slug == 'central-government':
         rows = {row['id']:row for row in published_evidence('defra')}
         if row := rows.get('defra-water'):
@@ -176,8 +179,9 @@ def contextual_evidence(slug):
     from . import mundara_experience as x
     from . import mundara_twin_analysis as analysis
     from .supabase_identity import public_read
+    from .mundara_twin_evidence import published_evidence
 
-    evidence = {}
+    evidence, headline = {}, ""
     with public_read():
         if slug in {'banking', 'aviation'}:
             source_topics = (('Economic', 'finance'), ('Social', 'market'),
@@ -195,11 +199,16 @@ def contextual_evidence(slug):
                     if item.text not in seen and x.presentation.eligible(item):
                         seen.add(item.text)
                         statements.append(x.presentation.render(item, compact=True))
+                        if factor == 'Economic' and not headline and item.semantic_type == 'reported':
+                            headline = f'{item.text} ({item.period})'
                 if statements:
                     evidence[factor] = ''.join(statements)
         elif slug == 'energy':
             _, policy = x.investment(public=True)
-            evidence['Political'] = x._policy(policy) + x._evidence(None, policy, public=True)
+            if policy:
+                evidence['Political'] = x._policy(policy, evidence_jump=False) + x._evidence(None, policy, public=True)
+                headline = (f'£{policy[3]/1000:.1f}bn upfront RIIO-3 funding for Great Britain electricity transmission, '
+                            'gas transmission and gas distribution, 2026–31; not commissioned capacity.')
         else:
             names = {
                 'technology': ('arm', {'Economic': ('arm-revenue', 'arm-demand'), 'Technological': ('arm-silicon',)}),
@@ -211,28 +220,107 @@ def contextual_evidence(slug):
                 proof = analysis.organisation_evidence(entity, ('finance', 'market', 'strategy', 'technology', 'operations'), identifiers=ids)
                 if proof:
                     evidence[factor] = '<p>Named enterprise example; not an industry-wide result.</p>' + proof
+            lead_id = {'technology': 'arm-demand', 'central-government': 'defra-flood',
+                       'telecommunications': 'bt-cash'}[slug]
+            lead = next((row for row in published_evidence(entity) if row['id'] == lead_id), None)
+            if lead:
+                # Existing source-bound facet title and explicit named reporting scope.
+                label = {'arm': 'Arm', 'defra': 'Environment Agency', 'bt': 'BT Group'}[entity]
+                headline = f'{label}: {lead["title"]}. {lead["perimeter"]} · {lead["period"]}.'
             if slug == 'technology':
-                from .mundara_r2_economics import render as economics
-                evidence['Technological'] = (economics('forces') + evidence.get('Technological', ''))
-    return evidence
+                from .mundara_r2_economics import SUBJECT, render as economics
+                if any(row['topic'] in {'strategy', 'technology', 'market'}
+                       for row in published_evidence(SUBJECT, include_r2=True)):
+                    evidence['Technological'] = economics('forces') + evidence.get('Technological', '')
+    return evidence, headline
 
 
-def forces(slug):
-    evidence = contextual_evidence(slug)
-    cards = []
+# Original editorial synthesis of the mechanisms above; not assertions of a
+# trend, relative importance, a purchase decision or verified future outcome.
+SHIFTS = {
+    'banking': (
+        ('Funding and credit quality', 'The balance between deposit costs, asset repricing and losses determines whether income becomes profit.'),
+        ('Digital service and resilience', 'Automation only creates durable value when it improves service without weakening controls.'),
+        ('Capital and climate exposure', 'Capital requirements and borrower exposure shape which lending can be sustained.'),
+    ),
+    'aviation': (
+        ('Margin and fleet productivity', 'Fuel, labour and financing pressure make yield and aircraft utilisation inseparable.'),
+        ('Operational intelligence', 'Better planning and disruption recovery may release capacity without more aircraft; safety assurance remains essential.'),
+        ('Decarbonisation economics', 'Alternative fuel obligations, availability and cost can change the economics of routes and fleets.'),
+    ),
+    'energy': (
+        ('Funded capacity versus delivered capacity', 'A regulatory allowance is not a commissioned connection; delivery timing governs usable power.'),
+        ('Demand and flexibility', 'Electrification and local demand may change which combinations of networks and flexibility make economic sense.'),
+        ('Delivery and resilience', 'Capital cost, consent and equipment supply can determine whether resilience investment is realised.'),
+    ),
+    'technology': (
+        ('AI workload economics', 'New capability creates value only where demand, deployment costs and measurable outcomes align.'),
+        ('Compute, power and integration', 'A bottleneck in chips, hosting, connectivity or implementation can shift where value is captured.'),
+        ('Trust and monetisation', 'Security, skills and adoption affect whether investment becomes repeatable commercial returns.'),
+    ),
+    'central-government': (
+        ('Spending and public outcomes', 'A policy priority or settlement becomes meaningful only when an accountable body delivers measurable outcomes.'),
+        ('Service redesign and automation', 'Productivity depends on deployment, handling exceptions and keeping services accessible.'),
+        ('Delivery and statutory responsibility', 'Procurement, legal remit and climate obligations shape which body must act and how.'),
+    ),
+    'telecommunications': (
+        ('Coverage versus active services', 'Investment in footprint earns returns only as customers use services at sustainable prices.'),
+        ('Convergence and automation', 'Access technology and service operations can change unit costs if adoption and reliability follow.'),
+        ('Network resilience and obligations', 'Security, wholesale rules, power and asset lifecycle shape what operators must maintain.'),
+    ),
+}
+
+
+def strategic_brief(shifts, headline=""):
+    cards = ''.join(f'<article><h3>{e(title)}</h3><p>{e(copy)}</p></article>'
+                    for title, copy in shifts)
+    return ('<section class="p43-brief" aria-label="Strategic shifts">'
+            '<h2>The strategic shifts</h2><p>Analytical judgement, not a forecast or a ranking of forces.</p>'
+            f'<div class="p43-shifts">{cards}</div>'
+            + (f'<p class="p43-reported"><strong>Reported context:</strong> {e(headline)}</p>' if headline else '')
+            + '</section>')
+
+
+def forces(slug, *, editorial=True):
+    evidence, headline = contextual_evidence(slug)
+    if not editorial:
+        # The authorised composition retains the existing P4.1 presentation.
+        cards = []
+        for factor, (title, mechanism, watch) in zip(FACTORS, LENSES[slug]):
+            proof = evidence.get(factor)
+            detail = ('<details><summary>Reported evidence and limits</summary>' + proof + '</details>'
+                      if proof else '<small>Industry-specific evidence not established</small>')
+            cards.append(f'<article class="p41-force"><p class="p41-factor">{factor}</p><h3>{e(title)}</h3>'
+                         f'<p>{e(mechanism)}</p><p><strong>Watch:</strong> {e(watch)}</p>{detail}</article>')
+        swot = ''.join(f'<article><h3>{label}</h3><p>{e(value)}</p></article>'
+                       for label, value in zip(('Strengths', 'Weaknesses', 'Opportunities', 'Threats'), SWOT[slug]))
+        questions = ''.join(f'<li>{e(q)}</li>' for q in QUESTIONS[slug])
+        return ('<section aria-label="PESTLE analysis"><h2>PESTLE · External forces</h2>'
+                '<p>Structural mechanisms and questions to test. Reported evidence is dated and scoped; an analytical lens is not a prediction.</p>'
+                f'<div class="p41-force-grid">{"".join(cards)}</div></section>'
+                '<section aria-label="SWOT analysis"><h2>SWOT · Strategic implications</h2>'
+                '<p>Industry-level hypotheses, not verified ratings of individual companies or buying signals.</p>'
+                f'<div class="p41-swot">{swot}</div></section>'
+                f'<section><h2>Future outlook</h2><ul>{questions}</ul></section>')
+    cards, supporting = [], []
     for factor, (title, mechanism, watch) in zip(FACTORS, LENSES[slug]):
         proof = evidence.get(factor)
-        detail = ('<details><summary>Reported evidence and limits</summary>' + proof + '</details>'
-                  if proof else '<small>Industry-specific evidence not established</small>')
-        cards.append(f'<article class="p41-force"><p class="p41-factor">{factor}</p><h3>{e(title)}</h3>'
-                     f'<p>{e(mechanism)}</p><p><strong>Watch:</strong> {e(watch)}</p>{detail}</article>')
+        gap = '<small class="p43-gap">Evidence gap</small>' if not proof else ''
+        cards.append(f'<article class="p41-force"><p class="p41-factor">{factor}</p>'
+                     f'<h3>{e(title)}</h3><p>{e(mechanism)}</p>{gap}</article>')
+        supporting.append(f'<section><h3>{factor} · {e(title)}</h3>'
+                          f'<p><strong>Watch:</strong> {e(watch)}</p>'
+                          + (proof or '<p>Industry-specific evidence not established.</p>') + '</section>')
     swot = ''.join(f'<article><h3>{label}</h3><p>{e(value)}</p></article>'
                    for label, value in zip(('Strengths', 'Weaknesses', 'Opportunities', 'Threats'), SWOT[slug]))
     questions = ''.join(f'<li>{e(q)}</li>' for q in QUESTIONS[slug])
-    return ('<section aria-label="PESTLE analysis"><h2>PESTLE · External forces</h2>'
-            '<p>Structural mechanisms and questions to test. Reported evidence is dated and scoped; an analytical lens is not a prediction.</p>'
+    return (strategic_brief(SHIFTS[slug], headline)
+            + '<div class="p43-analysis"><section class="p43-pestle" aria-label="PESTLE analysis"><h2>PESTLE · External forces</h2>'
+            '<p>Factors to test. Evidence gaps are marked; examples are not proof of a sector-wide outcome.</p>'
             f'<div class="p41-force-grid">{"".join(cards)}</div></section>'
-            '<section aria-label="SWOT analysis"><h2>SWOT · Strategic implications</h2>'
-            '<p>Industry-level hypotheses, not verified ratings of individual companies or buying signals.</p>'
+            '<div class="p43-strategy"><section class="p43-implications" aria-label="SWOT analysis"><h2>SWOT · Strategic implications</h2>'
+            '<p>Structural hypotheses, not company ratings or buying signals.</p>'
             f'<div class="p41-swot">{swot}</div></section>'
-            f'<section><h2>Future outlook</h2><ul>{questions}</ul></section>')
+            f'<section class="p43-outlook"><h2>Future outlook</h2><ul>{questions}</ul></section></div></div>'
+            '<details class="p43-evidence"><summary>Evidence and limitations</summary>'
+            + ''.join(supporting) + '</details>')

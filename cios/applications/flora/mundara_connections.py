@@ -51,7 +51,7 @@ MODELS = {
 VIEWS = ('landscape', 'forces', 'inside', 'opportunities')
 
 
-def directory(topic):
+def directory(topic, *, overview_only=False):
     """Read only the same already-public Technology taxonomy and identities."""
     from .research_intelligence.technology import load
     from .mundara_experience import _link, _topic_url
@@ -63,7 +63,12 @@ def directory(topic):
         _link(_topic_url('landscape', key, TECH), label, key == district)
         for key, label in LABELS.items()
     )
-    overview = '<article><h2>Eight technology districts</h2><nav class="district-map" aria-label="Technology districts">' + links + '</nav></article>'
+    if overview_only:
+        # The Overview explains the taxonomy; the Enterprises tab owns selection.
+        names = ''.join(f'<li>{escape(label)}</li>'
+                        for key, label in LABELS.items())
+        return '<article><h2>Eight technology districts</h2><ul class="p43-districts">' + names + '</ul></article>'
+    overview = '<article><h2>Eight technology districts</h2><nav class="district-map" aria-label="Technology districts">' + links + '</nav></article>' 
     if not topic:
         return overview
     providers = [provider for provider in foundation['providers'] if not district or district in provider['memberships']]
@@ -87,8 +92,10 @@ def perspective(path, view, topic):
     evidence = x._sources(item['sources'])
     if path == TECH and view == 'landscape':
         title = LABELS.get(topic, 'Provider directory' if topic == 'enterprises' else title)
-        extra = directory(None if topic == 'economics' else topic)
-        extra += '<p>' + x._link('/industries/technology/experience/participants', 'Compare providers in detail') + '</p>'
+        public_overview = topic is None and not x.signed_in()
+        extra = directory(None if topic == 'economics' else topic, overview_only=public_overview)
+        if not public_overview:
+            extra += '<p>' + x._link('/industries/technology/experience/participants', 'Compare providers in detail') + '</p>'
     else:
         extra = ''
     if path == ARM:

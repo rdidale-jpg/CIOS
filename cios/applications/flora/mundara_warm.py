@@ -461,13 +461,13 @@ def fiscal_summary():
     row = observations().get('deficit')
     if not row:
         return ('<aside class="ed-rail"><h3>Public finances</h3>'
-                + x._link(_fiscal_url(), 'Fiscal history') + '</aside>')
+                + '<details><summary>Fiscal measures</summary>' + x._link(_fiscal_url(), 'Fiscal history') + '</details></aside>')
     values, source = row
     return ('<aside class="ed-rail"><h3>Public finances</h3>' + _fiscal_chart(measure, values)
             + f'<details><summary>Source and reporting basis</summary><p>{e(measure.definition)} '
             f'ONS series {e(measure.series)} · {e(source["publication_date"])}.</p>'
-            + x._link(source['url'], source['title']) + '</details><p>'
-            + x._link(_fiscal_url(), 'Fiscal history') + '</p></aside>')
+            + x._link(source['url'], source['title']) + '<p>'
+            + x._link(_fiscal_url(), 'Fiscal history') + '</p></details></aside>')
 
 
 def _fiscal_history(selected):

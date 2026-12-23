@@ -243,8 +243,9 @@ def render(view='landscape', district=None, *, compact=False):
         headline = next((record for record in rows if record['id'] == 'r2-digital-output'), None)
         copy = f'<p>{escape(headline["summary"])}</p>' if headline else ''
         return (f'<article><h2>{title}</h2>{copy}'
-                '<p><a href="/mundara/uk/technology?topic=economics">Explore UK Digital Sector economics</a>'
-                '</p></article>')
+                '<details><summary>Sector measures and reporting basis</summary>'
+                '<p><a href="/mundara/uk/technology?topic=economics">UK Digital Sector detailed measures</a></p>'
+                '</details></article>')
     grouping = {'r2-digital-real-growth', 'r2-digital-subsectors', 'r2-digital-job-mix', 'r2-ai-business-adoption',
                 'r2-ai-use-mix', 'r2-ai-revenue-signal'}
     evidence = ''.join(_finding(row, 'bars' if row['id'] in grouping else 'measures') for row in rows)

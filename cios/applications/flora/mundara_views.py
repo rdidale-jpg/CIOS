@@ -54,7 +54,7 @@ def _money(millions):
     return f'£{millions/1000:,.3f}bn'
 
 
-def _company(values):
+def _company(values, *, evidence_jump=True):
     if values is None:
         return '<article><h2>Investment evidence unavailable</h2><p>The cited report revision is not eligible for this view.</p></article>'
     group = values['group']
@@ -66,10 +66,10 @@ def _company(values):
     <li>Other group segments {_money(values['other'])}</li></ul>
     <p><strong>{_money(group)}</strong> total Group capital investment at actual exchange rates, six months to 30 September 2026.</p>
     <p>The comparison shows where this operator’s spending accelerated. It does not measure total UK or industry investment.</p>
-    <a href="#evidence">Inspect evidence</a></article>"""
+    {'<a href="#evidence">Inspect evidence</a>' if evidence_jump else ""}</article>"""
 
 
-def _policy(values):
+def _policy(values, *, evidence_jump=True):
     if values is None:
         return '<article><h2>Regulatory evidence unavailable</h2></article>'
     transmission, gas_transmission, gas_distribution, total = values
@@ -77,7 +77,7 @@ def _policy(values):
     <h2>£{total/1000:.1f}bn upfront RIIO-3 funding</h2>
     <p>£{transmission/1000:.1f}bn electricity transmission, £{gas_transmission/1000:.1f}bn gas transmission and £{gas_distribution/1000:.1f}bn gas distribution.</p>
     <p>Electricity distribution has a separate ED2 regime. The allowance and National Grid’s six-month actuals cover different activities, periods and organisations.</p>
-    <a href="#evidence">Inspect evidence</a></article>"""
+    {'<a href="#evidence">Inspect evidence</a>' if evidence_jump else ""}</article>"""
 
 
 def _evidence(company, policy, *, public=False):

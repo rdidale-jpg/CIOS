@@ -180,3 +180,40 @@ Use shared, lighter section styling, rather than introducing a separate style
 per industry. Retain all P4.1 public facts, period/scope caveats, PESTLE/SWOT,
 source eligibility checks and commercial access controls. Physical iPad
 acceptance remains the owner's decision; keep P5 separate.
+
+### P4.3 — Restore beautiful simplicity
+
+The owner rejected P4.2's flattened visual hierarchy despite tighter content.
+Preserve the public information architecture and commercial boundary. The
+subject's existing watercolour is a panoramic, title-bearing identity, not a
+thumbnail or separate banner. The same visual language applies to all six
+industries, the country perspectives and the gallery; the persistent Mundara
+mast remains independent of the subject navigation. Landscape uses the
+available width to put PESTLE next to SWOT, with a stacked portrait/mobile
+reading order.
+
+The public strategic view opens with three sector-specific analytical shifts
+and one eligible reported context where available. This context is a named,
+period/scope-qualified example, not a forecast or a ranked market assessment.
+The six PESTLE mechanisms, four SWOT implications and two future questions
+retain their existing distinctions. Put watch questions and the original
+eligible disclosures together under Evidence and limitations. Explicitly
+mark missing factors; omit a withdrawn reported headline. UK forces use the
+same visual hierarchy and the existing national evidence and policy timetable,
+without inventing a national SWOT or a new purchasing claim.
+
+The Technology taxonomy is explanatory on Overview, with provider selection
+and relevant district evidence under Enterprises. Sector measures, fiscal
+history and infrastructure drill-downs remain available through their
+respective disclosures; the directly addressable routes are unchanged.
+No duplicate Inspect evidence jump to a disclosure immediately below.
+Do not add links back to navigation items or generic onward calls.
+
+Hosted browser acceptance exercises the existing four viewports with both
+engines, all six industry journeys and reference enterprise links, full-width
+art, above-fold executive judgement, landscape PESTLE/SWOT alignment, gallery
+fit, explicit evidence disclosure, persistent navigation, and no visible
+onward links in strategic views. Public-only iPad captures are retained for
+internal visual inspection; the real physical iPad remains the owner's
+acceptance device. No deployment, entitlement, billing, new research or P5
+changes are part of this candidate.
