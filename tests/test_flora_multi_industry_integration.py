@@ -33,9 +33,13 @@ def test_both_sectors_and_all_supported_enterprises_share_the_canonical_catalogu
     assert '/mundara/uk' in DOM(home).links
     status, gallery = web('/mundara/uk')
     assert status == 200
-    for path in ('/mundara/uk/banking', '/mundara/uk/aviation',
-                 '/mundara/uk/banking/lloyds', '/mundara/uk/aviation/easyjet'):
+    for domain, enterprise in [('banking', 'lloyds'), ('aviation', 'easyjet')]:
+        path = '/mundara/uk/' + domain
         assert path in DOM(gallery).links
+        assert path + '/' + enterprise not in DOM(gallery).links
+        directory_status, directory = web(path + '?view=landscape&topic=enterprises')
+        assert directory_status == 200 and path + '/' + enterprise in DOM(directory).links
+        assert web(path + '/' + enterprise)[0] == 200
     for path in ['/flora','/industries','/flora/industries']:
         code,html=web(path);assert code==200
         assert '/industries/banking' in html and '/industries/aviation' in html

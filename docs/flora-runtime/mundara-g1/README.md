@@ -161,3 +161,22 @@ anonymous commercial access denial. Existing HTTP tests also cover the legacy
 deep links, evidence withdrawal, public access and selector boundaries. Physical
 iPad usability is owner acceptance; no subscription, source-lifecycle changes,
 new market research, or P5 delivery are in this increment.
+
+### P4.2 — No redundant navigation
+
+Owner feedback on live P4.1: content is tighter, but generic "useful links"
+still take up space and distract from the intelligence. The public reading
+experience has just primary navigation and the selected subject's tabs.
+No extra "related places", other-industry switchers, generic story-to-Explore
+calls to action, duplicate sign-in links, or gallery-to-enterprise shortcuts.
+One gallery tile opens its industry; Enterprises is the only directory entry
+point on the industry navigation. An enterprise retains its immediate parent
+link. Do not replace removed link collections with alternative menus, badges,
+or explanatory filler. A dated archive, actual entity selection, a source
+disclosure, reporting methodology or a named data drill-down is content, not a
+catch-all link collection. Existing deep-link selectors remain addressable.
+
+Use shared, lighter section styling, rather than introducing a separate style
+per industry. Retain all P4.1 public facts, period/scope caveats, PESTLE/SWOT,
+source eligibility checks and commercial access controls. Physical iPad
+acceptance remains the owner's decision; keep P5 separate.

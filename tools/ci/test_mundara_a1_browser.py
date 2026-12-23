@@ -79,14 +79,22 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                     assert page.goto(base + tech_pipeline).status == 403
 
                 visit('/')
-                assert page.get_by_role('link', name='Sign in to personalise News').is_visible()
+                assert page.get_by_role('link', name='Sign in', exact=True).count() == 1
+                assert not page.get_by_role('link', name='Sign in to personalise News').count()
+                assert not page.get_by_role('link', name='Explore connected intelligence').count()
+                assert not page.get_by_role('link', name='Explore the enterprise and its evidence').count()
+                assert page.locator('main summary', has_text='Source and reporting basis').count()
                 assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
                 visit('/mundara/uk')
+                assert page.locator('.eng-industry-tile:not(.is-planned) a').count() == 6
+                assert not page.locator('.eng-anchor').count()
+                assert not page.locator('.country-secondary').count()
                 country_nav = page.get_by_role('navigation', name='United Kingdom navigation')
                 assert country_nav.locator('a').all_text_contents() == ['Economy', 'Industries', 'What’s changing']
                 country_nav.get_by_role('link', name='Economy').click()
                 assert page.get_by_role('heading', name='How output, income and demand connect').is_visible()
                 assert not page.get_by_role('heading', name='Explore the industries').count()
+                assert not page.locator('.public-context').count()
                 for industry, enterprise, opening in (
                     ('banking', 'lloyds', 'Different banking models'),
                     ('aviation', 'easyjet', 'What makes a route profitable?'),
@@ -102,22 +110,26 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                     tabs = page.get_by_role('navigation', name='Perspectives')
                     assert tabs.locator('a').all_text_contents() == ['Overview', 'How it works', 'Enterprises', 'What’s changing']
                     assert page.locator('.p41-context').count() == 1
+                    assert not page.locator('.public-context, .place-switcher, .p41-crumbs').count()
                     assert page.locator('.p41-context').bounding_box()['height'] < (170 if width < 520 else 135)
                     assert page.locator('header.mast nav').count() == 1
                     assert page.locator('.p41-subject img').bounding_box()['width'] <= 64
                     tabs.get_by_role('link', name='How it works').click()
                     assert tabs.get_by_role('link', name='How it works').get_attribute('aria-current') == 'page'
                     assert not page.get_by_role('heading', name='Intelligence Desk').count()
+                    assert not page.locator('.public-context, .place-switcher, .p41-example').count()
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
                     tabs.get_by_role('link', name='Enterprises').click()
                     assert tabs.get_by_role('link', name='Enterprises').get_attribute('aria-current') == 'page'
                     assert page.get_by_role('heading', name='Enterprises and participants').is_visible()
+                    assert not page.locator('.public-context, .place-switcher').count()
                     assert page.locator(f'main a[href="{path}/{enterprise}"]').first.is_visible()
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
                     tabs.get_by_role('link', name='What’s changing').click()
                     assert page.get_by_role('region', name='PESTLE analysis').is_visible()
                     assert page.get_by_role('region', name='SWOT analysis').is_visible()
                     assert page.locator('.p41-force').count() == 6
+                    assert not page.locator('.public-context, .place-switcher').count()
                     assert not page.get_by_role('heading', name='Published developments').count()
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
                     page.evaluate('window.scrollTo(0, Math.min(600, document.documentElement.scrollHeight - innerHeight))')
