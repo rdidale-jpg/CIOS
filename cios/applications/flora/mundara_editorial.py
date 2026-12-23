@@ -72,3 +72,66 @@ background:linear-gradient(180deg,transparent 8%,#112d2380 38%,#112d23 93%)}
 .ed-gallery #uk-explore .industry-cards{grid-template-columns:1fr}
 }
 """
+
+
+# The shared application shell applies to both visitor and authorised Mundara
+# compositions. Public detail keeps the same cards and image assets.
+P41_STYLE = """
+.mast{position:sticky;top:0;z-index:20;max-width:none;min-height:52px;padding:6px clamp(12px,2vw,24px);
+  background:#142d23;color:#fffdf5;border:0;box-shadow:0 1px 0 #345546}
+.mast .brand{font-size:clamp(18px,2.5vw,25px);color:inherit;white-space:nowrap}
+.mast .brand-strap{color:#d5e3d2;max-width:none;font-size:.72rem}
+.mast nav{margin-left:auto;gap:4px;flex-wrap:wrap;align-items:center}
+.mast nav a{color:inherit;padding:6px 9px;white-space:nowrap;font-size:.88rem}
+.mast nav a[aria-current]{background:#dce7d4;color:#183a2a}
+.mast a:focus-visible{outline-color:#f1ca87}
+.frame{padding-top:10px}
+.p41-context{padding:3px 0 7px;border-bottom:1px solid #c9d4c5;margin-bottom:9px}
+.p41-subject{display:flex;gap:10px;align-items:center;min-width:0}
+.p41-subject>img{width:64px;height:54px;flex:0 0 64px;object-fit:cover;border-radius:5px}
+.p41-identity{flex:1;min-width:0}
+.p41-context h1{font-size:clamp(1.45rem,3vw,2.2rem);line-height:1.12;margin:2px 0 0;text-wrap:balance}
+.p41-crumbs{display:flex;flex-wrap:wrap;gap:2px 5px;font-size:.75rem;line-height:1.3;color:#516657}
+.p41-context .country-secondary{margin:0;padding:0;font-size:.78rem;flex-shrink:0}
+.p41-context .perspective,.p41-context .warm-tabs{margin:7px 0 0;padding:0;gap:5px;border:0;flex-wrap:wrap}
+.p41-context :is(.perspective,.warm-tabs) a{padding:7px 10px;min-height:38px;text-decoration:none;display:inline-flex;
+  align-items:center;background:transparent;border:1px solid transparent;border-radius:4px;line-height:1.15}
+.p41-context :is(.perspective,.warm-tabs) a[aria-current]{background:#dce7d4;color:#244c3c;border-color:#b8ccb3}
+.p41-context :is(.perspective,.warm-tabs) a:hover{border-color:#a9bba6}
+.p41-context .p41-crumbs a{padding:0}
+.p41-directory,.p41-force-grid,.p41-swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 18px}
+.p41-directory>article,.p41-force-grid>article,.p41-swot>article{min-width:0;margin:0;padding:12px 14px}
+.p41-force-grid>article{border-top:3px solid #78937a}
+.p41-factor{color:#536b56;font-size:.74rem;font-weight:700;letter-spacing:.05em;margin:0 0 5px}
+.p41-swot>article:nth-child(1),.p41-swot>article:nth-child(3){background:#e9efe3}
+.p41-swot>article:nth-child(2),.p41-swot>article:nth-child(4){background:#f4ece0}
+.p41-force details article{margin:8px 0;padding:10px;background:#f7f6ee}
+.p41-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:10px 0}
+.p41-metrics>div{padding:10px;background:#edf1e6;border-radius:4px;min-width:0}
+.p41-metrics strong{display:block;font:1.45rem Georgia,serif}
+.p41-news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.p41-news-list article{background:#fffdf6;padding:12px;border:1px solid #d1dbcc;border-radius:5px;margin:0}
+.p41-news-list time{display:block;color:#586e5c;font-size:.8rem;margin-bottom:5px}
+.p41-news-list h3{font-size:1.3rem;line-height:1.18}
+.p41-news-list p{margin:0 0 .5rem}
+.skip:focus{z-index:30}
+@media(max-width:760px){
+ .mast .brand-strap{display:none}.mast nav{width:auto;order:0;margin-left:auto}
+ .p41-context .country-secondary{max-width:130px;text-align:right;flex-shrink:1}
+ .p41-subject>img{width:48px;height:48px;flex-basis:48px}
+ .p41-context :is(.perspective,.warm-tabs) a{min-height:44px;padding:8px}
+}
+@media(max-width:520px){
+ .mast{gap:4px 8px}.mast nav{width:100%;justify-content:flex-start;margin:0}
+ .mast .brand{font-size:20px}.mast nav a{padding:6px 8px}
+ .p41-directory,.p41-force-grid,.p41-swot,.p41-news-list{grid-template-columns:1fr}
+ .p41-context .country-secondary{font-size:.72rem}
+}
+@media print{
+ .mast{position:static;background:white;color:#172d22;box-shadow:none;min-height:0;padding:0}
+ .mast .brand,.mast .brand-strap{color:#172d22}.p41-subject>img{width:42px;height:36px;flex-basis:42px}
+ .p41-context h1{font-size:20pt}.p41-context .perspective a:not([aria-current]){display:none!important}
+ .p41-force-grid article,.p41-swot article,.p41-directory article,.p41-news-list article{break-inside:avoid}
+ .public-main article,.p41-force-grid,.p41-news-list{break-inside:auto}
+}
+"""

@@ -177,32 +177,43 @@ def _development(row, destination, *, art=None):
     )
 
 
-def _public_front_page(top, primary, preferences, coming, archive, label):
+def _public_front_page(top, primary, preferences, coming, archive, label, available):
+    # News represents the latest reviewed publications, never the current day
+    # merely because this route is the home page. Existing editions and older
+    # enterprise developments remain accessible in their archive.
     developments = _retained_developments()
-    if developments:
-        lead, *secondary = developments
-        art = {'ie1-bank-investment': 'warm-banking', 'ie1-air-recovery': 'aviation',
-               'ie1-rpa-closure': 'warm-government'}
-        feature = ('<div class="ed-news-lead">' + _development(*lead, art=art[lead[0]['id']])
-                   + coming + '</div>')
+    entries = []
+    for story in available:
+        copy = (f'<article><time datetime="{story.published.isoformat()}">{story.published:%d %B %Y} · {e(story.sector)}</time>'
+                f'<h3>{e(story.title)}</h3><p>{e(story.summary)}</p>'
+                f'<p><strong>Why it matters.</strong> {e(STORY_CONTEXT[story.key])}</p>'
+                f'<p>{x._link(story.destination, "Explore connected intelligence")}</p>'
+                f'<details><summary>Source and reporting basis</summary>{story.evidence}</details></article>')
+        entries.append((story.published, copy))
+    for row, destination in developments:
+        entries.append((date.fromisoformat(row['date']), _development(row, destination)))
+    entries.sort(key=lambda item: item[0], reverse=True)
+    if entries:
+        cutoff = entries[0][0]
+        # Show the latest reviewed six-week window, not an invented current news feed.
+        from datetime import timedelta
+        recent = [body for published, body in entries if published >= cutoff - timedelta(days=42)]
+        older = [body for published, body in entries if published < cutoff - timedelta(days=42)]
+        feature = (f'<p>Latest reviewed publication: <strong>{cutoff:%d %B %Y}</strong>. This is a reviewed research feed, not live news.</p>'
+                   '<div class="p41-news-list">' + ''.join(recent) + '</div>')
+        if older:
+            feature += '<details><summary>Earlier reviewed developments</summary><div class="p41-news-list">' + ''.join(older) + '</div></details>'
         archive_panel = f'<details><summary>Open the archived edition</summary>{top}</details>'
-        support = ''.join(_development(*record) for record in secondary)
-        heading = 'Published developments'
     else:
-        feature = top
+        feature = '<p>No eligible reviewed developments are available.</p>'
         archive_panel = ''
-        support = ''
-        heading = 'From the research archive'
-    aside = support if developments else coming
-    rail = f'<aside class="ed-rail">{aside}</aside>' if aside else ''
     return f'''<main class="ed-news" id="content" tabindex="-1">
     <header class="ed-news-heading"><div><h1>Mundara Today</h1>
     <p>Understand the changes that matter</p></div>{preferences}</header>
-    <section id="this-week"><h2>{heading}</h2><div class="{'ed-columns' if rail and developments else 'ed-ledger'}">
-    {feature}{rail}</div></section>
+    <section id="this-week"><h2>Published developments</h2>{feature}</section>
+    {coming}
     <details class="eng-archive"><summary>Intelligence editions · {e(label)}</summary>
     <p>Publication dates refer to the underlying reports. Browse previous weekly and monthly editions.</p>{primary}{archive_panel}{archive}</details></main>'''
-
 
 def editorial(edition='weekly', story_id=None):
     label, start, end = EDITIONS[edition]
@@ -285,7 +296,7 @@ def editorial(edition='weekly', story_id=None):
         for key, (name, _, _) in edition_archive
     )+'</ul></details>'
     if edition == 'weekly' and not x.signed_in():
-        body = _public_front_page(top, primary, preferences, coming, archive, label)
+        body = _public_front_page(top, primary, preferences, coming, archive, label, available)
         return x._document('Mundara Today', body, '/', warm=True)
     body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
     <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{preferences}</div>
@@ -296,12 +307,12 @@ def editorial(edition='weekly', story_id=None):
 
 GALLERY_FILE = Path(__file__).with_name('mundara_art') / 'warm-gallery.json'
 GALLERY_TARGETS = {
-    'aviation': ('aviation', x.AVIATION, 'easyJet', x.AVIATION+'/easyjet', 'Connected industry and enterprise research'),
-    'banking': ('warm-banking', x.BANKING, 'Lloyds Banking Group', x.BANKING+'/lloyds', 'Connected industry and enterprise research'),
-    'central-government': ('warm-government',x.connected.GOV,'Defra',x.connected.DEFRA,'Public operating context · department evidence limited'),
-    'technology': ('warm-technology',x.connected.TECH,'Arm',x.connected.ARM,'Eight districts and the Arm enterprise journey'),
-    'telecommunications': ('warm-telecom',x.TELECOM,'BT Group',x.connected.BT,'Public connectivity context · operator evidence limited'),
-    'energy-utilities': ('energy', x.ENERGY, 'National Grid', x.GRID, 'Electricity network and enterprise investment coverage'),
+    'aviation': ('aviation', x.AVIATION, 'easyJet', x.AVIATION+'/easyjet', 'Reference enterprise'),
+    'banking': ('warm-banking', x.BANKING, 'Lloyds Banking Group', x.BANKING+'/lloyds', 'Reference enterprise'),
+    'central-government': ('warm-government',x.connected.GOV,'Defra',x.connected.DEFRA,'Reference department · limited evidence'),
+    'technology': ('warm-technology',x.connected.TECH,'Arm',x.connected.ARM,'Eight technology districts'),
+    'telecommunications': ('warm-telecom',x.TELECOM,'BT Group',x.connected.BT,'Reference operator · limited evidence'),
+    'energy-utilities': ('energy', x.ENERGY, 'National Grid', x.GRID, 'Electricity network investment'),
 }
 
 
@@ -334,13 +345,10 @@ def country_heading(path, name, current, *, banner='', editorial=False):
         )
     links = ''.join(x._link(path + query, label, key == current) for key, query, label in routes)
     coverage = x._link(path + '?topic=coverage', 'Explainability & Coverage', current == 'coverage')
-    navigation = (f'<nav class="warm-tabs" aria-label="{e(name, quote=True)} navigation">{links}</nav>'
-                  f'<nav class="country-secondary" aria-label="Coverage and methodology">{coverage}</nav>')
-    identity = f'<h1>{e(name)}</h1>{navigation}'
-    if editorial:
-        return (f'<header class="ed-country"><div class="ed-country-copy">{identity}</div>'
-                f'<div class="ed-country-art">{x._art("uk")}</div></header>')
-    return f'{banner}<header class="country-heading">{identity}</header>'
+    navigation = f'<nav class="warm-tabs" aria-label="{e(name, quote=True)} navigation">{links}</nav>'
+    methodology = f'<nav class="country-secondary" aria-label="Coverage and methodology">{coverage}</nav>'
+    trail = x._link('/', 'Home') + ' <span aria-hidden="true">/</span> Explore'
+    return x.mundara_p41.industry_header(path, x.PLACES[path], trail, navigation, methodology)
 
 
 def gallery(selection):
@@ -366,7 +374,7 @@ def gallery(selection):
     <label>Coverage<select name="coverage">{options((('','All coverage'),('developed','Reference experiences'),('planned','Planned')),coverage)}</select></label></div></details>
     <button type="submit">Apply filters</button>{x._link(GALLERY, "Clear filters") if find or domain or coverage else ""}</form></div>"""
     sections = []
-    for status, heading in (('developed','Industries to explore'),('planned','Planned coverage')):
+    for status, heading in (('developed','Developed reference industries'),('planned','Planned coverage')):
         cards = []
         for key,title,group,kind,description in displayed:
             if kind != status:
@@ -417,6 +425,34 @@ def _fiscal_chart(measure, values):
         f'<figure class="fiscal-chart"><figcaption>{e(measure.title)} · {e(units)}</figcaption>'
         f'<ul class="bars">{bars}</ul></figure>'
     )
+
+
+def economic_context():
+    from .mundara_fiscal import MEASURES, YEARS, observations
+
+    available = observations()
+    items = []
+    for key in ('gdp', 'spending', 'taxes', 'debt'):
+        if key not in available:
+            continue
+        values, source = available[key]
+        measure = MEASURES[key]
+        basis = '2025 · ' + measure.basis.lower() + ' · current prices'
+        items.append(f'<div><strong>£{values[-1]:,.1f}bn</strong><p>{e(measure.title)}</p>'
+                     f'<small>{e(basis)}</small></div>')
+    if not items:
+        return '<p>Additional fiscal series are not currently eligible.</p>'
+    proof = []
+    for key in ('gdp', 'spending', 'taxes', 'debt'):
+        if key in available:
+            values, source = available[key]
+            proof.append(f'<p>{e(MEASURES[key].title)} · {e(MEASURES[key].series)} · {e(source["publication_date"])} '
+                         + x._link(source['url'], source['title']) + '</p>')
+    trend = _fiscal_chart(MEASURES['gdp'], available['gdp'][0]) if 'gdp' in available else ''
+    return ('<section><h2>Economic and fiscal context</h2><div class="p41-metrics">' + ''.join(items) + '</div>'
+            '<p>Nominal GDP at market prices is not GVA at basic prices. Debt is a stock; expenditure and tax are flows.</p>'
+            '<details><summary>Nominal output trend and reporting basis</summary>' + trend + ''.join(proof) + '</details>'
+            '<small>Coverage gap: current inflation, labour-market and like-for-like real growth series are not established by these retained fiscal observations.</small></section>')
 
 
 def fiscal_summary():
@@ -505,7 +541,6 @@ def fiscal(coverage=False, selected=''):
     title = 'Explainability & Coverage'
     data = ('<p>The gallery shows reference and planned coverage. Published observations retain their existing provenance. '
             'Some industry references have artwork and descriptive context while intelligence remains unavailable.</p>')
-    data += '<p>'+x._link(GALLERY,'Review gallery coverage')+'</p>'
     heading = country_heading(GALLERY, 'United Kingdom', 'coverage', banner=x._warm_banner('Economic world'))
     return x._document(title, heading + _panel(title, data), GALLERY, warm=True)
 
@@ -670,3 +705,4 @@ def serve(path, selection, headers=None):
     if view == 'tools':
         return x.tools(path, selection.get('back','landscape'))
     return x.render(path, view, topic)
+

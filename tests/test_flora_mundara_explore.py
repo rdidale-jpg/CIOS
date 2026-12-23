@@ -60,7 +60,8 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'Sign in to personalise News' in home
             assert b'ed-news-heading' in home and b'Intelligence editions' in home
             economy = request(experience.ROOT + '?topic=economy')[2]
-            assert b'ed-country-art' in economy
+            assert b'class="p41-context"' in economy and b'class="p41-subject"' in economy
+            assert b'<h2>Explore the industries</h2>' not in economy
             assert b'How output, income and demand connect' in economy
             assert b'Explore fiscal history' in economy
             forces = request(experience.ROOT + '?view=forces')[2]
@@ -118,8 +119,12 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                     assert b'Intelligence Desk' not in body
                     if path != experience.ROOT:
                         tabs = body.split(b'aria-label="Perspectives">', 1)[1].split(b'</nav>', 1)[0]
-                        assert re.findall(rb'>([^<>]+)</a>', tabs) == [
-                            b'Overview', b'How it works', 'What’s changing'.encode()]
+                        expected = [b'Overview', b'How it works']
+                        if experience.PLACES[path].parent == experience.ROOT:
+                            expected += [b'Enterprises']
+                        expected += ['What’s changing'.encode()]
+                        assert re.findall(rb'>([^<>]+)</a>', tabs) == expected
+                        assert b'class="p41-context"' in body
                     assert b'NRG-001' not in body
                     assert all(experience.visitor_link(href) for href in Links(body).hrefs), (path, view)
                 assert request(path + '?view=opportunities')[0] == 403
@@ -145,6 +150,20 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             for industry, enterprise in reference_pairs:
                 industry_html = request(industry + '?view=inside')[2]
                 assert f'href="{enterprise}?view=inside"'.encode() in industry_html
+                directory_url = industry + '?view=landscape&topic=enterprises'
+                status, _, directory_body = request(directory_url)
+                assert status == 200
+                assert enterprise in Links(directory_body).hrefs
+                tabs = directory_body.split(b'aria-label="Perspectives">', 1)[1].split(b'</nav>', 1)[0]
+                assert re.findall(rb'aria-current="page"[^>]*>([^<>]+)</a>', tabs) == [b'Enterprises']
+                assert all(experience.visitor_link(href) for href in Links(directory_body).hrefs)
+                assert b'aria-label="PESTLE analysis"' not in directory_body
+                strategic = request(industry + '?view=forces')[2]
+                assert b'aria-label="PESTLE analysis"' in strategic and b'aria-label="SWOT analysis"' in strategic
+                assert b'<h2>Published developments</h2>' not in strategic
+                assert b'<h2>Future outlook</h2>' in strategic
+                assert strategic.count(b'class="p41-force"') == 6
+                assert request(industry + '?view=inside&topic=enterprises')[0] == 403
                 status, _, detail = request(enterprise + '?view=opportunities&topic=qualification')
                 assert status == 403 and b'Buyer, budget and award remain unconfirmed' not in detail
                 assert request(enterprise + '?view=tools&back=opportunities.qualification')[0] == 403
@@ -191,3 +210,4 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
         finally:
             server.shutdown()
             thread.join()
+
