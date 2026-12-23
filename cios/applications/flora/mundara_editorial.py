@@ -134,4 +134,22 @@ P41_STYLE = """
  .p41-force-grid article,.p41-swot article,.p41-directory article,.p41-news-list article{break-inside:avoid}
  .public-main article,.p41-force-grid,.p41-news-list{break-inside:auto}
 }
+/* P4.2: let intelligence, not repeated chrome or heavy boxes, lead. */
+.free-surface .p41-context{padding:2px 0 6px;margin-bottom:5px}
+.free-surface .p41-context .perspective,.free-surface .p41-context .warm-tabs{margin-top:5px}
+.free-surface .p41-force-grid,.free-surface .p41-swot,.free-surface .p41-directory{gap:8px 18px}
+.free-surface :is(.p41-force-grid,.p41-swot,.p41-directory)>article{
+ background:transparent;border:0;border-top:1px solid #b6c6b4;border-radius:0;box-shadow:none;padding:12px 0}
+.free-surface :is(.p41-force-grid,.p41-swot,.p41-directory)>article h3{
+ font-size:clamp(1.13rem,1.7vw,1.45rem);line-height:1.2;margin:0 0 .5rem}
+.free-surface .p41-force-grid article>p{margin:0 0 .55rem}
+.free-surface .p41-news-list article{
+ background:transparent;border:0;border-top:1px solid #b6c6b4;border-radius:0;box-shadow:none;padding:12px 0}
+.free-surface .ed-gallery #uk-explore .eng-industry-tile{box-shadow:none}
+.free-surface .ed-gallery #uk-explore .eng-gallery-toolbar{margin:0;padding:0}
+.free-surface .ed-gallery #uk-explore .gallery-status-heading{margin:.6rem 0 .45rem;font-size:1.2rem}
+@media print{
+ .free-surface .p41-context{margin-bottom:3mm}
+ .free-surface .p41-force-grid>article h3{font-size:14pt}
+}
 """
