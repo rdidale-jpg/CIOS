@@ -57,13 +57,18 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             for route in ('/', '/mundara/editions?period=monthly', '/mundara/editions?period=weekly&story=gdp',
                           '/mundara/uk?topic=fiscal'):
                 assert all(experience.visitor_link(href) for href in Links(request(route)[2]).hrefs), route
-            assert b'Sign in to personalise News' in home
+            assert b'Sign in to personalise News' not in home
+            assert b'Explore connected intelligence' not in home
+            assert b'Explore the enterprise and its evidence' not in home
+            assert b'Source and reporting basis' in home
+            assert Links(home).hrefs.count('/auth/sign-in') == 1
             assert b'ed-news-heading' in home and b'Intelligence editions' in home
             economy = request(experience.ROOT + '?topic=economy')[2]
             assert b'class="p41-context"' in economy and b'class="p41-subject"' in economy
             assert b'<h2>Explore the industries</h2>' not in economy
             assert b'How output, income and demand connect' in economy
-            assert b'Explore fiscal history' in economy
+            assert b'>Fiscal history</a>' in economy
+            assert experience.ROOT + '?topic=coverage' in Links(economy).hrefs
             forces = request(experience.ROOT + '?view=forces')[2]
             assert b'Forces shaping the UK' in forces and b'Policy timetable' in forces
             assert b'Evidence and limits' in forces
@@ -89,14 +94,21 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 country_nav = country.split(b'aria-label="United Kingdom navigation">', 1)[1].split(b'</nav>', 1)[0]
                 assert re.findall(rb'>([^<>]+)</a>', country_nav) == [b'Economy', b'Industries', 'What’s changing'.encode()]
                 assert re.findall(rb'aria-current="page"[^>]*>([^<>]+)</a>', country_nav) == ([selected] if selected else [])
-                assert b'aria-label="Coverage and methodology"' in country
+                assert b'aria-label="Coverage and methodology"' not in country
+                assert b'<details class="public-context"' not in country
             assert request(experience.ROOT)[2].count(b'Planned coverage (19)') == 1
             filtered = request(experience.ROOT+'?find=Banking&domain=&coverage=developed')[2]
-            assert b'Lloyds Banking Group' in filtered and b'easyJet' not in filtered
+            assert experience.BANKING in Links(filtered).hrefs and experience.AVIATION not in Links(filtered).hrefs
+            assert experience.BANKING + '/lloyds' not in Links(filtered).hrefs
+            enterprise_search = request(experience.ROOT+'?find=Lloyds&coverage=developed')[2]
+            assert experience.BANKING in Links(enterprise_search).hrefs
+            assert experience.AVIATION not in Links(enterprise_search).hrefs
+            assert b'class="eng-anchor"' not in request(experience.ROOT)[2]
             assert b'Fiscal history' in request(experience.ROOT+'?topic=fiscal')[2]
             assert b'Monthly archive' in request('/mundara/editions?period=monthly')[2]
             story = request('/mundara/editions?period=weekly&story=gdp')[2]
             assert b'Services led UK growth' in story and b'Return to the edition' in story
+            assert b'Explore connected intelligence' not in story and b'Follow the story' not in story
             for method in ('GET', 'HEAD'):
                 assert request(experience.GRID+'?view=tools&back=inside', method=method)[0] == 403
             assert request(experience.ROOT+'?view=tools&back=landscape.production')[0] == 403
@@ -117,6 +129,11 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                     assert ('Cache-Control', 'no-store') in headers
                     assert not any(key == 'Set-Cookie' for key, _ in headers)
                     assert b'Intelligence Desk' not in body
+                    assert b'<details class="public-context"' not in body
+                    assert b'Explore another industry' not in body
+                    assert b'Explore related strategic evidence' not in body
+                    assert b'Topics and related places' not in body
+                    assert b'class="p41-example"' not in body
                     if path != experience.ROOT:
                         tabs = body.split(b'aria-label="Perspectives">', 1)[1].split(b'</nav>', 1)[0]
                         expected = [b'Overview', b'How it works']
@@ -149,7 +166,8 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             )
             for industry, enterprise in reference_pairs:
                 industry_html = request(industry + '?view=inside')[2]
-                assert f'href="{enterprise}?view=inside"'.encode() in industry_html
+                assert b'class="p41-example"' not in industry_html
+                assert request(enterprise + '?view=inside')[0] == 200
                 directory_url = industry + '?view=landscape&topic=enterprises'
                 status, _, directory_body = request(directory_url)
                 assert status == 200
@@ -158,6 +176,7 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
                 assert re.findall(rb'aria-current="page"[^>]*>([^<>]+)</a>', tabs) == [b'Enterprises']
                 assert all(experience.visitor_link(href) for href in Links(directory_body).hrefs)
                 assert b'aria-label="PESTLE analysis"' not in directory_body
+                assert b'Explore another industry' not in directory_body
                 strategic = request(industry + '?view=forces')[2]
                 assert b'aria-label="PESTLE analysis"' in strategic and b'aria-label="SWOT analysis"' in strategic
                 assert b'<h2>Published developments</h2>' not in strategic
