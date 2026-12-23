@@ -210,6 +210,9 @@ def contextual_evidence(slug):
                 proof = analysis.organisation_evidence(entity, ('finance', 'market', 'strategy', 'technology', 'operations'), identifiers=ids)
                 if proof:
                     evidence[factor] = '<p>Named enterprise example; not an industry-wide result.</p>' + proof
+            if slug == 'technology':
+                from .mundara_r2_economics import render as economics
+                evidence['Technological'] = (economics('forces') + evidence.get('Technological', ''))
     return evidence
 
 
