@@ -37,6 +37,7 @@ def test_complete_explore_journey(engine,monkeypatch,tmp_path):
                         assert page.locator('.p5-source').get_attribute('open') is not None
                         page.locator('.p5-source > summary').click()
                         page.get_by_role('link',name='Back a screen',exact=True).click()
+                        page.wait_for_url(base+route)
                         assert page.url==base+route
                     page.goto(base+p5.url(p5.LLOYDS,'inside','ai-value'))
                     page.locator('.p5-sensitivity input').first.fill('75')
@@ -49,6 +50,7 @@ def test_complete_explore_journey(engine,monkeypatch,tmp_path):
                     direct=context.new_page()
                     direct.goto(base+p5.url(p5.EASYJET,'inside','turnaround'))
                     direct.get_by_role('link',name='Back a screen',exact=True).click()
+                    direct.wait_for_url(base+p5.url(p5.EASYJET,'inside'))
                     assert direct.url==base+p5.url(p5.EASYJET,'inside')
                     context.close()
                 browser.close()

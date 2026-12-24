@@ -318,7 +318,8 @@ def rail(path, view, topic, main, evidence=''):
         ask = ('<details class="p5-ask"><summary>Ask Mundara</summary><p>Context: '+escape(place.title+' · '+(label(path,view,topic) if view in ('landscape','inside','forces') else view))+'</p>'
                '<p>Contextual investigation preview. Live answers and private saving are not available in this public view.</p>'
                + ('<a href="/auth/sign-in">Sign in</a>' if not x.signed_in() else '')+'</details>')
-    return (f'<div class="p5-layout"><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
+    layout = ' data-p5-layout="gallery"' if path == ROOT and view == 'landscape' and topic == 'industries' else ''
+    return (f'<div class="p5-layout"{layout}><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
             f'{parents}<h2>{escape(place.title)}</h2>{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
             f'<main class="centre public-main p5-main" id="content" tabindex="-1">{main}</main></div>')
 
@@ -328,6 +329,14 @@ STYLE = """
 .p5-rail h2{font-size:1.25rem;margin:12px 0}.p5-return,.p5-nav{display:grid;gap:4px}.p5-return a,.p5-nav a,.p5-ask{display:block;min-height:38px;padding:7px 9px;text-decoration:none;border-bottom:1px solid #d8ded1}.p5-return{grid-template-columns:1fr 1fr;margin-bottom:14px}.p5-ask{background:#e4eade;border-radius:4px;margin:8px 0}.p5-ask small{display:block}.p5-source,.p5-rail .p43-evidence{margin-top:18px;overflow-wrap:anywhere}.p5-existing summary{padding:9px 0}.p5-source article{padding:4px 0;min-width:0}.p5-main{min-width:0;width:100%}.p5-kicker{font-size:.79rem;text-transform:uppercase;letter-spacing:.07em;font-weight:650;color:#5b765e}
 .p5-panorama{position:relative;overflow:hidden;border-radius:5px}.p5-panorama img{width:100%;height:auto;object-fit:contain}.p5-hotspot{position:absolute;transform:translate(-50%,-50%);background:#fffdf3f2;padding:6px 10px;border:1px solid #47765b;border-radius:5px;color:#224b33;font-size:clamp(.75rem,1vw,1rem);font-weight:650;text-decoration:none;max-width:30%;text-align:center}
 .p5-topics,.p5-chain{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.p5-topics li,.p5-chain li{flex:1 1 145px}.p5-topics a,.p5-chain a{display:block;padding:12px;background:#eef0e4;border-top:2px solid #769579;text-decoration:none}.p5-threads{margin-top:22px}.p5-forces,.p5-swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.p5-forces article,.p5-swot article{padding:14px;border-top:2px solid #78927b;background:#fbfaf4}.p5-reading>p{font-size:1.05rem}.p5-detail-art{width:100%;height:auto;object-fit:contain;border-radius:4px;margin-bottom:12px}.p5-topic-art{background-size:300% 200%;background-repeat:no-repeat;width:100%;aspect-ratio:1.8;border-radius:4px;margin-bottom:12px}.p5-sensitivity label{display:inline-grid;gap:3px;margin:6px 10px 8px 0}.p5-sensitivity input{max-width:150px;padding:8px;font:inherit;border:1px solid #8eaa91;color:#244c3c;background:white}
+/* Preserve the full six-industry gallery on a landscape iPad after adding the rail.
+   The tile itself is the card: don't inherit a second padded article frame. */
+.free-surface .p5-main .ed-gallery #uk-explore .eng-industry-tile{padding:0;margin:0}
+@media(min-width:1000px) and (max-height:900px){
+.p5-layout[data-p5-layout="gallery"]{grid-template-columns:178px minmax(0,1fr);gap:16px;margin-top:6px}
+.free-surface .p5-main .ed-gallery #uk-explore .eng-gallery-card img.industry-art{height:85px}
+.free-surface .p5-main .ed-gallery #uk-explore .eng-gallery-card h3{font-size:1.25rem}
+}
 @media(max-width:800px){.p5-layout{grid-template-columns:155px minmax(0,1fr);gap:14px}.p5-rail{padding:12px 7px}.p5-return{grid-template-columns:1fr}.p5-hotspot{font-size:.75rem}}
 @media(max-width:600px){.p5-layout{grid-template-columns:minmax(0,1fr)}.p5-rail{position:static;max-height:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px}.p5-rail h2,.p5-rail .p5-ask{margin:0}.p5-return{margin:0}.p5-nav{display:flex;flex-wrap:nowrap;overflow-x:auto;width:100%}.p5-nav>a{white-space:nowrap}.p5-source{margin:0;width:100%}.p5-hotspot{font-size:.8rem}}
 @media(max-width:550px){.p5-forces,.p5-swot{grid-template-columns:1fr}.p5-hotspot{display:none}.p5-return a,.p5-nav a{min-height:44px}.p5-topics a{min-height:44px}}
