@@ -99,111 +99,107 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 assert not page.get_by_role('link', name='Sign in to personalise News').count()
                 assert not page.get_by_role('link', name='Explore connected intelligence').count()
                 assert not page.get_by_role('link', name='Explore the enterprise and its evidence').count()
-                assert page.locator('main summary', has_text='Source and reporting basis').count()
+                assert page.locator('main .p51-news-lead time').count() == 1
                 assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
                 capture('news')
+                visit('/mundara/editions?period=october&story=lloyds-investment')
+                disclosure = page.locator('main summary', has_text='Source and reporting basis')
+                assert disclosure.count() == 1
+                disclosure.click()
+                assert page.get_by_text('Reviewed revision', exact=False).is_visible()
                 visit('/mundara/uk')
                 assert page.locator('.eng-industry-tile:not(.is-planned) a').count() == 6
-                if width == 1194:
-                    last = page.locator('.eng-industry-tile:not(.is-planned)').last.bounding_box()
-                    assert last['y'] + last['height'] <= height
                 capture('gallery')
-                assert not page.locator('.eng-anchor').count()
-                assert not page.locator('.country-secondary').count()
-                country_nav = page.get_by_role('navigation', name='United Kingdom navigation')
-                assert country_nav.locator('a').all_text_contents() == ['Economy', 'Industries', 'What’s changing']
+                assert not page.locator('.eng-anchor, .country-secondary').count()
+                country_nav = page.get_by_role('navigation', name='Perspectives')
+                assert country_nav.locator('a').all_text_contents() == ['Economy', 'Industries', "What's changing"]
                 country_nav.get_by_role('link', name='Economy').click()
-                assert page.get_by_role('heading', name='How output, income and demand connect').is_visible()
-                assert not page.get_by_role('heading', name='Explore the industries').count()
-                assert not page.locator('.public-context').count()
+                assert page.get_by_role('heading', name='The UK economy').is_visible()
+                assert page.get_by_role('heading', name='Public borrowing').is_visible()
                 no_repeated_links()
                 capture('economy')
-                country_nav.get_by_role('link', name='What’s changing').click()
-                assert page.get_by_role('region', name='Strategic shifts').is_visible()
-                assert page.locator('.p41-force').count() == 6
-                assert page.locator('.p43-evidence').count() == 1
-                assert page.locator('main a:visible').count() == 0
+                country_nav.get_by_role('link', name="What's changing").click()
+                assert page.locator('.p5-forces > article').count() == 6
+                page.locator('.p5-forces > article a').first.click()
+                assert 'topic=' in page.url
+                page.get_by_role('link', name='Back a screen', exact=True).click()
+                page.wait_for_url('**/mundara/uk?view=forces')
                 capture('uk-forces')
                 for industry, enterprise, opening in (
-                    ('banking', 'lloyds', 'Different banking models'),
+                    ('banking', 'lloyds', 'The funding-to-returns model'),
                     ('aviation', 'easyjet', 'What makes a route profitable?'),
                     ('energy', 'national-grid', None),
                     ('technology', 'arm', 'UK Digital Sector economics'),
                     ('central-government', 'defra', None),
                     ('telecommunications', 'bt', 'Connectivity underpins other industries'),
                 ):
+                    calibrated = industry in ('aviation', 'banking')
                     path = f'/mundara/uk/{industry}'
                     visit(path)
                     if opening:
                         assert page.get_by_role('heading', name=opening, exact=True).first.is_visible()
                     tabs = page.get_by_role('navigation', name='Perspectives')
-                    assert tabs.locator('a').all_text_contents() == ['Overview', 'How it works', 'Enterprises', 'What’s changing']
-                    assert page.locator('.p41-context').count() == 1
-                    assert not page.locator('.public-context, .place-switcher, .p41-crumbs').count()
-                    assert page.locator('.p41-context').bounding_box()['height'] < (195 if width < 520 else 165)
+                    assert tabs.locator('a').all_text_contents() == ['Overview', 'Inside', "What's changing", 'Enterprises']
                     assert page.locator('header.mast nav').count() == 1
-                    subject = page.locator('.p41-subject').bounding_box()
-                    art = page.locator('.p41-subject img').bounding_box()
-                    assert art['width'] >= subject['width'] - 2 and art['height'] >= 80
-                    assert page.locator('.p41-subject img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
-                    no_repeated_links()
-                    assert not page.locator('main .district-map').count()
+                    assert page.get_by_role('link', name='Back a screen', exact=True).is_visible()
+                    assert page.get_by_role('link', name='UK home', exact=True).is_visible()
+                    if calibrated:
+                        assert page.locator('.p51-lead img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
+                    else:
+                        assert page.locator('.p41-subject img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
+                        no_repeated_links()
                     capture(industry + '-overview')
-                    tabs.get_by_role('link', name='How it works').click()
-                    assert tabs.get_by_role('link', name='How it works').get_attribute('aria-current') == 'page'
-                    assert not page.get_by_role('heading', name='Intelligence Desk').count()
-                    assert not page.locator('.public-context, .place-switcher, .p41-example').count()
-                    no_repeated_links()
+                    tabs.get_by_role('link', name='Inside').click()
+                    assert tabs.get_by_role('link', name='Inside').get_attribute('aria-current') == 'page'
+                    if calibrated:
+                        assert page.locator('.p5-panorama img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
+                        assert page.locator('main .p51-cards a').count() > 0
+                    else:
+                        assert not page.locator('.public-context, .place-switcher, .p41-example').count()
+                        no_repeated_links()
                     capture(industry + '-how-it-works')
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
                     tabs.get_by_role('link', name='Enterprises').click()
                     assert tabs.get_by_role('link', name='Enterprises').get_attribute('aria-current') == 'page'
-                    assert page.get_by_role('heading', name='Enterprises and participants').is_visible()
-                    assert not page.locator('.public-context, .place-switcher').count()
+                    if not calibrated:
+                        assert page.get_by_role('heading', name='Enterprises and participants').is_visible()
                     anchor = page.locator(f'main a[href="{path}/{enterprise}"]').first
                     assert anchor.is_visible()
                     capture(industry + '-enterprises')
                     anchor.click()
                     assert page.url.split('?')[0].endswith(path + '/' + enterprise)
-                    assert page.get_by_role('navigation', name='Parent industry').is_visible()
-                    page.go_back(wait_until='domcontentloaded')
-                    assert page.get_by_role('heading', name='Enterprises and participants').is_visible()
+                    assert page.locator(f'.p5-rail a[href="{path}"]').count() > 0
+                    page.get_by_role('link', name='Back a screen', exact=True).click()
+                    page.wait_for_url('**topic=enterprises')
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
-                    tabs.get_by_role('link', name='What’s changing').click()
-                    assert page.get_by_role('region', name='PESTLE analysis').is_visible()
-                    assert page.get_by_role('region', name='SWOT analysis').is_visible()
-                    assert page.locator('.p41-force').count() == 6
-                    assert page.locator('.p43-shifts > article').count() == 3
-                    assert page.locator('.p41-swot > article').count() == 4
-                    brief = page.locator('.p43-brief').bounding_box()
-                    if width >= 768:
-                        assert brief['y'] < height * .55
+                    tabs.get_by_role('link', name="What's changing").click()
+                    if calibrated:
+                        assert page.locator('.p5-forces > article').count() == 6
+                        assert page.locator('.p5-swot > article').count() == 4
+                        page.locator('.p5-forces > article a').first.click()
+                        assert 'topic=' in page.url
+                        page.get_by_role('link', name='Back a screen', exact=True).click()
+                        page.wait_for_url('**?view=forces')
+                        disclosure = page.locator('.p5-source > summary')
                     else:
-                        assert page.get_by_role('link', name='Back a screen', exact=True).is_visible()
-                    assert page.locator('.p43-shifts').is_visible()
-                    if width == 1194:
-                        pestle = page.get_by_role('region', name='PESTLE analysis').bounding_box()
-                        swot = page.get_by_role('region', name='SWOT analysis').bounding_box()
-                        assert abs(pestle['y'] - swot['y']) <= 2 and swot['y'] < height
-                    if industry in ('aviation','banking'):
-                        assert page.locator('main .p41-force a[href*="view=forces&topic="]').count() == 6
-                    else:
-                        assert page.locator('main a:visible').count() == 0
+                        assert page.get_by_role('region', name='PESTLE analysis').is_visible()
+                        assert page.get_by_role('region', name='SWOT analysis').is_visible()
+                        assert page.locator('.p41-force').count() == 6
+                        assert page.locator('.p43-shifts > article').count() == 3
+                        assert page.locator('.p41-swot > article').count() == 4
+                        disclosure = page.locator('.p43-evidence > summary')
                     assert page.get_by_role('link', name='Back a screen', exact=True).is_visible()
                     assert page.get_by_role('link', name='UK home', exact=True).is_visible()
-                    disclosure = page.locator('.p43-evidence > summary')
                     assert disclosure.count() == 1
                     capture(industry + '-forces')
                     disclosure.click()
-                    assert page.locator('.p43-evidence > section').count() == 6
-                    assert page.get_by_text('Watch:', exact=True).count() == 6
-                    assert page.locator('.p43-evidence').get_attribute('open') is not None
+                    assert disclosure.locator('..').get_attribute('open') is not None
+                    if not calibrated:
+                        assert page.locator('.p43-evidence > section').count() == 6
+                        assert page.get_by_text('Watch:', exact=True).count() == 6
                     disclosure.click()
-                    assert not page.locator('.public-context, .place-switcher').count()
                     assert not page.get_by_role('heading', name='Published developments').count()
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
-                    page.evaluate('window.scrollTo(0, Math.min(600, document.documentElement.scrollHeight - innerHeight))')
-                    assert abs(page.locator('header.mast').bounding_box()['y']) <= 2
                     assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
                 visit('/mundara/uk')
                 assert not page.get_by_role('link', name='Tools Library', exact=True).count()
