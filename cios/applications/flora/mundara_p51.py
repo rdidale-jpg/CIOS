@@ -497,3 +497,15 @@ STYLE += """
 """
 
 STYLE += ".p51-lead p.p52-thesis{font:600 1.18rem/1.25 Georgia,serif;color:#386149;margin:4px 0 5px}"
+
+
+# Constrain the public News reading grids, including WebKit's intrinsic
+# sizing of replaced image elements. Keep all copy and navigation visible:
+# allow the tracks and text to shrink rather than hiding horizontal overflow.
+STYLE += """
+.p51-news-grid,.p51-news-grid>div,.p51-news-card,.p51-news-card>div{min-width:0;max-width:100%}
+.p51-news-card>img{display:block;width:100%;max-width:100%;min-width:0;height:auto}
+.p51-news-card :is(h2,h3,p,a,time){white-space:normal;overflow-wrap:anywhere}
+@media(max-width:800px){.p51-news-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.p51-news-card:not(.p51-news-lead){grid-template-columns:minmax(0,1fr)}}
+"""
