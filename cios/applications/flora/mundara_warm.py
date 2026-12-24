@@ -437,7 +437,8 @@ def gallery(selection):
                                   for _, title, _, kind, description in displayed if kind == status)
                 sections.append(f'<details class="planned-index"><summary>{heading} ({len(cards)})</summary><ul>{entries}</ul></details>')
             else:
-                sections.append(f'<h2 class="gallery-status-heading">{heading}</h2><div class="industry-cards">{"".join(cards)}</div>')
+                section_heading = f'<h2 class="gallery-status-heading">{heading}</h2>' if status == 'planned' else ''
+                sections.append(f'{section_heading}<div class="industry-cards">{"".join(cards)}</div>')
     style = 'warm-panel' if x.signed_in() else 'ed-gallery'
     content = f'<div class="{style}"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></div>'
     heading = country_heading(GALLERY, 'United Kingdom', 'industries',

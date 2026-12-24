@@ -120,3 +120,27 @@ def test_p51_composition_classes_and_unique_primary_navigation(native_server):
             assert b'How the force travels' in body
     _,body=native_server('/')
     assert b'p51-news-lead' in body and b'Latest reviewed publication' in body
+
+
+def test_p52_intelligence_first_compositions(native_server):
+    U,A,B,E,L=p5.ROOT,p5.AVIATION,p5.BANKING,p5.EASYJET,p5.LLOYDS
+    for path,kind in ((A,'industry'),(B,'industry'),(E,'enterprise'),(L,'enterprise')):
+        _,body=native_server(path)
+        assert ('data-composition="'+kind+'"').encode() in body
+        assert body.index(b'p51-lead"')<body.index(b'p51-system-preview"')
+        assert body.index(b'p51-stages"')<body.index(b'p51-system-preview"')
+        assert p5.url(path,'inside') in Links(body).hrefs
+    _,body=native_server(p5.url(U,'landscape','economy'))
+    assert b'data-composition="country"' in body
+    if b'p52-output"' in body:
+        assert body.index(b'p52-output"')<body.index(b'p52-fiscal-first"')
+    _,body=native_server(p5.url(A,'landscape','enterprises'))
+    assert b'p52-enterprise"' in body and b'p52-coverage"' in body
+    assert b'<h3>Network carriers</h3>' not in body
+    assert E in Links(body).hrefs
+    for path in (U,A,B,E,L):
+        _,body=native_server(p5.url(path,'forces'))
+        assert b'data-composition="forces"' in body
+        assert b'p52-force-index"' in body
+        for k in p5.FACTORS:
+            assert p5.url(path,'forces',k) in Links(body).hrefs

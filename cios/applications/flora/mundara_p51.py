@@ -49,8 +49,12 @@ DEEP = {
 def image(art, alt='Conceptual watercolour'):
     return f'<img class="p51-art" src="/mundara/art/{e(art,quote=True)}" alt="{e(alt,quote=True)}">'
 
-def lead(title, thesis, copy, art, action=''):
-    return (f'<header class="p51-lead"><div><p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1>'
+def lead(title, thesis, copy, art, action='', *, kind='overview'):
+    # The country economy is a named navigation destination. Retain its
+    # editorial thesis as a subtitle instead of replacing the page heading.
+    heading=(f'<h1>{e(title)}</h1><p class="p52-thesis">{e(thesis)}</p>' if kind=='country'
+             else f'<p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1>')
+    return (f'<header class="p51-lead" data-composition="{e(kind,quote=True)}"><div>{heading}'
             f'<p>{e(copy)}</p>{action}</div>{image(art)}</header>')
 
 def stages(title, values, *, family='process', note='Conceptual operating model'):
@@ -79,9 +83,14 @@ def metric_plot(entity, identifier, selections, title):
         rows=[metrics[key] for key in selections if key in metrics]
         if len(rows)!=len(selections) or len({m['unit'] for m in rows})!=1:return '', ''
         maximum=max(abs(Decimal(str(m['value']))) for m in rows) or 1
-        chart='<section class="p51-chart"><h2>'+e(title)+'</h2><p>'+e(row['perimeter'])+' · '+e(row['period'])+'</p><ul class="bars">'
-        chart+=''.join(f'<li><span>{e(m["label"])}</span><meter min="0" max="{maximum}" value="{abs(Decimal(str(m["value"])))}" aria-label="{e(m["label"],quote=True)}"></meter><strong>{e(str(m["value"]))} {e(m["unit"])}</strong></li>' for m in rows)
-        return chart+'</ul></section>',a.organisation_evidence(entity,row['topic'],include_r2=True,identifiers={identifier})
+        chart='<section class="p51-chart p52-comparison"><h2>'+e(title)+'</h2><p class="p52-basis">'+e(row['perimeter'])+' · '+e(row['period'])+'</p>'
+        if identifier=='easyjet-h126-units' and len(rows)==4 and rows[0]['unit']=='GBP' and all(label in metrics for label in ('Revenue per seat H1 FY25','Headline cost per seat H1 FY25','Revenue per seat H1 FY26','Headline cost per seat H1 FY26')):
+            prior=Decimal(str(metrics['Headline cost per seat H1 FY25']['value']))-Decimal(str(metrics['Revenue per seat H1 FY25']['value']))
+            current=Decimal(str(metrics['Headline cost per seat H1 FY26']['value']))-Decimal(str(metrics['Revenue per seat H1 FY26']['value']))
+            chart+=f'<p class="p52-reading"><strong>£{abs(current):,.2f}</strong> {("cost above revenue" if current>=0 else "revenue above cost")} per seat in H1 FY26<small>£{abs(prior):,.2f} {("cost above revenue" if prior>=0 else "revenue above cost")} in H1 FY25; not like-for-like route economics.</small></p>'
+        chart+='<ul class="bars">'
+        chart+=''.join(f'<li data-tone="{("cost" if "cost" in m["label"].casefold() else "income")}"><span>{e(m["label"])}</span><meter min="0" max="{maximum}" value="{abs(Decimal(str(m["value"])))}" aria-label="{e(m["label"],quote=True)}"></meter><strong>{e(str(m["value"]))} {e(m["unit"])}</strong></li>' for m in rows)
+        return chart+'</ul>'+('<p class="p51-note">Bar lengths show absolute magnitude; values retain their signs.</p>' if any(Decimal(str(m['value']))<0 for m in rows) else '')+'</section>',a.organisation_evidence(entity,row['topic'],include_r2=True,identifiers={identifier})
 
 def airline_charts(*, group=True):
     specs=[('ie1-air-full-year',('Headline profit before tax FY25','Headline profit before tax FY26','Statutory profit before tax FY25','Statutory profit before tax FY26'),'Group operating returns · reported PBT'),
@@ -252,8 +261,8 @@ OVERVIEWS={
 def overview(path):
     from . import mundara_experience as x
     title,thesis,copy,art,chain=OVERVIEWS[path]
-    body=lead(title,thesis,copy,art,p.link(path,'inside',text='Explore the operating system →'))
-    body+='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
+    body=lead(title,thesis,copy,art,p.link(path,'inside',text='Explore the operating system →'),kind='industry' if path in (A,B) else 'enterprise')
+    system_entry='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
     source=''
     if path==A:
         from . import mundara_twin_analysis as a, intelligence_presentation as ip
@@ -278,8 +287,8 @@ def overview(path):
         body+=stages('What makes a route profitable?','Demand & fare|Load factor|Aircraft time|Route cost',family='financial')
     elif path==B:
         value,source=reading(B,'funding-lending','finance')
-        body+=reported(value)+stages('The funding-to-returns model',chain,family='financial')
-        body+='<section class="p51-chart"><h2>New mortgage origination</h2><p>Matched new lending share by provider is not established by the retained projection. Outstanding mortgage balances are not a substitute.</p>'+p.link(B,'landscape','enterprises',text='Explore banking enterprises')+'</section>'
+        body+=stages('The funding-to-returns model',chain,family='financial')+reported(value)
+        body+='<section><details class="p52-coverage"><summary>Mortgage origination comparison coverage</summary><p>Matched new lending share by provider is not established by the retained projection. Outstanding mortgage balances are not a substitute.</p></details>'+p.link(B,'landscape','enterprises',text='Explore banking enterprises')+'</section>'
     elif path==L:
         plot,source=lloyds_chart()
         body+=plot+stages('From customer relationship to economic value',chain,family='financial')
@@ -287,9 +296,11 @@ def overview(path):
         body+=reported(reading_body);source+=more
     else:
         reading_body,source=reading(E,'economics','finance')
-        charts,basis=airline_charts();source+=basis
-        body+=charts+reported(reading_body)+stages('The economics of a flight',chain,family='financial')
-        body+='<p class="p51-gap">Matched full-year ROCE and EBIT figures are not available in the eligible projection. Reported measures above retain their actual periods.</p>'
+        charts,basis=airline_charts(group=False);source+=basis
+        annual,annual_basis=metric_plot('easyjet','ie1-air-full-year',('Headline profit before tax FY25','Headline profit before tax FY26','Statutory profit before tax FY25','Statutory profit before tax FY26'),'Group operating returns · reported PBT')
+        source+=annual_basis
+        body+=('<section class="p52-primary"><h2>Two distinct economic engines</h2><div class="p52-paired">'+charts+'</div></section>' if charts else '')+stages('The economics of a flight',chain,family='financial')+annual+reported(reading_body)
+        body+='<details class="p52-coverage"><summary>Full-year comparison coverage</summary><p>Matched full-year ROCE and EBIT figures are not available in the eligible projection. Reported measures above retain their actual periods.</p></details>'
 
     if path in (E,L):
         from . import mundara_free
@@ -300,7 +311,7 @@ def overview(path):
             if marker and tail.endswith('</details></article>'):
                 body+=content+'</article>';source+=marker+tail.removesuffix('</article>')
             else:body+=insight
-    body+=related(path,'landscape',title='Explore '+title)
+    body+=system_entry+related(path,'landscape',title='Explore '+title)
     return body,source
 
 def directory(path):
@@ -308,32 +319,35 @@ def directory(path):
     from .mundara_twin_evidence import published_evidence
     from .mundara_growth_evidence import published_records
     title='Aviation enterprises' if path==A else 'Banking enterprises'
-    body=lead(title,'Business models within one ecosystem','Connected reference profiles and scoped reviewed participants. Not a market ranking.', 'aviation' if path==A else 'warm-banking')
+    body=lead(title,'Business models within one ecosystem','Connected reference profiles and scoped reviewed participants. Not a market ranking.', 'aviation' if path==A else 'warm-banking',kind='directory')
     source=''
     if path==A:
-        body+='<section><h2>Airline business models</h2><div class="p51-cards"><article><h3>'+p.link(E,'landscape',text='easyJet')+'</h3><p>Point-to-point airline and packaged travel</p></article><article><h3>Network carriers</h3><p>No eligible matched peer profile in this projection.</p></article></div></section>'
+        body+='<section><h2>Airline business models</h2><div class="p51-cards"><article class="p52-enterprise">'+image('easyjet','easyJet conceptual watercolour')+'<div><p class="kicker">Connected reference enterprise</p><h3>'+p.link(E,'landscape',text='easyJet')+'</h3><p>Point-to-point airline and packaged travel</p></div></article></div></section>'
         body+='<section><h2>Airports, ground services and aircraft ecosystem</h2>'
         with public_read():
             row=published_records().get('ej-dhl')
             if row:
                 body+='<article><h3>'+p.link(E,'inside','dhl',text=row.organisation)+'</h3><p>'+e(row.summary)+'</p><small>'+e(row.published)+' · '+e(row.stage)+'</small></article>'
                 source+=p.read_evidence(E,'dhl','partners')[1]
-        body+='<p>Airport operators, travel partners, OEMs and maintenance providers require eligible scoped profiles for comparison.</p></section>'
-        body+='<section class="p51-chart"><h2>Compare airline economics</h2><p>Matched reporting period, currency and accounting basis not available for airline peers.</p></section>'
+        body+='</section>'
+        body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Airport operators, network carriers, travel partners, OEMs and maintenance providers require eligible scoped profiles. Matched reporting period, currency and accounting basis are not available for airline peers.</p></details>'
     else:
-        body+='<section><h2>Incumbent banks</h2><div class="p51-cards"><article><h3>'+p.link(L,'landscape',text='Lloyds Banking Group')+'</h3><p>Connected diversified banking reference</p></article>'
+        body+='<section><h2>Incumbent banks</h2><div class="p51-cards"><article class="p52-enterprise">'+image('lloyds','Lloyds conceptual watercolour')+'<div><p class="kicker">Connected reference enterprise</p><h3>'+p.link(L,'landscape',text='Lloyds Banking Group')+'</h3><p>Connected diversified banking reference</p></div></article>'
+        body+='</div></section>'
+        unavailable=[]
         with public_read():
             for label,items in [('Incumbent disclosures',(('hsbc-uk','HSBC UK'),('santander-uk','Santander UK'))),('Mutuals',(('skipton','Skipton'),)),('Specialist lenders',(('allica','Allica'),('oaknorth','OakNorth'))),('Payments & infrastructure',())]:
-                body+='</div></section><section><h2>'+e(label)+'</h2><div class="p51-cards">'
-                present=False
+                cards=[]
                 for key,name in items:
                     rows=published_evidence(key)
                     if rows:
-                        present=True
-                        body+='<article><h3>'+e(name)+'</h3><small>Reviewed disclosure · no connected Twin</small>'+''.join(p.row_summary(r) for r in rows[:1])+'</article>'
+                        cards.append('<article><h3>'+e(name)+'</h3><small>Reviewed disclosure · no connected Twin</small>'+''.join(p.row_summary(r) for r in rows[:1])+'</article>')
                         source+=a.organisation_evidence(key,tuple({r['topic'] for r in rows}))
-                if not present:body+='<p>No eligible named profile in this read projection.</p>'
-        body+='</div></section><section class="p51-chart"><h2>Mortgage origination share</h2><p>Matched new origination measure, period and perimeter are unavailable. No synthetic rankings.</p></section>'
+                if cards:
+                    body+='<section><h2>'+e(label)+'</h2><div class="p51-cards">'+''.join(cards)+'</div></section>'
+                else:
+                    unavailable.append(label)
+        body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Matched new mortgage origination measure, period and perimeter are unavailable. No synthetic rankings.</p>'+('<p>Named profiles unavailable: '+e(', '.join(unavailable))+'.</p>' if unavailable else '')+'</details>'
     return body+related(path,'landscape','enterprises'),source
 
 FORCE_THESIS={U:'The forces shaping the United Kingdom', A:'Capacity, cost and demand are moving together',B:'The battle for customer funding and trust',E:'Higher capacity is not enough',L:'Can scale become sustainable returns?'}
@@ -370,12 +384,12 @@ def forces(path,topic=None):
         return body+related(path,'forces',topic),source
     _,source=p.forces(path)
     art=x.PLACES[path].art
-    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Structural pressures, their transmission into the operating model, and what evidence would change the conclusion.',art)
-    body+='<section><h2>External forces · PESTLE</h2><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=row[0])}</h3><p>{e(row[1])}</p></article>' for k,row in zip(p.FACTORS,lenses))+'</div></section>'
+    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Select a force to trace how it affects the operating model and what evidence would change the conclusion.',art,kind='forces')
+    body+='<section class="p52-force-index"><h2>External forces · PESTLE</h2><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<div class="p52-force-copy"><p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=row[0])}</h3><p>{e(row[1])}</p><details><summary>What to watch</summary><p>{e(row[2])}</p></details></div></article>' for k,row in zip(p.FACTORS,lenses))+'</div></section>'
     swot=p.ENTERPRISE_SWOT.get(path) or p41.SWOT.get(path.rsplit('/',1)[-1])
     if swot:
         body+='<section><h2>SWOT · analytical hypotheses</h2><div class="p5-swot">'+''.join(f'<article><h3>{k}</h3><p>{e(v)}</p></article>' for k,v in zip(('Strengths · internal','Weaknesses · internal','Opportunities · external','Threats · external'),swot))+'</div></section>'
-    body+='<section class="p51-watch"><h2>What to watch</h2><ul>'+''.join(f'<li>{e(row[2])}</li>' for row in lenses)+'</ul></section>'
+    # Watch questions are contextual, on each force, not in a separate list.
     if path==U:
         body+=x._policy_timeline([(k,visual_v2.insight(k)) for k in p.FACTORS])
     return body+related(path,'forces'),source
@@ -384,12 +398,12 @@ def economy():
     from . import mundara_experience as x, visual_v2, leadership_agenda as agenda, mundara_warm as w
     from .mundara_fiscal import MEASURES, observations
     data=visual_v2.basis(); source=x._sources(data['sources'])
-    body=lead('The UK economy','A service-led economy','Production, income and demand explain where Britain creates value.','uk',p.link(U,'landscape','industries',text='Explore UK industries →'))
+    body=lead('The UK economy','A service-led economy','Production, income and demand explain where Britain creates value.','uk',p.link(U,'landscape','industries',text='Explore UK industries →'),kind='country')
     if agenda.fingerprint(data)==agenda._pins().get('existing_economy'):
         growth=data['growth'];districts=sorted(data['districts'],key=lambda r:r['weight_per_thousand'],reverse=True)
         body+=f'<div class="p51-measures"><div><strong>{e(data["display_total"])}</strong><p>2024 UK GVA · current basic prices</p></div><div><strong>{growth["value_pct"]:.1f}%</strong><p>Real GDP change · {e(growth["period"])} vs {e(growth["comparison"])}</p></div></div>'
-        body+='<div class="p51-chart-row"><section><h2>Where Britain creates value</h2>'+x._output_map(districts)+'</section>'
-    else:body+='<div class="p51-chart-row"><section><h2>National accounts temporarily unavailable</h2></section>'
+        body+='<section class="p52-output">'+x._output_map(districts)+'</section><div class="p51-chart-row p52-fiscal-first">'
+    else:body+='<div class="p51-chart-row p52-fiscal-first"><section><h2>National accounts temporarily unavailable</h2></section>'
     row=observations().get('deficit')
     body+='<section><h2>Public borrowing</h2>'
     if row:
@@ -445,3 +459,53 @@ STYLE += """
 """
 
 STYLE += ".p51-triple{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:700px){.p51-triple{grid-template-columns:1fr}}"
+
+
+# P5.2 — compact editorial frame with evidence-led opening compositions.
+STYLE += """
+.p5-layout{margin-top:18px;gap:clamp(14px,2vw,28px)}
+.p51-lead,.p51-detail-title{grid-template-columns:minmax(0,1.7fr) minmax(125px,1fr);gap:22px;padding:0 0 16px;background:transparent;border:0;border-bottom:1px solid #c8d1c4;margin:0 0 18px;align-items:center}
+.p51-lead h1,.p51-detail-title h1,.p51-title h1{font-size:clamp(1.7rem,2.65vw,2.55rem);line-height:1.08;margin:4px 0 8px;letter-spacing:-.025em}
+.p51-lead p,.p51-detail-title p{margin:5px 0 8px;max-width:64ch}.p51-lead p.kicker,.p51-detail-title p.kicker{margin-top:0}
+.p51-lead>.p51-art,.p51-detail-title>.p51-art{height:clamp(110px,16vw,180px);width:100%;object-fit:cover;object-position:center 55%;border-radius:4px}
+.p51-detail-title>.p5-topic-art{max-height:180px;width:100%;margin:0;align-self:center}
+.p51-lead[data-composition=forces],.p51-lead[data-composition=directory]{grid-template-columns:minmax(0,2.2fr) minmax(110px,1fr)}
+.p51-lead[data-composition=forces]>.p51-art,.p51-lead[data-composition=directory]>.p51-art{height:clamp(88px,11vw,132px)}
+.p52-primary{margin:14px 0 20px}.p52-primary>h2{font-size:1.4rem;margin-bottom:10px}
+.p52-primary .p51-chart{margin:0}
+.p51-measures{gap:0;border-top:1px solid #c5d0c1;border-bottom:1px solid #c5d0c1;background:#e9eee4}
+.p51-measures>div{padding:12px 16px;min-width:0;background:transparent;border-right:1px solid #c5d0c1}
+.p51-measures>div:last-child{border:0}.p51-measures>div p{margin:5px 0 0;font-size:.83rem;line-height:1.35}.p51-measures strong{display:block;font:600 clamp(1.45rem,2.65vw,2.2rem)/1.15 Georgia,serif;color:#244c3a;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.p51-measures small,.p52-basis{font-size:.79rem;color:#4e6455;line-height:1.35}.p52-basis{margin:7px 0}
+.p52-output{margin:16px 0 0;padding:14px 16px;border:1px solid #cfd9c9;background:#f8f7ef}.p52-output article{padding:0;border:0;background:transparent;margin:0}.p52-output h2{margin:0 0 6px;font-size:1.35rem}.p52-output figure{margin:0}.p52-output .gva-map{height:2.3rem}.p52-output .gva-legend{margin:8px 0}
+.p52-fiscal-first{grid-template-columns:1fr}.p52-fiscal-first>section{padding:12px 16px}
+.p52-paired{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.p52-comparison{background:#faf9f1;border:1px solid #d0d9ca;padding:14px 16px;min-width:0}
+.p52-comparison h2{font-size:1.25rem;margin:0 0 6px;line-height:1.18}
+.p52-reading{margin:10px 0 12px;padding-left:10px;border-left:3px solid #a4845d;color:#344c3e;font-size:.88rem;line-height:1.4}.p52-reading strong{font-size:1.45rem;color:#805635;display:inline-block}.p52-reading small{display:block;color:#53635a}
+.p52-comparison .bars{margin:6px 0 0}.p52-comparison .bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;margin:9px 0;font-size:.83rem;align-items:end}.p52-comparison .bars li span{grid-column:1;grid-row:1;line-height:1.25}.p52-comparison .bars li strong{grid-column:2;grid-row:1;white-space:nowrap}.p52-comparison .bars li meter{grid-column:1/-1;grid-row:2;height:10px}.p52-comparison .bars li[data-tone=cost] meter{accent-color:#a47d5c}.p52-comparison .bars li[data-tone=cost] meter::-webkit-meter-optimum-value{background:#a47d5c}.p52-comparison .bars li[data-tone=income] meter{accent-color:#477e64}.p52-comparison .bars li[data-tone=income] meter::-webkit-meter-optimum-value{background:#477e64}
+.p51-system-preview{grid-template-columns:minmax(0,1.35fr) minmax(100px,1fr);gap:16px;padding:12px 0;border:0;border-top:1px solid #c8d1c4;background:transparent;align-items:center;margin:20px 0}.p51-system-preview h2{font-size:1.4rem;margin:0 0 6px}.p51-system-preview img{height:clamp(82px,12vw,145px);object-fit:cover}
+.p52-coverage{margin:12px 0;padding:10px 12px;border:1px solid #d6ddcf;background:#f4f3e9;color:#4e6455;font-size:.86rem}.p52-coverage summary{cursor:pointer;font-weight:600}
+.p52-enterprise{display:grid;grid-template-columns:minmax(95px,32%) minmax(0,1fr);align-items:center;gap:15px;grid-column:1/-1}.p52-enterprise img{height:120px;width:100%;object-fit:cover;object-position:center}.p52-enterprise h3{font-size:1.5rem}.p52-enterprise p{margin:4px 0}
+.p52-force-index .p5-forces{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.p52-force-index article{padding:0;border:1px solid #d3dacc;background:#faf9f1;overflow:hidden;min-width:0}.p52-force-index .p5-topic-art{margin:0;border-radius:0;aspect-ratio:2.2}.p52-force-copy{padding:12px}.p52-force-copy p.kicker{margin:0 0 5px}.p52-force-copy h3{font-size:1.15rem;margin:0 0 7px;line-height:1.2}.p52-force-copy p{font-size:.87rem;margin:6px 0 9px}.p52-force-copy details{border-top:1px solid #d1d9cc;padding-top:7px;font-size:.82rem}.p52-force-copy summary{cursor:pointer}.p52-force-link{font-weight:600}.p52-force-link a{text-decoration-thickness:1px}
+.p51-stages{padding:12px 0;border-top:1px solid #d0d8ca}.p51-stages h2{font-size:1.3rem;margin:0 0 4px}.p51-stages .p51-note{margin:4px 0}.p51-stages li{font-size:.85rem;line-height:1.3;padding:12px 8px;background:#e5ebe0}.p51-stages[data-view-family=causal] li{border-top:3px solid #a4845d;background:#f1ece0}
+.p51-reported>article{margin:10px 0}.p51-title{border-bottom:1px solid #c8d1c4;padding-bottom:8px}
+@media(max-width:1100px){.p52-force-index .p5-forces{grid-template-columns:repeat(2,minmax(0,1fr))}.p51-lead,.p51-detail-title{gap:14px}.p51-measures>div{padding:11px}}
+@media(max-width:800px){.p51-lead,.p51-detail-title,.p51-lead[data-composition=forces],.p51-lead[data-composition=directory]{grid-template-columns:minmax(0,1.6fr) minmax(86px,1fr);align-items:center}.p51-lead>.p51-art,.p51-detail-title>.p51-art{height:120px}.p51-lead[data-composition=forces]>.p51-art,.p51-lead[data-composition=directory]>.p51-art{height:90px}.p52-paired{grid-template-columns:1fr}.p51-measures.p51-triple{grid-template-columns:repeat(3,minmax(0,1fr))}.p51-system-preview{grid-template-columns:minmax(0,1.6fr) minmax(85px,1fr)}}
+@media(max-width:620px){.p51-lead,.p51-detail-title,.p51-lead[data-composition=forces],.p51-lead[data-composition=directory]{grid-template-columns:minmax(0,1fr) minmax(82px,30%);gap:10px}.p51-lead>.p51-art,.p51-detail-title>.p51-art{height:100px}.p51-lead h1,.p51-detail-title h1{font-size:1.65rem}.p51-measures{grid-template-columns:repeat(2,minmax(0,1fr))}.p51-measures.p51-triple{grid-template-columns:1fr}.p51-measures.p51-triple>div{border-right:0;border-bottom:1px solid #c5d0c1}.p52-force-index .p5-forces{grid-template-columns:1fr}.p52-enterprise{grid-template-columns:minmax(82px,30%) minmax(0,1fr)}}
+@media print{.p51-lead,.p51-detail-title{display:grid;grid-template-columns:1.6fr 1fr;break-inside:avoid}.p51-lead>.p51-art,.p51-detail-title>.p51-art{height:90px}.p52-primary,.p52-comparison,.p52-output,.p52-enterprise{break-inside:avoid}.p52-paired,.p52-force-index .p5-forces{grid-template-columns:repeat(2,minmax(0,1fr))}.p51-measures{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+"""
+
+STYLE += ".p51-lead p.p52-thesis{font:600 1.18rem/1.25 Georgia,serif;color:#386149;margin:4px 0 5px}"
+
+
+# Constrain the public News reading grids, including WebKit's intrinsic
+# sizing of replaced image elements. Keep all copy and navigation visible:
+# allow the tracks and text to shrink rather than hiding horizontal overflow.
+STYLE += """
+.p51-news-grid,.p51-news-grid>div,.p51-news-card,.p51-news-card>div{min-width:0;max-width:100%}
+.p51-news-card>img{display:block;width:100%;max-width:100%;min-width:0;height:auto}
+.p51-news-card :is(h2,h3,p,a,time){white-space:normal;overflow-wrap:anywhere}
+@media(max-width:800px){.p51-news-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.p51-news-card:not(.p51-news-lead){grid-template-columns:minmax(0,1fr)}}
+"""
