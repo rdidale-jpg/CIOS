@@ -866,6 +866,16 @@ def render(path, view='landscape', topic=None):
     composition = mundara_p51.composition(path, view, topic)
     if composition is not None:
         main, proof = composition
+        # Preserve the verified Factory disclosure under the existing request
+        # authority and source-lifecycle checks, in the scoped evidence panel.
+        if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
+            headers = _NAV_HEADERS.get()
+            if headers is not None:
+                from .memory.commercial_views import commercial_change
+                change = commercial_change('lloyds', view, headers)
+                if change:
+                    label = 'Lloyds · Enterprise evidence' if path == BANKING else 'Reviewed evidence'
+                    proof = (proof or '') + f'<section aria-label="{label}"><h2>{label}</h2>{change}</section>'
         return _document(place.title, mundara_p5.rail(path, view, topic, main, proof or '<p>No eligible disclosure for this scope.</p>'), ROOT, warm=True)
     if place.parent == ROOT and ((view == 'forces' and topic is None) or (view == 'landscape' and topic == 'enterprises')):
         return _p41_special(path, place, view, topic)
