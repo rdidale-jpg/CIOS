@@ -116,3 +116,45 @@ def test_p51_connected_journeys(monkeypatch,tmp_path):
         assert page.locator('.p5-sensitivity output').inner_text()=='-15'
         browser.close()
       finally:server.shutdown()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p52_opening_viewports(engine,monkeypatch,tmp_path):
+    """Native composition checks, not a substitute for physical iPad design review."""
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((768,1024),(820,1180),(1024,768),(1194,834),(1366,1024)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    routes=[p5.url(p5.ROOT,'landscape','economy'), *p5.CALIBRATED,
+                            p5.url(p5.AVIATION,'landscape','enterprises'),p5.url(p5.BANKING,'landscape','enterprises'),
+                            *[p5.url(path,'forces') for path in (p5.ROOT,*p5.CALIBRATED)]]
+                    for route in routes:
+                        assert page.goto(base+route,wait_until='domcontentloaded').status==200
+                        hero=page.locator('.p51-lead')
+                        assert hero.count()==1
+                        image=hero.locator('img')
+                        assert image.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
+                        assert image.bounding_box()['height']<=181,(width,route,image.bounding_box())
+                        assert hero.bounding_box()['height']<300,(width,route,hero.bounding_box())
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,route)
+                        assert page.locator('main').count()==1
+                        if route in p5.CALIBRATED:
+                            model=page.locator('.p51-stages').first
+                            preview=page.locator('.p51-system-preview')
+                            assert model.bounding_box()['y']<preview.bounding_box()['y']
+                        if route==p5.EASYJET and page.locator('.p52-paired').count():
+                            assert page.locator('.p52-paired').bounding_box()['y'] < height
+                        if route==p5.url(p5.ROOT,'landscape','economy') and page.locator('.p52-output').count():
+                            assert page.locator('.p52-output').bounding_box()['y'] < height
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
