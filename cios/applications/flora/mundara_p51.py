@@ -46,8 +46,10 @@ DEEP = {
  (L,'microsoft'): ('relationship','Relationship evidence','Workplace tools|Security|Scoped adoption|Measured benefit','Disclosure does not establish universal rollout or realised savings.'),
 }
 
-def image(art, alt='Conceptual watercolour'):
-    return f'<img class="p51-art" src="/mundara/art/{e(art,quote=True)}" alt="{e(alt,quote=True)}">'
+def image(art, alt='Conceptual watercolour', *, eager=False):
+    # Intelligence does not depend on an illustration finishing a network request.
+    loading = 'eager' if eager else 'lazy'
+    return f'<img class="p51-art" src="/mundara/art/{e(art,quote=True)}" alt="{e(alt,quote=True)}" loading="{loading}" decoding="async">'
 
 def lead(title, thesis, copy, art, action='', *, kind='overview'):
     # The country economy is a named navigation destination. Retain its
@@ -207,7 +209,7 @@ SYSTEMS={
 def panorama(path):
     art,pins=p.MAPS[path]
     short={'distribution':'Distribution','airports':'Airports','fleet-maintenance':'Fleet','fuel-cost':'Fuel & costs','enterprises':'Enterprises','funding-lending':'Funding','payments-settlement':'Payments','technology-ecosystem':'Technology','risk-resilience':'Risk','airline':'Airline','turnaround':'Turnaround','holidays':'Holidays','retail':'Retail','commercial':'Commercial','technology-change':'Technology'}
-    return '<div class="p5-panorama">'+image(art,'Conceptual operating system')+''.join(
+    return '<div class="p5-panorama">'+image(art,'Conceptual operating system',eager=True).replace(' loading=', ' width="1672" height="941" loading=',1)+''.join(
        f'<a class="p5-hotspot" style="left:{x}%;top:{y}%" href="{e(p.url(path,"landscape" if k=="enterprises" else "inside",k),quote=True)}">{e(short[k])}</a>' for k,x,y in pins)+'</div>'
 
 def inside(path):
@@ -261,14 +263,14 @@ OVERVIEWS={
 def overview(path):
     from . import mundara_experience as x
     title,thesis,copy,art,chain=OVERVIEWS[path]
-    body=lead(title,thesis,copy,art,p.link(path,'inside',text='Explore the operating system →'),kind='industry' if path in (A,B) else 'enterprise')
+    body=lead(title,thesis,copy,art,kind='industry' if path in (A,B) else 'enterprise')
     system_entry='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
     source=''
     if path==A:
         from . import mundara_twin_analysis as a, intelligence_presentation as ip
         with public_read():
-            facts=a.statements('','aviation','finance')
-            market=a.statements('','aviation','market')
+            projected=a.statements_by_topic('','aviation',('finance','market'))
+            facts,market=projected['finance'],projected['market']
             if facts:
                 # Extract displayed numbers only from the eligible source-owned
                 # statement; a changed or absent format falls back to its text.
@@ -276,7 +278,11 @@ def overview(path):
                 if match:
                     revenue,profit,margin=match.groups()
                     body+='<div class="p51-measures p51-triple">'+''.join(f'<div><strong>{e(value)}</strong><p>{e(label)} · June 2026 global forecast, not actuals</p></div>' for value,label in (('$'+revenue+'tn','Revenue'),('$'+profit+'bn','Net profit'),(margin+'%','Net margin')))+'</div>'
-                with ip.editorial_view(): body+=reported(''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in facts))
+                # The three measures already express the first statement verbatim
+                # in scope and period. Keep its full disclosure in the evidence rail.
+                remaining = facts[1:] if match else facts
+                if remaining:
+                    with ip.editorial_view(): body+=reported(''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in remaining))
                 source+=''.join(ip.render(f) for f in facts)
             else:body+=reported('')
         body+=stages('From passenger spend to profit and cash',chain,family='financial')
@@ -311,7 +317,7 @@ def overview(path):
             if marker and tail.endswith('</details></article>'):
                 body+=content+'</article>';source+=marker+tail.removesuffix('</article>')
             else:body+=insight
-    body+=system_entry+related(path,'landscape',title='Explore '+title)
+    body+=system_entry+related(path,'landscape',title='Explore '+title,exclude=(p.url(path,'inside'), *([p.url(B,'landscape','enterprises')] if path==B else [])))
     return body,source
 
 def directory(path):
@@ -351,48 +357,92 @@ def directory(path):
     return body+related(path,'landscape','enterprises'),source
 
 FORCE_THESIS={U:'The forces shaping the United Kingdom', A:'Capacity, cost and demand are moving together',B:'The battle for customer funding and trust',E:'Higher capacity is not enough',L:'Can scale become sustainable returns?'}
+def force_paths(path, topic, target_path, target):
+    """Keep every native edge; present it according to its role in the chain."""
+    from .mundara_experience import _link
+    from urllib.parse import urlsplit, parse_qs
+    links = list(EDGES.get(p.url(path,'forces',topic), ()))
+    if target:
+        primary=p.url(target_path,'inside',target)
+        if not any(url==primary for url,_ in links):
+            links.insert(0,(primary,p.label(target_path,'inside',target)))
+        else:
+            links.sort(key=lambda pair: pair[0]!=primary)
+    groups={'mechanism':[], 'impact':[], 'context':[]}
+    seen=set()
+    for url,label in links:
+        if url in seen:continue
+        seen.add(url)
+        parsed=urlsplit(url); query=parse_qs(parsed.query)
+        linked_factor=query.get('topic',[''])[0]
+        if query.get('view')==['forces'] and linked_factor in p.FACTORS and parsed.path in p.ENTERPRISE_LENSES:
+            label=p.ENTERPRISE_LENSES[parsed.path][p.FACTORS.index(linked_factor)][0]
+        # Industry forces link to enterprise effect; the UK force links to
+        # affected industry. Enterprise mechanisms lead to their native screens.
+        if path==U or (path in (A,B) and parsed.path in (E,L)):
+            group='impact'
+        elif query.get('view')==['inside']:
+            group='mechanism'
+        else:group='context'
+        groups[group].append((url,label))
+    titles={'mechanism':'Explore the operating mechanism','impact':'Trace the impact','context':'Compare the wider context'}
+    body=''
+    for group,rows in groups.items():
+        if not rows:continue
+        body+=f'<section class="p53-path-group" data-path-role="{group}"><h2>{titles[group]}</h2><ul>'
+        for url,label in rows:
+            parsed=urlsplit(url); key=parse_qs(parsed.query).get('topic',[''])[0]
+            detail=p.DETAILS.get(parsed.path,{}).get(key)
+            body+=f'<li>{_link(url,label)}'+(f'<p>{e(detail[1])}</p>' if detail and group!="context" else '')+'</li>'
+        body+='</ul></section>'
+    return body
+
+
 def forces(path,topic=None):
     from . import mundara_experience as x, mundara_p41 as p41, visual_v2
+    factors=(topic,) if topic else p.FACTORS
+    uk=None
     if path==U:
-        lenses=[(i['title'],i['text'],i['effect'],'') for k in p.FACTORS if (i:=visual_v2.insight(k))]
-    elif path in p.ENTERPRISE_LENSES:lenses=p.ENTERPRISE_LENSES[path]
+        uk=visual_v2.insights(factors)
+        lenses={key:(item['title'],item['text'],item['effect'],'') for key,item in uk.items()}
+    elif path in p.ENTERPRISE_LENSES:
+        lenses=dict(zip(p.FACTORS,p.ENTERPRISE_LENSES[path]))
     else:
         dest=('airports','fuel-cost','distribution','fleet-maintenance','airports','fuel-cost') if path==A else ('funding-lending','funding-lending','payments-settlement','technology-ecosystem','risk-resilience','risk-resilience')
-        lenses=[(*row,key) for row,key in zip(p41.LENSES[path.rsplit('/',1)[-1]],dest)]
+        lenses=dict(zip(p.FACTORS,[(*row,key) for row,key in zip(p41.LENSES[path.rsplit('/',1)[-1]],dest)]))
+    disclosures=p.force_evidence(path,factors,uk_insights=uk)
     if topic:
-        idx=p.FACTORS.index(topic); title,mechanism,watch,target=lenses[idx]
-        _,source=p.forces(path,topic)
-        body=f'<header class="p51-detail-title"><div><p class="kicker">{e(topic.title())} · {e(x.PLACES[path].title)}</p><h1>{e(title)}</h1><p>{e(mechanism)}</p></div>{p.topic_art(path,topic)}</header>'
+        title,mechanism,watch,target=lenses[topic]
+        source=disclosures[topic]
+        authority='Reviewed external context' if path==U else 'Analytical pressure · not a verified enterprise impact'
+        body=f'<header class="p51-detail-title p53-force-title"><div><p class="kicker">{e(topic.title())} · {e(x.PLACES[path].title)}</p><h1>{e(title)}</h1><p class="p53-authority">{e(authority)}</p><p>{e(mechanism)}</p></div>{p.topic_art(path,topic)}</header>'
         spec=FORCE_PATHS[p.url(path,'forces',topic)]
-        chain=spec['stages']
         target_path=A if path==E and target=='capacity-mechanism' else path
-        body+=stages('How the force travels',chain,family='causal',note='Analytical transmission · not a forecast')
+        body+=stages('How the force travels',spec['stages'],family='causal',note='Analytical transmission · not a forecast or a measured enterprise outcome')
+        body+=force_paths(path,topic,target_path,target)
+        # Keep factual charts strictly distinct from hypotheses and authority gaps.
         if topic=='economic' and path==E:
             chart,basis=metric_plot('easyjet','ie1-air-full-year',('Headline profit before tax FY25','Headline profit before tax FY26'),'Headline profit before tax · FY25/FY26')
             body+=chart;source+=basis
         if topic=='economic' and path==L:
             chart,basis=lloyds_chart();body+=chart;source+=basis
         if spec['lenses']:
-            body+=stages('Explore the specific mechanisms',spec['lenses'],family='architecture',note='Questions for investigation; no assertion of actual deployment or measured impact.')
-        body+='<section class="p51-watch"><h2>What to watch · Watch conditions</h2><p>'+e(watch)+'</p></section>'
-        if path==U:
-            body+='<section><h2>Affected industries</h2><div class="p51-cards">'+''.join(f'<article><h3>{p.link(scope,"forces",topic,text=x.PLACES[scope].title)}</h3><p>{e(p41.LENSES[scope.rsplit("/",1)[-1]][idx][1])}</p></article>' for scope in (A,B))+'</div></section>'
-        else:
-            body+='<section><h2>Explore the specific mechanism</h2>'+card_links(target_path,'inside',(target,))+'</section>'
+            body+=stages('Questions for investigation',spec['lenses'],family='architecture',note='No assertion of actual deployment or measured impact.')
+        body+='<section class="p53-evidence-cue"><h2>Supporting evidence</h2><p>'+('Inspect the dated, scoped disclosures separately from the analytical mechanism.' if source else 'No eligible scoped disclosure is available for this factor; treat its mechanism as a question, not an established fact.')+'</p><a href="#p5-source" data-p5-open-source>Sources &amp; evidence →</a></section>'
         if topic=='political' and path in (U,A,E):
             body+='<section><h2>Policy milestones</h2><p>Separate announcement, consent, usable capacity and delivery. Inspect dated eligible policy evidence in the source rail.</p></section>'
-        return body+related(path,'forces',topic),source
-    _,source=p.forces(path)
+        body+='<section class="p51-watch"><h2>What to watch · Watch conditions</h2><p>'+e(watch)+'</p></section>'
+        return body,source
+    source=''.join(f'<h3>{key.title()}</h3>{disclosures[key] or "<p>No eligible scoped disclosure.</p>"}' for key in factors)
     art=x.PLACES[path].art
-    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Select a force to trace how it affects the operating model and what evidence would change the conclusion.',art,kind='forces')
-    body+='<section class="p52-force-index"><h2>External forces · PESTLE</h2><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<div class="p52-force-copy"><p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=row[0])}</h3><p>{e(row[1])}</p><details><summary>What to watch</summary><p>{e(row[2])}</p></details></div></article>' for k,row in zip(p.FACTORS,lenses))+'</div></section>'
+    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Follow a pressure into the operating model, its enterprise effects and the evidence that could change the conclusion.',art,kind='forces')
+    body+='<section class="p52-force-index"><h2>External forces · PESTLE</h2><p class="p51-note">'+('Reviewed external context; enterprise effects are hypotheses.' if path==U else 'Analytical pressures and watch conditions, not measured impacts or buying signals.')+'</p><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<div class="p52-force-copy"><p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=lenses[k][0])}</h3><p>{e(lenses[k][1])}</p><details><summary>What to watch</summary><p>{e(lenses[k][2])}</p></details></div></article>' for k in factors)+'</div></section>'
     swot=p.ENTERPRISE_SWOT.get(path) or p41.SWOT.get(path.rsplit('/',1)[-1])
     if swot:
-        body+='<section><h2>SWOT · analytical hypotheses</h2><div class="p5-swot">'+''.join(f'<article><h3>{k}</h3><p>{e(v)}</p></article>' for k,v in zip(('Strengths · internal','Weaknesses · internal','Opportunities · external','Threats · external'),swot))+'</div></section>'
-    # Watch questions are contextual, on each force, not in a separate list.
-    if path==U:
-        body+=x._policy_timeline([(k,visual_v2.insight(k)) for k in p.FACTORS])
-    return body+related(path,'forces'),source
+        body+='<section><h2>SWOT · analytical hypotheses</h2><p class="p51-note">These are contextual questions to test against the scoped evidence, not rated findings.</p><div class="p5-swot">'+''.join(f'<article><h3>{k}</h3><p>{e(v)}</p></article>' for k,v in zip(('Strengths · internal','Weaknesses · internal','Opportunities · external','Threats · external'),swot))+'</div></section>'
+    if uk is not None:
+        body+=x._policy_timeline(uk.items())
+    return body+related(path,'forces',exclude=tuple(p.url(path,'forces',k) for k in factors)),source
 
 def economy():
     from . import mundara_experience as x, visual_v2, leadership_agenda as agenda, mundara_warm as w
@@ -404,7 +454,8 @@ def economy():
         body+=f'<div class="p51-measures"><div><strong>{e(data["display_total"])}</strong><p>2024 UK GVA · current basic prices</p></div><div><strong>{growth["value_pct"]:.1f}%</strong><p>Real GDP change · {e(growth["period"])} vs {e(growth["comparison"])}</p></div></div>'
         body+='<section class="p52-output">'+x._output_map(districts)+'</section><div class="p51-chart-row p52-fiscal-first">'
     else:body+='<div class="p51-chart-row p52-fiscal-first"><section><h2>National accounts temporarily unavailable</h2></section>'
-    row=observations().get('deficit')
+    fiscal=observations()
+    row=fiscal.get('deficit')
     body+='<section><h2>Public borrowing</h2>'
     if row:
         values,src=row;body+=w._fiscal_chart(MEASURES['deficit'],values)
@@ -412,11 +463,11 @@ def economy():
     else:body+='<p>Source currently unavailable.</p>'
     body+='</section></div><section><h2>Economic & fiscal context</h2><div class="p51-measures">'
     for key in ('gdp','spending','taxes','debt'):
-        if (row:=observations().get(key)):
+        if (row:=fiscal.get(key)):
             vals,src=row;measure=MEASURES[key];body+=f'<div><strong>£{vals[-1]:,.1f}bn</strong><p>{e(measure.title)} · 2025 · {e(measure.basis)}</p></div>'
             source+=f'<p>{e(measure.title)} · {e(measure.series)} · {x._link(src["url"],src["title"])} · {e(src["publication_date"])}</p>'
     body+='</div><p>Nominal GDP at market prices is not GVA at basic prices. Debt is a stock; spending and borrowing are flows.</p></section>'
-    return body+related(U,'landscape','economy'),source
+    return body+related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),)),source
 
 def composition(path,view,topic):
     if path in p.CALIBRATED:
@@ -508,4 +559,52 @@ STYLE += """
 .p51-news-card :is(h2,h3,p,a,time){white-space:normal;overflow-wrap:anywhere}
 @media(max-width:800px){.p51-news-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.p51-news-card:not(.p51-news-lead){grid-template-columns:minmax(0,1fr)}}
+"""
+
+# Owner acceptance refinement: a single typographic rail and differentiated
+# editorial, operating-system and pressure compositions. Shared artwork stays
+# the approved asset set; no blanket image enlargement.
+STYLE += """
+.p5-layout,.p5-layout[data-p5-layout="gallery"]{grid-template-columns:clamp(170px,17vw,208px) minmax(0,1fr);gap:clamp(16px,2.3vw,30px)}
+.p5-layout>.p5-rail{min-width:0;padding:0 12px 0 0;border-right:1px solid #d9ded4;top:76px;max-height:calc(100vh - 90px);scrollbar-width:thin}
+.p5-layout>.p5-rail h2{padding:0 8px;margin:12px 0 8px;line-height:1.25;font-size:1.05rem}
+.p5-layout>.p5-rail :is(.p5-return,.p5-perspectives,.p5-nav){display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:5px 0;border-block-start:1px solid #d8ded1}
+.p5-layout>.p5-rail .p5-return{border-block-start:0;padding-top:0}
+.p5-layout>.p5-rail :is(.p5-return,.p5-perspectives,.p5-nav,.p53-parent) a,.p5-layout>.p5-rail>a.p5-ask{display:block;box-sizing:border-box;min-height:38px;padding:9px 5px 9px 5px;border:0;border-inline-start:3px solid transparent;border-radius:0;text-align:left;line-height:1.3;font-size:.88rem;text-decoration:none;overflow-wrap:anywhere}
+.p5-layout>.p5-rail :is(.p5-perspectives,.p5-nav) a[aria-current="page"]{border-inline-start-color:#537b62;background:#e6ebdf;font-weight:700}
+.p5-layout>.p5-rail .p53-parent{padding-top:4px;border-top:1px solid #d8ded1}
+.p5-layout>.p5-rail>a.p5-ask{margin:6px 0;background:#e9eee3;border-inline-start-color:#75947c;font-weight:650}
+.p5-layout>.p5-rail :is(.p5-existing,.p5-source,.p43-evidence){margin:0;padding:4px 0;border-top:1px solid #d8ded1;overflow-wrap:anywhere}
+.p5-layout>.p5-rail .p5-nav:empty{display:none}
+.p5-layout>.p5-rail :is(.p5-existing,.p5-source,.p43-evidence)>summary{list-style:none;position:relative;display:block;padding:9px 20px 9px 8px;line-height:1.3;min-height:38px;text-align:left;font-weight:600;font-size:.86rem}
+.p5-layout>.p5-rail :is(.p5-existing,.p5-source,.p43-evidence)>summary::-webkit-details-marker{display:none}
+.p5-layout>.p5-rail :is(.p5-existing,.p5-source,.p43-evidence)>summary::after{content:'+';position:absolute;right:5px;top:9px;color:#42664e}
+.p5-layout>.p5-rail :is(.p5-existing,.p5-source,.p43-evidence)[open]>summary::after{content:'−'}
+.p5-layout>.p5-rail :is(a,summary):focus-visible{outline:2px solid #47765b;outline-offset:-2px}
+.p5-topic-art{position:relative;overflow:hidden;background:#e7e9de;background-image:none!important}
+.p5-topic-art>img{position:absolute;display:block;width:300%!important;height:200%!important;max-width:none!important;max-height:none!important;object-fit:fill!important;min-width:0;min-height:0;border-radius:0!important;margin:0!important}
+.p53-investigation{display:none;padding:18px;margin:0 0 22px;border:1px solid #bdccbb;border-left:4px solid #537b62;background:#f2f5eb}
+.p53-investigation:target,.p53-investigation.is-open{display:block}.p53-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.p53-panel-heading h2{margin:0}
+.p53-navigation-status{position:fixed;z-index:30;right:18px;bottom:18px;max-width:min(390px,calc(100vw - 36px));padding:12px 16px;background:#fbfaf3;border:1px solid #8ca58c;box-shadow:0 3px 12px #233e3026;border-radius:4px}
+.p53-navigation-status[hidden],.p53-navigation-status [hidden]{display:none!important}.p53-navigation-status p{margin:0 0 5px}.p53-navigation-status button,.p53-navigation-status a{font:inherit;margin:4px 8px 0 0;padding:7px 10px;background:#e9eee3;border:1px solid #87a089;border-radius:3px;color:#244c3c;cursor:pointer}
+.p51-lead[data-composition="country"],.p51-lead[data-composition="industry"]{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center}
+.p51-lead[data-composition="country"]>.p51-art,.p51-lead[data-composition="industry"]>.p51-art{height:clamp(145px,19vw,180px);object-position:center 46%;object-fit:cover}
+.p51-lead[data-composition="country"] h1,.p51-lead[data-composition="industry"] h1{font-size:clamp(1.7rem,2.8vw,2.6rem)}
+.p51-system-preview{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);padding:18px 0;gap:20px}
+.p51-system-preview img{height:clamp(110px,17vw,195px);object-fit:cover;object-position:center}
+.p51-stages[data-view-family="financial"] li{padding:14px 10px;line-height:1.4;border-top:0;border-left:3px solid #75947c;text-align:left}
+.p51-stages[data-view-family="financial"] li:nth-child(even){border-color:#ad9563}
+.p52-force-index .p5-forces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.p52-force-index .p5-forces>article{display:grid;grid-template-columns:minmax(74px,25%) minmax(0,1fr);align-items:start;gap:12px;border:0;border-top:1px solid #c9d3c6;border-radius:0;background:transparent;padding:14px 0;margin:0;overflow:visible}
+.p52-force-index .p5-topic-art{aspect-ratio:1;border-radius:3px;margin:0}
+.p52-force-copy{padding:0}.p52-force-copy h3{font-size:1.15rem}.p52-force-copy details{padding-top:5px;margin-top:4px;border:0}.p52-force-copy p{font-size:.87rem;line-height:1.4}
+.p53-authority{font-weight:650;font-size:.82rem;color:#55705b}
+.p53-path-group{margin:20px 0;padding-top:12px;border-top:1px solid #cbd5c8}.p53-path-group h2{font-size:1.32rem;margin:0 0 8px}
+.p53-path-group ul{list-style:none;padding:0!important;margin:0;display:grid;gap:0}
+.p53-path-group li{padding:9px 0;border-bottom:1px solid #dce2d5;min-width:0}.p53-path-group li a{font-weight:650;text-decoration-thickness:1px;text-underline-offset:3px}.p53-path-group li p{margin:4px 0 0;color:#53635a;font-size:.88rem;line-height:1.45}
+.p53-path-group[data-path-role="impact"]{background:#eff2e8;border-top:3px solid #78937b;padding:14px}
+.p53-evidence-cue{border-top:1px solid #d4ddcf;padding:12px 0;margin:18px 0}.p53-evidence-cue h2{font-size:1.25rem;margin:0 0 5px}
+@media(max-width:850px){.p5-layout,.p5-layout[data-p5-layout="gallery"]{grid-template-columns:164px minmax(0,1fr);gap:14px}.p5-layout>.p5-rail{padding-right:8px}.p52-force-index .p5-forces{grid-template-columns:1fr}.p52-force-index .p5-forces>article{grid-template-columns:minmax(70px,24%) minmax(0,1fr)}.p51-lead[data-composition="country"]>.p51-art,.p51-lead[data-composition="industry"]>.p51-art{height:145px}}
+@media(max-width:600px){.p5-layout,.p5-layout[data-p5-layout="gallery"]{grid-template-columns:minmax(0,1fr)}.p5-layout>.p5-rail{position:static;display:grid;max-height:none;padding:0 0 10px;border-right:0;border-bottom:1px solid #d9ded4;width:100%;gap:0}.p5-layout>.p5-rail .p5-return{grid-template-columns:repeat(2,minmax(0,1fr))}.p5-layout>.p5-rail :is(.p5-return,.p5-perspectives,.p5-nav) a{min-height:44px}.p5-layout>.p5-rail :is(.p5-perspectives,.p5-nav){grid-template-columns:repeat(2,minmax(0,1fr))}.p5-layout>.p5-rail .p5-existing{grid-column:1/-1}.p51-system-preview{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.p51-lead[data-composition="country"],.p51-lead[data-composition="industry"]{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px}.p51-lead[data-composition="country"]>.p51-art,.p51-lead[data-composition="industry"]>.p51-art{height:120px}}
+@media print{.p53-navigation-status,.p53-investigation{display:none!important}.p5-layout{display:block}.p52-force-index .p5-forces{grid-template-columns:repeat(2,minmax(0,1fr))}}
 """

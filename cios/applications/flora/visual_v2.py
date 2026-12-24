@@ -88,7 +88,22 @@ def selection(path, query):
     return factor
 
 
+def insights(factors):
+    """Validate one fresh macro context for this reading, not once per factor.
+    No cache survives a request or bypasses the existing macro validation.
+    """
+    selected = tuple(factors)
+    if any(factor not in FACTORS for factor in selected):
+        raise ValueError('PESTLE factor unavailable')
+    context = macro.load_context() if any(factor != 'economic' for factor in selected) else None
+    return {factor: _insight(factor, context) for factor in selected}
+
+
 def insight(factor):
+    return _insight(factor)
+
+
+def _insight(factor, context=None):
     if factor == 'economic':
         data = basis()
         return {'title': 'Services lead the expansion.',
@@ -100,7 +115,7 @@ def insight(factor):
             'details': 'UK aggregate only; not industry growth, global growth, a forecast or an enterprise buying signal. Publication: 12 November 2026. Preliminary and subject to revision.'}
     if factor not in COPY:
         raise ValueError('PESTLE factor unavailable')
-    data = macro.load_context()  # Validates existing sources and country contracts.
+    data = context if context is not None else macro.load_context()  # Validates existing sources and country contracts.
     force = next(f for f in data['forces'] if f['id'] == FACTORS[factor][5])
     if 'GB' not in force['country_ids']:
         raise ValueError('Force outside selected market')

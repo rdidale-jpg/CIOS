@@ -135,13 +135,14 @@ def inside_map(path):
             f'<div class="p5-panorama"><img src="/mundara/art/{art}" alt="Conceptual illustration of the operating system">{hotspots}</div>'
             f'<ul class="p5-topics">{listing}</ul></section>'+thread_links(path))
 
-def proof(path, key):
+def proof(path, key, *, facts=None):
     from . import mundara_twin_analysis as analysis, intelligence_presentation as presentation
     from .supabase_identity import public_read
     sector = ('banking' if path in (BANKING,LLOYDS) else 'aviation')
     entity = path.rsplit('/',1)[-1] if path in (EASYJET,LLOYDS) else ''
     with public_read():
-        facts = analysis.statements(entity,sector,key)
+        if facts is None:
+            facts = analysis.statements(entity,sector,key)
         # Retain the source lifecycle and semantic labels through the current owners.
         recorded = ''.join(presentation.render(item,compact=False) for item in facts)
         if entity:
@@ -252,8 +253,11 @@ def detail(path, topic):
 def topic_art(path, factor):
     i = FACTORS.index(factor)
     art = 'banking-topics' if path in (BANKING,LLOYDS) or path==ROOT and factor in ('economic','social','legal') else 'aviation-topics'
-    return (f'<div class="p5-topic-art" role="img" aria-label="Conceptual watercolour · {factor.title()} factors" '
-            f'style="background-image:url(/mundara/art/{art});background-position:{(i%3)*50}% {(i//3)*100}%"></div>')
+    # The exact same approved six-panel sheet; reserve layout and allow the
+    # browser to delay fetching/decoding non-essential artwork off-screen.
+    return (f'<div class="p5-topic-art" role="img" aria-label="Conceptual watercolour · {factor.title()} factors">'
+            f'<img src="/mundara/art/{art}" alt="" aria-hidden="true" loading="lazy" decoding="async" '
+            f'style="left:-{(i%3)*100}%;top:-{(i//3)*100}%"></div>')
 
 def split_sources(main):
     """Move the P4.3 trailing source disclosure, including all nested detail, to the context rail."""
@@ -263,6 +267,30 @@ def split_sources(main):
     # The P4.3 renderer owns the trailing disclosure as the final component.
     body,sep,tail = main.rpartition(marker)
     return (body,sep+tail) if tail.endswith('</details>') else (main,'')
+
+def force_evidence(path, factors, *, uk_insights=None):
+    """Build only the requested disclosures, reading each validated projection once."""
+    from . import mundara_p41, visual_v2, mundara_experience as x, mundara_twin_analysis as analysis
+    from .supabase_identity import public_read
+    factors = tuple(factors)
+    if path == ROOT:
+        readings = uk_insights if uk_insights is not None else visual_v2.insights(factors)
+        return {key: '<p>'+escape(readings[key]['details'])+'</p>'+x._sources(readings[key]['sources'])
+                for key in factors}
+    if path in (AVIATION, BANKING):
+        evidence, _ = mundara_p41.contextual_evidence(path.rsplit('/', 1)[-1],
+                                                      factors={key.title() for key in factors})
+        return {key: evidence.get(key.title(), '') for key in factors}
+    if path in ENTERPRISE_LENSES:
+        keys = dict(zip(FACTORS, ('strategy','finance','market','technology','operations','strategy')))
+        entity = path.rsplit('/', 1)[-1]
+        sector = 'banking' if path == LLOYDS else 'aviation'
+        with public_read():
+            grouped = analysis.statements_by_topic(entity, sector, (keys[k] for k in factors))
+            rendered = {key: proof(path, key, facts=items) for key, items in grouped.items()}
+        return {factor: rendered[keys[factor]] for factor in factors}
+    return {key: '' for key in factors}
+
 
 def forces(path, topic=None):
     from . import mundara_p41, visual_v2, mundara_experience as x
@@ -301,7 +329,7 @@ def rail(path, view, topic, main, evidence=''):
     if not topic and view!='landscape': parent=url(path,'landscape','economy' if path==ROOT else None)
     if path==ROOT:
         parent = url(ROOT,'landscape','economy') if topic=='industries' or view=='forces' and not topic else url(ROOT,'landscape','industries') if view=='landscape' else parent
-    parents=(link(place.parent,'landscape','industries' if place.parent==ROOT else None,text=x.PLACES[place.parent].title) if place.parent else '')
+    parents=('<div class="p53-parent">'+link(place.parent,'landscape','industries' if place.parent==ROOT else None,text=x.PLACES[place.parent].title)+'</div>' if place.parent else '')
     if path == ROOT:
         perspectives = ''.join((link(path,'landscape','economy',view=='landscape' and topic=='economy',text='Economy'),
                                 link(path,'landscape','industries',view=='landscape' and topic in (None,'industries'),text='Industries'),
@@ -320,26 +348,40 @@ def rail(path, view, topic, main, evidence=''):
     sub=''.join(link(path,view,key,topic==key,text=title) for key,title in topics(path,view))
     if path==ROOT and view=='forces': sub=''.join(link(path,view,key,topic==key) for key in FACTORS)
     if evidence.startswith('<details class="p43-evidence">'):
-        source=evidence.replace('<summary>','<summary>Sources &amp; evidence · ',1)
+        source=evidence.replace('<details class="p43-evidence">','<details class="p43-evidence" id="p5-source">',1).replace('<summary>','<summary>Sources &amp; evidence · ',1)
     else:
-        source='<details class="p5-source"><summary>Sources &amp; evidence</summary>'+ (evidence or '<p>Scope, reporting basis and eligible disclosures are available in the current intelligence view where retained.</p><a href="#content">Inspect current intelligence</a>')+'</details>'
+        source='<details class="p5-source" id="p5-source"><summary>Sources &amp; evidence</summary>'+ (evidence or '<p>Scope, reporting basis and eligible disclosures are available in the current intelligence view where retained.</p><a href="#content">Inspect current intelligence</a>')+'</details>'
     current_topics = {key for key,_ in topics(path,view)} | {'enterprises','industries','economy'}
     extra = [(key,name) for key,name in x._topics(path,view) if key not in current_topics and (path!=ROOT or key not in FACTORS)]
     if extra:
         sub += '<details class="p5-existing"><summary>Detailed intelligence</summary>'+''.join(link(path,view,key,topic==key,text=name) for key,name in extra)+'</details>'
     from .mundara_research_request import PATH, TWIN_PATHS
     entity = next((key for key,value in TWIN_PATHS.items() if value==path),None)
+    panel=''
     if x.commercial_navigation() and entity and view in ('landscape','inside','forces'):
         from urllib.parse import urlencode
-        ask = '<a class="p5-ask" href="'+escape(PATH+'?'+urlencode({'enterprise':entity,'perspective':view}),quote=True)+'">Ask Mundara <small>Private research request</small></a>'
+        # The existing authorised private research screen is the contextual panel.
+        ask = '<a class="p5-ask" href="'+escape(PATH+'?'+urlencode({'enterprise':entity,'perspective':view}),quote=True)+'">Ask Mundara</a>'
     else:
-        ask = ('<details class="p5-ask"><summary>Ask Mundara</summary><p>Context: '+escape(place.title+' · '+(label(path,view,topic) if view in ('landscape','inside','forces') else view))+'</p>'
-               '<p>Contextual investigation preview. Explore the known evidence and unresolved questions for this subject. Live answers and private saving are not available in this public view.</p>'
-               + ('<a href="/auth/sign-in">Sign in</a>' if not x.signed_in() else '')+'</details>')
+        ask='<a class="p5-ask" href="#p5-investigation" aria-controls="p5-investigation" data-p5-ask>Ask Mundara</a>'
+        panel=('<section class="p53-investigation" id="p5-investigation" tabindex="-1" aria-labelledby="p5-investigation-title">'
+               '<div class="p53-panel-heading"><h2 id="p5-investigation-title">Ask Mundara</h2><a href="#content" data-p5-close-ask>Close</a></div>'
+               '<p class="p51-note">Contextual investigation preview · '+escape(place.title+' · '+(label(path,view,topic) if view in ('landscape','inside','forces') else view))+'</p>'
+               '<p>Explore the known evidence and unresolved questions for this subject. Live answers and private saving are not available in this preview.</p>'
+               '<p><a href="#p5-source" data-p5-open-source>Inspect sources &amp; evidence</a>'
+               + (' · <a href="/auth/sign-in">Sign in</a>' if not x.signed_in() else '')+'</p></section>')
     layout = ' data-p5-layout="gallery"' if path == ROOT and view == 'landscape' and topic == 'industries' else ''
     return (f'<div class="p5-layout"{layout}><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
             f'{parents}<h2>{escape(place.title)}</h2><nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
-            f'<main class="centre public-main p5-main" id="content" tabindex="-1">{main}</main></div>')
+            f'<main class="centre public-main p5-main" id="content" tabindex="-1">{panel}{main}</main></div>')
+
+
+def navigation_status():
+    """Outside the reading containers so recovery stays viewport anchored."""
+    return ('<aside class="p53-navigation-status" id="p5-navigation-status" hidden aria-label="Navigation status">'
+            '<p role="status" aria-live="polite" id="p5-navigation-message"></p>'
+            f'<div id="p5-navigation-recovery" hidden><a id="p5-navigation-retry" href="{escape(url(ROOT,"forces"),quote=True)}">Retry</a> '
+            '<button type="button" id="p5-navigation-cancel">Cancel</button></div></aside>')
 
 STYLE = """
 .p5-layout{display:grid;grid-template-columns:minmax(160px,22%) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start;margin:15px 0 30px}
@@ -360,6 +402,67 @@ STYLE = """
 @media(max-width:550px){.p5-forces,.p5-swot{grid-template-columns:1fr}.p5-hotspot{display:none}.p5-return a,.p5-nav a{min-height:44px}.p5-topics a{min-height:44px}}
 """
 SCRIPT = """<script>
+// Progressive enhancement of ordinary native links. No fetch, caching, or SPA routing.
+const navStatus=document.getElementById('p5-navigation-status');
+const navMessage=document.getElementById('p5-navigation-message');
+const navRecovery=document.getElementById('p5-navigation-recovery');
+const navRetry=document.getElementById('p5-navigation-retry');
+let navTimer;
+function resetNavigation(){
+ clearTimeout(navTimer);
+ if(navStatus){navStatus.hidden=true;navRecovery.hidden=true;}
+}
+function isOrdinaryClick(event,link){
+ return !event.defaultPrevented && event.button===0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && (!link.target||link.target==='_self') && !link.hasAttribute('download');
+}
+function startNavigation(destination){
+ if(!navStatus)return;
+ clearTimeout(navTimer);
+ navRetry.href=destination;
+ navStatus.hidden=false;navRecovery.hidden=true;
+ navMessage.textContent='Opening intelligence…';
+ navTimer=setTimeout(()=>{
+   navMessage.textContent='This view is taking longer than expected. Retry or cancel and keep reading.';
+   navRecovery.hidden=false;
+ },8000);
+}
+document.addEventListener('click',event=>{
+ const link=event.target.closest('a[href]');
+ if(!link||!isOrdinaryClick(event,link))return;
+ let dest;
+ try{dest=new URL(link.href,location.href);}catch(_){return;}
+ if(dest.origin!==location.origin||!dest.pathname.startsWith('/mundara/uk')||dest.hash||!dest.searchParams.get('view')||dest.searchParams.get('view')!=='forces')return;
+ if(link.id==='p5-navigation-retry')window.stop();
+ startNavigation(dest.href);
+});
+document.getElementById('p5-navigation-cancel')?.addEventListener('click',()=>{
+ window.stop();resetNavigation();
+});
+window.addEventListener('pageshow',resetNavigation);
+window.addEventListener('pagehide',resetNavigation);
+const askLink=document.querySelector('[data-p5-ask]');
+const askPanel=document.getElementById('p5-investigation');
+if(askLink&&askPanel){
+ askLink.setAttribute('aria-expanded','false');
+ askLink.addEventListener('click',event=>{
+  if(!isOrdinaryClick(event,askLink))return;
+  event.preventDefault();askPanel.classList.add('is-open');askLink.setAttribute('aria-expanded','true');askPanel.focus();askPanel.scrollIntoView({block:'nearest'});
+ });
+ askPanel.querySelector('[data-p5-close-ask]').addEventListener('click',event=>{
+  event.preventDefault();askPanel.classList.remove('is-open');askLink.setAttribute('aria-expanded','false');
+  if(location.hash==='#p5-investigation')history.replaceState(null,'',location.pathname+location.search);
+  askLink.focus();
+ });
+}
+function openSources(){
+ const source=document.getElementById('p5-source');
+ if(source){source.open=true;source.scrollIntoView({block:'nearest'});source.querySelector('summary')?.focus();}
+}
+document.querySelectorAll('[data-p5-open-source]').forEach(link=>link.addEventListener('click',event=>{
+ if(!isOrdinaryClick(event,link))return;
+ event.preventDefault();openSources();
+}));
+if(location.hash==='#p5-source')openSources();
 document.querySelectorAll('.p5-back').forEach(a=>a.addEventListener('click',e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  try{const r=new URL(document.referrer),n=new URL(location.href);
