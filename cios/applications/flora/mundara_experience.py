@@ -12,7 +12,7 @@ from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
 from .mundara_navigation import visitor_link
 from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
-from . import mundara_free, mundara_p41, mundara_p5
+from . import mundara_free, mundara_p41, mundara_p5, mundara_p51
 
 
 @dataclass(frozen=True)
@@ -203,7 +203,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'
-    p5_style = mundara_p5.STYLE if 'class="p5-layout"' in body else ''
+    p5_style = mundara_p5.STYLE + mundara_p51.STYLE if 'class="p5-layout"' in body else ''
     p5_script = mundara_p5.SCRIPT if p5_style else ''
     free = not signed_in() and not growth_url
 
@@ -852,7 +852,8 @@ def _p41_special(path, place, view, topic):
             if change:
                 main += '<details><summary>Reviewed Lloyds strategic evidence</summary>' + change + '</details>'
     main, proof = mundara_p5.split_sources(main)
-    return _document(place.title, heading + mundara_p5.rail(path, view, topic, main, proof), ROOT, warm=True)
+    identity = mundara_p41.industry_header(path, place, '', '')
+    return _document(place.title, identity + mundara_p5.rail(path, view, topic, main, proof), ROOT, warm=True)
 
 
 def render(path, view='landscape', topic=None):
@@ -860,16 +861,22 @@ def render(path, view='landscape', topic=None):
     place = PLACES[path]
     if view == 'tools':
         return tools(path)
-    # P5 deep reading states share the same finite topic allowlist and owners.
-    if view == 'inside' and topic in mundara_p5.DETAILS.get(path, {}):
-        main, proof = mundara_p5.detail(path, topic)
-        heading = _context_heading(path, place, view, topic)
-        return _document(place.title, heading + mundara_p5.rail(path,view,topic,main,proof or '<p>No eligible disclosure for this scope.</p>'),ROOT,warm=True)
-    if view == 'forces' and topic in mundara_p5.FACTORS and path in (*mundara_p5.CALIBRATED, ROOT):
-        main, proof = mundara_p5.forces(path, topic)
-        heading = (mundara_warm.country_heading(path,place.title,'forces') if path==ROOT
-                   else _context_heading(path,place,view,topic))
-        return _document(place.title,heading+mundara_p5.rail(path,view,topic,main,proof or '<p>No eligible disclosure for this scope.</p>'),ROOT,warm=True)
+    # Calibrated design classes are native compositions, not decorations
+    # wrapped around the legacy reading body. Legacy aliases still dispatch below.
+    composition = mundara_p51.composition(path, view, topic)
+    if composition is not None:
+        main, proof = composition
+        # Preserve the verified Factory disclosure under the existing request
+        # authority and source-lifecycle checks, in the scoped evidence panel.
+        if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
+            headers = _NAV_HEADERS.get()
+            if headers is not None:
+                from .memory.commercial_views import commercial_change
+                change = commercial_change('lloyds', view, headers)
+                if change:
+                    label = 'Lloyds · Enterprise evidence' if path == BANKING else 'Reviewed evidence'
+                    proof = (proof or '') + f'<section aria-label="{label}"><h2>{label}</h2>{change}</section>'
+        return _document(place.title, mundara_p5.rail(path, view, topic, main, proof or '<p>No eligible disclosure for this scope.</p>'), ROOT, warm=True)
     if place.parent == ROOT and ((view == 'forces' and topic is None) or (view == 'landscape' and topic == 'enterprises')):
         return _p41_special(path, place, view, topic)
     if path == ROOT and view == 'landscape':
@@ -993,13 +1000,6 @@ def render(path, view='landscape', topic=None):
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
     main, p5_evidence = mundara_p5.split_sources(main)
-    if topic is None and view == 'inside' and path in mundara_p5.CALIBRATED:
-        main = mundara_p5.inside_map(path) + main
-    if topic is None and view == 'landscape' and path == AVIATION:
-        main += mundara_p5.scenario('cost-shock')
-    if topic is None and view == 'forces' and path in mundara_p5.ENTERPRISE_LENSES:
-        structure, p5_evidence = mundara_p5.forces(path)
-        main = structure + main
     if not signed_in():
         if path == ROOT:
             current = 'economy' if view in {'inside', 'landscape'} else view
@@ -1017,7 +1017,8 @@ def render(path, view='landscape', topic=None):
                 main = opening + main
         # Public perspectives start with the intelligence, not a collection
         # of extra navigation. Deep-link selectors remain valid in the router.
-        return _document(place.title, heading +
+        identity = mundara_p41.industry_header(path, place, '', '')
+        return _document(place.title, identity +
                          mundara_p5.rail(path,view,topic,subject+main+desk,p5_evidence),
                          ROOT, warm=True)
     back = view + ('.'+topic if topic else '')
@@ -1036,7 +1037,7 @@ def render(path, view='landscape', topic=None):
         heading = _context_heading(path, place, view, topic)
     if view in {'landscape', 'forces', 'inside'}:
         # Retain authorised evidence and actions, using the same return navigation.
-        return _document(place.title, heading + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
+        return _document(place.title, mundara_p41.industry_header(path, place, '', '') + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
     body = f"""{heading}<div class="shell">
     <aside class="left" aria-label="Context"><h2>Related intelligence</h2><nav aria-label="Related intelligence">{side}</nav>{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
     <main class="centre" id="content" tabindex="-1"><p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>
