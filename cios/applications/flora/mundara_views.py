@@ -18,6 +18,8 @@ VIEWS = {
     'opportunities': 'Opportunities',
 }
 ART_ROUTES = {f'/mundara/art/{name}': f'{name}.webp' for name in ('uk', 'home', 'energy', 'banking', 'aviation', 'lloyds', 'easyjet', 'aviation-landscape', 'aviation-inside', 'aviation-opportunities', 'warm-banking', 'warm-government', 'warm-technology', 'warm-telecom', 'growth-foresight', 'growth-discover', 'growth-shape', 'growth-pursue', 'growth-close')}
+P5_ART = ("aviation-system", "banking-system", "airport-cutaway", "bank-cutaway", "aviation-topics", "banking-topics")
+ART_ROUTES.update({f"/mundara/art/{name}": f"p5/{name}.webp.b64" for name in P5_ART})
 CATALOGUE_CARD = (
     '<article class="ux-card"><h2>Mundara Explore</h2>'
     '<p>Follow electricity investment from the UK to National Grid.</p>'
@@ -26,7 +28,11 @@ CATALOGUE_CARD = (
 
 
 def artwork(path):
-    return (Path(__file__).with_name('mundara_art') / ART_ROUTES[path]).read_bytes()
+    asset = Path(__file__).with_name('mundara_art') / ART_ROUTES[path]
+    if asset.suffix == '.b64':
+        from base64 import b64decode
+        return b64decode(''.join(asset.read_text().splitlines()), validate=True)
+    return asset.read_bytes()
 
 
 STYLE = """

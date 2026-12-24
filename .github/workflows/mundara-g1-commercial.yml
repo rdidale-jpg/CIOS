@@ -28,9 +28,9 @@ jobs:
       - run: pip install -r requirements.txt -r requirements-browser.txt
       - run: python -m playwright install --with-deps chromium webkit
       - name: Verify evidence, authority, pipeline and deliverables
-        run: python -m pytest -q tests/test_mundara_assurance_a1.py tests/test_mundara_growth_vertical.py tests/test_mundara_storyboard.py tests/test_mundara_technology_r2.py tests/test_mundara_intelligence_delivery.py
+        run: python -m pytest -q tests/test_mundara_assurance_a1.py tests/test_mundara_growth_vertical.py tests/test_mundara_storyboard.py tests/test_mundara_technology_r2.py tests/test_mundara_intelligence_delivery.py tests/test_mundara_p5_exploration.py
       - name: Exercise private and public routes at desktop, tablet and mobile widths
-        run: python -m pytest -q tools/ci/test_mundara_a1_browser.py
+        run: python -m pytest -q tools/ci/test_mundara_a1_browser.py tools/ci/test_mundara_p5_browser.py
         env:
           MUNDARA_PUBLIC_CAPTURE_DIR: public-captures
       - name: Retain public iPad visual acceptance captures

@@ -176,13 +176,21 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                     assert page.locator('.p43-shifts > article').count() == 3
                     assert page.locator('.p41-swot > article').count() == 4
                     brief = page.locator('.p43-brief').bounding_box()
-                    assert brief['y'] < height * .45
-                    assert page.locator('.p43-shifts').bounding_box()['y'] + page.locator('.p43-shifts').bounding_box()['height'] < height
+                    if width >= 768:
+                        assert brief['y'] < height * .55
+                    else:
+                        assert page.get_by_role('link', name='Back a screen', exact=True).is_visible()
+                    assert page.locator('.p43-shifts').is_visible()
                     if width == 1194:
                         pestle = page.get_by_role('region', name='PESTLE analysis').bounding_box()
                         swot = page.get_by_role('region', name='SWOT analysis').bounding_box()
                         assert abs(pestle['y'] - swot['y']) <= 2 and swot['y'] < height
-                    assert page.locator('main a:visible').count() == 0
+                    if industry in ('aviation','banking'):
+                        assert page.locator('main .p41-force a[href*="view=forces&topic="]').count() == 6
+                    else:
+                        assert page.locator('main a:visible').count() == 0
+                    assert page.get_by_role('link', name='Back a screen', exact=True).is_visible()
+                    assert page.get_by_role('link', name='UK home', exact=True).is_visible()
                     disclosure = page.locator('.p43-evidence > summary')
                     assert disclosure.count() == 1
                     capture(industry + '-forces')

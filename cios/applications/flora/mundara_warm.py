@@ -22,7 +22,7 @@ EDITIONS = {
     'october': ('October 2026', date(2026,10,1), date(2026,10,31)),
     '16-november': ('16–22 November 2026', date(2026,11,16), date(2026,11,22)),
 }
-STORY_IDS = ('gdp','grid','airline','fiscal')
+STORY_IDS = ('gdp','grid','airline','fiscal','lloyds-investment')
 PROFILE_SECTIONS = (
     ('Topics to prioritise', 'Use the available UK topics to focus a reading session.', GALLERY+'?view=forces'),
     ('Industries to prioritise', 'Browse the country industry gallery and switch sectors.', GALLERY),
@@ -189,7 +189,10 @@ def _public_front_page(coming, edition_archive, label, available):
                 f'<details><summary>Source and reporting basis</summary>{story.evidence}</details></article>')
         entries.append((story.published, copy))
     for row, _ in developments:
-        entries.append((date.fromisoformat(row['date']), _development(row)))
+        body = _development(row)
+        if row['id']=='ie1-bank-investment':
+            body += '<p>'+x._link(_edition_url('october','lloyds-investment'),'Read the Lloyds analysis')+'</p>'
+        entries.append((date.fromisoformat(row['date']), body))
     entries.sort(key=lambda item: item[0], reverse=True)
     if entries:
         cutoff = entries[0][0]
@@ -217,6 +220,15 @@ def editorial(edition='weekly', story_id=None):
     label, start, end = EDITIONS[edition]
     available = tuple(_stories())
     rows = sorted((row for row in available if start <= row.published <= end), key=lambda row: row.published, reverse=True)
+    if story_id == 'lloyds-investment':
+        retained = next(((row,destination) for row,destination in _retained_developments()
+                          if row['id']=='ie1-bank-investment' and start <= date.fromisoformat(row['date']) <= end), None)
+        if not retained:
+            return x._document('Story unavailable', _cover(label)+_panel('Story unavailable', x._link(_edition_url(edition),'Return to the edition')), '/', warm=True)
+        row,destination = retained
+        content = (f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{x._link(_edition_url(edition),"Return to the edition")}'
+                   +_development(row,art='lloyds')+'<p>'+x._link(destination,'Lloyds · What’s changing')+' · '+x._link(x.BANKING,'UK Banking')+'</p></main>')
+        return x._document(row['title'],_cover(label)+content,'/',warm=True)
     if story_id:
         story = next((row for row in rows if row.key == story_id), None)
         if story is None:
@@ -266,6 +278,14 @@ def editorial(edition='weekly', story_id=None):
         top = '<div class="eng-top-stories">'+feature+'<div class="eng-side-stories">'+supporting+'</div></div>'
     else:
         top = '<p>No eligible dated stories remain in this edition.</p>'
+    retained = [(row,destination) for row,destination in _retained_developments() if start <= date.fromisoformat(row['date']) <= end]
+    if retained:
+        top += '<section><h2>Reviewed enterprise developments</h2>'
+        for row,destination in retained:
+            top += _development(row)
+            if row['id']=='ie1-bank-investment':
+                top += '<p>'+x._link(_edition_url(edition,'lloyds-investment'),'Read the Lloyds analysis')+'</p>'
+        top += '</section>'
     personal = ''
     if x.commercial_navigation():
         personal = ('<section class="eng-personal"><h2>Your commercial briefing</h2>'
@@ -396,10 +416,10 @@ def gallery(selection):
             else:
                 sections.append(f'<h2 class="gallery-status-heading">{heading}</h2><div class="industry-cards">{"".join(cards)}</div>')
     style = 'warm-panel' if x.signed_in() else 'ed-gallery'
-    content = f'<main class="{style}" id="content" tabindex="-1"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></main>'
+    content = f'<div class="{style}"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></div>'
     heading = country_heading(GALLERY, 'United Kingdom', 'industries',
                               banner=x._warm_banner('Economic world'), editorial=not x.signed_in())
-    return x._document('United Kingdom · Industries', heading + content, GALLERY, warm=True)
+    return x._document('United Kingdom · Industries', heading + x.mundara_p5.rail(GALLERY,'landscape','industries',content), GALLERY, warm=True)
 
 
 def _fiscal_url(key=''):
