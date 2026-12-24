@@ -88,6 +88,8 @@ THREADS = {
 }
 
 def url(path, view='landscape', topic=None):
+    if path == ROOT and view == 'landscape':
+        return path if topic in (None,'industries') else path+'?topic='+topic
     return path + ('?view='+view if view != 'landscape' or topic else '') + ('&topic='+topic if topic else '')
 
 def label(path, view, topic=None):
@@ -177,7 +179,7 @@ def read_evidence(path, topic, key):
         exact = {
             (EASYJET,'holidays'): {'ie1-air-holidays'},
             (EASYJET,'turnaround'): {'ie1-air-network','ie1-air-recovery'},
-            (EASYJET,'economics'): {'easyjet-h126-units','easyjet-h126-liquidity','ie1-air-holidays'},
+            (EASYJET,'economics'): {'easyjet-h126-units','easyjet-h126-liquidity','ie1-air-holidays','ie1-air-full-year'},
             (LLOYDS,'ai-value'): {'ie1-bank-cost','ie1-bank-investment','r2-customer-lloyds-platforms'},
             (LLOYDS,'economics'): {'ie1-bank-cost','lloyds-q326-income'},
         }.get((path,topic))
@@ -212,6 +214,7 @@ def scenario(topic):
       'turnaround': ('Affected rotations', 4, 1, 10, 'Minutes released per rotation', 5, 0, 20, 'Illustrative minutes released', 'Released time is not a cash saving or an additional flight.', 'product', 1),
       'origination': ('Applications', 500, 100, 1000, 'Minutes released per application', 10, 0, 30, 'Illustrative hours released', 'Gross released hours are not completions or realised savings.', 'product', 60),
       'ai-value': ('Illustrative gross benefit (£m)', 50, 0, 100, 'Implementation and operating cost (£m)', 15, 0, 100, 'Illustrative net benefit (£m)', 'Assumed benefit less assumed cost, not Lloyds reported or expected benefit. Attribution and control effects still require evidence.', 'subtract', 1),
+      'margin-shock': ('Starting margin (%)', 2, 0, 20, 'Extra cost as share of revenue (percentage points)', 1, 0, 10, 'Illustrative remaining margin (%)', 'Assumed starting margin less cost shock; fixed revenue, tax and other costs. Not a carrier forecast.', 'subtract', 1),
       'cost-shock': ('Illustrative revenue (£m)', 100, 0, 1000, 'Extra cost as share of revenue (%)', 1, 0, 5, 'Illustrative additional cost (£m)', 'Assumed revenue and cost shock only; no forecast of carrier earnings.', 'product', 100),
     }
     if topic not in scenarios:
@@ -299,6 +302,21 @@ def rail(path, view, topic, main, evidence=''):
     if path==ROOT:
         parent = url(ROOT,'landscape','economy') if topic=='industries' or view=='forces' and not topic else url(ROOT,'landscape','industries') if view=='landscape' else parent
     parents=(link(place.parent,'landscape','industries' if place.parent==ROOT else None,text=x.PLACES[place.parent].title) if place.parent else '')
+    if path == ROOT:
+        perspectives = ''.join((link(path,'landscape','economy',view=='landscape' and topic=='economy',text='Economy'),
+                                link(path,'landscape','industries',view=='landscape' and topic in (None,'industries'),text='Industries'),
+                                link(path,'forces',current=view=='forces',text="What's changing")))
+    else:
+        perspectives = link(path,'landscape',current=view=='landscape' and topic!='enterprises',text='Overview') + link(path,'inside',current=view=='inside',text='Inside') + link(path,'forces',current=view=='forces',text="What's changing")
+        if place.parent==ROOT:
+            perspectives += link(path,'landscape','enterprises',view=='landscape' and topic=='enterprises',text='Enterprises')
+    if x.commercial_navigation():
+        from urllib.parse import urlencode
+        back=view+('.'+topic if topic else '')
+        if path!=ROOT:
+            perspectives += x._link(path+'?view=opportunities','Opportunities')
+        tools=path+'?'+urlencode({'view':'tools','back':back})
+        perspectives += x._link(tools+'#ai-blueprint','AI Blueprint')+x._link(tools,'Tools Library')
     sub=''.join(link(path,view,key,topic==key,text=title) for key,title in topics(path,view))
     if path==ROOT and view=='forces': sub=''.join(link(path,view,key,topic==key) for key in FACTORS)
     if evidence.startswith('<details class="p43-evidence">'):
@@ -316,11 +334,11 @@ def rail(path, view, topic, main, evidence=''):
         ask = '<a class="p5-ask" href="'+escape(PATH+'?'+urlencode({'enterprise':entity,'perspective':view}),quote=True)+'">Ask Mundara <small>Private research request</small></a>'
     else:
         ask = ('<details class="p5-ask"><summary>Ask Mundara</summary><p>Context: '+escape(place.title+' · '+(label(path,view,topic) if view in ('landscape','inside','forces') else view))+'</p>'
-               '<p>Contextual investigation preview. Live answers and private saving are not available in this public view.</p>'
+               '<p>Contextual investigation preview. Explore the known evidence and unresolved questions for this subject. Live answers and private saving are not available in this public view.</p>'
                + ('<a href="/auth/sign-in">Sign in</a>' if not x.signed_in() else '')+'</details>')
     layout = ' data-p5-layout="gallery"' if path == ROOT and view == 'landscape' and topic == 'industries' else ''
     return (f'<div class="p5-layout"{layout}><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
-            f'{parents}<h2>{escape(place.title)}</h2>{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
+            f'{parents}<h2>{escape(place.title)}</h2><nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
             f'<main class="centre public-main p5-main" id="content" tabindex="-1">{main}</main></div>')
 
 STYLE = """
@@ -345,7 +363,7 @@ SCRIPT = """<script>
 document.querySelectorAll('.p5-back').forEach(a=>a.addEventListener('click',e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
  try{const r=new URL(document.referrer),n=new URL(location.href);
- if(r.origin===n.origin && (r.pathname==='/mundara/uk'||r.pathname.startsWith('/mundara/uk/'))&&r.href!==n.href&&history.length>1){
+ if(r.origin===n.origin && (r.pathname==='/mundara/uk'||r.pathname.startsWith('/mundara/uk/')||r.pathname==='/mundara/editions'||r.pathname==='/')&&r.href!==n.href&&history.length>1){
  e.preventDefault();history.back();
  }}catch(_){}
 }));

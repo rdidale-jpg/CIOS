@@ -30,7 +30,7 @@ def test_complete_explore_journey(engine,monkeypatch,tmp_path):
                         assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
                         assert page.get_by_role('link',name='UK home',exact=True).is_visible()
                         first=next(iter(p5.DETAILS[path]))
-                        page.locator('.p5-topics a[href="'+p5.url(path,'inside',first)+'"]').click()
+                        page.locator('.p51-cards a[href="'+p5.url(path,'inside',first)+'"]').click()
                         assert 'topic='+first in page.url
                         assert page.locator('.p5-reading').is_visible()
                         page.locator('.p5-source > summary').click()
@@ -56,3 +56,63 @@ def test_complete_explore_journey(engine,monkeypatch,tmp_path):
                 browser.close()
         finally:
             server.shutdown()
+
+def test_p51_connected_journeys(monkeypatch,tmp_path):
+    from cios.applications.flora import mundara_p51 as p51
+    import csv
+    from pathlib import Path
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    U,A,B,E,L=p5.ROOT,p5.AVIATION,p5.BANKING,p5.EASYJET,p5.LLOYDS
+    def i(path,topic=None):return p5.url(path,'inside',topic)
+    def f(path,topic=None):return p5.url(path,'forces',topic)
+    def d(path):return p5.url(path,'landscape','enterprises')
+    journeys=[
+      [U,A,i(A),i(A,'airports'),i(A,'capacity-mechanism'),i(E,'turnaround'),i(E,'economics')],
+      [i(A),i(A,'distribution'),d(A),E,i(E),i(E,'airline'),i(E,'holidays'),i(E,'economics')],
+      [f(A,'environmental'),i(A,'fleet-maintenance'),i(A,'fuel-cost'),i(E,'technology-change'),i(E,'suppliers'),i(E,'dhl')],
+      [U,B,i(B),i(B,'funding-lending'),i(L,'origination'),i(L,'retail'),i(L,'economics')],
+      [i(B),i(B,'payments-settlement'),i(B,'risk-resilience'),i(B,'technology-ecosystem'),i(L,'technology-change'),i(L,'microsoft'),i(L,'ai-value'),i(L,'economics')],
+      [i(B,'technology-ecosystem'),d(B),L,i(L),i(L,'commercial'),i(L,'insurance'),i(L,'leadership'),i(L,'technology-change'),i(L,'ai-value'),i(L,'economics'),i(L,'suppliers')],
+    ]
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+      Thread(target=server.serve_forever,daemon=True).start()
+      base=f'http://127.0.0.1:{server.server_port}'
+      try:
+       with sync_playwright() as w:
+        browser=w.chromium.launch(**({'executable_path':which('chromium')} if which('chromium') else {}))
+        page=browser.new_page(viewport={'width':1194,'height':834},has_touch=True)
+        for journey in journeys:
+          assert page.goto(base+journey[0],wait_until='domcontentloaded').status==200
+          for route in journey[1:]:
+            link=page.locator('main a[href="'+route+'"]').first
+            if not link.count():
+                link=page.locator('.p5-rail a[href="'+route+'"]').first
+            assert link.count(),(page.url,route)
+            link.click();page.wait_for_url(base+route)
+            assert page.locator('main h1').count() or page.locator('main h2').count()
+            source=page.locator('.p5-source > summary')
+            if source.count():
+                source.click();assert page.locator('.p5-source').get_attribute('open') is not None
+                source.click()
+          for route in reversed(journey[:-1]):
+            page.get_by_role('link',name='Back a screen',exact=True).click()
+            page.wait_for_url(base+route)
+        # Verify all route classes at landscape size, including source nav and no clipping.
+        records=list(csv.DictReader((Path(__file__).parents[2]/'docs/flora-runtime/mundara-p5/route-parity.csv').open()))
+        for row in records:
+          route=row['Native route/state'].split('#')[0]
+          assert page.goto(base+route,wait_until='domcontentloaded').status==200
+          assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),route
+          assert page.locator('main').count()==1
+          if route.startswith(U):
+              assert page.locator('nav[aria-label="Perspectives"]').count()==1
+        page.goto(base+'/mundara/editions?period=october&story=lloyds-investment')
+        page.locator('main a[href="'+i(L,'economics')+'"]').click()
+        page.get_by_role('link',name='Back a screen',exact=True).click()
+        page.wait_for_url(base+'/mundara/editions?period=october&story=lloyds-investment')
+        page.goto(base+i(L,'ai-value'))
+        page.locator('.p5-sensitivity input').first.fill('0')
+        assert page.locator('.p5-sensitivity output').inner_text()=='-15'
+        browser.close()
+      finally:server.shutdown()

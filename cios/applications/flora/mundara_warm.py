@@ -176,45 +176,66 @@ def _development(row, *, art=None):
     )
 
 
-def _public_front_page(coming, edition_archive, label, available):
-    # News represents the latest reviewed publications, never the current day
-    # merely because this route is the home page. Existing editions and older
-    # enterprise developments remain accessible in their archive.
-    developments = _retained_developments()
-    entries = []
+def _news_rail(edition):
+    archive = [('weekly','Latest reviewed week'),('16-november','16–22 November'),
+               ('monthly','November 2026'),('previous','2–8 November'),('october','October 2026')]
+    return ('<aside class="p5-rail" aria-label="News editions"><h2>News</h2><nav class="p5-perspectives">'
+            + x._link('/', 'Today') + ''.join(x._link(_edition_url(key),label,key==edition) for key,label in archive)
+            + x._link('/#upcoming','Published timetable') + x._link(GALLERY+'?topic=economy','Explore UK economy')
+            + '</nav></aside>')
+
+
+def _news_layout(title, edition, body):
+    return x._document(title, '<div class="p5-layout">'+_news_rail(edition)
+                       +'<main class="centre public-main p5-main" id="content" tabindex="-1">'+body+'</main></div>', '/', warm=True)
+
+
+def _public_news(edition, available, coming, *, today=False):
+    """Read-only editorial hierarchy over publication dates, not simulated news."""
+    from datetime import timedelta
+    label,start,end=EDITIONS[edition]
+    entries=[]
     for story in available:
-        copy = (f'<article><time datetime="{story.published.isoformat()}">{story.published:%d %B %Y} · {e(story.sector)}</time>'
-                f'<h3>{e(story.title)}</h3><p>{e(story.summary)}</p>'
-                f'<p><strong>Why it matters.</strong> {e(STORY_CONTEXT[story.key])}</p>'
-                f'<details><summary>Source and reporting basis</summary>{story.evidence}</details></article>')
-        entries.append((story.published, copy))
-    for row, _ in developments:
-        body = _development(row)
-        if row['id']=='ie1-bank-investment':
-            body += '<p>'+x._link(_edition_url('october','lloyds-investment'),'Read the Lloyds analysis')+'</p>'
-        entries.append((date.fromisoformat(row['date']), body))
-    entries.sort(key=lambda item: item[0], reverse=True)
+        target_edition = next((key for key in ('16-november','weekly','previous','october','monthly')
+                               if EDITIONS[key][1] <= story.published <= EDITIONS[key][2]), None)
+        if not target_edition:
+            continue
+        if not today and not start<=story.published<=end:
+            continue
+        route=_edition_url(target_edition if today else edition,story.key)
+        entries.append((story.published,story.art,story.title,story.summary,story.sector,route,story.destination))
+    for row,destination in _retained_developments():
+        published=date.fromisoformat(row['date'])
+        if not today and not start<=published<=end:
+            continue
+        detail=_edition_url('october','lloyds-investment') if row['id']=='ie1-bank-investment' else destination
+        art='lloyds' if row['id']=='ie1-bank-investment' else 'easyjet' if row['id']=='ie1-air-recovery' else 'warm-government'
+        entries.append((published,art,row['title'],row['summary'],'Enterprise development',detail,destination))
+    entries.sort(key=lambda row:row[0],reverse=True)
+    def card(item,featured=False):
+        when,art,title,summary,sector,route,destination=item
+        return (f'<article class="p51-news-card{" p51-news-lead" if featured else ""}">{x._art(art)}<div>'
+                f'<time datetime="{when.isoformat()}">{when:%d %B %Y} · {e(sector)}</time>'
+                f'<h{"2" if featured else "3"}>{x._link(route,title)}</h{"2" if featured else "3"}><p>{e(summary)}</p>'
+                f'<p>{x._link(route,"Read the analysis")} · {x._link(destination,"Explore the context")}</p></div></article>')
+    body='<header class="p51-title"><h1>'+('Mundara Today' if today else e(label))+'</h1>'+('<p>Understand the changes that matter</p>' if today else '')
     if entries:
-        cutoff = entries[0][0]
-        # Show the latest reviewed six-week window, not an invented current news feed.
-        from datetime import timedelta
-        recent = [body for published, body in entries if published >= cutoff - timedelta(days=42)]
-        older = [body for published, body in entries if published < cutoff - timedelta(days=42)]
-        feature = (f'<p>Latest reviewed publication: <strong>{cutoff:%d %B %Y}</strong>. This is a reviewed research feed, not live news.</p>'
-                   '<div class="p41-news-list">' + ''.join(recent) + '</div>')
-        if older:
-            feature += '<details><summary>Earlier reviewed developments</summary><div class="p41-news-list">' + ''.join(older) + '</div></details>'
-    else:
-        feature = '<p>No eligible reviewed developments are available.</p>'
-    editions = ''.join('<li>'+x._link(_edition_url(key), name)+'</li>'
-                       for key, (name, _, _) in edition_archive)
-    return f'''<main class="ed-news" id="content" tabindex="-1">
-    <header class="ed-news-heading"><div><h1>Mundara Today</h1>
-    <p>Understand the changes that matter</p></div></header>
-    <section id="this-week"><h2>Published developments</h2>{feature}</section>
-    {coming}
-    <details class="eng-archive"><summary>Intelligence editions · {e(label)}</summary>
-    <ul>{editions}</ul></details></main>'''
+        body+=f'<p>Latest reviewed publication in this view: <strong>{entries[0][0]:%d %B %Y}</strong>. Reviewed research, not live news.</p></header>'
+        if today:
+            body+='<h2>Published developments</h2><div class="p51-news-grid">'+card(entries[0],True)+'<div>'+''.join(card(r) for r in entries[1:4])+'</div></div>'
+            if len(entries)>4:
+                body+='<section><h2>Earlier reviewed developments</h2>'+''.join(card(r) for r in entries[4:])+'</section>'
+        else:
+            weeks={}
+            for item in entries:
+                week=item[0]-timedelta(days=item[0].weekday())
+                weeks.setdefault(week,[]).append(item)
+            for week,items in weeks.items():
+                body+=f'<section id="week-{week:%d-%b}"><h2>{week:%d %B}–{week+timedelta(days=6):%d %B}</h2>'+''.join(card(r) for r in items)+'</section>'
+    else:body+='</header><p>No eligible reviewed developments are available in this edition.</p>'
+    body+='<section id="upcoming">'+coming+'</section>'
+    return _news_layout('Mundara Today' if today else label,edition,body)
+
 
 def editorial(edition='weekly', story_id=None):
     label, start, end = EDITIONS[edition]
@@ -228,7 +249,11 @@ def editorial(edition='weekly', story_id=None):
         row,destination = retained
         content = (f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{x._link(_edition_url(edition),"Return to the edition")}'
                    +_development(row,art='lloyds')+'<p>'+x._link(destination,'Lloyds · What’s changing')+' · '+x._link(x.BANKING,'UK Banking')+'</p></main>')
-        return x._document(row['title'],_cover(label)+content,'/',warm=True)
+        return _news_layout(row['title'],edition,x._link(_edition_url(edition),'Return to the edition')+
+                            '<h1>'+e(row['title'])+'</h1>'+_development(row,art='lloyds')+
+                            '<h2>Explore the context</h2><p>'+x._link(x.BANKING,'UK Banking')+' · '+
+                            x._link(x.BANKING+'/lloyds?view=inside&topic=economics','Lloyds economics')+' · '+
+                            x._link(x.BANKING+'/lloyds?view=inside&topic=technology-change','Technology & transformation')+'</p>')
     if story_id:
         story = next((row for row in rows if row.key == story_id), None)
         if story is None:
@@ -241,10 +266,9 @@ def editorial(edition='weekly', story_id=None):
         body += x._article('Why it matters', STORY_CONTEXT[story.key])
         body += f'<details><summary>Source and reporting basis</summary>{story.evidence}</details>'
         # A story is a dated analysis, not another Explore navigation menu.
-        if x.commercial_navigation():
-            body += '<h2>Follow the story</h2>' + x.public_deck(story.connections)
+        body += '<h2>Explore the context</h2><p>'+x._link(story.destination,'Explore the subject')+'</p>'+x.public_deck(story.connections)
         content = f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{body}</main>'
-        return x._document(story.title,_cover(label)+content,'/',warm=True)
+        return _news_layout(story.title,edition,body) if not x.commercial_navigation() else x._document(story.title,_cover(label)+content,'/',warm=True)
     title = 'Monthly archive' if edition in {'monthly','october'} else 'Weekly archive'
     edition_options = (('weekly','Weekly'),('monthly','Monthly'),('previous','Previous week'),('october','Previous month'))
     options = ''.join(
@@ -312,9 +336,8 @@ def editorial(edition='weekly', story_id=None):
         '<li>'+x._link(_edition_url(key), name, key == edition)+'</li>'
         for key, (name, _, _) in edition_archive
     )+'</ul></details>'
-    if edition == 'weekly' and not x.signed_in():
-        body = _public_front_page(coming, edition_archive, label, available)
-        return x._document('Mundara Today', body, '/', warm=True)
+    if not x.signed_in():
+        return _public_news(edition,available,coming,today=edition=='weekly')
     body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
     <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{preferences}</div>
     {primary}<p><small>Selected, dated research. This archive is updated through reviewed editions.</small></p></div>
@@ -419,7 +442,7 @@ def gallery(selection):
     content = f'<div class="{style}"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></div>'
     heading = country_heading(GALLERY, 'United Kingdom', 'industries',
                               banner=x._warm_banner('Economic world'), editorial=not x.signed_in())
-    return x._document('United Kingdom · Industries', heading + x.mundara_p5.rail(GALLERY,'landscape','industries',content), GALLERY, warm=True)
+    return x._document('United Kingdom · Industries', x.mundara_p5.rail(GALLERY,'landscape','industries','<header class="p51-title"><h1>UK industry landscape</h1></header>'+content), GALLERY, warm=True)
 
 
 def _fiscal_url(key=''):

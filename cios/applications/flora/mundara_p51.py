@@ -1,0 +1,447 @@
+"""P5.1 native reading compositions. All quantitative/dated claims are read
+from existing eligible projections; the diagrams are analytical models."""
+from html import escape as e
+from pathlib import Path
+import json
+import re
+from decimal import Decimal
+
+from . import mundara_p5 as p
+from .supabase_identity import public_read
+
+A, B, E, L, U = p.AVIATION, p.BANKING, p.EASYJET, p.LLOYDS, p.ROOT
+EDGES = json.loads(Path(__file__).with_name('mundara_p51_edges.json').read_text())
+FORCE_PATHS = json.loads(Path(__file__).with_name('mundara_p51_force_paths.json').read_text())
+MECHANISMS = json.loads(Path(__file__).with_name('mundara_p51_mechanisms.json').read_text())
+
+# Each process/architecture is a qualitative model: no assertion of deployment.
+# Stage captions express the specific test at that junction.
+DEEP = {
+ (A,'airports'): ('comparison','Different gateways, different markets','Airport stand & gate|Ground handling|Airline dispatch|Air traffic|Departure & recovery','Comparable CAA Table 1 airport rows are not available in the eligible projection. UK traffic is a different reporting perimeter.'),
+ (A,'capacity-mechanism'): ('mechanism','From permission to flown seats','Consent|Usable runway & slots|Aircraft rotations|Scheduled seats|Delivered journeys','Consent is not usable slots; scheduled seats are not passengers or delivered flights.'),
+ (A,'fleet-maintenance'): ('architecture','Fleet availability becomes productive time','Fleet & financing|Airworthiness|Scheduled maintenance|Crew & spare capacity|Available aircraft',''),
+ (A,'distribution'): ('process','Demand becomes revenue','Search & discovery|Pricing|Direct or indirect booking|Ancillary sale|Delivered travel',''),
+ (A,'fuel-cost'): ('financial','Where operating costs consume margin','Yield & volume|Fuel and hedging|Non-fuel operating costs|Financing|Net return',''),
+ (B,'funding-lending'): ('architecture','Balance-sheet economic engine','Deposits & wholesale funding|New asset origination|Pricing & credit|Earnings & capital','New mortgage origination is a flow; outstanding mortgages are a stock. Matched peer origination is not established.'),
+ (B,'payments-settlement'): ('process','Following a payment','Customer initiates|Authentication & fraud controls|Clearing|Settlement|Confirmation & reconciliation','Clearing calculates obligations; settlement discharges them.'),
+ (B,'risk-resilience'): ('architecture','Risk mechanisms','Credit risk|Funding & liquidity|Capital|Operational continuity|Conduct',''),
+ (B,'technology-ecosystem'): ('architecture','Technology layers','Customer channels|Core banking|Data & cloud|Payments & control|Engineering',''),
+ (E,'airline'): ('process','A day in the operating system','Network & schedule|Flight preparation|Maintenance|Customer operations|Fly & recover',''),
+ (E,'turnaround'): ('mechanism','How the mechanism works','Arrival & stand|Parallel ground tasks|Boarding & readiness|Departure & recovery','Released minutes are not automatically cash savings or an additional flight.'),
+ (E,'holidays'): ('process','The holiday value chain','Search & package sale|Airline capacity|Accommodation|Travel service|Package contribution','Holidays contribution is not airline-only operating profit.'),
+ (E,'economics'): ('financial','Two businesses, different profit drivers','Capacity & yield|Airline costs|Holidays contribution|Liquidity & investment','Matched eligible full-year ROCE/EBIT is unavailable in this read projection; do not substitute prototype values.'),
+ (E,'leadership'): ('leadership','Strategic decisions','Network & fleet|Portfolio|Capital & returns|Reliability & customer','Named accountability is shown only when retained evidence establishes it.'),
+ (E,'technology-change'): ('architecture','Disclosed areas and economic tests','Planning|Disruption recovery|Customer service|Ground operations','Deployment does not establish measured operating benefit.'),
+ (E,'suppliers'): ('register','Disclosed relationships','Existing work|Term and expiry|New awards|Value','Unknown dates or values are not evidence of a buying decision.'),
+ (E,'dhl'): ('relationship','Relationship evidence','Ground handling|Turnaround dependency|Contract scope','No inference of open buying intent or an unsupported exact expiry.'),
+ (L,'retail'): ('process','Operating mechanism','Customer relationship|Origination & decisioning|Technology|Economics','New lending is not outstanding mortgage stock.'),
+ (L,'commercial'): ('process','From business relationship to income','Business customer|Lending|Payments & FX|Cash management|Returns',''),
+ (L,'insurance'): ('process','The customer and service model','Workplace pensions|Protection|Wealth & investments|Technology & partners','Insurance earnings have a different basis to deposit-funded lending.'),
+ (L,'origination'): ('mechanism','How the mechanism works','Customer application|Underwriting & decision|Offer & completion|Servicing & returns','Approval is not completion; released hours are not realised savings.'),
+ (L,'economics'): ('financial','Where business profit is created','Income|Operating costs|Impairment|Underlying profit|Statutory reconciliation','Underlying and statutory results are not interchangeable.'),
+ (L,'leadership'): ('leadership','Strategy in context','Connected finance|Simplification|Capital and returns|Transformation','Named accountability requires scoped evidence.'),
+ (L,'technology-change'): ('architecture','Technology layers','Customer channels|Core platforms|Data & cloud|Workplace AI|Controls',''),
+ (L,'ai-value'): ('mechanism','How the mechanism works','Capability|Workflow adoption|Measured outcome|Net benefit','Gross capacity or expected benefit is not reported net benefit.'),
+ (L,'suppliers'): ('register','Disclosed relationships','In delivery|Contract term|Provider role|Commercial activity','The relationship stage is not buying intent.'),
+ (L,'microsoft'): ('relationship','Relationship evidence','Workplace tools|Security|Scoped adoption|Measured benefit','Disclosure does not establish universal rollout or realised savings.'),
+}
+
+def image(art, alt='Conceptual watercolour'):
+    return f'<img class="p51-art" src="/mundara/art/{e(art,quote=True)}" alt="{e(alt,quote=True)}">'
+
+def lead(title, thesis, copy, art, action=''):
+    return (f'<header class="p51-lead"><div><p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1>'
+            f'<p>{e(copy)}</p>{action}</div>{image(art)}</header>')
+
+def stages(title, values, *, family='process', note='Conceptual operating model'):
+    if isinstance(values,str): values=values.split('|')
+    return (f'<section class="p51-stages" data-view-family="{family}"><h2>{e(title)}</h2><p class="p51-note">{e(note)}</p>'
+            '<ol>'+''.join(f'<li><strong>{e(v[0])}</strong><p>{e(v[1])}</p></li>' if isinstance(v,(list,tuple)) else f'<li><span>{e(v)}</span></li>' for v in values)+'</ol></section>')
+
+def related(path,view,topic=None, title='Continue exploring', exclude=()):
+    links=EDGES.get(p.url(path,view,topic),())
+    from .mundara_experience import _link
+    links=[(url,label) for url,label in links if url not in exclude]
+    return ('<section class="p51-related"><h2>'+e(title)+'</h2><div>'+''.join(_link(url,label) for url,label in links)+'</div></section>') if links else ''
+
+def card_links(path, view, keys):
+    return '<div class="p51-cards">'+''.join(f'<article>{p.link(path,view,k)}<p>{e(p.DETAILS[path][k][1])}</p></article>' for k in keys)+'</div>'
+
+def metric_plot(entity, identifier, selections, title):
+    """Aligned bars only within the same scoped evidence row and unit.
+    No figures survive withdrawal of their source revision."""
+    from .mundara_twin_evidence import published_evidence
+    from . import mundara_twin_analysis as a
+    with public_read():
+        row=next((r for r in published_evidence(entity,include_r2=True) if r['id']==identifier),None)
+        if not row:return '', ''
+        metrics={m['label']:m for m in row['metrics']}
+        rows=[metrics[key] for key in selections if key in metrics]
+        if len(rows)!=len(selections) or len({m['unit'] for m in rows})!=1:return '', ''
+        maximum=max(abs(Decimal(str(m['value']))) for m in rows) or 1
+        chart='<section class="p51-chart"><h2>'+e(title)+'</h2><p>'+e(row['perimeter'])+' · '+e(row['period'])+'</p><ul class="bars">'
+        chart+=''.join(f'<li><span>{e(m["label"])}</span><meter min="0" max="{maximum}" value="{abs(Decimal(str(m["value"])))}" aria-label="{e(m["label"],quote=True)}"></meter><strong>{e(str(m["value"]))} {e(m["unit"])}</strong></li>' for m in rows)
+        return chart+'</ul></section>',a.organisation_evidence(entity,row['topic'],include_r2=True,identifiers={identifier})
+
+def airline_charts(*, group=True):
+    specs=[('ie1-air-full-year',('Headline profit before tax FY25','Headline profit before tax FY26','Statutory profit before tax FY25','Statutory profit before tax FY26'),'Group operating returns · reported PBT'),
+           ('easyjet-h126-units',('Revenue per seat H1 FY25','Headline cost per seat H1 FY25','Revenue per seat H1 FY26','Headline cost per seat H1 FY26'),'Airline revenue and cost per seat'),
+           ('ie1-air-holidays',('Headline EBIT H1 FY25','Headline EBIT H1 FY26'),'Holidays headline EBIT')]
+    charts=[];sources=[]
+    for key,labels,title in specs if group else specs[1:]:
+        chart,source=metric_plot('easyjet',key,labels,title)
+        if chart:charts.append(chart);sources.append(source)
+    return ''.join(charts),''.join(sources)
+
+def reading(path,topic,key):
+    # Current source-owned projection. Move chart sources to rail, not duplicated
+    # in the principal body. Do not bypass lifecycle or create new facts.
+    body, source = p.read_evidence(path,topic,key)
+    if path==L and topic=='economics':
+        # Existing chart renderer remains available on the finance alias.
+        # Its evidence note is moved to the rail by the dedicated chart below.
+        from . import mundara_twin_analysis as a
+        with public_read():
+            old=a._lloyds_finance()
+        body=body.removesuffix(old)
+        plot, basis=lloyds_chart()
+        body=plot+body
+        source+=basis
+    if path==B and topic=='funding-lending':
+        from . import mundara_twin_analysis as a
+        with public_read():
+            old=a.banking_context('landscape','finance')
+        body=body.removesuffix(old)
+        source+=old
+    return body,source
+
+def lloyds_chart():
+    from . import lloyds_gold as g
+    with public_read():
+        lines=g.economic_lines(g.economic_research('lloyds-h1'))
+        groups=(('retail','Retail'),('commercial','Commercial Banking'),('retirement','Insurance, Pensions & Investments'),('central','Equity & Central'))
+        selected=[(label,lines[key]) for prefix,label in groups if (key:=f'{prefix}-underlying_profit_before_tax-2026') in lines]
+        if not selected:return '', ''
+        limit=max(abs(line.value.amount) for _,line in selected) or 1
+        chart='<section class="p51-chart"><h2>Where business profit is created</h2><p>H1 2026 · underlying profit before tax · absolute bar lengths, signed values</p><ul class="bars">'+''.join(f'<li><span>{e(label)}</span><meter min="0" max="{limit}" value="{abs(line.value.amount)}"></meter><strong>{e(g.economic_money(line))}</strong></li>' for label,line in selected)+'</ul></section>'
+        group=lines.get('group-underlying_profit_before_tax-2026')
+        if len(selected)==4 and group:
+            from .financial_intelligence.normalisation import SCALE_FACTORS
+            subtotal=sum(line.value.amount*SCALE_FACTORS[line.value.scale] for _,line in selected[:3])
+            central=selected[3][1]
+            chart+=f'<p>Three operating businesses: £{subtotal/Decimal("1e9"):,.3f}bn; equity and central: {e(g.economic_money(central))}; group: {e(g.economic_money(group))}. All underlying PBT on the same H1 basis.</p>'
+        return chart,g.economic_source_note([line for _,line in selected]+([group] if group else []))
+
+def reported(body):
+    return '<section class="p51-reported"><h2>Reported context</h2>'+ (body or '<p>No eligible measurement or scoped disclosure is available.</p>')+'</section>'
+
+def supplier_register(path):
+    from .mundara_twin_evidence import published_evidence
+    from .mundara_growth_evidence import published_records
+    entity=path.rsplit('/',1)[-1]
+    rows=[]
+    with public_read():
+        for row in published_evidence(entity,include_r2=True):
+            if row['topic']!='partners':continue
+            rows.append((e(row['title']),row['summary'],row['period'],'No verified end date in this disclosure'))
+        if path==E and (record:=published_records().get('ej-dhl')):
+            rows.append((p.link(E,'inside','dhl',text=record.organisation),record.summary,record.published,record.end_date or 'Exact end date unavailable'))
+    if not rows:return '<p>No eligible measurement or scoped disclosure is available.</p>'
+    return '<div class="p51-table-scroll"><table><thead><tr><th scope="col">Disclosed relationship</th><th scope="col">Scope</th><th scope="col">Period or disclosure</th><th scope="col">Term status</th></tr></thead><tbody>'+''.join(f'<tr><th scope="row">{name}</th><td>{e(scope)}</td><td>{e(period)}</td><td>{e(term)}</td></tr>' for name,scope,period,term in rows)+'</tbody></table></div>'
+
+def detail(path,topic):
+    title,mechanism,test,key=p.DETAILS[path][topic]
+    family,heading,chain,gap=DEEP[path,topic]
+    body,source=reading(path,topic,key)
+    art=(image(p.MAPS[path][0]) if topic in ('turnaround','origination') else p.topic_art(path,{'finance':'economic','market':'social','operations':'legal','people':'political','technology':'technological','partners':'legal','strategy':'environmental'}[key]))
+    intro=f'<header class="p51-detail-title p5-reading"><div><p class="kicker">Analytical mechanism</p><h1>{e(title)}</h1><p>{e(mechanism)}</p></div>{art}</header>'
+    stage_detail=MECHANISMS.get(p.url(path,'inside',topic))
+    if stage_detail:
+        if topic=='capacity-mechanism':stage_detail=stage_detail+[['Scheduled & delivered','Scheduled seats, actual journeys and realised capacity are separately measured.']]
+        if topic=='funding-lending':stage_detail=stage_detail+[['Earnings & capital','Income, costs, expected losses and capital constrain returns.']]
+        if topic=='commercial':stage_detail=stage_detail+[['Returns','Income after credit risk, operating costs and capital requirements.']]
+    model=stages(heading,stage_detail or chain,family=family)
+    if family in ('register','relationship'):
+        register='<h3>Reported context</h3>'+supplier_register(path) if family=='register' else reported(body)
+        model=f'<section class="p51-register" data-view-family="{family}"><h2>{e(heading)}</h2>{register}<h3>How to interpret the disclosure</h3>{stages("Scope and limits",chain,family=family)}</section>'
+        body=''
+    elif family=='financial':
+        model+=reported(body)
+        body=''
+    elif family=='comparison':
+        model='<section class="p51-chart" data-view-family="comparison"><h2>Airport comparison</h2><p>'+e(gap)+'</p><table><thead><tr><th>Measure</th><th>Eligible comparison</th></tr></thead><tbody><tr><td>Annual airport passenger throughput · CAA Table 1</td><td>Not available on matched basis</td></tr></tbody></table></section>'+model
+        gap=''
+    if path==E and topic in ('economics','holidays','airline'):
+        if topic=='economics':plot,basis=airline_charts()
+        elif topic=='holidays':plot,basis=metric_plot('easyjet','ie1-air-holidays',('Headline EBIT H1 FY25','Headline EBIT H1 FY26'),'Holidays headline EBIT')
+        else:plot,basis=metric_plot('easyjet','easyjet-h126-units',('Revenue per seat H1 FY25','Headline cost per seat H1 FY25','Revenue per seat H1 FY26','Headline cost per seat H1 FY26'),'Airline revenue and cost per seat')
+        model=plot+model;source+=basis
+    if path==L and topic=='economics':
+        plot,basis=metric_plot('lloyds','ie1-bank-cost',('Net income 2025','Net income 2026','Operating costs 2025','Operating costs 2026'),'Group income and operating costs · matched nine months')
+        model+=plot;source+=basis
+    scenario=p.scenario('margin-shock' if topic=='fuel-cost' else topic)
+    from .mundara_experience import _link,_topic_url
+    native_view='landscape' if key in ('finance','market') else 'forces' if key=='strategy' else 'inside'
+    native=_link(_topic_url(native_view,key,path),'Inspect supporting native intelligence')
+    # Keep canonical aliases, rather than embedding their reports as a tail.
+    return (intro+model+scenario+(reported(body) if family not in ('register','relationship','financial') else '')
+            +f'<section class="p51-watch"><h2>What to watch</h2><p>{e(test)}</p>'+ (f'<p class="p51-gap">{e(gap)}</p>' if gap else '')+f'<p>{native}</p></section>'
+            +related(path,'inside',topic, 'Where this connects'),source)
+
+SYSTEMS={
+ A: ('The industry is a connected capacity system','Demand|Capacity|Production|Cost|Returns', (('Customer demand','distribution'),('Capacity & airport roles','airports'),('Productive aircraft','fleet-maintenance'),('Cost & returns','fuel-cost'),('Capacity permissions','capacity-mechanism')), ('Airlines','Airports & air navigation','Ground services','Aircraft & maintenance','Travel distribution')),
+ B: ('A system of money, relationships and risk','Funding|Assets & origination|Payments|Risk & resilience|Returns & capital', (('Funding and assets','funding-lending'),('Payments & settlement','payments-settlement'),('Risk and resilience','risk-resilience'),('Shared technology','technology-ecosystem')), ('Banks and mutuals','Specialist lenders','Payments & infrastructure','Technology providers','Regulators')),
+ E: ('How easyJet turns aircraft time into value','Capacity decision|Aircraft & crew|Turnaround|Delivered flight|Economic return', (('Customer businesses',('airline','holidays')),('A productive aircraft and service system',('turnaround','technology-change','suppliers','dhl')),('Direction and returns',('leadership','economics'))), ()),
+ L: ('How customer relationships become returns','Customer relationship|Origination|Service & payments|Controls|Returns', (('Customer businesses',('retail','commercial','insurance')),('Shared service foundations',('origination','technology-change','ai-value','suppliers','microsoft')),('Direction and returns',('leadership','economics'))), ()),
+}
+
+def panorama(path):
+    art,pins=p.MAPS[path]
+    short={'distribution':'Distribution','airports':'Airports','fleet-maintenance':'Fleet','fuel-cost':'Fuel & costs','enterprises':'Enterprises','funding-lending':'Funding','payments-settlement':'Payments','technology-ecosystem':'Technology','risk-resilience':'Risk','airline':'Airline','turnaround':'Turnaround','holidays':'Holidays','retail':'Retail','commercial':'Commercial','technology-change':'Technology'}
+    return '<div class="p5-panorama">'+image(art,'Conceptual operating system')+''.join(
+       f'<a class="p5-hotspot" style="left:{x}%;top:{y}%" href="{e(p.url(path,"landscape" if k=="enterprises" else "inside",k),quote=True)}">{e(short[k])}</a>' for k,x,y in pins)+'</div>'
+
+def inside(path):
+    thesis, sequence, groups, roles=SYSTEMS[path]
+    title={A:'Inside commercial aviation',B:'Inside the banking system',E:'Inside easyJet',L:'Inside Lloyds'}[path]
+    body=f'<header class="p51-title"><p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1></header>'+panorama(path)
+    body+=stages('How the system creates value' if roles else 'Follow a decision through the system',sequence)
+    if roles:
+        body+='<section><h2>Explore the mechanisms</h2><div class="p51-cards">'+''.join(f'<article><h3>{p.link(path,"inside",k,text=label)}</h3><p>{e(p.DETAILS[path][k][1])}</p></article>' for label,k in groups)+'</div></section>'
+        body+=stages('Who makes the system work?',roles,family='roles',note='Participant roles, not a market ranking')
+        body+='<p>'+p.link(path,'landscape','enterprises',text='Explore enterprises and participants')+'</p>'
+        body+=p.thread_links(path)
+        # Connections intentionally absent from the three thread cards are
+        # distinct operational questions, not a second copy of the full route list.
+        if path==A:
+            body+='<section class="p51-related"><h2>Demand and customer behaviour</h2><div>'+p.link(A,'forces','social')+'</div></section>'
+        else:
+            body+='<section class="p51-related"><h2>Forces and shared technology</h2><div>'+p.link(B,'forces','economic')+p.link(B,'forces','legal')+p.link(B,'forces','technological')+p.link(L,'inside','technology-change',text='Lloyds technology & transformation')+'</div></section>'
+    else:
+        for label,keys in groups:
+            body+=f'<section><h2>{e(label)}</h2>{card_links(path,"inside",keys)}</section>'
+        body+=related(path,'inside',title='Follow the connected intelligence')
+        from . import mundara_experience as x
+        if x.commercial_navigation():
+            body+='<p>'+x._link(path+'?view=opportunities','Open commercial intelligence')+'</p>'
+    # Preserve legacy canonical topic aliases and commercial evidence in the rail.
+    source=''
+    with public_read():
+        from . import mundara_twin_analysis as a
+        if path in (E,L): source=a.organisation_evidence(path.rsplit('/',1)[-1],'inside',include_r2=True)
+        else:
+            from . import intelligence_presentation as ip
+            sector='aviation' if path==A else 'banking'
+            source=''.join(ip.render(fact) for key in ('market','operations','technology') for fact in a.statements('',sector,key))
+    # Public disclosures previously available on the Inside roots remain
+    # reachable in the scoped rail; do not append the entire legacy report.
+    from . import mundara_experience as x, mundara_assurance, mundara_r2
+    if not x.commercial_navigation():
+        scope=path.rsplit('/',1)[-1]
+        source+=mundara_assurance.overview(**({'enterprise':scope} if path in (E,L) else {'industry':scope}),public=True)
+        if path in (E,L):source+=mundara_r2.investigations(scope)
+    return body,source
+
+OVERVIEWS={
+ A: ('Commercial Aviation','High revenue. Thin margins.','The route economics depend on yield, utilisation and operating cost.','aviation-landscape','Passenger spend & ancillary revenue|Fuel & labour|Airport & aircraft costs|Net earnings & reinvestment'),
+ B: ('UK Banking','The economy’s money system','Customer funding, credit, payments and risk connect the economy to bank returns.','warm-banking','Deposits & wholesale funding|Lending|Payments|Income, costs & capital'),
+ E: ('easyJet','Operating returns are the test','The airline and Holidays business have different contribution drivers.','easyjet','Flight capacity & yield|Flight delivery and cost|Packaged travel|Returns and investment'),
+ L: ('Lloyds Banking Group','Scale is the advantage. Returns are the test.','Customer relationships become sustainable economic value only after service costs and risk.','lloyds','Customer relationships|Lending and services|Income|Cost & impairment|Capital and returns'),
+}
+
+def overview(path):
+    from . import mundara_experience as x
+    title,thesis,copy,art,chain=OVERVIEWS[path]
+    body=lead(title,thesis,copy,art,p.link(path,'inside',text='Explore the operating system →'))
+    body+='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
+    source=''
+    if path==A:
+        from . import mundara_twin_analysis as a, intelligence_presentation as ip
+        with public_read():
+            facts=a.statements('','aviation','finance')
+            market=a.statements('','aviation','market')
+            if facts:
+                # Extract displayed numbers only from the eligible source-owned
+                # statement; a changed or absent format falls back to its text.
+                match=re.search(r'USD([0-9.]+)trn, net profit USD([0-9.]+)bn and ([0-9.]+)% net margin',facts[0].text)
+                if match:
+                    revenue,profit,margin=match.groups()
+                    body+='<div class="p51-measures p51-triple">'+''.join(f'<div><strong>{e(value)}</strong><p>{e(label)} · June 2026 global forecast, not actuals</p></div>' for value,label in (('$'+revenue+'tn','Revenue'),('$'+profit+'bn','Net profit'),(margin+'%','Net margin')))+'</div>'
+                with ip.editorial_view(): body+=reported(''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in facts))
+                source+=''.join(ip.render(f) for f in facts)
+            else:body+=reported('')
+        body+=stages('From passenger spend to profit and cash',chain,family='financial')
+        body+=p.scenario('margin-shock')
+        with public_read():
+            with ip.editorial_view():body+='<section><h2>Airport throughput</h2>'+''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in market)+'<p>UK traffic and the global forecast cover different populations.</p>'+p.link(A,'inside','airports')+'</section>'
+            source+=''.join(ip.render(f) for f in market)
+        body+=stages('What makes a route profitable?','Demand & fare|Load factor|Aircraft time|Route cost',family='financial')
+    elif path==B:
+        value,source=reading(B,'funding-lending','finance')
+        body+=reported(value)+stages('The funding-to-returns model',chain,family='financial')
+        body+='<section class="p51-chart"><h2>New mortgage origination</h2><p>Matched new lending share by provider is not established by the retained projection. Outstanding mortgage balances are not a substitute.</p>'+p.link(B,'landscape','enterprises',text='Explore banking enterprises')+'</section>'
+    elif path==L:
+        plot,source=lloyds_chart()
+        body+=plot+stages('From customer relationship to economic value',chain,family='financial')
+        reading_body,more=p.read_evidence(L,'overview','finance')
+        body+=reported(reading_body);source+=more
+    else:
+        reading_body,source=reading(E,'economics','finance')
+        charts,basis=airline_charts();source+=basis
+        body+=charts+reported(reading_body)+stages('The economics of a flight',chain,family='financial')
+        body+='<p class="p51-gap">Matched full-year ROCE and EBIT figures are not available in the eligible projection. Reported measures above retain their actual periods.</p>'
+
+    if path in (E,L):
+        from . import mundara_free
+        with public_read():
+            insight=mundara_free.economics(path.rsplit('/',1)[-1])
+        if insight:
+            content,marker,tail=insight.rpartition('<details>')
+            if marker and tail.endswith('</details></article>'):
+                body+=content+'</article>';source+=marker+tail.removesuffix('</article>')
+            else:body+=insight
+    body+=related(path,'landscape',title='Explore '+title)
+    return body,source
+
+def directory(path):
+    from . import mundara_twin_analysis as a
+    from .mundara_twin_evidence import published_evidence
+    from .mundara_growth_evidence import published_records
+    title='Aviation enterprises' if path==A else 'Banking enterprises'
+    body=lead(title,'Business models within one ecosystem','Connected reference profiles and scoped reviewed participants. Not a market ranking.', 'aviation' if path==A else 'warm-banking')
+    source=''
+    if path==A:
+        body+='<section><h2>Airline business models</h2><div class="p51-cards"><article><h3>'+p.link(E,'landscape',text='easyJet')+'</h3><p>Point-to-point airline and packaged travel</p></article><article><h3>Network carriers</h3><p>No eligible matched peer profile in this projection.</p></article></div></section>'
+        body+='<section><h2>Airports, ground services and aircraft ecosystem</h2>'
+        with public_read():
+            row=published_records().get('ej-dhl')
+            if row:
+                body+='<article><h3>'+p.link(E,'inside','dhl',text=row.organisation)+'</h3><p>'+e(row.summary)+'</p><small>'+e(row.published)+' · '+e(row.stage)+'</small></article>'
+                source+=p.read_evidence(E,'dhl','partners')[1]
+        body+='<p>Airport operators, travel partners, OEMs and maintenance providers require eligible scoped profiles for comparison.</p></section>'
+        body+='<section class="p51-chart"><h2>Compare airline economics</h2><p>Matched reporting period, currency and accounting basis not available for airline peers.</p></section>'
+    else:
+        body+='<section><h2>Incumbent banks</h2><div class="p51-cards"><article><h3>'+p.link(L,'landscape',text='Lloyds Banking Group')+'</h3><p>Connected diversified banking reference</p></article>'
+        with public_read():
+            for label,items in [('Incumbent disclosures',(('hsbc-uk','HSBC UK'),('santander-uk','Santander UK'))),('Mutuals',(('skipton','Skipton'),)),('Specialist lenders',(('allica','Allica'),('oaknorth','OakNorth'))),('Payments & infrastructure',())]:
+                body+='</div></section><section><h2>'+e(label)+'</h2><div class="p51-cards">'
+                present=False
+                for key,name in items:
+                    rows=published_evidence(key)
+                    if rows:
+                        present=True
+                        body+='<article><h3>'+e(name)+'</h3><small>Reviewed disclosure · no connected Twin</small>'+''.join(p.row_summary(r) for r in rows[:1])+'</article>'
+                        source+=a.organisation_evidence(key,tuple({r['topic'] for r in rows}))
+                if not present:body+='<p>No eligible named profile in this read projection.</p>'
+        body+='</div></section><section class="p51-chart"><h2>Mortgage origination share</h2><p>Matched new origination measure, period and perimeter are unavailable. No synthetic rankings.</p></section>'
+    return body+related(path,'landscape','enterprises'),source
+
+FORCE_THESIS={U:'The forces shaping the United Kingdom', A:'Capacity, cost and demand are moving together',B:'The battle for customer funding and trust',E:'Higher capacity is not enough',L:'Can scale become sustainable returns?'}
+def forces(path,topic=None):
+    from . import mundara_experience as x, mundara_p41 as p41, visual_v2
+    if path==U:
+        lenses=[(i['title'],i['text'],i['effect'],'') for k in p.FACTORS if (i:=visual_v2.insight(k))]
+    elif path in p.ENTERPRISE_LENSES:lenses=p.ENTERPRISE_LENSES[path]
+    else:
+        dest=('airports','fuel-cost','distribution','fleet-maintenance','airports','fuel-cost') if path==A else ('funding-lending','funding-lending','payments-settlement','technology-ecosystem','risk-resilience','risk-resilience')
+        lenses=[(*row,key) for row,key in zip(p41.LENSES[path.rsplit('/',1)[-1]],dest)]
+    if topic:
+        idx=p.FACTORS.index(topic); title,mechanism,watch,target=lenses[idx]
+        _,source=p.forces(path,topic)
+        body=f'<header class="p51-detail-title"><div><p class="kicker">{e(topic.title())} · {e(x.PLACES[path].title)}</p><h1>{e(title)}</h1><p>{e(mechanism)}</p></div>{p.topic_art(path,topic)}</header>'
+        spec=FORCE_PATHS[p.url(path,'forces',topic)]
+        chain=spec['stages']
+        target_path=A if path==E and target=='capacity-mechanism' else path
+        body+=stages('How the force travels',chain,family='causal',note='Analytical transmission · not a forecast')
+        if topic=='economic' and path==E:
+            chart,basis=metric_plot('easyjet','ie1-air-full-year',('Headline profit before tax FY25','Headline profit before tax FY26'),'Headline profit before tax · FY25/FY26')
+            body+=chart;source+=basis
+        if topic=='economic' and path==L:
+            chart,basis=lloyds_chart();body+=chart;source+=basis
+        if spec['lenses']:
+            body+=stages('Explore the specific mechanisms',spec['lenses'],family='architecture',note='Questions for investigation; no assertion of actual deployment or measured impact.')
+        body+='<section class="p51-watch"><h2>What to watch · Watch conditions</h2><p>'+e(watch)+'</p></section>'
+        if path==U:
+            body+='<section><h2>Affected industries</h2><div class="p51-cards">'+''.join(f'<article><h3>{p.link(scope,"forces",topic,text=x.PLACES[scope].title)}</h3><p>{e(p41.LENSES[scope.rsplit("/",1)[-1]][idx][1])}</p></article>' for scope in (A,B))+'</div></section>'
+        else:
+            body+='<section><h2>Explore the specific mechanism</h2>'+card_links(target_path,'inside',(target,))+'</section>'
+        if topic=='political' and path in (U,A,E):
+            body+='<section><h2>Policy milestones</h2><p>Separate announcement, consent, usable capacity and delivery. Inspect dated eligible policy evidence in the source rail.</p></section>'
+        return body+related(path,'forces',topic),source
+    _,source=p.forces(path)
+    art=x.PLACES[path].art
+    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Structural pressures, their transmission into the operating model, and what evidence would change the conclusion.',art)
+    body+='<section><h2>External forces · PESTLE</h2><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=row[0])}</h3><p>{e(row[1])}</p></article>' for k,row in zip(p.FACTORS,lenses))+'</div></section>'
+    swot=p.ENTERPRISE_SWOT.get(path) or p41.SWOT.get(path.rsplit('/',1)[-1])
+    if swot:
+        body+='<section><h2>SWOT · analytical hypotheses</h2><div class="p5-swot">'+''.join(f'<article><h3>{k}</h3><p>{e(v)}</p></article>' for k,v in zip(('Strengths · internal','Weaknesses · internal','Opportunities · external','Threats · external'),swot))+'</div></section>'
+    body+='<section class="p51-watch"><h2>What to watch</h2><ul>'+''.join(f'<li>{e(row[2])}</li>' for row in lenses)+'</ul></section>'
+    if path==U:
+        body+=x._policy_timeline([(k,visual_v2.insight(k)) for k in p.FACTORS])
+    return body+related(path,'forces'),source
+
+def economy():
+    from . import mundara_experience as x, visual_v2, leadership_agenda as agenda, mundara_warm as w
+    from .mundara_fiscal import MEASURES, observations
+    data=visual_v2.basis(); source=x._sources(data['sources'])
+    body=lead('The UK economy','A service-led economy','Production, income and demand explain where Britain creates value.','uk',p.link(U,'landscape','industries',text='Explore UK industries →'))
+    if agenda.fingerprint(data)==agenda._pins().get('existing_economy'):
+        growth=data['growth'];districts=sorted(data['districts'],key=lambda r:r['weight_per_thousand'],reverse=True)
+        body+=f'<div class="p51-measures"><div><strong>{e(data["display_total"])}</strong><p>2024 UK GVA · current basic prices</p></div><div><strong>{growth["value_pct"]:.1f}%</strong><p>Real GDP change · {e(growth["period"])} vs {e(growth["comparison"])}</p></div></div>'
+        body+='<div class="p51-chart-row"><section><h2>Where Britain creates value</h2>'+x._output_map(districts)+'</section>'
+    else:body+='<div class="p51-chart-row"><section><h2>National accounts temporarily unavailable</h2></section>'
+    row=observations().get('deficit')
+    body+='<section><h2>Public borrowing</h2>'
+    if row:
+        values,src=row;body+=w._fiscal_chart(MEASURES['deficit'],values)
+        source+='<p>'+x._link(src['url'],src['title'])+' · '+e(src['publication_date'])+'</p>'
+    else:body+='<p>Source currently unavailable.</p>'
+    body+='</section></div><section><h2>Economic & fiscal context</h2><div class="p51-measures">'
+    for key in ('gdp','spending','taxes','debt'):
+        if (row:=observations().get(key)):
+            vals,src=row;measure=MEASURES[key];body+=f'<div><strong>£{vals[-1]:,.1f}bn</strong><p>{e(measure.title)} · 2025 · {e(measure.basis)}</p></div>'
+            source+=f'<p>{e(measure.title)} · {e(measure.series)} · {x._link(src["url"],src["title"])} · {e(src["publication_date"])}</p>'
+    body+='</div><p>Nominal GDP at market prices is not GVA at basic prices. Debt is a stock; spending and borrowing are flows.</p></section>'
+    return body+related(U,'landscape','economy'),source
+
+def composition(path,view,topic):
+    if path in p.CALIBRATED:
+        if view=='inside':
+            if topic in p.DETAILS[path]:return detail(path,topic)
+            if topic is None:return inside(path)
+        if view=='landscape':
+            if topic is None:return overview(path)
+            if topic=='enterprises' and path in (A,B):return directory(path)
+    if view=='forces' and path in (*p.CALIBRATED,U) and (topic is None or topic in p.FACTORS):
+        return forces(path,topic)
+    if (path,view,topic)==(U,'landscape','economy'):return economy()
+    return None
+
+STYLE = """
+.p5-layout{grid-template-columns:196px minmax(0,1fr);gap:clamp(16px,2.3vw,32px);margin:22px 0 30px}
+.p5-rail{border:0;border-radius:0;background:transparent;border-right:1px solid #d9ded4;padding:0 13px 0 0;top:16px;max-height:calc(100vh - 32px)}
+.p5-rail h2{font-size:1.05rem;margin:13px 0 5px}.p5-rail a{line-height:1.25;font-size:.88rem}.p5-rail nav{gap:0}.p5-rail .p5-return{grid-template-columns:1fr}.p5-nav a[aria-current],.p5-perspectives a[aria-current]{background:#e6ebdf;border-left:3px solid #537b62;font-weight:700}
+.p5-perspectives{display:grid;border-top:1px solid #d2d9ce;padding:6px 0}.p5-perspectives a{padding:8px;display:block;text-decoration:none;border-bottom:1px solid #e3e6dd}.p5-source,.p5-existing{font-size:.86rem}.p5-ask{padding:8px}
+.p51-lead,.p51-detail-title,.p51-system-preview{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:center;background:#f3f3e9;padding:clamp(14px,2vw,25px);border:1px solid #dce0d5;margin-bottom:22px}
+.p51-lead h1,.p51-detail-title h1,.p51-title h1{font-size:clamp(1.65rem,3vw,2.8rem);line-height:1.08;margin:6px 0 12px;color:#254b39}.p51-title{margin-bottom:12px}.p51-lead p,.p51-detail-title p{line-height:1.4}.p51-art{width:100%;height:auto;display:block;object-fit:contain;border-radius:3px}.p51-detail-title .p5-topic-art{margin:0}.p51-system-preview img{max-height:250px}
+.p51-stages,.p51-watch,.p51-chart,.p51-reported,.p51-register,.p51-related{margin:22px 0}.p51-stages ol{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:12px 0}.p51-stages li{flex:1 1 115px;min-width:0;padding:14px 9px;border-top:3px solid #73927b;background:#e8ede2;position:relative;text-align:center;font-weight:600;overflow-wrap:anywhere}.p51-stages[data-view-family=architecture] ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.p51-stages[data-view-family=architecture] li{border-left:3px solid #7b967d;border-top:0}.p51-stages[data-view-family=financial] li:nth-child(even){background:#eee5cf;border-color:#ad9563}
+.p51-note,.p51-gap{font-size:.9rem;color:#53635a}.p51-gap{border-left:3px solid #aa946a;padding-left:10px}.p51-cards,.p51-chart-row,.p51-measures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.p51-cards article{border:1px solid #dce0d5;border-top:3px solid #829981;padding:12px;background:#fbfaf5}.p51-cards h3{margin:0 0 7px}.p51-related>div{display:flex;flex-wrap:wrap;gap:8px}.p51-related a{display:block;border:1px solid #c9d6c7;background:#eef2e8;padding:9px 12px;text-decoration:none}.p51-chart-row>section{min-width:0;background:#f8f7ef;padding:12px;border:1px solid #dce0d5}.p51-measures>div{background:#e9eee4;padding:14px}.p51-measures strong{font-size:1.5rem;color:#386149}.p51-measures p{margin:5px 0}.p51-chart meter,.p51-chart-row meter{accent-color:#789881}.p51-chart meter::-webkit-meter-optimum-value,.p51-chart-row meter::-webkit-meter-optimum-value{background:#789881}.p51-watch{background:#f4f1e7;border-left:3px solid #b5a078;padding:12px}.p51-register table,.p51-chart table{width:100%;border-collapse:collapse}.p51-chart td,.p51-chart th{padding:10px;border:1px solid #d5dbce;text-align:left}
+@media(min-width:1450px){.p5-layout{grid-template-columns:215px minmax(0,1fr)}}
+@media(max-width:1024px){.p5-layout{grid-template-columns:180px minmax(0,1fr)}}
+@media(max-width:800px){.p5-layout{grid-template-columns:155px minmax(0,1fr)}.p51-lead,.p51-detail-title,.p51-system-preview,.p51-chart-row{grid-template-columns:1fr}.p51-lead img,.p51-detail-title .p51-art{max-height:200px}}
+@media(max-width:600px){.p5-layout{grid-template-columns:minmax(0,1fr)}.p5-rail{position:static;border-right:0;border-bottom:1px solid #dce0d5;max-height:none;padding:0 0 10px}.p5-perspectives{display:flex;flex-wrap:wrap}.p51-cards,.p51-measures{grid-template-columns:1fr}}
+@media print{.p5-layout{display:block}.p5-rail{position:static;max-height:none;overflow:visible;display:none}.p51-cards article,.p51-stages,.p51-lead{break-inside:avoid}.p51-lead,.p51-detail-title{display:block}.p51-art{max-height:250px}}
+"""
+STYLE += """
+.p51-news-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px}
+.p51-news-card{display:grid;grid-template-columns:minmax(100px,32%) minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid #dce0d5}
+.p51-news-card img{width:100%;max-height:180px;object-fit:cover;border-radius:3px}
+.p51-news-lead{display:block;background:#f1f2e8;border:1px solid #dce0d5;padding:16px}.p51-news-lead img{max-height:300px;object-fit:cover}.p51-news-card time{display:block;font-size:.85rem;color:#52655a;margin-top:6px}.p51-news-card h2,.p51-news-card h3{margin:8px 0}
+@media(max-width:800px){.p51-news-grid{grid-template-columns:1fr}}
+"""
+
+STYLE += """
+.p51-stages li p{font-size:.88rem;font-weight:400;line-height:1.35;margin:6px 0 0}.p51-stages li:not(:last-child)::after{content:'→';position:absolute;right:-10px;top:calc(50% - .5em);color:#557461;z-index:1}.p51-stages[data-view-family=architecture] li::after,.p51-stages[data-view-family=roles] li::after,.p51-stages[data-view-family=register] li::after{content:none}.p51-table-scroll{max-width:100%;overflow-x:auto}.p51-register th,.p51-register td{border-bottom:1px solid #d5dbce;padding:10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}.p51-register th{background:#e8ede2}.p51-register td{font-size:.88rem}
+"""
+
+STYLE += ".p51-triple{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:700px){.p51-triple{grid-template-columns:1fr}}"

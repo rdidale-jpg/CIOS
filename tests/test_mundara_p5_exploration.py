@@ -95,3 +95,28 @@ def test_new_supplier_detail_is_withheld_on_source_withdrawal(native_server):
     owned([{'url':record.source_url,'sha256':record.original_sha256,'lifecycle':'withdrawn'}])
     status,body=native_server(route)
     assert status==200 and b'Liverpool' not in body and b'No eligible measurement' in body
+
+def test_p51_composition_classes_and_unique_primary_navigation(native_server):
+    from cios.applications.flora import mundara_p51 as p51
+    for (path,topic),(family,heading,*_) in p51.DEEP.items():
+        status,body=native_server(p5.url(path,'inside',topic))
+        assert status==200
+        assert f'data-view-family="{family}"'.encode() in body,(path,topic)
+        assert body.count(b'aria-label="Perspectives"')==1
+        assert body.count(b'<main ')==1
+        assert b'Connected intelligence' not in body
+    for path in p5.CALIBRATED:
+        _,body=native_server(p5.url(path,'inside'))
+        assert body.count(b'class="p5-panorama"')==1
+        assert b'p51-stages' in body and b'p51-cards' in body
+        _,body=native_server(path)
+        assert b'class="p51-lead"' in body and b'class="p51-system-preview"' in body
+    for path in (*p5.CALIBRATED,p5.ROOT):
+        _,body=native_server(p5.url(path,'forces'))
+        assert body.count(b'class="p5-forces"')==1
+        for topic in p5.FACTORS:
+            _,body=native_server(p5.url(path,'forces',topic))
+            assert b'data-view-family="causal"' in body
+            assert b'How the force travels' in body
+    _,body=native_server('/')
+    assert b'p51-news-lead' in body and b'Latest reviewed publication' in body
