@@ -50,7 +50,11 @@ def image(art, alt='Conceptual watercolour'):
     return f'<img class="p51-art" src="/mundara/art/{e(art,quote=True)}" alt="{e(alt,quote=True)}">'
 
 def lead(title, thesis, copy, art, action='', *, kind='overview'):
-    return (f'<header class="p51-lead" data-composition="{e(kind,quote=True)}"><div><p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1>'
+    # The country economy is a named navigation destination. Retain its
+    # editorial thesis as a subtitle instead of replacing the page heading.
+    heading=(f'<h1>{e(title)}</h1><p class="p52-thesis">{e(thesis)}</p>' if kind=='country'
+             else f'<p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1>')
+    return (f'<header class="p51-lead" data-composition="{e(kind,quote=True)}"><div>{heading}'
             f'<p>{e(copy)}</p>{action}</div>{image(art)}</header>')
 
 def stages(title, values, *, family='process', note='Conceptual operating model'):
@@ -491,3 +495,5 @@ STYLE += """
 @media(max-width:620px){.p51-lead,.p51-detail-title,.p51-lead[data-composition=forces],.p51-lead[data-composition=directory]{grid-template-columns:minmax(0,1fr) minmax(82px,30%);gap:10px}.p51-lead>.p51-art,.p51-detail-title>.p51-art{height:100px}.p51-lead h1,.p51-detail-title h1{font-size:1.65rem}.p51-measures{grid-template-columns:repeat(2,minmax(0,1fr))}.p51-measures.p51-triple{grid-template-columns:1fr}.p51-measures.p51-triple>div{border-right:0;border-bottom:1px solid #c5d0c1}.p52-force-index .p5-forces{grid-template-columns:1fr}.p52-enterprise{grid-template-columns:minmax(82px,30%) minmax(0,1fr)}}
 @media print{.p51-lead,.p51-detail-title{display:grid;grid-template-columns:1.6fr 1fr;break-inside:avoid}.p51-lead>.p51-art,.p51-detail-title>.p51-art{height:90px}.p52-primary,.p52-comparison,.p52-output,.p52-enterprise{break-inside:avoid}.p52-paired,.p52-force-index .p5-forces{grid-template-columns:repeat(2,minmax(0,1fr))}.p51-measures{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 """
+
+STYLE += ".p51-lead p.p52-thesis{font:600 1.18rem/1.25 Georgia,serif;color:#386149;margin:4px 0 5px}"
