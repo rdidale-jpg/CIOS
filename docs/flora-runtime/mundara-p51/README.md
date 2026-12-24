@@ -35,7 +35,7 @@ Product owner / Access: Basic Investigate, live model answers, own-source note p
 
 ## Validation and owner review
 
-- 388 strict security tests passed locally. Focused P5 tests passed before subsequent refinements; final retest and hosted regression are required. Local full regression run encountered a partial-clone historical Git object fetch failure (TLS), not a verified change in commercial evidence.
+- 388 strict security tests passed locally. Final focused rerun passed all six cases, including all 79 native route states, composition classes, supplier withdrawal, commercial privacy and source-bound economic comparisons. Hosted regression and browser review remain required. Local full regression run encountered a partial-clone historical Git object fetch failure (TLS), not a verified change in commercial evidence.
 - Local Playwright cannot launch: Chromium executable missing and no installed Playwright browsers; browser suite extended for composition, actual six journeys, source/back, 79 landscape routes, and negative net-benefit. Hosted run and physical iPad remain necessary. No claim that CSS sizing establishes parity.
 - Review first visible screen and hierarchy of Today, UK, both industries and both enterprises; follow each of the six routes, open/close sources, test scenario bounds and Back (including News and sibling queries), check portrait and landscape. Review remaining visual/detail differences: native existing art is reused rather than importing all reference illustrations; some detailed models remain qualitative, several comparisons/relationship records await eligible data. J01–J12 browser acceptance is outstanding.
 
