@@ -158,6 +158,14 @@ def directory(path):
                              '<small>Named delivery or regulatory body · no connected Twin</small>'
                              f'<details><summary>Reported role and scope</summary><p>{e(row["summary"])}</p>'
                              f'<p>{x._link(row["url"], row["source_title"])} · {e(row["period"])} · {e(row["locator"])}</p></details></article>')
+    if slug == 'aviation':
+        from .mundara_growth_evidence import published_records
+        from .mundara_p5 import EASYJET, link
+        record = published_records().get('ej-dhl')
+        if record:
+            cards.append(f'<article><h3>{link(EASYJET,"inside","dhl",text=record.organisation)}</h3>'
+                         f'<p>{e(record.summary)}</p><small>{e(record.published)} · {e(record.stage)}</small>'
+                         f'<p>{x._link(record.source_url,record.source_title)}</p></article>')
     if slug == 'banking':
         for key, name in (('skipton', 'Skipton'), ('allica', 'Allica'), ('oaknorth', 'OakNorth'),
                           ('hsbc-uk', 'HSBC UK'), ('santander-uk', 'Santander UK')):
@@ -306,8 +314,13 @@ def forces(slug, *, editorial=True):
     for factor, (title, mechanism, watch) in zip(FACTORS, LENSES[slug]):
         proof = evidence.get(factor)
         gap = '<small class="p43-gap">Evidence gap</small>' if not proof else ''
+        if slug in {'aviation','banking'}:
+            from .mundara_p5 import link, ROOT
+            heading = link(ROOT + '/' + slug, 'forces', factor.lower(), text=title)
+        else:
+            heading = e(title)
         cards.append(f'<article class="p41-force"><p class="p41-factor">{factor}</p>'
-                     f'<h3>{e(title)}</h3><p>{e(mechanism)}</p>{gap}</article>')
+                     f'<h3>{heading}</h3><p>{e(mechanism)}</p>{gap}</article>')
         supporting.append(f'<section><h3>{factor} · {e(title)}</h3>'
                           f'<p><strong>Watch:</strong> {e(watch)}</p>'
                           + (proof or '<p>Industry-specific evidence not established.</p>') + '</section>')
