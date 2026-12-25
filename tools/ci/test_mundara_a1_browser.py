@@ -115,7 +115,14 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 assert country_nav.locator('a').all_text_contents() == ['Economy', 'Industries', "What's changing"]
                 country_nav.get_by_role('link', name='Economy').click()
                 assert page.get_by_role('heading', name='The UK economy').is_visible()
-                assert page.get_by_role('heading', name='Public borrowing').is_visible()
+                assert page.get_by_role('heading', name='Public finances over time', exact=True).is_visible()
+                # P5.4 replaces the static borrowing card with a selectable native series.
+                fiscal = page.locator('.p52-fiscal-first')
+                borrowing = fiscal.locator('button[data-p54-choice="deficit"]')
+                assert borrowing.is_visible()
+                assert borrowing.get_attribute('aria-pressed') == 'true'
+                assert fiscal.locator('[data-p54-panel="deficit"] .p54-chart-area').is_visible()
+                assert fiscal.locator('[data-p54-panel="deficit"] .p54-column[aria-pressed="true"]').is_visible()
                 no_repeated_links()
                 capture('economy')
                 country_nav.get_by_role('link', name="What's changing").click()

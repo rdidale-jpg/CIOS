@@ -439,7 +439,9 @@ document.addEventListener('click',event=>{
 document.getElementById('p5-navigation-cancel')?.addEventListener('click',()=>{
  window.stop();resetNavigation();
 });
-window.addEventListener('pageshow',resetNavigation);
+// Initial pageshow may arrive while a slow outbound navigation is pending.
+// Only a restored history document needs its old navigation state cleared.
+window.addEventListener('pageshow',event=>{if(event.persisted)resetNavigation();});
 window.addEventListener('pagehide',resetNavigation);
 const askLink=document.querySelector('[data-p5-ask]');
 const askPanel=document.getElementById('p5-investigation');

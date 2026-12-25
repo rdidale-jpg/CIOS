@@ -285,12 +285,15 @@ def test_owner_refinement_slow_force_navigation_can_cancel(engine,monkeypatch,tm
                         }
                         if(state!==last){console.log('p5-status '+state);last=state;}
                     };
-                    new MutationObserver(()=>requestAnimationFrame(report)).observe(
+                    new MutationObserver(report).observe(
                         status,{attributes:true,subtree:true,childList:true,characterData:true});
                     report();
                 }""")
-                with page.expect_console_message(predicate=lambda m:m.text.startswith('p5-recovery '),timeout=15000) as notice:
-                    page.mouse.click(link['x']+link['width']/2,link['y']+link['height']/2)
+                try:
+                    with page.expect_console_message(predicate=lambda m:m.text.startswith('p5-recovery '),timeout=15000) as notice:
+                        page.mouse.click(link['x']+link['width']/2,link['y']+link['height']/2)
+                except Exception as error:
+                    raise AssertionError(f'Navigation recovery not observed; browser states: {states}') from error
                 recovery=json.loads(notice.value.text.removeprefix('p5-recovery '))
                 assert 'p5-status opening' in states
                 assert 'longer than expected' in recovery['message']
