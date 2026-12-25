@@ -302,3 +302,40 @@ def test_owner_refinement_slow_force_navigation_can_cancel(engine,monkeypatch,tm
             release.set()
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p53_atlas_and_gallery_journey(engine,monkeypatch,tmp_path):
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        Thread(target=server.serve_forever,daemon=True).start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834),(1440,900)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    assert page.goto(base+'/').status==200
+                    atlas=page.locator('.p53-atlas-art img')
+                    assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                    assert atlas.bounding_box()['height']>350
+                    page.locator('.p53-atlas-banners').get_by_role('link',name='Banking',exact=True).click()
+                    assert 'industry=banking' in page.url
+                    page.locator('.p53-profile-links').get_by_role('link',name='NatWest Group',exact=True).click()
+                    assert page.get_by_role('heading',name='NatWest Group',exact=True).is_visible()
+                    page.get_by_role('navigation',name='Perspectives').get_by_role('link',name='Inside',exact=True).click()
+                    assert page.get_by_text('Conceptual sector model',exact=False).is_visible()
+                    page.go_back()
+                    assert page.url.endswith('/banking/natwest')
+                    assert page.goto(base+p5.ROOT).status==200
+                    cards=page.locator('.eng-industry-tile:not(.is-planned) img')
+                    assert cards.count()==6
+                    first,second=cards.nth(0).bounding_box(),cards.nth(1).bounding_box()
+                    assert first['height']>140 and abs(first['y']-second['y'])<2,(width,first,second)
+                    assert not page.get_by_label('Find an industry').count()
+                    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()

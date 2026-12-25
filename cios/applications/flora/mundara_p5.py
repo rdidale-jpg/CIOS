@@ -322,7 +322,7 @@ def forces(path, topic=None):
         body+='<section><h2>SWOT · analytical hypotheses</h2><div class="p5-swot">'+swot_body+'</div></section>'
     return body,''.join(f'<h3>{key.title()}</h3>{proofs[key]() or "<p>No eligible scoped disclosure.</p>"}' for key in FACTORS)
 
-def rail(path, view, topic, main, evidence=''):
+def rail(path, view, topic, main, evidence='', *, read_only=False):
     from . import mundara_experience as x
     place=x.PLACES[path]
     parent = url(path,view) if topic else (url(place.parent,'landscape','industries') if place.parent==ROOT else url(place.parent) if place.parent else url(ROOT,'landscape','industries'))
@@ -338,7 +338,7 @@ def rail(path, view, topic, main, evidence=''):
         perspectives = link(path,'landscape',current=view=='landscape' and topic!='enterprises',text='Overview') + link(path,'inside',current=view=='inside',text='Inside') + link(path,'forces',current=view=='forces',text="What's changing")
         if place.parent==ROOT:
             perspectives += link(path,'landscape','enterprises',view=='landscape' and topic=='enterprises',text='Enterprises')
-    if x.commercial_navigation():
+    if not read_only and x.commercial_navigation():
         from urllib.parse import urlencode
         back=view+('.'+topic if topic else '')
         if path!=ROOT:
@@ -358,7 +358,7 @@ def rail(path, view, topic, main, evidence=''):
     from .mundara_research_request import PATH, TWIN_PATHS
     entity = next((key for key,value in TWIN_PATHS.items() if value==path),None)
     panel=''
-    if x.commercial_navigation() and entity and view in ('landscape','inside','forces'):
+    if not read_only and x.commercial_navigation() and entity and view in ('landscape','inside','forces'):
         from urllib.parse import urlencode
         # The existing authorised private research screen is the contextual panel.
         ask = '<a class="p5-ask" href="'+escape(PATH+'?'+urlencode({'enterprise':entity,'perspective':view}),quote=True)+'">Ask Mundara</a>'

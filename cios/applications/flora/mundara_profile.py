@@ -44,9 +44,9 @@ def landing(headers):
 
 
 def organisations():
-    from .mundara_experience import PLACES, Place, connected
+    from .mundara_experience import PLACES, Place, connected, mundara_p53
     from .research_intelligence.technology import load
-    result = {route: place for route, place in PLACES.items() if place.enterprise
+    result = {route: place for route, place in PLACES.items() if place.enterprise and route not in mundara_p53.PROFILES
               and (place.parent != connected.TECH or route == connected.ARM)}
     data, _ = load()
     for row in data['providers']:
@@ -450,8 +450,8 @@ def _industry_choices():
 
 
 def _enterprise_choices():
-    from .mundara_experience import PLACES
-    return tuple(place.title for place in PLACES.values() if place.enterprise)
+    from .mundara_experience import PLACES, mundara_p53
+    return tuple(place.title for route, place in PLACES.items() if place.enterprise and route not in mundara_p53.PROFILES)
 
 
 def _subindustry_choices():

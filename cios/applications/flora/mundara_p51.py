@@ -340,20 +340,9 @@ def directory(path):
     else:
         body+='<section><h2>Incumbent banks</h2><div class="p51-cards"><article class="p52-enterprise">'+image('lloyds','Lloyds conceptual watercolour')+'<div><p class="kicker">Connected reference enterprise</p><h3>'+p.link(L,'landscape',text='Lloyds Banking Group')+'</h3><p>Connected diversified banking reference</p></div></article>'
         body+='</div></section>'
-        unavailable=[]
-        with public_read():
-            for label,items in [('Incumbent disclosures',(('hsbc-uk','HSBC UK'),('santander-uk','Santander UK'))),('Mutuals',(('skipton','Skipton'),)),('Specialist lenders',(('allica','Allica'),('oaknorth','OakNorth'))),('Payments & infrastructure',())]:
-                cards=[]
-                for key,name in items:
-                    rows=published_evidence(key)
-                    if rows:
-                        cards.append('<article><h3>'+e(name)+'</h3><small>Reviewed disclosure · no connected Twin</small>'+''.join(p.row_summary(r) for r in rows[:1])+'</article>')
-                        source+=a.organisation_evidence(key,tuple({r['topic'] for r in rows}))
-                if cards:
-                    body+='<section><h2>'+e(label)+'</h2><div class="p51-cards">'+''.join(cards)+'</div></section>'
-                else:
-                    unavailable.append(label)
-        body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Matched new mortgage origination measure, period and perimeter are unavailable. No synthetic rankings.</p>'+('<p>Named profiles unavailable: '+e(', '.join(unavailable))+'.</p>' if unavailable else '')+'</details>'
+        body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Matched new mortgage origination measure, period and perimeter are unavailable. No synthetic rankings.</p></details>'
+    from . import mundara_p53
+    body+=mundara_p53.directory_cards(path)
     return body+related(path,'landscape','enterprises'),source
 
 FORCE_THESIS={U:'The forces shaping the United Kingdom', A:'Capacity, cost and demand are moving together',B:'The battle for customer funding and trust',E:'Higher capacity is not enough',L:'Can scale become sustainable returns?'}

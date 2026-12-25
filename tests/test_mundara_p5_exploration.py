@@ -209,3 +209,61 @@ def test_owner_refinement_context_and_force_edges(native_server):
             assert b'data-path-role=' in reading
             for edge,_ in p51.EDGES[route]:
                 assert edge in Links(reading).hrefs,(route,edge)
+
+
+def test_p53_atlas_gallery_and_eligible_profiles(native_server):
+    from cios.applications.flora import mundara_p53 as p53, mundara_warm as warm
+    status, body = native_server('/')
+    assert status == 200 and b'p53-atlas-art' in body
+    for key, (_, route, anchor, anchor_route, _) in warm.GALLERY_TARGETS.items():
+        selected = '/mundara/editions?period=weekly&industry='+key
+        assert selected in Links(body).hrefs
+        status, selected_body = native_server(selected)
+        assert status == 200
+        assert route in Links(selected_body).hrefs and anchor_route in Links(selected_body).hrefs
+        assert all(experience.visitor_link(link) for link in Links(selected_body).hrefs)
+    assert native_server('/mundara/editions?industry=invalid')[0] == 403
+    assert native_server('/mundara/editions?period=monthly&industry=aviation')[0] == 403
+    assert native_server('/mundara/editions?story=gdp&industry=aviation')[0] == 403
+    status, gallery = native_server(p53.ROOT)
+    assert status == 200 and b'Find an industry' not in gallery and b'Apply filters' not in gallery
+    assert gallery.count(b'class="industry-art"') == 6
+    assert b'Planned coverage (19)' in gallery
+    _, filtered = native_server(p53.ROOT+'?find=Banking&coverage=developed')
+    assert p53.B in Links(filtered).hrefs and p53.A not in Links(filtered).hrefs
+    assert b'Clear filters' in filtered
+    for parent, slugs in ((p53.A,('british-airways','heathrow')),
+                          (p53.B,('natwest','barclays','nationwide'))):
+        _, directory = native_server(p5.url(parent,'landscape','enterprises'))
+        for slug in slugs:
+            path=parent+'/'+slug
+            assert path in Links(directory).hrefs
+            for view in ('landscape','inside','forces'):
+                status, profile = native_server(p5.url(path,view))
+                assert status == 200 and b'Scoped research profile' in profile
+                assert all(experience.visitor_link(link) for link in Links(profile).hrefs)
+            for query in ('?view=tools','?view=opportunities','?view=inside&topic=invalid'):
+                assert native_server(path+query)[0] == 403
+    _, profile = native_server(p53.B+'/natwest')
+    assert b'2026-01-01 to 2026-06-30' in profile and b'p53-financial-line' in profile
+    _, directory = native_server(p5.url(p53.B,'landscape','enterprises'))
+    assert p53.B+'/skipton' not in Links(directory).hrefs
+    assert b'Research candidates' in directory
+
+
+def test_p53_profiles_follow_current_source_lifecycle(native_server):
+    from cios.applications.flora import mundara_p53 as p53, mundara_banking_research as banking
+    from tests.test_mundara_intelligence_delivery import owned
+    path=p53.B+'/skipton'
+    _, url, _, _, _, _, revision, *_ = banking.DOCUMENTS['skipton']
+    owned([{'url':url,'sha256':revision,'lifecycle':'current'}])
+    _, directory = native_server(p5.url(p53.B,'landscape','enterprises'))
+    assert path in Links(directory).hrefs
+    _, profile = native_server(path)
+    assert b'275.2' in profile and b'Microsoft Azure' in profile
+    owned([{'url':url,'sha256':revision,'lifecycle':'withdrawn'}])
+    _, directory = native_server(p5.url(p53.B,'landscape','enterprises'))
+    assert path not in Links(directory).hrefs
+    _, profile = native_server(path)
+    assert b'275.2' not in profile and b'Microsoft Azure' not in profile
+    assert b'No eligible scoped evidence' in profile

@@ -190,7 +190,7 @@ def _news_layout(title, edition, body):
                        +'<main class="centre public-main p5-main" id="content" tabindex="-1">'+body+'</main></div>', '/', warm=True)
 
 
-def _public_news(edition, available, coming, *, today=False):
+def _public_news(edition, available, coming, *, today=False, industry=None, personal="", preferences=""):
     """Read-only editorial hierarchy over publication dates, not simulated news."""
     from datetime import timedelta
     label,start,end=EDITIONS[edition]
@@ -212,32 +212,72 @@ def _public_news(edition, available, coming, *, today=False):
         art='lloyds' if row['id']=='ie1-bank-investment' else 'easyjet' if row['id']=='ie1-air-recovery' else 'warm-government'
         entries.append((published,art,row['title'],row['summary'],'Enterprise development',detail,destination))
     entries.sort(key=lambda row:row[0],reverse=True)
-    def card(item,featured=False):
+    def sector_key(item):
+        destination = item[-1].split('?')[0]
+        return next((key for key, (_, route, *_) in GALLERY_TARGETS.items()
+                     if destination == route or destination.startswith(route+'/')), None)
+
+    def card(item, featured=False):
         when,art,title,summary,sector,route,destination=item
-        return (f'<article class="p51-news-card{" p51-news-lead" if featured else ""}">{x._art(art)}<div>'
+        return (f'<article class="p53-news-card{" p51-news-lead" if featured else ""}">{x.mundara_p51.image(art)}<div>'
                 f'<time datetime="{when.isoformat()}">{when:%d %B %Y} · {e(sector)}</time>'
                 f'<h{"2" if featured else "3"}>{x._link(route,title)}</h{"2" if featured else "3"}><p>{e(summary)}</p>'
                 f'<p>{x._link(route,"Read the analysis")} · {x._link(destination,"Explore the context")}</p></div></article>')
-    body='<header class="p51-title"><h1>'+('Mundara Today' if today else e(label))+'</h1>'+('<p>Understand the changes that matter</p>' if today else '')
-    if entries:
-        body+=f'<p>Latest reviewed publication in this view: <strong>{entries[0][0]:%d %B %Y}</strong>. Reviewed research, not live news.</p></header>'
-        if today:
-            body+='<h2>Published developments</h2><div class="p51-news-grid">'+card(entries[0],True)+'<div>'+''.join(card(r) for r in entries[1:4])+'</div></div>'
-            if len(entries)>4:
-                body+='<section><h2>Earlier reviewed developments</h2>'+''.join(card(r) for r in entries[4:])+'</section>'
-        else:
+    if not today:
+        body='<header class="p51-title"><h1>'+e(label)+'</h1><p>Reviewed research, not live news.</p></header>'
+        if entries:
             weeks={}
             for item in entries:
                 week=item[0]-timedelta(days=item[0].weekday())
                 weeks.setdefault(week,[]).append(item)
             for week,items in weeks.items():
-                body+=f'<section id="week-{week:%d-%b}"><h2>{week:%d %B}–{week+timedelta(days=6):%d %B}</h2>'+''.join(card(r) for r in items)+'</section>'
-    else:body+='</header><p>No eligible reviewed developments are available in this edition.</p>'
-    body+='<section id="upcoming">'+coming+'</section>'
-    return _news_layout('Mundara Today' if today else label,edition,body)
+                body+=f'<section id="week-{week:%d-%b}"><h2>{week:%d %B}–{week+timedelta(days=6):%d %B}</h2><div class="p53-news-cards">'+''.join(card(r) for r in items)+'</div></section>'
+        else:
+            body+='<p>No eligible reviewed developments are available in this edition.</p>'
+        return _news_layout(label,edition,body+'<section id="upcoming">'+coming+'</section>')
+
+    names = {key: title for key,title,*_ in _gallery_rows() if key in GALLERY_TARGETS}
+    selected = [item for item in entries if not industry or sector_key(item)==industry]
+    latest = max((item[0] for item in selected), default=None)
+    mission = x.personal_mission()
+    if mission and not industry:
+        from .mundara_profile import relevance
+        selected.sort(key=lambda row: -relevance(mission,row[4],row[2],row[3]))
+    banners = ''.join(x._link(EDITION+'?'+urlencode({'period':'weekly','industry':key}),names[key],industry==key)
+                      for key in GALLERY_TARGETS)
+    atlas = ('<figure class="p53-atlas"><div class="p53-atlas-art">'
+             '<img src="/mundara/art/uk" width="800" height="1067" alt="Illustrated economic landscape of the United Kingdom" decoding="async">'
+             '<nav aria-label="Explore news by industry" class="p53-atlas-banners">'+banners+'</nav></div>'
+             '<figcaption>Choose an industry to explore its reviewed news and connected enterprise coverage. '
+             'The banners show thematic coverage, not precise business locations.</figcaption></figure>')
+    context = ''
+    if industry:
+        _,route,anchor,anchor_route,_ = GALLERY_TARGETS[industry]
+        links = x._link(route,'Explore '+names[industry])+x._link(anchor_route,anchor)
+        if industry in {'banking','aviation'}:
+            links += x._link(route+'?view=landscape&topic=enterprises','All enterprises')
+            links += ''.join(x._link(path,profile.name) for path,profile,_,_ in x.mundara_p53.available(route))
+        context = '<h2>'+e(names[industry])+'</h2><div class="p53-profile-links">'+links+'</div>'
+    body='<header class="p51-title"><h1>Mundara Today</h1><p>Understand the changes that matter</p>'
+    if latest:
+        body+=f'<p>Latest reviewed publication in this view: <strong>{latest:%d %B %Y}</strong>. Reviewed research, not live news.</p>'
+    body+='</header><div class="p53-news-atlas">'+atlas+'<section class="p53-news-stories">'+context
+    body+='<p>'+x._link('/','All reviewed news',not industry)+'</p><h2>Published developments</h2>'
+    if selected:
+        body+=card(selected[0],True)
+        if len(selected)>1: body+=card(selected[1])
+    else:
+        body+='<p>No eligible reviewed developments for this industry in the retained editions. Explore its connected intelligence above.</p>'
+    body+='</section></div>'
+    if len(selected)>2:
+        body+='<section><h2>More reviewed developments</h2><div class="p53-news-cards">'+''.join(card(r) for r in selected[2:])+'</div></section>'
+    archive = '<details class="eng-archive"><summary>Browse the dated editions</summary><ul>'+''.join(
+        '<li>'+x._link(_edition_url(key),name)+'</li>' for key,(name,_,_) in sorted(EDITIONS.items(),key=lambda pair:pair[1][1],reverse=True))+'</ul></details>'
+    body+=personal+preferences+'<section id="upcoming">'+coming+'</section>'+archive
+    return x._document('Mundara Today','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
 
 
-def editorial(edition='weekly', story_id=None):
+def editorial(edition='weekly', story_id=None, industry=None):
     label, start, end = EDITIONS[edition]
     available = tuple(_stories())
     rows = sorted((row for row in available if start <= row.published <= end), key=lambda row: row.published, reverse=True)
@@ -269,6 +309,29 @@ def editorial(edition='weekly', story_id=None):
         body += '<h2>Explore the context</h2><p>'+x._link(story.destination,'Explore the subject')+'</p>'+x.public_deck(story.connections)
         content = f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{body}</main>'
         return _news_layout(story.title,edition,body) if not x.commercial_navigation() else x._document(story.title,_cover(label)+content,'/',warm=True)
+    personal = ''
+    if x.commercial_navigation():
+        personal = ('<section class="eng-personal"><h2>Your commercial briefing</h2>'
+                    '<p>Private priorities and saved pursuits are available in your workspace.</p><div class="warm-links">'
+                    + x._link(OPPORTUNITIES, 'My Opportunities') + x._link('/flora/sales/pipeline', 'My Pipeline')
+                    + x._link(PROFILE, 'My Profile') + '</div><h3>Priority investigations</h3><p>'
+                    + x._link(OPPORTUNITIES+'?tab=programmes', 'Browse public programme research')
+                    + '</p><h3>Buying milestones</h3><p>'
+                    + x._link(OPPORTUNITIES+'?tab=buying', 'Inspect the buying evidence coverage') + '</p></section>')
+    preferences = (x._link(PROFILE+'?section=display', 'Configure news preferences')
+                   if x.commercial_navigation() else '')
+    milestone = ''
+    try:
+        sector = x.PLACES[x.BANKING]
+        facts = x._industry_facts(x.BANKING, sector, x.ECONOMIC_MODELS['banking'], 'forces')
+        item = next((row for row in facts if 'PRA' in row.text and 'March 2027' in row.text), None)
+    except (OSError, ValueError, KeyError):
+        item = None
+    if item:
+        milestone = '<h3>March 2027 · PRA incident and third-party reporting</h3>' + x.presentation.render(item,compact=True)
+    coming = '<div class="heat-diary"><h2>Published timetable</h2>' + milestone + '</div>' if milestone else ''
+    if edition == 'weekly' or not x.signed_in():
+        return _public_news(edition,available,coming,today=edition=='weekly', industry=industry, personal=personal, preferences=preferences)
     title = 'Monthly archive' if edition in {'monthly','october'} else 'Weekly archive'
     edition_options = (('weekly','Weekly'),('monthly','Monthly'),('previous','Previous week'),('october','Previous month'))
     options = ''.join(
@@ -310,34 +373,11 @@ def editorial(edition='weekly', story_id=None):
             if row['id']=='ie1-bank-investment':
                 top += '<p>'+x._link(_edition_url(edition,'lloyds-investment'),'Read the Lloyds analysis')+'</p>'
         top += '</section>'
-    personal = ''
-    if x.commercial_navigation():
-        personal = ('<section class="eng-personal"><h2>Your commercial briefing</h2>'
-                    '<p>Private priorities and saved pursuits are available in your workspace.</p><div class="warm-links">'
-                    + x._link(OPPORTUNITIES, 'My Opportunities') + x._link('/flora/sales/pipeline', 'My Pipeline')
-                    + x._link(PROFILE, 'My Profile') + '</div><h3>Priority investigations</h3><p>'
-                    + x._link(OPPORTUNITIES+'?tab=programmes', 'Browse public programme research')
-                    + '</p><h3>Buying milestones</h3><p>'
-                    + x._link(OPPORTUNITIES+'?tab=buying', 'Inspect the buying evidence coverage') + '</p></section>')
-    preferences = (x._link(PROFILE+'?section=display', 'Configure news preferences')
-                   if x.commercial_navigation() else '')
-    milestone = ''
-    try:
-        sector = x.PLACES[x.BANKING]
-        facts = x._industry_facts(x.BANKING, sector, x.ECONOMIC_MODELS['banking'], 'forces')
-        item = next((row for row in facts if 'PRA' in row.text and 'March 2027' in row.text), None)
-    except (OSError, ValueError, KeyError):
-        item = None
-    if item:
-        milestone = '<h3>March 2027 · PRA incident and third-party reporting</h3>' + x.presentation.render(item,compact=True)
-    coming = '<div class="heat-diary"><h2>Published timetable</h2>' + milestone + '</div>' if milestone else ''
     edition_archive = sorted(EDITIONS.items(), key=lambda item: item[1][1], reverse=True)
     archive = '<details class="eng-archive"><summary>Browse the dated editions</summary><ul>' + ''.join(
         '<li>'+x._link(_edition_url(key), name, key == edition)+'</li>'
         for key, (name, _, _) in edition_archive
     )+'</ul></details>'
-    if not x.signed_in():
-        return _public_news(edition,available,coming,today=edition=='weekly')
     body = f"""<main class="warm-panel" id="content" tabindex="-1"><section id="this-week">
     <div class="eng-edition"><div class="eng-edition-head"><h2>Intelligence editions</h2>{preferences}</div>
     {primary}<p><small>Selected, dated research. This archive is updated through reviewed editions.</small></p></div>
@@ -405,15 +445,8 @@ def gallery(selection):
         from .mundara_profile import relevance
         displayed.sort(key=lambda row: -relevance(mission, *row, *GALLERY_TARGETS.get(row[0], ())))
 
-    def options(values, current):
-        return ''.join(f'<option value="{e(key,quote=True)}"{" selected" if key==current else ""}>{e(label)}</option>' for key,label in values)
-
-    toolbar = f"""<div class="eng-gallery-toolbar">
-    <form class="eng-gallery-controls" action="{GALLERY}">
-    <label>Find an industry<input name="find" maxlength="80" value="{e(find,quote=True)}"></label>
-    <details class="gallery-refine"{" open" if domain or coverage else ""}><summary>More filters</summary><div><label>Economic domain<select name="domain">{options([('', 'All domains')]+[(d,d) for d in sorted({r[2] for r in rows})],domain)}</select></label>
-    <label>Coverage<select name="coverage">{options((('','All coverage'),('developed','Reference experiences'),('planned','Planned')),coverage)}</select></label></div></details>
-    <button type="submit">Apply filters</button>{x._link(GALLERY, "Clear filters") if find or domain or coverage else ""}</form></div>"""
+    # Historical filtered URLs still resolve; browsing is now an illustrated gallery.
+    toolbar = ('<p>'+x._link(GALLERY, 'Clear filters')+'</p>') if find or domain or coverage else ''
     sections = []
     for status, heading in (('developed','Industry landscape'),('planned','Planned coverage')):
         cards = []
@@ -423,7 +456,7 @@ def gallery(selection):
             if key in GALLERY_TARGETS:
                 art,route,anchor,anchor_route,note = GALLERY_TARGETS[key]
                 description = description.split('Arm enterprise twin')[0] if key=='technology' else description.split('Defra department')[0] if key=='central-government' else description.replace(' and BT enterprise twin','')
-                image = f'<img class="industry-art" src="/mundara/art/{art}" alt="">'
+                image = f'<img class="industry-art" src="/mundara/art/{art}" alt="" loading="lazy" decoding="async">'
                 info = f'{image}<div class="eng-domain-label">{e(group)}</div><h3>{e(title)}</h3><p>{e(description)}</p>'
                 tag = f'<a class="eng-gallery-card" href="{e(route,quote=True)}">{info}</a>' if route else f'<div class="eng-gallery-card">{info}</div>'
                 # One tile, one destination. Reference enterprises are reached
@@ -735,7 +768,7 @@ def serve(path, selection, headers=None):
         raise PermissionError('Commercial navigation requires an authorised workspace')
     view = selection.get('view', 'landscape')
     if path == EDITION:
-        return editorial(selection.get('period','weekly'), selection.get('story'))
+        return editorial(selection.get('period','weekly'), selection.get('story'), selection.get('industry'))
     if path in {OPPORTUNITIES, commercial.GROWTH}:
         return opportunities(selection)
     if path == PROFILE:
@@ -745,6 +778,8 @@ def serve(path, selection, headers=None):
     topic = selection.get('topic')
     if path == GALLERY and view == 'landscape' and topic in {None,'industries'}:
         return gallery(selection)
+    if path in x.mundara_p53.PROFILES and not x.valid_topic(path, view, topic):
+        raise PermissionError('Scoped research profiles are read-only')
     if view == 'tools':
         return x.tools(path, selection.get('back','landscape'))
     return x.render(path, view, topic)

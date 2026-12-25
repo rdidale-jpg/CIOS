@@ -12,7 +12,7 @@ from .mundara_views import ROOT, VIEWS, _company, _evidence, _policy
 from .mundara_investment import investment
 from .mundara_navigation import visitor_link
 from . import mundara_connections as connected, mundara_twin_analysis as twin_analysis, mundara_decisions
-from . import mundara_free, mundara_p41, mundara_p5, mundara_p51
+from . import mundara_free, mundara_p41, mundara_p5, mundara_p51, mundara_p53
 
 
 @dataclass(frozen=True)
@@ -49,6 +49,8 @@ PLACES = {
     connected.GOV: Place('Central Government', 'warm-government', ROOT, ''),
     connected.DEFRA: Place('Defra', 'warm-government', connected.GOV, '', enterprise=True),
     AVIATION: Place('Commercial Aviation', 'aviation', ROOT, '/industries/aviation', 'aviation'),
+    **{path: Place(profile.name, profile.art, profile.parent, '', enterprise=True)
+       for path, profile in mundara_p53.PROFILES.items()},
     AVIATION + '/easyjet': Place('easyJet', 'easyjet', AVIATION, '/enterprises/easyjet', 'aviation', True),
 }
 INDUSTRIES = (
@@ -203,7 +205,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'
-    p5_style = mundara_p5.STYLE + mundara_p51.STYLE if 'class="p5-layout"' in body else ''
+    p5_style = mundara_p5.STYLE + mundara_p51.STYLE + mundara_p53.STYLE if 'class="p5-layout"' in body else ''
     p5_script = mundara_p5.SCRIPT if p5_style else ''
     navigation_status = mundara_p5.navigation_status() if 'id="p5-context"' in body else ''
     free = not signed_in() and not growth_url
@@ -285,6 +287,8 @@ LOCAL_TOPICS = {
 
 
 def _topics(path, view):
+    if path in mundara_p53.PROFILES:
+        return ()
     if path == ROOT:
         return COUNTRY_TOPICS[view]
     topics = LOCAL_TOPICS.get((path, view), ())
@@ -300,6 +304,8 @@ def _topics(path, view):
 
 
 def valid_topic(path, view, topic):
+    if path in mundara_p53.PROFILES:
+        return view in {"landscape", "inside", "forces"} and topic is None
     if topic is None:
         return True
     if path == ROOT and view == 'landscape':
@@ -860,6 +866,11 @@ def _p41_special(path, place, view, topic):
 def render(path, view='landscape', topic=None):
     from . import mundara_warm
     place = PLACES[path]
+    if path in mundara_p53.PROFILES:
+        if not valid_topic(path, view, topic):
+            raise PermissionError("Scoped research profiles are read-only")
+        main, proof = mundara_p53.render(path, view)
+        return _document(place.title, mundara_p5.rail(path, view, topic, main, proof, read_only=True), ROOT, warm=True)
     if view == 'tools':
         return tools(path)
     # Calibrated design classes are native compositions, not decorations

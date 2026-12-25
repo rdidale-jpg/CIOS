@@ -266,6 +266,21 @@ def e1_predecessor(root, path, current):
 
 
 def mundara_predecessor(root, path, current):
+    # P5.3 is the owner-approved, finite News industry selector. Historical
+    # owner checks receive the exact P5.2 bytes only after verifying the entire
+    # new file and reversing just the two selector edits. Current runtime
+    # checks still exercise the actual public catalogue and access controls.
+    if (path == 'cios/applications/flora/public_routes.py'
+            and sha256(current).hexdigest() == '947b4c0ff922c72ae1aba5da193112fe11d5a5b8c1e29c5403c587f81d0e4a31'):
+        prior = subprocess.check_output(['git', 'show', '1a8e40d674bc58c8c04c5aa8a200f877d342143c:' + path], cwd=root)
+        assert sha256(prior).hexdigest() == '2d81e009117475534d3e7a3e0fb38b4d01b6cb4f6e55fdfef54c2aa0be77ff54'
+        selector = b"('period','story','industry')"
+        restriction = (b"                if 'industry' in selection and (selection['industry'] not in warm.GALLERY_TARGETS\n"
+                       b"                        or selection.get('period','weekly') != 'weekly' or 'story' in selection):\n"
+                       b"                    return False\n")
+        assert current.count(selector) == current.count(restriction) == 1
+        assert current.replace(selector, b"('period','story')", 1).replace(restriction, b'', 1) == prior
+        current = prior
     current = e1_predecessor(root, path, current)
     # Public legacy Opportunities now uses the read-only register. Compare
     # every other runtime function against the exact deployed predecessor.

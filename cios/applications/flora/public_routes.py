@@ -75,7 +75,7 @@ def public_route_catalog(include_owner_inspection=False):
     add(('/mundara/uk',), 'mundara_journey', 'Public UK perspectives and industry coverage', ('view','topic','back','find','domain','coverage'))
     add(('/mundara/scenarios',), 'mundara_workbench', 'Public evidence-backed sensitivity with fixed assumptions', ('cost','context','back'))
     add((OPPORTUNITIES, GROWTH), 'mundara_commercial', 'Public research and protected workspace links only', ('tab', 'industry', 'record'))
-    add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story'))
+    add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story','industry'))
     add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
@@ -233,6 +233,9 @@ def _request_target(target, catalog):
                     return False
             if parts.path == warm.EDITION:
                 if selection.get('period','weekly') not in warm.EDITIONS or selection.get('story') not in (None,*warm.STORY_IDS):
+                    return False
+                if 'industry' in selection and (selection['industry'] not in warm.GALLERY_TARGETS
+                        or selection.get('period','weekly') != 'weekly' or 'story' in selection):
                     return False
             if policy.handler == 'mundara_commercial':
                 from .mundara_commercial import valid_selection
