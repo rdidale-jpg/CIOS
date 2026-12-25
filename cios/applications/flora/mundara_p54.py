@@ -176,6 +176,73 @@ def directory(parent):
     return body+p51.related(parent,'landscape','enterprises')+'</div>',proof
 
 
+# P5.5 artwork and concepts are presentation only. Operating roles are not a
+# partition of a reported market measure; tile sizes deliberately remain equal.
+ROLE_MOSAICS = {
+    A: (
+        ('Commit capacity', 'Aircraft, slots, airports, crew and facilities.', 'airports'),
+        ('Convert demand', 'Schedule, fares, yield, load factor and ancillary income.', 'distribution'),
+        ('Deliver the journey', 'Turnaround, ground handling, engineering and passenger service.', 'fleet-maintenance'),
+        ('Recover & reinvest', 'Disruption recovery, cash flow, maintenance and long-term asset economics.', 'fuel-cost'),
+    ),
+    B: (
+        ('Funding', 'Household and business deposits, savings and wholesale funding.', 'funding-lending'),
+        ('Lending', 'Mortgage and business credit origination, underwriting and servicing.', 'funding-lending'),
+        ('Payments & services', 'Transactions, fraud checks, settlement and financial services.', 'payments-settlement'),
+        ('Returns & resilience', 'Income, operating costs, impairment, capital and risk oversight.', 'risk-resilience'),
+    ),
+    U + '/central-government': (
+        ('Policy & spending', 'Mandates, outcomes, funding authority and appropriations.', None),
+        ('Public service delivery', 'Departments, delivery bodies and services for citizens.', None),
+        ('Digital operations', 'People, platforms, service design and suppliers.', None),
+        ('Outcomes & assurance', 'Public outcomes, compliance, monitoring and regulation.', None),
+    ),
+    U + '/technology': (
+        ('Infrastructure', 'Chips, data centres, cloud and connectivity.', None),
+        ('Platforms & products', 'Software, data, applications and AI capabilities.', None),
+        ('Implementation', 'Systems integration, cybersecurity, services and channels.', None),
+        ('Use & value', 'Adoption, skills and operating outcomes in customer industries.', None),
+    ),
+    U + '/telecommunications': (
+        ('Build networks', 'Fibre, mobile spectrum and network capacity.', None),
+        ('Wholesale access', 'Access to shared infrastructure and network assurance.', None),
+        ('Retail & business', 'Customer connectivity and enterprise propositions.', None),
+        ('Service & reinvestment', 'Take-up, reliability, operating cost and cash generation.', None),
+    ),
+    U + '/energy': (
+        ('Generate & procure', 'Power generation and supply arrangements.', None),
+        ('Build capacity', 'Transmission, distribution and connections investment.', None),
+        ('Deliver & balance', 'Network operations, system operation and balancing demand.', None),
+        ('Use & flexibility', 'Customer energy use, demand flexibility and resilience.', None),
+    ),
+}
+ROLE_ART_SLUG = {path:path.rsplit('/',1)[-1] for path in ROLE_MOSAICS}
+GVA_ART = {sic:'p55-gva-'+sic for sic in 'CFGHIJKLMNPQ'}
+GVA_ART.update({'O':'warm-government','D':'energy'})
+
+
+def role_mosaic(path):
+    """Interpretive equal-area operating model; no market shares or new evidence."""
+    rows=ROLE_MOSAICS.get(path)
+    if not rows:return ''
+    slug=ROLE_ART_SLUG[path]
+    buttons=[];panels=[]
+    for i,(label,description,topic) in enumerate(rows):
+        key=f'role-{i}'
+        first=i==0
+        asset=f'p55-role-{slug}-{i}'
+        buttons.append(f'<button class="p54-role-tile" type="button" data-p54-choice="{key}" aria-pressed="{str(first).lower()}">'
+                       f'<img src="/mundara/art/{asset}" alt="" width="439" height="439" loading="lazy" decoding="async"><span>{esc(label)}</span></button>')
+        panels.append(f'<div class="p54-role-detail" data-p54-panel="{key}"'+('' if first else ' hidden')+
+                      f'><div><h3>{esc(label)}</h3><p>{esc(description)}</p></div>'+
+                      p.link(path,'inside',topic,text='Explore inside')+'</div>')
+    return ('<section class="p51-stages" data-view-family="roles"><div class="p54-role-patchwork" data-p54-select>'
+            '<h2>How the industry works</h2><p>Operating roles · equal-sized tiles, not market shares.</p>'
+            '<div class="p54-role-grid" role="group" aria-label="Illustrated operating roles">'+''.join(buttons)+'</div>'
+            '<div class="p54-role-selection" aria-live="polite">'+''.join(panels)+'</div>'
+            '<p class="p54-note">Interpretive watercolour · select a role to explore its context.</p></div></section>')
+
+
 def _treemap(rows,x,y,w,h):
     """Binary partition: exact proportional areas for the published weights."""
     if not rows:return []
@@ -220,7 +287,9 @@ def mosaic(districts, year):
             short={'J':'Information & comms','O':'Public admin','I':'Hospitality','R':'Arts','H':'Transport','S':'Other','E':'Water & waste'}.get(sic,title)
             tiny=' p54-tiny' if w<8 or h<11 else ''
             color=COLORS[key][n % len(COLORS[key])]
-            tiles.append(f'<button type="button" class="p54-tree-tile{tiny}" data-p54-choice="{sic}" data-group="{key}" data-weight="{r["weight_per_thousand"]}" aria-pressed="false" title="{esc(title)} · {share:.1f}%" aria-label="{esc(title)} {share:.1f} percent" style="left:{px:.8f}%;top:{py:.8f}%;width:{w:.8f}%;height:{h:.8f}%;--tile:{color}"><span>{esc(short)}</span><strong>{share:.1f}%</strong></button>')
+            scene=GVA_ART.get(sic)
+            illustration=(f'<img class="p55-gva-art" src="/mundara/art/{scene}" alt="" loading="lazy" decoding="async">' if scene else '')
+            tiles.append(f'<button type="button" class="p54-tree-tile{tiny}" data-p54-choice="{sic}" data-group="{key}" data-weight="{r["weight_per_thousand"]}" aria-pressed="false" title="{esc(title)} · {share:.1f}%" aria-label="{esc(title)} {share:.1f} percent" style="left:{px:.8f}%;top:{py:.8f}%;width:{w:.8f}%;height:{h:.8f}%;--tile:{color}">{illustration}<span>{esc(short)}</span><strong>{share:.1f}%</strong></button>')
             mini.append(f'<div class="p54-mini-row"><button type="button" data-p54-choice="{sic}" data-group="{key}" aria-pressed="false">{esc(title)}</button><b>{share:.1f}%</b><span><i style="width:{r["weight_per_thousand"]/weight*100:.7f}%"></i></span></div>')
             # Native routes must resolve through the existing Place registry.
             route=SECTOR_ROUTES.get(sic)
@@ -232,7 +301,7 @@ def mosaic(districts, year):
             details.append(f'<div class="p54-detail" data-p54-panel="{sic}" hidden><p class="kicker">SIC {esc(sic)} · {esc(year)}</p><h3>{esc(title)} · {share:.1f}%</h3><p>{esc(r.get("share_scope") or "UK GVA share; broader than any related Mundara industry.")}</p>{related}<p>'+x._link(x._topic_url('landscape',key),'Explore the broader output group')+'</p></div>')
         details.append(f'<div class="p54-detail" data-p54-panel="{key}"'+('' if idx==0 else ' hidden')+f'><h3>{esc(label)} · {weight/10:.1f}%</h3><div class="p54-mini-lines">'+''.join(mini)+'</div><p>'+x._link(x._topic_url('landscape',key),'Explore the output group')+'</p></div>')
     return ('<section class="p52-output p54-mosaic" id="structure" data-p54-select><h2>Where Britain creates value</h2>'
-            f'<p>Each district is sized by its published share of {esc(year)} UK GVA. Select a sector to explore its context.</p>'
+            f'<p>Each district is sized by its published share of {esc(year)} UK GVA. Select a sector to explore its context. Watercolours are interpretive; small or unillustrated districts retain their proportional area.</p>'
             '<div class="p54-econ-grid"><div class="p54-treemap" role="group" aria-label="Proportional UK gross value added mosaic">'+''.join(tiles)+'</div>'
             '<div class="p54-group-key" aria-label="Select output group">'+''.join(key_buttons)+'</div></div>'
             +''.join(details)+f'<p class="p54-note">Geometry normalised to the sum of the published rounded SIC weights ({total/10:.1f}%); labels retain the reported shares. Related Mundara industries are narrower than their SIC section. Current basic prices, SIC 2007.</p></section>')
@@ -273,6 +342,7 @@ def economy():
     if agenda.fingerprint(data)==agenda._pins().get('existing_economy'):
         growth=data['growth'];year=data['year']
         body+=f'<div class="p54-big">{esc(data["display_total"])}</div><p>{esc(year)} UK GVA · current basic prices</p></div><div class="p54-growth"><p class="kicker">Real GDP</p><div class="p54-big">{growth["value_pct"]:.1f}%</div><small>{esc(growth["period"])} vs {esc(growth["comparison"])}</small></div></header>'
+        body+='<figure class="p55-economy-panorama"><img src="/mundara/art/p55-economy-panorama" alt="Interpretive watercolour of the British economy" width="1938" height="812" loading="eager" decoding="async"></figure>'
         body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
     else:
         body+='<p>National accounts temporarily unavailable.</p></div></header>'

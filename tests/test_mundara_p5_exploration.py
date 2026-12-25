@@ -284,3 +284,30 @@ def test_p54_disclosure_lens_tracks_current_source(native_server):
     # The profile can remain accessible if financial or other evidence is
     # eligible, but the withdrawn qualitative lens and its source must not.
     assert b'AI collaboration' not in body and revision.encode() not in body
+
+
+def test_p55_illustrated_operating_roles_and_gva(native_server):
+    """Every public industry overview has four artwork-backed equal-area roles."""
+    from cios.applications.flora import mundara_p54 as p54
+    from cios.applications.flora.mundara_views import ART_ROUTES
+    for path in p54.ROLE_MOSAICS:
+        status, body = native_server(path)
+        assert status == 200 and body.count(b'<button class="p54-role-tile"') == 4
+        assert b'Operating roles \xc2\xb7 equal-sized tiles, not market shares.' in body
+        assert body.count(b'class="p54-role-detail" data-p54-panel="role-') == 4
+        assert all(experience.visitor_link(href) for href in Links(body).hrefs), path
+        slug = path.rsplit('/',1)[-1]
+        for index in range(4):
+            route = f'/mundara/art/p55-role-{slug}-{index}'
+            assert route in ART_ROUTES and route.encode() in body
+            status, art = native_server(route)
+            assert status == 200 and art.startswith(b'RIFF')
+    _, economy = native_server(p5.url(p5.ROOT,'landscape','economy'))
+    if b'class="p52-output p54-mosaic"' in economy:
+        assert b'class="p55-gva-art"' in economy
+        assert b'/mundara/art/p55-economy-panorama' in economy
+        for sic in 'CFGHIJKLMNPQ':
+            route = '/mundara/art/p55-gva-'+sic
+            assert route in ART_ROUTES
+            status, art = native_server(route)
+            assert status == 200 and art.startswith(b'RIFF')

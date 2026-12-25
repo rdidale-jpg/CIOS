@@ -143,3 +143,33 @@
 .p54-map-labels a[aria-current] .p55-map-chip{background:#234d39;color:#fff;border-color:#234d39}
 @media(max-width:550px){.p54-map-labels .p55-map-chip{font-size:.68rem;padding:4px 5px}}
 @media print{.p54-news .p54-atlas-art{max-width:480px}}
+
+/* P5.5: painted GVA districts preserve the geometry and controls of P5.4. */
+.p54-economy .p55-economy-panorama{margin:0 0 18px;border-radius:4px;overflow:hidden}
+.p54-economy .p55-economy-panorama img{display:block;width:100%;height:clamp(120px,17vw,216px);object-fit:cover;object-position:center}
+.p54-economy .p54-econ-grid{grid-template-columns:minmax(0,1fr)}
+.p54-economy .p54-group-key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.p54-tree-tile .p55-gva-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.p54-tree-tile:has(.p55-gva-art)::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#14291cbb 0%,#14291c35 36%,#14291c16 59%,#14291cce 100%);pointer-events:none}
+.p54-tree-tile:has(.p55-gva-art) span,.p54-tree-tile:has(.p55-gva-art) strong{position:relative;z-index:1;text-shadow:0 1px 3px #14291c}
+.p54-tree-tile.p54-tiny:has(.p55-gva-art)::after{background:#14291c50}
+@media(max-width:550px){.p54-economy .p54-group-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* One accessible local operating-role patchwork across all six industries. */
+.p5-main .p54-role-patchwork{--p55-ink:#183b2e;--p55-paper:#fdfbf6;min-width:0;margin:20px 0;color:var(--p55-ink)}
+.p54-role-patchwork h2{font:400 clamp(1.6rem,2.5vw,2.25rem)/1.15 Georgia,serif;margin:0 0 5px}
+.p54-role-patchwork>p{font-size:.89rem;line-height:1.45}
+.p54-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;padding:3px;border:1px solid #cdc9b8;border-radius:5px;background:#f4f0e3;margin:12px 0}
+.p5-main .p54-role-grid button.p54-role-tile{display:flex;align-items:flex-end;position:relative;isolation:isolate;min-width:0;width:100%;aspect-ratio:1.65;padding:12px!important;overflow:hidden;text-align:left;border:2px solid transparent!important;border-radius:2px!important;background:#536c56!important;color:#fff!important;box-shadow:none;cursor:pointer}
+.p54-role-tile img{display:block;position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;pointer-events:none}
+.p54-role-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 28%,#14291c14 48%,#14291cba 86%,#14291cdd 100%);pointer-events:none}
+.p54-role-tile span{position:relative;z-index:1;font:400 clamp(1rem,2.3vw,1.75rem)/1.15 Georgia,serif;color:#fff!important;text-shadow:0 1px 3px #14291c;overflow-wrap:anywhere}
+.p5-main .p54-role-grid button.p54-role-tile[aria-pressed=true]{border-color:#e7bb66!important;outline:2px solid #e7bb66;outline-offset:-4px}
+.p54-role-grid button.p54-role-tile:focus-visible{outline:3px solid #d3a84d;outline-offset:2px;z-index:2}
+.p54-role-selection{min-height:80px}
+.p54-role-patchwork [hidden]{display:none!important}
+.p54-role-detail{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;background:#eef1e8;border:1px solid #d0d9ca;border-radius:4px}
+.p54-role-detail h3{font:400 1.3rem/1.15 Georgia,serif;margin:0 0 5px}
+.p54-role-detail p{font-size:.86rem;line-height:1.35;margin:0}
+.p54-role-detail a{display:block;flex-shrink:0;padding:9px 12px;border:1px solid #9fb09c;background:#fdfbf6;text-decoration:none;border-radius:4px}
+@media(max-width:780px){.p5-main .p54-role-grid button.p54-role-tile{aspect-ratio:1.36;padding:8px!important}.p54-role-tile span{font-size:clamp(.9rem,2.3vw,1.15rem)}}
+@media(max-width:550px){.p5-main .p54-role-grid button.p54-role-tile{aspect-ratio:1.2}.p54-role-detail{align-items:flex-start;flex-direction:column;gap:7px}}

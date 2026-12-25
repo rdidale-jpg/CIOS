@@ -1012,6 +1012,11 @@ def render(path, view='landscape', topic=None):
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
     main, p5_evidence = mundara_p5.split_sources(main)
+    # Calibrated Aviation and Banking already use the same mosaic in p51.overview.
+    # Keep the existing evidence and route owner for the remaining industry roots.
+    if view == 'landscape' and topic is None and place.parent == ROOT and not place.enterprise:
+        from . import mundara_p54
+        main = mundara_p54.role_mosaic(path) + main
     if not signed_in():
         if path == ROOT:
             current = 'economy' if view in {'inside', 'landscape'} else view

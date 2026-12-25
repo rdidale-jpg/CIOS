@@ -261,7 +261,7 @@ OVERVIEWS={
 }
 
 def overview(path):
-    from . import mundara_experience as x
+    from . import mundara_experience as x, mundara_p54
     title,thesis,copy,art,chain=OVERVIEWS[path]
     body=lead(title,thesis,copy,art,kind='industry' if path in (A,B) else 'enterprise')
     system_entry='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
@@ -285,7 +285,7 @@ def overview(path):
                     with ip.editorial_view(): body+=reported(''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in remaining))
                 source+=''.join(ip.render(f) for f in facts)
             else:body+=reported('')
-        body+=stages('From passenger spend to profit and cash',chain,family='financial')
+        body+=mundara_p54.role_mosaic(path)
         body+=p.scenario('margin-shock')
         with public_read():
             with ip.editorial_view():body+='<section><h2>Airport throughput</h2>'+''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in market)+'<p>UK traffic and the global forecast cover different populations.</p>'+p.link(A,'inside','airports')+'</section>'
@@ -293,7 +293,7 @@ def overview(path):
         body+=stages('What makes a route profitable?','Demand & fare|Load factor|Aircraft time|Route cost',family='financial')
     elif path==B:
         value,source=reading(B,'funding-lending','finance')
-        body+=stages('The funding-to-returns model',chain,family='financial')+reported(value)
+        body+=mundara_p54.role_mosaic(path)+reported(value)
         body+='<section><details class="p52-coverage"><summary>Mortgage origination comparison coverage</summary><p>Matched new lending share by provider is not established by the retained projection. Outstanding mortgage balances are not a substitute.</p></details>'+p.link(B,'landscape','enterprises',text='Explore banking enterprises')+'</section>'
     elif path==L:
         plot,source=lloyds_chart()

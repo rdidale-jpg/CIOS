@@ -502,3 +502,47 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
+    """Actual tile selection, decoded artwork, equal areas and native routes."""
+    from cios.applications.flora import mundara_p54 as p54
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER', 'local')
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834),(1440,900),(390,844)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path,roles in p54.ROLE_MOSAICS.items():
+                        assert page.goto(base+path,wait_until='domcontentloaded').status==200
+                        patch=page.locator('.p54-role-patchwork')
+                        tiles=patch.locator('button.p54-role-tile')
+                        assert patch.count()==1 and tiles.count()==4,(path,width)
+                        assert patch.get_by_text('Operating roles · equal-sized tiles, not market shares.',exact=True).count()==1
+                        boxes=[tile.bounding_box() for tile in tiles.all()]
+                        assert all(box and abs(box['width']-boxes[0]['width'])<=1 and abs(box['height']-boxes[0]['height'])<=1 for box in boxes)
+                        for index,(label,_,topic) in enumerate(roles):
+                            tile=tiles.nth(index)
+                            tile.click()
+                            assert tile.locator('img').evaluate('i=>i.decode().then(()=>i.naturalWidth===439)')
+                            assert tile.get_attribute('aria-pressed')=='true'
+                            assert patch.locator('button[aria-pressed=true]').count()==1
+                            detail=patch.locator(f'[data-p54-panel="role-{index}"]')
+                            assert detail.is_visible() and detail.get_by_role('heading',name=label,exact=True).count()==1
+                            assert detail.get_by_role('link',name='Explore inside').get_attribute('href')==p5.url(path,'inside',topic)
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                        assert page.locator('main').count()==1 and not errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
