@@ -327,6 +327,7 @@ def rail(path, view, topic, main, evidence='', *, read_only=False):
     place=x.PLACES[path]
     parent = url(path,view) if topic else (url(place.parent,'landscape','industries') if place.parent==ROOT else url(place.parent) if place.parent else url(ROOT,'landscape','industries'))
     if not topic and view!='landscape': parent=url(path,'landscape','economy' if path==ROOT else None)
+    if read_only and place.parent and view=='landscape': parent=url(place.parent,'landscape','enterprises')
     if path==ROOT:
         parent = url(ROOT,'landscape','economy') if topic=='industries' or view=='forces' and not topic else url(ROOT,'landscape','industries') if view=='landscape' else parent
     parents=('<div class="p53-parent">'+link(place.parent,'landscape','industries' if place.parent==ROOT else None,text=x.PLACES[place.parent].title)+'</div>' if place.parent else '')
@@ -438,7 +439,9 @@ document.addEventListener('click',event=>{
 document.getElementById('p5-navigation-cancel')?.addEventListener('click',()=>{
  window.stop();resetNavigation();
 });
-window.addEventListener('pageshow',resetNavigation);
+// Initial pageshow may arrive while a slow outbound navigation is pending.
+// Only a restored history document needs its old navigation state cleared.
+window.addEventListener('pageshow',event=>{if(event.persisted)resetNavigation();});
 window.addEventListener('pagehide',resetNavigation);
 const askLink=document.querySelector('[data-p5-ask]');
 const askPanel=document.getElementById('p5-investigation');

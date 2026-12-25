@@ -71,7 +71,33 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 def visit(path):
                     assert page.goto(base + path, wait_until='domcontentloaded', timeout=30000).status == 200
                     page.evaluate('() => document.fonts.ready.then(() => new Promise(done => requestAnimationFrame(done)))')
-                    assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
+                    # Wait for intrinsic image sizing as Safari can relayout after fonts load.
+                    if path == '/':
+                        atlas = page.locator('.p54-atlas-art')
+                        if atlas.count():
+                            assert atlas.locator('img').evaluate('image=>image.decode().then(()=>image.naturalWidth>0)')
+                            page.evaluate('() => new Promise(done => requestAnimationFrame(done))')
+                            edges = atlas.evaluate("""node => {
+                                const bounds = node.getBoundingClientRect();
+                                return Array.from(node.querySelectorAll('.p54-map-labels a'), a => {
+                                    const r = a.getBoundingClientRect();
+                                    return {name:a.innerText, left:r.left, right:r.right,
+                                            atlasLeft:bounds.left, atlasRight:bounds.right};
+                                });
+                            }""")
+                            assert len(edges) == 6
+                            assert all(item['left'] >= item['atlasLeft']-1 and
+                                       item['right'] <= item['atlasRight']+1 for item in edges), (width,height,edges)
+                            assert page.locator('.p54-desk').is_visible()
+                    extent = page.evaluate("""() => ({
+                        viewport:innerWidth, body:document.body.scrollWidth,
+                        root:document.documentElement.scrollWidth,
+                        overflowing:Array.from(document.querySelectorAll('body *')).filter(
+                            el=>el.getBoundingClientRect().right > innerWidth+1
+                        ).slice(0,12).map(el=>({tag:el.tagName, className:el.getAttribute('class'),
+                                               right:el.getBoundingClientRect().right}))
+                    })""")
+                    assert max(extent['body'],extent['root']) <= extent['viewport']+1, (path,width,height,extent)
 
                 def capture(name):
                     # Public-only fixture captures for visual acceptance, never private pages.
@@ -115,7 +141,14 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 assert country_nav.locator('a').all_text_contents() == ['Economy', 'Industries', "What's changing"]
                 country_nav.get_by_role('link', name='Economy').click()
                 assert page.get_by_role('heading', name='The UK economy').is_visible()
-                assert page.get_by_role('heading', name='Public borrowing').is_visible()
+                assert page.get_by_role('heading', name='Public finances over time', exact=True).is_visible()
+                # P5.4 replaces the static borrowing card with a selectable native series.
+                fiscal = page.locator('.p52-fiscal-first')
+                borrowing = fiscal.locator('button[data-p54-choice="deficit"]')
+                assert borrowing.is_visible()
+                assert borrowing.get_attribute('aria-pressed') == 'true'
+                assert fiscal.locator('[data-p54-panel="deficit"] .p54-chart-area').is_visible()
+                assert fiscal.locator('[data-p54-panel="deficit"] .p54-column[aria-pressed="true"]').is_visible()
                 no_repeated_links()
                 capture('economy')
                 country_nav.get_by_role('link', name="What's changing").click()

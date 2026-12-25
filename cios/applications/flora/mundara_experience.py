@@ -196,7 +196,7 @@ def navigation(headers):
 
 
 def _document(title, body, current, *, warm=False, growth_url=''):
-    from . import mundara_editorial
+    from . import mundara_editorial, mundara_p54
 
     links = (('/', 'News'), (ROOT, 'Explore'))
     if growth_url or commercial_navigation():
@@ -205,8 +205,8 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     nav = ''.join(_link(url, label, url == current) for url, label in links)
     warm_style = (Path(__file__).with_name('mundara_art') / 'warm.css').read_text() if warm else ''
     primary = f'<nav aria-label="Primary">{nav}</nav>'
-    p5_style = mundara_p5.STYLE + mundara_p51.STYLE + mundara_p53.STYLE if 'class="p5-layout"' in body else ''
-    p5_script = mundara_p5.SCRIPT if p5_style else ''
+    p5_style = mundara_p5.STYLE + mundara_p51.STYLE + mundara_p53.STYLE + (mundara_p54.STYLE if 'p54-' in body else '') if 'class="p5-layout"' in body else ''
+    p5_script = mundara_p5.SCRIPT + (mundara_p54.SCRIPT if 'p54-' in body else '') if p5_style else ''
     navigation_status = mundara_p5.navigation_status() if 'id="p5-context"' in body else ''
     free = not signed_in() and not growth_url
 

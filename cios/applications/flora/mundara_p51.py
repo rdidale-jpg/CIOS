@@ -321,29 +321,9 @@ def overview(path):
     return body,source
 
 def directory(path):
-    from . import mundara_twin_analysis as a
-    from .mundara_twin_evidence import published_evidence
-    from .mundara_growth_evidence import published_records
-    title='Aviation enterprises' if path==A else 'Banking enterprises'
-    body=lead(title,'Business models within one ecosystem','Connected reference profiles and scoped reviewed participants. Not a market ranking.', 'aviation' if path==A else 'warm-banking',kind='directory')
-    source=''
-    if path==A:
-        body+='<section><h2>Airline business models</h2><div class="p51-cards"><article class="p52-enterprise">'+image('easyjet','easyJet conceptual watercolour')+'<div><p class="kicker">Connected reference enterprise</p><h3>'+p.link(E,'landscape',text='easyJet')+'</h3><p>Point-to-point airline and packaged travel</p></div></article></div></section>'
-        body+='<section><h2>Airports, ground services and aircraft ecosystem</h2>'
-        with public_read():
-            row=published_records().get('ej-dhl')
-            if row:
-                body+='<article><h3>'+p.link(E,'inside','dhl',text=row.organisation)+'</h3><p>'+e(row.summary)+'</p><small>'+e(row.published)+' · '+e(row.stage)+'</small></article>'
-                source+=p.read_evidence(E,'dhl','partners')[1]
-        body+='</section>'
-        body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Airport operators, network carriers, travel partners, OEMs and maintenance providers require eligible scoped profiles. Matched reporting period, currency and accounting basis are not available for airline peers.</p></details>'
-    else:
-        body+='<section><h2>Incumbent banks</h2><div class="p51-cards"><article class="p52-enterprise">'+image('lloyds','Lloyds conceptual watercolour')+'<div><p class="kicker">Connected reference enterprise</p><h3>'+p.link(L,'landscape',text='Lloyds Banking Group')+'</h3><p>Connected diversified banking reference</p></div></article>'
-        body+='</div></section>'
-        body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Matched new mortgage origination measure, period and perimeter are unavailable. No synthetic rankings.</p></details>'
-    from . import mundara_p53
-    body+=mundara_p53.directory_cards(path)
-    return body+related(path,'landscape','enterprises'),source
+    from . import mundara_p54
+    return mundara_p54.directory(path)
+
 
 FORCE_THESIS={U:'The forces shaping the United Kingdom', A:'Capacity, cost and demand are moving together',B:'The battle for customer funding and trust',E:'Higher capacity is not enough',L:'Can scale become sustainable returns?'}
 def force_paths(path, topic, target_path, target):
@@ -434,29 +414,9 @@ def forces(path,topic=None):
     return body+related(path,'forces',exclude=tuple(p.url(path,'forces',k) for k in factors)),source
 
 def economy():
-    from . import mundara_experience as x, visual_v2, leadership_agenda as agenda, mundara_warm as w
-    from .mundara_fiscal import MEASURES, observations
-    data=visual_v2.basis(); source=x._sources(data['sources'])
-    body=lead('The UK economy','A service-led economy','Production, income and demand explain where Britain creates value.','uk',p.link(U,'landscape','industries',text='Explore UK industries →'),kind='country')
-    if agenda.fingerprint(data)==agenda._pins().get('existing_economy'):
-        growth=data['growth'];districts=sorted(data['districts'],key=lambda r:r['weight_per_thousand'],reverse=True)
-        body+=f'<div class="p51-measures"><div><strong>{e(data["display_total"])}</strong><p>2024 UK GVA · current basic prices</p></div><div><strong>{growth["value_pct"]:.1f}%</strong><p>Real GDP change · {e(growth["period"])} vs {e(growth["comparison"])}</p></div></div>'
-        body+='<section class="p52-output">'+x._output_map(districts)+'</section><div class="p51-chart-row p52-fiscal-first">'
-    else:body+='<div class="p51-chart-row p52-fiscal-first"><section><h2>National accounts temporarily unavailable</h2></section>'
-    fiscal=observations()
-    row=fiscal.get('deficit')
-    body+='<section><h2>Public borrowing</h2>'
-    if row:
-        values,src=row;body+=w._fiscal_chart(MEASURES['deficit'],values)
-        source+='<p>'+x._link(src['url'],src['title'])+' · '+e(src['publication_date'])+'</p>'
-    else:body+='<p>Source currently unavailable.</p>'
-    body+='</section></div><section><h2>Economic & fiscal context</h2><div class="p51-measures">'
-    for key in ('gdp','spending','taxes','debt'):
-        if (row:=fiscal.get(key)):
-            vals,src=row;measure=MEASURES[key];body+=f'<div><strong>£{vals[-1]:,.1f}bn</strong><p>{e(measure.title)} · 2025 · {e(measure.basis)}</p></div>'
-            source+=f'<p>{e(measure.title)} · {e(measure.series)} · {x._link(src["url"],src["title"])} · {e(src["publication_date"])}</p>'
-    body+='</div><p>Nominal GDP at market prices is not GVA at basic prices. Debt is a stock; spending and borrowing are flows.</p></section>'
-    return body+related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),)),source
+    from . import mundara_p54
+    return mundara_p54.economy()
+
 
 def composition(path,view,topic):
     if path in p.CALIBRATED:

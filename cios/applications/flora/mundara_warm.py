@@ -58,7 +58,7 @@ def _stories():
         growth = data['growth']
         source = next(row for row in data['sources'] if row['id'] == growth['source_id'])
         yield Story('gdp','Services led UK growth',date.fromisoformat(source['publication_date']),
-                    'UK economy','home',f"{growth['value_pct']:.1f}%",growth['period'],
+                    'UK economy','home',f"{growth['value_pct']:.1f}%",growth['period']+' vs '+growth['comparison'],
                     'UK real GDP rose against the previous three months. Services led the change.',
                     'Which customer markets changed with services activity?',GALLERY+'?topic=economy',x._sources([source]), (
                         ('Fiscal history', _fiscal_url('gdp'), 'Compare nominal calendar-year output without mixing growth measures'),
@@ -243,37 +243,23 @@ def _public_news(edition, available, coming, *, today=False, industry=None, pers
     if mission and not industry:
         from .mundara_profile import relevance
         selected.sort(key=lambda row: -relevance(mission,row[4],row[2],row[3]))
-    banners = ''.join(x._link(EDITION+'?'+urlencode({'period':'weekly','industry':key}),names[key],industry==key)
-                      for key in GALLERY_TARGETS)
-    atlas = ('<figure class="p53-atlas"><div class="p53-atlas-art">'
-             '<img src="/mundara/art/uk" width="800" height="1067" alt="Illustrated economic landscape of the United Kingdom" decoding="async">'
-             '<nav aria-label="Explore news by industry" class="p53-atlas-banners">'+banners+'</nav></div>'
-             '<figcaption>Choose an industry to explore its reviewed news and connected enterprise coverage. '
-             'The banners show thematic coverage, not precise business locations.</figcaption></figure>')
+    from . import mundara_p54
     context = ''
     if industry:
         _,route,anchor,anchor_route,_ = GALLERY_TARGETS[industry]
-        links = x._link(route,'Explore '+names[industry])+x._link(anchor_route,anchor)
+        links = x._link(route,'Explore '+names[industry])+x._link(route+'?view=inside','Inside '+names[industry])+x._link(anchor_route,anchor)
         if industry in {'banking','aviation'}:
             links += x._link(route+'?view=landscape&topic=enterprises','All enterprises')
             links += ''.join(x._link(path,profile.name) for path,profile,_,_ in x.mundara_p53.available(route))
-        context = '<h2>'+e(names[industry])+'</h2><div class="p53-profile-links">'+links+'</div>'
-    body='<header class="p51-title"><h1>Mundara Today</h1><p>Understand the changes that matter</p>'
-    if latest:
-        body+=f'<p>Latest reviewed publication in this view: <strong>{latest:%d %B %Y}</strong>. Reviewed research, not live news.</p>'
-    body+='</header><div class="p53-news-atlas">'+atlas+'<section class="p53-news-stories">'+context
-    body+='<p>'+x._link('/','All reviewed news',not industry)+'</p><h2>Published developments</h2>'
-    if selected:
-        body+=card(selected[0],True)
-        if len(selected)>1: body+=card(selected[1])
-    else:
-        body+='<p>No eligible reviewed developments for this industry in the retained editions. Explore its connected intelligence above.</p>'
-    body+='</section></div>'
-    if len(selected)>2:
-        body+='<section><h2>More reviewed developments</h2><div class="p53-news-cards">'+''.join(card(r) for r in selected[2:])+'</div></section>'
+        context = '<div class="p54-filter-context"><div class="p53-profile-links">'+links+'</div></div>'
+    # Retain native archive and signed-in briefing below the editorial desk.
     archive = '<details class="eng-archive"><summary>Browse the dated editions</summary><ul>'+''.join(
         '<li>'+x._link(_edition_url(key),name)+'</li>' for key,(name,_,_) in sorted(EDITIONS.items(),key=lambda pair:pair[1][1],reverse=True))+'</ul></details>'
-    body+=personal+preferences+'<section id="upcoming">'+coming+'</section>'+archive
+    # Native retained enterprise developments carry their subject industry.
+    selected=[(*item[:4],names.get(sector_key(item),item[4]) if item[4]=='Enterprise development' else item[4],*item[5:]) for item in selected]
+    body=mundara_p54.news_front(selected, available, names, GALLERY_TARGETS, industry,
+        lambda key: EDITION+'?'+urlencode({'period':'weekly','industry':key}),context,
+        personal=personal,preferences=preferences,coming=coming,archive=archive)
     return x._document('Mundara Today','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
 
 
@@ -287,28 +273,27 @@ def editorial(edition='weekly', story_id=None, industry=None):
         if not retained:
             return x._document('Story unavailable', _cover(label)+_panel('Story unavailable', x._link(_edition_url(edition),'Return to the edition')), '/', warm=True)
         row,destination = retained
-        content = (f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{x._link(_edition_url(edition),"Return to the edition")}'
-                   +_development(row,art='lloyds')+'<p>'+x._link(destination,'Lloyds · What’s changing')+' · '+x._link(x.BANKING,'UK Banking')+'</p></main>')
-        return _news_layout(row['title'],edition,x._link(_edition_url(edition),'Return to the edition')+
-                            '<h1>'+e(row['title'])+'</h1>'+_development(row,art='lloyds')+
-                            '<h2>Explore the context</h2><p>'+x._link(x.BANKING,'UK Banking')+' · '+
-                            x._link(x.BANKING+'/lloyds?view=inside&topic=economics','Lloyds economics')+' · '+
-                            x._link(x.BANKING+'/lloyds?view=inside&topic=technology-change','Technology & transformation')+'</p>')
+        body = ('<div class="p54-news p54-story"><p>'+x._link(EDITION+'?period=weekly&industry=banking','← Back to Banking news')+'</p>'
+                f'<p class="kicker">Banking · {date.fromisoformat(row["date"]):%d %B %Y}</p><h1>{e(row["title"])}</h1><p>{e(row["summary"])}</p>'
+                '<details><summary>Source and reporting basis</summary>'+x.mundara_p53.source_row(row)+'</details>'
+                '<section class="p54-section"><h2>Explore the context</h2><p>'+x._link(destination,'Lloyds · What’s changing')+' · '+x._link(x.BANKING,'UK Banking')+' · '+
+                x._link(x.BANKING+'/lloyds?view=inside&topic=economics','Lloyds economics')+' · '+
+                x._link(x.BANKING+'/lloyds?view=inside&topic=technology-change','Technology & transformation')+'</p></section><p>'+x._link(_edition_url(edition),'Return to the edition')+'</p></div>')
+        return _news_layout(row['title'],edition,body)
     if story_id:
         story = next((row for row in rows if row.key == story_id), None)
         if story is None:
             return x._document('Story unavailable', _cover(label)+_panel('Story unavailable', x._link(_edition_url(edition),'Return to the edition')), '/', warm=True)
-        body = x._link(_edition_url(edition),'← Return to the edition')
-        body += f'<p class="kicker">{e(story.sector)} · {story.published:%d %b %Y}</p>'
-        body += x._article(story.title, story.summary)
+        key=next((key for key,(_,route,*_) in GALLERY_TARGETS.items() if story.destination.split('?')[0]==route or story.destination.startswith(route+'/')),None)
+        back=EDITION+'?'+urlencode({'period':'weekly','industry':key}) if key else '/'
+        body = '<div class="p54-news p54-story"><p>'+x._link(back,'← Back to Mundara Today')+'</p>'
+        body += f'<p class="kicker">{e(story.sector)} · {story.published:%d %B %Y}</p><h1>{e(story.title)}</h1>'
         if story.value:
-            body += f'<p class="amount">{e(story.value)}</p><p>{e(story.basis)}</p>'
-        body += x._article('Why it matters', STORY_CONTEXT[story.key])
+            body += f'<div class="p54-big">{e(story.value)}</div><p class="p54-note">{e(story.basis)}</p>'
+        body += f'<p>{e(story.summary)}</p><section class="p54-section"><h2>What to investigate</h2><p>{e(story.question)}</p><p>{e(STORY_CONTEXT[story.key])}</p></section>'
         body += f'<details><summary>Source and reporting basis</summary>{story.evidence}</details>'
-        # A story is a dated analysis, not another Explore navigation menu.
-        body += '<h2>Explore the context</h2><p>'+x._link(story.destination,'Explore the subject')+'</p>'+x.public_deck(story.connections)
-        content = f'<main class="centre public-main warm-panel" id="content" tabindex="-1">{body}</main>'
-        return _news_layout(story.title,edition,body) if not x.commercial_navigation() else x._document(story.title,_cover(label)+content,'/',warm=True)
+        body += '<section class="p54-section"><h2>Follow the story</h2><p>'+x._link(story.destination,'Explore the subject')+'</p>'+x.public_deck(story.connections)+'</section><p>'+x._link(_edition_url(edition),'Return to the edition')+'</p></div>'
+        return _news_layout(story.title,edition,body)
     personal = ''
     if x.commercial_navigation():
         personal = ('<section class="eng-personal"><h2>Your commercial briefing</h2>'
