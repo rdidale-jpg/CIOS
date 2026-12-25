@@ -1,0 +1,19 @@
+name: CIOS R1.1 isolated release proof
+on:
+  pull_request:
+    branches: [codex/release-acceleration-r1]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  isolated-proof:
+    name: Isolated release fault injection (no production access)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Execute release proof against fake GitHub, Render and HTTP
+        run: python3 -m unittest discover -s tests/ci -p 'test_release_production_r11.py' -v

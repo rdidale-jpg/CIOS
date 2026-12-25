@@ -3,7 +3,7 @@ name: FLORA validation
 on:
   pull_request:
     branches: [main, codex/flora-visual-experience-v2-583, codex/flora-integration-578, codex/flora-security-repair-01a, codex/flora-security-repair-01b, codex/flora-living-industry-maps-v2, codex/flora-commercial-visual-intelligence-v3, codex/flora-global-macro-intelligence-v1, codex/flora-intelligence-depth-v1, codex/flora-uk-technology-visual-foundation-v1, codex/flora-technology-visual-world-v1]
-    types: [opened, synchronize, reopened, ready_for_review, edited]
+    types: [opened, synchronize, reopened]
   push:
     branches: [main]
     paths:
