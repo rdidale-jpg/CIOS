@@ -2,13 +2,6 @@ name: FLORA AUTH-1 security storage and owner journey
 on:
   pull_request:
     branches: [main]
-    paths:
-      - 'cios/applications/flora/**'
-      - 'tests/test_flora_auth1_652.py'
-      - 'tools/research/auth1*.py'
-      - 'tools/ci/flora_auth1_preview.cjs'
-      - 'docs/flora-runtime/auth1-652/**'
-      - '.github/workflows/flora-auth1-652.yml'
 permissions:
   contents: read
 jobs:
@@ -24,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

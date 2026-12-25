@@ -2,14 +2,6 @@ name: FLORA FIG-1 financial architecture challenge
 on:
   pull_request:
     branches: [main]
-    paths:
-      - 'docs/flora-runtime/fig1/**'
-      - 'tools/research/fig1_demo.py'
-      - 'tools/research/fig1_quality.py'
-      - 'tests/test_flora_fig1_challenge.py'
-      - 'cios/applications/flora/**'
-      - 'enterprise-knowledge/banking/research-model/**'
-      - '.github/workflows/flora-fig1-challenge.yml'
 permissions:
   contents: read
 jobs:
@@ -25,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
       - run: python -m pip install -r requirements.txt
       - name: Reproduce fixed synthetic proof and research-design QA
         run: |

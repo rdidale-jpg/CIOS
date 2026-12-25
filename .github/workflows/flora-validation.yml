@@ -4,32 +4,6 @@ on:
   pull_request:
     branches: [main, codex/flora-visual-experience-v2-583, codex/flora-integration-578, codex/flora-security-repair-01a, codex/flora-security-repair-01b, codex/flora-living-industry-maps-v2, codex/flora-commercial-visual-intelligence-v3, codex/flora-global-macro-intelligence-v1, codex/flora-intelligence-depth-v1, codex/flora-uk-technology-visual-foundation-v1, codex/flora-technology-visual-world-v1]
     types: [opened, synchronize, reopened, ready_for_review, edited]
-    paths:
-      - 'cios/applications/flora/**'
-      - 'enterprise-knowledge/banking/**'
-      - 'enterprise-knowledge/aviation/**'
-      - 'enterprise-knowledge/macro/**'
-      - 'enterprise-knowledge/technology/**'
-      - 'tests/**'
-      - 'tools/ci/**'
-      - 'tools/import_flora_primary_source.py'
-      - 'tools/research/**'
-      - 'requirements*.txt'
-      - 'pyproject.toml'
-      - 'docs/flora-runtime/security-repair-01*/**'
-      - 'docs/flora-runtime/technology-visual-foundation/**'
-      - 'docs/flora-runtime/technology-visual-world-v1/**'
-      - 'docs/flora-runtime/technology-owner-journey/**'
-      - 'docs/flora-runtime/offers-v1-576/**'
-      - 'docs/flora-runtime/ux-refinement-573/**'
-      - 'docs/flora-runtime/integration-578/**'
-      - 'docs/flora-runtime/visual-v2-583/**'
-      - 'docs/flora-runtime/design-system-585/**'
-      - 'docs/flora-runtime/offer-library-587/**'
-      - 'docs/flora-runtime/buying-trigger-591/**'
-      - 'docs/flora-runtime/seller-development-598/**'
-      - 'docs/flora-runtime/experience-repair-02/run_regressions.py'
-      - '.github/workflows/flora-validation.yml'
   push:
     branches: [main]
     paths:
@@ -68,10 +42,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  validation:
-    name: FLORA security and regression gate
+  core:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -82,15 +55,122 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
+      - name: Install test dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Run approved core comparator partition
+        run: python tools/ci/flora_ci.py --partition core --output "$RUNNER_TEMP/flora-ci"
+      - name: Publish sanitized job summary
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/flora-ci/artifacts/summary.md"; then
+            cat "$RUNNER_TEMP/flora-ci/artifacts/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Retain sanitized test evidence only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flora-comparator-core-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flora-ci/artifacts/
+          if-no-files-found: error
+          retention-days: 7
+
+  security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Validate the candidate itself, including draft PRs, rather than a synthetic merge ref.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
+      - name: Install test dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Run approved security comparator partition
+        run: python tools/ci/flora_ci.py --partition security --output "$RUNNER_TEMP/flora-ci"
+      - name: Publish sanitized job summary
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/flora-ci/artifacts/summary.md"; then
+            cat "$RUNNER_TEMP/flora-ci/artifacts/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Retain sanitized test evidence only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flora-comparator-security-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flora-ci/artifacts/
+          if-no-files-found: error
+          retention-days: 7
+
+  extended:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Validate the candidate itself, including draft PRs, rather than a synthetic merge ref.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
+      - name: Install test dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Run approved extended comparator partition
+        run: python tools/ci/flora_ci.py --partition extended --output "$RUNNER_TEMP/flora-ci"
+      - name: Publish sanitized job summary
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/flora-ci/artifacts/summary.md"; then
+            cat "$RUNNER_TEMP/flora-ci/artifacts/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Retain sanitized test evidence only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flora-comparator-extended-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flora-ci/artifacts/
+          if-no-files-found: error
+          retention-days: 7
+
+  supplementary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Validate the candidate itself, including draft PRs, rather than a synthetic merge ref.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
       - name: Install test dependencies
         run: |
           python -m pip install -r requirements.txt
           python -m pip check
       - name: Test CI gate failure behaviour
         run: python -m unittest discover -s tests/ci -v
-      - name: Run strict security and versioned regression comparison
-        id: validation
-        run: python tools/ci/flora_ci.py --output "$RUNNER_TEMP/flora-ci"
       - name: Test approved Technology owner journey
         run: python -m pytest tests/test_flora_technology_owner_journey.py tests/test_flora_ux_refinement_573.py tests/test_flora_integration_578.py -q
       - name: Test controlled Offers pilot
@@ -105,6 +185,44 @@ jobs:
         run: python -m pytest tests/test_flora_design_system_585.py tests/test_flora_release_candidate_586.py tests/test_flora_v2_information_architecture.py::test_primary_navigation_uses_five_executive_destinations tests/test_flora_web.py::test_home_accessibility_basics tests/test_mundara_owner_commissioning.py tests/test_mundara_commissioning_preflight.py -q
       - name: Test accepted parallel visual streams and public reference boundaries
         run: python -m pytest tests/test_flora_visual_streams_612.py -q
+
+  validation:
+    name: FLORA security and regression gate
+    runs-on: ubuntu-latest
+    needs: [core, security, extended, supplementary]
+    if: always()
+    steps:
+      - name: Require every partition and supplementary journey to pass
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          python - <<'PY'
+          import json, os
+          needs = json.loads(os.environ['NEEDS'])
+          assert set(needs) == {'core','security','extended','supplementary'}
+          assert all(v['result'] == 'success' for v in needs.values()), needs
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: flora-comparator-core-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flora-shards/core
+      - uses: actions/download-artifact@v4
+        with:
+          name: flora-comparator-security-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flora-shards/security
+      - uses: actions/download-artifact@v4
+        with:
+          name: flora-comparator-extended-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flora-shards/extended
+      - name: Reconcile exact-SHA receipts and original versioned baseline
+        run: python tools/ci/flora_ci.py --aggregate "$RUNNER_TEMP/flora-shards" --output "$RUNNER_TEMP/flora-ci"
       - name: Publish sanitized job summary
         if: always()
         run: |

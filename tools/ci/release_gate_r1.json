@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "required": {
+    ".github/workflows/flora-auth1-652.yml": [
+      "storage-and-authentication"
+    ],
+    ".github/workflows/flora-auth2-655.yml": [
+      "identity-and-public-boundaries"
+    ],
+    ".github/workflows/flora-bie2-browser.yml": [
+      "research-and-browser"
+    ],
+    ".github/workflows/flora-bie3-browser.yml": [
+      "admission-and-browser"
+    ],
+    ".github/workflows/flora-eai2-browser.yml": [
+      "runtime-browser"
+    ],
+    ".github/workflows/flora-enterprise-economics-a1.yml": [
+      "economics-current",
+      "economics-security",
+      "economics-living",
+      "economics-history",
+      "economics-foundation-browser",
+      "economics-ceo-browser",
+      "economics-v3-browser",
+      "economics-finance-browser",
+      "EDGAR and executive assessment browser",
+      "economics"
+    ],
+    ".github/workflows/flora-f1-642.yml": [
+      "candidate-analytics"
+    ],
+    ".github/workflows/flora-f2-644.yml": [
+      "candidate-analytics"
+    ],
+    ".github/workflows/flora-f3-646.yml": [
+      "candidate-analytics"
+    ],
+    ".github/workflows/flora-fig1-challenge.yml": [
+      "design-and-contracts"
+    ],
+    ".github/workflows/flora-rud1-648.yml": [
+      "candidate-analytics"
+    ],
+    ".github/workflows/flora-uxr1-650.yml": [
+      "editorial-and-access"
+    ],
+    ".github/workflows/flora-validation.yml": [
+      "core",
+      "security",
+      "extended",
+      "supplementary",
+      "FLORA security and regression gate"
+    ],
+    ".github/workflows/flora-verified-factory.yml": [
+      "FLORA verified Factory Source, Blueprint and browser proof"
+    ],
+    ".github/workflows/flora-vp2-browser.yml": [
+      "runtime-browser"
+    ],
+    ".github/workflows/mundara-g1-commercial.yml": [
+      "commercial"
+    ]
+  },
+  "conditional": {
+    ".github/workflows/flora-isp1-semantics.yml": {
+      "paths": [
+        "cios/applications/flora/intelligence_presentation.py",
+        "cios/applications/flora/leadership_agenda.py",
+        "cios/applications/flora/visual_stream_assets/**",
+        "enterprise-knowledge/banking/research-model/**",
+        "enterprise-knowledge/macro/research-model/**",
+        "cios/applications/flora/visual_streams.py",
+        "cios/applications/flora/visual_v2.py",
+        "cios/applications/flora/public_routes.py",
+        "cios/applications/flora/security_web.py",
+        "tests/test_flora_intelligence_presentation_623.py",
+        "tests/test_flora_controlled_integration_625.py",
+        "tests/test_flora_visual_panels_632.py",
+        "tests/test_flora_evidence_expansion_628.py",
+        "tests/test_flora_eai2_integration.py",
+        "tests/test_flora_bie2_635.py",
+        "tests/test_flora_bie3_637.py",
+        "docs/flora-runtime/bie3/**",
+        "tools/research/bie3_quality.py",
+        "docs/flora-runtime/bie2/**",
+        "tools/research/bie2_quality.py",
+        "cios/applications/flora/visual_panels.py",
+        "docs/flora-runtime/vp2-632/**",
+        "docs/flora-runtime/eai1-628/**",
+        "docs/flora-runtime/eai2/**",
+        "architecture/decisions/ADR-027*",
+        "tests/test_flora_primary_enrichment.py",
+        "tools/research/history_integrity.py",
+        "docs/flora-runtime/isp1-623/**",
+        "docs/flora-runtime/int1-625/**",
+        ".github/workflows/flora-isp1-semantics.yml"
+      ],
+      "jobs": [
+        "semantic-and-access-contract"
+      ]
+    },
+    ".github/workflows/flora-public-financial.yml": {
+      "paths": [
+        "cios/applications/flora/research_intelligence/source_import.py",
+        "cios/applications/flora/financial_intelligence/candidate_analytics.py",
+        "cios/applications/flora/lloyds_recovery.py",
+        "enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json",
+        "tests/test_flora_public_financial.py",
+        "tools/research/public_financial*.py",
+        "tools/ci/flora_public_financial_preview.cjs",
+        "docs/flora-runtime/public-financial-intelligence/**",
+        ".github/workflows/flora-public-financial.yml"
+      ],
+      "jobs": [
+        "public-facts"
+      ]
+    },
+    ".github/workflows/flora-research-w2-685.yml": {
+      "paths": [
+        "docs/flora-runtime/research-enrich-all-w2-685/**",
+        "tests/test_flora_research_enrich_all_w2_685.py",
+        ".github/workflows/flora-research-w2-685.yml"
+      ],
+      "jobs": [
+        "research"
+      ]
+    },
+    ".github/workflows/flora-research-w3-689.yml": {
+      "paths": [
+        "docs/flora-runtime/research-enrich-all-w3-689/**",
+        "tests/test_flora_research_enrich_all_w3_689.py",
+        ".github/workflows/flora-research-w3-689.yml"
+      ],
+      "jobs": [
+        "research"
+      ]
+    },
+    ".github/workflows/validate-chief-architect-knowledge-pack.yml": {
+      "paths": [
+        "architecture/handbook/CIOS-Chief-Architect-Handbook.md",
+        "knowledge-packs/chief-architect/CURRENT-PROGRAMME-STATE.md",
+        "knowledge-packs/chief-architect/operating-guidance/Chief-Architect-Operating-Guidance.md",
+        "knowledge-packs/chief-architect/templates/Architecture-Decision-Review-Template.md",
+        "knowledge-packs/chief-architect/source-map.yaml",
+        "architecture/founding-papers/FP-010-Knowledge-Pack-Architecture.md",
+        "architecture/founding-papers/FP-012-Enterprise-Reinvention-Intelligence.md",
+        "architecture/founding-papers/FP-009-Hypothesis-Validation-Standard.md",
+        "architecture/decisions/ADR-016-Knowledge-Packs-as-Standard-Exchange-Mechanism.md",
+        "architecture/decisions/ADR-014-Evidence-Governed-Enterprise-Intelligence-Reasoning-Runtime.md",
+        "architecture/decisions/ADR-024-Hybrid-Enterprise-Intelligence-Runtime.md",
+        "docs/flora-runtime/wp-011/Flora-Runtime-Capability-Baseline.md",
+        "architecture/specifications/flora/FEIR-001-Flora-Enterprise-Intelligence-Runtime-Architecture-v1.0.md",
+        "architecture/specifications/flora/EIRP-001-Enterprise-Intelligence-Reasoning-Pipeline-Specification.md",
+        "architecture/enterprise-intelligence/volume-1-enterprise-modelling/EI-001-Enterprise-Model-Specification.md",
+        "architecture/enterprise-intelligence/volume-1-enterprise-modelling/EI-002-Enterprise-Knowledge-Graph.md",
+        "architecture/enterprise-intelligence/volume-1-enterprise-modelling/EI-003-Enterprise-Behaviour-Model.md",
+        "architecture/enterprise-intelligence/volume-5-intelligence-foundations/EI-012-Enterprise-Observation-Model.md",
+        "architecture/enterprise-intelligence/volume-2-commercial-intelligence/EI-004-Commercial-Reasoning-Framework.md",
+        "architecture/reference-architecture/standards/EIF-001-Enterprise-Intelligence-Foundation-Model.md",
+        "architecture/specifications/knowledge-packs/Knowledge-Pack-Specification-v1.0.md",
+        "architecture/reference-architecture/CIOS-Reference-Architecture-v1.0.md",
+        "architecture/reference-architecture/Architecture-Principles.md",
+        "architecture/roadmap/Flora-Roadmap.md",
+        "knowledge-packs/chief-architect/**",
+        "tests/knowledge_packs/test_chief_architect_pack.py",
+        "tools/knowledge-packs/build_pack.py",
+        ".github/workflows/validate-chief-architect-knowledge-pack.yml"
+      ],
+      "jobs": [
+        "Validate Chief Architect Knowledge Pack"
+      ]
+    }
+  },
+  "excluded": [
+    ".github/workflows/export-flora-architecture.yml",
+    ".github/workflows/publish-researcher-knowledge-pack.yml"
+  ],
+  "gate": ".github/workflows/cios-release-gate-r1.yml"
+}
