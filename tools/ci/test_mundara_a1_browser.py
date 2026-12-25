@@ -13,6 +13,52 @@ from tests.test_mundara_colleague_alpha import actor, authority, provider
 from tests.test_flora_auth2_655 import EMAIL, PASSWORD
 
 
+def prepare_public_capture(page):
+    """Decode capture artwork without depending on lazy-load viewport heuristics.
+
+    WebKit can leave an off-screen lazy image's decode promise pending forever.
+    This is only the public screenshot fixture: keep the product's lazy loading
+    and all journey assertions unchanged. Bound the capture wait so a real image
+    regression fails with a useful diagnostic rather than cancelling the job.
+    """
+    page.evaluate("""async () => {
+        const images = Array.from(document.images);
+        const loading = images.map(image => image.getAttribute('loading'));
+        const pending = new Set(images);
+        let timer;
+        try {
+            for (const image of images) image.loading = 'eager';
+            const deadline = new Promise((_, reject) => {
+                timer = setTimeout(() => reject(new Error(
+                    'Public capture image decoding timed out: ' +
+                    Array.from(pending, image => new URL(image.src, location.href).pathname).join(', ')
+                )), 20000);
+            });
+            // Allow the engine to schedule formerly lazy requests before decode.
+            const decode = (async () => {
+                await new Promise(done => requestAnimationFrame(done));
+                await Promise.all(images.map(async image => {
+                    try {
+                        await image.decode();
+                    } catch (_) {
+                        // The existing capture policy tolerates unavailable images;
+                        // dedicated artwork assertions still enforce required assets.
+                    } finally {
+                        pending.delete(image);
+                    }
+                }));
+            })();
+            await Promise.race([decode, deadline]);
+        } finally {
+            clearTimeout(timer);
+            images.forEach((image, i) => {
+                if (loading[i] === null) image.removeAttribute('loading');
+                else image.setAttribute('loading', loading[i]);
+            });
+        }
+    }""")
+
+
 @pytest.mark.parametrize('engine', ['chromium', 'webkit'])
 def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
     from cios.applications.flora import sales_pipeline
@@ -105,7 +151,7 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                         directory = Path(target) / engine / str(width)
                         directory.mkdir(parents=True, exist_ok=True)
                         page.locator('.mast').wait_for()
-                        page.evaluate('() => Promise.all(Array.from(document.images, image => image.decode().catch(() => {})))')
+                        prepare_public_capture(page)
                         page.screenshot(path=str(directory / (name + '.png')), full_page=False)
 
                 def no_repeated_links():
