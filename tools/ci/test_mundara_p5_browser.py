@@ -250,11 +250,45 @@ def test_owner_refinement_slow_force_navigation_can_cancel(engine,monkeypatch,tm
                 origin=base+p5.url(p5.ROOT,'landscape','economy')
                 page.goto(origin,wait_until='domcontentloaded')
                 slow.set()
-                page.get_by_role('link',name="What's changing",exact=True).click(no_wait_after=True)
-                page.locator('#p5-navigation-status').wait_for(state='visible',timeout=5000)
-                page.get_by_role('button',name='Cancel',exact=True).wait_for(state='visible',timeout=12000)
-                assert 'longer than expected' in page.locator('#p5-navigation-message').inner_text()
-                page.get_by_role('button',name='Cancel',exact=True).click(no_wait_after=True)
+                # Locator actions auto-wait for pending document navigation in
+                # both engines, even with no_wait_after. Observe the visible
+                # old-document status via the browser's console and use real
+                # pointer input while the server holds the next document.
+                import json
+                link=page.get_by_role('link',name="What's changing",exact=True).bounding_box()
+                states=[]
+                page.on('console',lambda message: states.append(message.text))
+                page.evaluate("""() => {
+                    const status=document.getElementById('p5-navigation-status');
+                    const recovery=document.getElementById('p5-navigation-recovery');
+                    const cancel=document.getElementById('p5-navigation-cancel');
+                    let last='';
+                    const report=()=>{
+                        let state='hidden';
+                        if(!status.hidden && status.getBoundingClientRect().width){
+                            state='opening';
+                            if(!recovery.hidden && cancel.getBoundingClientRect().width){
+                                const r=cancel.getBoundingClientRect();
+                                state='recoverable';
+                                if(state!==last) console.log('p5-recovery '+JSON.stringify({
+                                    x:r.x+r.width/2,y:r.y+r.height/2,
+                                    message:document.getElementById('p5-navigation-message').textContent
+                                }));
+                            }
+                        }
+                        if(state!==last){console.log('p5-status '+state);last=state;}
+                    };
+                    new MutationObserver(()=>requestAnimationFrame(report)).observe(
+                        status,{attributes:true,subtree:true,childList:true,characterData:true});
+                    report();
+                }""")
+                with page.expect_console_message(predicate=lambda m:m.text.startswith('p5-recovery '),timeout=15000) as notice:
+                    page.mouse.click(link['x']+link['width']/2,link['y']+link['height']/2)
+                recovery=json.loads(notice.value.text.removeprefix('p5-recovery '))
+                assert 'p5-status opening' in states
+                assert 'longer than expected' in recovery['message']
+                with page.expect_console_message(predicate=lambda m:m.text=='p5-status hidden',timeout=5000):
+                    page.mouse.click(recovery['x'],recovery['y'])
                 assert page.url==origin
                 assert not page.locator('#p5-navigation-status').is_visible()
                 slow.clear()
