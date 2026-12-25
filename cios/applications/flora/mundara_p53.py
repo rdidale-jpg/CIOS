@@ -114,6 +114,9 @@ def financial_line(line, fact):
 
 
 def render(path, view):
+    from . import mundara_p54
+    if path.rsplit('/', 1)[-1] in mundara_p54.IDENTITIES:
+        return mundara_p54.profile(path, view)
     from . import mundara_p51 as p51, mundara_p5 as p5, mundara_experience as x
     profile = PROFILES[path]
     records, lines = evidence(profile)

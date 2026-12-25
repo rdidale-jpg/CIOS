@@ -214,7 +214,7 @@ def test_owner_refinement_context_and_force_edges(native_server):
 def test_p53_atlas_gallery_and_eligible_profiles(native_server):
     from cios.applications.flora import mundara_p53 as p53, mundara_warm as warm
     status, body = native_server('/')
-    assert status == 200 and b'p53-atlas-art' in body
+    assert status == 200 and b'p54-atlas-art' in body
     for key, (_, route, anchor, anchor_route, _) in warm.GALLERY_TARGETS.items():
         selected = '/mundara/editions?period=weekly&industry='+key
         assert selected in Links(body).hrefs
@@ -267,3 +267,20 @@ def test_p53_profiles_follow_current_source_lifecycle(native_server):
     _, profile = native_server(path)
     assert b'275.2' not in profile and b'Microsoft Azure' not in profile
     assert b'No eligible scoped evidence' in profile
+
+
+def test_p54_disclosure_lens_tracks_current_source(native_server):
+    from cios.applications.flora.mundara_r2_customers import DOCUMENTS
+    from tests.test_mundara_intelligence_delivery import owned
+    _,url,_,_,_,_,revision,*_=DOCUMENTS['r2-customer-natwest-openai']
+    path=p5.BANKING+'/natwest?view=inside'
+    owned([{'url':url,'sha256':revision,'lifecycle':'current'}])
+    status,body=native_server(path)
+    assert status==200
+    assert b'AI collaboration' in body and revision.encode() in body
+    owned([{'url':url,'sha256':revision,'lifecycle':'withdrawn'}])
+    status,body=native_server(path)
+    assert status==200
+    # The profile can remain accessible if financial or other evidence is
+    # eligible, but the withdrawn qualitative lens and its source must not.
+    assert b'AI collaboration' not in body and revision.encode() not in body

@@ -137,12 +137,19 @@ def test_p52_opening_viewports(engine,monkeypatch,tmp_path):
                             *[p5.url(path,'forces') for path in (p5.ROOT,*p5.CALIBRATED)]]
                     for route in routes:
                         assert page.goto(base+route,wait_until='domcontentloaded').status==200
-                        hero=page.locator('.p51-lead')
-                        assert hero.count()==1
-                        image=hero.locator('img')
-                        assert image.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
-                        assert image.bounding_box()['height']<=181,(width,route,image.bounding_box())
-                        assert hero.bounding_box()['height']<300,(width,route,hero.bounding_box())
+                        if route==p5.url(p5.ROOT,'landscape','economy'):
+                            assert page.locator('.p54-econ-head').count()==1
+                            assert page.locator('.p54-treemap').count()==1
+                        elif 'topic=enterprises' in route:
+                            assert page.locator('.p54-heading').count()==1
+                            assert page.locator('.p54-gallery img').first.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
+                        else:
+                            hero=page.locator('.p51-lead')
+                            assert hero.count()==1
+                            image=hero.locator('img')
+                            assert image.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
+                            assert image.bounding_box()['height']<=181,(width,route,image.bounding_box())
+                            assert hero.bounding_box()['height']<300,(width,route,hero.bounding_box())
                         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,route)
                         assert page.locator('main').count()==1
                         if route in p5.CALIBRATED:
@@ -317,15 +324,15 @@ def test_p53_atlas_and_gallery_journey(engine,monkeypatch,tmp_path):
                 for width,height in ((820,1180),(1194,834),(1440,900)):
                     page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
                     assert page.goto(base+'/').status==200
-                    atlas=page.locator('.p53-atlas-art img')
+                    atlas=page.locator('.p54-atlas-art img')
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                     assert atlas.bounding_box()['height']>350
-                    page.locator('.p53-atlas-banners').get_by_role('link',name='Banking',exact=True).click()
+                    page.locator('.p54-map-labels').get_by_role('link',name='Banking City of London',exact=True).click()
                     assert 'industry=banking' in page.url
                     page.locator('.p53-profile-links').get_by_role('link',name='NatWest Group',exact=True).click()
-                    assert page.get_by_role('heading',name='NatWest Group',exact=True).is_visible()
+                    assert page.locator('.p54-profile h1').is_visible()
                     page.get_by_role('navigation',name='Perspectives').get_by_role('link',name='Inside',exact=True).click()
-                    assert page.get_by_text('Conceptual sector model',exact=False).is_visible()
+                    assert page.locator('.p54-art-lenses').is_visible()
                     page.go_back()
                     assert page.url.endswith('/banking/natwest')
                     assert page.goto(base+p5.ROOT).status==200
@@ -339,3 +346,146 @@ def test_p53_atlas_and_gallery_journey(engine,monkeypatch,tmp_path):
                 browser.close()
         finally:
             server.shutdown()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
+    """Native editorial, financial and scoped operating interactions, not URL parity."""
+    from cios.applications.flora import mundara_p53 as p53, mundara_p54 as p54, mundara_warm as warm
+    from cios.applications.flora.mundara_fiscal import observations
+    from cios.applications.flora import visual_v2
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER', 'local')
+    fiscal=observations()
+    expected_weights={r['sic']:r['weight_per_thousand'] for r in visual_v2.basis()['districts']}
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834),(1440,900)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    def go(path):
+                        assert page.goto(base+path,wait_until='domcontentloaded').status==200
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                    def follow(link,path):
+                        link.click()
+                        page.wait_for_url(base+path,wait_until='domcontentloaded')
+                    go('/')
+                    assert page.locator('.p54-desk img').count()==0
+                    assert page.locator('.p54-featured h2').is_visible()
+                    atlas=page.locator('.p54-atlas-art img')
+                    assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                    if width>850:
+                        assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']
+                        assert atlas.bounding_box()['height']<height
+                    for key,(_,industry,_,enterprise,_) in warm.GALLERY_TARGETS.items():
+                        route='/mundara/editions?period=weekly&industry='+key
+                        anchor=page.locator('.p54-map-labels a[href="'+route+'"]')
+                        follow(anchor,route)
+                        assert page.locator('.p54-map-labels a[aria-current=page]').get_attribute('href')==route
+                        assert page.locator('.p54-filter-context a[href="'+industry+'"]').count()
+                        assert page.locator('.p54-filter-context a[href="'+enterprise+'"]').count()
+                        assert page.locator('.p54-desk img').count()==0
+                        if page.locator('.p54-news-item').count():
+                            story=page.locator('.p54-news-item h2 a')
+                            target=story.get_attribute('href')
+                            assert target.startswith('/')
+                            follow(story,target)
+                            assert page.locator('main').is_visible()
+                            page.go_back(wait_until='domcontentloaded')
+                            assert page.url==base+route
+                        else:
+                            assert page.get_by_text('No eligible reviewed developments for this industry',exact=False).is_visible()
+                        follow(page.locator('.p54-desk-head a[href="/"]'),'/')
+                    for period,story in (('16-november','fiscal'),('weekly','gdp'),('previous','grid'),('october','lloyds-investment'),('october','airline')):
+                        go('/mundara/editions?period='+period+'&story='+story)
+                        assert page.locator('.p54-story h1').is_visible()
+                        source=page.locator('.p54-story details').first
+                        source.locator(':scope > summary').click()
+                        assert source.get_attribute('open') is not None and source.locator('a').count()
+                    go(p5.url(p5.ROOT,'landscape','economy'))
+                    mosaic=page.locator('.p54-treemap')
+                    assert mosaic.count()==1
+                    data=mosaic.locator('button').evaluate_all("""bs=>bs.map(b=>({sic:b.dataset.p54Choice,weight:+b.dataset.weight,area:parseFloat(b.style.width)*parseFloat(b.style.height)/10000,bg:getComputedStyle(b).backgroundColor}))""")
+                    assert {b['sic']:b['weight'] for b in data}==expected_weights
+                    assert len({b['bg'] for b in data})>4
+                    for tile in data:
+                        assert abs(tile['area']-tile['weight']/sum(expected_weights.values()))<1e-6
+                    for group in ('production','construction','agriculture','services'):
+                        page.locator('.p54-group-key [data-p54-choice="'+group+'"]').click()
+                        assert page.locator('.p54-detail[data-p54-panel="'+group+'"]').is_visible()
+                    page.locator('.p54-treemap [data-p54-choice="K"]').click()
+                    detail=page.locator('.p54-detail[data-p54-panel="K"]')
+                    assert detail.is_visible() and detail.locator('a[href="'+p5.BANKING+'"]').count()
+                    for key,(values,_) in fiscal.items():
+                        page.locator('.p54-choice-bar [data-p54-choice="'+key+'"]').click()
+                        chart=page.locator('[data-p54-panel="'+key+'"] .p54-chart-area')
+                        assert chart.is_visible()
+                        bars=chart.locator('button')
+                        assert [float(v) for v in bars.evaluate_all("bs=>bs.map(b=>b.dataset.value)")]==[float(v) for v in values]
+                        for index in (0,len(values)-1):
+                            bar=bars.nth(index)
+                            bar.click()
+                            assert bar.get_attribute('aria-pressed')=='true'
+                            year=bar.get_attribute('data-p54-choice')
+                            assert page.locator('[data-p54-panel="'+key+'"] [data-p54-panel="'+year+'"]').is_visible()
+                    follow(detail.locator('a[href="'+p5.BANKING+'"]'),p5.BANKING)
+                    for parent,slugs,reference,role in ((p5.BANKING,('natwest','barclays','nationwide'),p5.LLOYDS,'Banks'),(p5.AVIATION,('british-airways','heathrow'),p5.EASYJET,'Airlines')):
+                        go(parent)
+                        directory=p5.url(parent,'landscape','enterprises')
+                        follow(page.locator('nav[aria-label="Perspectives"] a[href="'+directory+'"]'),directory)
+                        group=page.locator('.p54-role-group').filter(has=page.get_by_role('heading',name=role,exact=True))
+                        assert group.locator('a[href="'+reference+'"]').count()==1
+                        assert group.locator('a[href="'+parent+'/'+slugs[0]+'"]').count()==1
+                        first=group.locator('a[href="'+reference+'"]').bounding_box()
+                        second=group.locator('a[href="'+parent+'/'+slugs[0]+'"]').bounding_box()
+                        assert abs(first['y']-second['y'])<2 and abs(first['width']-second['width'])<2,(width,first,second)
+                        for slug in slugs:
+                            path=parent+'/'+slug
+                            go(directory)
+                            follow(page.locator('.p54-gallery a[href="'+path+'"]'),path)
+                            follow(page.get_by_role('link',name='Back a screen',exact=True),directory)
+                            follow(page.locator('.p54-gallery a[href="'+path+'"]'),path)
+                            assert page.locator('.p54-picture img').evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                            assert page.locator('.p54-picture img').get_attribute('src').endswith('p54-'+slug)
+                            assert page.locator('.p54-profile h1').is_visible()
+                            perspectives=page.get_by_role('navigation',name='Perspectives')
+                            follow(perspectives.get_by_role('link',name='Inside',exact=True),path+'?view=inside')
+                            overlays=page.locator('.p54-art-lenses button')
+                            assert overlays.count()==len(p54.LENSES[slug])
+                            for i in range(overlays.count()):
+                                overlay=overlays.nth(i)
+                                overlay.click()
+                                assert overlay.get_attribute('aria-pressed')=='true'
+                                selected=page.locator('.p54-detail[data-p54-panel="lens-'+str(i)+'"]')
+                                assert selected.is_visible() and selected.locator('a').count()
+                                assert page.locator('.p54-model-node[aria-pressed=true]').count()==1
+                            # Proposed lenses must be distinguishable from delivered scopes.
+                            if slug in ('barclays','british-airways'):
+                                assert page.locator('.p54-model-node.p54-proposed').count()==1
+                            page.locator('#p5-source > summary').click()
+                            assert page.locator('#p5-source').get_attribute('open') is not None
+                            follow(perspectives.get_by_role('link',name="What's changing",exact=True),path+'?view=forces')
+                            assert page.get_by_role('heading',name='External forces · PESTLE').is_visible()
+                            assert page.get_by_role('heading',name='SWOT · analytical hypotheses').is_visible()
+                            mechanism=page.get_by_role('link',name='Explore operating mechanism',exact=True).first
+                            target=mechanism.get_attribute('href')
+                            follow(mechanism,target)
+                            assert target.startswith(parent+'?view=inside')
+                            page.go_back(wait_until='domcontentloaded')
+                            assert page.url==base+path+'?view=forces'
+                            follow(perspectives.get_by_role('link',name='Overview',exact=True),path)
+                            assert page.get_by_role('link',name='Back a screen',exact=True).get_attribute('href')==directory
+                            follow(page.locator('.p54-native-row a[href="'+directory+'"]').first,directory)
+                    assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()

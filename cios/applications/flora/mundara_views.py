@@ -18,6 +18,7 @@ VIEWS = {
     'opportunities': 'Opportunities',
 }
 ART_ROUTES = {f'/mundara/art/{name}': f'{name}.webp' for name in ('uk', 'home', 'energy', 'banking', 'aviation', 'lloyds', 'easyjet', 'aviation-landscape', 'aviation-inside', 'aviation-opportunities', 'warm-banking', 'warm-government', 'warm-technology', 'warm-telecom', 'growth-foresight', 'growth-discover', 'growth-shape', 'growth-pursue', 'growth-close')}
+ART_ROUTES.update({f"/mundara/art/p54-{name}": f"p54-{name}.webp" for name in ("atlas", "natwest", "barclays", "nationwide", "british-airways", "heathrow")})
 P5_ART = ("aviation-system", "banking-system", "airport-cutaway", "bank-cutaway", "aviation-topics", "banking-topics")
 ART_ROUTES.update({f"/mundara/art/{name}": f"p5/{name}.webp.b64" for name in P5_ART})
 CATALOGUE_CARD = (
