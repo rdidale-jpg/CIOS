@@ -248,7 +248,7 @@ def fiscal_charts(rows):
             bars.append(f'<button type="button" data-p54-choice="{year}" aria-pressed="{str(selected).lower()}" aria-label="{year}: £{value:,.1f} billion" data-value="{value}" class="p54-column {"p54-negative" if value<0 else ""}" style="--amount:{height:.6f}%"><span class="p54-column-value">{value:,.1f}</span><span class="p54-column-bar" ></span><span class="p54-column-year">{year}</span></button>')
         charts.append(f'<div data-p54-panel="{key}"'+('' if key==first else ' hidden')+'><div data-p54-select>'+''.join(year_details)+f'<div class="p54-chart-area {"p54-signed" if mixed else ""}" aria-label="{esc(measure.title)} · £bn · {esc(measure.basis)}">'+''.join(bars)+'</div></div>'
                       f'<p class="p54-note">£bn · Select a year to inspect its reported observation. {esc(measure.definition)}</p><p class="p54-note">'+x._link(src['url'],f'ONS {measure.series}')+' · '+esc(src['publication_date'])+' · '+x._link(w._fiscal_url(key),'Explore fiscal history →')+'</p></div>')
-        proof.append(f'<p>{esc(measure.title)} · {esc(measure.series)} · {esc(src["publication_date"])} · {esc(measure.basis)} · '+x._link(src['url'],src['title'])+'</p>')
+        proof.append(f'<p>{esc(measure.title)} · {esc(measure.series)} · {esc(src["publication_date"])} · {esc(measure.basis)} · '+x._link(src['url'],src['title'])+f'<br>Reviewed revision <code>{esc(src["original_sha256"])}</code></p>')
     return ('<section class="p54-section p52-fiscal-first" data-p54-select><h2>Public finances over time</h2><p>Compare retained annual observations on the same measure.</p><div class="p54-choice-bar">' + ''.join(buttons)+'</div>'+''.join(charts)+'<p class="p54-note">Nominal GDP at market prices is not GVA at basic prices. Debt is a December stock; spending and borrowing are flows. Taxes and NICs are only part of receipts.</p></section>',''.join(proof))
 
 
@@ -256,12 +256,12 @@ def economy():
     from . import mundara_experience as x, visual_v2, leadership_agenda as agenda
     from .mundara_fiscal import observations
     data=visual_v2.basis()
-    source=x._sources(data['sources'])
+    source='<p>Pinned native national-accounts extract; original source file bytes were not archived. This is retained reviewed presentation data, not a new Source admission.</p><ul>'+''.join('<li>'+x._link(row['url'],row['title'])+' · '+esc(row.get('publication_date') or 'Publication date not retained')+' · '+esc(row.get('locator',''))+'<br>'+esc(row.get('limitation',''))+'</li>' for row in data['sources'])+'</ul>'
     body='<div class="p54-economy"><header class="p54-econ-head" data-composition="country"><div><p class="kicker">United Kingdom</p><h1>The UK economy</h1>'
     if agenda.fingerprint(data)==agenda._pins().get('existing_economy'):
         growth=data['growth'];year=data['year']
         body+=f'<div class="p54-big">{esc(data["display_total"])}</div><p>{esc(year)} UK GVA · current basic prices</p></div><div class="p54-growth"><p class="kicker">Real GDP</p><div class="p54-big">{growth["value_pct"]:.1f}%</div><small>{esc(growth["period"])} vs {esc(growth["comparison"])}</small></div></header>'
-        body+=mosaic(data['districts'],year)
+        body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
     else:
         body+='<p>National accounts temporarily unavailable.</p></div></header>'
     plot,proof=fiscal_charts(observations())
