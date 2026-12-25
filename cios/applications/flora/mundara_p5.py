@@ -348,6 +348,8 @@ def rail(path, view, topic, main, evidence='', *, read_only=False):
         perspectives += x._link(tools+'#ai-blueprint','AI Blueprint')+x._link(tools,'Tools Library')
     sub=''.join(link(path,view,key,topic==key,text=title) for key,title in topics(path,view))
     if path==ROOT and view=='forces': sub=''.join(link(path,view,key,topic==key) for key in FACTORS)
+    if 'id="intelligence-brief"' in main:
+        sub += x._link('#intelligence-brief', 'Intelligence Brief')
     if evidence.startswith('<details class="p43-evidence">'):
         source=evidence.replace('<details class="p43-evidence">','<details class="p43-evidence" id="p5-source">',1).replace('<summary>','<summary>Sources &amp; evidence · ',1)
     else:

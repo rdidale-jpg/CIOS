@@ -461,6 +461,9 @@ def gallery(selection):
     content = f'<div class="{style}"><section id="uk-explore">{toolbar}{"".join(sections) or "<p>No industries match these filters.</p>"}</section></div>'
     heading = country_heading(GALLERY, 'United Kingdom', 'industries',
                               banner=x._warm_banner('Economic world'), editorial=not x.signed_in())
+    if not (find or domain or coverage):
+        from .mundara_p55_intelligence import brief
+        content += brief(GALLERY)
     return x._document('United Kingdom · Industries', x.mundara_p5.rail(GALLERY,'landscape','industries','<header class="p51-title"><h1>UK industry landscape</h1></header>'+content), GALLERY, warm=True)
 
 

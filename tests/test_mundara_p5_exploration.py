@@ -284,3 +284,91 @@ def test_p54_disclosure_lens_tracks_current_source(native_server):
     # The profile can remain accessible if financial or other evidence is
     # eligible, but the withdrawn qualitative lens and its source must not.
     assert b'AI collaboration' not in body and revision.encode() not in body
+
+
+def test_p55_illustrated_operating_roles_and_gva(native_server):
+    """Every public industry overview has four artwork-backed equal-area roles."""
+    from cios.applications.flora import mundara_p54 as p54
+    from cios.applications.flora.mundara_views import ART_ROUTES
+    for path in p54.ROLE_MOSAICS:
+        status, body = native_server(path)
+        assert status == 200 and body.count(b'<button class="p54-role-tile"') == 4
+        assert b'Operating roles \xc2\xb7 equal-sized tiles, not market shares.' in body
+        assert body.count(b'class="p54-role-detail" data-p54-panel="role-') == 4
+        assert all(experience.visitor_link(href) for href in Links(body).hrefs), path
+        slug = path.rsplit('/',1)[-1]
+        for index in range(4):
+            route = f'/mundara/art/p55-role-{slug}-{index}'
+            assert route in ART_ROUTES and route.encode() in body
+            status, art = native_server(route)
+            assert status == 200 and art.startswith(b'RIFF')
+    _, economy = native_server(p5.url(p5.ROOT,'landscape','economy'))
+    if b'class="p52-output p54-mosaic"' in economy:
+        assert b'class="p55-gva-art"' in economy
+        assert b'/mundara/art/p55-economy-panorama' in economy
+        for sic in 'CFGHIJKLMNPQ':
+            route = '/mundara/art/p55-gva-'+sic
+            assert route in ART_ROUTES
+            status, art = native_server(route)
+            assert status == 200 and art.startswith(b'RIFF')
+
+def test_p55_intelligence_fold_and_admission():
+    from dataclasses import replace
+    from cios.applications.flora import mundara_p55_intelligence as b
+    row = dict(id='disclosure', revision='a'*64, title='Reported change', summary='Reported fact',
+               topic='operations', period='Year to 31 March 2026', perimeter='UK entity',
+               date='2026-06-01', retrieved='2026-06-02', publisher='Issuer',
+               source_title='Results', url='https://example.com/results', locator='Page 1')
+    technology = (b.TECH, 'Technology')
+    telecom = (b.TELECOM, 'Telecoms')
+    participant = (b.TECH+'/example', 'Example')
+    first = b.observation(row, participant, technology)
+    second = b.observation(row, participant, telecom)
+    combined = b.fold((first, second))
+    assert len(combined) == 1
+    assert len(combined[0].industries) == 2 and combined[0].contributors == (participant,)
+    assert not b.fold((first, replace(first, summary='Different claim'), first))
+    assert b.observation(dict(row, revision='bad'), participant, telecom) is None
+    assert b.observation(dict(row, private=True), participant, telecom) is None
+    assert b.observation(dict(row, url='https://user:pass@example.com'), participant, telecom) is None
+    assert b.observation(dict(row, locator=''), participant, telecom) is None
+    new = b.observation(dict(row, id='second'), participant, technology)
+    assert len(b.fold((first, second, new))) == 2
+    assert 'Reviewed observations' in b.render(combined)
+    assert 'No eligible public observations' in b.render(())
+    assert 'market size' in b.render(combined)
+
+
+def test_p55_public_briefs_and_canonical_directory(native_server):
+    from cios.applications.flora import mundara_p55_intelligence as b
+    for path in (p5.ROOT, p5.url(p5.ROOT,'landscape','economy'),
+                 p5.BANKING, p5.AVIATION, b.TELECOM, b.TECH,
+                 p5.ROOT+'/energy', p5.ROOT+'/central-government',
+                 p5.BANKING+'/lloyds', p5.AVIATION+'/easyjet'):
+        status, body = native_server(path)
+        assert status == 200 and body.count(b'id="intelligence-brief"') == 1, path
+        assert b'href="#intelligence-brief"' in body
+        assert all(experience.visitor_link(link) for link in Links(body).hrefs)
+    _, banking = native_server(p5.BANKING)
+    assert b'The funding-to-returns model' in banking
+    for slug, art in (('central-government','defra'), ('technology','arm'),
+                      ('telecommunications','bt'), ('energy','grid')):
+        _, body = native_server(p5.ROOT+'/'+slug+'?topic=enterprises')
+        assert ('/mundara/art/p55-ref-'+art).encode() in body
+        assert b'p54-enterprise-card' in body
+        status, image = native_server('/mundara/art/p55-ref-'+art)
+        assert status == 200 and image.startswith(b'RIFF')
+
+
+def test_p55_brief_withdraws_exact_source(native_server):
+    from cios.applications.flora import mundara_banking_research as banking
+    from tests.test_mundara_intelligence_delivery import owned
+    from cios.applications.flora import mundara_p55_intelligence as b
+    _, url, _, _, _, _, revision, *_ = banking.DOCUMENTS['skipton']
+    path = p5.BANKING+'/skipton'
+    owned([{'url':url,'sha256':revision,'lifecycle':'current'}])
+    _, body = native_server(path)
+    assert revision.encode() in body.split(b'id="intelligence-brief"',1)[1]
+    owned([{'url':url,'sha256':revision,'lifecycle':'withdrawn'}])
+    _, body = native_server(path)
+    assert revision.encode() not in body.split(b'id="intelligence-brief"',1)[1]

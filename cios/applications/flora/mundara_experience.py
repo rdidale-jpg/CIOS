@@ -864,12 +864,14 @@ def _p41_special(path, place, view, topic):
 
 
 def render(path, view='landscape', topic=None):
-    from . import mundara_warm
+    from . import mundara_warm, mundara_p55_intelligence
     place = PLACES[path]
     if path in mundara_p53.PROFILES:
         if not valid_topic(path, view, topic):
             raise PermissionError("Scoped research profiles are read-only")
         main, proof = mundara_p53.render(path, view)
+        if view == 'landscape' and topic is None:
+            main += mundara_p55_intelligence.brief(path)
         return _document(place.title, mundara_p5.rail(path, view, topic, main, proof, read_only=True), ROOT, warm=True)
     if view == 'tools':
         return tools(path)
@@ -878,6 +880,8 @@ def render(path, view='landscape', topic=None):
     composition = mundara_p51.composition(path, view, topic)
     if composition is not None:
         main, proof = composition
+        if view == 'landscape' and topic is None and path != ROOT:
+            main += mundara_p55_intelligence.brief(path)
         # Preserve the verified Factory disclosure under the existing request
         # authority and source-lifecycle checks, in the scoped evidence panel.
         if topic is None and path in {BANKING, BANKING + '/lloyds'} and view in {'landscape', 'inside', 'forces'}:
@@ -1012,6 +1016,14 @@ def render(path, view='landscape', topic=None):
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
     main, p5_evidence = mundara_p5.split_sources(main)
+    # Calibrated Aviation and Banking already use the same mosaic in p51.overview.
+    # Keep the existing evidence and route owner for the remaining industry roots.
+    p55_overview = view == 'landscape' and topic is None and place.parent == ROOT and not place.enterprise
+    if p55_overview:
+        from . import mundara_p54
+        main = mundara_p55_intelligence.reference_measures(path) + mundara_p54.role_mosaic(path) + main
+    if view == 'landscape' and topic is None and path != ROOT:
+        main += mundara_p55_intelligence.brief(path)
     if not signed_in():
         if path == ROOT:
             current = 'economy' if view in {'inside', 'landscape'} else view
@@ -1030,6 +1042,8 @@ def render(path, view='landscape', topic=None):
         # Public perspectives start with the intelligence, not a collection
         # of extra navigation. Deep-link selectors remain valid in the router.
         identity = mundara_p41.industry_header(path, place, '', '')
+        if p55_overview:
+            identity = identity.replace('class="p41-context"', 'class="p41-context p55-overview-header"', 1)
         return _document(place.title, identity +
                          mundara_p5.rail(path,view,topic,subject+main+desk,p5_evidence),
                          ROOT, warm=True)
@@ -1049,7 +1063,10 @@ def render(path, view='landscape', topic=None):
         heading = _context_heading(path, place, view, topic)
     if view in {'landscape', 'forces', 'inside'}:
         # Retain authorised evidence and actions, using the same return navigation.
-        return _document(place.title, mundara_p41.industry_header(path, place, '', '') + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
+        identity = mundara_p41.industry_header(path, place, '', '')
+        if p55_overview:
+            identity = identity.replace('class="p41-context"', 'class="p41-context p55-overview-header"', 1)
+        return _document(place.title, identity + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
     body = f"""{heading}<div class="shell">
     <aside class="left" aria-label="Context"><h2>Related intelligence</h2><nav aria-label="Related intelligence">{side}</nav>{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>
     <main class="centre" id="content" tabindex="-1"><p class="kicker">{e(place.title)} / {e(VIEWS[view])}</p><h1>{e(title)}</h1>{main}</main>

@@ -19,6 +19,12 @@ VIEWS = {
 }
 ART_ROUTES = {f'/mundara/art/{name}': f'{name}.webp' for name in ('uk', 'home', 'energy', 'banking', 'aviation', 'lloyds', 'easyjet', 'aviation-landscape', 'aviation-inside', 'aviation-opportunities', 'warm-banking', 'warm-government', 'warm-technology', 'warm-telecom', 'growth-foresight', 'growth-discover', 'growth-shape', 'growth-pursue', 'growth-close')}
 ART_ROUTES.update({f"/mundara/art/p54-{name}": f"p54-{name}.webp" for name in ("atlas", "natwest", "barclays", "nationwide", "british-airways", "heathrow")})
+# P5.5 owner-approved original artwork. Static allowlist, not a file lookup.
+P55_ART = tuple(f'role-{sector}-{i}' for sector in (
+    'aviation', 'banking', 'central-government', 'technology',
+    'telecommunications', 'energy') for i in range(4)) + tuple(
+    f'gva-{sic}' for sic in 'CFGHIJKLMNPQ') + ('economy-panorama', 'ref-arm', 'ref-bt', 'ref-defra', 'ref-grid')
+ART_ROUTES.update({f'/mundara/art/p55-{name}': f'p55-{name}.webp' for name in P55_ART})
 P5_ART = ("aviation-system", "banking-system", "airport-cutaway", "bank-cutaway", "aviation-topics", "banking-topics")
 ART_ROUTES.update({f"/mundara/art/{name}": f"p5/{name}.webp.b64" for name in P5_ART})
 CATALOGUE_CARD = (

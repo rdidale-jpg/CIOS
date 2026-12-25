@@ -114,22 +114,43 @@ _ROWS = {
 }
 
 
+def published_evidence_many(enterprises, *, include_r2=False):
+    """Project multiple identities against one current snapshot per authority.
+
+    The banking and retained release gates remain separate. No result survives
+    the request, and a missing current revision is never repaired from another
+    authority.
+    """
+    revisions = {}
+    records = {}
+    result = {}
+    def current(strict):
+        if strict not in revisions:
+            revisions[strict] = current_revisions() if strict else current_revisions(published=_RELEASE_REVISIONS)
+        return revisions[strict]
+    def read(key, strict, batch=None):
+        cache_key = (key, strict, getattr(batch, '__name__', None))
+        if cache_key not in records:
+            records[cache_key] = _published_source(key, current(strict), batch)
+        return records[cache_key]
+    for enterprise in dict.fromkeys(enterprises):
+        sources = additional.ORGANISATION_SOURCES.get(enterprise, ())
+        if include_r2:
+            sources += r2.sources(enterprise)
+        banking_sources = banking.ORGANISATION_SOURCES.get(enterprise, ())
+        if banking_sources:
+            result[enterprise] = tuple(entry for key in banking_sources for entry in read(key, True, banking))
+        elif not sources:
+            result[enterprise] = ()
+        else:
+            result[enterprise] = (tuple(entry for key in sources for entry in read(key, False))
+                                  + tuple(entry for key in ie1.SOURCES.get(enterprise, ()) for entry in read(key, False, ie1)))
+    return result
+
+
 def published_evidence(enterprise, *, include_r2=False):
     """Read the existing owner projection, with explicit opt-in for R2 context."""
-    sources = additional.ORGANISATION_SOURCES.get(enterprise, ())
-    if include_r2:
-        sources += r2.sources(enterprise)
-    banking_sources = banking.ORGANISATION_SOURCES.get(enterprise, ())
-    if banking_sources:
-        current = current_revisions()
-        return tuple(entry for key in banking_sources for entry in _published_source(key, current, banking))
-    if not sources:
-        return ()
-    current = current_revisions(published=_RELEASE_REVISIONS)
-    existing = tuple(entry for key in sources for entry in _published_source(key, current))
-    return existing + tuple(
-        entry for key in ie1.SOURCES.get(enterprise, ()) for entry in _published_source(key, current, ie1)
-    )
+    return published_evidence_many((enterprise,), include_r2=include_r2)[enterprise]
 
 
 def _published_source(key, current, batch=None):
