@@ -62,7 +62,7 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip check
       - name: Run approved core comparator partition
-        run: python tools/ci/flora_ci.py --partition core --output "$RUNNER_TEMP/flora-ci"
+        run: python tools/ci/flora_ci_partition.py --partition core --output "$RUNNER_TEMP/flora-ci"
       - name: Publish sanitized job summary
         if: always()
         run: |
@@ -98,7 +98,7 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip check
       - name: Run approved security comparator partition
-        run: python tools/ci/flora_ci.py --partition security --output "$RUNNER_TEMP/flora-ci"
+        run: python tools/ci/flora_ci_partition.py --partition security --output "$RUNNER_TEMP/flora-ci"
       - name: Publish sanitized job summary
         if: always()
         run: |
@@ -134,7 +134,7 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip check
       - name: Run approved extended comparator partition
-        run: python tools/ci/flora_ci.py --partition extended --output "$RUNNER_TEMP/flora-ci"
+        run: python tools/ci/flora_ci_partition.py --partition extended --output "$RUNNER_TEMP/flora-ci"
       - name: Publish sanitized job summary
         if: always()
         run: |
@@ -222,7 +222,7 @@ jobs:
           name: flora-comparator-extended-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/flora-shards/extended
       - name: Reconcile exact-SHA receipts and original versioned baseline
-        run: python tools/ci/flora_ci.py --aggregate "$RUNNER_TEMP/flora-shards" --output "$RUNNER_TEMP/flora-ci"
+        run: python tools/ci/flora_ci_partition.py --aggregate "$RUNNER_TEMP/flora-shards" --output "$RUNNER_TEMP/flora-ci"
       - name: Publish sanitized job summary
         if: always()
         run: |

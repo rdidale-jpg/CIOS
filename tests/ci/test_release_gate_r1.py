@@ -9,7 +9,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'tools/ci'))
 import release_gate_r1 as gate
-import flora_ci as ci
+import flora_ci_partition as ci
 
 SHA = 'a' * 40
 BASE = 'b' * 40
