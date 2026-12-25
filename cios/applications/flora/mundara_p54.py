@@ -80,7 +80,10 @@ def atlas(names, targets, active, filter_url):
         lines.append(f'<line x1="{lx}" y1="{ly}" x2="{px}" y2="{py}" stroke="#385141" stroke-width="1.2" vector-effect="non-scaling-stroke"/>')
         pins.append(f'<span class="p54-map-pin" style="left:{px}%;top:{py}%" aria-hidden="true"></span>')
         current=' aria-current="page"' if active==key else ''
-        banners.append(f'<a href="{esc(filter_url(key))}"{current} style="left:{lx}%;top:{ly}%">{esc(names[key])}<small>{esc(city)}</small></a>')
+        # The centred label cannot extend beyond either edge of the atlas.
+        # One percentage point on each side also leaves focus-ring room.
+        label_limit=2*min(lx,100-lx)-2
+        banners.append(f'<a href="{esc(filter_url(key))}"{current} style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%">{esc(names[key])}<small>{esc(city)}</small></a>')
     return ('<figure class="p53-atlas p54-atlas"><div class="p54-atlas-art">'
             '<img src="/mundara/art/p54-atlas" width="1122" height="1402" alt="Illustrated relief atlas of the UK with cities, ports, airports and energy infrastructure" decoding="async">'
             '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)
