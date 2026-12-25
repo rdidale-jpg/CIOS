@@ -386,12 +386,23 @@ class TransportAndTriggerProof(unittest.TestCase):
             z.writestr('receipt.json', '{}')
         raw = buf.getvalue()
         api = r.GitHub(r.REPO, 'fake-token')
-        row = {'id': 1, 'name': 'cios-release-gate-2-1', 'expired': False, 'size_in_bytes': len(raw)}
+        row = {'id': 1, 'name': 'cios-release-gate-2-1', 'expired': False, 'size_in_bytes': len(raw),
+               'digest': 'sha256:' + hashlib.sha256(raw).hexdigest()}
         redirect = HTTPError('https://api.github.com', 302, 'redirect', {'Location': 'https://example.blob.core.windows.net/signed'}, None)
         with patch.object(api, 'page', return_value=[row]), patch.object(r, 'request', side_effect=[redirect, raw]) as req:
             api.receipt(2, 1)
             self.assertEqual(req.call_args_list[0].kwargs['token'], 'fake-token')
             self.assertNotIn('token', req.call_args_list[1].kwargs)
+
+    def test_absent_digest_blocks(self):
+        buf = io.BytesIO()
+        with ZipFile(buf, 'w') as z:
+            z.writestr('receipt.json', '{}')
+        raw = buf.getvalue()
+        api = r.GitHub(r.REPO, 'fake')
+        item = {'id': 1, 'name': 'cios-release-gate-2-1', 'expired': False, 'size_in_bytes': len(raw)}
+        with patch.object(api, 'page', return_value=[item]), patch.object(r, 'request', return_value=raw), self.assertRaises(r.Blocked):
+            api.receipt(2, 1)
 
     def test_render_post_is_exact_one_commit(self):
         render = r.Render('fake')
@@ -400,6 +411,23 @@ class TransportAndTriggerProof(unittest.TestCase):
             req.assert_called_once_with(f'https://api.render.com/v1/services/{r.SERVICE}/deploys',
                                         token='fake', method='POST', data={'commitId': M, 'clearCache': 'do_not_clear'})
 
+    def test_render_actual_service_contract_and_config_drift(self):
+        service = {'id': r.SERVICE, 'name': 'Flora - Current', 'repo': 'https://github.com/' + r.REPO,
+                   'branch': 'main', 'autoDeploy': 'no', 'autoDeployTrigger': 'off',
+                   'ownerId': 'tea-d91cjgrtqb8s73clr72g', 'environmentId': 'evm-d91d2b19rddc73c6n6pg',
+                   'type': 'web_service', 'suspended': 'not_suspended',
+                   'serviceDetails': {'url': r.ORIGIN, 'maintenanceMode': {'enabled': False},
+                        'disk': {'id': 'dsk-dbo9i2mc6qcc73d1ci90', 'mountPath': '/var/data/flora', 'sizeGB': 10},
+                        'plan': '0.5c-512mb', 'numInstances': 1, 'runtime': 'python',
+                        'envSpecificDetails': {'buildCommand': 'pip install -r requirements.txt',
+                            'startCommand': 'python -m cios.applications.flora.web.app'}}}
+        render = r.Render('fake')
+        with patch.object(render, 'get', return_value=service):
+            self.assertEqual(render.service()['id'], r.SERVICE)
+        service['serviceDetails']['disk']['sizeGB'] = 20
+        with patch.object(render, 'get', return_value=service), self.assertRaises(r.Blocked):
+            render.service()
+
     def test_live_probes_success_and_private_denial(self):
         health = b'{"status":"healthy","service":"flora"}'
         deployment = json.dumps({'service': 'flora', 'commit_sha': M,
@@ -407,7 +435,7 @@ class TransportAndTriggerProof(unittest.TestCase):
             'pilot_import_mode': 'disabled-security-repair-01a',
             'privileged_access': 'disabled-security-repair-01a'}).encode()
         private = HTTPError(r.ORIGIN, 403, 'forbidden', {}, None)
-        with patch.object(r, 'request', side_effect=[health, deployment] + [m.encode() for _, m in r.SAFE_PROBES] + [private]) as req:
+        with patch.object(r, 'request', side_effect=[health, deployment] + [('<title>' + m + ' · Mundara</title>').encode() for _, m in r.SAFE_PROBES] + [private]) as req:
             proof = r.smoke(M)
             self.assertIn('private growth denied', proof)
             self.assertTrue(all(call.kwargs.get('method', 'GET') == 'GET' for call in req.call_args_list))

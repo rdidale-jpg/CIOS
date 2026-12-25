@@ -7,6 +7,7 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
+from html import unescape
 import io
 import json
 import os
@@ -38,9 +39,9 @@ PROTECTED_PREFIXES = ('.github/', 'tools/ci/', 'tests/ci/', 'docs/product/flora-
                       'architecture/', 'knowledge-packs/')
 PROTECTED_ROOTS = {'render.yaml', 'render.yml', 'pyproject.toml', 'pytest.ini', 'conftest.py',
                    'setup.cfg', 'tox.ini', 'Makefile', 'Dockerfile', 'CODEOWNERS', 'AGENTS.md'}
-SAFE_PROBES = (('/', 'Mundara Today'), ('/mundara/uk', 'Mundara'),
-               ('/mundara/uk/banking', 'Banking'), ('/mundara/uk/banking/lloyds?view=inside', 'Lloyds'),
-               ('/mundara/uk/aviation', 'Aviation'), ('/mundara/uk/aviation/easyjet?view=inside', 'easyJet'))
+SAFE_PROBES = (('/', 'Mundara Today'), ('/mundara/uk', 'United Kingdom'),
+               ('/mundara/uk/banking', 'UK Banking'), ('/mundara/uk/banking/lloyds?view=inside', 'Lloyds'),
+               ('/mundara/uk/aviation', 'Commercial Aviation'), ('/mundara/uk/aviation/easyjet?view=inside', 'easyJet'))
 MAX_RECEIPT = 2_000_000
 require = gate.require
 Blocked = gate.Blocked
@@ -102,7 +103,7 @@ class GitHub(gate.Api):
                     'Unrecognised artifact storage redirect')
             raw = request(signed, limit=MAX_RECEIPT)  # no token or API headers
         digest = artifact.get('digest')
-        require(not digest or digest == 'sha256:' + hashlib.sha256(raw).hexdigest(), 'Gate artifact digest mismatch')
+        require(digest == 'sha256:' + hashlib.sha256(raw).hexdigest(), 'Gate artifact digest absent or mismatched')
         with ZipFile(io.BytesIO(raw)) as archive:
             require(archive.namelist() == ['receipt.json'], 'Unexpected gate artifact contents')
             require(archive.getinfo('receipt.json').file_size <= MAX_RECEIPT, 'Gate receipt too large')
@@ -122,12 +123,16 @@ class Render:
         require(row.get('id') == SERVICE and row.get('name') == 'Flora - Current'
                 and row.get('repo') == 'https://github.com/' + REPO and row.get('branch') == 'main'
                 and row.get('autoDeploy') == 'no' and row.get('autoDeployTrigger') == 'off'
+                and row.get('ownerId') == 'tea-d91cjgrtqb8s73clr72g'
+                and row.get('environmentId') == 'evm-d91d2b19rddc73c6n6pg'
                 and row.get('type') == 'web_service' and row.get('suspended') == 'not_suspended',
                 'Render service identity, branch, auto-deploy or suspension differs')
         d = row['serviceDetails']
         require(d.get('url') == ORIGIN and d.get('maintenanceMode', {}).get('enabled') is False
                 and d.get('disk', {}).get('id') == 'dsk-dbo9i2mc6qcc73d1ci90'
-                and d['disk'].get('mountPath') == '/var/data/flora'
+                and d['disk'].get('mountPath') == '/var/data/flora' and d['disk'].get('sizeGB') == 10
+                and d.get('plan') == '0.5c-512mb' and d.get('numInstances') == 1
+                and d.get('runtime') == 'python' and d.get('envSpecificDetails', {}).get('buildCommand') == 'pip install -r requirements.txt'
                 and d.get('envSpecificDetails', {}).get('startCommand') == 'python -m cios.applications.flora.web.app',
                 'Render runtime or persistent disk identity differs')
         return row
@@ -249,12 +254,13 @@ def latest_gate(api, intent, pr, branch, manifest, required, checks):
     receipt = api.receipt(rid, attempt)
     expected = {'version': 1, 'passed': True, 'mode': 'read-only', 'pr': n, 'candidate_sha': sha,
                 'base_sha': base, 'candidate_tree': tree, 'repository': REPO, 'required': sorted(required)}
-    require(all(receipt.get(k) == v for k, v in expected.items()), 'Gate receipt not bound to owner-approved candidate/base/tree/policy')
+    require(receipt.get('passed') is True and all(receipt.get(k) == v for k, v in expected.items()), 'Gate receipt not bound to owner-approved candidate/base/tree/policy')
     require(receipt.get('checks') == checks, 'Gate receipt no longer matches latest assurance attempts')
     return {'run_id': rid, 'attempt': attempt, 'job_id': jobs[0]['id']}
 
 
 def verify(api, intent, manifest, workflows):
+    require(manifest.get('version') == 1, 'Unsupported trusted assurance manifest')
     pr, branch, required = candidate(api, intent, manifest, workflows)
     checks = gate.observe(api, manifest, required, repo=REPO, pr_number=intent['pr'],
                           sha=intent['sha'], base=intent['base'], branch=branch)
@@ -348,7 +354,10 @@ def smoke(sha):
             and deployment.get('privileged_access') == 'disabled-security-repair-01a',
             'Public runtime fingerprint differs from exact deployed commit')
     for path, marker in SAFE_PROBES:
-        require(marker.casefold() in request(ORIGIN + path).decode().casefold(), 'Public journey marker missing: ' + path)
+        page = request(ORIGIN + path).decode()
+        title = re.search(r'<title[^>]*>([^<]+)</title>', page, re.IGNORECASE)
+        require(title is not None and marker.casefold() in unescape(title.group(1)).casefold(),
+                'Public journey title missing or wrong: ' + path)
     try:
         request(ORIGIN + '/mundara/workspace/growth')
     except HTTPError as exc:
