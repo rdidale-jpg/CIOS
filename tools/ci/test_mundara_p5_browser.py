@@ -330,7 +330,7 @@ def test_p53_atlas_and_gallery_journey(engine,monkeypatch,tmp_path):
                     atlas=page.locator('.p54-atlas-art img')
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                     assert atlas.bounding_box()['height']>350
-                    page.locator('.p54-map-labels').get_by_role('link',name='Banking City of London',exact=True).click()
+                    page.locator('.p54-map-labels').get_by_role('link',name='Banking',exact=True).click()
                     assert 'industry=banking' in page.url
                     page.locator('.p53-profile-links').get_by_role('link',name='NatWest Group',exact=True).click()
                     assert page.locator('.p54-profile h1').is_visible()
@@ -386,7 +386,17 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                     if width>850:
                         assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']
-                        assert atlas.bounding_box()['height']<height
+                        box=atlas.bounding_box()
+                        layout=page.locator('.p54-news-layout').bounding_box()
+                        assert box['width']>layout['width']*.65, (width, box, layout)
+                        assert box['y']+box['height']>height, (width, box)
+                    labels=page.locator('.p54-map-labels a')
+                    assert labels.count()==len(warm.GALLERY_TARGETS)
+                    assert set(labels.locator('.p55-map-chip').all_text_contents())==set(p54.ATLAS_LABELS.values())
+                    assert labels.locator('small').count()==0
+                    for label in labels.all():
+                        assert label.bounding_box()['height']>=44
+                        assert label.locator('.p55-map-chip').bounding_box()['height']<=32
                     for key,(_,industry,_,enterprise,_) in warm.GALLERY_TARGETS.items():
                         route='/mundara/editions?period=weekly&industry='+key
                         anchor=page.locator('.p54-map-labels a[href="'+route+'"]')

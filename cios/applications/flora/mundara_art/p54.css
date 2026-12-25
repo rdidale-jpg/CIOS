@@ -130,3 +130,16 @@
   .p54-news-item.p54-compact{grid-template-columns:minmax(0,1fr)}
   .p54-news .p54-compact-stat{text-align:left;max-width:100%}
 }
+
+/* P5.5 atlas: the paper map is deliberately taller than the landscape first viewport.
+   Small visible industry chips retain a separate generous focus and touch target. */
+@media(min-width:851px){
+  .p54-news .p54-news-layout{grid-template-columns:minmax(0,3fr) minmax(210px,1fr);gap:clamp(16px,2vw,32px)}
+  .p54-news .p54-atlas-art,.p54-news .p54-atlas figcaption{max-width:none}
+}
+.p54-news .p54-map-labels a,
+.p54-news .p54-map-labels a[aria-current]{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0;border:0;background:transparent;box-shadow:none;color:var(--p54-ink);white-space:nowrap;overflow-wrap:normal;text-align:center}
+.p54-map-labels .p55-map-chip{display:block;background:#fcf9eff5;border:1px solid #627c68;border-radius:4px;box-shadow:0 2px 5px #25352c30;padding:5px 8px;font-size:clamp(.72rem,1.04vw,.87rem);line-height:1.1;max-width:100%}
+.p54-map-labels a[aria-current] .p55-map-chip{background:#234d39;color:#fff;border-color:#234d39}
+@media(max-width:550px){.p54-map-labels .p55-map-chip{font-size:.68rem;padding:4px 5px}}
+@media print{.p54-news .p54-atlas-art{max-width:480px}}

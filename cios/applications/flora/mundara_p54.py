@@ -21,6 +21,15 @@ ATLAS = {
     'telecommunications': ('Manchester',(55,49),(29,43)),
     'energy-utilities': ('North Sea',(82,26),(77,19)),
 }
+# Compact visible atlas names; the full industry name remains the link's accessible name.
+ATLAS_LABELS = {
+    'aviation': 'Aviation',
+    'banking': 'Banking',
+    'central-government': 'Government',
+    'technology': 'Technology',
+    'telecommunications': 'Telecoms',
+    'energy-utilities': 'Energy',
+}
 IDENTITIES = {
     'natwest': ('#76537b','A customer bank, powered by scale','Explore eligible reported banking economics alongside separately disclosed technology and service relationships.','UK-focused banking group'),
     'barclays': ('#367f9f','Knowledge at the point of work','Two different AI-assisted tasks illustrate how knowledge and workflow routing may change; wider adoption remains unestablished.','Diversified banking and investment banking'),
@@ -75,7 +84,7 @@ def art(name, alt, *, eager=False):
 def atlas(names, targets, active, filter_url):
     lines,pins,banners=[],[],[]
     for key in targets:
-        city,point,label=ATLAS[key]
+        _city,point,label=ATLAS[key]
         px,py=point; lx,ly=label
         lines.append(f'<line x1="{lx}" y1="{ly}" x2="{px}" y2="{py}" stroke="#385141" stroke-width="1.2" vector-effect="non-scaling-stroke"/>')
         pins.append(f'<span class="p54-map-pin" style="left:{px}%;top:{py}%" aria-hidden="true"></span>')
@@ -83,7 +92,7 @@ def atlas(names, targets, active, filter_url):
         # The centred label cannot extend beyond either edge of the atlas.
         # One percentage point on each side also leaves focus-ring room.
         label_limit=2*min(lx,100-lx)-2
-        banners.append(f'<a href="{esc(filter_url(key))}"{current} style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%">{esc(names[key])}<small>{esc(city)}</small></a>')
+        banners.append(f'<a href="{esc(filter_url(key))}"{current} aria-label="{esc(names[key])}" style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%"><span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}</span></a>')
     return ('<figure class="p53-atlas p54-atlas"><div class="p54-atlas-art">'
             '<img src="/mundara/art/p54-atlas" width="1122" height="1402" alt="Illustrated relief atlas of the UK with cities, ports, airports and energy infrastructure" decoding="async">'
             '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)
