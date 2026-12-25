@@ -134,6 +134,14 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
             +'</div></section></div>'+personal+preferences+'<section id="upcoming">'+coming+'</section>'+archive+'</section>')
 
 
+def directory_card(name,path,image,role,qualifier):
+    picture=(p51.image(image,f'{name} interpretive artwork') if image else
+             f'<div class="p54-interim-art" role="img" aria-label="No approved enterprise-specific artwork"><span>{esc(name)}</span><small>Enterprise illustration not yet available</small></div>')
+    return (f'<article class="p54-enterprise-card p52-enterprise" data-enterprise="{esc(path)}">'
+            f'<a class="p54-card-hit" href="{esc(path)}">{picture}<div class="p54-card-content"><h3>{esc(name)}</h3><p>{esc(role)}</p>'
+            f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div></div></a></article>')
+
+
 def directory(parent):
     """Role-based directory; research maturity never separates peer cards."""
     from .mundara_growth_evidence import published_records
@@ -141,12 +149,7 @@ def directory(parent):
     aviation=parent==A
     groups={'Airlines':[], 'Airports':[]} if aviation else {'Banks':[], 'Building societies':[], 'Specialist lenders':[]}
     reference=('easyJet',p.EASYJET,'easyjet','Point-to-point airline and packaged travel') if aviation else ('Lloyds Banking Group',p.LLOYDS,'lloyds','Diversified UK banking group')
-    def card(name,path,image,role,qualifier):
-        picture=(p51.image(image,f'{name} interpretive artwork') if image else
-                 f'<div class="p54-interim-art" role="img" aria-label="No approved enterprise-specific artwork"><span>{esc(name)}</span><small>Enterprise illustration not yet available</small></div>')
-        return (f'<article class="p54-enterprise-card p52-enterprise" data-enterprise="{esc(path)}">'
-                f'<a class="p54-card-hit" href="{esc(path)}">{picture}<div class="p54-card-content"><h3>{esc(name)}</h3><p>{esc(role)}</p>'
-                f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div></div></a></article>')
+    card = directory_card
     name,path,img,role=reference
     groups['Airlines' if aviation else 'Banks'].append(card(name,path,img,role,'Reference enterprise'))
     available=p53.available(parent)
@@ -237,7 +240,7 @@ def role_mosaic(path):
                       f'><div><h3>{esc(label)}</h3><p>{esc(description)}</p></div>'+
                       p.link(path,'inside',topic,text='Explore inside')+'</div>')
     return ('<section class="p51-stages" data-view-family="roles"><div class="p54-role-patchwork" data-p54-select>'
-            '<h2>How the industry works</h2><p>Operating roles · equal-sized tiles, not market shares.</p>'
+            f'<h2>{esc("The funding-to-returns model" if path == B else "How the industry works")}</h2><p>Operating roles · equal-sized tiles, not market shares.</p>'
             '<div class="p54-role-grid" role="group" aria-label="Illustrated operating roles">'+''.join(buttons)+'</div>'
             '<div class="p54-role-selection" aria-live="polite">'+''.join(panels)+'</div>'
             '<p class="p54-note">Interpretive watercolour · select a role to explore its context.</p></div></section>')
@@ -346,8 +349,9 @@ def economy():
         body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
     else:
         body+='<p>National accounts temporarily unavailable.</p></div></header>'
+    from .mundara_p55_intelligence import brief
     plot,proof=fiscal_charts(observations())
-    body+=plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
+    body+=plot+brief(U)+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
     return body,source+proof
 
 
