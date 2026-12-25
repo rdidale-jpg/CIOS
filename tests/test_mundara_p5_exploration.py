@@ -144,3 +144,68 @@ def test_p52_intelligence_first_compositions(native_server):
         assert b'p52-force-index"' in body
         for k in p5.FACTORS:
             assert p5.url(path,'forces',k) in Links(body).hrefs
+
+
+def test_owner_refinement_fresh_batched_force_evidence(monkeypatch, tmp_path):
+    from cios.applications.flora.research_intelligence import macro_intelligence, model
+
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER', 'local')
+    counts={'macro':0,'assessment':0}
+    original_macro=macro_intelligence.load_context
+    original_model=model.load_assessment
+
+    def read_macro():
+        counts['macro']+=1
+        return original_macro()
+
+    def read_model(*args,**kwargs):
+        counts['assessment']+=1
+        return original_model(*args,**kwargs)
+
+    monkeypatch.setattr(macro_intelligence,'load_context',read_macro)
+    monkeypatch.setattr(model,'load_assessment',read_model)
+    # Macro imports its owner loader directly; count those validations as well.
+    monkeypatch.setattr(macro_intelligence,'load_assessment',read_model)
+
+    for _ in range(2):
+        counts.update(macro=0,assessment=0)
+        body=experience.render(p5.ROOT,'forces')
+        assert 'Sources &amp; evidence' in body and 'Policy timetable' in body
+        assert counts=={'macro':1,'assessment':2},counts
+    counts.update(macro=0,assessment=0)
+    experience.render(p5.ROOT,'forces','economic')
+    assert counts=={'macro':0,'assessment':0}
+    for path in (p5.AVIATION,p5.BANKING,p5.LLOYDS):
+        counts.update(macro=0,assessment=0)
+        experience.render(path,'forces')
+        assert counts['assessment']==1,(path,counts)
+
+
+def test_owner_refinement_context_and_force_edges(native_server):
+    from cios.applications.flora import mundara_p51 as p51
+
+    for path in (p5.ROOT,*p5.CALIBRATED):
+        status,body=native_server(p5.url(path,'forces'))
+        assert status==200
+        rail=body.split(b'<aside class="p5-rail"',1)[1].split(b'</aside>',1)[0]
+        assert b'data-p5-ask' in rail and b'<details class="p5-ask"' not in rail
+        assert b'Contextual investigation preview' not in rail
+        assert b'id="p5-investigation"' in body
+        assert b'id="p5-source"' in rail
+        assert b'data-p5-open-source' in body
+        assert b'loading="lazy" decoding="async"' in body
+        index_reading=body.split(b'<main ',1)[1].split(b'</main>',1)[0]
+        for k in p5.FACTORS:
+            # Exactly one editorial link per force, not a redundant footer.
+            assert index_reading.count(f'href="{p5.url(path,"forces",k).replace("&","&amp;")}"'.encode())==1
+            route=p5.url(path,'forces',k)
+            result,detail=native_server(route)
+            assert result==200
+            reading=detail.split(b'<main ',1)[1].split(b'</main>',1)[0]
+            assert b'data-view-family="causal"' in reading
+            assert b'What to watch' in reading
+            assert b'Supporting evidence' in reading
+            assert b'data-path-role=' in reading
+            for edge,_ in p51.EDGES[route]:
+                assert edge in Links(reading).hrefs,(route,edge)

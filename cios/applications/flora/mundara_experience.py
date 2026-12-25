@@ -205,13 +205,14 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     primary = f'<nav aria-label="Primary">{nav}</nav>'
     p5_style = mundara_p5.STYLE + mundara_p51.STYLE if 'class="p5-layout"' in body else ''
     p5_script = mundara_p5.SCRIPT if p5_style else ''
+    navigation_status = mundara_p5.navigation_status() if 'id="p5-context"' in body else ''
     free = not signed_in() and not growth_url
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
     <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
     <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
-    </header><div class="frame">{body}</div>{p5_script}</body></html>"""
+    </header><div class="frame">{body}</div>{navigation_status}{p5_script}</body></html>"""
 
 
 def _warm_banner(label):

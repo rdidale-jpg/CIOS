@@ -182,7 +182,7 @@ def directory(path):
             f'<section><h2>Industry roles</h2><ul class="flow">{roles}</ul></section></section>')
 
 
-def contextual_evidence(slug):
+def contextual_evidence(slug, *, factors=None):
     """Group eligible evidence by factor, never infer a sector-wide result from a Twin."""
     from . import mundara_experience as x
     from . import mundara_twin_analysis as analysis
@@ -195,14 +195,16 @@ def contextual_evidence(slug):
             source_topics = (('Economic', 'finance'), ('Social', 'market'),
                              ('Technological', 'technology'), ('Legal', 'operations'),
                              ('Environmental', 'strategy'))
+            source_topics = tuple((factor, topic) for factor, topic in source_topics
+                                  if factors is None or factor in factors)
             seen = set()
+            try:
+                grouped = analysis.statements_by_topic('', slug, (topic for _, topic in source_topics)) if source_topics else {}
+            except (OSError, ValueError, KeyError, PermissionError):
+                grouped = {}
             for factor, topic in source_topics:
                 statements = []
-                try:
-                    eligible = analysis.statements('', slug, topic)
-                except (OSError, ValueError, KeyError, PermissionError):
-                    eligible = ()
-                for item in eligible:
+                for item in grouped.get(topic, ()):
                     # Same evidence can inform several mechanisms; present once.
                     if item.text not in seen and x.presentation.eligible(item):
                         seen.add(item.text)

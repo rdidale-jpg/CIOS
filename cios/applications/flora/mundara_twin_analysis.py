@@ -246,28 +246,42 @@ INDUSTRY_FACTS = {
 
 
 def statements(entity, sector, topic):
+    return statements_by_topic(entity, sector, (topic,))[topic]
+
+
+def statements_by_topic(entity, sector, topics):
+    """Resolve a set of perspectives from one fresh, validated owner projection.
+
+    Batching is only within this read. No cross-request memoisation, change to
+    publication eligibility, or sharing between authentication contexts.
+    """
+    topics = tuple(dict.fromkeys(topics))
     if entity == 'lloyds':
         from . import lloyds_gold as gold
         from .visual_streams import Context, current_data
         data = current_data(Context('lloyds', 'landscape'))
         all_facts = gold.facts_for(data)
-        return tuple(all_facts[key] for key in gold.FOCUS_FACTS.get(LLOYDS_FOCUS.get(topic, ''), ())
-                     if key in all_facts)
+        return {topic: tuple(all_facts[key] for key in gold.FOCUS_FACTS.get(LLOYDS_FOCUS.get(topic, ''), ())
+                             if key in all_facts) for topic in topics}
     if entity == 'easyjet':
         from . import easyjet_capabilities as air
         data = air._data()
-        return tuple(fact for key in AIRLINE_FACTS.get(topic, ()) if (fact := air.fact(data, key)))
+        return {topic: tuple(fact for key in AIRLINE_FACTS.get(topic, ()) if (fact := air.fact(data, key)))
+                for topic in topics}
     if not entity and sector in INDUSTRY_FACTS:
         from .research_intelligence import model, source_import
         data = model.load_assessment(sector)
         if source_import.working_restricted(data):
-            return ()
-        selected = INDUSTRY_FACTS[sector].get(topic, ())
-        return tuple(item for claim in data['claims'] if claim['id'] in selected
-                     and claim['asset_id'] == data['industry_twin_id']
-                     and (item := presentation.claim_view(data, claim)) is not None
-                     and presentation.eligible(item))
-    return ()
+            return {topic: () for topic in topics}
+        selected = {topic: INDUSTRY_FACTS[sector].get(topic, ()) for topic in topics}
+        ids = {key for values in selected.values() for key in values}
+        facts = {claim['id']: item for claim in data['claims'] if claim['id'] in ids
+                 and claim['asset_id'] == data['industry_twin_id']
+                 and (item := presentation.claim_view(data, claim)) is not None
+                 and presentation.eligible(item)}
+        return {topic: tuple(item for key, item in facts.items() if key in selected[topic])
+                for topic in topics}
+    return {topic: () for topic in topics}
 
 
 def organisation_evidence(entity, topic, *, include_r2=False, identifiers=None):
