@@ -1027,6 +1027,10 @@ def render(path, view='landscape', topic=None):
                 + executive.chart + mundara_p55_intelligence.brief(path)
                 + mundara_p55_intelligence.reference_measures(path) + main)
         p5_evidence += executive.proof
+    p58_inside = view == 'inside' and topic is None and place.parent == ROOT and not place.enterprise
+    if p58_inside:
+        from . import mundara_p58
+        main = mundara_p58.industry_inside(path, place) + main
     if view == 'landscape' and topic is None and path != ROOT and not p55_overview:
         main += mundara_p55_intelligence.brief(path)
     if not signed_in():
@@ -1042,12 +1046,12 @@ def render(path, view='landscape', topic=None):
             subject = f'<h2>{e(title)}</h2>' if topic is not None and title != place.title else ''
         if topic is None:
             opening = mundara_free.opening(path, view)
-            if (path, view) not in {(AVIATION, 'landscape'), (AVIATION, 'inside'), (BANKING, 'landscape'), (BANKING, 'inside'), (connected.GOV, 'inside')}:
+            if not p58_inside and (path, view) not in {(AVIATION, 'landscape'), (AVIATION, 'inside'), (BANKING, 'landscape'), (BANKING, 'inside'), (connected.GOV, 'inside')}:
                 main = main + opening if p55_overview else opening + main
         # Public perspectives start with the intelligence, not a collection
         # of extra navigation. Deep-link selectors remain valid in the router.
         identity = mundara_p41.industry_header(path, place, '', '')
-        if p55_overview:
+        if p55_overview or p58_inside:
             identity = ''
         return _document(place.title, identity +
                          mundara_p5.rail(path,view,topic,subject+main+desk,p5_evidence),
@@ -1069,7 +1073,7 @@ def render(path, view='landscape', topic=None):
     if view in {'landscape', 'forces', 'inside'}:
         # Retain authorised evidence and actions, using the same return navigation.
         identity = mundara_p41.industry_header(path, place, '', '')
-        if p55_overview:
+        if p55_overview or p58_inside:
             identity = ''
         return _document(place.title, identity + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
     body = f"""{heading}<div class="shell">

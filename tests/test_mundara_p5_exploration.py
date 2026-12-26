@@ -538,3 +538,52 @@ def test_p571_owned_register_delivery_recovers_three_native_overviews(native_ser
         assert 'The selected evidence is currently unavailable' not in body
         assert all(experience.visitor_link(link) for link in Links(raw).hrefs)
     assert native_server(p5.BANKING+'?view=opportunities')[0] == 403
+
+
+def test_p58_industry_ecosystems_and_partial_profiles(native_server):
+    from cios.applications.flora import mundara_p53 as p53, mundara_p54 as p54
+    from cios.applications.flora import mundara_p58 as p58, mundara_p41 as p41
+    for parent in p54.ROLE_MOSAICS:
+        status, body = native_server(p5.url(parent, 'inside'))
+        assert status == 200 and body.count(b'aria-label="Industry ecosystem"') == 1, parent
+        assert body.count(b'class="p58-role"') == 4
+        assert p5.url(parent, 'landscape', 'enterprises') in Links(body).hrefs
+        assert all(experience.visitor_link(link) for link in Links(body).hrefs)
+        anchor = parent+'/'+p41.ANCHORS[parent.rsplit('/',1)[-1]][0]
+        assert anchor in Links(body).hrefs
+    # All exact retained claims must resolve through the actual owner projection
+    # in the clean release-snapshot environment, not fabricated fixtures.
+    for path, (_, parent, _, relationships) in p58.NEW_PROFILES.items():
+        rows, lines = p53.evidence(p53.PROFILES[path])
+        assert {row['id'] for row in rows} == {identifier for _, identifier in relationships}, path
+        assert not lines
+        _, directory = native_server(p5.url(parent,'landscape','enterprises'))
+        assert path in Links(directory).hrefs
+        for view in ('landscape','inside','forces'):
+            status, body = native_server(p5.url(path,view))
+            assert status == 200 and b'Scoped research profile' in body
+            assert rows[0]['revision'].encode() in body
+            assert all(experience.visitor_link(link) for link in Links(body).hrefs)
+        assert native_server(path+'?view=opportunities')[0] == 403
+    _, telecom = native_server(p5.url(p58.C,'landscape','enterprises'))
+    for key in p58.TELECOM_SUPPORT:
+        assert p58.T+'/'+key in Links(telecom).hrefs
+        assert p58.C+'/'+key not in Links(telecom).hrefs
+
+
+def test_p58_scoped_disclosure_withdrawal(native_server):
+    from cios.applications.flora import mundara_p58 as p58, mundara_r2_services as services
+    from tests.test_mundara_intelligence_delivery import owned
+    document = services.DOCUMENTS['r2-service-equal-hmrc']
+    path = p58.G+'/hmrc'
+    directory = p5.url(p58.G,'landscape','enterprises')
+    inside = p5.url(p58.G,'inside')
+    owned([{'url':document[1],'sha256':document[6],'lifecycle':'current'}])
+    assert path in Links(native_server(directory)[1]).hrefs
+    assert path in Links(native_server(inside)[1]).hrefs
+    assert document[6].encode() in native_server(path)[1]
+    owned([{'url':document[1],'sha256':document[6],'lifecycle':'withdrawn'}])
+    assert path not in Links(native_server(directory)[1]).hrefs
+    assert path not in Links(native_server(inside)[1]).hrefs
+    body = native_server(path)[1]
+    assert b'No eligible scoped evidence' in body and document[6].encode() not in body

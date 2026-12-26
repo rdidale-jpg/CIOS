@@ -23,7 +23,8 @@ class Profile:
 
     @property
     def art(self):
-        return 'warm-banking' if self.parent == B else 'aviation'
+        return {B:'warm-banking', A:'aviation', ROOT+'/central-government':'warm-government',
+                ROOT+'/energy':'energy'}.get(self.parent, 'warm-technology')
 
 
 PROFILES = {
@@ -44,6 +45,10 @@ PROFILES = {
         ('oracle','r2-platform-oracle-heathrow-case'))),
 }
 
+from . import mundara_p58
+PROFILES.update({path: Profile(name, parent, group, relationships)
+                 for path, (name, parent, group, relationships) in mundara_p58.NEW_PROFILES.items()})
+
 # Questions are analytical follow-ups to the exact eligible disclosure, not
 # assertions of a new programme or an invitation to buy.
 WATCH = {
@@ -60,6 +65,8 @@ WATCH = {
 
 PENDING = {B: ('Monzo','Starling','Coventry Building Society'),
            A: ('Ryanair','Jet2','Virgin Atlantic','Wizz Air')}
+for _parent, _names in mundara_p58.PENDING.items():
+    PENDING[_parent] = PENDING.get(_parent, ()) + _names
 
 
 def evidence(profile):
@@ -74,9 +81,24 @@ def evidence(profile):
     return records, lines
 
 
+def scoped_evidence_many(paths):
+    """Batch the P5.8 crosswalk against one existing current Source snapshot."""
+    from .mundara_twin_evidence import published_evidence_many
+    selected = {path: PROFILES[path] for path in paths if path in mundara_p58.NEW_PROFILES}
+    with public_read():
+        projected = published_evidence_many(
+            (provider for profile in selected.values() for provider, _ in profile.relationships),
+            include_r2=True)
+    return {path: ([row for provider, identifier in profile.relationships
+                    for row in projected.get(provider, ()) if row['id'] == identifier], ())
+            for path, profile in selected.items()}
+
+
 def available(parent):
-    return [(path, profile, records, lines) for path, profile in PROFILES.items() if profile.parent == parent
-            for records, lines in (evidence(profile),) if records or lines]
+    selected = {path: profile for path, profile in PROFILES.items() if profile.parent == parent}
+    scoped = scoped_evidence_many(selected)
+    return [(path, profile, records, lines) for path, profile in selected.items()
+            for records, lines in (scoped[path] if path in scoped else evidence(profile),) if records or lines]
 
 
 def directory_cards(parent):
@@ -120,6 +142,8 @@ def render(path, view):
     from . import mundara_p51 as p51, mundara_p5 as p5, mundara_experience as x
     profile = PROFILES[path]
     records, lines = evidence(profile)
+    if path in mundara_p58.NEW_PROFILES:
+        return mundara_p58.scoped_profile(path, view, profile, records)
     parent = profile.parent
     banking = parent == B
     parent_topics = (('funding-lending','Funding and lending'),('payments-settlement','Payments and settlement'),
