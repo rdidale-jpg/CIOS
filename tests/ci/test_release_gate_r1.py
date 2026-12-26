@@ -56,6 +56,19 @@ class ReleaseGateTests(unittest.TestCase):
         with self.assertRaisesRegex(gate.Blocked, 'Wait expired'):
             gate.wait_for(lambda: self.evaluate(runs=[]), 0)
 
+    def test_wait_allows_reconciliation_beyond_old_limit_but_stays_bounded(self):
+        # The 85-minute observation budget is not a pass or a retry of a failed job.
+        with patch.object(gate.time, 'monotonic', side_effect=[0, 2401, 2401, 5100]), \
+                patch.object(gate.time, 'sleep') as sleeper:
+            with self.assertRaisesRegex(gate.Blocked, 'Wait expired'):
+                gate.wait_for(lambda: self.evaluate(runs=[]), 5100)
+            sleeper.assert_called_once_with(30)
+        with patch.object(gate.time, 'monotonic', side_effect=[0, 5100]), \
+                patch.object(gate.time, 'sleep') as sleeper:
+            with self.assertRaisesRegex(gate.Blocked, 'Wait expired'):
+                gate.wait_for(lambda: self.evaluate(runs=[]), 99999)
+            sleeper.assert_not_called()
+
     def test_missing_duplicate_or_skipped_job(self):
         for jobs in (self.jobs[:1], self.jobs + self.jobs, [dict(self.jobs[0], conclusion='skipped'), self.jobs[1]]):
             with self.subTest(jobs=jobs), self.assertRaises(gate.Blocked):

@@ -93,7 +93,7 @@ def assert_owner_compatible(root,path,expected):
         # the precisely pinned partitioned workflow, never a wildcard exception.
         assert sha256(ie1).hexdigest() == 'ee965b5d69b0f38ed9ce17fec62df285af1e04c7558faf4c61aba4ba86b46f45'
         r1 = 'f09dffbfb1c01b95779c1745f8b9cf08e3da3731e758d60230363f69bf285fa5'
-        assert actual in {approved, extended, added, diagnostic, ie1} or sha256(actual).hexdigest() in {r1, '8c841295bbe764bf0bfd69dd29ac9c540e5302c4d554c0a318266b8a407ec0b0'}, 'Unreviewed validation workflow change'
+        assert actual in {approved, extended, added, diagnostic, ie1} or sha256(actual).hexdigest() in {r1, '8c841295bbe764bf0bfd69dd29ac9c540e5302c4d554c0a318266b8a407ec0b0', '4615ac7a764e2870c63314e7161473583ea372ef5b08a61e472c2c17835b11af'}, 'Unreviewed validation workflow change'
         return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution

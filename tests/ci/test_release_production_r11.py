@@ -357,8 +357,10 @@ class TransportAndTriggerProof(unittest.TestCase):
         self.assertIn(trigger, gate)
         self.assertNotIn(b'ready_for_review', flora)
         self.assertNotIn(b'edited', flora.split(b'  push:')[0])
-        self.assertEqual(hashlib.sha256(flora).hexdigest(), '8c841295bbe764bf0bfd69dd29ac9c540e5302c4d554c0a318266b8a407ec0b0')
+        self.assertEqual(hashlib.sha256(flora).hexdigest(), '4615ac7a764e2870c63314e7161473583ea372ef5b08a61e472c2c17835b11af')
         self.assertIn(b'8c841295bbe764bf0bfd69dd29ac9c540e5302c4d554c0a318266b8a407ec0b0',
+                      (root / 'tests/flora_f2_owner_contract.py').read_bytes())
+        self.assertIn(b'4615ac7a764e2870c63314e7161473583ea372ef5b08a61e472c2c17835b11af',
                       (root / 'tests/flora_f2_owner_contract.py').read_bytes())
 
     def test_artifact_exact_digest_and_contents(self):
