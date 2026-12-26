@@ -461,6 +461,11 @@ def test_p57_executive_overviews_and_reporting_basis(native_server):
         assert body.count('id="intelligence-brief"') == 1
         mosaic = 'class="p54-treemap"' if path.startswith(p5.ROOT+'?') else 'class="p54-role-patchwork"'
         assert body.index('class="p57-executive"') < body.index(mosaic)
+        if path.startswith(p5.ROOT+'?'):
+            assert body.count('class="p55-economy-panorama"') == 1
+            header = body.split('class="p54-econ-head p57-country-head p51-lead"',1)[1].split('</header>',1)[0]
+            assert 'class="p55-economy-panorama"' in header
+            assert body.index('class="p55-economy-panorama"') < body.index('class="p57-executive"')
         assert all(experience.visitor_link(link) for link in Links(raw).hrefs)
     _, raw = native_server(p5.ROOT+'/telecommunications')
     assert b'not a common denominator or total telecom market' in raw.lower()

@@ -374,13 +374,16 @@ def economy():
                          f' · series J5II; 2025 calendar-year flow, public sector excluding public sector banks.'
                          f'<br>Reviewed revision <code>{esc(src["original_sha256"])}</code></p>')
     executive=replace(executive,proof=source+borrowing_proof)
-    body=('<div class="p54-economy"><header class="p54-econ-head p57-country-head" data-composition="country">'
+    artwork=('<figure class="p55-economy-panorama"><img src="/mundara/art/p55-economy-panorama" alt="Interpretive watercolour of the British economy" width="1938" height="812" loading="eager" decoding="async"></figure>'
+             if reviewed else '')
+    lead_class=' p51-lead' if artwork else ''
+    body=(f'<div class="p54-economy"><header class="p54-econ-head p57-country-head{lead_class}" data-composition="country">'
           '<div><p class="kicker">United Kingdom</p><h1>The UK economy</h1>'
-          f'<h2>{esc(executive.headline)}</h2><p>{esc(executive.copy)}</p></div></header>')
+          f'<h2>{esc(executive.headline)}</h2><p>{esc(executive.copy)}</p></div>'
+          +artwork+'</header>')
     body+=mundara_p57.strip(executive)
     if reviewed:
         year=data['year']
-        body+='<figure class="p55-economy-panorama"><img src="/mundara/art/p55-economy-panorama" alt="Interpretive watercolour of the British economy" width="1938" height="812" loading="eager" decoding="async"></figure>'
         body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
     from .mundara_p55_intelligence import brief
     body+=brief(U)+plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'

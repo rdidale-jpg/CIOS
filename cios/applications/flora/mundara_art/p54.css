@@ -134,7 +134,7 @@
 /* P5.5 atlas: the paper map is deliberately taller than the landscape first viewport.
    Small visible industry chips retain a separate generous focus and touch target. */
 @media(min-width:851px){
-  .p54-news .p54-news-layout{grid-template-columns:minmax(0,3fr) minmax(210px,1fr);gap:clamp(16px,2vw,32px)}
+  .p54-news .p54-news-layout{grid-template-columns:minmax(0,27fr) minmax(230px,13fr);gap:clamp(16px,2vw,32px)}
   .p54-news .p54-atlas-art,.p54-news .p54-atlas figcaption{max-width:none}
 }
 .p54-news .p54-map-labels a,
@@ -145,8 +145,8 @@
 @media print{.p54-news .p54-atlas-art{max-width:480px}}
 
 /* P5.5: painted GVA districts preserve the geometry and controls of P5.4. */
-.p54-economy .p55-economy-panorama{margin:0 0 18px;border-radius:4px;overflow:hidden}
-.p54-economy .p55-economy-panorama img{display:block;width:100%;height:clamp(120px,17vw,216px);object-fit:cover;object-position:center}
+.p54-economy .p55-economy-panorama{margin:0;min-width:0;overflow:hidden;border-radius:4px}
+.p54-economy .p55-economy-panorama img{display:block;width:100%;height:clamp(145px,19vw,180px);object-fit:cover;object-position:center 46%}
 .p54-economy .p54-econ-grid{grid-template-columns:minmax(0,1fr)}
 .p54-economy .p54-group-key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .p54-tree-tile .p55-gva-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
@@ -254,4 +254,29 @@
 @media(max-width:620px){
   .p57-chart-row{grid-template-columns:minmax(80px,1fr) minmax(40px,1.1fr) minmax(53px,auto);gap:7px}
   .p57-executive .p51-measures>div{padding:10px 12px}
+}
+
+/* P5.7.2: preserve a readable headline alongside its separate reported metric.
+   Wrap the metric as a unit instead of allowing its basis to consume the title. */
+.p54-news .p54-news-item.p54-compact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.p54-news .p54-news-item.p54-compact>div:first-child{flex:1 1 14rem;min-width:0}
+.p54-news .p54-news-item.p54-compact>.p54-compact-stat{flex:0 1 8rem;min-width:0;max-width:100%;text-align:left}
+.p54-news .p54-news-item.p54-compact time,
+.p54-news .p54-news-item.p54-compact h3,
+.p54-news .p54-news-item.p54-compact .p54-story-links{overflow-wrap:break-word;word-break:normal}
+.p54-news .p54-compact-stat small{overflow-wrap:break-word;word-break:normal}
+/* Use the approved industry header grid for the national panorama as well. */
+.p54-economy .p57-country-head.p51-lead{display:grid;align-items:center;padding:0 0 16px;margin:0 0 18px}
+.p54-economy .p57-country-head>div{min-width:0}
+.p54-economy .p57-country-head h2{font-size:clamp(1.7rem,2.8vw,2.6rem);letter-spacing:-.025em}
+@media(max-width:850px){.p54-economy .p55-economy-panorama img{height:145px}}
+@media(max-width:600px){.p54-economy .p55-economy-panorama img{height:120px}}
+@media print{
+  /* Keep a distinct, readable print desk even when screen-width rules apply. */
+  .p54-news .p54-news-layout{grid-template-columns:minmax(0,27fr) minmax(230px,13fr)}
+  .p54-news .p54-atlas-art,.p54-news .p54-atlas figcaption{max-width:432px}
+  .p54-news .p54-news-item.p54-compact{display:block;break-inside:avoid}
+  .p54-news .p54-news-item.p54-compact>.p54-compact-stat{margin-top:8px;max-width:none}
+  .p54-economy .p57-country-head.p51-lead{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);break-inside:avoid}
+  .p54-economy .p55-economy-panorama img{height:120px}
 }

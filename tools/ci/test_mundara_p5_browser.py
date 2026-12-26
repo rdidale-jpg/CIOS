@@ -391,8 +391,37 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                         assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']
                         box=atlas.bounding_box()
                         layout=page.locator('.p54-news-layout').bounding_box()
+                        gap=page.locator('.p54-news-layout').evaluate('el=>parseFloat(getComputedStyle(el).columnGap)')
+                        # 90% of the old 75% map allocation; give the desk the reclaimed width.
+                        usable=layout['width']-gap
+                        assert abs(box['width']-min(usable*.675,usable-230))<2, (width, box, layout)
                         assert box['width']>layout['width']*.65, (width, box, layout)
                         assert box['y']+box['height']>height, (width, box)
+                    # Owner's Safari PDF showed the eligible values pushing these headlines
+                    # into a one-character column. Require both readable blocks and links.
+                    stories=page.locator('.p54-news-item.p54-compact:has(.p54-compact-stat)')
+                    assert stories.count()>=2
+                    assert stories.filter(has_text='Services led UK growth').count()==1
+                    assert stories.filter(has_text='National Grid increased investment').count()==1
+                    def readable_stories(*, printing=False):
+                        for article in stories.all():
+                            headline=article.locator(':scope > div').first
+                            stat=article.locator('.p54-compact-stat')
+                            outer, text_box, metric_box=(el.bounding_box() for el in (article,headline,stat))
+                            assert text_box['width']>=min(196,outer['width']-24), (width,outer,text_box)
+                            assert metric_box['x']+metric_box['width']<=outer['x']+outer['width']+1
+                            stacked=metric_box['y']>=text_box['y']+text_box['height']-1
+                            adjacent=metric_box['x']>=text_box['x']+text_box['width']-1
+                            assert stacked or adjacent, (width,text_box,metric_box)
+                            assert not printing or stacked, (width,text_box,metric_box)
+                            assert headline.locator('h3 a').is_visible()
+                            assert headline.locator('.p54-story-links a').is_visible()
+                            assert stat.locator('.p54-headline-stat').is_visible()
+                            assert stat.locator('small').is_visible()
+                    readable_stories()
+                    page.emulate_media(media='print')
+                    readable_stories(printing=True)
+                    page.emulate_media(media='screen')
                     labels=page.locator('.p54-map-labels a')
                     assert labels.count()==len(warm.GALLERY_TARGETS)
                     assert set(labels.locator('.p55-map-chip').all_text_contents())==set(p54.ATLAS_LABELS.values())
@@ -428,6 +457,19 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     go(p5.url(p5.ROOT,'landscape','economy'))
                     mosaic=page.locator('.p54-treemap')
                     assert mosaic.count()==1
+                    national_head=page.locator('.p57-country-head')
+                    national_art=national_head.locator('.p55-economy-panorama img')
+                    assert national_art.count()==1
+                    assert national_art.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                    headline=national_head.locator('h2').bounding_box()
+                    artwork=national_art.bounding_box()
+                    assert artwork['x']>headline['x'] and artwork['y']<headline['y']+headline['height']
+                    strip=page.locator('.p57-executive').bounding_box()
+                    mosaic_box=mosaic.bounding_box()
+                    assert strip['y']>=artwork['y']+artwork['height']-1
+                    assert mosaic_box['y']>strip['y']+strip['height']-1
+                    if width>850:
+                        assert mosaic_box['y']<height, (width,height,mosaic_box)
                     data=mosaic.locator('button').evaluate_all("""bs=>bs.map(b=>({sic:b.dataset.p54Choice,weight:+b.dataset.weight,area:parseFloat(b.style.width)*parseFloat(b.style.height)/10000,bg:getComputedStyle(b).backgroundColor}))""")
                     assert {b['sic']:b['weight'] for b in data}==expected_weights
                     assert len({b['bg'] for b in data})>4
