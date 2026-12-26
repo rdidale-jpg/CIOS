@@ -46,12 +46,14 @@ PROFILES = {
         ('oracle','r2-platform-oracle-heathrow-case'))),
 }
 
-from . import mundara_p58, mundara_p59, mundara_p59_evidence
+from . import mundara_p58, mundara_p59, mundara_p59_evidence, mundara_p510, mundara_p510_evidence
 PROFILES.update({path: Profile(name, parent, group, relationships,
                      direct=path.rsplit('/', 1)[-1] if path.rsplit('/', 1)[-1] in mundara_p59_evidence.ORGANISATION_SOURCES else '')
                  for path, (name, parent, group, relationships) in mundara_p58.NEW_PROFILES.items()})
 PROFILES.update({path: Profile(name,parent,group,direct=direct,growth=growth)
                  for path,(name,parent,group,direct,growth) in mundara_p59.NEW_PROFILES.items()})
+PROFILES.update({path: Profile(name,parent,group,direct=direct)
+                 for path,(name,parent,group,direct) in mundara_p510.NEW_PROFILES.items()})
 
 # Questions are analytical follow-ups to the exact eligible disclosure, not
 # assertions of a new programme or an invitation to buy.
@@ -70,18 +72,18 @@ WATCH = {
 PENDING = {B: ('Monzo','Starling','Coventry Building Society'),
            A: ('Ryanair','Jet2','Virgin Atlantic','Wizz Air')}
 for _parent, _names in mundara_p58.PENDING.items():
-    PENDING[_parent] = PENDING.get(_parent, ()) + tuple(name for name in _names if name not in mundara_p59.REPLACED_CANDIDATES)
-PENDING = {parent: tuple(name for name in names if name not in mundara_p59.REPLACED_CANDIDATES)
+    PENDING[_parent] = PENDING.get(_parent, ()) + tuple(name for name in _names if name not in mundara_p59.REPLACED_CANDIDATES and name != 'Pay.UK')
+PENDING = {parent: tuple(name for name in names if name not in mundara_p59.REPLACED_CANDIDATES and name != 'Pay.UK')
            for parent, names in PENDING.items()}
 
 
 def _direct_rows(profile, rows):
     # A new scoped route cannot inherit an unrelated projection just because a
     # slug matches. Existing five banking direct profiles retain their owner.
-    keys = mundara_p59_evidence.ORGANISATION_SOURCES.get(profile.direct, ())
-    if not keys:
+    identifiers = {row[0] for batch in (mundara_p59_evidence, mundara_p510_evidence)
+                   for key in batch.ORGANISATION_SOURCES.get(profile.direct, ()) for row in batch.ROWS[key]}
+    if not identifiers:
         return list(rows)
-    identifiers = {row[0] for key in keys for row in mundara_p59_evidence.ROWS[key]}
     return [row for row in rows if row['id'] in identifiers]
 
 
@@ -105,7 +107,7 @@ def scoped_evidence_many(paths):
     from .mundara_twin_evidence import published_evidence_many
     from .mundara_growth_evidence import published_records
     selected = {path: PROFILES[path] for path in paths
-                if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES}
+                if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES or path in mundara_p510.NEW_PROFILES}
     with public_read():
         direct = published_evidence_many(profile.direct for profile in selected.values() if profile.direct)
         projected = published_evidence_many(
@@ -172,7 +174,7 @@ def render(path, view):
     from . import mundara_p51 as p51, mundara_p5 as p5, mundara_experience as x
     profile = PROFILES[path]
     records, lines = evidence(profile)
-    if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES:
+    if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES or path in mundara_p510.NEW_PROFILES:
         return mundara_p58.scoped_profile(path, view, profile, records)
     parent = profile.parent
     banking = parent == B

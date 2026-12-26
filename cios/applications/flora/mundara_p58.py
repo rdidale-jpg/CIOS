@@ -144,6 +144,20 @@ for _parent, _roles in _EXPANSION.items():
     LENSES[_parent] = tuple((logic, tuple(dict.fromkeys(tuple(_parent+'/'+slug for slug in extra) + paths)), topics)
                            for (logic, paths, topics), extra in zip(LENSES[_parent], _roles))
 
+# Additional strictly admitted operating-role contributors. Wider adjacent roles
+# are explored in the directory, not treated as core mechanisms.
+_P510_CORE = {
+    B: ((), (), ('pay-uk',), ()),
+    A: ((), (), ('menzies',), ()),
+    G: ((), ('met-office',), (), ()),
+    E: ((), ('national-gas', 'cadent'), (), ()),
+    C: ((), ('nexfibre',), ('giffgaff',), ()),
+}
+for _parent, _roles in _P510_CORE.items():
+    LENSES[_parent] = tuple((logic, tuple(dict.fromkeys(paths + tuple(_parent+'/'+slug for slug in extra))), topics)
+                           for (logic, paths, topics), extra in zip(LENSES[_parent], _roles))
+
+
 def _link(path, label):
     return f'<a href="{e(path, quote=True)}">{e(label)}</a>'
 
@@ -151,6 +165,8 @@ def _link(path, label):
 def ecosystem(path):
     """Show the existing operating-role vocabulary with current contributor links."""
     from . import mundara_p54 as p54, mundara_p55_intelligence as brief, mundara_p5 as p5
+    from .mundara_p510 import SCOPES
+    scope_note = SCOPES[path.rsplit('/', 1)[-1]][1]
     observations = brief.collect(path)
     by_path = {}
     for item in observations:
@@ -190,8 +206,9 @@ def ecosystem(path):
         cards.append(f'<article class="p58-role"><h3>{e(label)}</h3><p>{e(logic)}</p>'+links+reading+mechanism+'</article>')
     return ('<section class="p54-p58-ecosystem" aria-label="Industry ecosystem"><h2>Inside the industry ecosystem</h2>'
             '<p>Follow the operating roles, then explore the enterprises and their evidence. The mechanisms are analytical; disclosures apply only to their stated scope.</p>'
+            f'<p>{e(scope_note)}</p>'
             '<div class="p58-role-grid">'+''.join(cards)+'</div><p>'
-            +p5.link(path,'landscape','enterprises',text='Explore the full enterprise directory →')+'</p></section>')
+            +p5.link(path,'landscape','enterprises',text='Explore the full enterprise directory and wider operating roles →')+'</p></section>')
 
 
 def industry_inside(path, place):
