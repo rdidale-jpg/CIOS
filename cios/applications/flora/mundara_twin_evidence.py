@@ -188,3 +188,21 @@ def _published_source(key, current, batch=None):
         'metrics': [{'label': label, 'value': value, 'unit': unit} for label, value, unit in metrics],
     } for identifier, topic, heading, summary, perimeter, locator, metrics
         in _ROWS.get(key, ()) + batch.ROWS.get(key, ()))
+
+
+def industry_overview_evidence(industry):
+    """Read only the exact current official revisions selected for executive views.
+
+    An existing owned lifecycle supersedes the release snapshot. Never repair,
+    initialise or bypass it, or fold these sector records into enterprise Twins.
+    """
+    from . import mundara_overview_evidence as overview
+    current = current_revisions(published=_RELEASE_REVISIONS)
+    rows = []
+    for key in overview.INDUSTRY_SOURCES.get(industry, ()):
+        document = overview.DOCUMENTS[key]
+        # Ambiguous current revisions for the same locator fail closed.
+        if {digest for url, digest in current if url == document[1]} != {document[6]}:
+            continue
+        rows.extend(_published_source(key, current, overview))
+    return tuple(rows)

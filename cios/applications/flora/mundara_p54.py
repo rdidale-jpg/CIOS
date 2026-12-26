@@ -361,16 +361,28 @@ def economy():
     from .mundara_fiscal import observations
     data=visual_v2.basis()
     source='<p>Pinned native national-accounts extract; original source file bytes were not archived. This is retained reviewed presentation data, not a new Source admission.</p><ul>'+''.join('<li>'+x._link(row['url'],row['title'])+' · '+esc(row.get('publication_date') or 'Publication date not retained')+' · '+esc(row.get('locator',''))+'<br>'+esc(row.get('limitation',''))+'</li>' for row in data['sources'])+'</ul>'
-    body='<div class="p54-economy"><header class="p54-econ-head" data-composition="country"><div><p class="kicker">United Kingdom</p><h1>The UK economy</h1>'
-    if agenda.fingerprint(data)==agenda._pins().get('existing_economy'):
-        growth=data['growth'];year=data['year']
-        body+=f'<div class="p54-big">{esc(data["display_total"])}</div><p>{esc(year)} UK GVA · current basic prices</p></div><div class="p54-growth"><p class="kicker">Real GDP</p><div class="p54-big">{growth["value_pct"]:.1f}%</div><small>{esc(growth["period"])} vs {esc(growth["comparison"])}</small></div></header>'
+    from . import mundara_p57
+    from dataclasses import replace
+    reviewed=agenda.fingerprint(data)==agenda._pins().get('existing_economy')
+    fiscal=observations()
+    plot,proof=fiscal_charts(fiscal)
+    executive=mundara_p57.country(data,reviewed,fiscal)
+    borrowing_proof=''
+    if 'deficit' in fiscal:
+        _, src=fiscal['deficit']
+        borrowing_proof=(f'<p>{x._link(src["url"],src["title"])} · {esc(src["publication_date"])}'
+                         f' · series J5II; 2025 calendar-year flow, public sector excluding public sector banks.'
+                         f'<br>Reviewed revision <code>{esc(src["original_sha256"])}</code></p>')
+    executive=replace(executive,proof=source+borrowing_proof)
+    body=('<div class="p54-economy"><header class="p54-econ-head p57-country-head" data-composition="country">'
+          '<div><p class="kicker">United Kingdom</p><h1>The UK economy</h1>'
+          f'<h2>{esc(executive.headline)}</h2><p>{esc(executive.copy)}</p></div></header>')
+    body+=mundara_p57.strip(executive)
+    if reviewed:
+        year=data['year']
         body+='<figure class="p55-economy-panorama"><img src="/mundara/art/p55-economy-panorama" alt="Interpretive watercolour of the British economy" width="1938" height="812" loading="eager" decoding="async"></figure>'
         body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
-    else:
-        body+='<p>National accounts temporarily unavailable.</p></div></header>'
     from .mundara_p55_intelligence import brief
-    plot,proof=fiscal_charts(observations())
     body+=brief(U)+plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
     return body,source+proof
 

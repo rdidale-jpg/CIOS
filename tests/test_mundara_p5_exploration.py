@@ -436,3 +436,73 @@ def test_p56_role_journeys_and_profile_maturity(native_server):
     _, banking = native_server(p5.url(p5.BANKING,'landscape','enterprises'))
     assert b'Partial profile' in banking and b'Building societies' in banking
     assert b'Payments and settlement infrastructure' in banking
+
+
+def test_p57_executive_overviews_and_reporting_basis(native_server):
+    values = {
+        p5.url(p5.ROOT,'landscape','economy'): ('Output grew. Borrowing persists.', ('£2.62tn', '0.7%', '£151.6bn')),
+        p5.BANKING: ('Major banks remain resilient. Returns eased.', ('14.1%', '143%', '15.9%')),
+        p5.AVIATION: ('High revenue. Thin margins.', ('$1.165tn', '$23bn', '2.0%')),
+        p5.ROOT+'/central-government': ('Departmental spending rises. Health leads.', ('£639.9bn', '+7.4%', '£12.7bn')),
+        p5.ROOT+'/technology': ('Digital output outpaces the wider economy.', ('£177.2bn', '3.3%', '1.1%')),
+        p5.ROOT+'/energy': ('Gas leads RIIO-3 network funding.', ('£28.1bn', '£10.3bn', '£17.8bn')),
+        p5.ROOT+'/telecommunications': ('Fibre is widespread. Take-up is the test.', ('84%', '51%', '13.9m')),
+    }
+    for path, (headline, nums) in values.items():
+        status, raw = native_server(path)
+        body = raw.decode()
+        assert status == 200, path
+        assert body.count('class="p57-executive"') == 1, path
+        strip = body.split('class="p57-executive"',1)[1].split('</section>',1)[0]
+        assert headline in body.split('class="p57-executive"',1)[0], path
+        assert all(v in strip for v in nums), (path,strip)
+        assert strip.count('<strong>') >= 3 and 'Sources, periods and reporting basis' in strip
+        assert 'Back a screen' in body and 'UK home' in body
+        assert body.count('id="intelligence-brief"') == 1
+        mosaic = 'class="p54-treemap"' if path.startswith(p5.ROOT+'?') else 'class="p54-role-patchwork"'
+        assert body.index('class="p57-executive"') < body.index(mosaic)
+        assert all(experience.visitor_link(link) for link in Links(raw).hrefs)
+    _, raw = native_server(p5.ROOT+'/telecommunications')
+    assert b'not a common denominator or total telecom market' in raw.lower()
+    _, raw = native_server(p5.ROOT+'/technology')
+    assert b'includes telecoms and media' in raw
+    _, raw = native_server(p5.ROOT+'/energy')
+    assert b'Not all UK energy activity' in raw
+
+
+def test_p57_exact_primary_sources_withdraw_and_ambiguity(native_server):
+    from cios.applications.flora import mundara_overview_evidence as source
+    from cios.applications.flora import mundara_p57 as p57, mundara_twin_evidence as evidence
+    from tests.test_mundara_intelligence_delivery import owned
+    for sector, keys in source.INDUSTRY_SOURCES.items():
+        assert len(keys) == 1
+        doc = source.DOCUMENTS[keys[0]]
+        record = {'url':doc[1], 'sha256':doc[6], 'lifecycle':'current'}
+        owned([record])
+        result = p57.industry(sector)
+        assert len(result.stats) == 3 and doc[6] in result.proof
+        rows = evidence.industry_overview_evidence(sector)
+        assert len(rows)==1 and rows[0]['revision']==doc[6]
+        assert not p57._industry_record(sector, rows+rows).stats
+        path = p5.ROOT+'/'+sector
+        _, raw = native_server(path)
+        assert result.headline.encode() in raw and doc[6].encode() in raw
+        for state in ('withdrawn', 'superseded'):
+            owned([{**record, 'lifecycle':state}])
+            assert not p57.industry(sector).stats
+            status, body = native_server(path)
+            assert status==200 and result.headline.encode() not in body and doc[6].encode() not in body
+            assert b'The selected evidence is currently unavailable' in body
+            assert b'class="p54-role-patchwork"' in body
+        owned([record, {**record, 'sha256':'a'*64}])
+        assert not p57.industry(sector).stats
+        owned([])
+        assert not p57.industry(sector).stats
+
+
+def test_p57_no_unverified_aviation_headline():
+    from cios.applications.flora import mundara_p57 as p57
+    from types import SimpleNamespace
+    assert not p57.aviation(()).stats
+    assert 'Thin margins' not in p57.aviation(()).headline
+    assert not p57.aviation((SimpleNamespace(text='USD1.165trn, net profit USD23bn and 2.0% net margin'),)).stats

@@ -1020,9 +1020,13 @@ def render(path, view='landscape', topic=None):
     # Keep the existing evidence and route owner for the remaining industry roots.
     p55_overview = view == 'landscape' and topic is None and place.parent == ROOT and not place.enterprise
     if p55_overview:
-        from . import mundara_p54
-        main = (mundara_p55_intelligence.reference_measures(path) + mundara_p54.role_mosaic(path)
-                + mundara_p55_intelligence.brief(path) + main)
+        from . import mundara_p54, mundara_p57
+        executive = mundara_p57.industry(path.rsplit('/', 1)[-1])
+        main = (mundara_p51.lead(place.title, executive.headline, executive.copy, place.art, kind='industry')
+                + mundara_p57.strip(executive) + mundara_p54.role_mosaic(path)
+                + executive.chart + mundara_p55_intelligence.brief(path)
+                + mundara_p55_intelligence.reference_measures(path) + main)
+        p5_evidence += executive.proof
     if view == 'landscape' and topic is None and path != ROOT and not p55_overview:
         main += mundara_p55_intelligence.brief(path)
     if not signed_in():
@@ -1039,12 +1043,12 @@ def render(path, view='landscape', topic=None):
         if topic is None:
             opening = mundara_free.opening(path, view)
             if (path, view) not in {(AVIATION, 'landscape'), (AVIATION, 'inside'), (BANKING, 'landscape'), (BANKING, 'inside'), (connected.GOV, 'inside')}:
-                main = opening + main
+                main = main + opening if p55_overview else opening + main
         # Public perspectives start with the intelligence, not a collection
         # of extra navigation. Deep-link selectors remain valid in the router.
         identity = mundara_p41.industry_header(path, place, '', '')
         if p55_overview:
-            identity = identity.replace('class="p41-context"', 'class="p41-context p55-overview-header"', 1)
+            identity = ''
         return _document(place.title, identity +
                          mundara_p5.rail(path,view,topic,subject+main+desk,p5_evidence),
                          ROOT, warm=True)
@@ -1066,7 +1070,7 @@ def render(path, view='landscape', topic=None):
         # Retain authorised evidence and actions, using the same return navigation.
         identity = mundara_p41.industry_header(path, place, '', '')
         if p55_overview:
-            identity = identity.replace('class="p41-context"', 'class="p41-context p55-overview-header"', 1)
+            identity = ''
         return _document(place.title, identity + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
     body = f"""{heading}<div class="shell">
     <aside class="left" aria-label="Context"><h2>Related intelligence</h2><nav aria-label="Related intelligence">{side}</nav>{tools_panel}<a class="desk-jump" href="#intelligence-desk">Intelligence Desk ↓</a></aside>

@@ -231,3 +231,27 @@
   .p54-role-detail{flex-wrap:wrap}
 }
 @media(max-width:550px){.p56-topic-counts,.p56-contributors{grid-template-columns:minmax(0,1fr)}.p56-role-links{width:100%}.p56-role-links a{flex:1;min-width:0;padding:8px}}
+
+/* P5.7: one executive reading order, preserving native role art and the rail. */
+.p57-executive{margin:0 0 20px;min-width:0}
+.p57-executive .p51-measures>div{display:flex;flex-direction:column;min-width:0}
+.p57-executive .p51-measures>div p{font-weight:600;margin:5px 0 3px}
+.p57-executive .p51-measures small{display:block;overflow-wrap:anywhere}
+.p57-executive .p57-scope{font-size:.82rem;color:#52665a;line-height:1.4;margin:7px 0 0}
+.p57-proof{margin:3px 0 0;color:#42614e;font-size:.82rem}
+.p57-proof summary{min-height:44px;display:list-item;padding:12px 0;cursor:pointer}
+.p57-proof code{overflow-wrap:anywhere}
+.p57-comparison{margin:22px 0;padding:16px 0;border-top:1px solid #cfd9ca;border-bottom:1px solid #cfd9ca;min-width:0}
+.p57-comparison h2{font:400 clamp(1.45rem,2.2vw,2rem)/1.15 Georgia,serif;color:#244c3a;margin:0 0 5px}
+.p57-chart-row{display:grid;grid-template-columns:minmax(110px,1fr) minmax(45px,2.5fr) minmax(60px,auto);align-items:center;gap:10px;margin:8px 0;font-size:.9rem}
+.p57-chart-row span,.p57-chart-row strong{overflow-wrap:anywhere;min-width:0}
+.p57-chart-row strong{font-variant-numeric:tabular-nums;text-align:right}
+.p57-track{display:block;height:14px;background:#e4e8dc;border-radius:2px;overflow:hidden}
+.p57-track i{display:block;height:100%;background:#64856c}
+.p54-economy .p57-country-head{padding:0 0 10px;margin:0 0 12px}
+.p54-economy .p57-country-head h1{font:600 1rem/1.2 system-ui,sans-serif;letter-spacing:0;margin:0 0 6px}
+.p54-economy .p57-country-head h2{font:400 clamp(1.75rem,3.2vw,3.05rem)/1.08 Georgia,serif;color:#244c3a;margin:4px 0 8px}
+@media(max-width:620px){
+  .p57-chart-row{grid-template-columns:minmax(80px,1fr) minmax(40px,1.1fr) minmax(53px,auto);gap:7px}
+  .p57-executive .p51-measures>div{padding:10px 12px}
+}
