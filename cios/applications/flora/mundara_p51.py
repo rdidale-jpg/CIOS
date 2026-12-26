@@ -263,28 +263,36 @@ OVERVIEWS={
 def overview(path):
     from . import mundara_experience as x, mundara_p54
     title,thesis,copy,art,chain=OVERVIEWS[path]
-    body=lead(title,thesis,copy,art,kind='industry' if path in (A,B) else 'enterprise')
-    system_entry='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
-    source=''
+    from . import mundara_p57
+    from dataclasses import replace
     if path==A:
         from . import mundara_twin_analysis as a, intelligence_presentation as ip
         with public_read():
             projected=a.statements_by_topic('','aviation',('finance','market'))
-            facts,market=projected['finance'],projected['market']
-            if facts:
-                # Extract displayed numbers only from the eligible source-owned
-                # statement; a changed or absent format falls back to its text.
-                match=re.search(r'USD([0-9.]+)trn, net profit USD([0-9.]+)bn and ([0-9.]+)% net margin',facts[0].text)
-                if match:
-                    revenue,profit,margin=match.groups()
-                    body+='<div class="p51-measures p51-triple">'+''.join(f'<div><strong>{e(value)}</strong><p>{e(label)} · June 2026 global forecast, not actuals</p></div>' for value,label in (('$'+revenue+'tn','Revenue'),('$'+profit+'bn','Net profit'),(margin+'%','Net margin')))+'</div>'
-                # The three measures already express the first statement verbatim
-                # in scope and period. Keep its full disclosure in the evidence rail.
-                remaining = facts[1:] if match else facts
+        facts,market=projected['finance'],projected['market']
+        with public_read():
+            executive=replace(mundara_p57.aviation(facts), proof=''.join(ip.render(f) for f in facts))
+    elif path==B:
+        executive=mundara_p57.industry('banking')
+    else:
+        executive=None
+    if executive:
+        thesis,copy=executive.headline,executive.copy
+    body=lead(title,thesis,copy,art,kind='industry' if path in (A,B) else 'enterprise')
+    if executive:
+        body+=mundara_p57.strip(executive)
+    system_entry='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
+    source=''
+    if path==A:
+        if facts:
+            # Render the original approved evidence in the rail; if the exact
+            # forecast is no longer parseable retain its full scoped reading.
+            remaining = facts[1:] if executive.stats else facts
+            with public_read():
                 if remaining:
                     with ip.editorial_view(): body+=reported(''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in remaining))
                 source+=''.join(ip.render(f) for f in facts)
-            else:body+=reported('')
+        else:body+=reported('')
         body+=mundara_p54.role_mosaic(path)
         body+=p.scenario('margin-shock')
         with public_read():
@@ -293,7 +301,8 @@ def overview(path):
         body+=stages('What makes a route profitable?','Demand & fare|Load factor|Aircraft time|Route cost',family='financial')
     elif path==B:
         value,source=reading(B,'funding-lending','finance')
-        body+=mundara_p54.role_mosaic(path)+reported(value)
+        body+=mundara_p54.role_mosaic(path)+executive.chart+reported(value)
+        source+=executive.proof
         body+='<section><details class="p52-coverage"><summary>Mortgage origination comparison coverage</summary><p>Matched new lending share by provider is not established by the retained projection. Outstanding mortgage balances are not a substitute.</p></details>'+p.link(B,'landscape','enterprises',text='Explore banking enterprises')+'</section>'
     elif path==L:
         plot,source=lloyds_chart()

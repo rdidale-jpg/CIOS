@@ -140,6 +140,9 @@ def test_p52_opening_viewports(engine,monkeypatch,tmp_path):
                         if route==p5.url(p5.ROOT,'landscape','economy'):
                             assert page.locator('.p54-econ-head').count()==1
                             assert page.locator('.p54-treemap').count()==1
+                            executive=page.locator('.p57-executive')
+                            assert executive.count()==1 and executive.locator('.p51-measures>div').count()==3
+                            assert executive.bounding_box()['y'] < page.locator('.p54-treemap').bounding_box()['y']
                         elif 'topic=enterprises' in route:
                             assert page.locator('.p54-heading').count()==1
                             assert page.locator('.p54-gallery img').first.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
@@ -524,7 +527,20 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
                     page.on('pageerror',lambda error:errors.append(str(error)))
                     for path,roles in p54.ROLE_MOSAICS.items():
                         assert page.goto(base+path,wait_until='domcontentloaded').status==200
+                        executive=page.locator('.p57-executive')
+                        assert executive.count()==1 and executive.locator('.p51-measures>div').count()==3,(path,width)
+                        assert page.locator('.p51-lead').count()==1
+                        assert page.locator('.p51-lead img').evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                        if width >= 820:
+                            assert executive.bounding_box()['y'] < height,(path,width)
+                        if width in (820,1194):
+                            proof=executive.locator('.p57-proof')
+                            proof.locator('summary').click()
+                            assert proof.get_attribute('open') is not None
+                            assert proof.locator('a').count() >= 1
+                            proof.locator('summary').click()
                         patch=page.locator('.p54-role-patchwork')
+                        assert executive.bounding_box()['y'] < patch.bounding_box()['y']
                         tiles=patch.locator('button.p54-role-tile')
                         assert patch.count()==1 and tiles.count()==4,(path,width)
                         assert patch.get_by_text('Operating roles · equal-sized tiles, not market shares.',exact=True).count()==1
