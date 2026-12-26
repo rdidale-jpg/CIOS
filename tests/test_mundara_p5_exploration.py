@@ -396,6 +396,14 @@ def test_p56_signal_requires_both_exact_current_observations():
     assert 'Why it matters:' in rendered and 'Explore the operating mechanism' in rendered
     assert b.BANK+'/lloyds?view=inside&amp;topic=economics' in rendered
     assert 'Latest dated publication' in rendered
+    # The canonical industry catalogue must not bypass the industry's
+    # operating-role directory, even when the brief names a contributor.
+    gallery = b.render((banking, airline), b.ROOT, gallery=True)
+    assert 'Growth versus returns' in gallery and 'Lloyds' in gallery and 'easyJet' in gallery
+    assert 'a'*64 in gallery and 'b'*64 in gallery
+    assert b.BANK+'/lloyds' not in gallery and b.AIR+'/easyjet' not in gallery
+    assert b.BANK+'?view=landscape&amp;topic=enterprises' in gallery
+    assert b.ROOT+'?topic=economy#intelligence-brief' in gallery
     assert 'Growth versus returns' not in b.render((banking,), b.ROOT)
     assert 'Growth versus returns' not in b.render(
         (banking, replace(airline, contributors=((b.TECH+'/other','Other'),))), b.ROOT)
@@ -417,6 +425,8 @@ def test_p56_role_journeys_and_profile_maturity(native_server):
         status, body = native_server(directory)
         assert status == 200 and b'p54-role-group' in body
         assert b'Reference enterprise' in body and b'Research candidates' in body
+        if parent not in (p5.BANKING, p5.AVIATION):
+            assert b'<h2>Enterprises and participants</h2>' in body
         anchor = parent+'/'+p41.ANCHORS[parent.rsplit('/',1)[-1]][0]
         assert anchor in Links(body).hrefs
         for view in ('landscape','inside','forces'):

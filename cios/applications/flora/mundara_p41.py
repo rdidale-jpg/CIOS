@@ -216,7 +216,7 @@ def directory(path):
                              + x.twin_analysis.organisation_evidence(key, ('finance', 'market', 'strategy', 'operations', 'partners'))
                              + '</details></article>')
     return ('<section class="p54-directory" aria-label="Enterprise directory"><header class="p54-heading">'
-            f'<h2>Enterprises in {e(x.PLACES[path].title)}</h2>'
+            '<h2>Enterprises and participants</h2>'
             '<p>Explore by operating role. Established journeys and partial profiles are identified separately; this is not a market ranking.</p></header>'
             + ''.join(directory_group(group, cards) for group, cards in groups.items())+directory_body
             + coverage_candidates(candidates, gaps=gaps)

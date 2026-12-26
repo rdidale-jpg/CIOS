@@ -44,6 +44,9 @@ No deployment or merge is authorised by this document.
   measurement binding. Latest dated publication is not a claim of latest
   operating change. Direct mechanism/Inside links and a complete list of
   contributing identities and their industry directories enable exploration.
+  The UK Industries catalogue preserves its industry-first navigation contract:
+  contributor names and exact evidence are visible, links lead to industry
+  directories and the full UK Economy brief provides direct contributor links.
   Coverage counts are nested, not a market-size metric. No aggregation,
   normalisation, invented measures, inferred causality, new source admissions,
   commercial signals or AI service. News and PESTLE/SWOT remain distinct.
@@ -77,3 +80,16 @@ Inside → What's changing → UK home journeys for both iPad orientations.
 No workflow, required check, comparator baseline, security or permission
 change. Exact-candidate hosted validation and successful release-gate receipt
 are required before a GO recommendation; draft only pending owner review.
+
+### Initial hosted candidate recovery
+
+The initial candidate's strict security partition passed all 388 tests. The
+core comparator reported a new failure because the UK Industries Brief
+bypassed industry-first navigation; both commercial browser runs reported
+the removal of the established “Enterprises and participants” directory
+heading. All 15 P5 browser journeys, including the expanded six-industry
+iPad journeys on both engines, passed on that initial candidate. Restore
+the catalogue navigation/heading contract in implementation, not by
+relaxing the inherited tests. Direct contributor links remain in the
+UK Economy, industry and enterprise briefs. Full fresh hosted evidence is
+required on the corrected candidate.

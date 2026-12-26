@@ -257,16 +257,26 @@ MECHANISMS = {
 }
 
 
-def _reading(item, *, heading='h3'):
-    names = ' · '.join(_link(path, name) for path, name in item.contributors)
+def _directory_link(path, label):
+    return _link(path+'?view=landscape&topic=enterprises', label)
+
+
+def _reading(item, *, heading='h3', gallery=False):
+    # The UK industry gallery remains an industry-level catalogue. The same
+    # facts keep their named contributors and evidence here, but navigation
+    # proceeds through the relevant directory (or the full UK Economy brief).
+    names = ' · '.join(escape(name) if gallery else _link(path, name)
+                       for path, name in item.contributors)
     published = f'<time datetime="{item.published}">{item.published}</time>' if item.published else 'Publication date not stated'
     routes = [(path, topic) for (identifier, path), topic in MECHANISMS.items()
               if identifier == item.identifier and any(p == path for p, _ in item.contributors)]
     path, topic = routes[0] if routes else (item.contributors[0][0], '')
     destination = path+'?view=inside'+('&topic='+topic if topic else '')
+    next_links = (' · '.join(_directory_link(path, name+' enterprises') for path, name in item.industries)
+                  if gallery else _link(destination, "Explore the operating mechanism" if topic else "Explore inside"))
     return (f'<{heading}>{escape(item.title)}</{heading}><p>{escape(item.summary)}</p>'
             f'<p class="p55-brief-scope">{names}<br>{escape(item.scope)} · {escape(item.period)}<br>{published}</p>'
-            + _source(item)+f'<p class="p56-next">{_link(destination, "Explore the operating mechanism" if topic else "Explore inside")}</p>')
+            + _source(item)+f'<p class="p56-next">{next_links}</p>')
 
 
 def _signal_rows(items, scope):
@@ -280,7 +290,7 @@ def _signal_rows(items, scope):
                 yield title, question, pair
 
 
-def render(items, scope=None):
+def render(items, scope=None, *, gallery=False):
     """Executive reading over eligible source facts; never a new intelligence store."""
     items = fold(items)
     head = '<section class="p54-brief p56-brief" id="intelligence-brief" aria-labelledby="p55-brief-title"><h2 id="p55-brief-title">Intelligence Brief</h2>'
@@ -308,7 +318,7 @@ def render(items, scope=None):
             break
         paired.update(pair)
         used.update(path for item in pair for path, _ in item.contributors)
-        readings = ''.join('<div class="p56-signal-reading">'+_reading(item, heading='h4')+'</div>' for item in pair)
+        readings = ''.join('<div class="p56-signal-reading">'+_reading(item, heading='h4', gallery=gallery)+'</div>' for item in pair)
         cards.append(f'<article class="p56-signal"><p class="kicker">Executive lens · distinct disclosures</p>'
                      f'<h3>{escape(title)}</h3><p><strong>Why it matters:</strong> {escape(question)}</p>'
                      f'<div class="p56-signal-pair">{readings}</div>'
@@ -322,25 +332,30 @@ def render(items, scope=None):
         item = next((r for r in candidates if any(p not in used for p, _ in r.contributors)), candidates[0])
         used.update(p for p, _ in item.contributors)
         cards.append(f'<article><p class="kicker">{escape(theme)} · reported observation</p>'
-                     +_reading(item)+f'<p class="p56-why"><strong>Why it matters:</strong> {escape(QUESTIONS[theme])}</p></article>')
+                     +_reading(item, gallery=gallery)+f'<p class="p56-why"><strong>Why it matters:</strong> {escape(QUESTIONS[theme])}</p></article>')
     # All contributors remain discoverable even when the editorial selection
     # is limited. Exact population: identities contributing to this brief only.
-    more = ''.join(f'<li>{_link(path, name)} <span>· {_link(path+"?view=inside","Inside")} · {_link(path+"?view=forces","What’s changing")}</span></li>'
-                   for path, name in sorted(contributors.items(), key=lambda pair: pair[1].casefold()))
-    industry_links = ' · '.join(_link(path+'?view=landscape&topic=enterprises', name)
+    ordered = sorted(contributors.items(), key=lambda pair: pair[1].casefold())
+    more = (''.join(f'<li>{escape(name)}</li>' for _, name in ordered) if gallery else
+            ''.join(f'<li>{_link(path, name)} <span>· {_link(path+"?view=inside","Inside")} · {_link(path+"?view=forces","What’s changing")}</span></li>'
+                    for path, name in ordered))
+    industry_links = ' · '.join(_directory_link(path, name)
                                 for path, name in sorted(industries.items(), key=lambda pair: pair[1].casefold()))
+    explain = ('<p>'+_link(ROOT+'?topic=economy#intelligence-brief', 'Explore the UK Economy Intelligence Brief with direct contributor links')+'</p>'
+               if gallery else '')
+    contributor_heading = 'Contributing enterprises' if gallery else 'Explore contributing enterprises'
     topic_counts = ''.join(f'<li><span>{escape(theme)}</span><strong>{len(rows)}</strong></li>' for theme, rows in groups.items())
     return (head + '<p>What matters in the reported evidence, with questions to investigate next. Distinct observations retain their dates and perimeters.</p>'
-            + update + '<div class="p55-brief-grid">'+''.join(cards)+'</div>'
+            + update + explain + '<div class="p55-brief-grid">'+''.join(cards)+'</div>'
             + f'<details class="p56-brief-coverage"><summary>Contributors and evidence coverage ({len(contributors)})</summary>{coverage}'
             + '<p>Counts describe evidence coverage, not market size, performance or research completeness.</p>'
-            + f'<ul class="p56-topic-counts">{topic_counts}</ul><h3>Explore contributing enterprises</h3><ul class="p56-contributors">{more}</ul>'
+            + f'<ul class="p56-topic-counts">{topic_counts}</ul><h3>{contributor_heading}</h3><ul class="p56-contributors">{more}</ul>'
             + f'<h3>Explore industry directories</h3><p>{industry_links}</p></details>'
             + '<p class="p54-note">Selected source facts and analytical questions, not forecasts, rankings, buying signals or comparable aggregates. For external forces, use What’s changing.</p></section>')
 
 
-def brief(scope):
-    return render(collect(scope), scope)
+def brief(scope, *, gallery=False):
+    return render(collect(scope), scope, gallery=gallery)
 
 # Exact reference issuer observations; never substitute an unrelated measure
 # or label an enterprise number as an industry aggregate.
