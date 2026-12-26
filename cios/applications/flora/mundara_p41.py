@@ -107,11 +107,16 @@ ANCHORS = {
 }
 
 
+REFERENCE_ART = {'defra':'p55-ref-defra', 'arm':'p55-ref-arm', 'bt':'p55-ref-bt',
+                 'national-grid':'p55-ref-grid', 'lloyds':'lloyds', 'easyjet':'easyjet'}
+
+
 def industry_header(path, place, trail, tabs, coverage=''):
     """One identity block: illustrated subject, optional enterprise parent and visible tabs."""
     from .mundara_experience import _art
     parent = f'<nav class="p41-crumbs" aria-label="Parent industry">{trail}</nav>' if trail else ''
-    return (f'<header class="p41-context"><div class="p41-subject">{_art(place.art)}'
+    art = REFERENCE_ART.get(path.rsplit('/',1)[-1], place.art) if place.enterprise else place.art
+    return (f'<header class="p41-context"><div class="p41-subject">{_art(art)}'
             f'<div class="p41-identity">{parent}'
             f'<h1>{e(place.title)}</h1></div>{coverage}</div>{tabs}</header>')
 
@@ -119,65 +124,86 @@ def industry_header(path, place, trail, tabs, coverage=''):
 def directory(path):
     from . import mundara_experience as x, mundara_connections as connected
     from .mundara_twin_evidence import published_evidence, published_evidence_many
-    from .mundara_p54 import directory_card
+    from .mundara_p54 import directory_card, directory_group, coverage_candidates
     from .mundara_p55_intelligence import TELECOM_MEMBERS, telecom_members
+    from .supabase_identity import public_read
 
     slug = path.rsplit('/', 1)[-1]
     anchor, label, role = ANCHORS[slug]
     anchor_path = path + '/' + anchor
-    # Existing public identity path, not an assertion of exhaustive or current research.
-    ref_art = {'defra':'p55-ref-defra', 'arm':'p55-ref-arm', 'bt':'p55-ref-bt', 'national-grid':'p55-ref-grid',
-               'lloyds':'lloyds', 'easyjet':'easyjet'}
-    cards = [directory_card(label, anchor_path, ref_art[anchor], role, 'Connected reference enterprise')]
+    group_heading = {'central-government': 'Departments and policy owners', 'technology': 'Semiconductor intellectual property',
+                     'telecommunications': 'Integrated network and services', 'energy': 'Transmission and distribution networks',
+                     'aviation': 'Airlines', 'banking': 'Banks'}
+    groups = {group_heading[slug]: [directory_card(label, anchor_path, REFERENCE_ART[anchor], role,
+                                                  'Reference enterprise · established journey')]}
     directory_body = ''
+    candidates = []
+    gaps = {
+        'central-government': ('Other major spending departments', 'Independent delivery bodies and regulators'),
+        'energy': ('Generation and retail suppliers', 'Independent distribution, system operation and flexibility'),
+        'technology': ('Current economics, operating outcomes and customer evidence for partially covered districts',),
+        'telecommunications': ('Independent wholesale and business connectivity', 'Mobile, fixed and convergence operating outcomes'),
+    }.get(slug, ())
     if slug == 'technology':
-        # Same public taxonomy and route owner as the existing provider directory.
-        # Each identity appears once; district links are analytical drill-downs.
+        # Reuse the retained foundation taxonomy and public projection owner.
+        # A route in PLACES alone is not proof that its research is still eligible.
         from .research_intelligence.technology import load
         from .mundara_r2 import provider_path
         foundation, _ = load()
-        groups = {}
-        for provider in foundation['providers']:
+        providers = foundation['providers']
+        with public_read():
+            projected = published_evidence_many((provider['key'] for provider in providers), include_r2=True)
+        districts = {}
+        for provider in providers:
             key = provider['key']
             if key == anchor:
                 continue
             route = provider_path(key)
-            status = 'Connected public profile' if route in x.PLACES else 'Identified participant'
             group = provider.get('primary_group', 'Other')
-            groups.setdefault(group, []).append(
-                f'<li>{x._link(route, provider["label"])} · <small>{status}</small></li>')
-        directory_body = '<section><h2>Technology providers by primary district</h2>' + ''.join(
-            f'<details><summary>{e(connected.LABELS.get(group, group))} · {len(rows)}</summary>'
-            f'<ul>{"".join(rows)}</ul>'
+            rows = projected.get(key, ())
+            if route in x.PLACES and rows:
+                districts.setdefault(group, []).append(directory_card(provider['label'], route, None,
+                    rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · scoped public disclosures'))
+            else:
+                candidates.append(provider['label']+' · '+connected.LABELS.get(group, group))
+        directory_body = '<section class="p56-districts"><h2>Technology providers by primary district</h2>' + ''.join(
+            f'<details><summary>{e(connected.LABELS.get(group, group))} · {len(cards)} connected</summary>'
             + (f'<p>{e(connected.DESCRIPTIONS[group])} {x._link(x._topic_url("landscape", group, path), "District evidence and scope")}</p>'
                if group in connected.LABELS and group in connected.DESCRIPTIONS else '')
-            + '</details>' for group, rows in sorted(groups.items())) + '<details><summary>Provider comparisons</summary><p>' + x._link('/industries/technology/experience/participants', 'Provider comparison by disclosed scope') + '</p></details></section>'
+            + f'<div class="p54-gallery">{"".join(cards)}</div></details>'
+            for group, cards in sorted(districts.items())) + '<details><summary>Provider comparisons</summary><p>' + x._link('/industries/technology/experience/participants', 'Provider comparison by disclosed scope') + '</p></details></section>'
     if slug == 'telecommunications':
-        projected = published_evidence_many(TELECOM_MEMBERS, include_r2=True)
-        groups = {}
+        with public_read():
+            projected = published_evidence_many(TELECOM_MEMBERS, include_r2=True)
         for route, rows in telecom_members(projected, x.PLACES):
             group = 'Wholesale and fixed networks' if route.endswith('/cityfibre') else 'Mobile and fixed networks'
             name = x.PLACES[route].title
             groups.setdefault(group, []).append(directory_card(name, route, None,
-                rows[0]['title'], 'Reviewed disclosure · connected technology profile'))
-        directory_body = ''.join(f'<section class="p54-role-group"><h2>{e(group)}</h2>'
-                                 f'<div class="p54-gallery">{"".join(items)}</div></section>'
-                                 for group, items in sorted(groups.items()))
+                rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · canonical technology journey'))
+        connected_paths = {route for route, _ in telecom_members(projected, x.PLACES)}
+        from .mundara_p55_intelligence import TECH
+        candidates.extend(x.PLACES[TECH+'/'+key].title for key in TELECOM_MEMBERS
+                          if TECH+'/'+key in x.PLACES and TECH+'/'+key not in connected_paths)
     if slug == 'central-government':
-        rows = {row['id']:row for row in published_evidence('defra')}
+        with public_read():
+            rows = {row['id']:row for row in published_evidence('defra')}
         if row := rows.get('defra-water'):
-            for name, remit in (('Environment Agency', 'Water monitoring and regulation'),
-                                 ('Ofwat', 'Economic regulation of water')):
-                cards.append(f'<article><h3>{e(name)}</h3><p>{e(remit)}</p>'
-                             '<small>Named delivery or regulatory body · no connected Twin</small>'
+            for name, remit, group in (('Environment Agency', 'Water monitoring and regulation', 'Delivery and assurance bodies'),
+                                        ('Ofwat', 'Economic regulation of water', 'Independent regulators')):
+                groups.setdefault(group, []).append(f'<article class="p56-participant"><h3>{e(name)}</h3><p>{e(remit)}</p>'
+                             '<small>Reviewed relationship · no connected Twin</small>'
                              f'<details><summary>Reported role and scope</summary><p>{e(row["summary"])}</p>'
-                             f'<p>{x._link(row["url"], row["source_title"])} · {e(row["period"])} · {e(row["locator"])}</p></details></article>')
+                             f'<p>{x._link(row["url"], row["source_title"])} · {e(row["period"])} · {e(row["locator"])}'
+                             f'<br>Reviewed revision <code>{e(row["revision"])}</code></p></details>'
+                             f'<p>{x._link(anchor_path+"?view=inside", "Explore the Defra delivery system")}</p></article>')
+    # Retain the legacy fallback projections without creating new Twin routes.
     if slug == 'aviation':
         from .mundara_growth_evidence import published_records
         from .mundara_p5 import EASYJET, link
-        record = published_records().get('ej-dhl')
+        with public_read():
+            record = published_records().get('ej-dhl')
         if record:
-            cards.append(f'<article><h3>{link(EASYJET,"inside","dhl",text=record.organisation)}</h3>'
+            groups.setdefault('Ground services', []).append(f'<article><h3>{link(EASYJET,"inside","dhl",text=record.organisation)}</h3>'
                          f'<p>{e(record.summary)}</p><small>{e(record.published)} · {e(record.stage)}</small>'
                          f'<p>{x._link(record.source_url,record.source_title)}</p></article>')
     if slug == 'banking':
@@ -185,15 +211,17 @@ def directory(path):
                           ('hsbc-uk', 'HSBC UK'), ('santander-uk', 'Santander UK')):
             rows = published_evidence(key)
             if rows:
-                cards.append(f'<article><h3>{e(name)}</h3><small>Reviewed disclosures · no connected Twin</small>'
+                groups.setdefault('Reviewed participants', []).append(f'<article><h3>{e(name)}</h3><small>Reviewed disclosures · no connected Twin</small>'
                              + '<details><summary>Evidence and reporting scope</summary>'
                              + x.twin_analysis.organisation_evidence(key, ('finance', 'market', 'strategy', 'operations', 'partners'))
                              + '</details></article>')
-    roles = ''.join(f'<li>{e(role)}</li>' for role in ROLES[slug])
-    return ('<section class="p54-directory" aria-label="Enterprise directory"><h2>Enterprises and participants</h2>'
-            '<p>Connected reference enterprises and reviewed market participants. This is not an exhaustive market list or ranking.</p>'
-            f'<div class="p41-directory p54-gallery">{"".join(cards)}</div>{directory_body}'
-            f'<section><h2>Industry roles</h2><ul class="flow">{roles}</ul></section></section>')
+    return ('<section class="p54-directory" aria-label="Enterprise directory"><header class="p54-heading">'
+            '<h2>Enterprises and participants</h2>'
+            '<p>Explore by operating role. Established journeys and partial profiles are identified separately; this is not a market ranking.</p></header>'
+            + ''.join(directory_group(group, cards) for group, cards in groups.items())+directory_body
+            + coverage_candidates(candidates, gaps=gaps)
+            + '<details class="p52-coverage"><summary>Industry roles and scope</summary><ul>'
+            + ''.join(f'<li>{e(role)}</li>' for role in ROLES[slug])+'</ul></details></section>')
 
 
 def contextual_evidence(slug, *, factors=None):

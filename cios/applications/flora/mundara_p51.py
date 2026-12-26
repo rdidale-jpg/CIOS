@@ -317,7 +317,8 @@ def overview(path):
             if marker and tail.endswith('</details></article>'):
                 body+=content+'</article>';source+=marker+tail.removesuffix('</article>')
             else:body+=insight
-    body+=system_entry+related(path,'landscape',title='Explore '+title,exclude=(p.url(path,'inside'), *([p.url(B,'landscape','enterprises')] if path==B else [])))
+    from .mundara_p55_intelligence import brief
+    body+=brief(path)+system_entry+related(path,'landscape',title='Explore '+title,exclude=(p.url(path,'inside'), *([p.url(B,'landscape','enterprises')] if path==B else [])))
     return body,source
 
 def directory(path):

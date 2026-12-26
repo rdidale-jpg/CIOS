@@ -870,7 +870,7 @@ def render(path, view='landscape', topic=None):
         if not valid_topic(path, view, topic):
             raise PermissionError("Scoped research profiles are read-only")
         main, proof = mundara_p53.render(path, view)
-        if view == 'landscape' and topic is None:
+        if view == 'landscape' and topic is None and 'id="intelligence-brief"' not in main:
             main += mundara_p55_intelligence.brief(path)
         return _document(place.title, mundara_p5.rail(path, view, topic, main, proof, read_only=True), ROOT, warm=True)
     if view == 'tools':
@@ -880,7 +880,7 @@ def render(path, view='landscape', topic=None):
     composition = mundara_p51.composition(path, view, topic)
     if composition is not None:
         main, proof = composition
-        if view == 'landscape' and topic is None and path != ROOT:
+        if view == 'landscape' and topic is None and path != ROOT and 'id="intelligence-brief"' not in main:
             main += mundara_p55_intelligence.brief(path)
         # Preserve the verified Factory disclosure under the existing request
         # authority and source-lifecycle checks, in the scoped evidence panel.
@@ -1021,8 +1021,9 @@ def render(path, view='landscape', topic=None):
     p55_overview = view == 'landscape' and topic is None and place.parent == ROOT and not place.enterprise
     if p55_overview:
         from . import mundara_p54
-        main = mundara_p55_intelligence.reference_measures(path) + mundara_p54.role_mosaic(path) + main
-    if view == 'landscape' and topic is None and path != ROOT:
+        main = (mundara_p55_intelligence.reference_measures(path) + mundara_p54.role_mosaic(path)
+                + mundara_p55_intelligence.brief(path) + main)
+    if view == 'landscape' and topic is None and path != ROOT and not p55_overview:
         main += mundara_p55_intelligence.brief(path)
     if not signed_in():
         if path == ROOT:
