@@ -1,0 +1,37 @@
+name: CIOS release candidate gate R1
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+concurrency:
+  group: cios-release-candidate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  gate:
+    name: CIOS exact candidate release gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Observe exact candidate and required checks (no write capability)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/ci/release_gate_r1.py --wait-seconds 2400 --output "$RUNNER_TEMP/release-gate/receipt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cios-release-gate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release-gate/receipt.json
+          if-no-files-found: error
+          retention-days: 14

@@ -2,17 +2,11 @@ name: FLORA EAI-2 VP-2 integration browser proof
 on:
   pull_request:
     branches: [main]
-    paths:
-      - 'cios/applications/flora/**'
-      - 'tools/ci/flora_vp2_preview.*'
-      - 'tools/ci/flora_eai2_preview.cjs'
-      - 'enterprise-knowledge/banking/research-model/**'
-      - 'enterprise-knowledge/macro/research-model/**'
-      - 'tests/test_flora_eai2_integration.py'
-      - 'docs/flora-runtime/eai2/**'
-      - '.github/workflows/flora-eai2-browser.yml'
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 jobs:
   runtime-browser:
     runs-on: ubuntu-latest
@@ -26,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

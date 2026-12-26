@@ -140,17 +140,32 @@ def test_assessment_is_complete_as_a_view_without_scores_or_new_truth():
     assert 'score' not in rows[0] and 'completeness_percentage' not in rows[0]
 
 
-@pytest.mark.parametrize('mutation',('none','command','permissions','extra_path','previous_cut','unbounded_timeout'))
+@pytest.mark.parametrize('mutation',('none','command','security_command','extended_command','aggregate_command','permissions','extra_path','previous_cut','unbounded_timeout'))
 def test_legacy_workflow_retirement_compatibility_is_exact_and_rejects_other_changes(tmp_path,mutation):
     from tests.flora_f2_owner_contract import assert_owner_compatible
     path='.github/workflows/flora-validation.yml'
     previous=subprocess.check_output(['git','show','6b10935:'+path],cwd=ROOT)
     actual=(ROOT/path).read_bytes()
-    if mutation=='command':actual=actual.replace(b'python tools/ci/flora_ci.py',b'echo skipped')
-    elif mutation=='permissions':actual=actual.replace(b'contents: read',b'contents: write')
-    elif mutation=='extra_path':actual=actual.replace(b"      - 'tests/**'\n",b'')
-    elif mutation=='previous_cut':previous+=b'\n'
-    elif mutation=='unbounded_timeout':actual=actual.replace(b'timeout-minutes: 60',b'timeout-minutes: 61')
+    original_actual,original_previous=actual,previous
+    # R1 partitions the exact comparator invocation across three independent jobs
+    # and a fail-closed aggregate. Mutate each actual command independently.
+    mutations={
+        'command':(b'python tools/ci/flora_ci_partition.py --partition core', b'echo skipped --partition core'),
+        'security_command':(b'python tools/ci/flora_ci_partition.py --partition security', b'echo skipped --partition security'),
+        'extended_command':(b'python tools/ci/flora_ci_partition.py --partition extended', b'echo skipped --partition extended'),
+        'aggregate_command':(b'python tools/ci/flora_ci_partition.py --aggregate', b'echo skipped --aggregate'),
+        'permissions':(b'contents: read',b'contents: write'),
+        'extra_path':(b"      - 'tests/**'\n",b''),
+        'unbounded_timeout':(b'timeout-minutes: 45',b'timeout-minutes: 46'),
+    }
+    if mutation in mutations:
+        before,after=mutations[mutation]
+        assert before in actual, f'Mutation fixture is stale: {mutation}'
+        actual=actual.replace(before,after,1)
+    elif mutation=='previous_cut':
+        previous+=b'\n'
+    if mutation!='none':
+        assert (actual,previous)!=(original_actual,original_previous), f'Mutation did not modify input: {mutation}'
     target=tmp_path/path;target.parent.mkdir(parents=True);target.write_bytes(actual)
     if mutation=='none':assert_owner_compatible(tmp_path,path,previous)
     else:

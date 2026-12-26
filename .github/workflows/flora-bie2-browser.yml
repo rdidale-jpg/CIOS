@@ -2,17 +2,11 @@ name: FLORA BIE-2 source-bound banking runtime proof
 on:
   pull_request:
     branches: [main]
-    paths:
-      - 'cios/applications/flora/**'
-      - 'enterprise-knowledge/banking/research-model/**'
-      - 'docs/flora-runtime/bie2/**'
-      - 'tests/test_flora_bie2_635.py'
-      - 'tools/research/bie2_quality.py'
-      - 'tools/ci/flora_bie2_preview.cjs'
-      - 'tools/ci/flora_vp2_preview.py'
-      - '.github/workflows/flora-bie2-browser.yml'
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 jobs:
   research-and-browser:
     runs-on: ubuntu-latest
@@ -26,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements*.txt
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

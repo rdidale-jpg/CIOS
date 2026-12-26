@@ -88,7 +88,12 @@ def assert_owner_compatible(root,path,expected):
         assert sha256(diagnostic).hexdigest() == '6bc8eddb58bce51dcaab2533e531d95738133ea106e55216b8010d873259fa6d'
         assert diagnostic.count(b'timeout-minutes: 45') == 1
         ie1 = diagnostic.replace(b'timeout-minutes: 45', b'timeout-minutes: 60', 1)
-        assert actual in {approved, extended, added, diagnostic, ie1}, 'Unreviewed validation workflow change'
+        # R1 is an exact, separately reviewed CI-only succession. Preserve the
+        # full previous workflow and original comparator/baseline; admit only
+        # the precisely pinned partitioned workflow, never a wildcard exception.
+        assert sha256(ie1).hexdigest() == 'ee965b5d69b0f38ed9ce17fec62df285af1e04c7558faf4c61aba4ba86b46f45'
+        r1 = 'f09dffbfb1c01b95779c1745f8b9cf08e3da3731e758d60230363f69bf285fa5'
+        assert actual in {approved, extended, added, diagnostic, ie1} or sha256(actual).hexdigest() == r1, 'Unreviewed validation workflow change'
         return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution
