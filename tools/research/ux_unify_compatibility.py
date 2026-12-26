@@ -266,6 +266,17 @@ def e1_predecessor(root, path, current):
 
 
 def mundara_predecessor(root, path, current):
+    # P5.7.1 adds precisely the guarded, non-HTTP Source delivery startup call.
+    # Retain every earlier owner pin; reverse only this exact two-line hook.
+    if (path == 'cios/applications/flora/web/app.py'
+            and sha256(current).hexdigest() == 'de397bb80b3f7968becf850bc5dabfd8329c8ede4bb07dc9ba0625bcc51db0ad'):
+        hook = (b'    from cios.applications.flora.research_intelligence.source_delivery import run_if_armed as deliver_sources\n'
+                b'    deliver_sources(storage, pilot_requested=auto_status.requested)\n')
+        anchor = b'    FloraWebHandler.storage_status = storage\n'
+        assert current.count(hook + anchor) == 1
+        prior = current.replace(hook + anchor, anchor, 1)
+        assert sha256(prior).hexdigest() == 'aa162dc41072ebd6bd7cbcab9d0ce28e8985debfda285634cf15bb7410d27014'
+        current = prior
     # P5.3 is the owner-approved, finite News industry selector. Historical
     # owner checks receive the exact P5.2 bytes only after verifying the entire
     # new file and reversing just the two selector edits. Current runtime
