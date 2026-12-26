@@ -506,3 +506,30 @@ def test_p57_no_unverified_aviation_headline():
     assert not p57.aviation(()).stats
     assert 'Thin margins' not in p57.aviation(()).headline
     assert not p57.aviation((SimpleNamespace(text='USD1.165trn, net profit USD23bn and 2.0% net margin'),)).stats
+
+
+def test_p571_owned_register_delivery_recovers_three_native_overviews(native_server):
+    from cios.applications.flora.research_intelligence import source_delivery as delivery
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora import mundara_p57
+    from tests.test_mundara_intelligence_delivery import owned
+    import time
+
+    owned([])
+    for sector in ('banking', 'central-government', 'telecommunications'):
+        _, body = native_server(p5.ROOT+'/'+sector)
+        assert b'The selected evidence is currently unavailable' in body
+    assert delivery._apply(lifecycle_path(), dict(commit='a'*40, approval='P571-owner-test',
+                                                   expires=int(time.time())+600))['state'] == 'complete'
+    for sector in ('banking', 'central-government', 'telecommunications'):
+        result = mundara_p57.industry(sector)
+        assert len(result.stats) == 3
+        status, raw = native_server(p5.ROOT+'/'+sector)
+        body = raw.decode()
+        assert status == 200
+        strip = body.split('class="p57-executive"',1)[1].split('</section>',1)[0]
+        assert result.headline in body and all(value in strip for value, *_ in result.stats)
+        assert 'Sources, periods and reporting basis' in strip
+        assert 'The selected evidence is currently unavailable' not in body
+        assert all(experience.visitor_link(link) for link in Links(raw).hrefs)
+    assert native_server(p5.BANKING+'?view=opportunities')[0] == 403
