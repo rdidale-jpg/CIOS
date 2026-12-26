@@ -17,6 +17,7 @@ from ..storage import data_root
 ARM = 'FLORA_MUNDARA_SOURCE_DELIVERY'
 BATCH = 'p571-overview-sources-v1'
 P59_BATCH = 'p59-enterprise-sources-v1'
+P510_BATCH = 'p510-ecosystem-sources-v1'
 SERVICE = 'srv-d97unhbtqb8s739huf1g'
 ORIGIN = 'https://flora-current.onrender.com'
 DATA_ROOT = Path('/var/data/flora')
@@ -76,13 +77,16 @@ def _decode(raw):
 
 
 def batch_pins(batch):
-    """Only the two named immutable review batches are supported."""
+    """Only named immutable review batches are supported."""
     if batch == BATCH:
         return PINS
     if batch == P59_BATCH:
         from .. import mundara_banking_research as banking, mundara_p59_evidence as p59
         return {**{'banking-'+key: (doc[1], doc[6]) for key, doc in banking.DOCUMENTS.items()},
                 **{key: (doc[1], doc[6]) for key, doc in p59.DOCUMENTS.items()}}
+    if batch == P510_BATCH:
+        from .. import mundara_p510_evidence as p510
+        return {**batch_pins(P59_BATCH), **{key: (doc[1], doc[6]) for key, doc in p510.DOCUMENTS.items()}}
     raise ValueError('Unknown reviewed Source batch')
 
 
@@ -91,8 +95,8 @@ def batch_digest(batch=BATCH):
 
 
 def _reviewed_pins(batch=BATCH):
-    if batch == P59_BATCH:
-        from .. import mundara_banking_research as banking, mundara_p59_evidence as p59
+    if batch in (P59_BATCH, P510_BATCH):
+        from .. import mundara_banking_research as banking, mundara_p59_evidence as p59, mundara_p510_evidence as p510
         from .. import mundara_twin_evidence as evidence
         pins = batch_pins(batch)
         proposed = set(pins.values())
@@ -102,7 +106,7 @@ def _reviewed_pins(batch=BATCH):
             raise ValueError('Malformed exact source revision')
         # Evaluate the existing public-use method against the exact proposed
         # revision set; this is not lifecycle admission or an original re-fetch.
-        for module in (banking, p59):
+        for module in ((banking, p59, p510) if batch == P510_BATCH else (banking, p59)):
             for key in module.DOCUMENTS:
                 if not evidence._published_source(key, proposed, module):
                     raise ValueError('Reviewed P5.9 factual projection is not eligible')
@@ -129,7 +133,7 @@ def _approval(raw, commit, *, now):
     if (not isinstance(plan, dict)
             or set(plan) != {'commit', 'batch', 'batch_sha256', 'approval', 'expires'}
             or not re.fullmatch(r'[a-f0-9]{40}', commit)
-            or plan['commit'] != commit or plan['batch'] not in (BATCH, P59_BATCH)
+            or plan['commit'] != commit or plan['batch'] not in (BATCH, P59_BATCH, P510_BATCH)
             or plan['batch_sha256'] != batch_digest(plan['batch'])
             or not isinstance(plan['approval'], str)
             or not re.fullmatch(r'[A-Za-z0-9._-]{1,100}', plan['approval'])

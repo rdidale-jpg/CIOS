@@ -656,3 +656,65 @@ def test_p59_expanded_scoped_profiles_and_evidence_lifecycle(native_server):
         status, body = native_server(target)
         assert status == 200 and b'No eligible scoped evidence' in body and doc[6].encode() not in body
         assert bank+'/starling' in Links(native_server(directory)[1]).hrefs
+
+
+def test_p510_role_crosswalk_and_current_source_journeys(native_server):
+    import json
+    from cios.applications.flora import mundara_p510 as taxonomy, mundara_p510_evidence as evidence
+    from cios.applications.flora import mundara_p53 as p53, mundara_p55_intelligence as brief
+    from cios.applications.flora.mundara_twin_evidence import _RELEASE_REVISIONS
+    from tests.test_mundara_intelligence_delivery import owned
+
+    assert len(taxonomy.SCOPES) == 6
+    assert len(taxonomy.NEW_PROFILES) == len(evidence.DOCUMENTS) == 18
+    parents = {p5.ROOT+'/'+slug for slug in taxonomy.SCOPES}
+    dirs = {parent: p5.url(parent,'landscape','enterprises') for parent in parents}
+    for parent, directory in dirs.items():
+        status, body = native_server(directory)
+        assert status == 200 and body.count(b'id="ecosystem-coverage"') == 1
+        assert b'Coverage to investigate' in body and b'not official industry classifications' in body
+        for path, (_, scoped_parent, _, _) in taxonomy.NEW_PROFILES.items():
+            if scoped_parent == parent:
+                assert path not in Links(body).hrefs
+    # All new projections are absent until the exact owned source is current.
+    base = json.loads(_RELEASE_REVISIONS.read_text())['revisions']
+    pins = [dict(url=doc[1],sha256=doc[6],lifecycle='current') for doc in evidence.DOCUMENTS.values()]
+    assert len({r['url'] for r in pins}) == len(pins)
+    assert not {r['url'] for r in pins}.intersection(r['url'] for r in base)
+    owned(base+pins)
+    directories = {p: native_server(d)[1] for p,d in dirs.items()}
+    contributors = {p: {path for item in brief.collect(p) for path,_ in item.contributors} for p in dirs}
+    checked = set()
+    for path, (_, parent, _, direct) in taxonomy.NEW_PROFILES.items():
+        rows, lines = p53.evidence(p53.PROFILES[path])
+        assert len(rows) == 1 and not lines and not rows[0]['metrics']
+        assert rows[0]['id'] == 'p510-'+direct+'-role'
+        assert rows[0]['original_url'] and rows[0]['retrieved']
+        assert path in Links(directories[parent]).hrefs
+        assert directories[parent].count(('data-enterprise="'+path+'"').encode()) == 1
+        assert path in contributors[parent]
+        for view in (('landscape','inside','forces') if parent not in checked else ('landscape',)):
+            status, body = native_server(p5.url(path,view))
+            assert status == 200 and b'Scoped research profile' in body
+            assert rows[0]['revision'].encode() in body
+            assert b'Back a screen' in body and b'UK home' in body
+            assert all(experience.visitor_link(link) for link in Links(body).hrefs)
+        checked.add(parent)
+        assert native_server(path+'?view=opportunities')[0] == 403
+    bank = p5.BANKING
+    assert b'Banking and wider financial services' in directories[bank]
+    assert b'Investment banking and advisory' in directories[bank]
+    assert b'Debt purchasing and collection' in directories[bank]
+    target = bank+'/lowell'
+    doc = evidence.DOCUMENTS['p510-lowell']
+    original = dict(url=doc[1],sha256=doc[6],lifecycle='current')
+    other = [r for r in base+pins if r['url'] != doc[1]]
+    for replacement in ([], [dict(original,lifecycle='withdrawn')], [original,dict(original,sha256='a'*64)]):
+        owned(other+replacement)
+        assert not p53.evidence(p53.PROFILES[target])[0]
+        _, directory = native_server(dirs[bank])
+        assert target not in Links(directory).hrefs
+        assert bank+'/3i' in Links(directory).hrefs
+        assert target not in {path for item in brief.collect(bank) for path,_ in item.contributors}
+        status, body = native_server(target)
+        assert status == 200 and b'No eligible scoped evidence' in body and doc[6].encode() not in body

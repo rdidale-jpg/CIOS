@@ -7,7 +7,7 @@ lifecycle envelope can hide any of the dated projections at request time.
 from pathlib import Path
 
 from . import mundara_banking_research as banking, mundara_public_evidence as additional, mundara_r2 as r2
-from . import mundara_ie1 as ie1, mundara_p59_evidence as p59
+from . import mundara_ie1 as ie1, mundara_p59_evidence as p59, mundara_p510_evidence as p510
 from .research_intelligence.source_import import routine_factual_use
 from .research_intelligence.source_lifecycle import current_revisions
 
@@ -148,10 +148,11 @@ def published_evidence_many(enterprises, *, include_r2=False):
             result[enterprise] = (tuple(entry for key in sources for entry in read(key, False))
                                   + tuple(entry for key in ie1.SOURCES.get(enterprise, ()) for entry in read(key, False, ie1)))
         # New P5.9 research never falls back to the bundled release ledger.
-        for key in p59.ORGANISATION_SOURCES.get(enterprise, ()):
-            doc = p59.DOCUMENTS[key]
-            if {digest for url, digest in current(True) if url == doc[1]} == {doc[6]}:
-                result[enterprise] += read(key, True, p59)
+        for batch in (p59, p510):
+            for key in batch.ORGANISATION_SOURCES.get(enterprise, ()):
+                doc = batch.DOCUMENTS[key]
+                if {digest for url, digest in current(True) if url == doc[1]} == {doc[6]}:
+                    result[enterprise] += read(key, True, batch)
     return result
 
 
@@ -192,7 +193,7 @@ def _published_source(key, current, batch=None):
         'period': period, 'perimeter': perimeter, 'date': published or period, 'retrieved': source['retrieved_at'][:10], 'url': link,
         'publisher': publisher, 'source_title': title, 'locator': locator,
         'revision': revision,
-        **({'original_url': url} if batch is p59 else {}),
+        **({'original_url': url} if batch in (p59, p510) else {}),
         'metrics': [{'label': label, 'value': value, 'unit': unit} for label, value, unit in metrics],
     } for identifier, topic, heading, summary, perimeter, locator, metrics
         in _ROWS.get(key, ()) + batch.ROWS.get(key, ()))

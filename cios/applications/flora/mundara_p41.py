@@ -128,6 +128,7 @@ def directory(path):
     from .mundara_p55_intelligence import TELECOM_MEMBERS, telecom_members
     from . import mundara_p53 as p53, mundara_p58 as p58, mundara_p59 as p59
     from .supabase_identity import public_read
+    from .mundara_p510 import scope_map
 
     slug = path.rsplit('/', 1)[-1]
     anchor, label, role = ANCHORS[slug]
@@ -138,6 +139,8 @@ def directory(path):
     groups = {group_heading[slug]: [directory_card(label, anchor_path, REFERENCE_ART[anchor], role,
                                                   'Reference enterprise · established journey')]}
     directory_body = ''
+    districts = {}
+    district_names = ()
     candidates = []
     gaps = {
         'central-government': ('Other major spending departments', 'Independent delivery bodies and regulators'),
@@ -152,6 +155,7 @@ def directory(path):
         from .mundara_r2 import provider_path
         foundation, _ = load()
         providers = foundation['providers']
+        district_names = tuple(sorted({connected.LABELS.get(provider.get('primary_group','Other'), provider.get('primary_group','Other')) for provider in providers}))
         with public_read():
             projected = published_evidence_many((provider['key'] for provider in providers), include_r2=True)
         districts = {}
@@ -233,9 +237,11 @@ def directory(path):
                              + '<details><summary>Evidence and reporting scope</summary>'
                              + x.twin_analysis.organisation_evidence(key, ('finance', 'market', 'strategy', 'operations', 'partners'))
                              + '</details></article>')
+    district_labels = {connected.LABELS.get(group, group): cards for group, cards in districts.items()}
     return ('<section class="p54-directory" aria-label="Enterprise directory"><header class="p54-heading">'
             '<h2>Enterprises and participants</h2>'
             '<p>Explore by operating role. Established journeys and partial profiles are identified separately; this is not a market ranking.</p></header>'
+            + scope_map(path, {**groups, **district_labels}, technology_districts=district_names)
             + ''.join(directory_group(group, cards) for group, cards in groups.items())+directory_body
             + coverage_candidates(candidates, gaps=gaps)
             + '<details class="p52-coverage"><summary>Industry roles and scope</summary><ul>'

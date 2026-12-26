@@ -180,21 +180,25 @@ def directory(parent):
         group='Building societies' if profile.group=='Mutuals' else profile.group
         role=IDENTITIES[slug][3] if slug in IDENTITIES else (records[0]['title']+' · '+records[0]['period'] if records else group)
         groups.setdefault(group,[]).append(card(profile.name,path,'p54-'+slug if slug in IDENTITIES else None,role,qualifier))
-    title='Enterprises in aviation' if aviation else 'Enterprises in banking'
+    from .mundara_p510 import scope_map
+    title='Enterprises in aviation' if aviation else 'Enterprises in banking and wider financial services'
     body=(f'<div class="p54-directory"><header class="p54-heading"><p class="kicker">{"Commercial Aviation" if aviation else "Banking"}</p>'
           f'<h1>{title}</h1><p>Explore the industry by operating role. Established journeys and partial profiles are identified separately; the directory is not a market ranking.</p></header>')
+    row = None
+    if aviation:
+        with public_read():
+            row=published_records().get('ej-dhl')
+    body+=scope_map(parent, {**groups, **({'Ground services': (row,)} if row else {})})
     for group,cards in groups.items():
         body+=directory_group(group,cards)
     proof=''
     if aviation:
-        with public_read():
-            row=published_records().get('ej-dhl')
         if row:
             body+='<section class="p54-role-group"><h2>Ground services</h2><article class="p54-supplier"><p class="kicker">Reviewed supplier relationship</p><h3>'+p.link(p.EASYJET,'inside','dhl',text=row.organisation)+'</h3><p>'+esc(row.summary)+'</p><small>'+esc(row.published)+' · '+esc(row.stage)+'</small><p>'+p.link(p.EASYJET,'inside','dhl',text='Explore disclosed relationship →')+'</p></article></section>'
             proof=p.read_evidence(p.EASYJET,'dhl','partners')[1]
     pending=list(dict.fromkeys([profile.name for path,profile in p53.PROFILES.items() if profile.parent==parent and path not in {row[0] for row in available}]+list(p53.PENDING.get(parent, ()))))
     body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Scoped reviews are not completed enterprise twins. Matched reporting scope and measures are not established for all participants; no synthetic rankings.</p></details>'
-    gaps=('Network and regional airline business models', 'Air navigation and independent maintenance providers') if aviation else ('Payments and settlement infrastructure', 'Digital-first banks and specialist lending models')
+    gaps=('Network and regional airline business models', 'Independent maintenance and aircraft leasing') if aviation else ('Brokerage, custody and independent servicing', 'Private credit and additional contrasting financial-services models')
     body+=coverage_candidates(pending,gaps=gaps)
     return body+p51.related(parent,'landscape','enterprises')+'</div>',proof
 

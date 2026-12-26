@@ -355,3 +355,44 @@ def test_p59_exact_source_batch_remains_owner_bound(monkeypatch, tmp_path):
     assert (path.parent / batch / 'before.json').read_bytes() == original
     assert json.loads((path.parent / batch / 'receipt.json').read_bytes()) == result
     assert delivery._apply(path, plan) == {'state':'already_attempted'}
+
+
+def test_p510_combined_batch_preserves_earlier_exact_batches(monkeypatch, tmp_path):
+    import time
+    import pytest
+    from cios.applications.flora.research_intelligence import source_delivery as delivery
+    from cios.applications.flora import mundara_p510_evidence as evidence
+    from cios.applications.flora import mundara_twin_evidence as projections
+
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    assert delivery.batch_digest() == '8f629a2a22691d6211445a62ed1b5ef6a56a3fe8f0abc05750d1ce057c5d2e8e'
+    assert delivery.batch_digest(delivery.P59_BATCH) == 'c618b83a601e1fe42f05dbb15462294fb024d014334593a8e2082f7ae349544b'
+    pins = delivery.batch_pins(delivery.P510_BATCH)
+    assert len(pins) == 59
+    assert set(delivery.batch_pins(delivery.P59_BATCH).items()) <= set(pins.items())
+    assert delivery._reviewed_pins(delivery.P510_BATCH) == set(pins.values())
+    assert delivery.batch_digest(delivery.P510_BATCH) == '649811dc3814eaf89b7b45bfa40fcdcc48fe6a85cc5da292684ec0de03e8da5f'
+    assert not projections.published_evidence('lowell')
+    now = int(time.time())
+    plan = dict(commit='d'*40,batch=delivery.P510_BATCH,batch_sha256=delivery.batch_digest(delivery.P510_BATCH),
+                approval='P510-owner-test',expires=now+600)
+    assert delivery._approval(json.dumps(plan),'d'*40,now=now) == plan
+    for change in (dict(batch=delivery.P59_BATCH),dict(commit='c'*40),dict(expires=now),dict(approval='')):
+        with pytest.raises(PermissionError):
+            delivery._approval(json.dumps(dict(plan,**change)),'d'*40,now=now)
+    doc = evidence.DOCUMENTS['p510-lowell']
+    previous = dict(url=doc[1],sha256=doc[6],lifecycle='withdrawn',note='Retain owner decision')
+    owned([previous])
+    path = lifecycle_path()
+    raw = path.read_bytes()
+    monkeypatch.delenv(delivery.ARM,raising=False)
+    delivery.run_if_armed({'ready':True,'durable':True},pilot_requested=False)
+    assert path.read_bytes() == raw
+    result = delivery._apply(path,plan)
+    assert result['counts'] == {'existing_decision_held':1,'proposed_additions':58}
+    assert result['outcomes']['p510-lowell'] == 'existing_decision_held'
+    assert json.loads(path.read_bytes())['revisions'][0] == previous
+    assert not projections.published_evidence('lowell')
+    assert projections.published_evidence('3i')
+    assert (path.parent / delivery.P510_BATCH / 'before.json').read_bytes() == raw
+    assert delivery._apply(path,plan) == {'state':'already_attempted'}
