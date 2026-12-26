@@ -1,0 +1,44 @@
+{
+  "purpose": "OWNER REVIEW ONLY; do not apply. Substitute dedicated GitHub App numeric ID after explicit approval.",
+  "repository": "rdidale-jpg/CIOS",
+  "rulesets": [
+    {
+      "name": "CIOS main assurance",
+      "target": "branch",
+      "enforcement": "active",
+      "bypass_actors": [],
+      "conditions": {"ref_name": {"include": ["refs/heads/main"], "exclude": []}},
+      "rules": [
+        {"type": "deletion"},
+        {"type": "non_fast_forward"},
+        {"type": "pull_request", "parameters": {
+          "required_approving_review_count": 0,
+          "dismiss_stale_reviews_on_push": true,
+          "require_code_owner_review": false,
+          "require_last_push_approval": false,
+          "required_review_thread_resolution": true,
+          "allowed_merge_methods": ["merge"]
+        }},
+        {"type": "required_status_checks", "parameters": {
+          "strict_required_status_checks_policy": true,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [{"context": "CIOS exact candidate release gate", "integration_id": 15368}]
+        }}
+      ]
+    },
+    {
+      "name": "CIOS main sole release actor",
+      "target": "branch",
+      "enforcement": "active",
+      "bypass_actors": [{"actor_id": "<OWNER_APPROVED_DEDICATED_APP_ID>", "actor_type": "Integration", "bypass_mode": "pull_request"}],
+      "conditions": {"ref_name": {"include": ["refs/heads/main"], "exclude": []}},
+      "rules": [{"type": "update", "parameters": {"update_allows_fetch_and_merge": false}}]
+    }
+  ],
+  "environment": {
+    "name": "cios-production-release",
+    "deployment_branch_policy": {"protected_branches": false, "custom_branch_policies": true},
+    "selected_branch_policy": {"name": "main", "type": "branch"},
+    "CIOS_RELEASE_AUTOMATION_ENABLED": "false"
+  }
+}

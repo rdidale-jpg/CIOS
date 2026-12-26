@@ -1,0 +1,91 @@
+name: CIOS owner-authorised release
+run-name: "Release PR #${{ inputs.pr_number }} · ${{ inputs.mode }}"
+on:
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: 'Ready PR number'
+        type: string
+        required: true
+      candidate_sha:
+        description: 'Full validated candidate SHA'
+        type: string
+        required: true
+      base_sha:
+        description: 'Full current main/base SHA'
+        type: string
+        required: true
+      candidate_tree:
+        description: 'Full validated Git tree SHA (gate receipt)'
+        type: string
+        required: true
+      existing_test_changes_reviewed:
+        description: 'Confirm reviewed equivalent coverage if existing application tests changed'
+        type: boolean
+        default: false
+        required: true
+      mode:
+        description: 'dry-run is read-only; release authorises this exact candidate'
+        type: choice
+        options: [dry-run, release]
+        default: dry-run
+        required: true
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+  checks: read
+concurrency:
+  group: cios-production-release
+  cancel-in-progress: false
+jobs:
+  preflight:
+    name: Await validation / verify owner and exact candidate
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Read-only trusted-main preflight
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/ci/release_production_r11.py --phase preflight --output "$RUNNER_TEMP/cios-preflight/receipt.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: cios-preflight-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cios-preflight/receipt.json
+          if-no-files-found: error
+          retention-days: 14
+  release:
+    name: Merge / deploy / verify live
+    needs: preflight
+    if: inputs.mode == 'release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment: cios-production-release
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Execute only the approved release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ENABLED: ${{ vars.CIOS_RELEASE_AUTOMATION_ENABLED }}
+          APP_ID: ${{ vars.CIOS_RELEASE_APP_ID }}
+          APP_INSTALLATION_ID: ${{ vars.CIOS_RELEASE_APP_INSTALLATION_ID }}
+          APP_PRIVATE_KEY: ${{ secrets.CIOS_RELEASE_APP_PRIVATE_KEY }}
+          RENDER_API_KEY: ${{ secrets.CIOS_RENDER_API_KEY }}
+        run: python3 tools/ci/release_production_r11.py --phase live --output "$RUNNER_TEMP/cios-release/receipt.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: cios-release-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cios-release/receipt.json
+          if-no-files-found: error
+          retention-days: 14
