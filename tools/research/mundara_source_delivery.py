@@ -9,30 +9,7 @@ from pathlib import Path
 from cios.applications.flora.mundara_banking_research import pins
 from cios.applications.flora.mundara_growth_evidence import RECORDS, R4_PROPOSED_TERMS
 from cios.applications.flora.research_intelligence.source_lifecycle import parse_revisions
-
-
-def proposal(raw, additions):
-    """Preserve historical rows and hold every previously decided locator conflict."""
-    document = json.loads(raw)
-    states = parse_revisions(document)
-    known = {url for url, _ in states}
-    current = Counter(url for (url, _), state in states.items() if state == 'current')
-    if any(state not in {'current', 'superseded', 'withdrawn', 'corrected', 'restricted'}
-           for state in states.values()):
-        raise ValueError('Unknown lifecycle decision requires Source review')
-    counts = Counter()
-    accepted = []
-    for url, revision in sorted(additions):
-        if current[url] == 1 and states.get((url, revision)) == 'current':
-            counts['already_current'] += 1
-        elif url in known:
-            counts['existing_decision_held'] += 1
-        else:
-            accepted.append({'url': url, 'sha256': revision, 'lifecycle': 'current'})
-            known.add(url)
-            counts['proposed_additions'] += 1
-    document['revisions'].extend(accepted)
-    return document, dict(counts)
+from cios.applications.flora.research_intelligence.source_delivery import proposal
 
 
 def main():
