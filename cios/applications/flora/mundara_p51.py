@@ -216,6 +216,9 @@ def inside(path):
     thesis, sequence, groups, roles=SYSTEMS[path]
     title={A:'Inside commercial aviation',B:'Inside the banking system',E:'Inside easyJet',L:'Inside Lloyds'}[path]
     body=f'<header class="p51-title"><p class="kicker">{e(title)}</p><h1>{e(thesis)}</h1></header>'+panorama(path)
+    if roles:
+        from . import mundara_p58
+        body+=mundara_p58.ecosystem(path)
     body+=stages('How the system creates value' if roles else 'Follow a decision through the system',sequence)
     if roles:
         body+='<section><h2>Explore the mechanisms</h2><div class="p51-cards">'+''.join(f'<article><h3>{p.link(path,"inside",k,text=label)}</h3><p>{e(p.DETAILS[path][k][1])}</p></article>' for label,k in groups)+'</div></section>'

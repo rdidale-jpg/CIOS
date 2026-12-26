@@ -19,6 +19,8 @@ TELECOM_MEMBERS = {
     'vodafonethree': frozenset(('r2-breadth-vodafonethree',)),
     'virgin-media-o2': frozenset(('r2-breadth-virgin-media-o2',)),
 }
+from .mundara_p58 import TELECOM_SUPPORT
+TELECOM_MEMBERS.update(TELECOM_SUPPORT)
 THEMES = {
     'finance': 'Finance and investment', 'economics': 'Finance and investment',
     'market': 'Customers and markets', 'operations': 'Operations and delivery',
@@ -149,10 +151,13 @@ def collect(scope):
     items = []
     with public_read():
         projected = published_evidence_many(keys, include_r2=True)
+        scoped = p53.scoped_evidence_many(chosen)
         for path, place in chosen.items():
             contributor = (path, place.title)
             industry = (place.parent, places[place.parent].title)
-            if path in p53.PROFILES:
+            if path in scoped:
+                rows, lines = scoped[path]
+            elif path in p53.PROFILES:
                 rows, lines = p53.evidence(p53.PROFILES[path])
             else:
                 rows, lines = projected.get(path.rsplit('/', 1)[-1], ()), ()

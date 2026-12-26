@@ -280,3 +280,19 @@
   .p54-economy .p57-country-head.p51-lead{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);break-inside:avoid}
   .p54-economy .p55-economy-panorama img{height:120px}
 }
+
+/* P5.8: a compact reading surface for operating roles and admitted contributors. */
+.p54-p58-ecosystem{margin:24px 0;border-top:1px solid #cbd4c5;padding-top:18px}
+.p54-p58-ecosystem h2{margin:0 0 8px}
+.p58-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.p58-role{padding:16px;background:#faf9f3;border:1px solid #ccd6c9;border-radius:4px;min-width:0;overflow-wrap:anywhere}
+.p58-role h3{margin:0 0 8px;font:1.5rem Georgia,serif;color:#284d3b}
+.p58-role h4{margin:6px 0;font-size:1rem;line-height:1.35}
+.p58-contributors{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:4px 0}
+.p58-contributors a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.p58-reading{margin:8px 0 4px;padding:12px 0;border-top:1px solid #cbd4c5}
+.p58-reading .kicker{font-size:.72rem}
+.p58-reading small,.p58-gap{color:#536b5e}
+.p58-reading summary{min-height:44px;display:list-item;padding:10px 0;cursor:pointer}
+.p58-reading code{overflow-wrap:anywhere;font-size:.74rem}
+@media(max-width:850px){.p58-role-grid{grid-template-columns:1fr}}

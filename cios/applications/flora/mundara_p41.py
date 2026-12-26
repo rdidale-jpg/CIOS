@@ -126,6 +126,7 @@ def directory(path):
     from .mundara_twin_evidence import published_evidence, published_evidence_many
     from .mundara_p54 import directory_card, directory_group, coverage_candidates
     from .mundara_p55_intelligence import TELECOM_MEMBERS, telecom_members
+    from . import mundara_p53 as p53, mundara_p58 as p58
     from .supabase_identity import public_read
 
     slug = path.rsplit('/', 1)[-1]
@@ -176,7 +177,8 @@ def directory(path):
         with public_read():
             projected = published_evidence_many(TELECOM_MEMBERS, include_r2=True)
         for route, rows in telecom_members(projected, x.PLACES):
-            group = 'Wholesale and fixed networks' if route.endswith('/cityfibre') else 'Mobile and fixed networks'
+            group = ('Supporting connectivity and data centres' if route.rsplit('/',1)[-1] in p58.TELECOM_SUPPORT
+                     else 'Wholesale and fixed networks' if route.endswith('/cityfibre') else 'Mobile and fixed networks')
             name = x.PLACES[route].title
             groups.setdefault(group, []).append(directory_card(name, route, None,
                 rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · canonical technology journey'))
@@ -196,6 +198,15 @@ def directory(path):
                              f'<p>{x._link(row["url"], row["source_title"])} · {e(row["period"])} · {e(row["locator"])}'
                              f'<br>Reviewed revision <code>{e(row["revision"])}</code></p></details>'
                              f'<p>{x._link(anchor_path+"?view=inside", "Explore the Defra delivery system")}</p></article>')
+    if slug in {'central-government', 'energy'}:
+        available = p53.available(path)
+        for route, profile, rows, lines in available:
+            if rows:
+                groups.setdefault(profile.group, []).append(directory_card(profile.name, route, None,
+                    rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · scoped public disclosures'))
+        candidates.extend(profile.name for route, profile in p53.PROFILES.items()
+                          if profile.parent == path and route not in {item[0] for item in available})
+    candidates.extend(p58.PENDING.get(path, ()))
     # Retain the legacy fallback projections without creating new Twin routes.
     if slug == 'aviation':
         from .mundara_growth_evidence import published_records

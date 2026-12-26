@@ -636,6 +636,18 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
                             page.get_by_role('link',name='UK home',exact=True).click()
                             page.wait_for_url(base+p5.url(p5.ROOT,'landscape','economy'))
                             assert not errors
+                            inside=p5.url(path,'inside')
+                            assert page.goto(base+inside,wait_until='domcontentloaded').status==200
+                            ecosystem=page.locator('.p54-p58-ecosystem')
+                            assert ecosystem.count()==1 and ecosystem.locator('.p58-role').count()==4
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(inside,width)
+                            contributor=ecosystem.locator('.p58-contributors a').first
+                            assert contributor.is_visible()
+                            route=contributor.get_attribute('href')
+                            contributor.click()
+                            page.wait_for_url(base+route)
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert not errors
                     page.close()
                 browser.close()
         finally:
