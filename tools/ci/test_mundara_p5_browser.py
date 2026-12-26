@@ -535,10 +535,19 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
                             assert executive.bounding_box()['y'] < height,(path,width)
                         if width in (820,1194):
                             proof=executive.locator('.p57-proof')
-                            proof.locator('summary').click()
+                            # Aviation retains the existing nested source/reasoning
+                            # disclosure; target the outer control, not its descendants.
+                            summary=proof.locator(':scope > summary')
+                            assert summary.count()==1
+                            assert summary.inner_text()=='Sources, periods and reporting basis'
+                            summary.click()
                             assert proof.get_attribute('open') is not None
-                            assert proof.locator('a').count() >= 1
-                            proof.locator('summary').click()
+                            for nested in proof.locator('details > summary').all():
+                                if nested.is_visible() and nested.locator('..').get_attribute('open') is None:
+                                    nested.click()
+                            assert proof.locator('a:visible').count() >= 1
+                            summary.click()
+                            assert proof.get_attribute('open') is None
                         patch=page.locator('.p54-role-patchwork')
                         assert executive.bounding_box()['y'] < patch.bounding_box()['y']
                         tiles=patch.locator('button.p54-role-tile')

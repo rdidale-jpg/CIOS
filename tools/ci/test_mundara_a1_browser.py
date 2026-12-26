@@ -222,10 +222,13 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                     assert page.locator('header.mast nav').count() == 1
                     assert page.get_by_role('link', name='Back a screen', exact=True).is_visible()
                     assert page.get_by_role('link', name='UK home', exact=True).is_visible()
-                    if calibrated:
-                        assert page.locator('.p51-lead img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
-                    else:
-                        assert page.locator('.p41-subject img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
+                    # P5.7 uses one native lead across all six industry overviews.
+                    # Keep the decoded-artwork obligation and assert uniqueness.
+                    lead = page.locator('header.p51-lead[data-composition="industry"]')
+                    assert lead.count() == 1, path
+                    assert lead.locator('img').count() == 1, path
+                    assert lead.locator('img').evaluate('(image) => image.decode().then(() => image.naturalWidth > 0)')
+                    if not calibrated:
                         no_repeated_links()
                     capture(industry + '-overview')
                     tabs.get_by_role('link', name='Inside').click()
