@@ -126,7 +126,7 @@ def directory(path):
     from .mundara_twin_evidence import published_evidence, published_evidence_many
     from .mundara_p54 import directory_card, directory_group, coverage_candidates
     from .mundara_p55_intelligence import TELECOM_MEMBERS, telecom_members
-    from . import mundara_p53 as p53, mundara_p58 as p58
+    from . import mundara_p53 as p53, mundara_p58 as p58, mundara_p59 as p59
     from .supabase_identity import public_read
 
     slug = path.rsplit('/', 1)[-1]
@@ -163,8 +163,12 @@ def directory(path):
             group = provider.get('primary_group', 'Other')
             rows = projected.get(key, ())
             if route in x.PLACES and rows:
+                themes = {'finance':'Economics', 'market':'Market', 'operations':'Operations', 'technology':'Technology',
+                          'strategy':'Strategy', 'people':'People', 'partners':'Relationships'}
+                covered = tuple(dict.fromkeys(themes[row['topic']] for row in rows if row['topic'] in themes))
+                qualifier = 'Partial profile · '+', '.join(covered) if covered else 'Partial profile · scoped disclosures'
                 districts.setdefault(group, []).append(directory_card(provider['label'], route, None,
-                    rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · scoped public disclosures'))
+                    rows[0]['title']+' · '+rows[0]['period'], qualifier))
             else:
                 candidates.append(provider['label']+' · '+connected.LABELS.get(group, group))
         directory_body = '<section class="p56-districts"><h2>Technology providers by primary district</h2>' + ''.join(
@@ -186,27 +190,30 @@ def directory(path):
         from .mundara_p55_intelligence import TECH
         candidates.extend(x.PLACES[TECH+'/'+key].title for key in TELECOM_MEMBERS
                           if TECH+'/'+key in x.PLACES and TECH+'/'+key not in connected_paths)
+    available = p53.available(path) if slug in {'central-government','energy','telecommunications'} else []
     if slug == 'central-government':
         with public_read():
             rows = {row['id']:row for row in published_evidence('defra')}
         if row := rows.get('defra-water'):
             for name, remit, group in (('Environment Agency', 'Water monitoring and regulation', 'Delivery and assurance bodies'),
                                         ('Ofwat', 'Economic regulation of water', 'Independent regulators')):
+                if name == 'Environment Agency' and any(route == path+'/environment-agency' for route, *_ in available):
+                    continue
                 groups.setdefault(group, []).append(f'<article class="p56-participant"><h3>{e(name)}</h3><p>{e(remit)}</p>'
                              '<small>Reviewed relationship · no connected Twin</small>'
                              f'<details><summary>Reported role and scope</summary><p>{e(row["summary"])}</p>'
                              f'<p>{x._link(row["url"], row["source_title"])} · {e(row["period"])} · {e(row["locator"])}'
                              f'<br>Reviewed revision <code>{e(row["revision"])}</code></p></details>'
                              f'<p>{x._link(anchor_path+"?view=inside", "Explore the Defra delivery system")}</p></article>')
-    if slug in {'central-government', 'energy'}:
-        available = p53.available(path)
+    if slug in {'central-government', 'energy', 'telecommunications'}:
         for route, profile, rows, lines in available:
             if rows:
                 groups.setdefault(profile.group, []).append(directory_card(profile.name, route, None,
                     rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · scoped public disclosures'))
         candidates.extend(profile.name for route, profile in p53.PROFILES.items()
                           if profile.parent == path and route not in {item[0] for item in available})
-    candidates.extend(p58.PENDING.get(path, ()))
+    candidates.extend(name for name in p58.PENDING.get(path, ()) if name not in p59.REPLACED_CANDIDATES)
+    candidates = list(dict.fromkeys(candidates))
     # Retain the legacy fallback projections without creating new Twin routes.
     if slug == 'aviation':
         from .mundara_growth_evidence import published_records

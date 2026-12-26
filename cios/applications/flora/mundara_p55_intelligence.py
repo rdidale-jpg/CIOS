@@ -230,6 +230,60 @@ SIGNALS = {
          ((TELECOM+'/bt','bt-openreach'), (TECH+'/cityfibre','r2-breadth-cityfibre'))),
     ),
 }
+# P5.9 comparisons illuminate different operating choices without constructing
+# ratios across dates, entities, scopes, accounting bases or output measures.
+_P59_SIGNALS = {
+    BANK: (
+        ('Growth models and the cost of funding',
+         'A digital bank’s interest margin and a branch-based group’s deposit cost illuminate different levers. Their denominators and periods differ.',
+         ((BANK+'/atom','r31-atom-nim'), (BANK+'/metro-bank','r31-metro-deposit-cost'))),
+        ('Digital platforms and financial resilience',
+         'Technology investment and platform customer agreements reveal different routes to service value. Do not infer common unit costs or rank group returns.',
+         ((BANK+'/monzo','p59-r3tw-f014'), (BANK+'/starling','p59-r3tw-f020'))),
+    ),
+    AIR: (
+        ('More traffic does not guarantee stronger earnings',
+         'Ryanair and Virgin Atlantic report different network models, currencies, periods and profit bases. Read the traffic and return drivers independently.',
+         ((AIR+'/ryanair','p59-ryanair-returns'), (AIR+'/virgin-atlantic','p59-virgin-atlantic-results'))),
+        ('Airport capacity and airspace planning',
+         'Runway scheduling and the future airspace business plan are linked operating mechanisms; neither is proof of delivered expansion.',
+         ((AIR+'/gatwick','p59-gatwick-capacity'), (AIR+'/nats','p59-growth-nats'))),
+    ),
+    GOV: (
+        ('Digital access and service outcomes',
+         'A reported digital entry channel can still involve manual work; payment timeliness measures a different outcome. Explore both service definitions before judging efficiency.',
+         ((GOV+'/dvla','p59-r4-priority-17'), (GOV+'/rural-payments-agency','p59-growth-rpa'))),
+        ('Service delivery and expenditure',
+         'Justice spending and health waiting-time performance represent different departmental and delivery boundaries, not comparable productivity measures.',
+         ((GOV+'/ministry-of-justice','p59-r4-priority-06'), (GOV+'/dhsc','p59-r4-priority-08'))),
+    ),
+    ENERGY: (
+        ('Regulatory allowances and capital deployment',
+         'SP Transmission’s regulatory allowance and SSE’s adjusted group investment are different measures on different price bases. Neither is a common addressable market.',
+         ((ENERGY+'/scottish-power-transmission','p59-scottish-power-transmission-allowance'), (ENERGY+'/sse','p59-sse-investment'))),
+        ('Retail flexibility and utility software',
+         'A platform’s contracted global accounts and the customer population addressed by a flexible-load programme are different measures. Verify realised participation and savings.',
+         ((ENERGY+'/octopus-energy','p59-octopus-energy-platform'), (ENERGY+'/eon-next','p59-eon-next-flex'))),
+    ),
+    TECH: (
+        ('Delivery partners and accountable users',
+         'Settlement infrastructure and roadworks coordination are distinct operating contexts. A documented provider role is not proof of current procurement or comparable outcomes.',
+         ((TECH+'/accenture','r2-service-accenture-rtgs'), (TECH+'/kainos','r2-service-kainos-dft-street-manager'))),
+    ),
+    TELECOM: (
+        ('Shared sites and wholesale access',
+         'Neutral-host radio sites and wholesale fixed-network services support different layers of connectivity. PXC is a BT brand during integration, not an independent consolidated peer.',
+         ((TELECOM+'/cellnex-uk','p59-cellnex-uk-host'), (TELECOM+'/pxc','p59-pxc-ownership'))),
+    ),
+    ROOT: (
+        ('Infrastructure commitments and delivered services',
+         'A regulated network allowance and an airport scheduling milestone address different constraints. Neither establishes realised capital expenditure or economy-wide capacity utilisation.',
+         ((ENERGY+'/scottish-power-transmission','p59-scottish-power-transmission-allowance'), (AIR+'/gatwick','p59-gatwick-capacity'))),
+    ),
+}
+for _scope, _signals in _P59_SIGNALS.items():
+    SIGNALS[_scope] = _signals + SIGNALS.get(_scope, ())
+
 QUESTIONS = {
     'Finance and investment': 'What does this reporting basis reveal about income, cost, cash or capital, and which comparable measure would test it?',
     'Customers and markets': 'How might the reported demand or customer context affect the operating model?',
@@ -353,7 +407,7 @@ def render(items, scope=None, *, gallery=False):
     return (head + '<p>What matters in the reported evidence, with questions to investigate next. Distinct observations retain their dates and perimeters.</p>'
             + update + explain + '<div class="p55-brief-grid">'+''.join(cards)+'</div>'
             + f'<details class="p56-brief-coverage"><summary>Contributors and evidence coverage ({len(contributors)})</summary>{coverage}'
-            + '<p>Counts describe evidence coverage, not market size, performance or research completeness.</p>'
+            + '<p>Counts describe contributing routes and evidence coverage, not unique legal entities, market size, performance or research completeness.</p>'
             + f'<ul class="p56-topic-counts">{topic_counts}</ul><h3>{contributor_heading}</h3><ul class="p56-contributors">{more}</ul>'
             + f'<h3>Explore industry directories</h3><p>{industry_links}</p></details>'
             + '<p class="p54-note">Selected source facts and analytical questions, not forecasts, rankings, buying signals or comparable aggregates. For external forces, use What’s changing.</p></section>')

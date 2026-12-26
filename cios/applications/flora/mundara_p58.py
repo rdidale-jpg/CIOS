@@ -130,6 +130,20 @@ LENSES = {
     ),
 }
 
+# P5.9 contributors are selected only if their scoped evidence is eligible.
+# New disclosures are read first; existing reference contributors remain linked.
+_EXPANSION = {
+    A: (("mag", "london-stansted", "london-luton", "gatwick", "nats"), ("ryanair", "virgin-atlantic", "gatwick", "mag"), ("nats", "london-stansted", "gatwick"), ("ryanair", "virgin-atlantic")),
+    B: (("coventry", "atom", "metro-bank", "monzo"), ("starling", "aldermore", "atom", "coventry"), ("monzo", "starling"), ("monzo", "starling", "metro-bank", "aldermore")),
+    G: (("ministry-of-defence", "hm-treasury", "department-for-education", "cabinet-office"), ("dwp", "dhsc", "dvla", "companies-house", "rural-payments-agency"), ("dvla", "dwp", "ministry-of-justice", "hmrc"), ("environment-agency", "home-office", "desnz", "mhclg", "cabinet-office")),
+    E: (("edf-energy", "sse"), ("scottish-power-transmission", "sse", "neso"), ("neso", "scottish-power-transmission", "edf-energy"), ("octopus-energy", "eon-next", "edf-energy")),
+    T: (("amd", "intel", "equinix"), ("snowflake", "oracle", "salesforce"), ("cognizant", "version-1", "ntt-data"), ("dell", "node4", "wipro")),
+    C: (("cellnex-uk", "pxc"), ("pxc", "cellnex-uk"), ("talktalk", "pxc"), ("cellnex-uk", "talktalk")),
+}
+for _parent, _roles in _EXPANSION.items():
+    LENSES[_parent] = tuple((logic, tuple(dict.fromkeys(tuple(_parent+'/'+slug for slug in extra) + paths)), topics)
+                           for (logic, paths, topics), extra in zip(LENSES[_parent], _roles))
+
 def _link(path, label):
     return f'<a href="{e(path, quote=True)}">{e(label)}</a>'
 
