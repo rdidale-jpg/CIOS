@@ -372,3 +372,57 @@ def test_p55_brief_withdraws_exact_source(native_server):
     owned([{'url':url,'sha256':revision,'lifecycle':'withdrawn'}])
     _, body = native_server(path)
     assert revision.encode() not in body.split(b'id="intelligence-brief"',1)[1]
+
+
+def test_p56_signal_requires_both_exact_current_observations():
+    from dataclasses import replace
+    from cios.applications.flora import mundara_p55_intelligence as b
+
+    row = dict(id='ie1-bank-cost', revision='a'*64, title='Reported banking change',
+               summary='Reported banking evidence', topic='finance', period='Q3',
+               perimeter='Bank group', date='2026-11-01', retrieved='2026-11-02',
+               publisher='Issuer', source_title='Results', url='https://example.com/results',
+               locator='Page 1')
+    banking = b.observation(row, (b.BANK+'/lloyds','Lloyds'), (b.BANK,'Banking'))
+    airline = b.observation(dict(row, id='ie1-air-full-year', revision='b'*64,
+                                 title='Reported airline change', summary='Reported airline evidence',
+                                 period='FY26', perimeter='Airline group'),
+                            (b.AIR+'/easyjet','easyJet'), (b.AIR,'Aviation'))
+    rendered = b.render((banking, airline, banking), b.ROOT)
+    assert rendered.count('Growth versus returns') == 1
+    assert 'Bank group · Q3' in rendered and 'Airline group · FY26' in rendered
+    assert 'a'*64 in rendered and 'b'*64 in rendered
+    assert 'Different reporting scopes; no common denominator' in rendered
+    assert 'Why it matters:' in rendered and 'Explore the operating mechanism' in rendered
+    assert b.BANK+'/lloyds?view=inside&amp;topic=economics' in rendered
+    assert 'Latest dated publication' in rendered
+    assert 'Growth versus returns' not in b.render((banking,), b.ROOT)
+    assert 'Growth versus returns' not in b.render(
+        (banking, replace(airline, contributors=((b.TECH+'/other','Other'),))), b.ROOT)
+    assert 'Growth versus returns' not in b.render(
+        (banking, airline, replace(airline, revision='c'*64)), b.ROOT)
+    assert 'Growth versus returns' not in b.render(
+        (banking, airline, replace(airline, summary='Conflicting payload')), b.ROOT)
+    assert b.observation(dict(row, withdrawn=True),(b.BANK+'/lloyds','Lloyds'),(b.BANK,'Banking')) is None
+
+
+def test_p56_role_journeys_and_profile_maturity(native_server):
+    from cios.applications.flora import mundara_p41 as p41
+    from cios.applications.flora import mundara_p54 as p54
+    for parent in p54.ROLE_MOSAICS:
+        _, overview = native_server(parent)
+        assert b'Explore enterprises' in overview
+        assert overview.count(b'id="intelligence-brief"') == 1
+        directory = p5.url(parent, 'landscape', 'enterprises')
+        status, body = native_server(directory)
+        assert status == 200 and b'p54-role-group' in body
+        assert b'Reference enterprise' in body and b'Research candidates' in body
+        anchor = parent+'/'+p41.ANCHORS[parent.rsplit('/',1)[-1]][0]
+        assert anchor in Links(body).hrefs
+        for view in ('landscape','inside','forces'):
+            status, reading = native_server(p5.url(anchor, view))
+            assert status == 200 and b'Back a screen' in reading and b'UK home' in reading
+            assert all(experience.visitor_link(link) for link in Links(reading).hrefs)
+    _, banking = native_server(p5.url(p5.BANKING,'landscape','enterprises'))
+    assert b'Partial profile' in banking and b'Building societies' in banking
+    assert b'Payments and settlement infrastructure' in banking

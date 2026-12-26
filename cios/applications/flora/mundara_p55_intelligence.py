@@ -23,7 +23,7 @@ THEMES = {
     'finance': 'Finance and investment', 'economics': 'Finance and investment',
     'market': 'Customers and markets', 'operations': 'Operations and delivery',
     'people': 'Operations and delivery', 'technology': 'Technology and innovation',
-    'strategy': 'Strategy and resilience', 'partners': 'Suppliers and partnerships',
+    'strategy': 'Strategy and resilience', 'timeline': 'Strategy and resilience', 'partners': 'Suppliers and partnerships',
 }
 REVISION = re.compile(r'[a-f0-9]{64}\Z')
 
@@ -62,7 +62,8 @@ def observation(row, contributor, industry, *, binding=''):
                 'retrieved', 'publisher', 'source_title', 'url', 'locator')
     if any(not isinstance(row.get(k), str) or not row[k].strip() for k in required):
         return None
-    if row.get('private') or row.get('owner_only') or row.get('superseded'):
+    if (row.get('private') or row.get('owner_only') or row.get('superseded')
+            or row.get('withdrawn')):
         return None
     if not REVISION.fullmatch(row['revision']) or (binding and not REVISION.fullmatch(binding)):
         return None
@@ -168,43 +169,178 @@ def _link(url, label):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
-def render(items):
-    """Quiet, source-linked editorial summary; counts describe evidence only."""
+# These are editorial questions attached to exact existing observation IDs,
+# not additional claims, a new source authority, or causal/financial comparisons.
+# Each pair must still have one unambiguous eligible observation at render time.
+BANK = ROOT + '/banking'
+AIR = ROOT + '/aviation'
+GOV = ROOT + '/central-government'
+ENERGY = ROOT + '/energy'
+SIGNALS = {
+    ROOT: (
+        ('Growth versus returns',
+         'More activity does not necessarily produce better returns. Examine the income, operating-cost and capacity levers separately on each reporting basis.',
+         ((BANK+'/lloyds', 'ie1-bank-cost'), (AIR+'/easyjet', 'ie1-air-full-year'))),
+        ('Digital service and resilience',
+         'Automation is only commercially meaningful in the context of a named workflow, its controls, exception handling and measured outcomes. These are distinct service contexts.',
+         ((BANK+'/lloyds', 'ie1-bank-fraud'), (AIR+'/easyjet', 'ie1-air-recovery'))),
+        ('Investment versus adoption',
+         'Network reach and intellectual-property demand indicate different stages of value realisation. Neither measures nationwide utilisation or investment returns.',
+         ((TELECOM+'/bt', 'bt-openreach'), (TECH+'/arm', 'arm-demand'))),
+    ),
+    BANK: (
+        ('Different funding and returns models',
+         'Different funding and ownership models require different readings of income, costs and capital. Compare only compatible reporting periods and measures.',
+         ((BANK+'/lloyds','ie1-bank-cost'), (BANK+'/skipton','r31-skipton-statutory'))),
+        ('Decisioning and control',
+         'A customer fraud workflow and an internal knowledge workflow involve different users, controls and outcomes. Deployment in one does not establish wider adoption.',
+         ((BANK+'/lloyds','ie1-bank-fraud'), (BANK+'/barclays','r2-customer-barclays-claude'))),
+    ),
+    AIR: (
+        ('Operational disruption and recovery',
+         'Passenger disruption recovery and enterprise continuity are different resilience mechanisms. Examine delivered capability, operational coverage and measured recovery separately.',
+         ((AIR+'/easyjet','ie1-air-recovery'), (AIR+'/british-airways','r2-service-ntt-british-airways'))),
+        ('Airline and airport customer journeys',
+         'The airline and airport occupy distinct parts of a passenger journey. Distribution and service workflows have different responsibilities and outcomes.',
+         ((AIR+'/easyjet','ie1-air-channel'), (AIR+'/heathrow','r2-platform-salesforce-heathrow-heathrow'))),
+    ),
+    GOV: (
+        ('Funding authority and accountable outcomes',
+         'Departmental funding and delivery responsibilities are different perimeters. Identify which body owns a service outcome before attributing a delivery or spending decision.',
+         ((GOV+'/defra','defra-fy26-outturn'), (GOV+'/defra','defra-fy26-remit'))),
+    ),
+    ENERGY: (
+        ('Financial returns and usable capacity',
+         'Financial returns and usable connections are different measures of network performance. A project or financial milestone does not establish delivered capacity.',
+         ((ENERGY+'/national-grid','grid-h127-profit'), (ENERGY+'/national-grid','grid-h127-connections'))),
+    ),
+    TECH: (
+        ('From intellectual property to commercial demand',
+         'Licensing agreements and royalties capture value at different points in the intellectual-property model. End-market demand does not establish the absolute royalty base.',
+         ((TECH+'/arm','arm-revenue'), (TECH+'/arm','arm-demand'))),
+    ),
+    TELECOM: (
+        ('Build, take-up and operating roles',
+         'Network availability, active connections and wholesale operating roles describe different economic mechanisms. Coverage is not uptake or equivalent to subscriber revenue.',
+         ((TELECOM+'/bt','bt-openreach'), (TECH+'/cityfibre','r2-breadth-cityfibre'))),
+    ),
+}
+QUESTIONS = {
+    'Finance and investment': 'What does this reporting basis reveal about income, cost, cash or capital, and which comparable measure would test it?',
+    'Customers and markets': 'How might the reported demand or customer context affect the operating model?',
+    'Operations and delivery': 'Which service, process and outcome does this observation actually establish?',
+    'Technology and innovation': 'Does the disclosure describe a plan, a deployed capability or a measured outcome?',
+    'Strategy and resilience': 'Which milestones or controls would confirm progress against the disclosed ambition?',
+    'Suppliers and partnerships': 'What responsibility and delivery scope are established, and what remains unknown?',
+    'Other reported intelligence': 'What additional evidence would establish the significance of this observation?',
+}
+
+
+def _source(item):
+    published = ('Published '+item.published) if item.published else 'Publication date not stated'
+    return (f'<details><summary>Source and reporting basis</summary><p>{_link(item.url, item.source_title)}'
+            f' · {escape(item.publisher)}<br>{escape(published)} · reviewed {escape(item.retrieved)}'
+            f'<br>{escape(item.locator)}<br>Observation <code>{escape(item.identifier)}</code>'
+            f'<br>Reviewed revision <code>{escape(item.revision)}</code>'
+            + (f'<br>Measurement binding <code>{escape(item.binding)}</code>' if item.binding else '')
+            + '</p></details>')
+
+
+# Exact native mechanism routes already owned by P5. Other observations
+# use the canonical contributor's Inside perspective.
+MECHANISMS = {
+    ('ie1-bank-cost', BANK+'/lloyds'): 'economics',
+    ('ie1-bank-fraud', BANK+'/lloyds'): 'technology-change',
+    ('ie1-air-full-year', AIR+'/easyjet'): 'economics',
+    ('ie1-air-recovery', AIR+'/easyjet'): 'turnaround',
+    ('ie1-air-channel', AIR+'/easyjet'): 'holidays',
+}
+
+
+def _reading(item, *, heading='h3'):
+    names = ' · '.join(_link(path, name) for path, name in item.contributors)
+    published = f'<time datetime="{item.published}">{item.published}</time>' if item.published else 'Publication date not stated'
+    routes = [(path, topic) for (identifier, path), topic in MECHANISMS.items()
+              if identifier == item.identifier and any(p == path for p, _ in item.contributors)]
+    path, topic = routes[0] if routes else (item.contributors[0][0], '')
+    destination = path+'?view=inside'+('&topic='+topic if topic else '')
+    return (f'<{heading}>{escape(item.title)}</{heading}><p>{escape(item.summary)}</p>'
+            f'<p class="p55-brief-scope">{names}<br>{escape(item.scope)} · {escape(item.period)}<br>{published}</p>'
+            + _source(item)+f'<p class="p56-next">{_link(destination, "Explore the operating mechanism" if topic else "Explore inside")}</p>')
+
+
+def _signal_rows(items, scope):
+    for title, question, keys in SIGNALS.get(scope, ()):
+        matches = [tuple(item for item in items if item.identifier == identifier
+                         and any(path == contributor for path, _ in item.contributors))
+                   for contributor, identifier in keys]
+        if all(len(rows) == 1 for rows in matches):
+            pair = tuple(rows[0] for rows in matches)
+            if len(set(pair)) == len(keys):
+                yield title, question, pair
+
+
+def render(items, scope=None):
+    """Executive reading over eligible source facts; never a new intelligence store."""
     items = fold(items)
-    head = '<section class="p54-brief" id="intelligence-brief" aria-labelledby="p55-brief-title"><h2 id="p55-brief-title">Intelligence Brief</h2>'
+    head = '<section class="p54-brief p56-brief" id="intelligence-brief" aria-labelledby="p55-brief-title"><h2 id="p55-brief-title">Intelligence Brief</h2>'
     if not items:
         return head + '<p>No eligible public observations are currently available for this scope.</p></section>'
-    contributors = {path for item in items for path, _ in item.contributors}
-    industries = {path for item in items for path, _ in item.industries}
+    contributors = dict(pair for item in items for pair in item.contributors)
+    industries = dict(pair for item in items for pair in item.industries)
     groups = {}
     for item in items:
         groups.setdefault(THEMES.get(item.topic, 'Other reported intelligence'), []).append(item)
+    dates = [item.published for item in items if item.published]
     coverage = (f'<div class="p55-brief-stats"><div><strong>{len(items)}</strong><span>Reviewed observations</span></div>'
                 f'<div><strong>{len(contributors)}</strong><span>Contributing enterprises</span></div>'
                 f'<div><strong>{len(industries)}</strong><span>Industry scopes</span></div></div>')
+    # The latest publication is not necessarily the latest operating change.
+    update = (f'<p class="p56-as-of">Latest dated publication in this brief: <time datetime="{max(dates)}">{max(dates)}</time>. Reporting periods differ.</p>'
+              if dates else '<p class="p56-as-of">Publication dates are not established for these observations.</p>')
     cards = []
     used = set()
-    for theme, rows in list(groups.items())[:4]:
-        # Prefer diversity without using counts as a ranking of companies.
-        item = next((r for r in rows if any(p not in used for p, _ in r.contributors)), rows[0])
+    paired = set()
+    # A cross-sector/peer lens is visible only when both underlying facts are
+    # currently eligible. Keep the source facts independent, not a synthetic KPI.
+    for title, question, pair in _signal_rows(items, scope):
+        if len(cards) >= 3:
+            break
+        paired.update(pair)
+        used.update(path for item in pair for path, _ in item.contributors)
+        readings = ''.join('<div class="p56-signal-reading">'+_reading(item, heading='h4')+'</div>' for item in pair)
+        cards.append(f'<article class="p56-signal"><p class="kicker">Executive lens · distinct disclosures</p>'
+                     f'<h3>{escape(title)}</h3><p><strong>Why it matters:</strong> {escape(question)}</p>'
+                     f'<div class="p56-signal-pair">{readings}</div>'
+                     '<p class="p54-note">Different reporting scopes; no common denominator or causal relationship is implied.</p></article>')
+    for theme, rows in groups.items():
+        if len(cards) >= 4:
+            break
+        candidates = [r for r in rows if r not in paired]
+        if not candidates:
+            continue
+        item = next((r for r in candidates if any(p not in used for p, _ in r.contributors)), candidates[0])
         used.update(p for p, _ in item.contributors)
-        names = ' · '.join(_link(path, name) for path, name in item.contributors)
-        published = ('Published '+item.published) if item.published else 'Publication date not stated'
-        cards.append(f'<article><p class="kicker">{escape(theme)} · {len(rows)} reviewed</p>'
-                     f'<h3>{escape(item.title)}</h3><p>{escape(item.summary)}</p>'
-                     f'<p class="p55-brief-scope">{names}<br>{escape(item.scope)} · {escape(item.period)}</p>'
-                     f'<details><summary>Source and reporting basis</summary><p>{_link(item.url, item.source_title)}'
-                     f' · {escape(item.publisher)}<br>{escape(published)} · reviewed {escape(item.retrieved)}'
-                     f'<br>{escape(item.locator)}<br>Reviewed revision <code>{escape(item.revision)}</code>'
-                     + (f'<br>Measurement binding <code>{escape(item.binding)}</code>' if item.binding else '')
-                     + '</p></details></article>')
-    return (head + '<p>Reported intelligence from connected enterprises, grouped by topic. Counts describe evidence coverage, not market size; reporting periods and scopes may differ.</p>'
-            +coverage+'<div class="p55-brief-grid">'+''.join(cards)+'</div>'
-            '<p class="p54-note">Selected observations, not a forecast, ranking or comparable aggregate.</p></section>')
+        cards.append(f'<article><p class="kicker">{escape(theme)} · reported observation</p>'
+                     +_reading(item)+f'<p class="p56-why"><strong>Why it matters:</strong> {escape(QUESTIONS[theme])}</p></article>')
+    # All contributors remain discoverable even when the editorial selection
+    # is limited. Exact population: identities contributing to this brief only.
+    more = ''.join(f'<li>{_link(path, name)} <span>· {_link(path+"?view=inside","Inside")} · {_link(path+"?view=forces","What’s changing")}</span></li>'
+                   for path, name in sorted(contributors.items(), key=lambda pair: pair[1].casefold()))
+    industry_links = ' · '.join(_link(path+'?view=landscape&topic=enterprises', name)
+                                for path, name in sorted(industries.items(), key=lambda pair: pair[1].casefold()))
+    topic_counts = ''.join(f'<li><span>{escape(theme)}</span><strong>{len(rows)}</strong></li>' for theme, rows in groups.items())
+    return (head + '<p>What matters in the reported evidence, with questions to investigate next. Distinct observations retain their dates and perimeters.</p>'
+            + update + '<div class="p55-brief-grid">'+''.join(cards)+'</div>'
+            + f'<details class="p56-brief-coverage"><summary>Contributors and evidence coverage ({len(contributors)})</summary>{coverage}'
+            + '<p>Counts describe evidence coverage, not market size, performance or research completeness.</p>'
+            + f'<ul class="p56-topic-counts">{topic_counts}</ul><h3>Explore contributing enterprises</h3><ul class="p56-contributors">{more}</ul>'
+            + f'<h3>Explore industry directories</h3><p>{industry_links}</p></details>'
+            + '<p class="p54-note">Selected source facts and analytical questions, not forecasts, rankings, buying signals or comparable aggregates. For external forces, use What’s changing.</p></section>')
 
 
 def brief(scope):
-    return render(collect(scope))
+    return render(collect(scope), scope)
 
 # Exact reference issuer observations; never substitute an unrelated measure
 # or label an enterprise number as an industry aggregate.

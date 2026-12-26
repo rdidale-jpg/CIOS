@@ -541,6 +541,34 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
                             assert detail.get_by_role('link',name='Explore inside').get_attribute('href')==p5.url(path,'inside',topic)
                         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
                         assert page.locator('main').count()==1 and not errors
+                        if width in (820,1194):
+                            # Actual end-to-end path from the selected operating role
+                            # into its directory, reference profile and perspectives.
+                            from cios.applications.flora import mundara_p41 as p41
+                            directory=p5.url(path,'landscape','enterprises')
+                            assert detail.get_by_role('link',name='Explore enterprises').get_attribute('href')==directory
+                            detail.get_by_role('link',name='Explore enterprises').click()
+                            page.wait_for_url(base+directory)
+                            anchor=path+'/'+p41.ANCHORS[path.rsplit('/',1)[-1]][0]
+                            page.locator('.p54-gallery a[href="'+anchor+'"]').click()
+                            page.wait_for_url(base+anchor)
+                            brief=page.locator('#intelligence-brief')
+                            assert brief.count()==1
+                            coverage=brief.locator('.p56-brief-coverage summary')
+                            if coverage.count():
+                                coverage.click()
+                                assert brief.locator('.p56-brief-coverage').get_attribute('open') is not None
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(anchor,width)
+                            for view in ('inside','forces'):
+                                route=p5.url(anchor,view)
+                                page.locator('nav[aria-label="Perspectives"] a[href="'+route+'"]').click()
+                                page.wait_for_url(base+route)
+                                assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                                assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(route,width)
+                            page.get_by_role('link',name='UK home',exact=True).click()
+                            page.wait_for_url(base+p5.url(p5.ROOT,'landscape','economy'))
+                            assert not errors
                     page.close()
                 browser.close()
         finally:

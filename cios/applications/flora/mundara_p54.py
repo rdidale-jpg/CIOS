@@ -120,7 +120,7 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
                      f'<div><time datetime="{when.isoformat()}">{when_label} · {esc(sector)}</time>'
                      f'<{heading}>{x._link(route,title)}</{heading}>'
                      + (f'<p>{esc(summary)}</p>{value}' if not i else '')
-                     + f'<div class="p54-story-links">{x._link(route,"Read the analysis")} · {x._link(destination,"Explore the context")}</div></div>'
+                     + f'<div class="p54-story-links">{x._link(destination,"Explore the context")}</div></div>'
                      + (f'<div class="p54-compact-stat">{value}</div>' if i and value else '')+'</article>')
     heading=names[industry] if industry else 'Published developments'
     return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Mundara Today</h1>'
@@ -135,11 +135,32 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
 
 
 def directory_card(name,path,image,role,qualifier):
-    picture=(p51.image(image,f'{name} interpretive artwork') if image else
-             f'<div class="p54-interim-art" role="img" aria-label="No approved enterprise-specific artwork"><span>{esc(name)}</span><small>Enterprise illustration not yet available</small></div>')
-    return (f'<article class="p54-enterprise-card p52-enterprise" data-enterprise="{esc(path)}">'
+    # No invented enterprise illustration or huge placeholder for a limited profile.
+    picture=p51.image(image,f'{name} interpretive artwork') if image else ''
+    variant='' if image else ' p56-compact-card'
+    return (f'<article class="p54-enterprise-card p52-enterprise{variant}" data-enterprise="{esc(path)}">'
             f'<a class="p54-card-hit" href="{esc(path)}">{picture}<div class="p54-card-content"><h3>{esc(name)}</h3><p>{esc(role)}</p>'
             f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div></div></a></article>')
+
+
+def directory_group(group, cards, *, description=''):
+    if not cards:
+        return ''
+    return (f'<section class="p54-role-group"><h2>{esc(group)}</h2>'
+            + (f'<p>{esc(description)}</p>' if description else '')
+            + '<div class="p54-gallery">'+''.join(cards)+'</div></section>')
+
+
+def coverage_candidates(names, *, gaps=()):
+    # Candidate names are already retained research identities. Role gaps
+    # describe absent coverage and never invent an enterprise/profile.
+    entries = ''.join('<li>'+esc(name)+'</li>' for name in names)
+    missing = ''.join('<li>'+esc(gap)+'</li>' for gap in gaps)
+    return ('<details class="p52-coverage p56-directory-gaps"><summary>Research candidates · not yet connected</summary>'
+            + ('<p>Names below have no currently eligible public profile here. A research candidate is not a verified enterprise profile.</p>' if entries else '<p>Additional operating roles need evidence-admitted research before profiles can be connected.</p>')
+            + (f'<ul>{entries}</ul>' if entries else '')
+            + (f'<h3>Priority coverage gaps</h3><ul>{missing}</ul>' if missing else '')+'</details>'
+            if entries or missing else '')
 
 
 def directory(parent):
@@ -151,20 +172,19 @@ def directory(parent):
     reference=('easyJet',p.EASYJET,'easyjet','Point-to-point airline and packaged travel') if aviation else ('Lloyds Banking Group',p.LLOYDS,'lloyds','Diversified UK banking group')
     card = directory_card
     name,path,img,role=reference
-    groups['Airlines' if aviation else 'Banks'].append(card(name,path,img,role,'Reference enterprise'))
+    groups['Airlines' if aviation else 'Banks'].append(card(name,path,img,role,'Reference enterprise · established journey'))
     available=p53.available(parent)
     for path,profile,records,lines in available:
         slug=path.rsplit('/',1)[-1]
-        qualifier='Financial statements and scoped disclosures' if lines and records else 'Reviewed financial statements' if lines else 'Scoped reviewed disclosures'
+        qualifier='Partial profile · financial statements and disclosures' if lines and records else 'Partial profile · financial statements' if lines else 'Partial profile · scoped disclosures'
         group='Building societies' if profile.group=='Mutuals' else profile.group
-        role=IDENTITIES[slug][3] if slug in IDENTITIES else group
+        role=IDENTITIES[slug][3] if slug in IDENTITIES else (records[0]['title']+' · '+records[0]['period'] if records else group)
         groups.setdefault(group,[]).append(card(profile.name,path,'p54-'+slug if slug in IDENTITIES else None,role,qualifier))
     title='Enterprises in aviation' if aviation else 'Enterprises in banking'
     body=(f'<div class="p54-directory"><header class="p54-heading"><p class="kicker">{"Commercial Aviation" if aviation else "Banking"}</p>'
-          f'<h1>{title}</h1><p>Explore participants by their role in the industry. Research coverage varies; this is not a market ranking.</p></header>')
+          f'<h1>{title}</h1><p>Explore the industry by operating role. Established journeys and partial profiles are identified separately; the directory is not a market ranking.</p></header>')
     for group,cards in groups.items():
-        if cards:
-            body+=f'<section class="p54-role-group"><h2>{esc(group)}</h2><div class="p54-gallery">'+''.join(cards)+'</div></section>'
+        body+=directory_group(group,cards)
     proof=''
     if aviation:
         with public_read():
@@ -174,8 +194,8 @@ def directory(parent):
             proof=p.read_evidence(p.EASYJET,'dhl','partners')[1]
     pending=[profile.name for path,profile in p53.PROFILES.items() if profile.parent==parent and path not in {row[0] for row in available}]+list(p53.PENDING[parent])
     body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Scoped reviews are not completed enterprise twins. Matched reporting scope and measures are not established for all participants; no synthetic rankings.</p></details>'
-    if pending:
-        body+='<details class="p52-coverage"><summary>Research candidates · not yet connected</summary><p>No eligible scoped public profile is available for these candidates. Research coverage does not constitute permission to disclose.</p><ul>'+''.join('<li>'+esc(n)+'</li>' for n in pending)+'</ul></details>'
+    gaps=('Network and regional airline business models', 'Air navigation and independent maintenance providers') if aviation else ('Payments and settlement infrastructure', 'Digital-first banks and specialist lending models')
+    body+=coverage_candidates(pending,gaps=gaps)
     return body+p51.related(parent,'landscape','enterprises')+'</div>',proof
 
 
@@ -238,7 +258,7 @@ def role_mosaic(path):
                        f'<img src="/mundara/art/{asset}" alt="" width="439" height="439" loading="lazy" decoding="async"><span>{esc(label)}</span></button>')
         panels.append(f'<div class="p54-role-detail" data-p54-panel="{key}"'+('' if first else ' hidden')+
                       f'><div><h3>{esc(label)}</h3><p>{esc(description)}</p></div>'+
-                      p.link(path,'inside',topic,text='Explore inside')+'</div>')
+                      '<div class="p56-role-links">'+p.link(path,'inside',topic,text='Explore inside')+p.link(path,'landscape','enterprises',text='Explore enterprises')+'</div></div>')
     return ('<section class="p51-stages" data-view-family="roles"><div class="p54-role-patchwork" data-p54-select>'
             f'<h2>{esc("The funding-to-returns model" if path == B else "How the industry works")}</h2><p>Operating roles · equal-sized tiles, not market shares.</p>'
             '<div class="p54-role-grid" role="group" aria-label="Illustrated operating roles">'+''.join(buttons)+'</div>'
@@ -351,7 +371,7 @@ def economy():
         body+='<p>National accounts temporarily unavailable.</p></div></header>'
     from .mundara_p55_intelligence import brief
     plot,proof=fiscal_charts(observations())
-    body+=plot+brief(U)+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
+    body+=brief(U)+plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
     return body,source+proof
 
 
@@ -457,6 +477,9 @@ def profile(path,view):
         body+='<section class="p54-section"><h2>External forces · PESTLE</h2><div class="p54-watch-grid">'+''.join(f'<article><h3>{esc(factor.title())}</h3><p>{esc(question)}</p>{p.link(item.parent,"inside",topic,text="Explore operating mechanism")} · {p.link(item.parent,"forces",factor,text="Industry context")}</article>' for factor,question,topic in qs)+'</div></section>'
         body+='<section class="p54-section"><h2>SWOT · analytical hypotheses</h2><div class="p54-watch-grid">'+''.join(f'<article><h3>{label}</h3><p>{question}</p></article>' for label,question in (('Strengths','Which currently eligible disclosures establish a capability or financial resource?'),('Weaknesses','Which gaps in coverage, integration or measured outcomes remain unresolved?'),('Opportunities','Which external changes warrant testing against the operating mechanisms?'),('Threats','Which cost, demand or control changes could affect the reported context?')))+'</div><p class="p54-note">Questions to test against evidence, not rated findings.</p></section>'
     body+='<div class="p54-native-row">'+p.link(path,'inside' if view=='landscape' else 'landscape',text='Explore inside →' if view=='landscape' else 'Overview →')+p.link(item.parent,'landscape','enterprises',text='All industry enterprises')+'</div>'
+    if view=='landscape':
+        from .mundara_p55_intelligence import brief
+        body+=brief(path)
     # Full eligible evidence remains inspectable in the native body and rail.
     proof=''
     for row in records:
