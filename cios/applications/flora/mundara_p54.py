@@ -192,7 +192,7 @@ def directory(parent):
         if row:
             body+='<section class="p54-role-group"><h2>Ground services</h2><article class="p54-supplier"><p class="kicker">Reviewed supplier relationship</p><h3>'+p.link(p.EASYJET,'inside','dhl',text=row.organisation)+'</h3><p>'+esc(row.summary)+'</p><small>'+esc(row.published)+' · '+esc(row.stage)+'</small><p>'+p.link(p.EASYJET,'inside','dhl',text='Explore disclosed relationship →')+'</p></article></section>'
             proof=p.read_evidence(p.EASYJET,'dhl','partners')[1]
-    pending=[profile.name for path,profile in p53.PROFILES.items() if profile.parent==parent and path not in {row[0] for row in available}]+list(p53.PENDING[parent])
+    pending=list(dict.fromkeys([profile.name for path,profile in p53.PROFILES.items() if profile.parent==parent and path not in {row[0] for row in available}]+list(p53.PENDING.get(parent, ()))))
     body+='<details class="p52-coverage"><summary>Industry coverage and comparison limits</summary><p>Scoped reviews are not completed enterprise twins. Matched reporting scope and measures are not established for all participants; no synthetic rankings.</p></details>'
     gaps=('Network and regional airline business models', 'Air navigation and independent maintenance providers') if aviation else ('Payments and settlement infrastructure', 'Digital-first banks and specialist lending models')
     body+=coverage_candidates(pending,gaps=gaps)

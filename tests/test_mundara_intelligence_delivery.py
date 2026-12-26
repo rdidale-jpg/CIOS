@@ -313,3 +313,45 @@ def test_p571_source_delivery_environment_guard_and_link_refusal(monkeypatch, tm
         delivery._apply(path, plan)
     assert target.read_bytes() == original and path.is_symlink()
     assert not (path.parent / delivery.BATCH).exists()
+
+
+def test_p59_exact_source_batch_remains_owner_bound(monkeypatch, tmp_path):
+    from cios.applications.flora.research_intelligence import source_delivery as delivery
+    from cios.applications.flora import mundara_p59_evidence as evidence
+    from cios.applications.flora import mundara_twin_evidence as projections
+    import time
+    import pytest
+
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    batch = delivery.P59_BATCH
+    pins = delivery.batch_pins(batch)
+    assert len(pins) == len(evidence.DOCUMENTS) + len(mundara_banking_research.DOCUMENTS)
+    assert delivery._reviewed_pins(batch) == set(pins.values())
+    assert delivery.batch_digest(batch) != delivery.batch_digest()
+    assert not projections.published_evidence('monzo')
+    now = int(time.time())
+    plan = dict(commit='b'*40, batch=batch, batch_sha256=delivery.batch_digest(batch),
+                approval='P59-owner-test', expires=now+600)
+    assert delivery._approval(json.dumps(plan), 'b'*40, now=now) == plan
+    for change in (dict(batch=delivery.BATCH), dict(batch_sha256='a'*64), dict(expires=now),
+                   dict(commit='c'*40), dict(approval='')):
+        with pytest.raises(PermissionError):
+            delivery._approval(json.dumps(dict(plan, **change)), 'b'*40, now=now)
+    url, sha = pins['p59-monzo']
+    previous = dict(url=url, sha256=sha, lifecycle='withdrawn', note='Retain decision')
+    owned([previous])
+    path = lifecycle_path()
+    original = path.read_bytes()
+    monkeypatch.delenv(delivery.ARM, raising=False)
+    delivery.run_if_armed({'ready':True,'durable':True}, pilot_requested=False)
+    assert path.read_bytes() == original and not (path.parent / batch).exists()
+    result = delivery._apply(path, plan)
+    assert result['state'] == 'held_existing_decision'
+    assert result['outcomes']['p59-monzo'] == 'existing_decision_held'
+    assert result['counts'] == {'existing_decision_held':1,'proposed_additions':len(pins)-1}
+    assert json.loads(path.read_bytes())['revisions'][0] == previous
+    assert not projections.published_evidence('monzo')
+    assert projections.published_evidence('starling')
+    assert (path.parent / batch / 'before.json').read_bytes() == original
+    assert json.loads((path.parent / batch / 'receipt.json').read_bytes()) == result
+    assert delivery._apply(path, plan) == {'state':'already_attempted'}

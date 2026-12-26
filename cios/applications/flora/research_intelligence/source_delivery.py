@@ -1,4 +1,4 @@
-"""Explicit one-shot Source delivery for P5.7.1, before the HTTP listener starts.
+"""Explicit one-shot Source delivery for bounded reviewed batches before listening.
 
 No public writer, no periodic reconciliation, no reactivation of existing decisions.
 """
@@ -16,6 +16,7 @@ from ..storage import data_root
 
 ARM = 'FLORA_MUNDARA_SOURCE_DELIVERY'
 BATCH = 'p571-overview-sources-v1'
+P59_BATCH = 'p59-enterprise-sources-v1'
 SERVICE = 'srv-d97unhbtqb8s739huf1g'
 ORIGIN = 'https://flora-current.onrender.com'
 DATA_ROOT = Path('/var/data/flora')
@@ -74,11 +75,40 @@ def _decode(raw):
     return json.loads(raw, object_pairs_hook=_unique_pairs)
 
 
-def batch_digest():
-    return _digest(_encode({'batch': BATCH, 'pins': PINS}))
+def batch_pins(batch):
+    """Only the two named immutable review batches are supported."""
+    if batch == BATCH:
+        return PINS
+    if batch == P59_BATCH:
+        from .. import mundara_banking_research as banking, mundara_p59_evidence as p59
+        return {**{'banking-'+key: (doc[1], doc[6]) for key, doc in banking.DOCUMENTS.items()},
+                **{key: (doc[1], doc[6]) for key, doc in p59.DOCUMENTS.items()}}
+    raise ValueError('Unknown reviewed Source batch')
 
 
-def _reviewed_pins():
+def batch_digest(batch=BATCH):
+    return _digest(_encode({'batch': batch, 'pins': batch_pins(batch)}))
+
+
+def _reviewed_pins(batch=BATCH):
+    if batch == P59_BATCH:
+        from .. import mundara_banking_research as banking, mundara_p59_evidence as p59
+        from .. import mundara_twin_evidence as evidence
+        pins = batch_pins(batch)
+        proposed = set(pins.values())
+        if len(proposed) != len(pins) or len({url for url, _ in proposed}) != len(pins):
+            raise ValueError('Ambiguous reviewed P5.9 locator')
+        if any(not re.fullmatch(r'[a-f0-9]{64}', pin[1]) for pin in proposed):
+            raise ValueError('Malformed exact source revision')
+        # Evaluate the existing public-use method against the exact proposed
+        # revision set; this is not lifecycle admission or an original re-fetch.
+        for module in (banking, p59):
+            for key in module.DOCUMENTS:
+                if not evidence._published_source(key, proposed, module):
+                    raise ValueError('Reviewed P5.9 factual projection is not eligible')
+        return proposed
+    if batch != BATCH:
+        raise ValueError('Unknown reviewed Source batch')
     from .. import mundara_overview_evidence as overview, mundara_twin_evidence as evidence
 
     states = parse_revisions(_decode(evidence._RELEASE_REVISIONS.read_bytes()))
@@ -99,8 +129,8 @@ def _approval(raw, commit, *, now):
     if (not isinstance(plan, dict)
             or set(plan) != {'commit', 'batch', 'batch_sha256', 'approval', 'expires'}
             or not re.fullmatch(r'[a-f0-9]{40}', commit)
-            or plan['commit'] != commit or plan['batch'] != BATCH
-            or plan['batch_sha256'] != batch_digest()
+            or plan['commit'] != commit or plan['batch'] not in (BATCH, P59_BATCH)
+            or plan['batch_sha256'] != batch_digest(plan['batch'])
             or not isinstance(plan['approval'], str)
             or not re.fullmatch(r'[A-Za-z0-9._-]{1,100}', plan['approval'])
             or type(plan['expires']) is not int
@@ -157,14 +187,16 @@ def _apply(path, plan):
     """
     if path.parent.is_symlink() or path.parent.resolve() != path.parent:
         raise PermissionError('Linked Source register directory')
-    attempt = path.parent / BATCH
+    batch = plan.get('batch', BATCH)
+    pins = batch_pins(batch)
+    attempt = path.parent / batch
     if os.path.lexists(attempt):
         return {'state': 'already_attempted'}
     if not os.path.lexists(path):
         return {'state': 'uninitialised_no_write'}
     original, info = _read_regular(path)
     prior = _decode(original)
-    additions = _reviewed_pins()
+    additions = _reviewed_pins(batch)
     prepared, counts = proposal(original, additions)
     # Prove the append-only contract again at the write boundary.
     old_rows = prior['revisions']
@@ -186,11 +218,11 @@ def _apply(path, plan):
               and sum(url == pin[0] and state == 'current'
                       for (url, _), state in before_states.items()) == 1
               else 'existing_decision_held')
-        for key, pin in PINS.items()
+        for key, pin in pins.items()
     }
     after = _encode(prepared) if appended else original
     result = {'state': 'held_existing_decision' if 'existing_decision_held' in outcomes.values() else 'complete',
-              'batch': BATCH, 'batch_sha256': batch_digest(), 'commit': plan['commit'],
+              'batch': batch, 'batch_sha256': batch_digest(batch), 'commit': plan['commit'],
               'approval': plan['approval'], 'before_sha256': _digest(original),
               'after_sha256': _digest(after), 'counts': counts, 'outcomes': outcomes}
     if time.time() >= plan['expires']:

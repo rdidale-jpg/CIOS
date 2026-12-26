@@ -20,11 +20,12 @@ class Profile:
     relationships: tuple = ()
     direct: str = ''
     subject: tuple = ()
+    growth: tuple = ()
 
     @property
     def art(self):
         return {B:'warm-banking', A:'aviation', ROOT+'/central-government':'warm-government',
-                ROOT+'/energy':'energy'}.get(self.parent, 'warm-technology')
+                ROOT+'/energy':'energy', ROOT+'/telecommunications':'warm-telecom'}.get(self.parent, 'warm-technology')
 
 
 PROFILES = {
@@ -36,7 +37,7 @@ PROFILES = {
     B+'/nationwide': Profile('Nationwide Building Society', B, 'Mutuals',
         subject=('research-subject:nationwide-building-society-group','Nationwide Building Society Group')),
     B+'/hsbc-uk': Profile('HSBC UK', B, 'Banks', direct='hsbc-uk'),
-    B+'/santander-uk': Profile('Santander UK', B, 'Banks', direct='santander-uk'),
+    B+'/santander-uk': Profile('Santander UK', B, 'Banks', direct='santander-uk', growth=('odf5-tsb-integration',)),
     B+'/skipton': Profile('Skipton', B, 'Mutuals', direct='skipton'),
     B+'/allica': Profile('Allica', B, 'Specialist lenders', direct='allica'),
     B+'/oaknorth': Profile('OakNorth', B, 'Specialist lenders', direct='oaknorth'),
@@ -45,9 +46,12 @@ PROFILES = {
         ('oracle','r2-platform-oracle-heathrow-case'))),
 }
 
-from . import mundara_p58
-PROFILES.update({path: Profile(name, parent, group, relationships)
+from . import mundara_p58, mundara_p59, mundara_p59_evidence
+PROFILES.update({path: Profile(name, parent, group, relationships,
+                     direct=path.rsplit('/', 1)[-1] if path.rsplit('/', 1)[-1] in mundara_p59_evidence.ORGANISATION_SOURCES else '')
                  for path, (name, parent, group, relationships) in mundara_p58.NEW_PROFILES.items()})
+PROFILES.update({path: Profile(name,parent,group,direct=direct,growth=growth)
+                 for path,(name,parent,group,direct,growth) in mundara_p59.NEW_PROFILES.items()})
 
 # Questions are analytical follow-ups to the exact eligible disclosure, not
 # assertions of a new programme or an invitation to buy.
@@ -66,14 +70,29 @@ WATCH = {
 PENDING = {B: ('Monzo','Starling','Coventry Building Society'),
            A: ('Ryanair','Jet2','Virgin Atlantic','Wizz Air')}
 for _parent, _names in mundara_p58.PENDING.items():
-    PENDING[_parent] = PENDING.get(_parent, ()) + _names
+    PENDING[_parent] = PENDING.get(_parent, ()) + tuple(name for name in _names if name not in mundara_p59.REPLACED_CANDIDATES)
+PENDING = {parent: tuple(name for name in names if name not in mundara_p59.REPLACED_CANDIDATES)
+           for parent, names in PENDING.items()}
+
+
+def _direct_rows(profile, rows):
+    # A new scoped route cannot inherit an unrelated projection just because a
+    # slug matches. Existing five banking direct profiles retain their owner.
+    keys = mundara_p59_evidence.ORGANISATION_SOURCES.get(profile.direct, ())
+    if not keys:
+        return list(rows)
+    identifiers = {row[0] for key in keys for row in mundara_p59_evidence.ROWS[key]}
+    return [row for row in rows if row['id'] in identifiers]
 
 
 def evidence(profile):
     from .mundara_twin_evidence import published_evidence
     from .financial_intelligence import public_statements as ps
+    from .mundara_growth_evidence import published_records
     with public_read():
-        records = list(published_evidence(profile.direct)) if profile.direct else []
+        records = _direct_rows(profile, published_evidence(profile.direct)) if profile.direct else []
+        if profile.growth:
+            records.extend(mundara_p59.growth_rows(profile.growth, published_records()))
         for provider, identifier in profile.relationships:
             records.extend(row for row in published_evidence(provider, include_r2=True)
                            if row['id'] == identifier)
@@ -82,15 +101,21 @@ def evidence(profile):
 
 
 def scoped_evidence_many(paths):
-    """Batch the P5.8 crosswalk against one existing current Source snapshot."""
+    """Batch scoped crosswalks against the existing Source owners."""
     from .mundara_twin_evidence import published_evidence_many
-    selected = {path: PROFILES[path] for path in paths if path in mundara_p58.NEW_PROFILES}
+    from .mundara_growth_evidence import published_records
+    selected = {path: PROFILES[path] for path in paths
+                if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES}
     with public_read():
+        direct = published_evidence_many(profile.direct for profile in selected.values() if profile.direct)
         projected = published_evidence_many(
             (provider for profile in selected.values() for provider, _ in profile.relationships),
             include_r2=True)
-    return {path: ([row for provider, identifier in profile.relationships
-                    for row in projected.get(provider, ()) if row['id'] == identifier], ())
+        growth = published_records() if any(profile.growth for profile in selected.values()) else {}
+    return {path: (_direct_rows(profile, direct.get(profile.direct, ())) +
+                   [row for provider, identifier in profile.relationships
+                    for row in projected.get(provider, ()) if row['id'] == identifier] +
+                   mundara_p59.growth_rows(profile.growth, growth), ())
             for path, profile in selected.items()}
 
 
@@ -114,7 +139,7 @@ def directory_cards(parent):
     content = ''.join(f'<section><h2>{e(group)}</h2><div class="p51-cards">{"".join(cards)}</div></section>'
                       for group, cards in groups.items())
     pending = [p.name for path, p in PROFILES.items() if p.parent == parent and path not in {r[0] for r in rows}]
-    pending += list(PENDING[parent])
+    pending += list(PENDING.get(parent, ()))
     return content + ('<details class="p52-coverage"><summary>Research candidates · not yet connected</summary>'
                       '<p>No eligible scoped public profile is available here for these candidates. '
                       'Research coverage does not constitute permission to disclose.</p><ul>'
@@ -122,6 +147,11 @@ def directory_cards(parent):
 
 
 def source_row(row):
+    if row.get('original_url'):
+        return (f'<p>{e(row["source_title"])} · <a href="{e(row["url"],quote=True)}">{e(row["publisher"])} (publisher)</a>'
+                f' · {e(row["date"])}<br>Retrieved {e(row["retrieved"])}<br>{e(row["locator"])}'
+                f'<br>Original locator <span style="overflow-wrap:anywhere">{e(row["original_url"])}</span>'
+                f'<br>Reviewed revision <code>{e(row["revision"])}</code></p>')
     return (f'<p><a href="{e(row["url"],quote=True)}">{e(row["source_title"])}</a> · {e(row["publisher"])}'
             f' · {e(row["date"])}<br>{e(row["locator"])}<br>Reviewed revision <code>{e(row["revision"])}</code></p>')
 
@@ -142,7 +172,7 @@ def render(path, view):
     from . import mundara_p51 as p51, mundara_p5 as p5, mundara_experience as x
     profile = PROFILES[path]
     records, lines = evidence(profile)
-    if path in mundara_p58.NEW_PROFILES:
+    if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES:
         return mundara_p58.scoped_profile(path, view, profile, records)
     parent = profile.parent
     banking = parent == B

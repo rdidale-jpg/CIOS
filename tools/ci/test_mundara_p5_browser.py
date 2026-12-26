@@ -653,3 +653,57 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p59_admitted_coverage_tablet_journey(engine, monkeypatch, tmp_path):
+    """Exercise the admitted scoped route in both owner iPad orientations."""
+    import json
+    from cios.applications.flora import mundara_p59_evidence as evidence
+    from cios.applications.flora.mundara_twin_evidence import _RELEASE_REVISIONS
+    from tests.test_mundara_intelligence_delivery import owned
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER', 'local')
+    rows = json.loads(_RELEASE_REVISIONS.read_text())['revisions']
+    rows += [{'url': doc[1], 'sha256': doc[6], 'lifecycle':'current'}
+             for doc in evidence.DOCUMENTS.values()]
+    owned(rows)
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread = Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base = f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser = getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page = browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors = []
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for industry,slug in (('banking','monzo'),('aviation','ryanair'),
+                            ('central-government','dvla'),('energy','sse'),('telecommunications','pxc')):
+                        parent = p5.ROOT+'/'+industry
+                        route = parent+'/'+slug
+                        directory = p5.url(parent,'landscape','enterprises')
+                        assert page.goto(base+directory,wait_until='domcontentloaded').status == 200
+                        card = page.locator('.p54-gallery a[href="'+route+'"]')
+                        assert card.count()==1 and card.is_visible()
+                        card.click()
+                        page.wait_for_url(base+route)
+                        proof = page.locator('details.p53-source-line').first
+                        proof.locator('summary').click()
+                        assert proof.get_by_text('Reviewed revision',exact=False).is_visible()
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(route,width)
+                        for view in ('inside','forces'):
+                            target = p5.url(route,view)
+                            page.locator('nav[aria-label="Perspectives"] a[href="'+target+'"]').click()
+                            page.wait_for_url(base+target)
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(target,width)
+                        assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()

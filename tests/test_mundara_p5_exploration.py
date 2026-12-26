@@ -587,3 +587,72 @@ def test_p58_scoped_disclosure_withdrawal(native_server):
     assert path not in Links(native_server(inside)[1]).hrefs
     body = native_server(path)[1]
     assert b'No eligible scoped evidence' in body and document[6].encode() not in body
+
+
+def test_p59_expanded_scoped_profiles_and_evidence_lifecycle(native_server):
+    from cios.applications.flora import mundara_p59 as p59, mundara_p53 as p53
+    from cios.applications.flora import mundara_p59_evidence as evidence, mundara_p55_intelligence as brief
+    from cios.applications.flora.mundara_growth_evidence import published_records
+    from tests.test_mundara_intelligence_delivery import owned
+
+    # Existing clean snapshot may expose only already-eligible Growth profiles.
+    clean_rows = published_records()
+    clean_directories = {parent: Links(native_server(p5.url(parent,'landscape','enterprises'))[1]).hrefs
+                         for parent in {item[1] for item in p59.NEW_PROFILES.values()}}
+    for path, (_, parent, _, direct, growth) in p59.NEW_PROFILES.items():
+        rows, lines = p53.evidence(p53.PROFILES[path])
+        assert not lines
+        assert {r['id'] for r in rows} == {'p59-growth-'+k for k in growth if k in clean_rows}
+        if not rows:
+            assert path not in clean_directories[parent]
+
+    # Simulate owner admission, using the exact retained document revisions
+    # alongside the release snapshot. No test changes an actual production register.
+    from cios.applications.flora.mundara_twin_evidence import _RELEASE_REVISIONS
+    import json
+    base = json.loads(_RELEASE_REVISIONS.read_text())['revisions']
+    pins = [{'url':doc[1],'sha256':doc[6],'lifecycle':'current'} for doc in evidence.DOCUMENTS.values()]
+    assert len({r['url'] for r in pins}) == len(pins)
+    known = {r['url'] for r in base}
+    assert not any(r['url'] in known for r in pins)
+    owned(base+pins)
+    directories = {parent: Links(native_server(p5.url(parent,'landscape','enterprises'))[1]).hrefs
+                   for _,parent,_,_,_ in p59.NEW_PROFILES.values()}
+    contributors = {parent: {route for item in brief.collect(parent) for route,_ in item.contributors}
+                    for parent in directories}
+    checked = set()
+    for path, (_, parent, _, direct, growth) in p59.NEW_PROFILES.items():
+        rows, lines = p53.evidence(p53.PROFILES[path])
+        assert rows and not lines, path
+        assert path in directories[parent], path
+        assert path in contributors[parent]
+        views = ('landscape','inside','forces') if parent not in checked else ('landscape',)
+        checked.add(parent)
+        for view in views:
+            status, body = native_server(p5.url(path,view))
+            assert status == 200 and b'Scoped research profile' in body
+            assert rows[0]['revision'].encode() in body
+            assert all(experience.visitor_link(link) for link in Links(body).hrefs)
+        assert native_server(path+'?view=opportunities')[0] == 403
+    for slug in ('hmrc','department-for-transport','nhs-england'):
+        path = p5.ROOT+'/central-government/'+slug
+        rows, _ = p53.evidence(p53.PROFILES[path])
+        assert any(row['id'].startswith('p59-r4-') for row in rows)
+
+    bank = p5.ROOT+'/banking'
+    target = bank+'/monzo'
+    doc = evidence.DOCUMENTS['p59-monzo']
+    directory = p5.url(bank,'landscape','enterprises')
+    # Ambiguous current, withdrawn, or absent strict source: no fallback and
+    # no stale contributor. Other routes and existing evidence remain eligible.
+    original = {'url':doc[1],'sha256':doc[6],'lifecycle':'current'}
+    others = [r for r in base+pins if r['url'] != doc[1]]
+    for change in ([dict(original,lifecycle='withdrawn')], [],
+                   [original,dict(original,sha256='a'*64)]):
+        owned(others+change)
+        assert not p53.evidence(p53.PROFILES[target])[0]
+        assert target not in Links(native_server(directory)[1]).hrefs
+        assert not any(target == route for item in brief.collect(bank) for route,_ in item.contributors)
+        status, body = native_server(target)
+        assert status == 200 and b'No eligible scoped evidence' in body and doc[6].encode() not in body
+        assert bank+'/starling' in Links(native_server(directory)[1]).hrefs
