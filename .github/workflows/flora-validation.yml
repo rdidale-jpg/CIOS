@@ -87,7 +87,7 @@ jobs:
           # Validate the candidate itself, including draft PRs, rather than a synthetic merge ref.
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
-          fetch-depth: 0
+          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -116,14 +116,32 @@ jobs:
 
   extended:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
           # Validate the candidate itself, including draft PRs, rather than a synthetic merge ref.
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
-          fetch-depth: 0
+          fetch-depth: 1
+      - name: Fetch exact candidate ancestry (no unrelated branches or tags)
+        env:
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+          git -c protocol.version=2 fetch --unshallow --no-tags --no-recurse-submodules origin "$CANDIDATE_SHA"
+          test "$(git rev-parse --is-shallow-repository)" = false
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+      - name: Fetch immutable off-ancestry Technology historical cut
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          cut=20637fefcbdb799e405b06d3eb5ca7abffc435d0
+          if ! git cat-file -e "$cut^{commit}"; then
+            git -c protocol.version=2 fetch --no-tags --no-recurse-submodules origin "$cut"
+          fi
+          git cat-file -e "$cut^{commit}"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -189,6 +207,7 @@ jobs:
   validation:
     name: FLORA security and regression gate
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     needs: [core, security, extended, supplementary]
     if: always()
     steps:

@@ -165,7 +165,7 @@ def observe(api, manifest, required, *, repo, pr_number, sha, base, branch):
 
 
 def wait_for(check, seconds):
-    deadline = time.monotonic() + max(0, min(seconds, 2400))
+    deadline = time.monotonic() + max(0, min(seconds, 5100))
     while True:
         try:
             return check()

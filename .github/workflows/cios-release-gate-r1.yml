@@ -14,20 +14,29 @@ jobs:
   gate:
     name: CIOS exact candidate release gate
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.sha }}
-          fetch-depth: 0
+          fetch-depth: 1
           persist-credentials: false
+      - name: Fetch exact candidate ancestry (no unrelated branches or tags)
+        env:
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+          git -c protocol.version=2 fetch --unshallow --no-tags --no-recurse-submodules origin "$CANDIDATE_SHA"
+          test "$(git rev-parse --is-shallow-repository)" = false
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Observe exact candidate and required checks (no write capability)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python tools/ci/release_gate_r1.py --wait-seconds 2400 --output "$RUNNER_TEMP/release-gate/receipt.json"
+        run: python tools/ci/release_gate_r1.py --wait-seconds 5100 --output "$RUNNER_TEMP/release-gate/receipt.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
