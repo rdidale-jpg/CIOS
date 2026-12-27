@@ -10,7 +10,7 @@ def visitor_link(href):
         return True
     path = target.path
     if path in {'/opportunities', '/mundara/profile', '/mundara/scenarios', '/mundara/growth',
-                '/mundara/opportunities', '/industries/technology/experience/pipeline',
+                '/mundara/opportunities', '/mundara/my-atlas', '/mundara/my-atlas/update', '/mundara/my-atlas/feedback', '/mundara/twins', '/industries/technology/experience/pipeline',
                 '/industries/technology/experience/opportunity', '/digital-twins', '/financial-intelligence'}:
         return False
     if path.startswith(('/mundara/workspace/', '/mundara/pursuits/', '/flora/offers', '/flora/sales/',

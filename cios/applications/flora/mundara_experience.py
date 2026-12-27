@@ -196,9 +196,11 @@ def navigation(headers):
 
 
 def _document(title, body, current, *, warm=False, growth_url=''):
-    from . import mundara_editorial, mundara_p54
+    from . import mundara_editorial, mundara_p54, mundara_atlas
 
-    links = (('/', 'News'), (ROOT, 'Explore'))
+    links = (('/', 'Insight Atlas'), (ROOT, 'Explore'))
+    if signed_in():
+        links += ((mundara_atlas.PERSONAL, 'My Atlas'),)
     if growth_url or commercial_navigation():
         links += (('/mundara/profile', 'My Profile'), (growth_url or '/mundara/opportunities', 'My Opportunities'))
     links += (('/auth/sign-out', 'Sign out'),) if growth_url or signed_in() else (('/auth/sign-in', 'Sign in'),)
@@ -212,7 +214,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
-    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
+    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}{mundara_atlas.STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
     <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
     </header><div class="frame">{body}</div>{navigation_status}{p5_script}</body></html>"""
 
@@ -1089,11 +1091,11 @@ def render(path, view='landscape', topic=None):
     return _document(place.title, body, ROOT, warm=True)
 
 
-def home():
+def home(headers=None):
     from .mundara_warm import editorial
     from .security_web import email_redirect_script
     from .supabase_identity import selected
-    document = editorial()
+    document = editorial(headers=headers)
     try:
         return document.replace('</head>', email_redirect_script()+'</head>', 1) if selected() else document
     except PermissionError:
