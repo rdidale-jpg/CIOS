@@ -18,6 +18,7 @@ ARM = 'FLORA_MUNDARA_SOURCE_DELIVERY'
 BATCH = 'p571-overview-sources-v1'
 P59_BATCH = 'p59-enterprise-sources-v1'
 P510_BATCH = 'p510-ecosystem-sources-v1'
+P61_BATCH = 'p61-economic-mosaic-sources-v1'
 SERVICE = 'srv-d97unhbtqb8s739huf1g'
 ORIGIN = 'https://flora-current.onrender.com'
 DATA_ROOT = Path('/var/data/flora')
@@ -87,6 +88,9 @@ def batch_pins(batch):
     if batch == P510_BATCH:
         from .. import mundara_p510_evidence as p510
         return {**batch_pins(P59_BATCH), **{key: (doc[1], doc[6]) for key, doc in p510.DOCUMENTS.items()}}
+    if batch == P61_BATCH:
+        from .. import mundara_p61_economic_evidence as p61
+        return {key: (doc[1], doc[6]) for key, doc in p61.DOCUMENTS.items()}
     raise ValueError('Unknown reviewed Source batch')
 
 
@@ -95,6 +99,20 @@ def batch_digest(batch=BATCH):
 
 
 def _reviewed_pins(batch=BATCH):
+    if batch == P61_BATCH:
+        from .. import mundara_p61_economics as p61, mundara_p61_economic_evidence as records
+        from .. import mundara_twin_evidence as evidence
+        pins = batch_pins(batch)
+        proposed = set(pins.values())
+        if len(proposed) != len(pins) or len({url for url, _ in proposed}) != len(pins):
+            raise ValueError('Ambiguous reviewed P6.1 locator')
+        if any(not re.fullmatch(r'[a-f0-9]{64}', pin[1]) for pin in proposed):
+            raise ValueError('Malformed exact source revision')
+        if any(not evidence._published_source(key, proposed, records) for key in pins):
+            raise ValueError('Reviewed P6.1 factual projection is not eligible')
+        if any(not p61._composition_from_current(slug, proposed) for slug in p61.PARTITIONS):
+            raise ValueError('Reviewed P6.1 weights do not reconcile')
+        return proposed
     if batch in (P59_BATCH, P510_BATCH):
         from .. import mundara_banking_research as banking, mundara_p59_evidence as p59, mundara_p510_evidence as p510
         from .. import mundara_twin_evidence as evidence
@@ -133,7 +151,7 @@ def _approval(raw, commit, *, now):
     if (not isinstance(plan, dict)
             or set(plan) != {'commit', 'batch', 'batch_sha256', 'approval', 'expires'}
             or not re.fullmatch(r'[a-f0-9]{40}', commit)
-            or plan['commit'] != commit or plan['batch'] not in (BATCH, P59_BATCH, P510_BATCH)
+            or plan['commit'] != commit or plan['batch'] not in (BATCH, P59_BATCH, P510_BATCH, P61_BATCH)
             or plan['batch_sha256'] != batch_digest(plan['batch'])
             or not isinstance(plan['approval'], str)
             or not re.fullmatch(r'[A-Za-z0-9._-]{1,100}', plan['approval'])

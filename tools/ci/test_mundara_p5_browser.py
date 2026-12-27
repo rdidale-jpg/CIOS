@@ -865,3 +865,56 @@ def test_p6_enterprise_depth_tablet_journeys(engine, monkeypatch, tmp_path):
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p61_exact_economic_mosaics_on_ipad(engine,monkeypatch,tmp_path):
+    """Six native overviews, with an isolated owned-register fixture."""
+    import json
+    from cios.applications.flora import mundara_p61_economics as p61
+    from cios.applications.flora import mundara_p61_economic_evidence as records
+    from cios.applications.flora import mundara_twin_evidence as evidence
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    registry=lifecycle_path()
+    registry.parent.mkdir(parents=True,exist_ok=True)
+    state=json.loads(evidence._RELEASE_REVISIONS.read_text())
+    state['revisions'].extend({'url': doc[1], 'sha256': doc[6], 'lifecycle':'current'} for doc in records.DOCUMENTS.values())
+    registry.write_text(json.dumps(state))
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for slug,(_,_,members,checks,_) in p61.PARTITIONS.items():
+                        path=p5.ROOT+'/'+slug
+                        assert page.goto(base+path,wait_until='domcontentloaded').status==200
+                        mosaic=page.locator('#industry-structure .p6-composition')
+                        assert mosaic.is_visible(),(path,width)
+                        tiles=mosaic.locator('.p6-component-tile[data-value][data-share]')
+                        assert tiles.count()==len(members),(path,width)
+                        shares=tiles.evaluate_all('nodes=>nodes.map(n=>Number(n.dataset.share))')
+                        assert min(shares)>0 and abs(sum(shares)-100)<0.01,(path,shares)
+                        assert mosaic.locator('.p6-component-key li').count()==len(members)
+                        assert page.locator('.p57-executive .p51-measures>div').count()==3
+                        proof=mosaic.locator('details')
+                        proof.locator('summary').click()
+                        assert proof.get_attribute('open') is not None
+                        assert proof.locator('p').count()==len(set(members)|{p for p,_,_ in checks}|{'L4PP'})
+                        assert all(p.is_visible() for p in proof.locator('p').all())
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                        proof.locator('summary').click()
+                    assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
