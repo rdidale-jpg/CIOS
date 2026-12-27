@@ -1019,3 +1019,52 @@ def test_p62_representative_enterprise_tablet_journeys(engine, monkeypatch, tmp_
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p73_banking_aviation_role_specific_tablet_depth(engine, monkeypatch, tmp_path):
+    from cios.applications.flora import mundara_p73_depth as depth
+    from tests.test_mundara_p6_enterprises import exact_pins
+    from tests.test_mundara_intelligence_delivery import owned
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    owned(exact_pins())
+    with ThreadingHTTPServer(('127.0.0.1',0), FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path,journey in depth.JOURNEYS.items():
+                        for view in ('landscape','inside','forces'):
+                            assert page.goto(base+p5.url(path,view),wait_until='domcontentloaded').status==200
+                            region=page.locator('section.p73-journey')
+                            assert region.count()==1 and region.is_visible(),(path,view,width)
+                            if view=='landscape':
+                                if path in (depth.B+'/natwest', depth.B+'/nationwide'):
+                                    visual=page.locator('section.p73-financial')
+                                    assert visual.is_visible()
+                                    visual.locator('details > summary').first.click()
+                                    assert visual.locator('details').first.get_attribute('open') is not None
+                            else:
+                                stages=region.locator('article.p73-stage')
+                                assert stages.count()==len(journey.stages)
+                                proof=stages.filter(has=page.locator('details')).first
+                                proof.locator('details > summary').first.click()
+                                assert proof.locator('details').first.get_attribute('open') is not None
+                                assert region.locator('article[data-p73-status="gap"]').first.is_visible()
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,view,width)
+                    assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()

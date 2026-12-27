@@ -296,3 +296,20 @@
 .p58-reading summary{min-height:44px;display:list-item;padding:10px 0;cursor:pointer}
 .p58-reading code{overflow-wrap:anywhere;font-size:.74rem}
 @media(max-width:850px){.p58-role-grid{grid-template-columns:1fr}}
+
+/* P7.3 scoped executive exploration and exact reported financial context. */
+.p73-journey,.p73-financial{margin:20px 0;padding:14px 0;border-top:1px solid var(--p54-line,#d1dbcc)}
+.p73-journey h2,.p73-financial h2{font:1.5rem Georgia,serif;color:var(--p54-ink,#244c3c)}
+.p73-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.p73-map .p73-stage{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;background:#f6f7ef;border:1px solid #cbd9c8;border-left:4px solid #567d68;border-radius:6px;padding:12px;margin:0}
+.p73-map .p73-stage[data-p73-status=gap]{border-left-color:#aab3a4;background:#f7f5ef}
+.p73-stage h3{font:1.13rem Georgia,serif;margin:0 0 5px}.p73-stage p{margin:0 0 8px}
+.p73-stage details,.p73-financial details{margin-top:auto}.p73-stage summary,.p73-financial summary{font-weight:600;cursor:pointer;padding:8px 0}
+.p73-gap{font-size:.85rem;color:#666e60;margin-top:auto!important}
+.p73-bars{list-style:none;padding:0!important;display:grid;gap:8px;margin:14px 0}
+.p73-bars li{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,1.3fr) minmax(80px,auto);gap:9px;align-items:center;padding:3px 0}
+.p73-bars li strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.p73-track{height:.7rem;background:#e7ebdf;border-radius:3px;overflow:hidden}
+.p73-track i{display:block;background:#527d69;height:100%;border-radius:3px}.p73-track i.p73-negative{background:#aa8056}
+@media(max-width:650px){.p73-map{grid-template-columns:1fr}.p73-bars li{grid-template-columns:minmax(0,1fr) auto}.p73-track{grid-column:1/-1;grid-row:2}}
+@media print{.p73-stage{break-inside:avoid}.p73-track i{print-color-adjust:exact}}
