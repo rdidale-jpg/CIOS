@@ -489,15 +489,19 @@ def profile(path,view):
         return body+p.link(item.parent,'landscape','enterprises',text='All industry enterprises')+'</div>',''
     from .mundara_p71_coverage import panel
     lenses=_profile_lenses(slug,records,lines)
+    from .mundara_p73_depth import render as role_depth
+    exploration = role_depth(path,view,records,lines)
     if view in ('landscape','inside'):
         body+='<div data-p54-select><figure class="p54-profile-hero"><div class="p54-picture">'+art(slug,f'{item.name} interpretive brand and business scene',eager=True)
         if view=='inside' and lenses:
             body+=f'<div class="p54-art-lenses" style="--lens-count:{len(lenses)}">'+''.join(f'<button type="button" data-p54-choice="lens-{i}" aria-pressed="{str(i==0).lower()}">{esc(lens[0])}</button>' for i,lens in enumerate(lenses))+'</div>'
         body+='</div><figcaption>Interpretive artwork · not a photograph or verified physical asset map.'+(' Select a lens to inspect disclosed context.' if view=='inside' else '')+'</figcaption></figure>'
-        if view=='landscape':body+=_financial_context(slug,lines)
+        if view=='landscape':body+=_financial_context(slug,lines)+exploration
         body+=_profile_model(lenses,MODEL_HEAD[slug])+'</div>'
+        if view=='inside':body+=exploration
         if view=='inside' and not records:body+='<p class="p54-note">Only financial disclosures are connected here; enterprise-specific operational and technology implementation is not established.</p>'
     else:
+        body+=exploration
         body+='<section class="p54-section"><h2>Analytical questions</h2><p>Watch conditions, not verified changes or buying signals.</p><div class="p54-watch-grid">'+''.join(f'<article><p class="kicker">Hypothesis / monitoring</p><h3>{esc(t)}</h3><p>{esc(q)}</p></article>' for t,q in PROFILE_WATCH[slug])+'</div></section>'
         # External forces are contextual hypotheses, not claims of enterprise effects.
         topics=('funding-lending','technology-ecosystem','risk-resilience') if item.parent==B else ('fuel-cost','distribution','capacity-mechanism')
