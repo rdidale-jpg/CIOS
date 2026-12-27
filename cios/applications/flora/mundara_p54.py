@@ -81,7 +81,7 @@ def art(name, alt, *, eager=False):
     return p51.image('p54-'+name, alt, eager=eager)
 
 
-def atlas(names, targets, active, filter_url, explored=frozenset()):
+def atlas(names, targets, active, filter_url, explored=frozenset(), *, intro="", counts=None, links=""):
     lines,pins,banners=[],[],[]
     for key in targets:
         _city,point,label=ATLAS[key]
@@ -94,16 +94,20 @@ def atlas(names, targets, active, filter_url, explored=frozenset()):
         label_limit=2*min(lx,100-lx)-2
         visit_class = ' class="atlas-explored"' if key in explored else ''
         visit_label = ' · marked explored' if key in explored else ''
-        banners.append(f'<a{visit_class} href="{esc(filter_url(key))}"{current} aria-label="{esc(names[key]+visit_label)}" style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%"><span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}</span></a>')
+        count = (counts or {}).get(key)
+        count_id = 'atlas-map-count-'+key
+        count_copy = f'<small id="{esc(count_id)}" class="atlas-map-count">{count[0]} profiles · {count[1]} detailed</small>' if count is not None else ''
+        description = f' aria-describedby="{esc(count_id)}"' if count is not None else ''
+        banners.append(f'<a{visit_class} href="{esc(filter_url(key))}"{current}{description} aria-label="{esc(names[key]+visit_label)}" style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%"><span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}{count_copy}</span></a>')
     return ('<figure class="p53-atlas p54-atlas"><div class="p54-atlas-art">'
             '<img src="/mundara/art/p54-atlas" width="1122" height="1402" alt="Illustrated relief atlas of the UK with cities, ports, airports and energy infrastructure" decoding="async">'
-            '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)
+            '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)+intro
             +'<nav aria-label="Explore news by industry" class="p54-map-labels">'+''.join(banners)+'</nav></div>'
             '<figcaption>Illustrated representative centres, not an exhaustive or to-scale location map. '
-            '<a href="/mundara/uk">All industries</a></figcaption></figure>')
+            '<a href="/mundara/uk">All industries</a>'+links+'</figcaption></figure>')
 
 
-def news_front(entries, stories, names, targets, industry, filter_url, context, *, personal='', preferences='', coming='', archive='', atlas_intro='', atlas_desk='', explored=frozenset()):
+def news_front(entries, stories, names, targets, industry, filter_url, context, *, personal='', preferences='', coming='', archive='', atlas_intro='', atlas_desk='', explored=frozenset(), atlas_counts=None, atlas_links=''):
     """All retained editorial entries, in one image-free desk.
 
     Existing story routes and chronology are supplied by the editorial owner.
@@ -129,8 +133,8 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
             '<p>Understand the changes that matter.</p></div><p class="p54-note">'
             +(f'Latest reviewed publication in this news archive: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
             +'Reviewed research, not live news.</p></header><div class="p53-news-atlas p54-news-layout'
-            +(' p64-atlas-layout' if atlas_intro else '')+'">'+atlas_intro
-            +atlas(names,targets,industry,filter_url,explored)
+            +(' p64-atlas-layout' if atlas_intro else '')+'">'
+            +atlas(names,targets,industry,filter_url,explored,intro=atlas_intro,counts=atlas_counts,links=atlas_links)
             +f'<section class="p54-desk">'+atlas_desk+f'<div class="p54-desk-head"><h2>{esc(heading)}</h2>'
             +(x._link('/','All reviewed news') if industry else '')+'</div>'+context
             +'<div class="p54-desk-stories">'+(''.join(cards) or '<p>No eligible reviewed developments for this industry in the retained editions. Explore its connected intelligence above.</p>')

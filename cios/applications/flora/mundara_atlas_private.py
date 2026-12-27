@@ -188,7 +188,7 @@ def reading_control(path,view,topic,headers):
         return '<div class="atlas-read-control"><span class="atlas-pill">Marked explored</span> · '+x._link(PERSONAL,'My Atlas')+'</div>'
     hidden=''.join(f'<input type="hidden" name="{name}" value="{e(value,quote=True)}">' for name,value in
                    (('path',path),('view',view),('topic',topic or '')))
-    return ('<div class="atlas-read-control"><p>Keep track of this reading, only if you choose.</p>'
+    return ('<div class="atlas-read-control"><p>Keep track of this exploration, only if you choose.</p>'
             +_form(headers,'mark','Mark explored',hidden)+'</div>')
 
 
@@ -206,10 +206,10 @@ def page(headers):
     visited=explored_industries(state,parents)&industries
     count=len(visited)
     body=('<main id="content" class="warm-panel atlas-private" tabindex="-1"><p class="kicker">Private to your account and workspace</p>'
-          '<h1>My Intelligence Atlas</h1><p>Explore at your own pace. Only readings you explicitly mark are recorded; '
+          '<h1>My Intelligence Atlas</h1><p>Explore at your own pace. Only pages you explicitly mark are recorded; '
           'no browsing history is captured automatically and this does not measure understanding or competence.</p>')
     if state.enabled:
-        body+=f'<div class="atlas-metrics"><div class="atlas-metric"><strong>{count}/{len(industries)}</strong><small>Industry areas marked explored</small></div><div class="atlas-metric"><strong>{len(state.topics)}</strong><small>Distinct marked readings (including previously available readings)</small></div></div>'
+        body+=f'<div class="atlas-metrics"><div class="atlas-metric"><strong>{count}/{len(industries)}</strong><small>Industry areas marked explored</small></div><div class="atlas-metric"><strong>{len(state.topics)}</strong><small>Distinct marked pages (including previously available pages)</small></div></div>'
         if count==len(industries) and count:
             body+='<p class="atlas-pill">All current industry landscapes touched</p>'
         elif count>=3:
@@ -224,7 +224,7 @@ def page(headers):
         body+='<div><h2>Choose your next discovery</h2><div class="atlas-grid">'+''.join(
             f'<article class="atlas-stage"><h3>{x._link(path,label)}</h3><p>{"Explored" if path in visited else "Yet to explore"}</p></article>'
             for label,path,_ in sorted(x.INDUSTRIES,key=lambda item:item[1] in visited))+'</div></div></div>'
-        body+='<details><summary>My marked readings</summary><ul>'
+        body+='<details><summary>My marked pages</summary><ul>'
         from .public_routes import public_request_target
         for target in state.topics:
             parts=urlsplit(target)

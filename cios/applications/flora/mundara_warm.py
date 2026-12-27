@@ -262,7 +262,8 @@ def _public_news(edition, available, coming, *, today=False, industry=None, pers
     body=mundara_p54.news_front(selected, available, names, GALLERY_TARGETS, industry,
         lambda key: EDITION+'?'+urlencode({'period':'weekly','industry':key}),context,
         personal=personal,preferences=preferences,coming=coming,archive=archive,
-        atlas_intro=coverage.intro, atlas_desk=coverage.desk, explored=coverage.explored)
+        atlas_intro=coverage.intro, atlas_desk=coverage.desk, explored=coverage.explored,
+        atlas_counts=coverage.map_counts, atlas_links=coverage.links)
     body+=coverage.cards
     body=body.replace('<h1>Mundara Today</h1>','<h1>Mundara Today · Insight Atlas</h1>',1)
     body+=atlas.ask(GALLERY_TARGETS[industry][1] if industry else '/', 'landscape', headers)

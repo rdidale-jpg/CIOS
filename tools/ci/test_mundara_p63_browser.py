@@ -34,14 +34,14 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                             assert page.locator('.p54-atlas-art img').first.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
                             assert page.locator('[data-atlas-industry]').count()==(6 if name=='world' else 1)
                             assert page.get_by_text('Browse the dated editions',exact=True).count()==1
-                            assert page.locator('.atlas-overview-strip').get_by_text('selected readings',exact=False).count()==1
-                            assert page.locator('.atlas-overview-strip').get_by_text('detailed readings',exact=False).count()==1
+                            assert page.locator('.atlas-overview-strip').get_by_text('evidence-backed profiles',exact=False).count()==1
+                            assert page.locator('.atlas-overview-strip').get_by_text('detailed profiles',exact=False).count()==1
                             region=page.locator('#atlas-banking')
                             assert region.count()==1
-                            region.get_by_text('See selected readings and topics',exact=True).click()
+                            region.get_by_text('Explore profiles and topics',exact=True).click()
                             assert region.locator('.atlas-depth-list a').count()>0
                             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
-                            region.get_by_text('See selected readings and topics',exact=True).click()
+                            region.get_by_text('Explore profiles and topics',exact=True).click()
                         if name=='banking-metrics':
                             cells=page.locator('.p57-executive .p6-metric-reading')
                             assert cells.count()==3

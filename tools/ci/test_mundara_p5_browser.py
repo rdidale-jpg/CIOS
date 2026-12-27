@@ -389,17 +389,17 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                     coverage=page.locator('.atlas-intro')
                     assert coverage.count()==1
-                    assert coverage.get_by_role('link',name='How Mundara knows').is_visible()
-                    assert coverage.get_by_role('link',name='Compare enterprises').is_visible()
+                    assert page.locator('.atlas-map-links').get_by_role('link',name='How Mundara knows').is_visible()
+                    assert page.locator('.atlas-map-links').get_by_role('link',name='Compare enterprises').is_visible()
                     if width>850:
                         assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']
                         box=atlas.bounding_box()
                         layout=page.locator('.p54-news-layout').bounding_box()
-                        # The coverage panel is part of the right-hand desk, not
-                        # an extra full-width row pushing the atlas off-screen.
+                        # Coverage overlays the artwork; the desk starts with intelligence.
                         coverage_box=coverage.bounding_box()
-                        assert coverage_box['x']>=box['x']+box['width'],(width,box,coverage_box)
-                        assert abs(coverage_box['y']-box['y'])<=2,(width,box,coverage_box)
+                        assert coverage_box['x']>=box['x'] and coverage_box['x']+coverage_box['width']<=box['x']+box['width'],(width,box,coverage_box)
+                        assert 0<=coverage_box['y']-box['y']<=12,(width,box,coverage_box)
+                        assert page.locator('.p54-map-labels .atlas-map-count').count()==6
                         gap=page.locator('.p54-news-layout').evaluate('el=>parseFloat(getComputedStyle(el).columnGap)')
                         # Living Atlas: fit the whole UK map in a short landscape
                         # viewport so all six hotspots are discoverable, leaving
@@ -417,16 +417,16 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                             hot=hotspot.bounding_box()
                             assert hot['x']>=box['x']-1 and hot['x']+hot['width']<=box['x']+box['width']+1
                             assert hot['y']>=box['y']-1 and hot['y']+hot['height']<=height+2
-                        # Simulate coverage line wrapping / signed-in progress
-                        # growing by 80px. It must not move or shrink the map.
-                        taller=page.add_style_tag(content='.atlas-intro{padding-bottom:80px!important}')
+                            assert hot['y']>=coverage_box['y']+coverage_box['height']-1,(width,hot,coverage_box)
+                        # Signed-in progress below the map must not move or shrink it.
+                        taller=page.add_style_tag(content='.atlas-map-links{padding-bottom:80px!important}')
                         grown=atlas.bounding_box()
                         assert abs(grown['y']-box['y'])<=1 and abs(grown['height']-box['height'])<=1,(width,box,grown)
                         assert grown['y']+grown['height']<=height+2,(width,grown)
                         taller.evaluate('el=>el.remove()')
                     else:
                         coverage_box=coverage.bounding_box()
-                        assert coverage_box['y']+coverage_box['height']<=atlas.bounding_box()['y'],(width,coverage_box)
+                        assert coverage_box['y']>=atlas.bounding_box()['y'] and coverage_box['y']+coverage_box['height']<=atlas.bounding_box()['y']+atlas.bounding_box()['height'],(width,coverage_box)
                     # Owner's Safari PDF showed the eligible values pushing these headlines
                     # into a one-character column. Require both readable blocks and links.
                     stories=page.locator('.p54-news-item.p54-compact:has(.p54-compact-stat)')

@@ -62,7 +62,7 @@ def test_shared_header_and_one_optional_source_location(path,query):
     assert sum(t=='nav' and a.get('aria-label')=='Primary product navigation' for t,a in dom.nodes)==1
     assert html.count('Sources & method</summary>')==1
     assert all(s not in body(html) for s in ['More from Flora','commercial-district-nav','commercial-jumps','Inspect evidence'])
-    assert 'FLORA' in html and '/design-system/assets/styles' in html
+    assert re.search(r'<(?:a|span) class="wordmark"[^>]*>MUNDARA</(?:a|span)>', html) and '/design-system/assets/styles' in html
     assert sum(t=='h1' for t,a in dom.nodes)==1
 
 

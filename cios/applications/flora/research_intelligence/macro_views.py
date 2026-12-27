@@ -225,4 +225,4 @@ def render(query='',headers=None,evidence=False):
     if evidence:body+=evidence_report(chosen,spec,data)+"<p>"+nav(chosen,'← Return to selected visual context')+"</p><div class='mi-controls'><button type='button' data-macro-print='appendix'>Print full evidence</button></div>"
     print_sources=spec['enterprise_trace']['sources'] if spec.get('enterprise_trace') else [s for s in data['sources'] if not spec['force'] or s['id'] in spec['force']['source_ids']]
     body+="<p class='mi-print-only'>Primary sources and exact passages: "+''.join("<br>"+e(s['url']) for s in print_sources)+"</p></div><script>"+SCRIPT+'</script>'
-    return page('FLORA Global & Macro Intelligence',body,headers,'industries','/macro')
+    return page('Mundara Global & Macro Intelligence',body,headers,'industries','/macro')

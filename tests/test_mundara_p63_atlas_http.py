@@ -22,8 +22,9 @@ def test_public_home_and_explainability(native_server):
     assert b'p54-atlas-art' in body and b'Explore the intelligence world' in body
     assert b'How Mundara knows' in body and b'Compare enterprises' in body
     assert body.count(b'data-atlas-industry=')==6
-    assert b'selected readings' in body and b'detailed readings' in body
-    assert body.count(b'See selected readings and topics') == 6
+    assert body.count(b'class="atlas-map-count"')==6
+    assert b'evidence-backed profiles' in body and b'detailed profiles' in body
+    assert body.count(b'Explore profiles and topics') == 6
     assert b'/mundara/uk/banking?view=landscape&amp;topic=enterprises' in body
     assert b'My Atlas</a>' not in body
     assert native_server('/mundara/my-atlas')[0]==403
@@ -165,3 +166,18 @@ def test_p71_selected_reading_disappears_when_exact_source_withdrawn(native_serv
     assert not next(r for r in atlas.inventory() if r.path == route).available
     status, body = native_server('/mundara/editions?period=weekly&industry=aviation')
     assert status == 200 and b'NATS</a> \xc2\xb7 Focused' not in body
+
+
+def test_p72_reference_art_in_exploration_canvas(native_server):
+    from cios.applications.flora import mundara_connections as connected
+    for path, art in ((connected.ARM, 'arm'), (connected.BT, 'bt'),
+                      (connected.GOV+'/defra', 'defra'), (x.GRID, 'grid')):
+        for view in ('landscape', 'inside'):
+            status, body = native_server(path+'?view='+view)
+            assert status == 200
+            assert body.count(b'class="p72-reference-lead"') == 1
+            assert body.count(('/mundara/art/p55-ref-'+art+'"').encode()) == 1
+            assert b'Back a screen' in body and b'UK home' in body
+            assert b'Sources &amp; evidence' in body
+        status, raw = native_server('/mundara/art/p55-ref-'+art)
+        assert status == 200 and raw[:4] == b'RIFF'
