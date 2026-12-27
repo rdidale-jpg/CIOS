@@ -234,14 +234,16 @@ def _gva_context(slug):
 
 
 def composition(industry_slug):
-    """Return an eligible contextual partition or no weight; never estimate.
+    """Prefer complete exact P6.1 host weights; preserve P6 fallback.
 
-    No complete comparable banking or aviation sub-industry GVA partition is
-    admitted yet. The verified candidate SUT workbook remains held because the
-    Source owner does not accept query-bearing original locators. Keep the
-    unweighted operating map and explain the measurement gap.
+    The query-bearing SUT workbook remains outside runtime. Missing,
+    superseded or ambiguous P6.1 pins never produce a partial new mosaic.
     """
+    from . import mundara_p61_economics as p61
     slug = str(industry_slug).rsplit('/', 1)[-1]
+    weighted = p61.composition(slug)
+    if weighted is not None:
+        return weighted
     if slug in ('technology', 'telecommunications'):
         return _digital_composition(slug)
     if slug in ('central-government', 'energy'):
