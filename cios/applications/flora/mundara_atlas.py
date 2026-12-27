@@ -43,6 +43,15 @@ STYLE = """
 .atlas-pill{display:inline-block;border:1px solid #9bb2a1;padding:2px 8px;border-radius:20px;color:#315542;font-size:.83rem}
 .atlas-owner-table{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .atlas-owner-table article>img{width:100%;height:110px;object-fit:cover;border-radius:6px}.atlas-owner-table article{background:#fffdf6;padding:12px;border:1px solid #d1dbcc;border-radius:8px}
+/* Keep coverage alongside the artwork so variable text wrapping cannot move
+   the entire map below the fold. DOM order remains coverage, map, desk for
+   portrait, print and keyboard reading. The map spans the two desk rows. */
+@media screen and (min-width:851px){
+.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-rows:auto 1fr;column-gap:24px;row-gap:12px}
+.p64-atlas-layout>.atlas-intro{grid-column:2;grid-row:1;min-width:0;padding:0}
+.p64-atlas-layout>.p54-atlas{grid-column:1;grid-row:1 / span 2;align-self:start}
+.p64-atlas-layout>.p54-desk{grid-column:2;grid-row:2}
+}
 @media screen and (min-width:851px) and (max-height:1000px){
 .p5-main .p54-news .p54-news-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:24px}
 .p5-main .p54-news .p54-atlas-art,.p5-main .p54-news .p54-atlas figcaption{max-width:min(100%,calc((100vh - 295px)*.8))}

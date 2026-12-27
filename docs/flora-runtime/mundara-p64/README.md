@@ -91,3 +91,29 @@ tests pass; full Chromium commercial journey and composition tests pass.
 All applicable exact-head hosted workflows must run again, including the
 existing security/comparator/Factory and both Chromium and WebKit journeys.
 No gate, baseline, Source, permission or production configuration change.
+
+## Second hosted recovery — cross-engine Atlas geometry
+
+Candidate `840fc0370b12c2480a8fb4b2b99fe2add3745791` passed 15 hosted
+workflows and 30 of 31 commercial browser cases, but WebKit's desktop
+1440×900 composition placed the map at y=341.06, height=604.78 (bottom
+945.84). The existing map-height budget did not account for the new
+full-width, variable-height coverage panel above it.
+
+Keep the same map size cap and content; place the coverage panel in the
+right-hand editorial column above the discovery desk on landscape/desktop,
+with the map spanning both right-column rows. Portrait and print preserve
+coverage → map → desk document order. No image scaling workaround,
+cropping, hidden content, JS dependency, or acceptance relaxation.
+The existing two-engine composition test additionally checks the coverage
+panel position and links, and stress-tests an 80px taller coverage block
+without moving or shrinking the map.
+
+Local Chromium geometry (native fixture, not production): map bottom
+714.95 at 1194×834 and 790.31 at 1440×900, full image and all six
+hotspots visible; 820×1180 retains coverage above the map. An 80px-taller
+coverage panel leaves landscape map geometry unchanged. The original
+Chromium composition journey with the strengthened position checks passed;
+71 focused native Atlas/HTTP, design and exploration tests passed.
+Hosted WebKit, full exact-head workflows, strict security, comparator and
+receipt remain required. Physical iPad Safari acceptance is not implied.

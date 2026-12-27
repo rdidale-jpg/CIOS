@@ -128,7 +128,8 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
     return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Mundara Today</h1>'
             '<p>Understand the changes that matter.</p></div><p class="p54-note">'
             +(f'Latest reviewed publication in this news archive: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
-            +'Reviewed research, not live news.</p></header>'+atlas_intro+'<div class="p53-news-atlas p54-news-layout">'
+            +'Reviewed research, not live news.</p></header><div class="p53-news-atlas p54-news-layout'
+            +(' p64-atlas-layout' if atlas_intro else '')+'">'+atlas_intro
             +atlas(names,targets,industry,filter_url,explored)
             +f'<section class="p54-desk">'+atlas_desk+f'<div class="p54-desk-head"><h2>{esc(heading)}</h2>'
             +(x._link('/','All reviewed news') if industry else '')+'</div>'+context
