@@ -45,7 +45,7 @@ STYLE = """
 .atlas-owner-table article>img{width:100%;height:110px;object-fit:cover;border-radius:6px}.atlas-owner-table article{background:#fffdf6;padding:12px;border:1px solid #d1dbcc;border-radius:8px}
 @media screen and (min-width:851px) and (max-height:1000px){
 .p5-main .p54-news .p54-news-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:24px}
-.p5-main .p54-news .p54-atlas-art,.p5-main .p54-news .p54-atlas figcaption{max-width:min(100%,calc((100vh - 280px)*.8))}
+.p5-main .p54-news .p54-atlas-art,.p5-main .p54-news .p54-atlas figcaption{max-width:min(100%,calc((100vh - 295px)*.8))}
 .p5-main .p54-news .atlas-discovery-desk{padding-top:0}
 .p5-main .p54-news .atlas-desk-row{padding:4px 0}
 .p5-main .p54-news .atlas-desk-row p{margin:3px 0;line-height:1.35}

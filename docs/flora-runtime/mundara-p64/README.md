@@ -66,3 +66,28 @@ not the initial local results. No live readiness or release pass is inferred.
    withdrawal and exact-head publication. No #809 evidence enters this PR.
 
 Review the exact running head, captures and limitations before owner acceptance.
+
+## P6.4 hosted failure recovery
+Initial exact candidate bb1355b6982650c1d22aa8f1be6800843bfdc3a3:
+new public/personal/owner Atlas browser cases passed in Chromium and WebKit,
+while the inherited commercial journeys retained the old News navigation and
+map allocation contract. The old canonical home title also failed in EAI-2,
+FIG-1 and supplementary FLORA validation. The Lloyds verified Factory replay
+uses explicit isolated fixture authority without an initialised personal
+feedback database; the new optional feedback read was preventing the existing
+owner admission proof from rendering. The correction leaves the owner check
+outside the optional read's failure handling, returns an explicit unavailable
+state rather than claiming zero feedback, and publishes no private data on
+that failure. Real-session tests cover escaped shared notes, storage failure
+and unauthenticated denial; the existing isolated Lloyds replay is unchanged.
+
+Update native canonical title/navigation assertions only; legacy /flora
+navigation remains unchanged. Replace the old large map width/scroll
+requirement with actual aspect-ratio, landscape fit, side-by-side desk minimum
+width, all hotspot bounds and existing full navigation/print/readability
+tests. Correct the viewport cap with 15px additional headroom after the
+desktop test revealed clipping. Local 40 focused Factory/design/Atlas HTTP
+tests pass; full Chromium commercial journey and composition tests pass.
+All applicable exact-head hosted workflows must run again, including the
+existing security/comparator/Factory and both Chromium and WebKit journeys.
+No gate, baseline, Source, permission or production configuration change.

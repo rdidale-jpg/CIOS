@@ -247,16 +247,34 @@ def page(headers):
         return x._document('My Intelligence Atlas',body,PERSONAL,warm=True)
 
 
-def owner_feedback(headers):
-    from .mundara_users import owner
+def _shared_feedback():
+    """Read only explicitly shared records from the existing authority store."""
     from .security_store import SecurityStore
-    owner(headers)
     notes=[]
     with SecurityStore().transaction() as db:
         for row in db.execute("SELECT value FROM meta WHERE key LIKE ?",(_FEEDBACK+'%',)):
             records=json.loads(row[0])
-            if isinstance(records,list):
-                notes.extend(records)
-    notes.sort(key=lambda row:row['date'],reverse=True)
+            if not isinstance(records,list) or any(
+                    not isinstance(r,dict) or not isinstance(r.get('date'),str)
+                    or not isinstance(r.get('note'),str) for r in records):
+                raise ValueError('Invalid feedback record')
+            notes.extend(records)
+    return sorted(notes,key=lambda row:row['date'],reverse=True)
+
+
+def owner_feedback(headers):
+    from .mundara_users import owner
+    # Authentication/authorisation failures must never be converted into a
+    # successful page. Only the optional, already authorised feedback read
+    # may degrade; this cannot disclose records or manufacture an empty count.
+    owner(headers)
+    try:
+        notes=_shared_feedback()
+    except (OSError, PermissionError, sqlite3.Error, ValueError, TypeError, KeyError):
+        content='<p>Shared feedback unavailable. No feedback count can be verified.</p>'
+    else:
+        content=(''.join(f'<article><time>{e(r["date"])}</time><p>{e(r["note"])}</p></article>'
+                         for r in notes[:100]) or '<p>No shared feedback.</p>')
     return ('<section id="atlas-beta-feedback"><h2>Beta feedback · explicitly shared notes</h2>'
-            '<p>User-submitted notes, not verified Evidence. Private exploration histories are never shown here.</p>'+(''.join(f'<article><time>{e(r["date"])}</time><p>{e(r["note"])}</p></article>' for r in notes[:100]) or '<p>No shared feedback.</p>')+'</section>')
+            '<p>User-submitted notes, not verified Evidence. Private exploration histories are never shown here.</p>'
+            +content+'</section>')

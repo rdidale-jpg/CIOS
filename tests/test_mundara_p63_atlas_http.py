@@ -122,3 +122,25 @@ def test_strict_public_method_and_compare_headers(native_server):
     assert native_server('/mundara/compare','HEAD')[0]==200
     assert native_server('/mundara/twins','HEAD')[0]==403
     assert native_server('/mundara/compare?left=/mundara/twins&right=/mundara/uk','HEAD')[0]==403
+
+
+
+@pytest.mark.real_security_boundary
+def test_owner_feedback_storage_failure_is_explicit_and_does_not_bypass_authority(web, actor, monkeypatch):
+    store,token,csrf,headers=actor
+    with store.transaction() as db:
+        private.feedback(db,store.resolve(token),{'csrf':[csrf],'feedback':['<review>'],'share':['yes']})
+    status,html,_=web('/mundara/twins')
+    assert status==200 and '&lt;review&gt;' in html and '<review>' not in html
+    assert web('/mundara/twins',authenticated=False)[0]==403
+
+    def unavailable():
+        raise PermissionError('Security storage unavailable')
+    monkeypatch.setattr(private,'_shared_feedback',unavailable)
+    status,html,_=web('/mundara/twins')
+    assert status==200 and 'Shared feedback unavailable. No feedback count can be verified.' in html
+    assert '&lt;review&gt;' not in html and 'No shared feedback.' not in html
+    assert 'Owner Intelligence Atlas' in html and 'Research portfolio' in html
+    assert web('/mundara/twins',authenticated=False)[0]==403
+    with pytest.raises(PermissionError):
+        private.owner_feedback({})

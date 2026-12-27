@@ -172,7 +172,9 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 assert not page.get_by_role('link', name='Explore connected intelligence').count()
                 assert not page.get_by_role('link', name='Explore the enterprise and its evidence').count()
                 assert page.locator('main .p51-news-lead time').count() == 1
-                assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                assert nav.locator('a').all_text_contents() == ['Insight Atlas', 'Explore', 'Sign in']
+                assert page.get_by_role('link', name='Insight Atlas', exact=True).get_attribute('href') == '/'
+                assert page.locator('[data-atlas-industry]').count() == 6
                 capture('news')
                 visit('/mundara/editions?period=october&story=lloyds-investment')
                 disclosure = page.locator('main summary', has_text='Source and reporting basis')
@@ -282,7 +284,7 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                     disclosure.click()
                     assert not page.get_by_role('heading', name='Published developments').count()
                     assert page.evaluate('document.body.scrollWidth <= innerWidth + 1'), path
-                    assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                    assert nav.locator('a').all_text_contents() == ['Insight Atlas', 'Explore', 'Sign in']
                 visit('/mundara/uk')
                 assert not page.get_by_role('link', name='Tools Library', exact=True).count()
                 assert not page.get_by_role('link', name='Opportunities', exact=True).count()
@@ -299,7 +301,7 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 page.wait_for_url('**topic=finance')
                 assert page.get_by_role('heading', name='Reported evidence').is_visible()
                 visit('/mundara/uk')
-                assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                assert nav.locator('a').all_text_contents() == ['Insight Atlas', 'Explore', 'Sign in']
                 assert page.goto(base + '/mundara/twins').status == 403
                 page.context.add_cookies(
                     [
@@ -326,8 +328,9 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                 assert page.get_by_role('heading', name='Commercial investigation', exact=True).is_visible()
                 visit('/mundara/twins')
                 assert nav.locator('a').all_text_contents() == [
-                    'News',
+                    'Insight Atlas',
                     'Explore',
+                    'My Atlas',
                     'My Profile',
                     'My Opportunities',
                     'Sign out',
@@ -389,7 +392,7 @@ def test_commercial_journey(actor, provider, monkeypatch, tmp_path, engine):
                     nav.get_by_text('Sign out', exact=True).click()
                     page.get_by_role('button', name='Sign out').click()
                     page.wait_for_url(base + '/mundara/uk')
-                    assert nav.locator('a').all_text_contents() == ['News', 'Explore', 'Sign in']
+                    assert nav.locator('a').all_text_contents() == ['Insight Atlas', 'Explore', 'Sign in']
                     assert not any(cookie['name'] in {'__Host-flora_session', '__Host-flora_csrf'}
                                    for cookie in page.context.cookies())
                     page.go_back(wait_until='domcontentloaded')

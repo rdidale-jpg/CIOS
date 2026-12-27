@@ -392,11 +392,22 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                         box=atlas.bounding_box()
                         layout=page.locator('.p54-news-layout').bounding_box()
                         gap=page.locator('.p54-news-layout').evaluate('el=>parseFloat(getComputedStyle(el).columnGap)')
-                        # 90% of the old 75% map allocation; give the desk the reclaimed width.
+                        # Living Atlas: fit the whole UK map in a short landscape
+                        # viewport so all six hotspots are discoverable, leaving
+                        # a readable desk beside it. Keep the original artwork
+                        # aspect ratio and verify the actual geometry, not just CSS.
+                        desk=page.locator('.p54-desk').bounding_box()
                         usable=layout['width']-gap
-                        assert abs(box['width']-min(usable*.675,usable-230))<2, (width, box, layout)
-                        assert box['width']>layout['width']*.65, (width, box, layout)
-                        assert box['y']+box['height']>height, (width, box)
+                        assert box['width']>=min(350,usable*.35), (width,box,layout)
+                        assert desk['width']>=min(350,usable*.45), (width,desk,layout)
+                        assert box['x']+box['width']<=desk['x']-gap/2, (width,box,desk)
+                        assert box['y']>=0 and box['y']+box['height']<=height+2, (width,box,height)
+                        ratio=atlas.evaluate('i=>i.naturalWidth/i.naturalHeight')
+                        assert abs(box['width']/box['height']-ratio)<.01, (width,box,ratio)
+                        for hotspot in page.locator('.p54-map-labels a').all():
+                            hot=hotspot.bounding_box()
+                            assert hot['x']>=box['x']-1 and hot['x']+hot['width']<=box['x']+box['width']+1
+                            assert hot['y']>=box['y']-1 and hot['y']+hot['height']<=height+2
                     # Owner's Safari PDF showed the eligible values pushing these headlines
                     # into a one-character column. Require both readable blocks and links.
                     stories=page.locator('.p54-news-item.p54-compact:has(.p54-compact-stat)')
