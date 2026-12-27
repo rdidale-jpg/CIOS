@@ -75,6 +75,7 @@ def metric_explainer(label, displayed_value=None):
 # Artwork already used by the approved national and industry landscapes.
 # Do not assign an illustration to an unrelated official component.
 COMPONENT_ART = {
+    'Financial services': 'p55-role-banking-0',
     'Financial service activities': 'p55-role-banking-0',
     'Air transport': 'aviation-landscape',
     'Electricity': 'p55-role-energy-0',
@@ -82,6 +83,12 @@ COMPONENT_ART = {
     'Public administration': 'warm-government',
     'Health & social care': 'p55-gva-Q',
     'Energy supply': 'energy',
+    'Electricity and gas supply': 'energy',
+    'Electricity generation and networks': 'p55-role-energy-0',
+    'Gas, steam and air conditioning': 'p55-role-energy-1',
+    'Residential care': 'p55-gva-Q',
+    'Social work without accommodation': 'p55-gva-Q',
+    'Human health and social work': 'p55-gva-Q',
     'Programming, consultancy and related activities': 'p55-role-technology-2',
     'Education': 'p55-gva-P',
     'Human health': 'p55-gva-Q',
@@ -143,6 +150,8 @@ def rectangles(rows, x=Decimal(0), y=Decimal(0), w=Decimal(100), h=Decimal(100))
 def _value(value, unit):
     if unit.startswith('% of '):
         return f'{value:.1f}% {unit[2:]}'
+    if unit == 'parts per thousand of UK GDP output weight':
+        return f'{value:.1f}‰ UK weight'
     if unit == 'GBP million':
         return f'£{value:,.0f}m'
     if unit == 'GBP billion':
@@ -163,9 +172,10 @@ def component_mosaic(model):
         # Tiny rectangles preserve their actual area; all labels and numbers
         # remain available in the plain, readable key immediately below.
         tiny = ' p6-tiny' if w < 18 or h < 23 else ''
+        focus_class = ' p61-focus' if label == model.get('focus') else ''
         label_value = f'{value:.1f}%' if model['unit'].startswith('% of ') else f'{share:.1f}%'
         tiles.append(
-            f'<div class="p6-component-tile{tiny}" data-component="{e(label,quote=True)}" '
+            f'<div class="p6-component-tile{tiny}{focus_class}" data-component="{e(label,quote=True)}" '
             f'data-value="{value}" data-share="{share}" title="{e(label,quote=True)} · {e(_value(value,model["unit"]),quote=True)}" '
             f'style="left:{x:.8f}%;top:{y:.8f}%;width:{w:.8f}%;height:{h:.8f}%;--tile:{color}">'
             f'{picture}<span>{e(label)}</span><b>{e(label_value)}</b></div>')
@@ -174,17 +184,26 @@ def component_mosaic(model):
                       + ('' if model['unit'].startswith('% of ') else f'<small>{e(_value(value,model["unit"]))}</small>')
                       + '</div></li>')
     source=model['source']
+    proofs = model.get('sources', (source,))
+    proof_html = ''.join(
+        f'<p><a href="{e(proof["url"],quote=True)}">{e(proof["title"])}</a> · {e(proof["publisher"])}'
+        f'<br>{e(proof["locator"])}<br>{e(proof["period"])} · {e(proof["perimeter"])}'
+        + (f'<br>Original locator: <code>{e(proof["original_locator"])}</code>' if proof.get('original_locator') else '')
+        + f'<br>{e(proof.get("authority","Reviewed source"))}: <code>{e(proof["revision"])}</code></p>'
+        for proof in proofs)
+    focus = model.get('focus')
+    focus_html = (f'<p class="p54-note">Focus: <strong>{e(focus)}</strong> within this broader economic host.</p>'
+                  if focus and any(label == focus for label, _, _ in rows) else '')
     return ('<section class="p6-composition" data-p6-composition="proportional">'
             f'<h3>{e(model["title"])}</h3><p>{e(model["perimeter"])} · {e(model["period"])}</p>'
             f'<p class="p6-largest"><strong>{e(_value(Decimal(model["total"]),model["unit"]))}</strong> · sum of displayed component values</p>'
+            +focus_html+
             '<div class="p6-component-visual" aria-hidden="true">'+''.join(tiles)+'</div>'
             '<ul class="p6-component-key" aria-label="Reported component values">'+''.join(legend)+'</ul>'
             '<p class="p54-note">Tile areas are normalised to the sum of the displayed components. Labels retain the reported percentages where applicable; otherwise they show the component share. Illustrations are interpretive.</p>'
             f'<p class="p54-note">{e(model["scope_note"])}</p>'
             '<details><summary>Composition source and reporting basis</summary>'
-            f'<p><a href="{e(source["url"],quote=True)}">{e(source["title"])}</a> · {e(source["publisher"])}'
-            f'<br>{e(source["locator"])}<br>{e(source["period"])} · {e(source["perimeter"])}'
-            f'<br>{e(source.get("authority","Reviewed source"))}: <code>{e(source["revision"])}</code></p></details></section>')
+            +proof_html+'</details></section>')
 
 
 # P5.10 role nomenclature supplies the identities; these are explanations of
@@ -345,7 +364,7 @@ STYLE = """
 .p6-composition h3{margin:0 0 6px}.p6-composition .p6-largest{font-size:.9rem}.p6-largest strong{font:600 1.65rem Georgia,serif}
 .p6-component-visual{position:relative;width:100%;height:clamp(190px,30vw,340px);overflow:hidden;background:#e9ede3}
 .p6-component-tile{box-sizing:border-box;position:absolute;background:var(--tile);color:#fff;isolation:isolate;border:1px solid #f8f7ef;padding:9px;overflow:hidden;display:flex;flex-direction:column;justify-content:end;min-width:0}
-.p6-component-tile img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;z-index:-2}
+.p61-focus{outline:3px solid #e7c678;outline-offset:-4px}.p6-composition details code{overflow-wrap:anywhere}.p6-component-tile img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;z-index:-2}
 .p6-component-tile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#172f24ed 0%,#172f2475 45%,#244c3c0a 100%)}
 .p6-component-tile span{font:1rem/1.1 Georgia,serif;overflow-wrap:anywhere}.p6-component-tile b{font:600 1.35rem/1.2 Georgia,serif}
 .p6-tiny span,.p6-tiny b{display:none}.p6-component-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px;padding:0!important;list-style:none}

@@ -410,3 +410,10 @@ from tests.test_mundara_p6_taxonomy import (  # noqa: E402,F401
     test_digital_measurement_mismatch_fails_closed,
     test_partition_rejects_nonfinite_nondisjoint_or_nonpositive_weights,
 )
+
+from tests.test_mundara_p61_economics import (  # noqa: E402,F401
+    test_p61_six_exact_partition_models_and_renderer,
+    test_p61_every_required_revision_is_fail_closed,
+    test_p61_incorrect_source_projection_fails_closed,
+    test_p61_source_delivery_preserves_existing_controls,
+)
