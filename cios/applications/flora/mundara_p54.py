@@ -81,7 +81,7 @@ def art(name, alt, *, eager=False):
     return p51.image('p54-'+name, alt, eager=eager)
 
 
-def atlas(names, targets, active, filter_url):
+def atlas(names, targets, active, filter_url, explored=frozenset()):
     lines,pins,banners=[],[],[]
     for key in targets:
         _city,point,label=ATLAS[key]
@@ -92,7 +92,9 @@ def atlas(names, targets, active, filter_url):
         # The centred label cannot extend beyond either edge of the atlas.
         # One percentage point on each side also leaves focus-ring room.
         label_limit=2*min(lx,100-lx)-2
-        banners.append(f'<a href="{esc(filter_url(key))}"{current} aria-label="{esc(names[key])}" style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%"><span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}</span></a>')
+        visit_class = ' class="atlas-explored"' if key in explored else ''
+        visit_label = ' · marked explored' if key in explored else ''
+        banners.append(f'<a{visit_class} href="{esc(filter_url(key))}"{current} aria-label="{esc(names[key]+visit_label)}" style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%"><span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}</span></a>')
     return ('<figure class="p53-atlas p54-atlas"><div class="p54-atlas-art">'
             '<img src="/mundara/art/p54-atlas" width="1122" height="1402" alt="Illustrated relief atlas of the UK with cities, ports, airports and energy infrastructure" decoding="async">'
             '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)
@@ -101,7 +103,7 @@ def atlas(names, targets, active, filter_url):
             '<a href="/mundara/uk">All industries</a></figcaption></figure>')
 
 
-def news_front(entries, stories, names, targets, industry, filter_url, context, *, personal='', preferences='', coming='', archive=''):
+def news_front(entries, stories, names, targets, industry, filter_url, context, *, personal='', preferences='', coming='', archive='', atlas_intro='', atlas_desk='', explored=frozenset()):
     """All retained editorial entries, in one image-free desk.
 
     Existing story routes and chronology are supplied by the editorial owner.
@@ -125,10 +127,10 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
     heading=names[industry] if industry else 'Published developments'
     return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Mundara Today</h1>'
             '<p>Understand the changes that matter.</p></div><p class="p54-note">'
-            +(f'Latest reviewed publication in this view: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
-            +'Reviewed research, not live news.</p></header><div class="p53-news-atlas p54-news-layout">'
-            +atlas(names,targets,industry,filter_url)
-            +f'<section class="p54-desk"><div class="p54-desk-head"><h2>{esc(heading)}</h2>'
+            +(f'Latest reviewed publication in this news archive: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
+            +'Reviewed research, not live news.</p></header>'+atlas_intro+'<div class="p53-news-atlas p54-news-layout">'
+            +atlas(names,targets,industry,filter_url,explored)
+            +f'<section class="p54-desk">'+atlas_desk+f'<div class="p54-desk-head"><h2>{esc(heading)}</h2>'
             +(x._link('/','All reviewed news') if industry else '')+'</div>'+context
             +'<div class="p54-desk-stories">'+(''.join(cards) or '<p>No eligible reviewed developments for this industry in the retained editions. Explore its connected intelligence above.</p>')
             +'</div></section></div>'+personal+preferences+'<section id="upcoming">'+coming+'</section>'+archive+'</section>')
@@ -173,10 +175,12 @@ def directory(parent):
     card = directory_card
     name,path,img,role=reference
     groups['Airlines' if aviation else 'Banks'].append(card(name,path,img,role,'Reference enterprise · established journey'))
+    from .mundara_p6_enterprises import directory_qualifier
     available=p53.available(parent)
     for path,profile,records,lines in available:
         slug=path.rsplit('/',1)[-1]
         qualifier='Partial profile · financial statements and disclosures' if lines and records else 'Partial profile · financial statements' if lines else 'Partial profile · scoped disclosures'
+        qualifier=directory_qualifier(path,records,qualifier)
         group='Building societies' if profile.group=='Mutuals' else profile.group
         role=IDENTITIES[slug][3] if slug in IDENTITIES else (records[0]['title']+' · '+records[0]['period'] if records else group)
         groups.setdefault(group,[]).append(card(profile.name,path,'p54-'+slug if slug in IDENTITIES else None,role,qualifier))

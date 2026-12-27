@@ -129,6 +129,7 @@ def directory(path):
     from . import mundara_p53 as p53, mundara_p58 as p58, mundara_p59 as p59
     from .supabase_identity import public_read
     from .mundara_p510 import scope_map
+    from .mundara_p6_enterprises import directory_qualifier
 
     slug = path.rsplit('/', 1)[-1]
     anchor, label, role = ANCHORS[slug]
@@ -172,7 +173,7 @@ def directory(path):
                 covered = tuple(dict.fromkeys(themes[row['topic']] for row in rows if row['topic'] in themes))
                 qualifier = 'Partial profile · '+', '.join(covered) if covered else 'Partial profile · scoped disclosures'
                 districts.setdefault(group, []).append(directory_card(provider['label'], route, None,
-                    rows[0]['title']+' · '+rows[0]['period'], qualifier))
+                    rows[0]['title']+' · '+rows[0]['period'], directory_qualifier(route,rows,qualifier)))
             else:
                 candidates.append(provider['label']+' · '+connected.LABELS.get(group, group))
         directory_body = '<section class="p56-districts"><h2>Technology providers by primary district</h2>' + ''.join(
@@ -189,7 +190,7 @@ def directory(path):
                      else 'Wholesale and fixed networks' if route.endswith('/cityfibre') else 'Mobile and fixed networks')
             name = x.PLACES[route].title
             groups.setdefault(group, []).append(directory_card(name, route, None,
-                rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · canonical technology journey'))
+                rows[0]['title']+' · '+rows[0]['period'], directory_qualifier(route,projected.get(route.rsplit('/',1)[-1],rows),'Partial profile · canonical technology journey')))
         connected_paths = {route for route, _ in telecom_members(projected, x.PLACES)}
         from .mundara_p55_intelligence import TECH
         candidates.extend(x.PLACES[TECH+'/'+key].title for key in TELECOM_MEMBERS
@@ -213,7 +214,7 @@ def directory(path):
         for route, profile, rows, lines in available:
             if rows:
                 groups.setdefault(profile.group, []).append(directory_card(profile.name, route, None,
-                    rows[0]['title']+' · '+rows[0]['period'], 'Partial profile · scoped public disclosures'))
+                    rows[0]['title']+' · '+rows[0]['period'], directory_qualifier(route,rows,'Partial profile · scoped public disclosures')))
         candidates.extend(profile.name for route, profile in p53.PROFILES.items()
                           if profile.parent == path and route not in {item[0] for item in available})
     candidates.extend(name for name in p58.PENDING.get(path, ()) if name not in p59.REPLACED_CANDIDATES)

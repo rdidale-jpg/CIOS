@@ -265,7 +265,56 @@ def e1_predecessor(root, path, current):
     return previous
 
 
+# P6.4: exact additive Atlas route and consent-bound dispatch evolution.
+# Historical comparators still receive byte-identical main predecessors.
+# Unknown edits are never projected back. Current route, access, CSRF,
+# Source withdrawal and isolation tests exercise the actual candidate.
+ATLAS_BASE = '2dc76cccd4a31fdfb2d0e275078da0396328a1df'
+ATLAS_CUTS = {
+    'cios/applications/flora/web/app.py': (
+        'e3ce594b1d6204eb381b2357de6efa466273114467b2f849a8aad7270cd05135',
+        'de397bb80b3f7968becf850bc5dabfd8329c8ede4bb07dc9ba0625bcc51db0ad',
+        (
+            (b"                allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))\n            elif parsed.path == '/mundara/my-atlas':\n                from cios.applications.flora.security import require_verified_human\n                allowed = clean_target(self) and not parsed.query and bool(require_verified_human(self.headers))\n",
+             b'                allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))\n'),
+            (b'                                "recovery_action": "/operations/storage-recovery"}, status=503)\n            elif parsed.path == \'/mundara/my-atlas\':\n                from cios.applications.flora.mundara_atlas_private import page\n                self._html(page(self.headers))\n',
+             b'                                "recovery_action": "/operations/storage-recovery"}, status=503)\n'),
+            (b"                return\n            if self.path in {'/mundara/my-atlas/update','/mundara/my-atlas/feedback'}:\n                from cios.applications.flora.mundara_atlas_private import submit\n                submit(self,self.path)\n                return\n",
+             b'                return\n'),
+            (b"                SecurityStore().resolve(cookie_token(self.headers), touch=True)\n                if content_type.startswith('text/html') and (urlparse(self.path).path == '/' or urlparse(self.path).path.startswith(('/mundara/', '/flora/sales/'))):\n",
+             b"                SecurityStore().resolve(cookie_token(self.headers), touch=True)\n                if content_type.startswith('text/html') and urlparse(self.path).path.startswith(('/mundara/', '/flora/sales/')):\n"),
+            (b'        with navigation(headers):\n            return home(headers)\n',
+             b'        with navigation(headers):\n            return home()\n'),
+        ),
+    ),
+    'cios/applications/flora/public_routes.py': (
+        '6ec4a3de10742fba1659552a3b0182468c5365e1fac2759498e17624048e32cd',
+        '947b4c0ff922c72ae1aba5da193112fe11d5a5b8c1e29c5403c587f81d0e4a31',
+        (
+            (b"    add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))\n    add(('/mundara/how-mundara-knows',), 'mundara_atlas_method', 'Public explanation of existing evidence and analysis owners')\n    add(('/mundara/compare',), 'mundara_atlas_compare', 'Public eligible reading comparison only', ('left','right'))\n",
+             b"    add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))\n"),
+            (b"                    return False\n            if policy.handler == 'mundara_atlas_compare':\n                if selection and (set(selection) != {'left','right'} or any(\n                        path not in experience.PLACES or not experience.PLACES[path].enterprise for path in selection.values())):\n                    return False\n",
+             b'                    return False\n'),
+        ),
+    ),
+}
+
+
+def atlas_predecessor(root, path, current):
+    cut=ATLAS_CUTS.get(path)
+    if cut is None or sha256(current).hexdigest()!=cut[0]:
+        return current
+    prior=current
+    for new, old in cut[2]:
+        assert prior.count(new)==1, 'Unexpected Atlas dispatch/route edit'
+        prior=prior.replace(new,old,1)
+    assert sha256(prior).hexdigest()==cut[1], 'Unreviewed Atlas owner change'
+    assert prior==subprocess.check_output(['git','show',f'{ATLAS_BASE}:{path}'],cwd=root)
+    return prior
+
+
 def mundara_predecessor(root, path, current):
+    current = atlas_predecessor(root, path, current)
     # P5.7.1 adds precisely the guarded, non-HTTP Source delivery startup call.
     # Retain every earlier owner pin; reverse only this exact two-line hook.
     if (path == 'cios/applications/flora/web/app.py'

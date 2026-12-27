@@ -14,7 +14,7 @@ OPPORTUNITIES = commercial.OPPORTUNITIES
 PROFILE = '/mundara/profile'
 EDITION = '/mundara/editions'
 GALLERY = x.ROOT
-PAGES = frozenset((OPPORTUNITIES, PROFILE, EDITION, commercial.GROWTH, '/mundara/scenarios'))
+PAGES = frozenset((OPPORTUNITIES, PROFILE, EDITION, commercial.GROWTH, '/mundara/scenarios', '/mundara/how-mundara-knows', '/mundara/compare'))
 EDITIONS = {
     'weekly': ('9–15 November 2026', date(2026,11,9), date(2026,11,15)),
     'monthly': ('November 2026', date(2026,11,1), date(2026,11,30)),
@@ -190,7 +190,7 @@ def _news_layout(title, edition, body):
                        +'<main class="centre public-main p5-main" id="content" tabindex="-1">'+body+'</main></div>', '/', warm=True)
 
 
-def _public_news(edition, available, coming, *, today=False, industry=None, personal="", preferences=""):
+def _public_news(edition, available, coming, *, today=False, industry=None, personal="", preferences="", headers=None):
     """Read-only editorial hierarchy over publication dates, not simulated news."""
     from datetime import timedelta
     label,start,end=EDITIONS[edition]
@@ -257,13 +257,19 @@ def _public_news(edition, available, coming, *, today=False, industry=None, pers
         '<li>'+x._link(_edition_url(key),name)+'</li>' for key,(name,_,_) in sorted(EDITIONS.items(),key=lambda pair:pair[1][1],reverse=True))+'</ul></details>'
     # Native retained enterprise developments carry their subject industry.
     selected=[(*item[:4],names.get(sector_key(item),item[4]) if item[4]=='Enterprise development' else item[4],*item[5:]) for item in selected]
+    from . import mundara_atlas as atlas
+    coverage = atlas.world(names, GALLERY_TARGETS, selected=industry, headers=headers)
     body=mundara_p54.news_front(selected, available, names, GALLERY_TARGETS, industry,
         lambda key: EDITION+'?'+urlencode({'period':'weekly','industry':key}),context,
-        personal=personal,preferences=preferences,coming=coming,archive=archive)
-    return x._document('Mundara Today','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
+        personal=personal,preferences=preferences,coming=coming,archive=archive,
+        atlas_intro=coverage.intro, atlas_desk=coverage.desk, explored=coverage.explored)
+    body+=coverage.cards
+    body=body.replace('<h1>Mundara Today</h1>','<h1>Mundara Today · Insight Atlas</h1>',1)
+    body+=atlas.ask(GALLERY_TARGETS[industry][1] if industry else '/', 'landscape', headers)
+    return x._document('Mundara Today · Insight Atlas','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
 
 
-def editorial(edition='weekly', story_id=None, industry=None):
+def editorial(edition='weekly', story_id=None, industry=None, headers=None):
     label, start, end = EDITIONS[edition]
     available = tuple(_stories())
     rows = sorted((row for row in available if start <= row.published <= end), key=lambda row: row.published, reverse=True)
@@ -316,7 +322,7 @@ def editorial(edition='weekly', story_id=None, industry=None):
         milestone = '<h3>March 2027 · PRA incident and third-party reporting</h3>' + x.presentation.render(item,compact=True)
     coming = '<div class="heat-diary"><h2>Published timetable</h2>' + milestone + '</div>' if milestone else ''
     if edition == 'weekly' or not x.signed_in():
-        return _public_news(edition,available,coming,today=edition=='weekly', industry=industry, personal=personal, preferences=preferences)
+        return _public_news(edition,available,coming,today=edition=='weekly', industry=industry, personal=personal, preferences=preferences, headers=headers)
     title = 'Monthly archive' if edition in {'monthly','october'} else 'Weekly archive'
     edition_options = (('weekly','Weekly'),('monthly','Monthly'),('previous','Previous week'),('october','Previous month'))
     options = ''.join(
@@ -756,7 +762,13 @@ def serve(path, selection, headers=None):
         raise PermissionError('Commercial navigation requires an authorised workspace')
     view = selection.get('view', 'landscape')
     if path == EDITION:
-        return editorial(selection.get('period','weekly'), selection.get('story'), selection.get('industry'))
+        return editorial(selection.get('period','weekly'), selection.get('story'), selection.get('industry'), headers=headers)
+    if path == '/mundara/how-mundara-knows':
+        from .mundara_atlas import method
+        return method()
+    if path == '/mundara/compare':
+        from .mundara_atlas import compare
+        return compare(selection)
     if path in {OPPORTUNITIES, commercial.GROWTH}:
         return opportunities(selection)
     if path == PROFILE:
@@ -765,10 +777,21 @@ def serve(path, selection, headers=None):
         return x.workbench(path, selection.get('cost','1'), selection.get('context'), selection.get('back','landscape'))
     topic = selection.get('topic')
     if path == GALLERY and view == 'landscape' and topic in {None,'industries'}:
-        return gallery(selection)
+        document = gallery(selection)
+        return _atlas_reading(document,path,view,topic,headers)
     if path in x.mundara_p53.PROFILES and not x.valid_topic(path, view, topic):
         raise PermissionError('Scoped research profiles are read-only')
     if view == 'tools':
         return x.tools(path, selection.get('back','landscape'))
-    return x.render(path, view, topic)
+    return _atlas_reading(x.render(path, view, topic),path,view,topic,headers)
+
+
+def _atlas_reading(document,path,view,topic,headers):
+    if view not in {'landscape','inside','forces'}:
+        return document
+    from . import mundara_atlas as atlas, mundara_atlas_private as private
+    # Public pages never persist reading history. An authenticated human may
+    # explicitly mark this exact reading from a CSRF-bound control.
+    controls=private.reading_control(path,view,topic,headers)+(atlas.ask(path,view,headers) if topic is None else '')
+    return document.replace('</main>',controls+'</main>',1) if '</main>' in document else document
 

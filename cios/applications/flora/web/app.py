@@ -187,6 +187,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             if parsed.path in {'/mundara/manage-users', '/mundara/twins'}:
                 from cios.applications.flora.mundara_users import owner
                 allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))
+            elif parsed.path == '/mundara/my-atlas':
+                from cios.applications.flora.security import require_verified_human
+                allowed = clean_target(self) and not parsed.query and bool(require_verified_human(self.headers))
             elif private_mundara:
                 from cios.applications.flora.access import require_capability
                 allowed = clean_target(self) and bool(require_capability(self.headers, 'commercial_context.view'))
@@ -219,6 +222,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 else:
                     self._json({"status": "unhealthy", "service": "flora", "storage": "unavailable",
                                 "recovery_action": "/operations/storage-recovery"}, status=503)
+            elif parsed.path == '/mundara/my-atlas':
+                from cios.applications.flora.mundara_atlas_private import page
+                self._html(page(self.headers))
             elif parsed.path == '/mundara/twins':
                 from cios.applications.flora.mundara_dashboard import render
                 self._html(render(self.headers))
@@ -880,6 +886,10 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             if self.path in AUTH_PATHS:
                 auth_post(self, self.path)
                 return
+            if self.path in {'/mundara/my-atlas/update','/mundara/my-atlas/feedback'}:
+                from cios.applications.flora.mundara_atlas_private import submit
+                submit(self,self.path)
+                return
             if self.path == '/mundara/profile/save':
                 from cios.applications.flora.mundara_profile import save_request
                 save_request(self)
@@ -1227,7 +1237,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             used_provider_proof = end_page_provider_verification()
             if used_provider_proof or verified_context(self.headers) is not None:
                 SecurityStore().resolve(cookie_token(self.headers), touch=True)
-                if content_type.startswith('text/html') and urlparse(self.path).path.startswith(('/mundara/', '/flora/sales/')):
+                if content_type.startswith('text/html') and (urlparse(self.path).path == '/' or urlparse(self.path).path.startswith(('/mundara/', '/flora/sales/'))):
                     # A history snapshot must be concealed until the server
                     # checks the session again, including after sign-out.
                     history_guard = (
@@ -1378,7 +1388,7 @@ def _flora_visual_home_page(headers=None, query=None, *, path="/") -> str:
     if path == '/' and not query:
         from cios.applications.flora.mundara_experience import home, navigation
         with navigation(headers):
-            return home()
+            return home(headers)
     from cios.applications.flora import visual_streams
     return visual_streams.render('/', query or {}, headers)
 
