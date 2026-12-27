@@ -1,0 +1,165 @@
+{
+  "pilot": "Mundara seven-wave Dot research pilot",
+  "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+  "first_wave": "2026-12-27",
+  "schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
+  "targets": {
+    "existing_profiles": "36–60",
+    "deep_profile_research_candidates": 24,
+    "full_Twin_research_candidates": 12
+  },
+  "progress": {
+    "existing_profiles_research_enriched": 12,
+    "retained_non_route_candidates": 1,
+    "new_completed_Twins": 0,
+    "source_admissions": 0
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "date": "2026-12-27",
+      "industry": "Banking and wider financial services",
+      "state": "research_delivered_review_pending",
+      "records": [
+        {
+          "name": "NatWest Group",
+          "existing_route_suffix": "banking/natwest",
+          "maturity": "deep-Twin research candidate; incomplete",
+          "dossier": "core-banks.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Nationwide Building Society",
+          "existing_route_suffix": "banking/nationwide",
+          "maturity": "deep-Twin research candidate; incomplete",
+          "dossier": "core-banks.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Barclays / Barclays Bank UK",
+          "existing_route_suffix": "banking/barclays",
+          "maturity": "partial; group vs legal entity scopes",
+          "dossier": "core-banks.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "HSBC UK Bank",
+          "existing_route_suffix": "banking/hsbc-uk",
+          "maturity": "partial; legal entity vs group scope",
+          "dossier": "core-banks.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "3i Group",
+          "existing_route_suffix": "banking/3i",
+          "maturity": "partial; investment scope",
+          "dossier": "wider-finance.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Aviva",
+          "existing_route_suffix": "banking/aviva",
+          "maturity": "partial; group and UK scope",
+          "dossier": "wider-finance.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "London Stock Exchange Group",
+          "existing_route_suffix": "banking/lseg",
+          "maturity": "partial; global reporting",
+          "dossier": "wider-finance.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Schroders",
+          "existing_route_suffix": "banking/schroders",
+          "maturity": "partial; post-combination identity hold",
+          "dossier": "wider-finance.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Goldman Sachs International",
+          "existing_route_suffix": "banking/goldman-sachs",
+          "maturity": "deep partial; distinct UK-incorporated worldwide legal entity",
+          "dossier": "goldman-sachs-international.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Pay.UK",
+          "existing_route_suffix": "banking/pay-uk",
+          "maturity": "partial; held material excluded",
+          "dossier": "finance-enablers.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Experian",
+          "existing_route_suffix": "banking/experian",
+          "maturity": "partial; group and UK&I separate",
+          "dossier": "finance-enablers.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "Lowell",
+          "existing_route_suffix": "banking/lowell",
+          "maturity": "partial; UK service vs group financial scope",
+          "dossier": "finance-enablers.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        },
+        {
+          "name": "LINK",
+          "existing_route_suffix": null,
+          "maturity": "retained R3 research candidate only; no live route assumed",
+          "dossier": "finance-enablers.md",
+          "source_status": "candidate and retained context; independent claim-level Source decisions required"
+        }
+      ],
+      "artifacts": [
+        "core-banks.md",
+        "wider-finance.md",
+        "finance-enablers.md",
+        "goldman-sachs-international.md",
+        "gsi-financial-candidates.json",
+        "banking-economics.md",
+        "banking-economic-candidates.json"
+      ]
+    },
+    {
+      "wave": 2,
+      "date": "2026-12-28",
+      "industry": "Commercial Aviation",
+      "state": "pending"
+    },
+    {
+      "wave": 3,
+      "date": "2026-12-29",
+      "industry": "Central Government",
+      "state": "pending"
+    },
+    {
+      "wave": 4,
+      "date": "2026-12-30",
+      "industry": "Energy & Utilities",
+      "state": "pending"
+    },
+    {
+      "wave": 5,
+      "date": "2026-12-31",
+      "industry": "Technology",
+      "state": "pending"
+    },
+    {
+      "wave": 6,
+      "date": "2027-01-01",
+      "industry": "Telecommunications",
+      "state": "pending"
+    },
+    {
+      "wave": 7,
+      "date": "2027-01-02",
+      "industry": "Cross-industry reconciliation and assurance",
+      "state": "pending"
+    }
+  ],
+  "next_wave": 2,
+  "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment."
+}
