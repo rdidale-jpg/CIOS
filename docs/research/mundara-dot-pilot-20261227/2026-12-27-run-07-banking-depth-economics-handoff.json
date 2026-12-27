@@ -1,0 +1,32 @@
+{
+  "type": "P6.1 taxonomy contribution / non-additivity note",
+  "existing_taxonomy_ref": "cios/applications/flora/mundara_p6_taxonomy.py, main 8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "controls": "P6.1 ONS WGDP exact series and held query-bearing workbook unchanged; no new macro weight, no Source mutation. P6.2 remains separate.",
+  "observations": [
+    {
+      "ref": "DOT07-STAR-01",
+      "reason": "Registered SIC 64191 bank vs 62090 other IT service activities; supports functional distinction between banking deposit/lending and SaaS enabling role. A SIC code is not a monetary allocation.",
+      "candidate": "retain Banking/financial services and Technology cross-ecosystem role links, no second additive profile or statistical partition"
+    },
+    {
+      "refs": [
+        "DOT07-STAR-H01",
+        "DOT07-STAR-H02",
+        "DOT07-STAR-H03"
+      ],
+      "reason": "Held legal financial statements explicitly have intercompany and scope overlap; no Group turnover duplication or additive GVA; legal UK entity has international activity.",
+      "candidate": "held ownership/dependency only, explicitly no weight"
+    },
+    {
+      "refs": [
+        "DOT07-NWG-01",
+        "DOT07-NBS-02",
+        "DOT07-BUK-01",
+        "DOT07-STAR-06"
+      ],
+      "reason": "Management segment results, member value estimate, legal accounts and bank liquidity are enterprise operating economics at unlike bases, not UK gross value added.",
+      "candidate": "separate enterprise Landscape visual; no macro assignment"
+    }
+  ],
+  "pending": "Retain Wave1 alternate ONS clean-locator weights as candidate already reviewed in P6.1; do not reopen workbook hold. GSI distinct UK-incorporated worldwide scope remains held separately from broader UK operations."
+}

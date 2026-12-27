@@ -1,0 +1,939 @@
+{
+  "standard": "Current main accepted Enterprise Twin Intelligence Production Contract v1.0; linked Enterprise Intelligence Standard v2 and industry stages are proposed review schedules, not new authority; factual families and completeness remain binding only per owner contract. The 28 rows are a decision-relative seven-field sample, not 31-family exhaustive assessment or maturity score. All marked applicable; absence/hold is unknown not inapplicability.",
+  "baseline": "P7.2 draft audit exact P7.1 deployed context + P7.3 draft gap plan; no present runtime or Source check. Lloyds and easyJet experience reference not Gold/full Twin.",
+  "profiles": [
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-identity_perimeter",
+      "domain_refs": [
+        "L01",
+        "L02",
+        "L04",
+        "I02"
+      ],
+      "requirement": "Identity, legal and reporting perimeter, ownership, purpose, footprint",
+      "applicable": true,
+      "before": "Wave1 BK-ENT-002, Group identity retained; legacy NatWest bank join quarantined. Group CEO known, no EPGL governance.",
+      "after": "New EPGL Board and group management perimeter; separate bank legal FCA return.",
+      "delta_refs": [
+        "DOT07-NWG-04",
+        "DOT07-NWG-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-04",
+        "DOT07-NWG-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Needs canonical mapping of Group vs bank and acquisitions/brands; scope workforce by geography, no unsupported ownership allocation.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape/Inside",
+      "proposed_accurate_visual_explanation": "Boundary map: show Group reporting segments separately from legal entity/control; link each scope with evidence drawer.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-economics",
+      "domain_refs": [
+        "L03",
+        "L05",
+        "L07",
+        "L09",
+        "L10",
+        "I03"
+      ],
+      "requirement": "Multi-period economics, reconciliations, stocks, flows, volumes",
+      "applicable": true,
+      "before": "Retained FY25/24 Group and typed H1 26/25 only; no complete operating division bridge.",
+      "after": "9m management segment income/expense/impairment/profit, segment stocks and workforce; wealth AUMA exact Q3 movement.",
+      "delta_refs": [
+        "DOT07-NWG-01",
+        "DOT07-NWG-02",
+        "DOT07-NWG-03"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-01",
+        "DOT07-NWG-02",
+        "DOT07-NWG-03"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "FY25/26 organic comparative excluding acquired perimeter and statutory legal-bank results; disclose internal allocations and AUMA definitions; no implied UK GVA.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape",
+      "proposed_accurate_visual_explanation": "Two period grouped bars or operating-profit waterfall, central items visible; separate AUMA stock/flow bridge.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-functions_and_flows",
+      "domain_refs": [
+        "I04",
+        "I05",
+        "I08",
+        "I09",
+        "I11",
+        "L04"
+      ],
+      "requirement": "Actual capabilities, customer/service flows, control and performance",
+      "applicable": true,
+      "before": "Typed finance and Tyl/Cora agenda exist; no quantified fraud triage or mortgage channel workflow.",
+      "after": "52k triage conversations, 36k linked customer proposition; current FCA firm-only service baseline.",
+      "delta_refs": [
+        "DOT07-NWG-05",
+        "DOT07-NWG-07",
+        "DOT07-NWG-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-05",
+        "DOT07-NWG-07",
+        "DOT07-NWG-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Routing/transfer control outcomes, actual handling time, unique users, repeat contacts, complaint product mix and incident rates, bank-vs-group flow attribution.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Customer question → mortgage hub / credit-card triage → specialist service; label only observed steps. Counts on separate lanes; evidence drill-down not a journey conversion funnel.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-leadership",
+      "domain_refs": [
+        "I01",
+        "I02",
+        "I03",
+        "F08"
+      ],
+      "requirement": "Leadership, organisation, accountability, workforce",
+      "applicable": true,
+      "before": "Group CEO prior; dated programme roles historical.",
+      "after": "Group named business/CIO roles and EPGL Board from July; employee FTE series by reporting segment.",
+      "delta_refs": [
+        "DOT07-NWG-04",
+        "DOT07-NWG-02"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-04",
+        "DOT07-NWG-02"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Programme delivery/accountability, risk control thresholds, business unit workforce geography and role mix, no current delegated mandate.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Named role map, date/identity labels; no inferred reporting line.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-technology",
+      "domain_refs": [
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I12",
+        "F07"
+      ],
+      "requirement": "Systems, infrastructure, data and estates; dependencies and resilience",
+      "applicable": true,
+      "before": "OpenAI, IBM, AWS/Accenture, ServiceNow and Tyl documented scoped retained; no adoption outcome.",
+      "after": "GenAI-enabled journey count and conversation handling plus triage reach; no inferred provider attribution.",
+      "delta_refs": [
+        "DOT07-NWG-05",
+        "DOT07-NWG-06"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-05",
+        "DOT07-NWG-06"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Critical application/hosting/workloads, data lineage, failover and escalation control, FTE hours/quality denominator; supplier role separately verified.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Evidence-backed capability links only; no comprehensive cloud architecture graphic.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-counterparties",
+      "domain_refs": [
+        "I10",
+        "L04",
+        "L09",
+        "F03",
+        "F04"
+      ],
+      "requirement": "Counterparties, supplier/customer/contract role, scope and state",
+      "applicable": true,
+      "before": "Retained OpenAI, IBM/Cora and AWS/Accenture etc; Cognizant Tyl role.",
+      "after": "Retained known programmes remain separate; new EPGL management and retail metrics do not identify new supplier or buyer.",
+      "delta_refs": [
+        "DOT07-NWG-04",
+        "DOT07-NWG-05"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-04",
+        "DOT07-NWG-05"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Actual contract/expiry state and current critical supplier/accountable unit; no unproven procurement or customer names; no new relationship admission.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Use retained exact programme cards if still eligible; map role-state links, suppress unknown edge.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "NatWest Group",
+      "route": "/mundara/uk/banking/natwest",
+      "field_id": "NWG-strategy_and_forces",
+      "domain_refs": [
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "I11",
+        "I12",
+        "F01",
+        "F02",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "requirement": "Dated strategy, external driver/exposure, mechanism, outcomes and uncertainties",
+      "applicable": true,
+      "before": "Prior growth/wealth acquisition and AI initiatives; no attributable outcomes.",
+      "after": "Wealth income/expenses/AUMA post-acquisition, Cora workload and legal-bank complaints provide testable mechanism baselines.",
+      "delta_refs": [
+        "DOT07-NWG-03",
+        "DOT07-NWG-05",
+        "DOT07-NWG-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NWG-03",
+        "DOT07-NWG-05",
+        "DOT07-NWG-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Disaggregate acquisitions vs market/organic change; verified governance and outcome trends; regulatory and market exposure evidence before PESTLE/SWOT; no commercial intent.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Forces",
+      "proposed_accurate_visual_explanation": "Dated acquisition → first full quarter → measurable balance/flow; label management attribution and alternative explanations. No causal graphic from FCA total.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-identity_perimeter",
+      "domain_refs": [
+        "L01",
+        "L02",
+        "L04",
+        "I02"
+      ],
+      "requirement": "Identity, legal and reporting perimeter, ownership, purpose, footprint",
+      "applicable": true,
+      "before": "Retained mutual Group, Part VII legal transfer, separate Virgin brand/platform.",
+      "after": "Society & Virgin governance chair effective 16 July; preserve crosswalk, FCA legal society pre-transfer reporting interval.",
+      "delta_refs": [
+        "DOT07-NBS-05",
+        "DOT07-NBS-06",
+        "DOT07-NBS-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-05",
+        "DOT07-NBS-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Verify exact transferred/excluded businesses, member/brand/product eligibility and retained canonical linkage; no claim entire portfolio migrated.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape/Inside",
+      "proposed_accurate_visual_explanation": "Separate legal transfer and platform/brand states, effective dates.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-economics",
+      "domain_refs": [
+        "L03",
+        "L05",
+        "L07",
+        "L09",
+        "L10",
+        "I03"
+      ],
+      "requirement": "Multi-period economics, reconciliations, stocks, flows, volumes",
+      "applicable": true,
+      "before": "FY26/25 statutory and underlying reported, member shares; H1 headline lacked bridge.",
+      "after": "H1 statutory vs underlying PBT adjustments and member value decomposition; two point-in-time funding/lending/liquidity snapshots.",
+      "delta_refs": [
+        "DOT07-NBS-01",
+        "DOT07-NBS-02",
+        "DOT07-NBS-04"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-01",
+        "DOT07-NBS-02",
+        "DOT07-NBS-04"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Three-period comparable segment margin and cost allocation; gross/net bridge; member/nonmember funding shares after Part VII.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape",
+      "proposed_accurate_visual_explanation": "PBT bridge with rewards and adjustment labels, separate member-value bars, two dated stock panels; no comparison of average LCR with spot.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-functions_and_flows",
+      "domain_refs": [
+        "I04",
+        "I05",
+        "I08",
+        "I09",
+        "I11",
+        "L04"
+      ],
+      "requirement": "Actual capabilities, customer/service flows, control and performance",
+      "applicable": true,
+      "before": "Migration commenced, 18m legacy Nationwide accounts not Virgin; selected branch co-service context.",
+      "after": "No new product-level migrated denominator; FCA firm baseline verified and bound pre-transfer; integration expense increased.",
+      "delta_refs": [
+        "DOT07-NBS-06",
+        "DOT07-NBS-FCA",
+        "DOT07-NBS-03"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-FCA",
+        "DOT07-NBS-03"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Product-by-product count and exposure, migration failure rates, continuity and complaint baseline after transfer; no causal linkage.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Legal transfer → legacy Nationwide migration (prior 18m accounts) → Virgin product migration → selected branch pilot with labels. No progress-percentage bar.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-leadership",
+      "domain_refs": [
+        "I01",
+        "I02",
+        "I03",
+        "F08"
+      ],
+      "requirement": "Leadership, organisation, accountability, workforce",
+      "applicable": true,
+      "before": "Dame Debbie Crosbie, IMO known.",
+      "after": "Dated dual Chair role and named Group accountable executive functions.",
+      "delta_refs": [
+        "DOT07-NBS-05"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-05"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Named migration owner/decision gates and member service accountabilities; board appointment not budget or procurement authority.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Group governance roles, boundary to brand/product; no organisational chart without edges.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-technology",
+      "domain_refs": [
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I12",
+        "F07"
+      ],
+      "requirement": "Systems, infrastructure, data and estates; dependencies and resilience",
+      "applicable": true,
+      "before": "Retained Form3/AWS/Accenture, Microsoft/IBM/Oracle etc at specific historical scope.",
+      "after": "Core/data modernisation from interim already retained; cost and service context added; no current architecture inferred.",
+      "delta_refs": [
+        "DOT07-NBS-06",
+        "DOT07-NBS-03"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-03"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Critical dependency map, migrated product denominator, resilience/RTO-RPO and independent customer outcome; supplier contract status by workload.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Stage map; no invented system topology.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-counterparties",
+      "domain_refs": [
+        "I10",
+        "L04",
+        "L09",
+        "F03",
+        "F04"
+      ],
+      "requirement": "Counterparties, supplier/customer/contract role, scope and state",
+      "applicable": true,
+      "before": "Multiple retained supplier observations with one payments programme not three contracts.",
+      "after": "No genuinely new supplier contract or scope; group integration status and governance revalidated.",
+      "delta_refs": [
+        "DOT07-NBS-06",
+        "DOT07-NBS-05"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-05"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Verify extant awards, effective dates, delivered scope/renewal, customer or supplier ownership. Preserve prior Form3 equity separate.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Prior eligible programme cards only, distinguish provider role not deal value.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Nationwide Building Society",
+      "route": "/mundara/uk/banking/nationwide",
+      "field_id": "NBS-strategy_and_forces",
+      "domain_refs": [
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "I11",
+        "I12",
+        "F01",
+        "F02",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "requirement": "Dated strategy, external driver/exposure, mechanism, outcomes and uncertainties",
+      "applicable": true,
+      "before": "Integration is in flight with legal transfer completed; member benefit and controls gap.",
+      "after": "£78m integration spend vs £43m; lower admin spend, member benefit decomposition including changed eligible population; legal FCA baseline before transfer.",
+      "delta_refs": [
+        "DOT07-NBS-03",
+        "DOT07-NBS-02",
+        "DOT07-NBS-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-NBS-03",
+        "DOT07-NBS-02",
+        "DOT07-NBS-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Do not claim savings caused by migration; test next phase using published product cohorts, incidents and comparable complaints. F07 regulatory exposure/rule/mitigation must be assessed.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Forces",
+      "proposed_accurate_visual_explanation": "Separate spend trend and member benefit; timeline legal transfer and rollout; counter-case service continuity.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-identity_perimeter",
+      "domain_refs": [
+        "L01",
+        "L02",
+        "L04",
+        "I02"
+      ],
+      "requirement": "Identity, legal and reporting perimeter, ownership, purpose, footprint",
+      "applicable": true,
+      "before": "Broad Barclays route vs ring-fenced individual group, UK division/Partner Finance and global Markets held separate; BX dependency known.",
+      "after": "New two-period re-presented legal-group segment basis, named Board executive roles; FCA row non-joint legal firm.",
+      "delta_refs": [
+        "DOT07-BUK-01",
+        "DOT07-BUK-03",
+        "DOT07-BUK-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-01",
+        "DOT07-BUK-03",
+        "DOT07-BUK-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Need current legal→management segment bridge and scope of Barclays Partner Finance; no automatic adoption of UK division or broader Group.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape/Inside",
+      "proposed_accurate_visual_explanation": "Perimeter label on every financial panel; do not place Group/UK division/UK legal group in additive hierarchy.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-economics",
+      "domain_refs": [
+        "L03",
+        "L05",
+        "L07",
+        "L09",
+        "L10",
+        "I03"
+      ],
+      "requirement": "Multi-period economics, reconciliations, stocks, flows, volumes",
+      "applicable": true,
+      "before": "Retained annual legal totals and Q3 UK division; legal asset metric missing.",
+      "after": "Audited note 2 segment FY25/24 PBT bridge including central eliminations and assets; note4 fee mechanisms and workforce.",
+      "delta_refs": [
+        "DOT07-BUK-01",
+        "DOT07-BUK-02",
+        "DOT07-BUK-06"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-01",
+        "DOT07-BUK-02",
+        "DOT07-BUK-06"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Latest ring-fenced FY26/H1 comparable accounts, group/segment bridge, Tesco perimeter constant comparison and precise customer volume metrics.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape",
+      "proposed_accurate_visual_explanation": "Grouped operating profit/income by same re-presented segment; signed central expenses; legal assets snapshots separate.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-functions_and_flows",
+      "domain_refs": [
+        "I04",
+        "I05",
+        "I08",
+        "I09",
+        "I11",
+        "L04"
+      ],
+      "requirement": "Actual capabilities, customer/service flows, control and performance",
+      "applicable": true,
+      "before": "Retail/business roles and BX known, little measurable UK operating outcomes.",
+      "after": "Mortgage completions, channel opening-hour additions/transactional NPS and FCA legal-entity complaints.",
+      "delta_refs": [
+        "DOT07-BUK-04",
+        "DOT07-BUK-FCA",
+        "DOT07-BUK-06"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-04",
+        "DOT07-BUK-FCA",
+        "DOT07-BUK-06"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Mortgage applications-to-completions denominator, channel service controls, Tesco migration customer/product counts, service uptime.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Mortgage and savings customer flows with supported volume; branch availability separate; no inferred customer funnel.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-leadership",
+      "domain_refs": [
+        "I01",
+        "I02",
+        "I03",
+        "F08"
+      ],
+      "requirement": "Leadership, organisation, accountability, workforce",
+      "applicable": true,
+      "before": "UK leadership current verification pending.",
+      "after": "Annual report identifies Vim Maru and Claire Peel as legal entity Board roles; executive committee as resource allocator; workforce denominator.",
+      "delta_refs": [
+        "DOT07-BUK-03",
+        "DOT07-BUK-02"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-03",
+        "DOT07-BUK-02"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Verify December incumbency and named integration/technology/control owners; do not infer direct report from Group roles.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Dated Board roles and actual governance boundary.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-technology",
+      "domain_refs": [
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I12",
+        "F07"
+      ],
+      "requirement": "Systems, infrastructure, data and estates; dependencies and resilience",
+      "applicable": true,
+      "before": "BX shared service, group-level AI/deployment or Markets evidence; no ring-fenced legal workload.",
+      "after": "Retail channel design and transaction fee mechanisms support operating questions, no named UK deployment claim.",
+      "delta_refs": [
+        "DOT07-BUK-03",
+        "DOT07-BUK-04",
+        "DOT07-BUK-06"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-03",
+        "DOT07-BUK-04",
+        "DOT07-BUK-06"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Need UK-specific core/cloud/data and process inventory, control effectiveness and usage metrics. Global Markets Claude evidence explicitly outside ring-fenced scope.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "No infrastructure diagram until role-bound dependencies verified. Show BX shared-service conceptual question with provenance.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-counterparties",
+      "domain_refs": [
+        "I10",
+        "L04",
+        "L09",
+        "F03",
+        "F04"
+      ],
+      "requirement": "Counterparties, supplier/customer/contract role, scope and state",
+      "applicable": true,
+      "before": "Global supplier reports Microsoft/Claude/CGI/Komgo, legal scope unbound.",
+      "after": "New named co-brand propositions Amazon and IAG Loyalty; not technology suppliers. Tesco acquisition integration state from 2025.",
+      "delta_refs": [
+        "DOT07-BUK-05"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-05"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Contractual roles/status/terms and buyer legal scope for core and supplier programmes. Group-level evidence stays contextual.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Co-brand relationship cards versus supplier cards, label as commercial proposition, not awards.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Barclays / Barclays Bank UK PLC",
+      "route": "/mundara/uk/banking/barclays",
+      "field_id": "BUK-strategy_and_forces",
+      "domain_refs": [
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "I11",
+        "I12",
+        "F01",
+        "F02",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "requirement": "Dated strategy, external driver/exposure, mechanism, outcomes and uncertainties",
+      "applicable": true,
+      "before": "Tesco integration and efficiency priorities but outcomes unquantified.",
+      "after": "Re-presented segment operating bridge, disclosed partial channel outputs and co-brand strategy, legal FCA complaints.",
+      "delta_refs": [
+        "DOT07-BUK-01",
+        "DOT07-BUK-04",
+        "DOT07-BUK-05",
+        "DOT07-BUK-FCA"
+      ],
+      "new_candidate_groups": [
+        "DOT07-BUK-01",
+        "DOT07-BUK-04",
+        "DOT07-BUK-05",
+        "DOT07-BUK-FCA"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Current integration milestone and cost attribution, retention/quality, regulation applicability; no demonstration of causation or open buying intent.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Forces",
+      "proposed_accurate_visual_explanation": "Two-period legal results juxtaposed with dated acquisition scope; visa/migration/timing unknown; no pressure score.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-identity_perimeter",
+      "domain_refs": [
+        "L01",
+        "L02",
+        "L04",
+        "I02"
+      ],
+      "requirement": "Identity, legal and reporting perimeter, ownership, purpose, footprint",
+      "applicable": true,
+      "before": "Existing canonical retained BK-ENT-005 Group and Bank/Engine broad identity; live detailed topics but no benchmark journey. No separate legal bank/Engine verified exact filing comparison.",
+      "after": "Clean registry Bank and Engine IDs/SIC. Held legally scoped filings distinguish individual company, Engine consolidated and SGHL Group; intermediate ownership chain.",
+      "delta_refs": [
+        "DOT07-STAR-01",
+        "DOT07-STAR-H01",
+        "DOT07-STAR-H03"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-01"
+      ],
+      "held_refs": [
+        "DOT07-STAR-H01",
+        "DOT07-STAR-H03"
+      ],
+      "remaining_missing_held_or_partial": "Identity owner must bind all independently incl. SFSSL/SIHL; query originals held; do not add new entities/routes. Further precise group boundaries, country footprint and effective source state.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape",
+      "proposed_accurate_visual_explanation": "Three separate scope panels, no stack or pie; withheld held legal-account content pending review.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-economics",
+      "domain_refs": [
+        "L03",
+        "L05",
+        "L07",
+        "L09",
+        "L10",
+        "I03"
+      ],
+      "requirement": "Multi-period economics, reconciliations, stocks, flows, volumes",
+      "applicable": true,
+      "before": "Prior retained group PBT/adjusted, mortgages, deposits, fee revenue, committed ARR.",
+      "after": "Revenue presentation restatement; liquidity and funding table, plus held Engine and Bank legal results; core profit directions differ by scope.",
+      "delta_refs": [
+        "DOT07-STAR-02",
+        "DOT07-STAR-03",
+        "DOT07-STAR-06",
+        "DOT07-STAR-H02",
+        "DOT07-STAR-H03"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-02",
+        "DOT07-STAR-06"
+      ],
+      "held_refs": [
+        "DOT07-STAR-H02",
+        "DOT07-STAR-H03"
+      ],
+      "remaining_missing_held_or_partial": "Reconcile SGHL consolidation and intercompany eliminations, share/service flows, precise fee growth difference 27.7% vs 24.5%; do not combine ARR or compare liquidity ratios on different bases.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Landscape",
+      "proposed_accurate_visual_explanation": "Candidate-only two-period Group metrics; separate LCR and funding mix; if holds resolve, independent panels for Bank standalone and Engine group with no adding.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-functions_and_flows",
+      "domain_refs": [
+        "I04",
+        "I05",
+        "I08",
+        "I09",
+        "I11",
+        "L04"
+      ],
+      "requirement": "Actual capabilities, customer/service flows, control and performance",
+      "applicable": true,
+      "before": "Bank digital service model, Engine potential and historic risk; no service-control current denominator.",
+      "after": "FCA actual firm closures, initial Canadian business client deployment; April SME openings increment.",
+      "delta_refs": [
+        "DOT07-STAR-FCA",
+        "DOT07-STAR-04",
+        "DOT07-STAR-07"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-FCA",
+        "DOT07-STAR-04",
+        "DOT07-STAR-07"
+      ],
+      "held_refs": [],
+      "remaining_missing_held_or_partial": "Actual absolute new accounts, unique users, complaint cohorts/post-remediation, API/service outage and uptime, customer migration denominator.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Banking app service lanes and software client rollout separately; exact stage label for Tangerine Business; no entire customer migration pie.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-leadership",
+      "domain_refs": [
+        "I01",
+        "I02",
+        "I03",
+        "F08"
+      ],
+      "requirement": "Leadership, organisation, accountability, workforce",
+      "applicable": true,
+      "before": "Group broad leadership and historic workforce/risk context.",
+      "after": "Issuer CEO/CFO named at results; Bank p143 signed by same two directors held; source-side Deloitte and Engine service role evidence.",
+      "delta_refs": [
+        "DOT07-STAR-07",
+        "DOT07-STAR-05",
+        "DOT07-STAR-H03"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-07",
+        "DOT07-STAR-05"
+      ],
+      "held_refs": [
+        "DOT07-STAR-H03"
+      ],
+      "remaining_missing_held_or_partial": "Current Bank CEO/CRO, Engine programme/product executive accountability and governance, workforce/service geography. 403 leadership path; no executive reporting line invented.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Names/date labels; no complete org chart.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-technology",
+      "domain_refs": [
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I12",
+        "F07"
+      ],
+      "requirement": "Systems, infrastructure, data and estates; dependencies and resilience",
+      "applicable": true,
+      "before": "Cloud-native core and general architecture, source role not proof of critical estate or workload.",
+      "after": "Buyer limited first deployment and joint SBS change state; held SFSSL platform ownership/Engine business roles.",
+      "delta_refs": [
+        "DOT07-STAR-04",
+        "DOT07-STAR-05",
+        "DOT07-STAR-H01"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-04",
+        "DOT07-STAR-05"
+      ],
+      "held_refs": [
+        "DOT07-STAR-H01"
+      ],
+      "remaining_missing_held_or_partial": "Cloud host, RTO/RPO, bank/client separation, security/resilience, contract dependency. No inference of all Engine clients sharing same architecture/location.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Evidence-qualified client deployment stages; no technology topology graphic while dependencies missing.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-counterparties",
+      "domain_refs": [
+        "I10",
+        "L04",
+        "L09",
+        "F03",
+        "F04"
+      ],
+      "requirement": "Counterparties, supplier/customer/contract role, scope and state",
+      "applicable": true,
+      "before": "Salt/AMP and signed Tangerine agreement retained, SBS identified.",
+      "after": "Buyer confirms limited Tangerine Business launch; Deloitte implementation participant in SBS joint notice; held SFSSL dependency.",
+      "delta_refs": [
+        "DOT07-STAR-04",
+        "DOT07-STAR-05",
+        "DOT07-STAR-H01"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-04",
+        "DOT07-STAR-05"
+      ],
+      "held_refs": [
+        "DOT07-STAR-H01"
+      ],
+      "remaining_missing_held_or_partial": "Full migration outcome, contractual workshare/terms, contemporary client state, licensed service and hosting boundaries; no entire Tangerine rollout claim.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Inside",
+      "proposed_accurate_visual_explanation": "Signed → limited product live → subsequent rollout unknown; separate customer/supplier lanes.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    },
+    {
+      "profile": "Starling Group",
+      "route": "/mundara/uk/banking/starling",
+      "field_id": "STAR-strategy_and_forces",
+      "domain_refs": [
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "I11",
+        "I12",
+        "F01",
+        "F02",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "requirement": "Dated strategy, external driver/exposure, mechanism, outcomes and uncertainties",
+      "applicable": true,
+      "before": "Prior financial crime notice and growth risk, group statement.",
+      "after": "Current measured FCA legal complaints and issuer April growth; held loss/recurring revenue and funding dependence add a material economic mechanism.",
+      "delta_refs": [
+        "DOT07-STAR-07",
+        "DOT07-STAR-08",
+        "DOT07-STAR-FCA",
+        "DOT07-STAR-H02",
+        "DOT07-STAR-H01"
+      ],
+      "new_candidate_groups": [
+        "DOT07-STAR-07",
+        "DOT07-STAR-FCA"
+      ],
+      "held_refs": [
+        "DOT07-STAR-H02",
+        "DOT07-STAR-H01"
+      ],
+      "remaining_missing_held_or_partial": "Independent regulator evidence of current remediation status; no causal attribution or sales signal; actual client benefits, £70m committed ARR conversion and capital flows pending.",
+      "current_state": "partial evidence; exact claim governance and independent review required. No whole-field completion.",
+      "existing_target_screen": "Forces",
+      "proposed_accurate_visual_explanation": "Timeline historical regulatory decision, later issuer reported growth, buyer launch; if held filings accepted draw loss/funding panels and explicit unknowns. No automatic commercial implication.",
+      "evidence_drilldown": "Reuse the native route and evidence owner; target a separate eligible observation with exact locator/date, scope and limitation; if withdrawn/conflicted suppress dependent graphic and show Unknown. No new route or UI in this commission."
+    }
+  ],
+  "remaining_crosscutting": [
+    "L01 legal lineage/ownership audit, L02 published mission at separate scopes, I03 workforce geography/skills, I07 critical infrastructure and resilience, I08 data governance, I09 estate detail, I10 complete material supplier/contract life cycle, I11 measurable outcomes and I12 change accountability remain applicable and incompletely evidenced.",
+    "L06-L10 strategy/targets/investments and F01-F10 independently scoped macro/industry/competition/exposure/scenarios with falsifiable evidence, counter-cases and unknowns need complete assessment; no general causal claim or score.",
+    "No count of admitted/eligible claim deltas, canonical connections or currently usable screens: zero new admissions, zero integration/render validation; existing retained owner evidence not re-certified."
+  ]
+}

@@ -9,7 +9,7 @@
     "full_Twin_research_candidates": 12
   },
   "progress": {
-    "existing_profiles_research_enriched": 102,
+    "existing_profiles_research_enriched": 103,
     "retained_non_route_candidates": 1,
     "new_completed_Twins": 0,
     "source_admissions": 0,
@@ -101,7 +101,34 @@
     "telecommunications_direct_original_attempts": 84,
     "telecommunications_direct_original_successes": 81,
     "telecommunications_P61_exact_rechecks": 2,
-    "telecommunications_source_admissions": 0
+    "telecommunications_source_admissions": 0,
+    "deep_partial_candidates_after_run_7": 65,
+    "wave7_run7": {
+      "existing_profiles_deep_partial_strengthened": 4,
+      "revisited_initial_profiles": 3,
+      "first_dot_enrichment_existing_route": 1,
+      "new_profile_names_or_routes": 0,
+      "full_Twins_certified": 0,
+      "new_Source_admissions": 0,
+      "role_level_only_new_profiles": 0,
+      "held_observation_groups": 3,
+      "new_candidate_observation_groups": 28,
+      "context_or_revalidation_groups": 4,
+      "retained_trace_rows": 92,
+      "unique_exact_pairs": 80,
+      "unique_current_pairs": 12,
+      "unique_noncurrent_or_unlisted_pairs": 68,
+      "claim_pointer_count": 76,
+      "all_bundled_lifecycle_rows_checked": 304,
+      "source_retrieval_attempts": 26,
+      "source_retrieval_ok": 23,
+      "field_rows": 28,
+      "arithmetic_checks": 43,
+      "cumulative_existing_profiles_enriched": 103,
+      "cumulative_initial_deep_partial_checkpoint": 63,
+      "deep_partial_unique_research_candidates_after_run": 65,
+      "benchmark_recheck_only": 1
+    }
   },
   "waves": [
     {
@@ -1779,18 +1806,136 @@
       "wave": 7,
       "date": null,
       "industry": "Cross-industry reconciliation and assurance",
-      "state": "pending",
+      "state": "iterative_gap_closure_in_progress; final_reconciliation_pending",
       "original_daily_plan_date": "2027-01-02",
-      "final_reconciliation_date": "2027-01-02"
+      "final_reconciliation_date": "2027-01-02",
+      "subruns": [
+        {
+          "run_index": 7,
+          "date": "2026-12-27",
+          "wave": 7,
+          "industry": "Banking depth gap closure; Aviation next",
+          "state": "research_delivered_review_pending",
+          "expected_parent": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
+          "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+          "counts": {
+            "existing_profiles_deep_partial_strengthened": 4,
+            "revisited_initial_profiles": 3,
+            "first_dot_enrichment_existing_route": 1,
+            "new_profile_names_or_routes": 0,
+            "full_Twins_certified": 0,
+            "new_Source_admissions": 0,
+            "role_level_only_new_profiles": 0,
+            "held_observation_groups": 3,
+            "new_candidate_observation_groups": 28,
+            "context_or_revalidation_groups": 4,
+            "retained_trace_rows": 92,
+            "unique_exact_pairs": 80,
+            "unique_current_pairs": 12,
+            "unique_noncurrent_or_unlisted_pairs": 68,
+            "claim_pointer_count": 76,
+            "all_bundled_lifecycle_rows_checked": 304,
+            "source_retrieval_attempts": 26,
+            "source_retrieval_ok": 23,
+            "field_rows": 28,
+            "arithmetic_checks": 43,
+            "cumulative_existing_profiles_enriched": 103,
+            "cumulative_initial_deep_partial_checkpoint": 63,
+            "deep_partial_unique_research_candidates_after_run": 65,
+            "benchmark_recheck_only": 1
+          },
+          "records": [
+            {
+              "name": "NatWest Group",
+              "existing_route_suffix": "banking/natwest",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT07-NWG-01",
+                "DOT07-NWG-02",
+                "DOT07-NWG-03",
+                "DOT07-NWG-04",
+                "DOT07-NWG-05",
+                "DOT07-NWG-06",
+                "DOT07-NWG-07",
+                "DOT07-NWG-FCA"
+              ],
+              "field_matrix": "2026-12-27-run-07-banking-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "Nationwide Building Society",
+              "existing_route_suffix": "banking/nationwide",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT07-NBS-01",
+                "DOT07-NBS-02",
+                "DOT07-NBS-03",
+                "DOT07-NBS-04",
+                "DOT07-NBS-05",
+                "DOT07-NBS-06",
+                "DOT07-NBS-FCA"
+              ],
+              "field_matrix": "2026-12-27-run-07-banking-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "Barclays / Barclays Bank UK PLC",
+              "existing_route_suffix": "banking/barclays",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT07-BUK-01",
+                "DOT07-BUK-02",
+                "DOT07-BUK-03",
+                "DOT07-BUK-04",
+                "DOT07-BUK-05",
+                "DOT07-BUK-06",
+                "DOT07-BUK-FCA"
+              ],
+              "field_matrix": "2026-12-27-run-07-banking-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "Starling Group",
+              "existing_route_suffix": "banking/starling",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": false,
+              "observation_ids": [
+                "DOT07-STAR-01",
+                "DOT07-STAR-02",
+                "DOT07-STAR-03",
+                "DOT07-STAR-04",
+                "DOT07-STAR-05",
+                "DOT07-STAR-06",
+                "DOT07-STAR-07",
+                "DOT07-STAR-08",
+                "DOT07-STAR-FCA",
+                "DOT07-STAR-H01",
+                "DOT07-STAR-H02",
+                "DOT07-STAR-H03"
+              ],
+              "field_matrix": "2026-12-27-run-07-banking-depth-field-gap-matrix.json"
+            }
+          ],
+          "artifacts": [
+            "2026-12-27-run-07-banking-depth-handover.md",
+            "2026-12-27-run-07-banking-depth-observations.json",
+            "2026-12-27-run-07-banking-depth-field-gap-matrix.json",
+            "2026-12-27-run-07-banking-depth-source-manifest.json",
+            "2026-12-27-run-07-banking-depth-retained-inventory.json",
+            "2026-12-27-run-07-banking-depth-economics-handoff.json"
+          ],
+          "next": "Continue Wave 7 Aviation BA, Heathrow and NATS next, then HSBC UK, Ryanair, Virgin Atlantic, Gatwick and highest-value recurring gaps; final independent reconciliation 2 January after last substantive run."
+        }
+      ]
     }
   ],
   "next_wave": 7,
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 6,
-  "latest_verified_main": "35408841f0fb64537da2b99d919034a3e9845993",
-  "branch_expected_parent": "5295d82d51063f4ca21617673583331d988e2912",
+  "run_index": 7,
+  "latest_verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "branch_expected_parent": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
   "run_history": [
     {
       "run_index": 1,
@@ -1859,6 +2004,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
       "prior_run_status": "18:00 run completed at 18:18:35; only current run active at opening; pre-publication ref, scheduler and non-force expected-head lease mandatory.",
       "capture_ledger": "2026-12-27-wave-06-telecommunications-source-manifest.json"
+    },
+    {
+      "run_index": 7,
+      "date": "2026-12-27",
+      "wave": 7,
+      "kind": "Banking depth gap closure; not a new industry wave",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
+      "main_verified": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
+      "prior_run_status": "Run 6 exact published head verified; scheduler lookup did not expose matching task/run; no competing ref movement at start; exact expected-head lease and pre/post scope checks required. Prior registers kept; no rebase.",
+      "capture_ledger": "2026-12-27-run-07-banking-depth-source-manifest.json"
     }
   ]
 }
