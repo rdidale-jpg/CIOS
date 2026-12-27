@@ -2,17 +2,33 @@
   "pilot": "Mundara seven-wave Dot research pilot",
   "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
   "first_wave": "2026-12-27",
-  "schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
+  "schedule": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
   "targets": {
     "existing_profiles": "36–60",
     "deep_profile_research_candidates": 24,
     "full_Twin_research_candidates": 12
   },
   "progress": {
-    "existing_profiles_research_enriched": 12,
+    "existing_profiles_research_enriched": 25,
     "retained_non_route_candidates": 1,
     "new_completed_Twins": 0,
-    "source_admissions": 0
+    "source_admissions": 0,
+    "aviation_existing_partial": 13,
+    "aviation_deep_partial_subset": 11,
+    "aviation_full_standard_review_priority": 2,
+    "aviation_additional_full_standard_review_candidate": 1,
+    "aviation_non_route_partial": 4,
+    "aviation_non_route_role_level": 1,
+    "aviation_held_relationship_only": 1,
+    "aviation_new_observation_groups": 71,
+    "aviation_nonheld_new_candidate_groups": 66,
+    "aviation_held_candidate_groups": 5,
+    "note": "Counts are research delivery not accepted intelligence. Deep research designations are not accepted full standard; no scalar fact count across heterogeneous pilots. Retained_non_route_candidates=1 LINK (Wave 1), separate from Wave 2 new partial/role reports.",
+    "aviation_retained_current_pins": 17,
+    "aviation_retained_conditional_pins": 7,
+    "aviation_source_capture_attempts": 51,
+    "aviation_eligible_admissions": 0,
+    "initial_pass_deep_partial_candidates": 14
   },
   "waves": [
     {
@@ -125,41 +141,369 @@
     },
     {
       "wave": 2,
-      "date": "2026-12-28",
+      "date": "2026-12-27",
+      "run_index": 2,
       "industry": "Commercial Aviation",
-      "state": "pending"
+      "state": "research_delivered_review_pending",
+      "verified_main": "47dc68823cbd3a90d14d5154158a3e5f21e9ea4a",
+      "expected_parent": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
+      "counts": {
+        "existing_partial": 13,
+        "deep_partial_subset": 11,
+        "full_Twin_qualifying": 0,
+        "priority_full_standard_review": 2,
+        "additional_review": 1,
+        "new_nonroute_partial": 4,
+        "role_only_nonroute": 1,
+        "held_reference_only": 1,
+        "retained_unique_bundle_current_pins": 17,
+        "retained_conditional_pins": 7,
+        "context_source_records": 19,
+        "context_unique_urls": 16,
+        "observation_groups": 71,
+        "nonheld_groups": 66,
+        "held_groups": 5,
+        "document_references": 42,
+        "readable_references": 38,
+        "economic_series": 9,
+        "source_admissions": 0,
+        "raw_attempts": 51,
+        "raw_success_nonconfidential": 47,
+        "p61_exact_candidate_matches": 7,
+        "recovered_unpublished_groups": 51,
+        "additional_original_observation_groups": 20
+      },
+      "records": [
+        {
+          "name": "easyJet",
+          "existing_route_suffix": "aviation/easyjet",
+          "maturity": "deep partial; priority full-standard review",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-EJ01",
+            "AV02-EJ02",
+            "AV02-EJ03",
+            "AV02-EJ04",
+            "AV02-EJ05",
+            "AV02-EJ06",
+            "AV02-EJ07"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "British Airways",
+          "existing_route_suffix": "aviation/british-airways",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-BA01",
+            "AV02-BA02",
+            "AV02-BA03",
+            "AV02-BA04",
+            "AV02-BA05",
+            "AV02-BA06"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Ryanair",
+          "existing_route_suffix": "aviation/ryanair",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-RY01",
+            "AV02-RY02",
+            "AV02-RY03",
+            "AV02-RY04"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Virgin Atlantic",
+          "existing_route_suffix": "aviation/virgin-atlantic",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-VA01",
+            "AV02-VA02",
+            "AV02-VA03"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Heathrow",
+          "existing_route_suffix": "aviation/heathrow",
+          "maturity": "deep partial; priority full-standard review",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-LHR01",
+            "AV02-LHR02",
+            "AV02-LHR03",
+            "AV02-LHR04",
+            "AV02-H801",
+            "AV02-H802",
+            "AV02-H803"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Gatwick",
+          "existing_route_suffix": "aviation/gatwick",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-LGW01",
+            "AV02-LGW02",
+            "AV02-LGW03",
+            "AV02-LGW04"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "MAG",
+          "existing_route_suffix": "aviation/mag",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-MAG01",
+            "AV02-MAG02",
+            "AV02-MAG03"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Stansted",
+          "existing_route_suffix": "aviation/london-stansted",
+          "maturity": "partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-STN01"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Luton",
+          "existing_route_suffix": "aviation/london-luton",
+          "maturity": "partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-LTN01",
+            "AV02-LTN02"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "NATS",
+          "existing_route_suffix": "aviation/nats",
+          "maturity": "deep partial; additional full-standard review candidate",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-NATS01",
+            "AV02-NATS02",
+            "AV02-NATS03"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Rolls-Royce Civil Aerospace",
+          "existing_route_suffix": "aviation/rolls-royce-civil-aerospace",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-RR01",
+            "AV02-RR02",
+            "AV02-RR03",
+            "AV02-RR04",
+            "AV02-RR05",
+            "AV02-RR06"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Menzies",
+          "existing_route_suffix": "aviation/menzies",
+          "maturity": "deep partial",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-MEN01",
+            "AV02-MEN02",
+            "AV02-MEN03",
+            "AV02-MEN04",
+            "AV02-MEN05",
+            "AV02-MEN06",
+            "AV02-MEN07"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "CAA",
+          "existing_route_suffix": "aviation/caa",
+          "maturity": "deep partial regulator",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-H801",
+            "AV02-H802",
+            "AV02-CAA01",
+            "AV02-CAA02",
+            "AV02-CAA03",
+            "AV02-CAA04",
+            "AV02-CAA05",
+            "AV02-CAA06"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Jet2",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route; existing issuer hold",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-JET01",
+            "AV02-JET02",
+            "AV02-MEN03"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Lufthansa Technik UK",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route candidate",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-LHT01",
+            "AV02-LHT02"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Air Charter Service",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route candidate",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-ACS01",
+            "AV02-ACS02"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "STS Aviation",
+          "existing_route_suffix": null,
+          "maturity": "role-level non-route candidate",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-STS01"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "Wizz Air",
+          "existing_route_suffix": null,
+          "maturity": "held; relationship reference only",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-MEN04"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        },
+        {
+          "name": "IAG Cargo",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route candidate",
+          "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+          "observation_ids": [
+            "AV02-CG01",
+            "AV02-CG02",
+            "AV02-CG03",
+            "AV02-CG04",
+            "AV02-CG05"
+          ],
+          "source_status": "research only; exact-source/claim review outstanding"
+        }
+      ],
+      "artifacts": [
+        "2026-12-27-wave-02-aviation-observations.json",
+        "2026-12-27-wave-02-aviation-retained-manifest.json",
+        "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+        "2026-12-27-wave-02-aviation-economic-candidates.json",
+        "2026-12-27-wave-02-aviation-economic-handoff.md",
+        "2026-12-27-wave-02-aviation-handover.md",
+        "2026-12-27-wave-02-aviation-capture-assurance.json"
+      ],
+      "governance_blockers": [
+        "Effective owned Source lifecycle not exposed; exact prior conditional pins and new claim review",
+        "Original bytes pinned for 38 enterprise sources; source-owner and independent claim review, some dates/precise scope unresolved; Gatwick prior/current SHA mismatch",
+        "Current ONS vintage confirmed by raw captures; generic methodology description issue, P6.1 named batch separate approval, workbook query-bearing hold remains",
+        "BA query-bearing and confidential prospectus held; Jet2/Wizz issuer holds; Menzies site matrix HTTP404; Birmingham URLs HTTP403",
+        "Accepted full-Twin schedule gaps remain; CAA CAP3276 original now available"
+      ],
+      "next_action": "Wave 3 Central Government; do not repeat Aviation initial pass.",
+      "original_daily_plan_date": "2026-12-28"
     },
     {
       "wave": 3,
-      "date": "2026-12-29",
+      "date": null,
       "industry": "Central Government",
-      "state": "pending"
+      "state": "pending",
+      "original_daily_plan_date": "2026-12-29"
     },
     {
       "wave": 4,
-      "date": "2026-12-30",
+      "date": null,
       "industry": "Energy & Utilities",
-      "state": "pending"
+      "state": "pending",
+      "original_daily_plan_date": "2026-12-30"
     },
     {
       "wave": 5,
-      "date": "2026-12-31",
+      "date": null,
       "industry": "Technology",
-      "state": "pending"
+      "state": "pending",
+      "original_daily_plan_date": "2026-12-31"
     },
     {
       "wave": 6,
-      "date": "2027-01-01",
+      "date": null,
       "industry": "Telecommunications",
-      "state": "pending"
+      "state": "pending",
+      "original_daily_plan_date": "2027-01-01"
     },
     {
       "wave": 7,
-      "date": "2027-01-02",
+      "date": null,
       "industry": "Cross-industry reconciliation and assurance",
-      "state": "pending"
+      "state": "pending",
+      "original_daily_plan_date": "2027-01-02",
+      "final_reconciliation_date": "2027-01-02"
     }
   ],
-  "next_wave": 2,
-  "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment."
+  "next_wave": 3,
+  "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
+  "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
+  "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
+  "run_index": 2,
+  "latest_verified_main": "47dc68823cbd3a90d14d5154158a3e5f21e9ea4a",
+  "branch_expected_parent": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
+  "run_history": [
+    {
+      "run_index": 1,
+      "date": "2026-12-27",
+      "wave": 1,
+      "kind": "manual kickoff",
+      "status": "research_delivered_review_pending",
+      "candidate_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7"
+    },
+    {
+      "run_index": 2,
+      "date": "2026-12-27",
+      "wave": 2,
+      "kind": "12:00 scheduled opportunity; recovery of unpublished 10:00 preparation",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
+      "main_verified": "47dc68823cbd3a90d14d5154158a3e5f21e9ea4a",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
+      "prior_run_status": "10:00 staged tree 4f76d76671f67cd82b8c4ee6eadd600727d9acdf existed without commit/ref movement; recovered and extended; not a completed prior run. Separate scheduler status not exposed; PR/register no concurrent branch changes.",
+      "capture_ledger": "2026-12-27-wave-02-aviation-capture-assurance.json"
+    }
+  ]
 }

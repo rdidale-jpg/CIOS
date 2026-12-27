@@ -1,0 +1,305 @@
+{
+  "as_of": "2026-12-27",
+  "run_index": 2,
+  "industry": "Commercial Aviation",
+  "authority": "research_candidate_only",
+  "scope": "13 existing route partial research enrichments (11 deep); 4 separately partial non-route candidates including held Jet2; 1 role-only, 1 held relationship reference. No full Twin.",
+  "profiles": [
+    {
+      "name": "easyJet",
+      "existing_route_suffix": "aviation/easyjet",
+      "maturity": "deep partial; priority full-standard review",
+      "scope": "Passenger airline and package holidays; group vs airline/holiday and UK operation not established",
+      "research_enrichment": "FY26 final results and retained H1, unit/cost model, ICC, disruption and maintenance; Microsoft, DHL, Lufthansa Technik Milan, BT, Expedia, Starlink identified at stated scope",
+      "observation_ids": [
+        "AV02-EJ01",
+        "AV02-EJ02",
+        "AV02-EJ03",
+        "AV02-EJ04",
+        "AV02-EJ05",
+        "AV02-EJ06",
+        "AV02-EJ07"
+      ],
+      "remaining_gaps": "FY26 exact original matches prior IE1 pin; resolve current Source owner status and audited annual accounts revision; reconcile 2025/2026 leadership, committee and legal entity boundaries; map UK geography, fleet ownership/lease; exact workflow/data estate and named current vendor terms/expiry, ownership transaction update; independently validate KPIs, R1.2 accepted fields and claim coverage.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "British Airways",
+      "existing_route_suffix": "aviation/british-airways",
+      "maturity": "deep partial",
+      "scope": "IAG FY25 operating-company vs BA plc FY24 consolidated group; worldwide, BA Holidays change in perimeter",
+      "research_enrichment": "Clean original IAG ESEF operating-company results plus BA FY24 statutory group accounts, unit/cost model, transformation and named Atlantic JV partner/Starlink programme. Query-bearing BA25 and restricted prospectus excluded.",
+      "observation_ids": [
+        "AV02-BA01",
+        "AV02-BA02",
+        "AV02-BA03",
+        "AV02-BA04",
+        "AV02-BA05",
+        "AV02-BA06"
+      ],
+      "remaining_gaps": "Obtain exact clean FY25 BA plc consolidated annual accounts, bridge perimeter to IAG operating company, current committee/leadership, UK route/cost/cargo splits, owned/leased fleet, digital operating architecture, supplier contract scope/terms, Source decisions.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Ryanair",
+      "existing_route_suffix": "aviation/ryanair",
+      "maturity": "deep partial",
+      "scope": "Global low-cost holding group vs regulated operating airlines and UK affiliate",
+      "research_enrichment": "Three-year financial mix and statutory bridge, current H1 economics, fleet/hedge/traffic outlook, CEO and Boeing roles; retained P59 traffic and results",
+      "observation_ids": [
+        "AV02-RY01",
+        "AV02-RY02",
+        "AV02-RY03",
+        "AV02-RY04"
+      ],
+      "remaining_gaps": "UK AOC / subsidiary and UK traffic allocation; fleet owned vs leased and actual delivery; direct channel tech, systems/security, airline leadership roles, airport contracts and specific terms; confirm annual report date and claim scopes.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Virgin Atlantic",
+      "existing_route_suffix": "aviation/virgin-atlantic",
+      "maturity": "deep partial",
+      "scope": "Long-haul airline and holiday business, distinct group interests",
+      "research_enrichment": "Revenue/ASK/reliability and engineering/fuel, fleet plans/constraints; named Disney/Universal partner mentions; existing P59 revenue/loss/traffic",
+      "observation_ids": [
+        "AV02-VA01",
+        "AV02-VA02",
+        "AV02-VA03"
+      ],
+      "remaining_gaps": "Exact annual report issue date and owner status; separate Virgin Atlantic Ltd from holding and holidays legal entities; shareholder/leadership, lease/financing, full cash and balance sheet, named route partners and technology suppliers/terms; check FY26 actual fleet.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Heathrow",
+      "existing_route_suffix": "aviation/heathrow",
+      "maturity": "deep partial; priority full-standard review",
+      "scope": "HAL legal operator vs SP and Heathrow Finance; CAA H8; UK operator revenue",
+      "research_enrichment": "Detailed aero/retail/other and financing, RAB single-till regulation, investment plan and prior Salesforce/Capgemini and Oracle workloads",
+      "observation_ids": [
+        "AV02-LHR01",
+        "AV02-LHR02",
+        "AV02-LHR03",
+        "AV02-LHR04",
+        "AV02-H801",
+        "AV02-H802",
+        "AV02-H803"
+      ],
+      "remaining_gaps": "Pin accounts and SP results; reconcile entity/legal financial bridge, leadership committees, retail concession model and unnamed concentration; exact pricing real/nominal, H8 final determination and third-runway status; current airport operations and digital estate, named commercial terms, original user/architect field-by-field review. H8 exact price basis 2024 CPIH and building blocks now verified; final determination still pending.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Gatwick",
+      "existing_route_suffix": "aviation/gatwick",
+      "maturity": "deep partial",
+      "scope": "Airport operator vs Ivy Holdco debt perimeter; northern runway permission",
+      "research_enrichment": "Revenue/cost, throughput and investor financing, time-based separation/rapid-exit taxiway, Jet2; prior P59 traffic/profit; retained Menzies Gatwick relationships separate.",
+      "observation_ids": [
+        "AV02-LGW01",
+        "AV02-LGW02",
+        "AV02-LGW03",
+        "AV02-LGW04"
+      ],
+      "remaining_gaps": "Audited legal accounts unavailable; financial table/currency and capex reconciliation, governance/owners and leadership, exact DCO conditions, current systems, airlines vs handling concessions, suppliers/expiry and actual movements. Direct FY25 web hash differs from prior P59; independent revision and lifecycle reconciliation required.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "MAG",
+      "existing_route_suffix": "aviation/mag",
+      "maturity": "deep partial",
+      "scope": "Multi-airport parent, CAVU international, distinct Stansted component",
+      "research_enrichment": "Annual and half-year revenue, profit and investments, passenger/cargo footprint and named carriers, Bahamian govt appointment and lounge model",
+      "observation_ids": [
+        "AV02-MAG01",
+        "AV02-MAG02",
+        "AV02-MAG03"
+      ],
+      "remaining_gaps": "Exact consolidated and individual airport accounts, revenue/cost/tariff mix, debt, ownership and leadership/accountability, tech stack, operators vs concessionaires, named suppliers and contract terms; CAVU lounge-count scope reconciliation; no MAG+Stansted duplication.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Stansted",
+      "existing_route_suffix": "aviation/london-stansted",
+      "maturity": "partial",
+      "scope": "MAG component, separately bounded airport",
+      "research_enrichment": "Operating volume and 43m investment / 51m permission ceilings; retained Farrans Skylinks award and capital delivery director",
+      "observation_ids": [
+        "AV02-STN01"
+      ],
+      "remaining_gaps": "Airport legal accounts, revenue and fee model, leadership and systems, passenger vs cargo mix, actual programme stage/contract amount and term; overlap MAG; no claim of delivered capacity.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Luton",
+      "existing_route_suffix": "aviation/london-luton",
+      "maturity": "partial",
+      "scope": "Aena/InfraBridge concession operator vs Luton Rising local authority owner",
+      "research_enrichment": "Traffic, Jet2 base and local supplier geography; retained DCO; leadership",
+      "observation_ids": [
+        "AV02-LTN01",
+        "AV02-LTN02"
+      ],
+      "remaining_gaps": "Operator and asset owner audited accounts, concession and control terms, methodology for £830m impact, local supplier identities and specific terms, capex delivery and IT estate; distinguish economic contribution from UK GVA.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "NATS",
+      "existing_route_suffix": "aviation/nats",
+      "maturity": "deep partial; additional full-standard review candidate",
+      "scope": "Consolidated Holdings; regulated NERL and separate Services",
+      "research_enrichment": "Revenue/service split, RAB, return, staff & capital, ATC voice/ERP, named airport transition; retained NR28 submission not approval",
+      "observation_ids": [
+        "AV02-NATS01",
+        "AV02-NATS02",
+        "AV02-NATS03"
+      ],
+      "remaining_gaps": "Exact NERL/Services published legal accounts, regulated charges & pension/APM definitions, CAA determinations and performance incident governance; leadership, infrastructure/data flows, voice/ERP vendors and delivery dates; source owner verify projection and accepted complete schedule.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Rolls-Royce Civil Aerospace",
+      "existing_route_suffix": "aviation/rolls-royce-civil-aerospace",
+      "maturity": "deep partial",
+      "scope": "Civil Aerospace segment within Holdings; global MRO, OE and LTSAs",
+      "research_enrichment": "Margin, flying hours and net LTSA balance, MRO capacity & named JV partners; Deloitte AiRR and Databricks engine analytics separate, Quantinuum research group boundary Detailed revenue timing/aftermarket LTSA economics, FY26 H1 operating cash and engine order/visit metrics, named Atlas Air/Delta/SAS orders, MRO and time-on-wing target.",
+      "observation_ids": [
+        "AV02-RR01",
+        "AV02-RR02",
+        "AV02-RR03",
+        "AV02-RR04",
+        "AV02-RR05",
+        "AV02-RR06"
+      ],
+      "remaining_gaps": "Complete Civil revenue/OE/service/return and cash origination, UK Derby capacity/output, segment vs group leadership, LTSAs scope/expiry, supplier/OEM operator frames, actual JV capacity vs plans; digital architecture/cyber and achieved outcomes.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Menzies",
+      "existing_route_suffix": "aviation/menzies",
+      "maturity": "deep partial",
+      "scope": "Global handler/fueller/cargo enabler, UK sites vs USA G2 integration",
+      "research_enrichment": "Global financial and operating model, amounts/service scale; Jet2 and Wizz named customer renewals; CIND pilot, easyJet/IndiGo/Air Canada/ExxonMobil role examples Site matrix specifically withheld after HTTP404; no matrix facts claimed.",
+      "observation_ids": [
+        "AV02-MEN01",
+        "AV02-MEN02",
+        "AV02-MEN03",
+        "AV02-MEN04",
+        "AV02-MEN05",
+        "AV02-MEN06",
+        "AV02-MEN07"
+      ],
+      "remaining_gaps": "UK entity/accounts and site-level economics, workforce/safety/supplier breakdown, governance and technology estate; exact contract chronology (source typo), no end date or value; confirm P510 Source status and UK station matrix; G2 integration US only.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "CAA",
+      "existing_route_suffix": "aviation/caa",
+      "maturity": "deep partial regulator",
+      "scope": "UK statutory Authority vs wider group and regulatory sector; charged functions, including space and En Route",
+      "research_enrichment": "CAP3276 clean direct PDF financials and functions, named leadership, customer modernisation, charging mechanism and current consultation; Heathrow H8 regulation.",
+      "observation_ids": [
+        "AV02-H801",
+        "AV02-H802",
+        "AV02-CAA01",
+        "AV02-CAA02",
+        "AV02-CAA03",
+        "AV02-CAA04",
+        "AV02-CAA05",
+        "AV02-CAA06"
+      ],
+      "remaining_gaps": "Exact Source decisions, statutory charge mechanism and final FY27/28 decision, oversight governance, workflows/interfaces, technology suppliers only where evidenced, nonaviation scope and segment eliminations; do not treat regulator as airline.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Jet2",
+      "existing_route_suffix": null,
+      "maturity": "partial non-route; existing issuer hold",
+      "scope": "Integrated UK-based airline and holiday model, global/operating scope",
+      "research_enrichment": "Issuer FY26 held; no facts promoted. Separate Menzies primary relationship, not proof of issuer admission.",
+      "observation_ids": [
+        "AV02-JET01",
+        "AV02-JET02",
+        "AV02-MEN03"
+      ],
+      "remaining_gaps": "Issuer source hold unresolved, verify exact original and canonical identity/route decision, company accounts/perimeter, leadership/technology, suppliers and contractual stages. Not a new route.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Lufthansa Technik UK",
+      "existing_route_suffix": null,
+      "maturity": "partial non-route candidate",
+      "scope": "UK Hayes landing gear engineering facility vs parent global MRO, Milan separately",
+      "research_enrichment": "Facility capacity, service and leadership plus parent economics; retained easyJet Milan contract not UK",
+      "observation_ids": [
+        "AV02-LHT01",
+        "AV02-LHT02"
+      ],
+      "remaining_gaps": "UK legal entity financials/sites, current customers/contract dates, staff, equipment/data estate, operating economics; dedup parent vs UK vs Milan; no new route or asserted contract.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Air Charter Service",
+      "existing_route_suffix": null,
+      "maturity": "partial non-route candidate",
+      "scope": "Broker/courier, not airline or airport; global legal group",
+      "research_enrichment": "Accounting revenue vs booking gross transaction value, revenue by brokerage/courier and asset geography",
+      "observation_ids": [
+        "AV02-ACS01",
+        "AV02-ACS02"
+      ],
+      "remaining_gaps": "Exact accounts note and legal identity confirmation, UK slice, customer/charter carrier identity, leadership, operations/tech, resilience and contract data; no route.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "STS Aviation",
+      "existing_route_suffix": null,
+      "maturity": "role-level non-route candidate",
+      "scope": "Independent MRO base maintenance",
+      "research_enrichment": "Named UK sites and capacity distinction",
+      "observation_ids": [
+        "AV02-STS01"
+      ],
+      "remaining_gaps": "UK entities, ownership, accounts, customers, leadership, systems, workforce, actual utilisation and dates. Role only; no route.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "Wizz Air",
+      "existing_route_suffix": null,
+      "maturity": "held; relationship reference only",
+      "scope": "Low-cost airline with existing issuer source hold",
+      "research_enrichment": "Menzies independent customer renewal reference only; not issuer profile or counted enrichment",
+      "observation_ids": [
+        "AV02-MEN04"
+      ],
+      "remaining_gaps": "Resolve exact issuer source eligibility; verify operating entity and contract chronology; no new route, no Wizz issuer economics.",
+      "status": "research only; exact-source/claim review outstanding"
+    },
+    {
+      "name": "IAG Cargo",
+      "existing_route_suffix": null,
+      "maturity": "partial non-route candidate",
+      "scope": "Global commercial cargo business, overlaps IAG and carrier economics; UK Heathrow handling role",
+      "research_enrichment": "FY25/H1 freight metrics and unresolved revenue discrepancy; named MASkargo and Qatar Airways Cargo roles; joint network programme and airway bill/tracking mechanism.",
+      "observation_ids": [
+        "AV02-CG01",
+        "AV02-CG02",
+        "AV02-CG03",
+        "AV02-CG04",
+        "AV02-CG05"
+      ],
+      "remaining_gaps": "Legal entity/ownership and audited accounts, UK site-level financial/volume split, gross vs consolidated revenue, workforce/geographic perimeter, governing leadership, actual contract terms/operating technology vendor/integration state; reconcile inconsistent network fleet scopes; no new route.",
+      "status": "research only; exact-source/claim review outstanding"
+    }
+  ],
+  "review_requirements": {
+    "standard": "Accepted Enterprise Twin Production v1.0 and Factual Contract govern; proposed Enterprise Intelligence Standard v2 is a gap diagnostic, not authority or a percentage denominator.",
+    "full_Twin": "No full-Twin eligibility asserted. Priority review easyJet and Heathrow, with NATS third; gaps in exact-source authority, applicable Landscape/Inside/Forces domains, operational models, ownership/scope, leadership, architecture and named contract facts prevent completeness. Perform accepted schedule field by field, no lowering standards.",
+    "missing_common": [
+      "Precisely scoped legal entity and geography; group/operating/regulated reporting boundaries",
+      "Exact Source owner decisions and current/withdrawn checks; direct original capture digest for successful originals does not independently establish acceptance or all claims",
+      "Applicable factual families, models and role-specific completions; specific operating model processes, information signals and data provenance",
+      "Leadership/remit dates, technology owners/interfaces and measured outcomes",
+      "Named commercial relationships with scope/stage/status/dated term only where documented; no buyer intentions, pipeline, unsupported opportunity or scoring",
+      "Independent economist, researcher and architect review including source reconciliation; no production action"
+    ]
+  }
+}
