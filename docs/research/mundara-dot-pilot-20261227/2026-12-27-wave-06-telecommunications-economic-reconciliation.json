@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-27",
+  "existing_P61_crosswalk": {
+    "J61": {
+      "weight_parts_per_thousand": 13.7,
+      "source_id": "onskzz5_exact",
+      "digest": "0927b54a51c468b422c429f4f7638905ec34002311d496ee07a6328996ce011f"
+    },
+    "J_total": {
+      "weight_parts_per_thousand": 65.8,
+      "status": "prior P6.1/P5 Technology retained exact recheck; no fresh capture this wave"
+    },
+    "total": {
+      "weight_parts_per_thousand": 1000,
+      "source_id": "onsl4pp",
+      "digest": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0"
+    },
+    "derived_geometry_J61_share_of_J_percent": 20.820668693009118,
+    "status": "existing clean series exact rechecked; no new eligibility, no currency GVA, no sum of overlapping industry areas"
+  },
+  "economic_partitions": [
+    {
+      "role": "Integrated MNO and fixed retail/enterprise",
+      "representative": [
+        "BT/EE",
+        "VodafoneThree",
+        "Virgin Media O2"
+      ],
+      "basis": "UK network/services; product/customer mix overlaps, not a SIC subclass measure"
+    },
+    {
+      "role": "Wholesale fixed access",
+      "representative": [
+        "Openreach CFU",
+        "CityFibre",
+        "nexfibre",
+        "Netomnia/Brsk",
+        "Hyperoptic",
+        "Community Fibre"
+      ],
+      "basis": "physical access network; RFS/passed/connected different; vertical overlap with retailers"
+    },
+    {
+      "role": "MVNO, retail ISP, wholesale aggregation",
+      "representative": [
+        "giffgaff",
+        "TalkTalk",
+        "PXC",
+        "YouFibre"
+      ],
+      "basis": "resale/aggregation; host revenue intra-sector overlap; activity code not proven"
+    },
+    {
+      "role": "Towers and neutral host",
+      "representative": [
+        "Cellnex UK",
+        "Cornerstone"
+      ],
+      "basis": "rental/shared infrastructure; legal entity activity classification owner/statistical review needed"
+    },
+    {
+      "role": "Equipment, software, cloud and professional services",
+      "representative": [
+        "Ericsson",
+        "Nokia",
+        "NVIDIA",
+        "Microsoft",
+        "ServiceNow",
+        "Equinix"
+      ],
+      "basis": "enable J61 but often other J/C/M activity; cross-link technology rather than assign J61 output"
+    },
+    {
+      "role": "Regulator/public intervention",
+      "representative": [
+        "Ofcom",
+        "CMA",
+        "BDUK",
+        "DCMS"
+      ],
+      "basis": "government/market rules, not telecom industry revenues; BDUK contract funding not sector GVA"
+    }
+  ],
+  "market_activity_metrics": [
+    "TEL6 observations Ofcom TMD Q2 2026; quarterly retail revenue and connections, no additive GVA",
+    "Ofcom Connected Nations 2026 PDF candidate held query, not admitted",
+    "No statistically defensible J61 finer shares in current research; do not split by company revenues, coverage or licences. DSIT digital 2024 GVA cross-scope from Wave 5 distinct."
+  ],
+  "workbook_hold": "Unchanged query-bearing original ONS workbook retained hold; no new workbook fetch, no ODS substitution, no Source admission."
+}

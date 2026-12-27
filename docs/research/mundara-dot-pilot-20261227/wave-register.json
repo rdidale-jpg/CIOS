@@ -9,7 +9,7 @@
     "full_Twin_research_candidates": 12
   },
   "progress": {
-    "existing_profiles_research_enriched": 93,
+    "existing_profiles_research_enriched": 102,
     "retained_non_route_candidates": 1,
     "new_completed_Twins": 0,
     "source_admissions": 0,
@@ -82,7 +82,26 @@
     "technology_foundation_providers_indexed": 80,
     "technology_source_manifest_records": 115,
     "technology_P61_exact_rechecks": 7,
-    "technology_source_admissions": 0
+    "technology_source_admissions": 0,
+    "telecommunications_existing_partial": 9,
+    "telecommunications_deep_partial_subset": 6,
+    "telecommunications_full_standard_review_priority": 4,
+    "telecommunications_non_route_partial": 5,
+    "telecommunications_non_route_deep_subset": 1,
+    "telecommunications_observation_groups": 81,
+    "telecommunications_nonheld_direct_original_new_element_groups": 60,
+    "telecommunications_held_groups": 2,
+    "telecommunications_context_revalidation_groups": 19,
+    "telecommunications_retained_TEL_evidence_records": 92,
+    "telecommunications_retained_TEL_relationships": 308,
+    "telecommunications_retained_TEL_memberships": 50,
+    "telecommunications_relevant_exact_current_pins": 12,
+    "telecommunications_conditional_pins": 5,
+    "telecommunications_retained_trace_rows": 24,
+    "telecommunications_direct_original_attempts": 84,
+    "telecommunications_direct_original_successes": 81,
+    "telecommunications_P61_exact_rechecks": 2,
+    "telecommunications_source_admissions": 0
   },
   "waves": [
     {
@@ -1585,10 +1604,176 @@
     },
     {
       "wave": 6,
-      "date": null,
+      "date": "2026-12-27",
       "industry": "Telecommunications",
-      "state": "pending",
-      "original_daily_plan_date": "2027-01-01"
+      "state": "research_delivered_review_pending",
+      "original_daily_plan_date": "2027-01-01",
+      "records": [
+        {
+          "name": "VodafoneThree",
+          "existing_route_suffix": "technology/vodafonethree",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TEL6-O001",
+            "TEL6-O002",
+            "TEL6-O003",
+            "TEL6-O004",
+            "TEL6-O005",
+            "TEL6-O006",
+            "TEL6-O007",
+            "TEL6-O008",
+            "TEL6-O009",
+            "TEL6-O010",
+            "TEL6-O011",
+            "TEL6-O012",
+            "TEL6-O013",
+            "TEL6-O014",
+            "TEL6-O015"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "CityFibre",
+          "existing_route_suffix": "technology/cityfibre",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TEL6-O016",
+            "TEL6-O017",
+            "TEL6-O018",
+            "TEL6-O019",
+            "TEL6-O020",
+            "TEL6-O021",
+            "TEL6-O022",
+            "TEL6-O023",
+            "TEL6-O024",
+            "TEL6-O025",
+            "TEL6-O026",
+            "TEL6-O027",
+            "TEL6-O028",
+            "TEL6-O029",
+            "TEL6-O030",
+            "TEL6-O031",
+            "TEL6-O032"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "BT Group",
+          "existing_route_suffix": "telecommunications/bt",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TEL6-O033",
+            "TEL6-O034",
+            "TEL6-O035",
+            "TEL6-O036",
+            "TEL6-O037",
+            "TEL6-O038",
+            "TEL6-O039",
+            "TEL6-O040",
+            "TEL6-O041"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "Virgin Media O2",
+          "existing_route_suffix": "technology/virgin-media-o2",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TEL6-O044",
+            "TEL6-O045",
+            "TEL6-O046",
+            "TEL6-O047",
+            "TEL6-O048",
+            "TEL6-O049",
+            "TEL6-O050",
+            "TEL6-O051"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "Cellnex UK",
+          "existing_route_suffix": "telecommunications/cellnex-uk",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TEL6-O056",
+            "TEL6-O057",
+            "TEL6-O058",
+            "TEL6-O059",
+            "TEL6-O060"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "nexfibre",
+          "existing_route_suffix": "telecommunications/nexfibre",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TEL6-O052",
+            "TEL6-O053",
+            "TEL6-O054",
+            "TEL6-O055"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "giffgaff",
+          "existing_route_suffix": "telecommunications/giffgaff",
+          "maturity": "partial",
+          "observation_ids": [
+            "TEL6-O061",
+            "TEL6-O062"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "TalkTalk",
+          "existing_route_suffix": "telecommunications/talktalk",
+          "maturity": "partial",
+          "observation_ids": [
+            "TEL6-O063",
+            "TEL6-O064",
+            "TEL6-O065"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        },
+        {
+          "name": "PlatformX Communications",
+          "existing_route_suffix": "telecommunications/pxc",
+          "maturity": "partial",
+          "observation_ids": [
+            "TEL6-O066",
+            "TEL6-O067",
+            "TEL6-O068"
+          ],
+          "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+          "source_status": "candidate only; identity, source-owner & accepted completeness review pending"
+        }
+      ],
+      "artifacts": [
+        "2026-12-27-wave-06-telecommunications-source-manifest.json",
+        "2026-12-27-wave-06-telecommunications-observations.json",
+        "2026-12-27-wave-06-telecommunications-retained-inventory.json",
+        "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+        "2026-12-27-wave-06-telecommunications-economic-reconciliation.json",
+        "2026-12-27-wave-06-telecommunications-economic-handoff.md",
+        "2026-12-27-wave-06-telecommunications-handover.md"
+      ],
+      "governance_blockers": [
+        "TEL-001 immutable candidate package lacks complete governed identity tuple; retained legacy candidate records not admitted and no opportunity/estimate replication.",
+        "Live effective Source lifecycle unavailable; exact bundled pins only within approved scoped observation; new captures candidates; Ofcom query-bearing PDF held; ONS workbook hold unchanged.",
+        "Identity/route hosting: VodafoneThree, CityFibre, VMO2 hosted under Technology route but telecoms ecosystem crosslinks, no double count. BT CFU vs agency/retail overlap; nonroute participants separately scoped.",
+        "Prior dates and accounting differences, planned versus completed transactions, comparable periods/currencies and customer/network overlaps unresolved as specified in observations/gaps.",
+        "No accepted full completeness proof, proposed v2 is not policy."
+      ],
+      "next_action": "Wave 7 cross-industry substantive gap-closure and reconciliation runs, not final until 2 Jan last opportunity; review exact retained Source/identity, first deepen highest-value core gaps without duplication."
     },
     {
       "wave": 7,
@@ -1599,13 +1784,13 @@
       "final_reconciliation_date": "2027-01-02"
     }
   ],
-  "next_wave": 6,
+  "next_wave": 7,
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 5,
-  "latest_verified_main": "c8d4d65f2eb019dcda2a61a0d98295c695c4c923",
-  "branch_expected_parent": "d0023f7b2a879d4bf51e11c0f81027da1a579c24",
+  "run_index": 6,
+  "latest_verified_main": "35408841f0fb64537da2b99d919034a3e9845993",
+  "branch_expected_parent": "5295d82d51063f4ca21617673583331d988e2912",
   "run_history": [
     {
       "run_index": 1,
@@ -1662,6 +1847,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
       "prior_run_status": "16:00 run completed at 16:23:53; 18:00 run only active both at opening and 18:16 pre-publication check; exact expected-head lease required before publication.",
       "capture_ledger": "2026-12-27-wave-05-technology-source-manifest.json"
+    },
+    {
+      "run_index": 6,
+      "date": "2026-12-27",
+      "wave": 6,
+      "kind": "20:00 scheduled opportunity",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "5295d82d51063f4ca21617673583331d988e2912",
+      "main_verified": "35408841f0fb64537da2b99d919034a3e9845993",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
+      "prior_run_status": "18:00 run completed at 18:18:35; only current run active at opening; pre-publication ref, scheduler and non-force expected-head lease mandatory.",
+      "capture_ledger": "2026-12-27-wave-06-telecommunications-source-manifest.json"
     }
   ]
 }

@@ -1,0 +1,2471 @@
+{
+  "as_of": "2026-12-27",
+  "classification_note": "Grouped factual observations of what primary publishers reported; plans/estimates distinct from actuals. New-element means newly extracted/current update relative to retained inspected records, not new canonical intelligence. Same transaction in multiple subjects linked not summed. Held groups excluded from eligible counts.",
+  "count_by_novelty": {
+    "new_element": 60,
+    "retained_revalidation": 19,
+    "held": 2
+  },
+  "records": [
+    {
+      "id": "TEL6-O001",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+      "retrieved_at": "2026-12-27T20:02:08.487831+00:00",
+      "section": "Table 12 UK segment results, H1",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Revenue and adjusted EBITDA after leases rose on reported basis; UK segment service revenue organic growth was much smaller.",
+      "metrics": {
+        "unit": "EUR million unless %",
+        "periods": [
+          "H1 FY27",
+          "H1 FY26"
+        ],
+        "revenue": [
+          4858,
+          4409
+        ],
+        "service_revenue": [
+          4040,
+          3664
+        ],
+        "adjusted_EBITDAaL": [
+          984,
+          884
+        ],
+        "margin_percent": [
+          20.3,
+          20.0
+        ],
+        "capital_additions": [
+          667,
+          562
+        ],
+        "organic_service_growth_percent": 0.9,
+        "reported_service_growth_percent": 10.3
+      },
+      "limitations": "Three consolidated from merger in 2025; prior half-year not like-for-like. Group reporting EUR not UK legal entity or UK GVA.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-10",
+      "publisher": "Vodafone Group plc / SEC",
+      "reporting_period": "6 months to 30 Sep 2026 and comparatives",
+      "scope": "UK segment; not UK legal subsidiary statements",
+      "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O002",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+      "retrieved_at": "2026-12-27T20:02:08.487831+00:00",
+      "section": "Table 12 UK, service revenue by category",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Mobile, fixed and business service series identify the operating mix; Business is a customer lens, not a third additive product line.",
+      "metrics": {
+        "unit": "EUR million",
+        "periods": [
+          "H1 FY27",
+          "H1 FY26"
+        ],
+        "mobile": [
+          3212,
+          2862
+        ],
+        "fixed": [
+          828,
+          802
+        ],
+        "business": [
+          1070,
+          1058
+        ],
+        "organic_mobile_growth_pct": 0,
+        "organic_fixed_growth_pct": 4.8,
+        "organic_business_growth_pct": -0.2
+      },
+      "limitations": "Business overlaps mobile/fixed; do not sum.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-10",
+      "publisher": "Vodafone Group plc / SEC",
+      "reporting_period": "6 months to 30 Sep 2026 and comparatives",
+      "scope": "UK segment; not UK legal subsidiary statements",
+      "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O003",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+      "retrieved_at": "2026-12-27T20:02:08.487831+00:00",
+      "section": "Table 12, quarterly service revenue",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Q2 growth exceeded Q1 organically even as reported comparisons normalised.",
+      "metrics": {
+        "unit": "EUR million",
+        "Q2_FY27_FY26": [
+          2052,
+          2018
+        ],
+        "Q1_FY27_FY26": [
+          1988,
+          1646
+        ],
+        "organic_Q2_pct": 1.2,
+        "organic_Q1_pct": 0.6
+      },
+      "limitations": "Merger perimeter difference; not standalone statutory accounts.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-10",
+      "publisher": "Vodafone Group plc / SEC",
+      "reporting_period": "6 months to 30 Sep 2026 and comparatives",
+      "scope": "UK segment; not UK legal subsidiary statements",
+      "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O004",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtcomplete",
+      "source_url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-takes-full-ownership-of-vodafonethree",
+      "retrieved_at": "2026-12-27T20:05:49.520804+00:00",
+      "section": "Announcement body",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Vodafone completed acquisition of remaining 49% for £4.3bn; VodafoneThree is wholly Vodafone owned.",
+      "metrics": {
+        "stake_percent": 49,
+        "consideration_GBP_m": 4300
+      },
+      "limitations": "Agreement in May not completion; prior TEL ownership already resolved.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [
+        "EV-VT-OWN26",
+        "EV-VT-OWN-COMPLETE26",
+        "CR-001"
+      ],
+      "document_date": "2026-07-30",
+      "publisher": "Vodafone Group plc",
+      "reporting_period": "completion July 2026",
+      "scope": "UK merged entity ownership",
+      "original_digest": "b11bed487ee2e681505e71941be83536c3e89e09cba81ce2be71599828250dea",
+      "legacy_same_locator_ids": [
+        "EV-VT-OWN-COMPLETE26"
+      ]
+    },
+    {
+      "id": "TEL6-O005",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+      "retrieved_at": "2026-12-27T20:02:08.487831+00:00",
+      "section": "Note 18, transactions with non-controlling interests",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "SEC filing confirms the remaining ownership acquisition, recorded for £4.3bn / €5.019bn.",
+      "metrics": {
+        "GBP_m": 4300,
+        "EUR_m": 5019
+      },
+      "limitations": "Same transaction as July press announcement; not capex or new second acquisition.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [
+        "CR-001"
+      ],
+      "document_date": "2026-11-10",
+      "publisher": "Vodafone Group plc / SEC",
+      "reporting_period": "6 months to 30 Sep 2026 and comparatives",
+      "scope": "UK segment; not UK legal subsidiary statements",
+      "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O006",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtbriefpdf",
+      "source_url": "https://sharestudio-20-prod-assets.world-television.com/67063c8d282eac2b89515cf1/6a567a009ae410741f61cc54/6a568eb0c150521be2b379a2/resource/resource_6ac762398adb1d266ecaa0a4_VodafoneThree%20Investor%20Briefing.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.169204+00:00",
+      "section": "pp.1–2, speakers and operating model",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Max Taylor leads UK, Ahmed Essam European CEO, Margherita Della Valle group CEO; consumer multi-brand and Business (SME and public/private enterprise) lenses; security, sovereignty and AI proposition priorities.",
+      "metrics": {},
+      "limitations": "Named leadership at briefing date; not complete board or unit leadership; strategy statements not implementation proof.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-08",
+      "publisher": "Vodafone Group plc",
+      "reporting_period": "FY25 baseline; FY30/FY32 targets",
+      "scope": "VodafoneThree UK; management targets",
+      "original_digest": "397f82d66986d5f5f3a9ce995db4cbdfd7e19f85d77ae5aa03ac40aca4bfaf69",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O007",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtbriefpdf",
+      "source_url": "https://sharestudio-20-prod-assets.world-television.com/67063c8d282eac2b89515cf1/6a567a009ae410741f61cc54/6a568eb0c150521be2b379a2/resource/resource_6ac762398adb1d266ecaa0a4_VodafoneThree%20Investor%20Briefing.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.169204+00:00",
+      "section": "p.2 financial ambition and network investment",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Management increased synergy ambitions from prior £0.7bn annual FY30 to £0.8bn FY30 and £1bn FY32; £11bn network investment over ten years; FY25–32 EBITDAaL mid/high single-digit CAGR and FY32 OFCF more than triple FY25, ROCE above cost of capital.",
+      "metrics": {
+        "annual_synergy_GBP_m_FY30": 800,
+        "FY32": 1000,
+        "investment_GBP_bn_10yr": 11
+      },
+      "limitations": "Targets only; OFCF = EBITDAaL minus capital additions; ROCE includes goodwill; not savings achieved.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-08",
+      "publisher": "Vodafone Group plc",
+      "reporting_period": "FY25 baseline; FY30/FY32 targets",
+      "scope": "VodafoneThree UK; management targets",
+      "original_digest": "397f82d66986d5f5f3a9ce995db4cbdfd7e19f85d77ae5aa03ac40aca4bfaf69",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O008",
+      "enterprise": "VodafoneThree",
+      "source_id": "cmaVTannual",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6abb86324b347e3c7c99e917/Annual_Progress_Report_Year_1.pdf",
+      "retrieved_at": "2026-12-27T20:03:12.160824+00:00",
+      "section": "p.4 annual progress; p.6 network actions",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Submitted progress report records 103.26% of first-year site target, nearly 15,000 Three sites with 2x20MHz 1800 MHz activated and more than 10,000 eMOCN sites completed.",
+      "metrics": {
+        "site_target_percent": 103.26,
+        "1800MHz_sites_approx": 15000,
+        "eMOCN_sites_more_than": 10000
+      },
+      "limitations": "Operator self-report to CMA; not independent certification of legal compliance or nationwide SA rollout.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-06-26",
+      "publisher": "VodafoneThree / CMA publication",
+      "reporting_period": "first merger commitments year",
+      "scope": "UK progress against commitments; operator submission",
+      "original_digest": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O009",
+      "enterprise": "VodafoneThree",
+      "source_id": "cmaVTannual",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6abb86324b347e3c7c99e917/Annual_Progress_Report_Year_1.pdf",
+      "retrieved_at": "2026-12-27T20:03:12.160824+00:00",
+      "section": "pp.7–8 coverage and download tables",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Operator reported Vodafone 5G population coverage 67.38% vs 63.43%, Three 75.75% vs 71.56%; geography much lower. NetCheck average maximum available download differs by network.",
+      "metrics": {
+        "unit": "percent; Mbps for speeds",
+        "Vodafone_population": [
+          67.38,
+          63.43
+        ],
+        "Three_population": [
+          75.75,
+          71.56
+        ],
+        "Vodafone_geographic": [
+          16.62,
+          15.87
+        ],
+        "Three_geographic": [
+          26.4,
+          23.09
+        ],
+        "Three_Mbps": 226,
+        "Vodafone_Mbps": 173
+      },
+      "limitations": "Legacy network-specific denominators, not summed; not user experience or 5G SA universal coverage.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-06-26",
+      "publisher": "VodafoneThree / CMA publication",
+      "reporting_period": "first merger commitments year",
+      "scope": "UK progress against commitments; operator submission",
+      "original_digest": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O010",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtmocn",
+      "source_url": "https://www.vodafonethree.com/world-first-network-upgrade-emocn/",
+      "retrieved_at": "2026-12-27T20:02:08.488561+00:00",
+      "section": "Announcement body",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "eMOCN integration milestone exceeded 10,000 sites, operator estimated fastest 5G accessible to 50m people (71% population), up to 28.6m customers automatically gaining integrated technology access.",
+      "metrics": {
+        "site_count_more_than": 10000,
+        "customers_up_to_m": 28.6,
+        "population_est_m": 50,
+        "population_pct": 71
+      },
+      "limitations": "Issuer estimate, distinct from annual report coverage definitions; retained milestone context.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-05-26",
+      "publisher": "VodafoneThree",
+      "reporting_period": "network status May 2026",
+      "scope": "combined UK network",
+      "original_digest": "4d8fdfc98931447dae2305a629ce1ac7fc90ea8d44f38a89831d65621f79f824",
+      "legacy_same_locator_ids": [
+        "EV-W5-VODAFONETHREE-MOCN"
+      ]
+    },
+    {
+      "id": "TEL6-O011",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtdeal",
+      "source_url": "https://www.vodafonethree.com/multibillion-pound-investment-deals-signed-to-build-uk-best-network/",
+      "retrieved_at": "2026-12-27T20:02:08.489132+00:00",
+      "section": "Contract announcement: Ericsson / Nokia paragraphs",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Two named suppliers: Ericsson RAN and core for over 10,000 sites; Nokia approximately 7,000 RAN sites and part voice core; aggregate >£2bn.",
+      "metrics": {
+        "aggregate_GBP_bn_more_than": 2,
+        "Ericsson_sites_more_than": 10000,
+        "Nokia_sites_approx": 7000
+      },
+      "limitations": "Combined awards, no split price or new procurement; existing retained supplier relationship, revalidated.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2025-09-22",
+      "publisher": "VodafoneThree",
+      "reporting_period": "award announcement",
+      "scope": "two supplier contracts combined; UK network",
+      "original_digest": "e70e1d7002fd8999df1100bc3423b3d5911413c732feb2eb20b4b40a50ba0f72",
+      "legacy_same_locator_ids": [
+        "EV-VT-5GSA26"
+      ]
+    },
+    {
+      "id": "TEL6-O012",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtcore",
+      "source_url": "https://www.vodafonethree.com/ericsson-rollout-begins-5g-core-network/",
+      "retrieved_at": "2026-12-27T20:02:08.488947+00:00",
+      "section": "Rollout announcement, network core / slicing",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "New Ericsson mobile core deployment began, designed for 9 Tbps; limited-site performance slicing launched, nationwide critical slice planned 2027.",
+      "metrics": {
+        "design_capacity_Tbps": 9
+      },
+      "limitations": "Design capacity and future plan, not measured throughput or completed national deployment.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-09-17",
+      "publisher": "VodafoneThree",
+      "reporting_period": "rollout start",
+      "scope": "UK mobile core",
+      "original_digest": "deb94a1d8799682a604f16c08962dfc2be0343a4b81aba35de117c723e04a073",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O013",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtnokia",
+      "source_url": "https://www.vodafonethree.com/nokia-trial-ai-ran-nvidia-platform/",
+      "retrieved_at": "2026-12-27T20:02:08.489474+00:00",
+      "section": "Trial announcement body",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Nokia and VodafoneThree trialled AI-RAN on NVIDIA platform.",
+      "metrics": {},
+      "limitations": "Trial only; no scale, procurement or buyer intention inference.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-18",
+      "publisher": "VodafoneThree",
+      "reporting_period": "trial announcement",
+      "scope": "UK trial; no rollout inference",
+      "original_digest": "a594e6970001a8f03b8b755168c3b06a9ca5864fcc8d470eaff499f42e12ddb9",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O014",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtradio",
+      "source_url": "https://www.vodafonethree.com/rollout-ericsson-ai-ready-massive-mimo-radio-london/",
+      "retrieved_at": "2026-12-27T20:02:08.489839+00:00",
+      "section": "London deployment announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Ericsson AI-ready massive MIMO radio deployment in London adds a dated modernisation stage.",
+      "metrics": {},
+      "limitations": "Deployment announcement, not national completion or AI-RAN production evidence.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-04",
+      "publisher": "VodafoneThree",
+      "reporting_period": "rollout announcement",
+      "scope": "London",
+      "original_digest": "a8314a4697b3dcad10b238af827729a43a10c018b06c13f0868a3fa98d5d096c",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O015",
+      "enterprise": "VodafoneThree",
+      "source_id": "cmaVTclear",
+      "source_url": "https://www.gov.uk/government/news/cma-clears-vodafone-three-merger-subject-to-legally-binding-commitments",
+      "retrieved_at": "2026-12-27T20:03:14.408938+00:00",
+      "section": "Decision announcement; commitments",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Merger clearance imposed binding network investment and consumer/wholesale protection commitments.",
+      "metrics": {},
+      "limitations": "Legal commitment distinct from management target; retained regulatory context.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2024-12-05",
+      "publisher": "CMA",
+      "reporting_period": "decision",
+      "scope": "Vodafone/Three UK merger",
+      "original_digest": "d995762a7dc4895a2885570f95cac3f76a829a6f45582d9e3131117b9142d5cc",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O016",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "pp.4–6 directors, ownership and organisation",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "CFIH group perimeter and ownership: Connect Infrastructure Topco parent; controlling consortium Antin and Goldman Sachs West Street; other investors include Mubadala, Interogo and Newlight/PATRIZIA. Simon Holden became CEO in 2025; Nick Dunn CFO.",
+      "metrics": {},
+      "limitations": "Legal structure and role at account date; later financing proposals not shareholder completion.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O017",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "pp.7–9 strategic report and KPI table",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Wholesale-only infrastructure model; FY25 revenue and consumer revenue increased along with adjusted EBITDA and business revenue £30m.",
+      "metrics": {
+        "unit": "GBP million",
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "revenue": [
+          169.6,
+          133.9
+        ],
+        "consumer_revenue": [
+          113.8,
+          76.1
+        ],
+        "adjusted_EBITDA": [
+          29.2,
+          5.7
+        ],
+        "business_revenue_2025": 30
+      },
+      "limitations": "APM EBITDA not statutory operating profit. Preliminary January release differs; use audited comparative for candidate baseline.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O018",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "p.9 KPI table",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Network monetisation and quality measures: RFS, premises passed and cumulative customers are distinct.",
+      "metrics": {
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "connections_thousand": [
+          848,
+          518.2
+        ],
+        "net_adds_thousand": [
+          329.8,
+          181.2
+        ],
+        "RFS_m": [
+          4.5,
+          4.1
+        ],
+        "passed_m": [
+          4.7,
+          4.4
+        ],
+        "availability_pct_2025": 99.98,
+        "punctual_appointments_pct_2025": 99.8
+      },
+      "limitations": "RFS subset of passed; do not sum or interpret as national coverage.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O019",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "p.38 consolidated income statement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Adjusted EBITDA growth coexists with sizeable statutory loss and finance costs.",
+      "metrics": {
+        "unit": "GBP thousand",
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "revenue": [
+          169576,
+          133871
+        ],
+        "operating_loss": [
+          -207236,
+          -176687
+        ],
+        "pretax_loss": [
+          -545406,
+          -360487
+        ],
+        "net_loss": [
+          -530148,
+          -360487
+        ],
+        "finance_costs": [
+          393437,
+          279087
+        ]
+      },
+      "limitations": "Audited group statement; no inference of insolvency or GVA.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O020",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "p.39 consolidated statement of financial position",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Capital-intensive physical asset base and debt funding.",
+      "metrics": {
+        "unit": "GBP thousand",
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "PPE": [
+          4430725,
+          3915131
+        ],
+        "cash": [
+          139170,
+          85498
+        ],
+        "assets": [
+          5427024,
+          4759681
+        ],
+        "equity": [
+          1046024,
+          538275
+        ],
+        "noncurrent_loans": [
+          3808710,
+          3632287
+        ],
+        "current_loans_2024": 148327
+      },
+      "limitations": "Balance sheet stock, not annual economic contribution.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O021",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "p.41 consolidated cash flow",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Operating/investing cash outflows, cash interest and equity financing quantify investment-stage economics.",
+      "metrics": {
+        "unit": "GBP thousand",
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "operating_cashflow": [
+          -47938,
+          -109563
+        ],
+        "investing_cashflow": [
+          -550460,
+          -502192
+        ],
+        "PPE_purchases": [
+          530801,
+          423863
+        ],
+        "grants_received": [
+          96738,
+          34874
+        ],
+        "interest_paid": [
+          283883,
+          291571
+        ],
+        "share_proceeds": [
+          972000,
+          105000
+        ]
+      },
+      "limitations": "Cash flows, not revenue or GVA; grants not additive to contract amounts.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O022",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "p.32 going concern; auditor pp.34–35",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Material uncertainty related to going concern: covenant test 30 June 2027, sensitivity to penetration and SONIA; directors expect compliance in base case, auditor opinion not modified.",
+      "metrics": {},
+      "limitations": "Scenario and explicit uncertainty, no insolvency assertion; review subsequent financing.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O023",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "p.8 financing paragraph",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "£2.3bn financing package described over £500m equity, £960m committed expansion and over £800m accordion of which £300m committed. Shareholders GS, Antin, Mubadala and Interogo backed equity. Named lenders ABN AMRO, BBVA, Crédit Agricole CIB, ING, Intesa Sanpaolo IMI CIB, Lloyds, National Wealth Fund, NatWest, SEB and Société Générale.",
+      "metrics": {
+        "unit": "GBP million",
+        "package_announced": 2300,
+        "equity_more_than": 500,
+        "committed_expansion": 960,
+        "accordion_more_than": 800,
+        "accordion_committed": 300
+      },
+      "limitations": "Do not treat all facility capacity as drawable or spent, do not add overlapping components to capex.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O024",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "source_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "section": "pp.7–9 network/strategy",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Acquired Connexin/Connect Infraco infrastructure ~80k premises March 2025; Hull launched Nov 2025; Sky live July 2025; XGS-PON capability supports 10Gb technology.",
+      "metrics": {
+        "premises_approx": 80000,
+        "technology_capability_Gbps": 10
+      },
+      "limitations": "Acquisition footprint not separately additional to later consolidated passed count; technical capability not retail measured speed.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-30",
+      "publisher": "CityFibre Infrastructure Holdings Limited",
+      "reporting_period": "year ended 31 Dec 2025; 2024 comparative",
+      "scope": "CFIH consolidated group, company 08772997",
+      "original_digest": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O025",
+      "enterprise": "CityFibre",
+      "source_id": "cfh1",
+      "source_url": "https://cityfibre.com/news/cityfibre-delivering-strong-underlying-performance-as-it-moves-to-strengthen-its-capital-structure-and-prepares-for-acquisition-drive-2",
+      "retrieved_at": "2026-12-27T20:02:11.822687+00:00",
+      "section": "Nine-month performance table",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "First NINE months of 2026 vs first nine months 2025: revenue and adjusted EBITDA improvements, connections and RFS metrics; reported EBITDA growth uses unrounded figures.",
+      "metrics": {
+        "unit": "GBP million except connections/premises",
+        "periods": [
+          "9M2026",
+          "9M2025"
+        ],
+        "revenue": [
+          164,
+          120
+        ],
+        "consumer": [
+          127,
+          79
+        ],
+        "adjusted_EBITDA": [
+          60,
+          15
+        ],
+        "net_adds_thousand": [
+          260,
+          210
+        ],
+        "connections_thousand": [
+          1108,
+          729
+        ],
+        "passed_m": [
+          4.8,
+          4.7
+        ],
+        "RFS_m": [
+          4.6,
+          4.3
+        ],
+        "penetration_pct_more_than": 26
+      },
+      "limitations": "Unaudited; not half-year, annual or directly addable to FY25. Check exact penetration denominator; 290% reported vs rounded 300%.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-06",
+      "publisher": "CityFibre",
+      "reporting_period": "9 months ended 30 Sep 2026 and 2025",
+      "scope": "CityFibre management update; unaudited",
+      "original_digest": "b4e44678b77661cdb2c455cf4342579c91c84a1062bbf3e13cb593c794be2690",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O026",
+      "enterprise": "CityFibre",
+      "source_id": "cfh1",
+      "source_url": "https://cityfibre.com/news/cityfibre-delivering-strong-underlying-performance-as-it-moves-to-strengthen-its-capital-structure-and-prepares-for-acquisition-drive-2",
+      "retrieved_at": "2026-12-27T20:02:11.822687+00:00",
+      "section": "Capital structure discussion",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "New £900m equity proposal announced August 2026; lender discussions continued at October update.",
+      "metrics": {
+        "proposed_equity_GBP_m": 900
+      },
+      "limitations": "Proposal not completed financing; annualised run rate is not actual annual result.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-06",
+      "publisher": "CityFibre",
+      "reporting_period": "9 months ended 30 Sep 2026 and 2025",
+      "scope": "CityFibre management update; unaudited",
+      "original_digest": "b4e44678b77661cdb2c455cf4342579c91c84a1062bbf3e13cb593c794be2690",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O027",
+      "enterprise": "CityFibre",
+      "source_id": "cffy",
+      "source_url": "https://cityfibre.com/news/cityfibre-delivers-record-performance-in-2025",
+      "retrieved_at": "2026-12-27T20:02:11.856653+00:00",
+      "section": "Preliminary 2025 release vs cfacc audited KPI",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "January preliminary comparator EBITDA £5m and 480% growth differs from audited £5.7m and 412.3% (rounded) comparison.",
+      "metrics": {
+        "GBP_m_preliminary_2024": 5,
+        "GBP_m_audited_2024": 5.7
+      },
+      "limitations": "Reconcile by retaining both dated revisions; use audited comparative in financial candidate only. Legacy TEL source date mismatch unresolved.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-01-22",
+      "publisher": "CityFibre",
+      "reporting_period": "FY2025 preliminary",
+      "scope": "issuer preliminary KPI statement",
+      "original_digest": "e17a0fac9d7b7c5e4d086485583497ee5b489157029ec007ee66c3995c6891f4",
+      "legacy_same_locator_ids": [
+        "EV-CF-2025",
+        "EV-CITYFIBRE-FY25",
+        "EV-CITYFIBRE-FY25-W4"
+      ]
+    },
+    {
+      "id": "TEL6-O028",
+      "enterprise": "CityFibre",
+      "source_id": "cfenta",
+      "source_url": "https://cityfibre.com/news/cityfibre-agrees-strategic-sale-of-entanet-and-new-wholesale-partnership",
+      "retrieved_at": "2026-12-27T20:02:11.889790+00:00",
+      "section": "Transaction scope and status",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Agreed, subject to final approvals, sale of Entanet to Tom O’Hagan; off-network partners/services/assets/systems/support transfer; Entanet would become strategic CityFibre wholesale customer.",
+      "metrics": {},
+      "limitations": "Agreement, no completion asserted; role differs from subsidiary. Named counterparty not buyer opportunity.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-07-01",
+      "publisher": "CityFibre",
+      "reporting_period": "announced transaction and Q1 2026",
+      "scope": "CityFibre/Entanet; subject to approvals",
+      "original_digest": "9cf10ab62550e7da2edde95a4f942585dc81cd9459906504fa51cbe8b91f3694",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O029",
+      "enterprise": "CityFibre",
+      "source_id": "cfsky5",
+      "source_url": "https://cityfibre.com/news/sky-becomes-uks-fastest-major-broadband-provider-with-launch-of-new-5-gbps-full-fibre-speed-and-wifi-7-hub",
+      "retrieved_at": "2026-12-27T20:03:12.158352+00:00",
+      "section": "Service launch",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Sky offered multi-gig service through CityFibre network: 2.5 and 5 Gbps propositions.",
+      "metrics": {
+        "offered_Gbps": [
+          2.5,
+          5
+        ]
+      },
+      "limitations": "Product availability within service footprint; not measured broadband speed or all UK.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2025-07-09",
+      "publisher": "CityFibre",
+      "reporting_period": "launch",
+      "scope": "Sky service on CityFibre footprint",
+      "original_digest": "9d012e2b35be5a8db4e0ef229ed6584a547dbf779dc5e3ba8af4687060b8856c",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O030",
+      "enterprise": "CityFibre",
+      "source_id": "cf8",
+      "source_url": "https://cityfibre.com/news/cityfibre-launches-8-5gbps-across-uks-largest-wholesale-multi-gig-network",
+      "retrieved_at": "2026-12-27T20:03:12.159350+00:00",
+      "section": "Product launch",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Wholesale 8.5 Gbps product launched on CityFibre multi-gig network.",
+      "metrics": {
+        "advertised_Gbps": 8.5
+      },
+      "limitations": "Product marketing speed, not realised household rate.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-03-31",
+      "publisher": "CityFibre",
+      "reporting_period": "launch",
+      "scope": "UK CityFibre network product",
+      "original_digest": "a2a9fbe6b3d25b16a01988f9d8010a92df6cebac9a586d6a56ac4901b201f789",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O031",
+      "enterprise": "CityFibre",
+      "source_id": "bdcf",
+      "source_url": "https://www.gov.uk/guidance/project-gigabit-network-build-contract-bedfordshire-northamptonshire-and-milton-keynes",
+      "retrieved_at": "2026-12-27T20:03:14.729149+00:00",
+      "section": "Contract award and revised scope section",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "BDUK redesign May 2026 revised original £51m / ~25,000 premises to £19.8m / ~6,000 premises.",
+      "metrics": {
+        "GBP_m_original_revised": [
+          51,
+          19.8
+        ],
+        "premises_approx_original_revised": [
+          25000,
+          6000
+        ]
+      },
+      "limitations": "One revised intervention, not two awards; value not recognised revenue or GVA.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-23 (page update)",
+      "publisher": "Building Digital UK",
+      "reporting_period": "original 2024 award; May 2026 redesign",
+      "scope": "specific local intervention",
+      "original_digest": "a28a7465bad560bdc0fcc815b01cc2d36eeacc11cfd81ccc0e0a027495587857",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O032",
+      "enterprise": "CityFibre",
+      "source_id": "cfmillion",
+      "source_url": "https://cityfibre.com/news/cityfibre-hits-one-million-connections-nationwide",
+      "retrieved_at": "2026-12-27T20:05:49.549212+00:00",
+      "section": "Milestone announcement body",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "CityFibre announced one million customer connections June 2026.",
+      "metrics": {
+        "connections_m": 1
+      },
+      "limitations": "Already in retained research; milestone not year-end.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-06-03",
+      "publisher": "CityFibre",
+      "reporting_period": "milestone June 2026",
+      "scope": "CityFibre connections",
+      "original_digest": "c4948d60958be7f74ffbd5f5e3b121675fee7eff57e2bdfe997325741cb562d3",
+      "legacy_same_locator_ids": [
+        "EV-CITYFIBRE-1M-W4"
+      ]
+    },
+    {
+      "id": "TEL6-O033",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "H1 results financial highlights, statutory and adjusted tables",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Continuing-operation revenue, profit, cash generation and leverage quantified; International discontinued and comparatives re-presented.",
+      "metrics": {
+        "unit": "GBP million",
+        "periods": [
+          "H1 FY27",
+          "H1 FY26"
+        ],
+        "revenue": [
+          8753,
+          8700
+        ],
+        "PBT": [
+          1071,
+          956
+        ],
+        "PAT": [
+          835,
+          734
+        ],
+        "operating_cashflow": [
+          2567,
+          2868
+        ],
+        "capex": [
+          2282,
+          2390
+        ],
+        "adjusted_revenue": [
+          8750,
+          8696
+        ],
+        "adjusted_EBITDA": [
+          4097,
+          4060
+        ],
+        "normalised_FCF": [
+          236,
+          569
+        ],
+        "net_debt_Sep26_Mar26": [
+          21006,
+          19966
+        ]
+      },
+      "limitations": "Net debt stock comparator March 2026; group perimeter, not all UK-only; acquisitions after period excluded.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O034",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "Business unit results, adjusted revenue and EBITDA",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "CFU economics Consumer, Business and Openreach show intragroup eliminations.",
+      "metrics": {
+        "unit": "GBP million",
+        "periods": [
+          "H1 FY27",
+          "H1 FY26"
+        ],
+        "consumer_revenue": [
+          4783,
+          4684
+        ],
+        "business_revenue": [
+          2574,
+          2589
+        ],
+        "openreach_revenue": [
+          3160,
+          3131
+        ],
+        "intragroup_eliminations": [
+          -1773,
+          -1714
+        ],
+        "other_revenue": [
+          6,
+          6
+        ],
+        "consumer_EBITDA": [
+          1255,
+          1274
+        ],
+        "business_EBITDA": [
+          601,
+          647
+        ],
+        "openreach_EBITDA": [
+          2238,
+          2148
+        ],
+        "other_EBITDA": [
+          3,
+          -9
+        ],
+        "consumer_normalised_FCF": [
+          394,
+          540
+        ],
+        "business_normalised_FCF": [
+          -25,
+          164
+        ],
+        "openreach_normalised_FCF": [
+          247,
+          296
+        ],
+        "other_normalised_FCF": [
+          -380,
+          -431
+        ]
+      },
+      "limitations": "Do not add uneliminated CFUs to totals; CFU not Openreach Limited legal agency.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O035",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "Financial highlights / service revenue",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Adjusted service revenue £7,685m vs £7,726m.",
+      "metrics": {
+        "unit": "GBP million",
+        "H1_FY27_FY26": [
+          7685,
+          7726
+        ]
+      },
+      "limitations": "Previously scoped offline H1 finding exact bytes; no newly claimed admission.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [
+        "bt-h127-service-revenue"
+      ],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O036",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "Operational KPIs, Openreach / Consumer / Business",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Openreach 24.1m passed, 9.9m connected, take-up 41%; broadband lines fell 366k, ARPU £17.8 +7%. Consumer fibre 4.7m (+574k) and Business fibre 0.4m (+40k).",
+      "metrics": {
+        "passed_m": 24.1,
+        "connected_m": 9.9,
+        "takeup_pct": 41,
+        "broadband_lines_change_thousand": -366,
+        "ARPU_GBP": 17.8,
+        "consumer_fibre_m": 4.7,
+        "business_fibre_m": 0.4
+      },
+      "limitations": "Physical network and retail units overlap; October 10m milestone not September balance.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O037",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "Consumer operational highlights",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "5G+ population coverage 81% vs 73% March; converged customers 27.1% vs 25.9%.",
+      "metrics": {
+        "coverage_pct_Sep_Mar": [
+          81,
+          73
+        ],
+        "converged_pct_Sep_Mar": [
+          27.1,
+          25.9
+        ]
+      },
+      "limitations": "Company-defined population/consumer measures.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O038",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "Transformation and outlook",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Continuing operations target £3.5bn annualised gross savings (previous £3.7bn old perimeter), delivered £312m period, cumulative £1.7bn at £0.8bn cost; £3bn FCF target end-decade.",
+      "metrics": {
+        "GBP_m_annual_target": 3500,
+        "period_savings": 312,
+        "cumulative_savings": 1700,
+        "cumulative_cost": 800,
+        "FCF_target": 3000
+      },
+      "limitations": "Target not realised FCF; TalkTalk/PXC impacts excluded; gross savings are not net profit.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O039",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "source_url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "section": "Business narrative and announcements",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Named contract announcements MoJ, Cabinet Office, Scottish Water and Royal Mail; Microsoft security proposition and ServiceNow AIOps announcement.",
+      "metrics": {},
+      "limitations": "Amounts and named individual decision-makers unknown; proposition not implementation proof; historical ServiceNow relationship separately retained.",
+      "source_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "retained_context_ids": [],
+      "document_date": "2026-11-05",
+      "publisher": "BT Group plc",
+      "reporting_period": "6 months to 30 Sep 2026; restated/re-presented comparative",
+      "scope": "continuing operations group and management CFUs",
+      "original_digest": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O040",
+      "enterprise": "BT Group",
+      "source_id": "btbuy",
+      "source_url": "https://newsroom.bt.com/bt-group-has-acquired-talktalk-and-platformx-ensuring-continuity-of-service-for-millions-of-customers/",
+      "retrieved_at": "2026-12-27T20:02:12.050512+00:00",
+      "section": "Acquisition announcement and financial guidance",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "BT completed pre-pack acquisition 5 Oct: TalkTalk retail ~1.5m and PXC wholesale ~1m customers; combined trailing 12m revenue ~£1.2bn and loss-making; FY27 combined cash impact ~£400m.",
+      "metrics": {
+        "retail_customers_m_approx": 1.5,
+        "wholesale_customers_m_approx": 1,
+        "combined_TTM_revenue_GBP_m_approx": 1200,
+        "FY27_cash_impact_GBP_m_approx": 400
+      },
+      "limitations": "Combined perimeter including cash effects not purchase price; do not allocate to individual businesses or H1.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "shared_event_key": "BT-TT-PXC-ACQUISITION-20261005",
+      "document_date": "2026-10-05",
+      "publisher": "BT Group",
+      "reporting_period": "transaction completion and trailing 12 months",
+      "scope": "combined acquired businesses",
+      "original_digest": "ee710ffedb5e83c512e1ee861f9e20d6ac38b010e1c732652f81eef07e3b2ee6",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O041",
+      "enterprise": "BT Group",
+      "source_id": "btgov",
+      "source_url": "https://www.gov.uk/government/news/dcms-secretary-of-state-clears-bt-talktalk-deal-to-protect-lives-and-vital-services",
+      "retrieved_at": "2026-12-27T20:03:14.783713+00:00",
+      "section": "Secretary of State decision announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Public-interest clearance 16 Dec despite competition concerns identified in CMA inquiry; exceptional public-interest decision to maintain vital communications.",
+      "metrics": {},
+      "limitations": "Clearance does not erase adverse competition assessment; separate regulatory mechanism.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "shared_event_key": "BT-TT-PXC-DECISION-20261216",
+      "document_date": "2026-12-16",
+      "publisher": "DCMS",
+      "reporting_period": "public-interest clearance",
+      "scope": "UK acquisition decision",
+      "original_digest": "1e909789d76748b3e515315e09917ff05ac3d95190902165222aa3448673f783",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O042",
+      "enterprise": "Openreach (CFU / Limited boundary)",
+      "source_id": "oracc",
+      "source_url": "https://www.openreach.com/content/dam/openreach/openreach-dam-files/new-dam-(not-in-use-yet)/documents/regulatory-compliance/Openreach-Limited-annual-Accounts-2026-online.pdf",
+      "retrieved_at": "2026-12-27T20:05:49.500261+00:00",
+      "section": "Strategic report, legal remit; p.14 turnover; staff note",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Openreach Limited acts as employment/agency company for BT’s CFU, does not own network assets, recharges costs; nil profit/net assets. Turnover and year-end headcount distinguish legal entity from CFU.",
+      "metrics": {
+        "GBP_thousand_turnover_FY26_FY25": [
+          1731656,
+          1869508
+        ],
+        "year_end_employees_FY26_FY25": [
+          24170,
+          27017
+        ]
+      },
+      "limitations": "Do not add agency recharge to BT/CFU output; retained TEL dossier crosswalk, not separately counted route.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-23 (board approval)",
+      "publisher": "Openreach Limited",
+      "reporting_period": "year ended 31 Mar 2026; FY25 comparative",
+      "scope": "Openreach Limited legal agency entity, not Openreach CFU",
+      "original_digest": "ac16a1cb3c095e68738207440d2f57bf5932041ca4c32a2c9cf108b703dc283c",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O043",
+      "enterprise": "Openreach (CFU / Limited boundary)",
+      "source_id": "orreg",
+      "source_url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/statement-promoting-competition-and-investment-in-fibre-networks-telecoms-access-review-2026-31",
+      "retrieved_at": "2026-12-27T20:03:14.705433+00:00",
+      "section": "Statement and amendment dates",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Ofcom wholesale access regime from 1 Apr 2026 to 31 Mar 2031; statement 17 March, amended 13 May.",
+      "metrics": {},
+      "limitations": "Distinct regulatory framework, not contract value or specific derived price claim. Existing TEL Ofcom regime; exact new capture revalidation.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-03-17 (amended 2026-05-13)",
+      "publisher": "Ofcom",
+      "reporting_period": "1 Apr 2026–31 Mar 2031",
+      "scope": "UK fixed-access wholesale regulation",
+      "original_digest": "9aae694e151b635eacda6085226f8eead1330a222d7a093a858be2c1019b4135",
+      "legacy_same_locator_ids": [
+        "EV-OF-TAR26"
+      ]
+    },
+    {
+      "id": "TEL6-O044",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "section": "pp.2–4 earnings tables Q3",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Q3 consolidated revenue, service revenue and adjusted EBITDA; Daisy-adjusted changes identify comparable underlying trends.",
+      "metrics": {
+        "unit": "GBP million",
+        "revenue": 2426.7,
+        "service_revenue": 2036.7,
+        "adjusted_EBITDA": 995.2,
+        "Daisy_adjusted_yoy_pct": [
+          -5.7,
+          -3.5,
+          -2.6
+        ],
+        "reported_margin_pct_Q3_26_25": [
+          41,
+          39.8
+        ],
+        "legal_benefit_GBP_m": 25.4,
+        "sales_commission_change_GBP_m": 9.6
+      },
+      "limitations": "Daisy adjusted vs reported comparisons not interchangeable; legal benefit and accounting change not recurring segment growth.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-03",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Sep 2026 and comparatives",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "original_digest": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O045",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "section": "p.3 cash generation, debt and liquidity",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "EBITDAaL less P&E additions and adjusted FCF, cost and leverage basis.",
+      "metrics": {
+        "unit": "GBP million",
+        "EBITDAaL_less_PE": 401.4,
+        "adjusted_FCF": -197.3,
+        "swapped_cost_debt_pct": 5.3,
+        "covenant_leverage_x": 4.19,
+        "leverage_including_other_x": 5.56,
+        "undrawn_liquidity_GBP_m": 1378
+      },
+      "limitations": "APM definitions differ from BT/CF; no solvency inference.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-03",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Sep 2026 and comparatives",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "original_digest": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O046",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "section": "p.4 operating statistics",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "18.814m serviceable homes vs 16.2254m homes passed; fibre 9.4m includes nexfibre; 5G+ outdoor pop 86%.",
+      "metrics": {
+        "serviceable_m": 18.814,
+        "passed_m": 16.2254,
+        "fibre_m_including_nexfibre": 9.4,
+        "coverage_pct": 86
+      },
+      "limitations": "Partner network overlap; not additive to nexfibre or all UK.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-03",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Sep 2026 and comparatives",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "original_digest": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O047",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "section": "p.4 fixed operational metrics",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Consumer fixed and broadband customers, net decline and fixed ARPU.",
+      "metrics": {
+        "fixed_customers_m": 5.4813,
+        "broadband_m": 5.3958,
+        "fixed_net_adds_thousand": -23.3,
+        "ARPU_GBP_Q3_26_25": [
+          45.83,
+          48.24
+        ]
+      },
+      "limitations": "Broadband subset of fixed; consumer contract count not household unique.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-03",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Sep 2026 and comparatives",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "original_digest": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O048",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "section": "p.4 mobile operational metrics",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Contract, prepaid and IoT connections; wholesale and business are part of contract base.",
+      "metrics": {
+        "unit": "million connections",
+        "contract": 24.4403,
+        "consumer_contract": 12.4284,
+        "business_contract": 2.917,
+        "wholesale_contract": 9.0949,
+        "prepay": 7.9148,
+        "IoT": 13.9937,
+        "total": 46.3488
+      },
+      "limitations": "Connections not people; wholesale/network overlap (giffgaff). Do not add subgroup to total.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-03",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Sep 2026 and comparatives",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "original_digest": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O049",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "section": "Transformation discussion and outlook",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Targets gross savings £0.4bn 2027, £0.6bn 2028, £0.8bn 2029 vs 2026 baseline, organisational redesign £0.3bn, restructuring £0.25bn; no new fibre upgrade beyond commitments, majority HFC 2Gbps plan 2027; broadband voice AI launched for selected faults.",
+      "metrics": {
+        "annual_gross_savings_GBP_bn_2027_2028_2029": [
+          0.4,
+          0.6,
+          0.8
+        ],
+        "org_redesign_GBP_bn": 0.3,
+        "restructuring_GBP_bn": 0.25
+      },
+      "limitations": "Targets cover opex/capex and other items, not net profits; limited AI service not general production. Prior Lumia/Lumi date conflict remains separate.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-11-03",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Sep 2026 and comparatives",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "original_digest": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O050",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vmbond",
+      "source_url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/08/VMED-O2-Quarterly-Bond-Report-Q2-2026.pdf",
+      "retrieved_at": "2026-12-27T20:02:14.038095+00:00",
+      "section": "JV / related parties, nexfibre arrangements",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Bond report describes nexfibre wholesale access and network construction arrangements, VMO2 anchor relationship and JV context.",
+      "metrics": {},
+      "limitations": "Commercial arrangement, no double counted network or group economics; funding transaction not new award.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-08 (day not verified)",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "quarter ended 30 Jun 2026",
+      "scope": "VMED O2 group; JV arrangements",
+      "original_digest": "2e3fd2e571a7698aa7412734685716f858af08bd481e7ca80237ccdc88b7a92e",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O051",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vtran",
+      "source_url": "https://news.virginmediao2.co.uk/virgin-media-o2-accelerates-its-mobile-transformation-plan-with-major-network-modernisation-deals/",
+      "retrieved_at": "2026-12-27T20:05:49.528765+00:00",
+      "section": "Supplier agreement paragraphs",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Ericsson and Nokia multi-year RAN upgrades, aggregate hundreds of millions of pounds; Ericsson majority of radio network, thousands of sites targeted.",
+      "metrics": {},
+      "limitations": "No individual award values or site count beyond disclosed wording; existing supplier context revalidated.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-03-31",
+      "publisher": "Virgin Media O2",
+      "reporting_period": "award announcement",
+      "scope": "UK mobile network; combined agreements",
+      "original_digest": "a60913f24092aff89c49b460b63779cfecead55e79892b70cdf1828e06601ddb",
+      "legacy_same_locator_ids": [
+        "EV-VMO2-RAN-2026"
+      ]
+    },
+    {
+      "id": "TEL6-O052",
+      "enterprise": "nexfibre",
+      "source_id": "nexq4",
+      "source_url": "https://www.nexfibre.co.uk/wp-content/uploads/2026/02/nexfibre-Q425-coverage-update-web.pdf",
+      "retrieved_at": "2026-12-27T20:02:16.627321+00:00",
+      "section": "Q4 2025 coverage snapshot",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "2.6m premises ready for service end 2025; network 100% XGS-PON; £4.5bn planned investment originally.",
+      "metrics": {
+        "RFS_m": 2.6,
+        "planned_investment_GBP_bn": 4.5,
+        "XGS_PON_pct": 100,
+        "technology_Gbps": 10
+      },
+      "limitations": "Snapshot and plan, not cash spent or actual retail speeds.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-02 (day not printed/verified)",
+      "publisher": "nexfibre",
+      "reporting_period": "snapshot 31 Dec 2025",
+      "scope": "nexfibre network only",
+      "original_digest": "313bc806fdcbd0dad64758e14f1ef7c11e7938229ca7f6cc51d290cf131d3ced",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O053",
+      "enterprise": "nexfibre",
+      "source_id": "nexlead",
+      "source_url": "https://www.nexfibre.co.uk/nexfibre-appoints-ses-indy-as-chief-commercial-officer/",
+      "retrieved_at": "2026-12-27T20:02:16.126198+00:00",
+      "section": "Appointment announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Ses Indy appointed chief commercial officer; Rajiv Datta CEO at announcement.",
+      "metrics": {},
+      "limitations": "Specific date, not complete leadership.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-07-09",
+      "publisher": "nexfibre",
+      "reporting_period": "appointment",
+      "scope": "nexfibre management",
+      "original_digest": "b8cb94f6aa5d4dc9493cd19e4544dc44fcdc8d86b02ee86c9e09dc4abd86535f",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O054",
+      "enterprise": "nexfibre",
+      "source_id": "nexproposal",
+      "source_url": "https://www.nexfibre.co.uk/netomnia-news/",
+      "retrieved_at": "2026-12-27T20:02:15.943072+00:00",
+      "section": "Agreement announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Proposed £2bn EV Netomnia acquisition, projected combined footprint 8m and additional planned £3.5bn investment, conditional.",
+      "metrics": {
+        "EV_GBP_bn": 2,
+        "projected_footprint_m": 8,
+        "conditional_planned_investment_GBP_bn": 3.5
+      },
+      "limitations": "Not completed; superseded by CMA prohibition below; do not count as current combined footprint. Prior retained proposal revalidation.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-02-18",
+      "publisher": "nexfibre",
+      "reporting_period": "conditional announced acquisition",
+      "scope": "nexfibre/Substantial proposal, NOT completed",
+      "original_digest": "5d1517c25404b668dafb2b35fe40dba8c63a1de8ebea4d3a5d138c8488fda2bf",
+      "legacy_same_locator_ids": [
+        "EV-NEXFIBRE-SUBSTANTIAL26"
+      ]
+    },
+    {
+      "id": "TEL6-O055",
+      "enterprise": "nexfibre",
+      "source_id": "cmanexfinal",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+      "retrieved_at": "2026-12-27T20:02:16.881071+00:00",
+      "section": "Final summary pp.1–2, competitive assessment and prohibition",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "CMA prohibited nexfibre/Substantial acquisition on 14 Dec. VMO2 only wholesale customer of nexfibre at assessment date; Substantial includes Netomnia/Brsk network and YouFibre retail. No realised combination.",
+      "metrics": {},
+      "limitations": "Final decision supersedes conditional plans; not all-altnet market finding. Resolves retained remedy/transaction status research gap subject to owner review.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [
+        "UN-012",
+        "UN-W4-NEXFIBRE-REMEDIES"
+      ],
+      "shared_event_key": "CMA-NEXFIBRE-SUBSTANTIAL-PROHIBITION-20261214",
+      "document_date": "2026-12-14",
+      "publisher": "CMA",
+      "reporting_period": "final decision",
+      "scope": "UK wholesale broadband merger",
+      "original_digest": "59ed7815e57908994bad239cbce4dcabcfed5f39d2c3f4c303c5c3bbb18b52fe",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O056",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellacc",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/05153745/filing-history/MzUyMDMwODM4NWFkaXF6a2N4/document",
+      "retrieved_at": "2026-12-27T20:02:14.086249+00:00",
+      "section": "Printed p.2 (PDF p.4), strategic report review",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "UK group distinct from Spanish ultimate controlling parent; neutral multi-operator infrastructure; owns/controls 13,713 active UK sites vs 13,662 in 2024.",
+      "metrics": {
+        "sites_2025_2024": [
+          13713,
+          13662
+        ]
+      },
+      "limitations": "Group unit, not global Cellnex 113,801 sites or customer towers.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026 (approval/filing day unverified)",
+      "publisher": "Cellnex UK Limited via Companies House",
+      "reporting_period": "year ended 31 Dec 2025 and restated 2024",
+      "scope": "UK Limited and subsidiaries; company 05153745",
+      "original_digest": "a75d5d37ea658833987230ec8a13ff01736ce717fca705e99d7ec9815bdf5d66",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O057",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellacc",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/05153745/filing-history/MzUyMDMwODM4NWFkaXF6a2N4/document",
+      "retrieved_at": "2026-12-27T20:02:14.086249+00:00",
+      "section": "Printed p.3 (PDF p.5), strategic report and APM reconciliation",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "UK group revenue, operating profit and APM EBITDA; prior year restated for IFRS15/IAS8 treatment of long contracts.",
+      "metrics": {
+        "unit": "GBP thousand",
+        "periods": [
+          "2025",
+          "2024 restated"
+        ],
+        "revenue": [
+          606276,
+          595656
+        ],
+        "operating_profit": [
+          49281,
+          22563
+        ],
+        "adjusted_EBITDA": [
+          405630,
+          400342
+        ],
+        "net_loss": [
+          -86375,
+          -47254
+        ],
+        "net_assets": [
+          3372254,
+          3458560
+        ],
+        "net_current_liabilities": [
+          165426,
+          118556
+        ]
+      },
+      "limitations": "Do not combine with global group or un-restated previous figure; APM vs statutory.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026 (approval/filing day unverified)",
+      "publisher": "Cellnex UK Limited via Companies House",
+      "reporting_period": "year ended 31 Dec 2025 and restated 2024",
+      "scope": "UK Limited and subsidiaries; company 05153745",
+      "original_digest": "a75d5d37ea658833987230ec8a13ff01736ce717fca705e99d7ec9815bdf5d66",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O058",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellacc",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/05153745/filing-history/MzUyMDMwODM4NWFkaXF6a2N4/document",
+      "retrieved_at": "2026-12-27T20:02:14.086249+00:00",
+      "section": "Printed p.2, project/partner narrative",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "2025 >1,000 upgrades and >250 new points of presence; Netmore, Nowhere Networks, Arqiva M2M named partners; Swansea Council and Royal Borough of Windsor and Maidenhead street asset agreements; delivered first consolidated VodafoneThree site ahead of schedule.",
+      "metrics": {
+        "upgrades_more_than": 1000,
+        "new_POP_more_than": 250,
+        "first_VT_site_months_ahead": 5
+      },
+      "limitations": "Roles and work as reported, not discrete values or new procurement demands.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026 (approval/filing day unverified)",
+      "publisher": "Cellnex UK Limited via Companies House",
+      "reporting_period": "year ended 31 Dec 2025 and restated 2024",
+      "scope": "UK Limited and subsidiaries; company 05153745",
+      "original_digest": "a75d5d37ea658833987230ec8a13ff01736ce717fca705e99d7ec9815bdf5d66",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O059",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellrail",
+      "source_url": "https://www.cellnex.com/gb-en/news/o2-and-cellnex-sign-agreement-to-end-brighton-main-line-not-spots-for-300000-daily-passengers/",
+      "retrieved_at": "2026-12-27T20:02:14.892788+00:00",
+      "section": "Agreement body",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "O2 signed Brighton Main Line neutral-host connectivity agreement; Three joined scheme previously in 2023; corridor serves ~300k daily passengers.",
+      "metrics": {
+        "daily_passengers_approx": 300000
+      },
+      "limitations": "Potential travellers, not actual connected customers; not blanket coverage or award amount.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-06-15",
+      "publisher": "Cellnex UK",
+      "reporting_period": "agreement announcement",
+      "scope": "Brighton corridor; users not measured",
+      "original_digest": "4cccc55b67b60b90dda49f91c75775d8bed88f6db4b904f3073800e51b3c837e",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O060",
+      "enterprise": "Cellnex UK",
+      "source_id": "cell",
+      "source_url": "https://www.cellnex.com/gb-en/technology/tis/",
+      "retrieved_at": "2026-12-27T20:02:14.579366+00:00",
+      "section": "TIS role page",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Telecom infrastructure services lease/share physical infrastructure; distinct neutral-host layer.",
+      "metrics": {},
+      "limitations": "Existing role context only.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "undated; retrieved 2026-12-27",
+      "publisher": "Cellnex UK",
+      "reporting_period": "current page",
+      "scope": "UK tower/neutral-host role",
+      "original_digest": "d77de5a1de322d0b8738ebead35eedaa8d80a506700d73fbec2b36cd93acd4de",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O061",
+      "enterprise": "giffgaff",
+      "source_id": "giff25",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history/MzUzMjk1MjQyOWFkaXF6a2N4/document",
+      "retrieved_at": "2026-12-27T20:04:15.443111+00:00",
+      "section": "Printed p.27 / PDF p.29 income statement (visually verified)",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Legal company continuing-operations revenue increased while gross/operating profit contracted; financial income supports PBT.",
+      "metrics": {
+        "unit": "GBP thousand",
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "revenue": [
+          633783,
+          605864
+        ],
+        "cost_of_sales": [
+          -517499,
+          -480196
+        ],
+        "gross_profit": [
+          116284,
+          125668
+        ],
+        "operating_profit": [
+          11551,
+          30755
+        ],
+        "financial_income": [
+          33196,
+          32850
+        ],
+        "PBT": [
+          44667,
+          63507
+        ],
+        "PAT": [
+          44691,
+          64096
+        ]
+      },
+      "limitations": "Legal-company result not separate network operator or additive to VMO2.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-07-23 (filing)",
+      "publisher": "giffgaff Limited via Companies House",
+      "reporting_period": "year ended 31 Dec 2025 and 2024",
+      "scope": "legal company 04196996; continuing operations",
+      "original_digest": "d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O062",
+      "enterprise": "giffgaff",
+      "source_id": "giff",
+      "source_url": "https://www.giffgaff.com/about-us",
+      "retrieved_at": "2026-12-27T20:03:12.157153+00:00",
+      "section": "About us, mobile and broadband proposition",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Mobile MVNO uses O2 network; broadband uses Virgin Media O2 network; not separate infrastructure operator.",
+      "metrics": {},
+      "limitations": "Existing P5.10 role; no individual subscriber or fibre coverage inferred.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [
+        "p510-giffgaff-role"
+      ],
+      "document_date": "undated; retrieved 2026-12-27",
+      "publisher": "giffgaff",
+      "reporting_period": "current page",
+      "scope": "brand/MVNO role",
+      "original_digest": "709ffca7de4a08ba10c1255a9ddbee4f8cb00e88dcd5651dea5ea9f29bba1f82",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O063",
+      "enterprise": "TalkTalk",
+      "source_id": "btbuy",
+      "source_url": "https://newsroom.bt.com/bt-group-has-acquired-talktalk-and-platformx-ensuring-continuity-of-service-for-millions-of-customers/",
+      "retrieved_at": "2026-12-27T20:02:12.050512+00:00",
+      "section": "Acquired business description",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Retail TalkTalk provides broadband to approximately 1.5m customers at acquisition; PXC separately wholesale. Combined acquired businesses loss-making; no individual revenue split disclosed.",
+      "metrics": {
+        "retail_customers_m_approx": 1.5
+      },
+      "limitations": "Not a second count of acquisition totals; separate product and legal scopes unresolved. Cross-entity context only.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "shared_event_key": "BT-TT-PXC-ACQUISITION-20261005",
+      "document_date": "2026-10-05",
+      "publisher": "BT Group",
+      "reporting_period": "transaction completion and trailing 12 months",
+      "scope": "combined acquired businesses",
+      "original_digest": "ee710ffedb5e83c512e1ee861f9e20d6ac38b010e1c732652f81eef07e3b2ee6",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O064",
+      "enterprise": "TalkTalk",
+      "source_id": "btapproval",
+      "source_url": "https://newsroom.bt.com/bt-group-welcomes-secretary-of-states-approval-of-talktalk-and-platformx-acquisition",
+      "retrieved_at": "2026-12-27T20:02:14.002360+00:00",
+      "section": "Post-clearance integration and leadership announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Clive Selley appointed to lead TalkTalk and PXC after clearance; James Smith leaving. BT operational continuity and integration announced.",
+      "metrics": {},
+      "limitations": "Leadership as of 16 Dec, not proof of legal consolidation or individual results.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "shared_event_key": "BT-TT-PXC-DECISION-20261216",
+      "document_date": "2026-12-16",
+      "publisher": "BT Group",
+      "reporting_period": "approval and leadership transition",
+      "scope": "BT acquired businesses",
+      "original_digest": "ed767a24dff8b60d0d2c970bfe2caf7b6e0a6d19222aff8cdf9dc7176b774751",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O065",
+      "enterprise": "TalkTalk",
+      "source_id": "btgov",
+      "source_url": "https://www.gov.uk/government/news/dcms-secretary-of-state-clears-bt-talktalk-deal-to-protect-lives-and-vital-services",
+      "retrieved_at": "2026-12-27T20:03:14.783713+00:00",
+      "section": "Public-interest decision",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Secretary of State cleared acquisition in exceptional public-interest decision; continuity of vital services a mechanism relevant to retail and wholesale.",
+      "metrics": {},
+      "limitations": "Same decision as BT, not a separate event; no procurement or deal value inference.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "shared_event_key": "BT-TT-PXC-DECISION-20261216",
+      "document_date": "2026-12-16",
+      "publisher": "DCMS",
+      "reporting_period": "public-interest clearance",
+      "scope": "UK acquisition decision",
+      "original_digest": "1e909789d76748b3e515315e09917ff05ac3d95190902165222aa3448673f783",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O066",
+      "enterprise": "PlatformX Communications",
+      "source_id": "pxcCEO",
+      "source_url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+      "retrieved_at": "2026-12-27T20:02:17.850437+00:00",
+      "section": "CEO announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Clive Selley named CEO; wholesale PXC remains distinct brand during integration.",
+      "metrics": {},
+      "limitations": "P5.9 scoped role retained; no assumption of independent corporate ownership.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [
+        "p59-pxc-ownership"
+      ],
+      "document_date": "2026-12-16",
+      "publisher": "PlatformX Communications",
+      "reporting_period": "leadership following acquisition",
+      "scope": "PXC wholesale brand",
+      "original_digest": "4d8b21482b6f854392a459d07ff8e7d77111079c5177917ca328cc7d5ba3baa3",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O067",
+      "enterprise": "PlatformX Communications",
+      "source_id": "pxccf",
+      "source_url": "https://www.pxc.co.uk/news/pxc-launches-cityfibre-business-fttp-powering-the-future-of-business",
+      "retrieved_at": "2026-12-27T20:02:18.512966+00:00",
+      "section": "Launch announcement",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "CityFibre Business FTTP added to PXC portfolio, a named wholesale network relationship.",
+      "metrics": {},
+      "limitations": "Service launch, not contract amount or exclusive supply.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2025-12-17",
+      "publisher": "PlatformX Communications",
+      "reporting_period": "launch",
+      "scope": "PXC and CityFibre business customers",
+      "original_digest": "79668af01bd3855dc20ddc6177c0f1e9cca26cd1bee15827ef5a3ab698e65dbb",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O068",
+      "enterprise": "PlatformX Communications",
+      "source_id": "pxcportal",
+      "source_url": "https://www.pxc.co.uk/insights/your-supercharged-1portal-is-here",
+      "retrieved_at": "2026-12-27T20:02:18.056661+00:00",
+      "section": "1Portal release: choice and automation",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Broadband/Ethernet/voice/cloud/security single portal; Openreach FTTP/SOGEA, CityFibre FTTP; Community Fibre and Freedom Fibre via API, planned on portal. PXC reports 96% FTTP orders zero-touch.",
+      "metrics": {
+        "FTTP_orders_zero_touch_pct": 96
+      },
+      "limitations": "Issuer process KPI; API availability distinct from completed portal integration; no partner-specific volumes.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-04-13",
+      "publisher": "PlatformX Communications",
+      "reporting_period": "portal release",
+      "scope": "PXC wholesale ordering/management",
+      "original_digest": "e10cfd9f00311dbc02926080b0ea06e6697a60a60334477e85a59e532659c986",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O069",
+      "enterprise": "Hyperoptic",
+      "source_id": "hypacc",
+      "source_url": "https://www.hyperoptic.com/wp-content/uploads/2026/09/Hyperoptic-Limited-2025-Final-signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:18.561176+00:00",
+      "section": "p.2 strategic report KPI and comparable notes",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Reported FY25 revenue, EBITDA and operating loss; accounting change in FRS102 affects EBITDA comparability.",
+      "metrics": {
+        "unit": "GBP million",
+        "periods": [
+          "2025",
+          "2024 restated"
+        ],
+        "revenue": [
+          138.8,
+          113.6
+        ],
+        "EBITDA": [
+          69.4,
+          24.5
+        ],
+        "operating_loss": [
+          -55.8,
+          -74.2
+        ],
+        "capital_investment": [
+          133.9,
+          173.3
+        ],
+        "FY25_like_for_like_EBITDA": 46.7,
+        "FY24_original_EBITDA": 2.7,
+        "FY25_comparable_capital_investment": 145
+      },
+      "limitations": "Accounting basis differences must remain explicit; not UK GVA.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-06-26 (board approval; PDF posted September)",
+      "publisher": "Hyperoptic Limited",
+      "reporting_period": "year ended 31 Dec 2025 and 2024",
+      "scope": "company 07222543, company reporting basis",
+      "original_digest": "48510e09cbde2abd19247e004acf22132a7516e949891501758717daf74df41e",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O070",
+      "enterprise": "Hyperoptic",
+      "source_id": "hypacc",
+      "source_url": "https://www.hyperoptic.com/wp-content/uploads/2026/09/Hyperoptic-Limited-2025-Final-signed.pdf",
+      "retrieved_at": "2026-12-27T20:02:18.561176+00:00",
+      "section": "p.2 operational KPIs and strategy",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Network scale/multi-dwelling-unit focus, subscribers and ARPU.",
+      "metrics": {
+        "periods": [
+          "2025",
+          "2024"
+        ],
+        "subscribers": [
+          440270,
+          373918
+        ],
+        "ARPU_GBP": [
+          27.63,
+          27.15
+        ],
+        "homes": [
+          1979771,
+          1876152
+        ]
+      },
+      "limitations": "Company network footprint and subscriber basis; planned off-net not current footprint.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-06-26 (board approval; PDF posted September)",
+      "publisher": "Hyperoptic Limited",
+      "reporting_period": "year ended 31 Dec 2025 and 2024",
+      "scope": "company 07222543, company reporting basis",
+      "original_digest": "48510e09cbde2abd19247e004acf22132a7516e949891501758717daf74df41e",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O071",
+      "enterprise": "Hyperoptic",
+      "source_id": "hyp",
+      "source_url": "https://www.hyperoptic.com/press/2026/delivers-strong-growth-as-network-reaches-two-million-homes",
+      "retrieved_at": "2026-12-27T20:02:18.544747+00:00",
+      "section": "July commercial update",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Two million homes reached; annualised EBITDA £90m, FY26 >£110m target, off-net launch planned Q3.",
+      "metrics": {
+        "homes_m": 2,
+        "annualised_EBITDA_GBP_m": 90,
+        "FY26_target_GBP_m_more_than": 110
+      },
+      "limitations": "Management update/targets not audited period or evidence launch completed.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-07-24",
+      "publisher": "Hyperoptic",
+      "reporting_period": "2026 update; future plans",
+      "scope": "Hyperoptic network and management targets",
+      "original_digest": "2f37896aeb9f303930ccaf9bd95f57342639f3bc515bf192606235067d8f4b4b",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O072",
+      "enterprise": "Community Fibre",
+      "source_id": "comm",
+      "source_url": "https://communityfibre.co.uk/press/community-fibre-publishes-financial-results-for-2025-and-trading-update-for-q1-2026",
+      "retrieved_at": "2026-12-27T20:02:18.807184+00:00",
+      "section": "FY2025 performance and Q1 trading paragraphs",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "FY25 revenue £113m +48%, APM EBITDA £50m +530%; Q1 2026 ~450k customers with approx 33% penetration, operating cashflow breakeven; ambition >2m homes 2028/29.",
+      "metrics": {
+        "revenue_GBP_m": 113,
+        "adj_EBITDA_GBP_m": 50,
+        "revenue_yoy_pct": 48,
+        "EBITDA_yoy_pct": 530,
+        "customers_approx": 450000,
+        "penetration_pct_approx": 33,
+        "future_footprint_m_more_than": 2
+      },
+      "limitations": "Issuer update; no audited account captured; £80m run-rate/£100m target not actual period results.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-05-21",
+      "publisher": "Community Fibre",
+      "reporting_period": "FY2025, Q1 2026",
+      "scope": "issuer disclosure; not independently audited capture",
+      "original_digest": "6925141d6974d5bf155895ed2e75f7f1eb53c549e1c2e4cc01c763b7f7ed51be",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O073",
+      "enterprise": "Cornerstone",
+      "source_id": "corner",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/08087551/filing-history/MzU0NDUxODkwNGFkaXF6a2N4/document",
+      "retrieved_at": "2026-12-27T20:02:14.900912+00:00",
+      "section": "Printed p.4 / PDF p.5 strategic report (visually verified)",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "FY26 legal entity revenue, PBT, PAT, adjusted EBITDA and capex; anchor tenants VMO2 and Vodafone have long-term contractual arrangements.",
+      "metrics": {
+        "unit": "GBP million",
+        "periods": [
+          "FY26",
+          "FY25"
+        ],
+        "revenue": [
+          535.3,
+          484.1
+        ],
+        "PBT": [
+          79.9,
+          64.5
+        ],
+        "PAT": [
+          50.3,
+          53.3
+        ],
+        "adj_EBITDA": [
+          316.4,
+          290.8
+        ],
+        "capex": [
+          285.7,
+          214.1
+        ]
+      },
+      "limitations": "Different towerco legal perimeter from Cellnex; contract values not disclosed. APM includes finance and amortisation adjustment.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026 (approval/filing day unverified)",
+      "publisher": "Cornerstone Telecommunications Infrastructure Limited via Companies House",
+      "reporting_period": "year ended 31 Mar 2026 and 2025",
+      "scope": "legal company 08087551",
+      "original_digest": "bc683702e1d990632c5a78302efb14bc01bb404c6bbadd09f9492a855a985cfa",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O074",
+      "enterprise": "Substantial / Netomnia / Brsk / YouFibre perimeter",
+      "source_id": "cmanexfinal",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+      "retrieved_at": "2026-12-27T20:02:16.881071+00:00",
+      "section": "Final report summary pp.1–2",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "CMA identifies separate wholesale network and retail roles and prohibits proposed combination with nexfibre.",
+      "metrics": {},
+      "limitations": "No actual merged size or standalone financials; cross-entity context of same decision, not independent new fact or newly canonical entity.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "shared_event_key": "CMA-NEXFIBRE-SUBSTANTIAL-PROHIBITION-20261214",
+      "document_date": "2026-12-14",
+      "publisher": "CMA",
+      "reporting_period": "final decision",
+      "scope": "UK wholesale broadband merger",
+      "original_digest": "59ed7815e57908994bad239cbce4dcabcfed5f39d2c3f4c303c5c3bbb18b52fe",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O075",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomTMD",
+      "source_url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/telecommunications-market-data-update",
+      "retrieved_at": "2026-12-27T20:02:20.063615+00:00",
+      "section": "Q2 2026 fixed voice and broadband bullets",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Fixed voice revenues £874.2m (-16.1% y/y), 20.2m fixed lines; 29.5m broadband lines (+1%).",
+      "metrics": {
+        "fixed_voice_revenue_GBP_m": 874.2,
+        "voice_yoy_pct": -16.1,
+        "fixed_lines_m": 20.2,
+        "broadband_lines_m": 29.5,
+        "broadband_yoy_pct": 1
+      },
+      "limitations": "Quarter revenue, lines not unique households; different from annual GVA; VoIP included as defined.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-14",
+      "publisher": "Ofcom",
+      "reporting_period": "quarter ended Jun 2026",
+      "scope": "UK reported telecommunications market; metric-specific coverage",
+      "original_digest": "d07642daacea09f1f87bbb415057787052b48876471f581d6b41f9d0c4be836b",
+      "legacy_same_locator_ids": [
+        "EV-OF-TMD26",
+        "EV-OF-TMD-Q1-2026"
+      ]
+    },
+    {
+      "id": "TEL6-O076",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomTMD",
+      "source_url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/telecommunications-market-data-update",
+      "retrieved_at": "2026-12-27T20:02:20.063615+00:00",
+      "section": "Q2 2026 mobile revenue and subscriptions bullets",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Retail mobile telephony £3.72bn (+1% y/y), ARPU £13.63, postpay £16.22/prepay £5.41; 91.5m active mobile subscriptions excl M2M; 5.3m dedicated broadband subscriptions.",
+      "metrics": {
+        "retail_mobile_revenue_GBP_bn": 3.72,
+        "yoy_pct": 1,
+        "ARPU_GBP": 13.63,
+        "postpay_ARPU_GBP": 16.22,
+        "prepay_ARPU_GBP": 5.41,
+        "active_mobile_m": 91.5,
+        "active_mobile_yoy_pct": 1.7,
+        "dedicated_broadband_m": 5.3
+      },
+      "limitations": "Quarterly revenue and monthly ARPU basis; subscriptions not unique people; M2M exclusion explicit.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-14",
+      "publisher": "Ofcom",
+      "reporting_period": "quarter ended Jun 2026",
+      "scope": "UK reported telecommunications market; metric-specific coverage",
+      "original_digest": "d07642daacea09f1f87bbb415057787052b48876471f581d6b41f9d0c4be836b",
+      "legacy_same_locator_ids": [
+        "EV-OF-TMD26",
+        "EV-OF-TMD-Q1-2026"
+      ]
+    },
+    {
+      "id": "TEL6-O077",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomTMD",
+      "source_url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/telecommunications-market-data-update",
+      "retrieved_at": "2026-12-27T20:02:20.063615+00:00",
+      "section": "Q2 2026 mobile traffic bullets",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "new_element",
+      "observation": "Mobile data 3,294 PB (+13.2% y/y), 35.2bn mobile-originated call minutes (-5.1%), 4.51bn SMS/MMS messages (-17.1%).",
+      "metrics": {
+        "data_PB": 3294,
+        "data_yoy_pct": 13.2,
+        "calls_bn_minutes": 35.2,
+        "calls_yoy_pct": -5.1,
+        "SMS_MMS_bn": 4.51,
+        "SMS_MMS_yoy_pct": -17.1
+      },
+      "limitations": "Usage, not economic value added.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-14",
+      "publisher": "Ofcom",
+      "reporting_period": "quarter ended Jun 2026",
+      "scope": "UK reported telecommunications market; metric-specific coverage",
+      "original_digest": "d07642daacea09f1f87bbb415057787052b48876471f581d6b41f9d0c4be836b",
+      "legacy_same_locator_ids": [
+        "EV-OF-TMD26",
+        "EV-OF-TMD-Q1-2026"
+      ]
+    },
+    {
+      "id": "TEL6-O078",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomPDF",
+      "source_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/infrastructure-research/connected-nations-2026/connected-nations-uk-report-2026.pdf?v=429138",
+      "retrieved_at": "2026-12-27T20:02:20.033777+00:00",
+      "section": "UK report, executive summary fixed coverage, take-up and speed",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "held",
+      "observation": "July 2026 coverage candidate: full fibre available to 84% residential premises (~25.8m); 13.9m connections, reported 51% take-up all premises; 64% homes multiple gigabit networks; mean max download 370Mbps, monthly data 663GB.",
+      "metrics": {
+        "full_fibre_res_pct": 84,
+        "res_premises_m": 25.8,
+        "connections_m": 13.9,
+        "takeup_all_premises_pct": 51,
+        "multi_gig_network_pct": 64,
+        "mean_max_download_Mbps": 370,
+        "monthly_data_GB": 663
+      },
+      "limitations": "HELD query-bearing original; different denominator for take-up vs residential reach; no eligibility/action.",
+      "source_status": "held; query-bearing locator; owner review; no admission",
+      "retained_context_ids": [],
+      "document_date": "2026-12-01",
+      "publisher": "Ofcom",
+      "reporting_period": "July 2026 coverage snapshot and other stated dates",
+      "scope": "UK; query-bearing original locator remains held",
+      "original_digest": "b636e25c42c0ebbfd24e969c18dbcb92b1746cf0283a31cf2288edaf17180519",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O079",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomPDF",
+      "source_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/infrastructure-research/connected-nations-2026/connected-nations-uk-report-2026.pdf?v=429138",
+      "retrieved_at": "2026-12-27T20:02:20.033777+00:00",
+      "section": "UK report, executive summary mobile and migration",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "held",
+      "observation": "5G outdoor premises range 73–97%; SA range 66–85%; 235k Starlink connections; 1.2m residential PSTN connections; at least 2.6m devices reliant on 2G.",
+      "metrics": {
+        "outdoor_5G_pct_range": [
+          73,
+          97
+        ],
+        "SA_pct_range": [
+          66,
+          85
+        ],
+        "Starlink_connections_thousand": 235,
+        "PSTN_res_m": 1.2,
+        "2G_devices_m_at_least": 2.6
+      },
+      "limitations": "HELD query-bearing original; legacy individual operator coverage range, not summed or realised migration; owner review.",
+      "source_status": "held; query-bearing locator; owner review; no admission",
+      "retained_context_ids": [],
+      "document_date": "2026-12-01",
+      "publisher": "Ofcom",
+      "reporting_period": "July 2026 coverage snapshot and other stated dates",
+      "scope": "UK; query-bearing original locator remains held",
+      "original_digest": "b636e25c42c0ebbfd24e969c18dbcb92b1746cf0283a31cf2288edaf17180519",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O080",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "onskzz5_exact",
+      "source_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+      "retrieved_at": "2026-12-27T20:04:15.443600+00:00",
+      "section": "Annual table row 2024; page metadata 15 Oct 2026",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "SIC J61 weight 13.7 parts per thousand in GDP(O) weights.",
+      "metrics": {
+        "2024_parts_per_thousand": 13.7
+      },
+      "limitations": "Exact existing P6.1 series recheck, not new partition or currency GVA.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-15",
+      "publisher": "ONS",
+      "reporting_period": "2024 weight",
+      "scope": "UK SIC 61; parts per thousand total GVA weighting",
+      "original_digest": "0927b54a51c468b422c429f4f7638905ec34002311d496ee07a6328996ce011f",
+      "legacy_same_locator_ids": []
+    },
+    {
+      "id": "TEL6-O081",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "onsl4pp",
+      "source_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+      "retrieved_at": "2026-12-27T20:04:15.444412+00:00",
+      "section": "Annual table row 2024; page metadata 15 Oct 2026",
+      "classification": "factual observation from primary disclosure",
+      "novelty": "retained_revalidation",
+      "observation": "Total GDP(O) weight 1000.0 parts per thousand.",
+      "metrics": {
+        "2024_parts_per_thousand": 1000.0
+      },
+      "limitations": "Total not Section J; no extra contribution. Exact recheck.",
+      "source_status": "candidate/not admitted",
+      "retained_context_ids": [],
+      "document_date": "2026-10-15",
+      "publisher": "ONS",
+      "reporting_period": "2024 weight",
+      "scope": "UK total; parts per thousand",
+      "original_digest": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+      "legacy_same_locator_ids": []
+    }
+  ]
+}

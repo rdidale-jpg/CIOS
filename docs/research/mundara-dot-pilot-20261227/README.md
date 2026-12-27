@@ -4,6 +4,8 @@
 
 ## Pilot ambition and progress
 
+**Latest cumulative after run 6: 102 existing profile enrichments, 63 deep partial research candidates; zero certified full Twins and zero new Source admissions.** Initial wave metrics below retained for historical context.
+
 | Metric | Target for six industry waves | Wave 1 result (research-only) |
 |---|---:|---:|
 | Meaningfully strengthened existing enterprise profiles | 36–60, beyond where supported | 12 |
@@ -22,9 +24,9 @@ Wave acceptance here means **a substantive research package has been delivered**
 | 2 | 27 Dec | Commercial Aviation | Research delivered in run 2; independent review pending |
 | 3 | 27 Dec | Central Government | Research delivered in run 3; independent review pending |
 | 4 | 27 Dec | Energy & Utilities | Research delivered in run 4; independent review pending |
-| 5 | Next available run | Technology | Next — substantive research, not deployment |
-| 6 | Following run | Telecommunications | Pending; VodafoneThree and CityFibre explicitly prioritised |
-| 7 | Gap-closure runs then final 2 Jan | Cross-industry reconciliation, assurance, gap closure and executive handoff | Pending; no final completion until last substantive run |
+| 5 | 27 Dec | Technology | Research delivered in run 5; independent review pending |
+| 6 | 27 Dec | Telecommunications | Research delivered in run 6; VodafoneThree and CityFibre prioritised |
+| 7 | Next opportunity through final 2 Jan | Cross-industry reconciliation, assurance, gap closure and executive handoff | Next: substantive iterative gap closure, not final until last run |
 
 Each run should inspect this register and [structured wave register](wave-register.json), then append its separate dated files and update both. Don't modify previous evidence claims without explicit correction/supersession history. Keep repository writes restricted to this directory on the dedicated draft PR; no merge, deploy, runtime/source import, changed Source policy, protected data or credentials. If a scheduled environment cannot access the PR, retain source-backed deliverables via permitted Library workflow or complete scheduled result, indicate the blocker and use existing wave progress rather than duplicate it.
 
@@ -85,3 +87,11 @@ Key deltas: SSE/EDF/NESO/Centrica/Octopus/Serica/National Gas/United Utilities r
 **Cumulative after run 5:** 93 existing profile enrichments (64 prior + 29 Technology); 57 deep partial candidates (33 prior + 24 Technology), zero full Twins, zero Source admissions. Technology: 29 existing partials, 24 deep subset; four priority and three additional full-standard review investigations, none complete; two separate non-route partials (Fractile/Lumai), one role-level (OLIX). 150 observation groups: 134 direct original new-element, 5 held, 1 web-only, 10 retained context/revalidation; 115 manifest source records. R2 full retained inventory 223 source keys, 222 distinct exact pins and 289 claim rows; expanded reference inventory 228 distinct bundled-current exact pins/306 rows, all 80 provider views and 34 prior Page programme candidates crosswalked without elevating eligibility. Live effective Source state not accessible.
 
 Economic candidates: 7 exact P6.1 ONS J series rechecked; new official regional Digital Sector ODS (2024 provisional £175,101m, exact nine-component and twelve-region reconciliation), separate D&T company scope (£158bn); never additive, no workbook-hold change. Query-bearing Salesforce, Accenture and Kainos originals held; Arm/AWS byte-proof gates; exact conflicting semiconductor/cyber figures, procurement value and stage boundaries. Verified main `c8d4d65f2eb019dcda2a61a0d98295c695c4c923`; expected parent `d0023f7b2a879d4bf51e11c0f81027da1a579c24`. No rebase, merge, release or production writes. **Next Wave 6 Telecommunications, explicitly VodafoneThree/CityFibre.** GO independent researcher/architect/Source-owner review; NO-GO runtime or full Twin certification. No reliable usage measure exposed.
+
+## Wave 6 — 27 December 2026 · Telecommunications (run 6)
+
+[Executive handover](2026-12-27-wave-06-telecommunications-handover.md) · [Observations](2026-12-27-wave-06-telecommunications-observations.json) · [Source manifest](2026-12-27-wave-06-telecommunications-source-manifest.json) · [Retained inventory](2026-12-27-wave-06-telecommunications-retained-inventory.json) · [Enterprise gaps](2026-12-27-wave-06-telecommunications-enterprise-gaps.json) · [Economic handoff](2026-12-27-wave-06-telecommunications-economic-handoff.md) · [Economic ledger](2026-12-27-wave-06-telecommunications-economic-reconciliation.json).
+
+**Cumulative after run 6:** 102 existing profiles strengthened (93 prior + 9 Telecom), 63 deep partial candidates (57 prior + 6 Telecom), **zero full Twins and Source admissions**. Four full-standard investigation priorities, none qualifying. Five additional distinct non-route partials (one deep), role-only links excluded. 81 grouped observations: 60 direct primary new-element, 19 context/revalidation, 2 held; 84 original attempts, 81 successful responses. Whole TEL-001 legacy candidate corpus inventoried, 92 evidence, 308 relationships, 50 memberships, 6 dossiers, 17 participants, 13 programmes, 30 Unknowns and 11 contradictions; missing governed identity preserved. 12 relevant unique bundled-current exact pins, 5 conditional/noncurrent, 24 retained trace rows; no duplication of prior Technology full corpus. Two existing P6.1 series exact rechecked; ONS workbook and query-bearing Connected Nations original held.
+
+Priority VodafoneThree and CityFibre scoped detailed economics and dated technology/financial mechanisms. CMA prohibited nexfibre/Substantial, BT/TalkTalk allowed separately; overlapping CFU/legal/brand/network metrics separated. **GO independent research/architecture/Source-owner review; NO-GO runtime/full Twin/Source admission, merge/deploy.** Next Wave 7 iterative cross-industry gap closure, then final reconciliation on 2 January after last substantive run. Main `35408841f0fb64537da2b99d919034a3e9845993`; exact expected parent `5295d82d51063f4ca21617673583331d988e2912`; no P6.1/P6.2 changes. Reliable usage measure unavailable.
