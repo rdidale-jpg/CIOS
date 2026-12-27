@@ -1,0 +1,564 @@
+{
+  "main": "c8d4d65f2eb019dcda2a61a0d98295c695c4c923",
+  "dot_head": "5295d82d51063f4ca21617673583331d988e2912",
+  "dot_tree": "483d5c2b309708832c76a643706f1df8ee9f1219",
+  "authority": "Frozen documentation-only reconciliation; never import this file into Flora. No live owner state consulted. Local read with empty isolated data directory and normal release fallback where permitted. Source pair equality is not claim equivalence or approval.",
+  "bundle_lifecycle_counts": {
+    "current": 301,
+    "superseded": 3
+  },
+  "exact_main_source_pair_count": 345,
+  "route_count": 166,
+  "offline_snapshot_available_count": 114,
+  "p6_plan_count": 37,
+  "dot_profile_records": 110,
+  "dot_existing_route_profiles": 93,
+  "dot_nonroute_or_role_or_held_records": 17,
+  "dot_deep_partial_count_as_reported": 57,
+  "dot_candidate_group_counts_by_wave": {
+    "2": 71,
+    "3": 59,
+    "4": 66,
+    "5": 150
+  },
+  "dot_group_source_bundle_state_counts": {
+    "not present": 331,
+    "not comparable": 12,
+    "current": 3
+  },
+  "dot_groups_matching_main_source_pair": 49,
+  "dot_groups_with_profile_route_reference": 287,
+  "unresolved_group_source_ids": [],
+  "unresolved_profile_group_refs": [],
+  "new_dot_admissions": 0,
+  "new_dot_completed_twins": 0,
+  "live_source_eligibility": "unknown",
+  "live_publication": "unknown",
+  "industry_counts": [
+    {
+      "industry": "Banking",
+      "industry_route": "/mundara/uk/banking",
+      "registered_routes": 26,
+      "offline_snapshot_readings": 7,
+      "p6_p62_plans": 7,
+      "dot_existing_route_profiles": 12,
+      "dot_profiles_existing_offline_readings": 3,
+      "dot_profiles_existing_p6_plan": 0
+    },
+    {
+      "industry": "Commercial Aviation",
+      "industry_route": "/mundara/uk/aviation",
+      "registered_routes": 13,
+      "offline_snapshot_readings": 7,
+      "p6_p62_plans": 7,
+      "dot_existing_route_profiles": 13,
+      "dot_profiles_existing_offline_readings": 7,
+      "dot_profiles_existing_p6_plan": 7
+    },
+    {
+      "industry": "Energy & Utilities",
+      "industry_route": "/mundara/uk/energy",
+      "registered_routes": 17,
+      "offline_snapshot_readings": 7,
+      "p6_p62_plans": 5,
+      "dot_existing_route_profiles": 17,
+      "dot_profiles_existing_offline_readings": 7,
+      "dot_profiles_existing_p6_plan": 5
+    },
+    {
+      "industry": "Technology",
+      "industry_route": "/mundara/uk/technology",
+      "registered_routes": 79,
+      "offline_snapshot_readings": 79,
+      "p6_p62_plans": 10,
+      "dot_existing_route_profiles": 29,
+      "dot_profiles_existing_offline_readings": 29,
+      "dot_profiles_existing_p6_plan": 8
+    },
+    {
+      "industry": "Central Government",
+      "industry_route": "/mundara/uk/central-government",
+      "registered_routes": 25,
+      "offline_snapshot_readings": 13,
+      "p6_p62_plans": 7,
+      "dot_existing_route_profiles": 22,
+      "dot_profiles_existing_offline_readings": 10,
+      "dot_profiles_existing_p6_plan": 7
+    },
+    {
+      "industry": "Telecommunications",
+      "industry_route": "/mundara/uk/telecommunications",
+      "registered_routes": 6,
+      "offline_snapshot_readings": 1,
+      "p6_p62_plans": 1,
+      "dot_existing_route_profiles": 0,
+      "dot_profiles_existing_offline_readings": 0,
+      "dot_profiles_existing_p6_plan": 0
+    }
+  ],
+  "banking_document_and_series_artifacts": [
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/core-banks.md",
+      "sha256_file": "9129be93ebd453321364640e091157f4bdb067734b73c1dcaa17bb70ac61bf5b",
+      "status": "document-level review; no atomic equivalence inferred"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/wider-finance.md",
+      "sha256_file": "6e53dd14b7c40adce0bdfdd4b95b1acbbb1a05ac5ece558878c73033e51674b7",
+      "status": "document-level review; no atomic equivalence inferred"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/finance-enablers.md",
+      "sha256_file": "4a4efa7ba7be50737684a59adcd15357d4c1b91b1b3e98a4867a2fa032463aff",
+      "status": "document-level review; no atomic equivalence inferred"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/goldman-sachs-international.md",
+      "sha256_file": "1a15efc007119978f5cb507587380c2583f8181496d9935e63e4bc99955ab538",
+      "status": "document-level review; no atomic equivalence inferred"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/banking-economics.md",
+      "sha256_file": "2c9f88837b9769d6cfa08b021bd57f396b0a734ca4dbb14972950bd4eb16b4f3",
+      "status": "document-level review; no atomic equivalence inferred"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/banking-economic-candidates.json",
+      "weight_sources": 4,
+      "methodology_sources": 2,
+      "status": "separate economic series scopes"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/gsi-financial-candidates.json",
+      "series": 24,
+      "status": "metric/period series review separate from observation group count"
+    }
+  ],
+  "economic_source_checks": [
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/banking-economic-candidates.json",
+      "source_id": "DOT-W1-ONS-WGDP-KZZ8",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz8/wgdp",
+        "original_sha256": "1014be4ea8e8801e7a93336a54b8a182c81d4a2e51920e24b1d49c19e85e3ad9",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZZ8"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "banking economic weight",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/banking-economic-candidates.json",
+      "source_id": "DOT-W1-ONS-WGDP-KZZ9",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz9/wgdp",
+        "original_sha256": "125d9d07946dabd859ae57e984c5e50dd4baa28a5f37bdae7b5c81160b9d3a6b",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZZ9"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "banking economic weight",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/banking-economic-candidates.json",
+      "source_id": "DOT-W1-ONS-WGDP-L4MJ",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4mj/wgdp",
+        "original_sha256": "75ba74ca887d81429e97c68450ec3bbef16423cb62556cbdaf0e86a585af1f29",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4MJ"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "banking economic weight",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/banking-economic-candidates.json",
+      "source_id": "DOT-W1-ONS-WGDP-L4OZ",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4oz/wgdp",
+        "original_sha256": "822a952cc15eeac8d0f2cdc254ec1e5d14fae15b7dbd2a5dd8686d6938735f22",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4OZ"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "banking economic weight",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/gsi-financial-candidates.json",
+      "source_id": "GSI-S1",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://find-and-update.company-information.service.gov.uk/company/02263951",
+        "original_sha256": "c30d80998e1f38e57a01f180ae9816fbd1e633c579bf56d9a54bf5061aa366d4",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "GSI financial source",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/gsi-financial-candidates.json",
+      "source_id": "GSI-S2",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://www.goldmansachs.com/investor-relations/financials/subsidiary-financial-info/gsi/2025/12-31-25-financial-statements.pdf",
+        "original_sha256": "ca3d5e2af229865f021635a91f9eac52cda57663d50fb025db6379c0132ed516",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "GSI financial source",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/gsi-financial-candidates.json",
+      "source_id": "GSI-S3",
+      "source_trace": {
+        "manifest_status": "new_candidate_not_admitted",
+        "original_url": "https://www.goldmansachs.com/investor-relations/financials/subsidiary-financial-info/gsi/2026/09-30-26-financial-information.pdf",
+        "original_sha256": "e73ce5a74c182f2658f0f0866e5bbe289f70fc15309c5cdd9684e529e15511d0",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "type": "GSI financial source",
+      "status": "candidate source check only; no new publication"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "L4ON",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4on/wgdp",
+        "original_sha256": "5a5515ff87074c188e8dad58f4f64dbab055bfdd5eb0fb0573a439e3f074ab49",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4ON"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZX8",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzx8/wgdp",
+        "original_sha256": "c2311ca6ccc24db316e1568a017ebc063d1b99fcc7a97ae8826286bbae205bca",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZX8"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZX9",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzx9/wgdp",
+        "original_sha256": "cc6a7bee46073cf5b7c8c8f7dd4c3f54a869e12b3c473118c898927dba1d2dd0",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZY2",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy2/wgdp",
+        "original_sha256": "83cdd9ff9d0513bb45ab7e73c2686ebe867d14306d17145e2c03c4dbd102169f",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZY3",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy3/wgdp",
+        "original_sha256": "c50289d8c2dad5980016e1052c29c01b2f894fa735b2aee51f8198637614ba35",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZY3"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZY4",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy4/wgdp",
+        "original_sha256": "1a2cf4ed39edbf2600e4730711adbb9d727e0685493f05f3fc71ed52d3cc1f66",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZY4"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZY5",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy5/wgdp",
+        "original_sha256": "0e0a82574d55b49d22769de24aee5fc96a38b31e10f3cce8a80f4a412fe56291",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZY5"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "KZY6",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzy6/wgdp",
+        "original_sha256": "dd33519ebeb10f989063c9c1dd5656c137c93bad9f593abd28c1f26664a4c0dd",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZY6"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-02-aviation-economic-candidates.json",
+      "source_id": "L4PP",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "candidate_not_admitted",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+        "original_sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4PP"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "L4OB",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4ob/wgdp",
+        "original_sha256": "f0edd6c257ee037ae26cfe5ce4c39a3c9698514c110a79d32b75bb996bea923d",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4OB"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "L4OC",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4oc/wgdp",
+        "original_sha256": "9ae2b5551513c387a4b31233c23f84a9d62bf69e015bfde115167d62dc767ef5",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4OC"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "KZW4",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw4/wgdp",
+        "original_sha256": "e6f3e00abb558bf6353e6727178949333a0aa649b08acf6bf94b1010206c5d37",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZW4"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "KZW5",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw5/wgdp",
+        "original_sha256": "58bd68ede0528df5f7be5d418874d3133d28e4fd157363bc296bdf3d3ed442d8",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZW5"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "KZW7",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw7/wgdp",
+        "original_sha256": "a0c9788d9985de5ed592dbcb794e34188c48931b56b417a669a5b741510e31ec",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZW7"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "KZW8",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw8/wgdp",
+        "original_sha256": "6740d68c5c4ed0f1c9bea0309479d460fa6f69d3e41bc5548b57e498721b7780",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZW8"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "L4PP",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+        "original_sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:L4PP"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "KZW2",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw2/wgdp",
+        "original_sha256": "e6bdbebe39f5d0733966470b55fe6549f715ccf94f7f83138671fe3fa59598da",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZW2"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "source_id": "KZW3",
+      "type": "economic weight",
+      "source_trace": {
+        "manifest_status": "Existing P6.1 named candidate batch exact revision, not new admission; independent effective Source state unresolved",
+        "original_url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw3/wgdp",
+        "original_sha256": "764493042b5026dd669a366419760db1f38757aa712cb82de2c540a1482fb3bf",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p61_economic_evidence:KZW3"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "status": "compare exact series and vintage; not automatic admission"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-03-government-economic-reconciliation.json",
+      "type": "economic reconciliation ledger",
+      "status": "separate official scope and vintage; review directly against P6.1; not additive with candidate groups"
+    },
+    {
+      "artifact": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-05-technology-economic-reconciliation.json",
+      "type": "economic reconciliation ledger",
+      "status": "separate official scope and vintage; review directly against P6.1; not additive with candidate groups"
+    }
+  ]
+}
