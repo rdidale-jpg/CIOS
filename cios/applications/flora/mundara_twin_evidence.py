@@ -188,6 +188,11 @@ def _published_source(key, current, batch=None):
         return ()
     default_link = _DEFRA_PUBLICATION if key == 'defra' else home
     link = batch.PUBLIC_LINKS.get(key, default_link)
+    # P6 projects two bounded, reviewed R3 balance-sheet observations from
+    # the same exact, already admitted P5.9 original revisions. No new pins,
+    # no fallback, no relaxation of the Source owner decisions above.
+    from .mundara_p6_enterprise_evidence import rows_for
+    extra = rows_for(key, document) if batch is p59 else ()
     return tuple({
         'id': identifier, 'topic': topic, 'title': heading, 'summary': summary,
         'period': period, 'perimeter': perimeter, 'date': published or period, 'retrieved': source['retrieved_at'][:10], 'url': link,
@@ -196,7 +201,7 @@ def _published_source(key, current, batch=None):
         **({'original_url': url} if batch in (p59, p510) else {}),
         'metrics': [{'label': label, 'value': value, 'unit': unit} for label, value, unit in metrics],
     } for identifier, topic, heading, summary, perimeter, locator, metrics
-        in _ROWS.get(key, ()) + batch.ROWS.get(key, ()))
+        in _ROWS.get(key, ()) + batch.ROWS.get(key, ()) + extra)
 
 
 def industry_overview_evidence(industry):

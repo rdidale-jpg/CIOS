@@ -464,6 +464,8 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     headline=national_head.locator('h2').bounding_box()
                     artwork=national_art.bounding_box()
                     assert artwork['x']>headline['x'] and artwork['y']<headline['y']+headline['height']
+                    readings=page.locator('.p57-executive .p6-metric-reading')
+                    assert readings.count()==3 and all(r.is_visible() and r.inner_text().strip() for r in readings.all())
                     strip=page.locator('.p57-executive').bounding_box()
                     mosaic_box=mosaic.bounding_box()
                     assert strip['y']>=artwork['y']+artwork['height']-1
@@ -571,6 +573,18 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
                         assert page.goto(base+path,wait_until='domcontentloaded').status==200
                         executive=page.locator('.p57-executive')
                         assert executive.count()==1 and executive.locator('.p51-measures>div').count()==3,(path,width)
+                        readings=executive.locator('.p6-metric-reading')
+                        assert readings.count()==3 and all(r.is_visible() and r.inner_text().strip() for r in readings.all()),(path,width)
+                        structure=page.locator('#industry-structure.p6-structure')
+                        assert structure.count()==1,(path,width)
+                        partition=structure.locator('.p6-composition[data-p6-composition="proportional"]')
+                        fallback=structure.locator('.p6-no-composition')
+                        assert partition.count()+fallback.count()==1,(path,width)
+                        if partition.count():
+                            tiles=partition.locator('.p6-component-tile[data-value][data-share]')
+                            shares=tiles.evaluate_all('nodes=>nodes.map(n=>Number(n.dataset.share))')
+                            assert len(shares)>=2 and min(shares)>0 and abs(sum(shares)-100)<0.2,(path,shares)
+                        assert structure.locator('.p6-structure-role').count()>0,(path,width)
                         assert page.locator('.p51-lead').count()==1
                         assert page.locator('.p51-lead img').evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                         if width >= 820:
@@ -640,6 +654,10 @@ def test_p55_industry_watercolour_patchwork(engine, monkeypatch, tmp_path):
                             assert page.goto(base+inside,wait_until='domcontentloaded').status==200
                             ecosystem=page.locator('.p54-p58-ecosystem')
                             assert ecosystem.count()==1 and ecosystem.locator('.p58-role').count()==4
+                            activities=page.locator('#p6-activities')
+                            assert activities.count()==1 and activities.locator('.p6-activity-group').count()>0,(path,width)
+                            if path==p5.BANKING:
+                                assert 'Investment banking' in activities.inner_text()
                             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(inside,width)
                             contributor=ecosystem.locator('.p58-contributors a').first
                             assert contributor.is_visible()
@@ -766,6 +784,60 @@ def test_p510_ecosystem_roles_tablet_journey(engine, monkeypatch, tmp_path):
                     assert page.get_by_text("Retained provider districts",exact=True).is_visible()
                     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
                     assert not errors, errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p6_enterprise_depth_tablet_journeys(engine, monkeypatch, tmp_path):
+    """Twelve existing routes, two per landscape, in both owner orientations."""
+    from cios.applications.flora import mundara_p6_enterprises as depth
+    from tests.test_mundara_intelligence_delivery import owned
+    from tests.test_mundara_p6_enterprises import exact_pins
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    owned(exact_pins())
+    with ThreadingHTTPServer(('127.0.0.1',0), FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path,plan in depth.PLANS.items():
+                        directory=p5.url(plan.industry,'landscape','enterprises')
+                        assert page.goto(base+directory,wait_until='domcontentloaded').status==200
+                        route=page.locator('a[href="'+path+'"]:visible').first
+                        assert route.is_visible(),(path,directory,width)
+                        route.click()
+                        page.wait_for_url(base+path,wait_until='domcontentloaded')
+                        for view in ('landscape','inside','forces'):
+                            if view!='landscape':
+                                target=p5.url(path,view)
+                                page.locator('nav[aria-label="Perspectives"] a[href="'+target+'"]').click()
+                                page.wait_for_url(base+target,wait_until='domcontentloaded')
+                            region=page.locator('[data-p6-enterprise="'+path+'"]')
+                            assert region.count()==1 and region.is_visible(),(path,view,width)
+                            assert region.get_by_text('not a completed enterprise twin',exact=False).first.is_visible()
+                            if view=='landscape':
+                                assert region.locator('[data-p6-measure]').count()==len(plan.measures)
+                            elif view=='inside':
+                                assert region.locator('[data-p6-lens]').count()>0
+                            else:
+                                assert region.get_by_text('Question to investigate',exact=True).first.is_visible()
+                            assert region.locator('details.p53-source-line').count()>0
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,view,width)
+                        assert not errors,errors
                     page.close()
                 browser.close()
         finally:

@@ -396,3 +396,17 @@ def test_p510_combined_batch_preserves_earlier_exact_batches(monkeypatch, tmp_pa
     assert projections.published_evidence('3i')
     assert (path.parent / delivery.P510_BATCH / 'before.json').read_bytes() == raw
     assert delivery._apply(path,plan) == {'state':'already_attempted'}
+
+
+# P6 economic composition proofs are collected in this existing, explicitly
+# named G1 test module as well as the focused taxonomy module. No assurance
+# workflow path or required check changes.
+from tests.test_mundara_p6_taxonomy import (  # noqa: E402,F401
+    test_six_crosswalks_distinguish_statistical_and_ecosystem_scope,
+    test_uk_context_uses_one_pinned_country_extract,
+    test_country_pin_change_disables_context,
+    test_digital_composition_shares_one_denominator_and_rounding,
+    test_exact_source_withdrawal_replacement_or_ambiguity_removes_whole_map,
+    test_digital_measurement_mismatch_fails_closed,
+    test_partition_rejects_nonfinite_nondisjoint_or_nonpositive_weights,
+)
