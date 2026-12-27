@@ -52,11 +52,11 @@ def test_p6_measure_uses_only_eligible_exact_reported_value():
 
 def test_p6_enterprise_depth_native_journeys(native_server):
     owned(exact_pins())
-    assert len(p6.PLANS)==12
-    assert {p.industry for p in p6.PLANS.values()} == {p6.B,p6.A,p6.G,p6.N,p6.T,p6.C}
-    assert all(sum(p.industry==industry for p in p6.PLANS.values())==2
+    assert len(p6.P6_PLANS)==12
+    assert {p.industry for p in p6.P6_PLANS.values()} == {p6.B,p6.A,p6.G,p6.N,p6.T,p6.C}
+    assert all(sum(p.industry==industry for p in p6.P6_PLANS.values())==2
                for industry in {p6.B,p6.A,p6.G,p6.N,p6.T,p6.C})
-    for path,plan in p6.PLANS.items():
+    for path,plan in p6.P6_PLANS.items():
         directory = p5.url(plan.industry,'landscape','enterprises')
         assert path in Links(native_server(directory)[1]).hrefs
         for view in ('landscape','inside','forces'):
@@ -76,7 +76,7 @@ def test_p6_enterprise_depth_native_journeys(native_server):
         assert native_server(path+'?view=opportunities')[0]==403
     # Telecom uses the already-owned technology provider routes only.
     assert all(p6.C+'/'+path.rsplit('/',1)[-1] not in experience.PLACES for path in p6.PROVIDER_PATHS
-               if p6.PLANS[path].industry==p6.C)
+               if p6.PLANS[path].industry==p6.C and path in p6.P6_PLANS)
 
 
 def test_p6_withdrawal_removes_new_balance_sheet_headline_and_lenses(native_server):

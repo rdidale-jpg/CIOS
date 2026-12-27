@@ -173,10 +173,12 @@ def directory(parent):
     card = directory_card
     name,path,img,role=reference
     groups['Airlines' if aviation else 'Banks'].append(card(name,path,img,role,'Reference enterprise · established journey'))
+    from .mundara_p6_enterprises import directory_qualifier
     available=p53.available(parent)
     for path,profile,records,lines in available:
         slug=path.rsplit('/',1)[-1]
         qualifier='Partial profile · financial statements and disclosures' if lines and records else 'Partial profile · financial statements' if lines else 'Partial profile · scoped disclosures'
+        qualifier=directory_qualifier(path,records,qualifier)
         group='Building societies' if profile.group=='Mutuals' else profile.group
         role=IDENTITIES[slug][3] if slug in IDENTITIES else (records[0]['title']+' · '+records[0]['period'] if records else group)
         groups.setdefault(group,[]).append(card(profile.name,path,'p54-'+slug if slug in IDENTITIES else None,role,qualifier))

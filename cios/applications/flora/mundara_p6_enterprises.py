@@ -43,7 +43,7 @@ class Plan:
     gap: str
 
 
-PLANS = {
+P6_PLANS = {
     B+'/starling': Plan(B, 'Banking returns and software are different value drivers.',
       ('p59-r3tw-f018', 'p59-r3tw-f020'),
       (
@@ -169,7 +169,16 @@ PLANS = {
       ), 'Current financials, capital investment, actual connections, leadership, coverage and named counterparties remain unverified on the selected evidence.'),
 }
 
-PROVIDER_PATHS = frozenset(path for path in PLANS if path.startswith(T+'/'))
+# P6.2 extends the same read projection; no new identity, Source or
+# runtime record owner. Keep the original 12 plans separately for parity.
+from .mundara_p62_enterprise_plans import build as _p62_plans
+P62_PLANS = _p62_plans(Plan, Measure, Lens, B, A, G, N, T, C)
+if set(P6_PLANS) & set(P62_PLANS):
+    raise ValueError('P6.2 must not replace established P6 plans')
+PLANS = {**P6_PLANS, **P62_PLANS}
+
+# BT's canonical route is under Telecom, not the technology-provider prefix.
+PROVIDER_PATHS = frozenset(path for path in PLANS if path.startswith(T+'/') or path == C+'/bt')
 SCOPED_PATHS = frozenset(PLANS) - PROVIDER_PATHS
 
 DOMAINS = (
@@ -236,6 +245,20 @@ def _metric(plan, measure, rows):
             return None
         value = _metric_value(metrics[0]['value'], metrics[0]['unit'])
     return (measure.label, value, measure.reading, row) if value else None
+
+
+def directory_qualifier(path, records, fallback):
+    """Do not market a deeper reading whose exact required evidence is gone."""
+    plan = PLANS.get(path)
+    if plan is None:
+        return fallback
+    rows = _safe_rows(records)
+    if (not all(key in rows for key in plan.headline_requires)
+            or not any(lens.identifier in rows for lens in plan.lenses)):
+        return fallback
+    if any(_metric(plan, measure, rows) is not None for measure in plan.measures):
+        return 'Partial profile · executive reading and reported measures'
+    return 'Partial profile · focused operating reading'
 
 
 def _source(row):
@@ -314,6 +337,20 @@ def _section(path, view, plan, rows):
     return content+_gaps(plan,rows)+_navigation(path,plan,view)
 
 
+def _relationship_link(profile, row):
+    """Preserve already reviewed provider navigation tied to an actual claim."""
+    from . import mundara_experience as experience
+    from .mundara_r2 import provider_path
+    provider = next((provider for provider, identifier in profile.relationships
+                     if identifier == row['id']), None)
+    if not provider:
+        return ''
+    route = provider_path(provider)
+    if route not in experience.PLACES or not experience.visitor_link(route):
+        return ''
+    return '<p>'+experience._link(route, 'Explore '+experience.PLACES[route].title)+'</p>'
+
+
 def render(path, view, profile, records, lines=()):
     """Native replacement for selected P5.9 scoped public views only."""
     if path not in SCOPED_PATHS or view not in {'landscape','inside','forces'}:
@@ -338,7 +375,7 @@ def render(path, view, profile, records, lines=()):
     from .mundara_p5 import row_summary
     from .mundara_p53 import source_row, financial_line
     body += '<details><summary>All eligible reviewed disclosures</summary>'+''.join(
-        row_summary(row)+_source(row) for row in rows.values())+'</details>'
+        row_summary(row)+_source(row)+_relationship_link(profile,row) for row in rows.values())+'</details>'
     if lines:
         body += '<details><summary>Eligible financial statement lines</summary>'+''.join(
             financial_line(line,fact) for line,fact in lines)+'</details>'
