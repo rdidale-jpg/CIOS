@@ -20,6 +20,11 @@ from playwright.sync_api import sync_playwright, expect
 from cios.applications.flora.web.app import FloraWebHandler
 from cios.applications.flora import visual_streams as v
 
+# The same current proof runs against the archived checkout. Load this pure
+# proof-only helper from the candidate script directory, not the archived app.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from groe_title_compatibility import checksum_html, expected_title
+
 cli=argparse.ArgumentParser();cli.add_argument('output');cli.add_argument('phase',choices=('before','after'));args=cli.parse_args()
 out=Path(args.output).resolve();out.mkdir(parents=True,exist_ok=True)
 proof={'phase':args.phase,'sha':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'devices':[],'baseline_content':{},'baseline_html_sha256':{},'screenshots':{}}
@@ -78,8 +83,12 @@ with TemporaryDirectory(prefix='flora-living-preview-') as directory, sync_playw
                 proof['baseline_content'][device+':'+stream]=text
                 html=v.render(legacy,{'stream':[stream]})
                 entry='<p class="reading-context" data-preview-entry><a href="/enterprises/lloyds/preview">Preview New Experience</a></p>'
-                # Compare every rendered byte outside the approved product masthead,
-                # optional preview entry, and the one exact historical commercial link.
+                # Require the exact historical/live titles in the actual browser.
+                # The owner-approved Groe title is the sole new byte equivalence.
+                expect(page).to_have_title(expected_title(stream,args.phase))
+                html=checksum_html(html,stream,args.phase)
+                # Continue comparing every other rendered byte outside the approved
+                # masthead, preview entry, and one historical commercial link.
                 html, mastheads = re.subn(r'<div class="product-header vex-global">.*?</nav></div>', '', html, flags=re.S)
                 assert mastheads == 1
                 commercial_link = '<a href="/opportunities#opportunities-banking">Commercial hypotheses</a>'
@@ -89,7 +98,7 @@ with TemporaryDirectory(prefix='flora-living-preview-') as directory, sync_playw
                 if args.phase=='after':
                     previous=json.loads((out/'Browser-before.json').read_text())
                     assert previous['baseline_content'][device+':'+stream]==text,(device,stream,'Default content changed')
-                    assert previous['baseline_html_sha256'][stream]==proof['baseline_html_sha256'][stream],(stream,'Default renderer changed outside the reviewed navigation and preview entry')
+                    assert previous['baseline_html_sha256'][stream]==proof['baseline_html_sha256'][stream],(stream,'Default renderer changed outside the exact reviewed title, navigation and preview entry')
             if args.phase=='after':
                 from cios.applications.flora import living_enterprise_preview as preview
                 page.get_by_role('link',name='Preview New Experience',exact=True).click()
