@@ -812,10 +812,32 @@ def test_p6_enterprise_depth_tablet_journeys(engine, monkeypatch, tmp_path):
                     page.set_default_timeout(20000)
                     errors=[]
                     page.on('pageerror',lambda error:errors.append(str(error)))
+                    economy=p5.url(p5.ROOT,'landscape','economy')
+                    assert page.goto(base+economy,wait_until='domcontentloaded').status==200
+                    country_heading=page.get_by_role('heading',name='The UK economy')
+                    assert country_heading.count()==1 and country_heading.is_visible()
+                    flow_heading=page.get_by_role('heading',name='How Britain creates and circulates value',exact=True)
+                    assert flow_heading.count()==1 and flow_heading.is_visible()
+                    technology_districts={depth.T+'/microsoft':'Software and applications',
+                                          depth.T+'/kainos':'Technology services'}
                     for path,plan in depth.PLANS.items():
                         directory=p5.url(plan.industry,'landscape','enterprises')
                         assert page.goto(base+directory,wait_until='domcontentloaded').status==200
-                        route=page.locator('a[href="'+path+'"]:visible').first
+                        selector='a[href="'+path+'"]'
+                        route=page.locator('.p54-directory .p54-gallery '+selector)
+                        assert route.count()==1,(path,directory,width)
+                        if plan.industry==depth.T:
+                            # These providers are inside the existing collapsed primary-district
+                            # cards. Exercise the same visible disclosure a visitor uses, not a
+                            # synthetic DOM open state or a deep link that bypasses the directory.
+                            district=page.locator('.p56-districts > details').filter(has=page.locator(selector))
+                            assert district.count()==1 and district.get_attribute('open') is None
+                            summary=district.locator('summary')
+                            assert summary.count()==1 and summary.is_visible()
+                            assert summary.inner_text().startswith(technology_districts[path]+' · ')
+                            assert not route.is_visible()
+                            summary.click()
+                            assert district.get_attribute('open') is not None
                         assert route.is_visible(),(path,directory,width)
                         route.click()
                         page.wait_for_url(base+path,wait_until='domcontentloaded')

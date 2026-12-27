@@ -324,7 +324,7 @@ def country_value_flow():
         ('Income and public services','Production creates income through pay, business returns and taxation; public services operate within separate funding arrangements.'),
         ('Investment and capacity','Financing, skills, infrastructure and reinvestment affect future capacity and delivery.'),
     )
-    return ('<section class="p6-country-flow"><h2>How the UK economy works</h2>'
+    return ('<section class="p6-country-flow"><h2>How Britain creates and circulates value</h2>'
             '<p>Domestic production, income, demand and investment connect through a feedback loop. This is an economic model, not quantified trade or supplier flows.</p>'
             '<ol>'+''.join(f'<li><h3>{e(title)}</h3><p>{e(copy)}</p></li>' for title,copy in items)+'</ol>'
             '<p>'+p.link(p.ROOT,'inside','flows',text='Explore income and demand')+' · '
