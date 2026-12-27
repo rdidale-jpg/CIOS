@@ -820,7 +820,7 @@ def test_p6_enterprise_depth_tablet_journeys(engine, monkeypatch, tmp_path):
                     assert flow_heading.count()==1 and flow_heading.is_visible()
                     technology_districts={depth.T+'/microsoft':'Software and applications',
                                           depth.T+'/kainos':'Technology services'}
-                    for path,plan in depth.PLANS.items():
+                    for path,plan in depth.P6_PLANS.items():
                         directory=p5.url(plan.industry,'landscape','enterprises')
                         assert page.goto(base+directory,wait_until='domcontentloaded').status==200
                         selector='a[href="'+path+'"]'
@@ -913,6 +913,77 @@ def test_p61_exact_economic_mosaics_on_ipad(engine,monkeypatch,tmp_path):
                         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
                         proof.locator('summary').click()
                     assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p62_representative_enterprise_tablet_journeys(engine, monkeypatch, tmp_path):
+    """All six ecosystems, quantifiable and scoped enabling examples; no duplicate routes.
+
+    The complete set of P6.2 native journeys and withdrawals is covered in the
+    native G1 tests. Representative browser checks retain both iPad orientations.
+    """
+    from cios.applications.flora import mundara_p6_enterprises as depth
+    from tests.test_mundara_p62_enterprises import exact_pins
+    from tests.test_mundara_intelligence_delivery import owned
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    owned(exact_pins())
+    paths=(depth.B+'/monzo',depth.B+'/bank-of-england',depth.A+'/virgin-atlantic',
+           depth.G+'/dwp',depth.N+'/scottish-power-transmission',depth.T+'/aws',
+           depth.C+'/bt',depth.T+'/equinix')
+    with ThreadingHTTPServer(('127.0.0.1',0), FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path in paths:
+                        plan=depth.P62_PLANS[path]
+                        directory=p5.url(plan.industry,'landscape','enterprises')
+                        assert page.goto(base+directory,wait_until='domcontentloaded').status==200
+                        selector='a[href="'+path+'"]'
+                        route=page.locator('.p54-directory .p54-gallery '+selector)
+                        assert route.count()==1,(path,directory,width)
+                        if not route.is_visible():
+                            district=page.locator('.p56-districts > details').filter(has=page.locator(selector))
+                            assert district.count()==1 and district.get_attribute('open') is None
+                            summary=district.locator('summary')
+                            assert summary.count()==1 and summary.is_visible()
+                            summary.click()
+                            assert district.get_attribute('open') is not None
+                        assert route.is_visible(),(path,directory,width)
+                        route.click()
+                        page.wait_for_url(base+path,wait_until='domcontentloaded')
+                        for view in ('landscape','inside','forces'):
+                            if view!='landscape':
+                                target=p5.url(path,view)
+                                page.locator('nav[aria-label="Perspectives"] a[href="'+target+'"]').click()
+                                page.wait_for_url(base+target,wait_until='domcontentloaded')
+                            region=page.locator('[data-p6-enterprise="'+path+'"]')
+                            assert region.count()==1 and region.is_visible(),(path,view,width)
+                            assert region.get_by_text('not a completed enterprise twin',exact=False).first.is_visible()
+                            if view=='landscape':
+                                assert region.locator('[data-p6-measure]').count()==len(plan.measures)
+                            elif view=='inside':
+                                assert region.locator('[data-p6-lens]').count()==len(plan.lenses)
+                            else:
+                                assert region.get_by_text('Question to investigate',exact=True).first.is_visible()
+                            assert region.locator('details.p53-source-line').count()>0
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,view,width)
+                        assert not errors,errors
                     page.close()
                 browser.close()
         finally:
