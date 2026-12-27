@@ -77,6 +77,8 @@ def public_route_catalog(include_owner_inspection=False):
     add((OPPORTUNITIES, GROWTH), 'mundara_commercial', 'Public research and protected workspace links only', ('tab', 'industry', 'record'))
     add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story','industry'))
     add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))
+    add(('/mundara/how-mundara-knows',), 'mundara_atlas_method', 'Public explanation of existing evidence and analysis owners')
+    add(('/mundara/compare',), 'mundara_atlas_compare', 'Public eligible reading comparison only', ('left','right'))
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')
     technology_reading_paths = ('','/district','/participants','/enterprise','/operating-model')
@@ -236,6 +238,10 @@ def _request_target(target, catalog):
                     return False
                 if 'industry' in selection and (selection['industry'] not in warm.GALLERY_TARGETS
                         or selection.get('period','weekly') != 'weekly' or 'story' in selection):
+                    return False
+            if policy.handler == 'mundara_atlas_compare':
+                if selection and (set(selection) != {'left','right'} or any(
+                        path not in experience.PLACES or not experience.PLACES[path].enterprise for path in selection.values())):
                     return False
             if policy.handler == 'mundara_commercial':
                 from .mundara_commercial import valid_selection

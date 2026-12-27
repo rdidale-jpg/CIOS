@@ -1,0 +1,99 @@
+"""Hosted native HTTP acceptance, using the existing real auth producer fixture."""
+from contextlib import closing
+from http.client import HTTPConnection
+from http.server import ThreadingHTTPServer
+from threading import Thread
+from urllib.parse import urlencode
+
+import pytest
+
+from cios.applications.flora import mundara_atlas as atlas
+from cios.applications.flora import mundara_atlas_private as private
+from cios.applications.flora import mundara_experience as x
+from cios.applications.flora.web.app import FloraWebHandler
+from tests.test_flora_security_repair_01b import authority, signed
+from tests.test_mundara_p5_exploration import native_server
+from tests.test_mundara_intelligence_delivery import owned
+
+
+def test_public_home_and_explainability(native_server):
+    status,body=native_server('/')
+    assert status==200 and b'Mundara Today' in body and b'Insight Atlas' in body
+    assert b'p54-atlas-art' in body and b'Explore the intelligence world' in body
+    assert b'How Mundara knows' in body and b'Compare enterprises' in body
+    assert body.count(b'data-atlas-industry=')==6
+    assert b'My Atlas</a>' not in body
+    assert native_server('/mundara/my-atlas')[0]==403
+    assert native_server('/mundara/my-atlas','HEAD')[0]==403
+    status,body=native_server(atlas.METHOD)
+    assert status==200 and b'Observation' in body and b'Published intelligence' in body
+    assert b'No live AI answers' in body
+    assert native_server(atlas.METHOD+'?arbitrary=1')[0]==403
+    assert native_server('/mundara/compare')[0]==200
+    assert native_server('/mundara/compare?left=/mundara/twins&right=/mundara/uk')[0]==403
+
+
+def test_exact_source_withdrawal_updates_industry_atlas(native_server):
+    from cios.applications.flora.mundara_overview_evidence import DOCUMENTS,ROWS
+    item=DOCUMENTS['p57-boe-fsr']
+    title=ROWS['p57-boe-fsr'][0][2]
+    target='/mundara/editions?period=weekly&industry=banking'
+    owned([{'url':item[1],'sha256':item[6],'lifecycle':'current'}])
+    status,body=native_server(target)
+    assert status==200 and title.encode() in body
+    owned([{'url':item[1],'sha256':item[6],'lifecycle':'withdrawn'}])
+    status,withdrawn=native_server(target)
+    assert status==200 and title.encode() not in withdrawn
+
+
+@pytest.mark.real_security_boundary
+def test_explicit_exploration_consent_and_verified_request(authority,tmp_path,monkeypatch):
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    store,_,csrf,headers,_=signed(authority,tmp_path)
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        def request(path,method='GET',fields=None,authenticated=True,origin='https://flora.test'):
+            h=dict(headers) if authenticated else {}
+            if method=='POST':
+                h.update({'Origin':origin,'Content-Type':'application/x-www-form-urlencoded'})
+            with closing(HTTPConnection('127.0.0.1',server.server_port,timeout=30)) as conn:
+                conn.request(method,path,body=urlencode(fields or {}) if method=='POST' else None,headers=h)
+                res=conn.getresponse()
+                return res.status,res.read()
+        try:
+            assert request(atlas.PERSONAL,authenticated=False)[0]==403
+            assert request(atlas.PERSONAL)[0]==200
+            assert private.read(headers)==private.Exploration()
+            mark={'action':'mark','path':x.BANKING,'view':'landscape','topic':'','csrf':csrf}
+            assert request(atlas.ACTION,'POST',mark)[0]==403
+            enable={'action':'enable','csrf':csrf}
+            assert request(atlas.ACTION,'POST',enable,authenticated=False)[0]==403
+            assert request(atlas.ACTION,'POST',enable,origin='https://evil.test')[0]==403
+            assert request(atlas.ACTION,'POST',{'action':'enable','csrf':'invalid'})[0]==403
+            assert request(atlas.ACTION,'POST',enable)[0]==303
+            assert private.read(headers)==private.Exploration(True,())
+            assert request(x.BANKING)[0]==200
+            assert private.read(headers).topics==()  # GET does not silently record
+            assert request(atlas.ACTION,'POST',mark)[0]==303
+            assert request(atlas.ACTION,'POST',mark)[0]==303
+            assert len(private.read(headers).topics)==1
+            assert request(atlas.ACTION,'POST',{**mark,'path':'/mundara/twins'})[0]==403
+            assert request(atlas.ACTION,'POST',{**mark,'view':'tools'})[0]==403
+            assert request(atlas.ACTION,'POST',{**mark,'workspace_id':'other'})[0]==403
+            assert request(atlas.PERSONAL,authenticated=False)[0]==403
+            assert request(atlas.ACTION,'POST',{'action':'clear','csrf':csrf})[0]==303
+            assert private.read(headers).enabled and private.read(headers).topics==()
+            assert request(atlas.ACTION,'POST',{'action':'disable','csrf':csrf})[0]==303
+            assert private.read(headers)==private.Exploration()
+            assert request(atlas.FEEDBACK,'POST',{'feedback':'sample note','csrf':csrf,'share':'no'})[0]==403
+            assert request(atlas.FEEDBACK,'POST',{'feedback':'sample note','csrf':csrf,'share':'yes'})[0]==303
+            with store.transaction() as db:
+                assert db.execute('SELECT count(*) FROM meta WHERE key LIKE ?',(private._PREFIX+'%',)).fetchone()[0]==0
+                assert db.execute('SELECT count(*) FROM meta WHERE key LIKE ?',(private._FEEDBACK+'%',)).fetchone()[0]==1
+            store.revoke_offline('synthetic-human','synthetic-workspace')
+            assert request(atlas.PERSONAL)[0]==403
+            assert request(atlas.ACTION,'POST',enable)[0]==403
+        finally:
+            server.shutdown()
+            thread.join()
