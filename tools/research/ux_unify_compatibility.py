@@ -313,7 +313,58 @@ def atlas_predecessor(root, path, current):
     return prior
 
 
+# P7.2: the owner-authorised screen wordmark/copy rename only. Verify complete
+# candidate and predecessor digests and undo precisely the visible text edits
+# before running historical owner assertions. Unknown edits remain unchanged
+# (and fail the original checks). Runtime tests still exercise shipping bytes.
+P72_BRAND_BASE = '8b3ea34ced3470b8512db6619acb03ab3331261a'
+P72_BRAND_CUTS = {'cios/applications/flora/banking_explorer.py': ('0426c860431fc023dc48da0446bb36efc8298ee9e22a838ec43d54fd20f0fcf9',
+                                                 'f531a516f1bb5e7c52f7ba337017ac2b726349aa515858ae948d6fdaddf7ab7f',
+                                                 ((b'>MUNDARA</a>', b'>FLORA</a>'),
+                                                  (b'existing Mundara views', b'existing FLORA views'),
+                                                  (b'Explorer | Mundara', b'Explorer | FLORA'),
+                                                  (b'available | Mundara', b'available | FLORA'),
+                                                  (b'Mundara interpretation', b'FLORA interpretation'))),
+ 'cios/applications/flora/design_system.py': ('dd55c175a8d1eb22d275b8fab94fae4350d71d1dff6e944acb9d58574d853758',
+                                              '2805131065f908e1acd82d7707d8d0a8e1f7284eca4e7eaa23199189167de22e',
+                                              ((b'not a Mundara estimate', b'not a FLORA estimate'),
+                                               (b'vex-global"><a class="wordmark" href="/">MUNDARA</a>',
+                                                b'vex-global"><a class="wordmark" href="/">FLORA</a>'),
+                                               (b'>MUNDARA</span>', b'>FLORA</span>'))),
+ 'cios/applications/flora/research_intelligence/macro_views.py': ('146ca988c6f7f1aee90c24603f35222b767ea551a069b127c5a39b3d478180d0',
+                                                                  '79f7589c38dbceb91578570f1cb94ede5fc5a65605b74ca70d3aed9ade935be5',
+                                                                  ((b'Mundara Global & Macro Intelligence',
+                                                                    b'FLORA Global & Macro Intelligence'),)),
+ 'cios/applications/flora/research_intelligence/technology_experience.py': ('01cfabbc9c3709da3f69707e7b27d72bbd96be5dfe79dfe7d9a311505225cd71',
+                                                                            'ac5a0f0f4f6bb0146d5b590edfaba9b49e033afa9d0767b1ed21755351bd1b39',
+                                                                            ((b'Mundara visual experience',
+                                                                              b'Flora visual experience'),)),
+ 'cios/applications/flora/research_intelligence/unified_views.py': ('c31a14c24847e879eab66cfb223dbc319c27d440f0ed035c5278c88e8e5255ed',
+                                                                    'dd29dd520a5ecc5179e7498773e896b3538eeed282f2eef9007d0f28d2705994',
+                                                                    ((b'MUNDARA / Commercial intelligence',
+                                                                      b'FLORA / Commercial intelligence'),
+                                                                     (b'{title} / MUNDARA',
+                                                                      b'{title} / FLORA'))),
+ 'cios/applications/flora/visual_v2.py': ('c544ec3488162983e19eb42fdb5dc8ff7c6482ea514fa62fbe7c4a5d38e6facb',
+                                          '2a5de618c693cabb130faa65a3ba7beb9353e969d721ab5d40817181383a4fd6',
+                                          ((b'<title>Mundara \xc2\xb7 ', b'<title>FLORA \xc2\xb7 '),))}
+
+
+def p72_brand_predecessor(root, path, current):
+    cut = P72_BRAND_CUTS.get(path)
+    if cut is None or sha256(current).hexdigest() != cut[0]:
+        return current
+    prior = current
+    for new, old in cut[2]:
+        assert prior.count(new) == 1, 'Unexpected P7.2 visible label edit: ' + path
+        prior = prior.replace(new, old, 1)
+    assert sha256(prior).hexdigest() == cut[1], 'Unexpected P7.2 predecessor: ' + path
+    assert prior == subprocess.check_output(['git', 'show', f'{P72_BRAND_BASE}:{path}'], cwd=root)
+    return prior
+
+
 def mundara_predecessor(root, path, current):
+    current = p72_brand_predecessor(root, path, current)
     current = atlas_predecessor(root, path, current)
     # P5.7.1 adds precisely the guarded, non-HTTP Source delivery startup call.
     # Retain every earlier owner pin; reverse only this exact two-line hook.

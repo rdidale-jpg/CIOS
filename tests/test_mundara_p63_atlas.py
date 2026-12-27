@@ -92,3 +92,23 @@ def test_p71_depth_dedup_and_unknown():
     assert c.depth((b,d),((None,SimpleNamespace(scope='test',period='test',basis='test')),)).label == 'Detailed'
     r = atlas.Reading('/example','Sample','/industry',(a,b,d),0)
     assert c.summary((r,r,atlas.Reading('/empty','Empty','/industry',(),0))) == (1,{'Detailed':1,'Focused':0,'Depth unassessed':0})
+
+
+def test_p72_brand_cut_reverses_only_exact_screen_labels():
+    from pathlib import Path
+    import subprocess
+    from tools.research.ux_unify_compatibility import (
+        P72_BRAND_BASE, P72_BRAND_CUTS, p72_brand_predecessor,
+    )
+    root = Path(__file__).resolve().parents[1]
+    assert len(P72_BRAND_CUTS) == 6
+    for path in P72_BRAND_CUTS:
+        current = (root / path).read_bytes()
+        prior = subprocess.check_output(['git', 'show', f'{P72_BRAND_BASE}:{path}'], cwd=root)
+        assert current != prior
+        assert p72_brand_predecessor(root, path, current) == prior
+        for mutation in (current + b'\n# unreviewed edit\n', current.replace(b'Mundara', b'Other', 1)):
+            if mutation != current:
+                assert p72_brand_predecessor(root, path, mutation) == mutation
+        assert p72_brand_predecessor(root, path, prior) == prior
+    assert p72_brand_predecessor(root, 'unrelated.py', b'unchanged') == b'unchanged'

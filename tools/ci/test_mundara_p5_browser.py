@@ -454,11 +454,28 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     page.emulate_media(media='screen')
                     labels=page.locator('.p54-map-labels a')
                     assert labels.count()==len(warm.GALLERY_TARGETS)
-                    assert set(labels.locator('.p55-map-chip').all_text_contents())==set(p54.ATLAS_LABELS.values())
-                    assert labels.locator('small').count()==0
-                    for label in labels.all():
-                        assert label.bounding_box()['height']>=44
-                        assert label.locator('.p55-map-chip').bounding_box()['height']<=32
+                    # P7.2 intentionally gives each hotspot a second visible line.
+                    # Keep exact industry labels, targets and 44px touch areas;
+                    # independently reconcile each count to the current eligible projection.
+                    from cios.applications.flora import mundara_atlas as atlas_owner
+                    names={key:title for key,title,*_ in warm._gallery_rows() if key in warm.GALLERY_TARGETS}
+                    counts=atlas_owner.world(names,warm.GALLERY_TARGETS).map_counts
+                    assert set(counts)==set(warm.GALLERY_TARGETS)
+                    for key in warm.GALLERY_TARGETS:
+                        route='/mundara/editions?period=weekly&industry='+key
+                        label=labels.filter(has=page.locator('#atlas-map-count-'+key))
+                        assert label.count()==1 and label.get_attribute('href')==route
+                        chip=label.locator('.p55-map-chip')
+                        name=chip.evaluate("el=>Array.from(el.childNodes).filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent).join('').trim()")
+                        assert name==p54.ATLAS_LABELS[key]
+                        count=chip.locator('small.atlas-map-count')
+                        assert count.count()==1 and count.is_visible()
+                        assert count.inner_text()==f'{counts[key][0]} profiles · {counts[key][1]} detailed'
+                        assert label.get_attribute('aria-describedby')==count.get_attribute('id')
+                        touch, visible=label.bounding_box(),chip.bounding_box()
+                        assert touch['height']>=44 and touch['width']>=44
+                        assert visible['height']<=44
+                        assert visible['x']>=touch['x']-1 and visible['x']+visible['width']<=touch['x']+touch['width']+1
                     for key,(_,industry,_,enterprise,_) in warm.GALLERY_TARGETS.items():
                         route='/mundara/editions?period=weekly&industry='+key
                         anchor=page.locator('.p54-map-labels a[href="'+route+'"]')
