@@ -75,3 +75,20 @@ def test_p64_exact_compatibility_guards_are_not_wildcards():
             assert prior.count(new)==1
             prior=prior.replace(new,old,1)
         assert hashlib.sha256(prior).hexdigest()==cut[1]
+
+def test_p71_depth_dedup_and_unknown():
+    from cios.applications.flora import mundara_p71_coverage as c
+    from types import SimpleNamespace
+    def row(identifier, topic):
+        return dict(id=identifier,revision='test',topic=topic,perimeter='test',
+                    period='test',locator='test',summary='test')
+    a,b,d = row('a','finance'),row('b','operations'),row('d','partners')
+    assert c.depth((a,b,d)).label == 'Detailed'
+    assert c.depth((a,a,a)).label == 'Focused'
+    assert c.depth((a,b,{**a,'topic':'partners'})).label == 'Focused'
+    assert c.depth((row('u','timeline'),)).label == 'Depth unassessed'
+    assert c.depth(()).label == 'No selected evidence'
+    assert c.depth((row('a','tech'),row('b','strategy'),row('c','partners'))).label == 'Focused'
+    assert c.depth((b,d),((None,SimpleNamespace(scope='test',period='test',basis='test')),)).label == 'Detailed'
+    r = atlas.Reading('/example','Sample','/industry',(a,b,d),0)
+    assert c.summary((r,r,atlas.Reading('/empty','Empty','/industry',(),0))) == (1,{'Detailed':1,'Focused':0,'Depth unassessed':0})

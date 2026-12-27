@@ -9,13 +9,15 @@ from datetime import date, timedelta
 from html import escape as e
 from urllib.parse import urlencode
 
+from . import mundara_p71_coverage as coverage
+
 METHOD = '/mundara/how-mundara-knows'
 PERSONAL = '/mundara/my-atlas'
 ACTION = '/mundara/my-atlas/update'
 FEEDBACK = '/mundara/my-atlas/feedback'
 STYLE = """
 .atlas-intro,.atlas-world,.atlas-method,.atlas-private{padding:18px 0}
-.atlas-intro{padding:4px 0 14px}.atlas-overview-strip{display:flex;flex-wrap:wrap;gap:12px 24px;padding:9px 0;border-block:1px solid #d2ddcc}.atlas-overview-strip strong{font:1.6rem Georgia,serif;color:#2b5948}.atlas-overview-strip span{font-size:.92rem;color:#315542}.atlas-intro .atlas-note{margin:6px 0}
+.atlas-intro{padding:4px 0 14px}.atlas-overview-strip{display:flex;flex-wrap:wrap;gap:12px 24px;padding:9px 0;border-block:1px solid #d2ddcc}.atlas-overview-strip strong{font:1.6rem Georgia,serif;color:#2b5948}.atlas-overview-strip span{font-size:.92rem;color:#315542}.atlas-intro .atlas-note{margin:6px 0}.atlas-overview-strip a{color:inherit;text-decoration:none}.atlas-overview-strip a:hover{text-decoration:underline}.atlas-depth{font-size:.84rem;color:#315542}.atlas-depth-list{padding-left:1.1rem;margin:6px 0}.atlas-depth-list li{margin-bottom:6px}.atlas-profile-depth{padding:10px 12px;margin:12px 0;border-left:3px solid #72977f;background:#edf0e5}.atlas-profile-depth p{margin:4px 0;font-size:.86rem}.atlas-profile-depth small{color:#536d59}
 .atlas-discovery-desk{padding:10px 0 14px;border-bottom:1px solid #bdcbb7}.atlas-discovery-desk h2{font:1.5rem Georgia,serif;margin:0 0 4px}.atlas-desk-row{border-top:1px solid #e1e6d7;padding:8px 0}.atlas-desk-row h3{font:1rem Georgia,serif;margin:0}.atlas-desk-row p{font-size:.88rem;line-height:1.4;margin:4px 0;overflow-wrap:anywhere}.atlas-desk-row time{color:#536d59}.p54-map-labels a.atlas-explored .p55-map-chip{background:#315d4c;color:#fffdf5;border-color:#426b57}.atlas-next{margin:12px 0}.atlas-method .atlas-stage{border-top:0;background:#f7f6ed;border:1px solid #d4dfcb}.atlas-stage img{display:block;max-width:100%;height:100px;width:100%;object-fit:cover;border-radius:5px;margin-bottom:12px}
 .atlas-owner-table details{overflow-wrap:anywhere}.atlas-assessments{margin:22px 0}.atlas-assessments article{margin:12px 0;padding:14px;background:#f7f6ed;border:1px solid #d4dfcb;border-radius:8px}.atlas-assessments summary{font-weight:600;cursor:pointer}
 
@@ -184,7 +186,8 @@ def world(names, targets, *, selected=None, headers=None):
     except (OSError, ValueError, KeyError, TypeError):
         return World('', '<p>Coverage could not be confirmed.</p>', '', frozenset())
     state = private.read(headers)
-    breadth = sum(r.available for r in readings)
+    breadth, total_depth = coverage.summary(readings)
+    from .mundara_p5 import url as native_url
     visited = private.explored_industries(state, {r.path:r.industry for r in readings})
     explored = frozenset(key for key, (_,route,*_) in targets.items() if route in visited)
     progress = (f'<span><strong>{len(explored)}/{len(targets)}</strong> industry areas marked explored</span>'
@@ -213,21 +216,38 @@ def world(names, targets, *, selected=None, headers=None):
                 if line.supersedes:
                     changes.append(f'<li>{x._link(reading.path,reading.label)} · {e(fact.text)} · {e(fact.period)} · '
                                    f'{e(str(fact.value))} {e(fact.unit)} (restated; materiality unassessed)</li>')
-        desk.append(f'<article class="atlas-desk-row"><h3>{x._link(route,names[key])}</h3><p>{short}</p></article>')
-        cards.append(f'<article class="atlas-region" data-atlas-industry="{e(key,quote=True)}">'
+        available, depths = coverage.summary(entries)
+        breakdown = (f'{depths["Detailed"]} detailed · {depths["Focused"]} focused'
+                     + (f' · {depths["Depth unassessed"]} depth unassessed' if depths['Depth unassessed'] else ''))
+        directory = native_url(route, 'landscape', 'enterprises')
+        target = f'#atlas-{key}'
+        desk.append(f'<article class="atlas-desk-row"><h3>{x._link(route,names[key])}</h3>'
+                    f'<p class="atlas-depth">{x._link(target, f"{available} selected readings")} · {e(breakdown)}</p><p>{short}</p></article>')
+        reading_items = []
+        for reading in sorted((r for r in entries if r.available), key=lambda r:r.label.casefold()):
+            d = coverage.for_reading(reading)
+            reading_items.append(f'<li>{x._link(reading.path,reading.label)} · {e(d.label)}'
+                                 + (f'<br><small>{e(" · ".join(d.domains))}</small>' if d.domains else '') + '</li>')
+        detail = ('<details><summary>See selected readings and topics</summary><ul class="atlas-depth-list">'
+                  +''.join(reading_items)+'</ul></details>') if reading_items else '<p>No selected public reading at present.</p>'
+        cards.append(f'<article class="atlas-region" id="atlas-{e(key,quote=True)}" data-atlas-industry="{e(key,quote=True)}">'
                      + x.mundara_p51.image(art, 'Conceptual illustration of '+names[key])
                      +f'<div class="atlas-region-body"><h3>{x._link(route,names[key])}</h3>{marker}'
-                     +f'<p><strong>{sum(r.available for r in entries)}</strong> of {len(entries)} native enterprise readings with selected eligible evidence or statements.</p>'
-                     +evidence+'<p>'+x._link(route,'Explore industry →')+'</p></div></article>')
+                     +f'<p><strong>{available}</strong> selected evidence-backed readings · {e(breakdown)}</p>'
+                     +detail
+                     +evidence+'<p>'+x._link(directory,'Explore enterprise directory →')+' · '+x._link(route,'Industry overview')+'</p></div></article>')
     personal = x._link(PERSONAL,'My Intelligence Atlas') if x.signed_in() else 'Sign in to enable your private Atlas.'
+    world_link = "/#intelligence-world" if selected else "#intelligence-world"
     intro = ('<section class="atlas-intro" aria-label="Insight Atlas coverage"><div class="atlas-overview-strip">'
-             f'<span><strong>{len(targets)}</strong> industry landscapes</span><span><strong>{breadth}</strong> evidence-backed enterprise readings</span>'
+             f'<span><a href="{world_link}"><strong>{len(targets)}</strong> industries</a></span>'
+             f'<span><a href="{world_link}"><strong>{breadth}</strong> selected readings</a></span>'
+             f'<span><a href="{world_link}"><strong>{total_depth["Detailed"]}</strong> detailed readings</a></span>'
              +progress+'</div><p class="atlas-note">'+personal+' · '+x._link(METHOD,'How Mundara knows')+' · '
              +x._link('/mundara/compare','Compare enterprises')+'</p></section>')
     desk = ('<section class="atlas-discovery-desk"><h2>Latest intelligence by ecosystem</h2>'
             '<p class="atlas-note">Dated eligible disclosures, not live news or newly generated analysis.</p>'+''.join(desk)+'</section>')
     cards = ('<section class="atlas-world" id="intelligence-world"><h2>Explore the intelligence world</h2>'
-             '<p>Counts describe selected public readings, not Twin completeness. Dates are supplied by existing Source projections.</p>'
+             '<p>Selected public readings, not Twin completeness. Detailed means three or more distinct supported topics, including economics or operations. Focused means fewer qualifying topics; unassessed means depth could not be classified. Dates are eligible disclosure dates.</p>'
              '<div class="atlas-grid">'+''.join(cards)+'</div><h3>Documented changes</h3>'
              + ('<ul>'+''.join(dict.fromkeys(changes))+'</ul>' if changes else '<p>No eligible explicit restatement in these selected statement histories.</p>')
              + '<p class="atlas-note">A new date is not proof of a material change. Change-event history and materiality are not yet assessed across all readings.</p></section>')

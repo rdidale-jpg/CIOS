@@ -17,6 +17,7 @@ class Overview:
     scope: str = ''
     proof: str = ''
     chart: str = ''
+    comparisons: tuple = ()
 
 
 def _metric(row, label, unit):
@@ -75,7 +76,7 @@ def strip(item):
                 'The operating model remains available below.</p></section>')
     from .mundara_p6_experience import metric_explainer
     cells = ''.join(f'<div><strong>{e(value)}</strong><p>{e(label)}</p><small>{e(period)}</small>'
-                    + metric_explainer(label,value) + '</div>' for value,label,period in item.stats)
+                    + metric_explainer(label,value,scope=item.scope,period=period,comparison=dict(item.comparisons).get(label,'')) + '</div>' for value,label,period in item.stats)
     return ('<section class="p57-executive" aria-label="Defining statistics">'
             f'<div class="p51-measures p51-triple">{cells}</div>'
             f'<p class="p57-scope">{e(item.scope)}</p>'
@@ -97,7 +98,8 @@ def _industry_record(industry, rows):
                  (_format(current,'%'),'Underlying return on tangible equity','Q3 2026')),
                 'Bank of England major UK bank cohort, including overseas businesses. Not all UK banks or domestic banking alone.',
                 _proof(r), _bars('Returns on tangible equity', 'Same major-bank cohort · quarterly underlying RoTE',
-                                  (('Q2 2026',previous),('Q3 2026',current)), '%'))
+                                  (('Q2 2026',previous),('Q3 2026',current)), '%'),
+                (('Underlying return on tangible equity', f'Q2 2026: {_format(previous,"%")} on the same reported cohort basis.'),))
         if industry == 'central-government':
             r = _row(rows, 'p57-departmental-del')
             prior = _metric(r, '2024–25 total DEL', 'GBP billion')

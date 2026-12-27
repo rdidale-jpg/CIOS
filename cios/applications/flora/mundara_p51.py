@@ -331,8 +331,12 @@ def overview(path):
 
     if path in (E,L):
         from . import mundara_free
+        from .mundara_twin_evidence import published_evidence
+        from .mundara_p71_coverage import panel
         with public_read():
             insight=mundara_free.economics(path.rsplit('/',1)[-1])
+            selected=published_evidence(path.rsplit('/',1)[-1],include_r2=True)
+        body+=panel(selected,(),path=path,view='inside',anchor='p5-source')
         if insight:
             content,marker,tail=insight.rpartition('<details>')
             if marker and tail.endswith('</details></article>'):

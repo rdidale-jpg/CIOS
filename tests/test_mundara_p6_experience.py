@@ -24,12 +24,12 @@ class Regions(HTMLParser):
 
 
 def test_p6_metric_readings_are_bound_to_displayed_metrics():
-    item = p57.Overview('Heading', 'Explanation', (('2.0%', 'Net margin', 'forecast'),))
+    item = p57.Overview('Heading', 'Explanation', (('2.0%', 'Net margin', 'forecast'),), 'Global airlines forecast')
     rendered = p57.strip(item)
     assert 'p6-metric-reading' in rendered
     assert '$2.00 of forecast net profit per $100 of revenue' in rendered
     assert 'CET1' not in rendered
-    assert '$3.00 of forecast net profit' in p6.metric_explainer('Net margin','3.0%')
+    assert '$3.00 of forecast net profit' in p6.metric_explainer('Net margin','3.0%',scope='Global airlines forecast')
     assert p6.metric_explainer('Unknown metric') == ''
     assert 'p6-metric-reading' not in p57.strip(p57.Overview('No eligible figures','Scope'))
 
@@ -94,3 +94,19 @@ def test_p6_all_industry_roles_and_native_journeys(native_server):
         href=p5.url(root,'inside',topic)
         assert href in Links(economy).hrefs
         assert native_server(href)[0]==200
+
+
+def test_p71_scope_aware_banking_and_generic_explanations(native_server):
+    status, body = native_server(p5.BANKING)
+    assert status == 200
+    for item in (b'14.1%', b'143%', b'15.9%', b'Ability to absorb losses',
+                 '£14.10'.encode(), '£143'.encode(), b'Ability to meet short-term cash needs',
+                 b'Profitability for shareholders', b'Q2 2026: 17.1%',
+                 b'including overseas businesses'):
+        assert item in body, item
+    assert '£11.25'.encode() in p6.metric_explainer('CET1 capital ratio','11.25%').encode()
+    assert '£157'.encode() in p6.metric_explainer('Liquidity coverage','157%').encode()
+    assert 'forecast' not in p6.metric_explainer('Revenue',scope='UK bank')
+    assert '$' not in p6.metric_explainer('Net margin','5.0%',scope='UK bank')
+    assert not p57._industry_record('banking',()).stats
+    assert p57._industry_record('banking',()).comparisons == ()
