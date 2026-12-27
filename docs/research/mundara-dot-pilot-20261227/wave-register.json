@@ -9,7 +9,7 @@
     "full_Twin_research_candidates": 12
   },
   "progress": {
-    "existing_profiles_research_enriched": 47,
+    "existing_profiles_research_enriched": 64,
     "retained_non_route_candidates": 1,
     "new_completed_Twins": 0,
     "source_admissions": 0,
@@ -28,7 +28,7 @@
     "aviation_retained_conditional_pins": 7,
     "aviation_source_capture_attempts": 51,
     "aviation_eligible_admissions": 0,
-    "initial_pass_deep_partial_candidates": 23,
+    "initial_pass_deep_partial_candidates": 33,
     "government_existing_partial": 22,
     "government_deep_partial_subset": 9,
     "government_full_standard_review_priority": 2,
@@ -46,7 +46,24 @@
     "government_retained_bundled_current_pins": 16,
     "government_retained_conditional_pins": 18,
     "government_original_captures": 45,
-    "government_source_admissions": 0
+    "government_source_admissions": 0,
+    "energy_existing_partial": 17,
+    "energy_deep_partial_subset": 10,
+    "energy_full_standard_review_priority": 2,
+    "energy_non_route_partial": 3,
+    "energy_non_route_deep_subset": 1,
+    "energy_role_only_crosswalk": 1,
+    "energy_observation_groups": 66,
+    "energy_nonheld_direct_original_new_element_groups": 59,
+    "energy_held_groups": 5,
+    "energy_unhashed_web_primary_groups": 2,
+    "energy_retained_current_pins": 10,
+    "energy_retained_conditional_pins": 11,
+    "energy_retained_trace_rows": 28,
+    "energy_direct_original_attempts": 70,
+    "energy_direct_successes": 60,
+    "energy_P61_exact_rechecks": 9,
+    "energy_source_admissions": 0
   },
   "waves": [
     {
@@ -807,10 +824,291 @@
     },
     {
       "wave": 4,
-      "date": null,
+      "date": "2026-12-27",
       "industry": "Energy & Utilities",
-      "state": "pending",
-      "original_daily_plan_date": "2026-12-30"
+      "state": "research_delivered_review_pending",
+      "original_daily_plan_date": "2026-12-30",
+      "records": [
+        {
+          "name": "National Grid",
+          "existing_route_suffix": "energy/national-grid",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-NG01",
+            "EN04-NG02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "SSE",
+          "existing_route_suffix": "energy/sse",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-SSE01",
+            "EN04-SSE02",
+            "EN04-SSE03",
+            "EN04-SSE04",
+            "EN04-SSE05",
+            "EN04-SSE06"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "EDF Energy",
+          "existing_route_suffix": "energy/edf-energy",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-EDF01",
+            "EN04-EDF02",
+            "EN04-EDF03",
+            "EN04-EDF04",
+            "EN04-EDF05",
+            "EN04-EDF06"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Octopus Energy Group",
+          "existing_route_suffix": "energy/octopus-energy",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-OCT01",
+            "EN04-OCT02",
+            "EN04-OCT03",
+            "EN04-OCT04",
+            "EN04-OCT05"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "E.ON Next",
+          "existing_route_suffix": "energy/eon-next",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-EON01",
+            "EN04-EON02",
+            "EN04-EON03",
+            "EN04-EON04"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "NESO",
+          "existing_route_suffix": "energy/neso",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-NES01",
+            "EN04-NES02",
+            "EN04-NES03",
+            "EN04-NES04",
+            "EN04-NES05",
+            "EN04-NES06"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Scottish Power Transmission",
+          "existing_route_suffix": "energy/scottish-power-transmission",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-SPT01"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Centrica",
+          "existing_route_suffix": "energy/centrica",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-CEN01",
+            "EN04-CEN02",
+            "EN04-CEN03"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Electricity North West",
+          "existing_route_suffix": "energy/electricity-north-west",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-ENW01",
+            "EN04-ENW02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Aggreko",
+          "existing_route_suffix": "energy/aggreko",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-AGG01"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "bp",
+          "existing_route_suffix": "energy/bp",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-SER03",
+            "EN04-BP01",
+            "EN04-BP02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Ørsted",
+          "existing_route_suffix": "energy/orsted",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-ORS01",
+            "EN04-ORS02",
+            "EN04-ORS03"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Serica Energy",
+          "existing_route_suffix": "energy/serica-energy",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-SER01",
+            "EN04-SER02",
+            "EN04-SER03",
+            "EN04-BP01",
+            "EN04-BP02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "National Gas",
+          "existing_route_suffix": "energy/national-gas",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-GAS01",
+            "EN04-GAS02",
+            "EN04-GAS03",
+            "EN04-GAS04"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Cadent",
+          "existing_route_suffix": "energy/cadent",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-CAD01",
+            "EN04-CAD02",
+            "EN04-CAD03"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "United Utilities",
+          "existing_route_suffix": "energy/united-utilities",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "EN04-UU01",
+            "EN04-UU02",
+            "EN04-UU03",
+            "EN04-UU04"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Ofgem",
+          "existing_route_suffix": "energy/ofgem",
+          "maturity": "partial",
+          "observation_ids": [
+            "EN04-OFG01",
+            "EN04-OFG02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Kraken",
+          "existing_route_suffix": null,
+          "maturity": "non-route partial",
+          "observation_ids": [
+            "EN04-OCT04",
+            "EN04-OCT05",
+            "EN04-EON01",
+            "EN04-EON02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Field",
+          "existing_route_suffix": null,
+          "maturity": "non-route partial",
+          "observation_ids": [
+            "EN04-FIELD01",
+            "EN04-FIELD02"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "Smart DCC / DCC2 (identity boundary)",
+          "existing_route_suffix": null,
+          "maturity": "non-route deep partial",
+          "observation_ids": [
+            "EN04-DCC01",
+            "EN04-DCC02",
+            "EN04-DCC03",
+            "EN04-DCC04",
+            "EN04-DCC05"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        },
+        {
+          "name": "OVO",
+          "existing_route_suffix": null,
+          "maturity": "role-level crosswalk only",
+          "observation_ids": [
+            "EN04-EON03",
+            "EN04-EON04"
+          ],
+          "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+          "source_status": "research only; exact claim and source/identity owner review pending"
+        }
+      ],
+      "artifacts": [
+        "2026-12-27-wave-04-energy-economic-handoff.md",
+        "2026-12-27-wave-04-energy-economic-reconciliation.json",
+        "2026-12-27-wave-04-energy-enterprise-gaps.json",
+        "2026-12-27-wave-04-energy-handover.md",
+        "2026-12-27-wave-04-energy-observations.json",
+        "2026-12-27-wave-04-energy-retained-inventory.json",
+        "2026-12-27-wave-04-energy-source-manifest.json"
+      ],
+      "governance_blockers": [
+        "Effective operator-owned live Source lifecycle unavailable; bundled-current and conditional retained scopes not live admission. NRG-001 archive not accessible.",
+        "Retained Ofgem transcript headline disagrees with formal overview; exact contradiction held; EDF response revision differs; no substitution.",
+        "Cadent and ENWL query-bearing exact original holds; E.ON/OVO and Hornsea web-only/rights holds; bp raw 403 and gated buyer; no bypass. ONS query-bearing workbook hold remains.",
+        "CVM GDP output weights not UK GVA; D/E role versus SIC; capital/RAV/RCV/currency and period distinctions; Field capacity-duration discrepancy; predecessor/successor DCC and UK/global Kraken ownership boundaries.",
+        "No full schedule evidenced. Exact gaps per profile. Two priorities SSE/NESO. No implementation or Source writes."
+      ],
+      "next_action": "Wave 5 Technology; reconcile Kraken, R2 retained vendor relationships and UK/global boundaries, then Telecommunications prioritising VodafoneThree and CityFibre, then cross-industry gap closure."
     },
     {
       "wave": 5,
@@ -835,13 +1133,13 @@
       "final_reconciliation_date": "2027-01-02"
     }
   ],
-  "next_wave": 4,
+  "next_wave": 5,
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 3,
+  "run_index": 4,
   "latest_verified_main": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
-  "branch_expected_parent": "cdfb75484c503289bb6ab6b0f98bcac06944dd1c",
+  "branch_expected_parent": "2ac359be2f78a568e89c598f756b1322a3be0b88",
   "run_history": [
     {
       "run_index": 1,
@@ -874,6 +1172,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
       "prior_run_status": "12:00 scheduler completed 12:21:06; PR #809 exact head and run register 2; latest scheduler inspection before publication showed only current 14:00 run active; 10:00 scheduler completion was unpublished staging recovered in run 2, not counted as a distinct delivered research run.",
       "capture_ledger": "2026-12-27-wave-03-government-source-manifest.json"
+    },
+    {
+      "run_index": 4,
+      "date": "2026-12-27",
+      "wave": 4,
+      "kind": "16:00 scheduled opportunity",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "2ac359be2f78a568e89c598f756b1322a3be0b88",
+      "main_verified": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
+      "prior_run_status": "Prior verified PR #809 exact head and run register 3; scheduler peek during this run did not expose matching prior task status; exact-head lease mandatory. No competing ref movement observed at starting check.",
+      "capture_ledger": "2026-12-27-wave-04-energy-source-manifest.json"
     }
   ]
 }

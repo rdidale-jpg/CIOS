@@ -1,0 +1,920 @@
+{
+  "as_of": "2026-12-27",
+  "verified_main": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
+  "scope": "All 17 scoped routes from P5.8–P5.10 plus reference, R2 energy named relationships, P6 enterprise lenses, P6.1 host weights, W2/W3 context, and available bundle. No NRG-001 archive or effective owned lifecycle accessible; do not claim canonical live availability.",
+  "bundled_counts": {
+    "current": 301,
+    "superseded": 3
+  },
+  "retained_records": [
+    {
+      "id": "r2-desnz-ai-energy",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/calls-for-evidence/vision-for-an-ai-enabled-clean-energy-system/vision-for-an-ai-enabled-clean-energy-system-html",
+      "title": "Vision for an AI-enabled clean energy system",
+      "document_date": "2026-09-08",
+      "reporting_period": "September 2026 call for evidence",
+      "sha256": "8244dca936bf84ac40ed5d91d71a4360bfdb98c38f3d70a00dc95cec8ea495f5",
+      "retrieved_at": "2026-12-14T22:39:04Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_economics.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-ai-energy-adoption",
+          "topic": "strategy",
+          "title": "Energy AI depends on operational integration and assurance",
+          "observation": "In its call for evidence, DESNZ points to more than 200,000 NESO balancing instructions in June 2025, about ten times the December 2023 volume. This counts balancing instructions. The consultation identifies fragmented data, legacy integration and accountability as barriers. Test forecasting or decision support against measured performance and fallback procedures. More autonomous scenarios are exploratory.",
+          "scope": "Great Britain electricity system context · policy consultation published September 2026",
+          "locator": "A more distributed, dynamic and digital system; Barriers to near-term adoption; Key risks to test",
+          "metrics": []
+        }
+      ],
+      "limitation": "Primary policy consultation. Describes possibilities and constraints; cited data retain attribution."
+    },
+    {
+      "id": "r2-service-infosys-bp",
+      "publisher": "Infosys",
+      "url": "https://www.infosys.com/newsroom/press-releases/2023/relationship-transform-digital-application-landscape.html",
+      "title": "Infosys and bp announce an application-services memorandum",
+      "document_date": "2023-05-16",
+      "reporting_period": "Announcement dated 16 May 2023",
+      "sha256": "da049721f48b1cff37be26f2b4ae0fa298f01459ea47ac0beaffda25dcc4553a",
+      "retrieved_at": "2026-12-14T22:24:00Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_services.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-service-infosys-bp-bp",
+          "topic": "partners",
+          "title": "Infosys and bp announced intent around application development and support",
+          "observation": "Infosys says the 10 May memorandum set out an intention for Infosys to be bp’s primary partner for work including development, modernisation, management and maintenance. A memorandum alone does not verify the awarded contract, later delivery or current supplier scope.",
+          "scope": "bp global application landscape · UK customer relevance, delivery geography unconfirmed",
+          "locator": "Opening paragraphs",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public publisher material. Attributed to the publisher and scoped by each finding."
+    },
+    {
+      "id": "r2-service-wipro-uki",
+      "publisher": "Wipro",
+      "url": "https://www.wipro.com/en-UKI/",
+      "title": "Wipro UK and Ireland services and references",
+      "document_date": null,
+      "reporting_period": "UK and Ireland catalogue inspected December 2026",
+      "sha256": "fd0a2db8de54610b786b1493464d0f8d6695a2a4ccc187558bef10cfe817348d",
+      "retrieved_at": "2026-12-14T22:24:02Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_services.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-service-wipro-uki-aggreko",
+          "topic": "partners",
+          "title": "Wipro describes automating parts of Aggreko’s finance and procurement work",
+          "observation": "The supplier reports a customised solution for transaction processing. The UK and Ireland page does not establish the commercial terms, independently measured savings or current operating scope.",
+          "scope": "Aggreko finance and procurement · supplier case",
+          "locator": "Wipro selected as a partner in the transformation of Aggreko’s finance and procurement function",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public publisher material. Attributed to the publisher and scoped by each finding."
+    },
+    {
+      "id": "r2-service-eviden-orsted-case",
+      "publisher": "Eviden",
+      "url": "https://eviden.com/en/news-insights/case-studies/critical-communications-orsteds-offshore-wind-farms",
+      "title": "Eviden reports critical communications work at Ørsted wind farms",
+      "document_date": null,
+      "reporting_period": "Case study inspected December 2026",
+      "sha256": "b4028c3572f0964edccee04a57174187776ab7bc2335e407aed1f284c36d810a",
+      "retrieved_at": "2026-12-14T22:31:21Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_services.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-service-eviden-orsted-case",
+          "topic": "partners",
+          "title": "Eviden reports critical communications work at Ørsted wind farms",
+          "observation": "The supplier describes radio, marine and aviation communications, dispatch, tracking and network management across multiple projects. The UK examples named are Hornsea 2 and 3, but the global project count and capacity do not measure UK delivery alone.",
+          "scope": "Ørsted global offshore wind portfolio including Hornsea sites · supplier case",
+          "locator": "Critical communications and landmark projects sections",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public publisher material. Attributed to the publisher and scoped by each finding."
+    },
+    {
+      "id": "r2-service-wipro-electricity-northwest",
+      "publisher": "Wipro",
+      "url": "https://www.wipro.com/newsroom/press-releases/archives/wipro-secures-major-it-services-contract-with-electricity-north-/",
+      "title": "Wipro’s historic Electricity North West IT separation and managed services award",
+      "document_date": "2010-10-29",
+      "reporting_period": "Announcement dated 2010-10-29",
+      "sha256": "34b751e130e9bb064e5523cb0f46b375f5bbbab5278ededbc56a30402e0f9b5a",
+      "retrieved_at": "2026-12-14T22:37:38Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_services.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-service-wipro-electricity-northwest",
+          "topic": "partners",
+          "title": "Wipro’s historic Electricity North West IT separation and managed services award",
+          "observation": "Wipro announced a five-year relationship in October 2010 for service transition, datacentre setup, migration and managed IT. This is a historical reference. It provides no evidence of renewal, incumbency today or current ownership of the service.",
+          "scope": "Electricity North West Limited UK network operator · historical award",
+          "locator": "Award, term and planned work",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public publisher material. Attributed to the publisher and scoped by each finding."
+    },
+    {
+      "id": "r2-platform-sap-centrica",
+      "publisher": "SAP",
+      "url": "https://news.sap.com/uk/2026/05/centrica-adopts-rise-with-sap-to-support-ai-driven-transformation/",
+      "title": "Centrica adopts RISE with SAP",
+      "document_date": "2026-05-27",
+      "reporting_period": "May 2026 announcement",
+      "sha256": "5ffd2d53a73f5a85146e808e54d64ef13912f654ef73515c3baccca81ebe6c6e",
+      "retrieved_at": "2026-12-14T22:23:48Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-platform-sap-centrica-centrica",
+          "topic": "partners",
+          "title": "Centrica’s RISE decision followed a Business Data Cloud milestone",
+          "observation": "SAP reports a first Business Data Cloud go-live in February 2026. It separately reports Centrica’s RISE decision, initially in finance, and a July 2026 target. Microsoft and systems integrators are referenced without named integrator ownership. Verify which milestones were subsequently delivered.",
+          "scope": "Centrica corporate services; supplier report with customer attribution",
+          "locator": "Announcement and Darren Miles statement",
+          "metrics": []
+        }
+      ],
+      "limitation": "Supplier announcement with attributed Centrica executive. Distinguishes reported completion from a scheduled milestone."
+    },
+    {
+      "id": "r2-platform-sap-serica",
+      "publisher": "SAP",
+      "url": "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/",
+      "title": "Serica Energy ERP for acquired North Sea operations",
+      "document_date": "2026-12-02",
+      "reporting_period": "December 2026 supplier account",
+      "sha256": "734fda7ad9acb7b8fde48a34d7adbc0ee9c4164accb359b33a19155b4d7a82a2",
+      "retrieved_at": "2026-12-14T22:36:50Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-platform-sap-serica-case",
+          "topic": "partners",
+          "title": "Serica moves the West of Shetland Gas Plant onto SAP private cloud",
+          "observation": "SAP reports an eight-month RISE with SAP deployment covering finance, supply and work management for the West of Shetland Gas Plant. It names Applexus, AG Consultancy & Apps, and delaware as technical partners. Group-wide transition remains a roadmap.",
+          "scope": "Serica Energy, acquired plant scope; vendor publication with customer attribution",
+          "locator": "First-phase deployment and head of IT remarks",
+          "metrics": []
+        }
+      ],
+      "limitation": "Bounded participant or supplier account. Dates, counterparties and uncertainties are retained at statement level."
+    },
+    {
+      "id": "r2-platform-snow-grid",
+      "publisher": "ServiceNow",
+      "url": "https://www.servicenow.com/customers/national-grid-esg.html",
+      "title": "National Grid sustainability and IT case",
+      "document_date": null,
+      "reporting_period": "Undated customer case inspected",
+      "sha256": "9b2e83dc34e3f88e9149fd66e81312c67635321a057370764a1459de7b97fba1",
+      "retrieved_at": "2026-12-14T22:36:51Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_r2_platforms.py",
+      "claim_records": [
+        {
+          "claim_id": "r2-platform-snow-grid-case",
+          "topic": "partners",
+          "title": "National Grid builds sustainability data on ServiceNow",
+          "observation": "ServiceNow describes an established IT Service Management relationship and expansion to ESG Management, Integrated Risk Management and Strategic Portfolio Management. The vendor quotes National Grid’s sustainable IT and governance lead. This concerns corporate IT and cannot be treated as a grid operations platform award.",
+          "scope": "National Grid corporate IT; supplier case with named customer role",
+          "locator": "From regulatory compliance to sustainability",
+          "metrics": []
+        }
+      ],
+      "limitation": "Bounded participant or supplier account. Dates, counterparties and uncertainties are retained at statement level."
+    },
+    {
+      "id": "p59-desnz",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/api/content/government/publications/desnz-annual-report-and-accounts-2025-to-2026/performance-report",
+      "title": "Department for Energy Security and Net Zero annual report and accounts 2025 to 2026",
+      "document_date": null,
+      "reporting_period": "2025–26 annual reporting",
+      "sha256": "87282893179ffc30d10828d0563b9510fd96e569cf1b5a8bfac420a3ada6c68d",
+      "retrieved_at": "2026-12-19T13:26:54.572230+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-r4-priority-14",
+          "topic": "strategy",
+          "title": "Bill intervention and delivery assurance are different levers",
+          "observation": "DESNZ described measures expected to reduce average household policy costs by £150 from April 2026. Its 2025–26 report separately identified material non-compliance in certain ECO4 and Great British Insulation Scheme measures. The average is a policy estimate, not an observed per-household saving; verify scheme changes before approaching a delivery dependency.",
+          "scope": "Household bill policy estimate and separate programme assurance",
+          "locator": "Online performance report, affordability and scheme assurance",
+          "metrics": []
+        },
+        {
+          "claim_id": "p59-r4-priority-14-context",
+          "topic": "strategy",
+          "title": "Related reported context",
+          "observation": "DESNZ reports a North Seas countries agreement to deliver 100 GW of offshore wind through joint projects by 2050, including hybrid assets. The figure is neither UK-only capacity nor commissioned infrastructure. Grid and delivery authorities need separate evidence.",
+          "scope": "Multi-country joint ambition and time horizon.",
+          "locator": "Online performance report, offshore wind cooperation",
+          "metrics": []
+        }
+      ],
+      "limitation": "R4 retained public original-byte capture; working evidence, not a canonical entity binding or buying authority."
+    },
+    {
+      "id": "p59-sse",
+      "publisher": "SSE plc",
+      "url": "https://www.sse.com/investors/annual-report-2026/",
+      "title": "SSE Annual Report 2026 performance highlights",
+      "document_date": null,
+      "reporting_period": "2025/26 reporting, five-year plan to 2030",
+      "sha256": "56372adee865c644c7e13e19155035138bd571ec44267895ff9ba8f5ee0331df",
+      "retrieved_at": "2026-12-26T19:17:27.842904+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-sse-investment",
+          "topic": "finance",
+          "title": "Record capital deployment and a separate forward plan",
+          "observation": "SSE reported £3.586bn adjusted investment and capex in FY26. Its £33bn five-year investment plan to 2030 primarily focuses on electricity networks; the plan is not realised spending.",
+          "scope": "SSE group · adjusted investment and capex, forward plan",
+          "locator": "Performance highlights",
+          "metrics": [
+            [
+              "Adjusted investment and capex",
+              3.586,
+              "GBP billion"
+            ]
+          ]
+        },
+        {
+          "claim_id": "p59-sse-profit",
+          "topic": "finance",
+          "title": "Reported and adjusted operating profit differ",
+          "observation": "Group reported operating profit was £1,889m; adjusted operating profit was £2,237m. The two bases must not be mixed with each other or regulator allowances.",
+          "scope": "SSE group · FY26 profit bases",
+          "locator": "Performance highlights",
+          "metrics": [
+            [
+              "Reported operating profit",
+              1889,
+              "GBP million"
+            ],
+            [
+              "Adjusted operating profit",
+              2237,
+              "GBP million"
+            ]
+          ]
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p59-edf-energy",
+      "publisher": "EDF",
+      "url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "title": "UK investment and performance update",
+      "document_date": "2026-02-20",
+      "reporting_period": "2025 results and 2026–28 plan",
+      "sha256": "30972a6c47e36ba4326ea7956790a5df1de357cde85b903861e8f5026e26e99a",
+      "retrieved_at": "2026-12-26T19:17:33.411036+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-edf-energy-investment",
+          "topic": "finance",
+          "title": "UK investment and a forward commitment",
+          "observation": "EDF reported over £5bn invested in Britain during 2025 and £1.9bn EBITDA. It plans a further £15bn across UK businesses during 2026–28; planned funds are not delivered investment or supplier spend.",
+          "scope": "EDF UK activities · issuer-reported amounts",
+          "locator": "Opening performance and investment section",
+          "metrics": []
+        },
+        {
+          "claim_id": "p59-edf-energy-generation",
+          "topic": "operations",
+          "title": "Generation and customer supply span different markets",
+          "observation": "EDF said its nuclear fleet supplied around 12% of UK total power demand in 2025 and that it served around five million residential accounts. A demand share and account count do not have a common denominator.",
+          "scope": "EDF UK activities · 2025 nuclear production and residential accounts",
+          "locator": "Performance overview",
+          "metrics": []
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p59-octopus-energy",
+      "publisher": "Octopus Energy Group",
+      "url": "https://octopus.energy/press/octopus-energy-group-to-spin-off-kraken/",
+      "title": "Kraken spin-off announcement",
+      "document_date": "2025-09-18",
+      "reporting_period": "September 2025 announcement",
+      "sha256": "79d8b02737d413b7f0e60af77d89ed75926ae8f4f3ef4f4e5922f2dc51c92cfc",
+      "retrieved_at": "2026-12-26T19:17:33.573206+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-octopus-energy-platform",
+          "topic": "strategy",
+          "title": "Utility retail and platform licensing are distinct",
+          "observation": "Octopus Energy Group announced a spin-off of Kraken. At announcement Kraken was contracted for more than 70m household and business accounts globally; contracted accounts are neither active accounts nor Octopus UK energy customers. The announcement is not proof of completed separation.",
+          "scope": "Octopus Energy Group / Kraken · global contracted platform accounts",
+          "locator": "Opening announcement",
+          "metrics": []
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p59-eon-next",
+      "publisher": "Kraken",
+      "url": "https://www.kraken.tech/press-releases/e-on-next-to-unleash-the-kraken-for-cheaper-cleaner-energy",
+      "title": "Residential Flex launch with E.ON Next",
+      "document_date": "2025-05-28",
+      "reporting_period": "28 May 2025 launch announcement",
+      "sha256": "202db3c11970b916b53651a86f87e7ae61716c8b0d7db46f292c6d8f10d6c0b5",
+      "retrieved_at": "2026-12-26T19:17:33.634906+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-eon-next-flex",
+          "topic": "partners",
+          "title": "Flexible demand connects retail and household assets",
+          "observation": "Kraken announced residential flexible demand management for more than five million E.ON energy customers in the UK, covering automated charging and heating. The stated addressable population is not active adoption, measured savings or wider E.ON group coverage.",
+          "scope": "E.ON Next / Kraken · UK supplier-reported launch",
+          "locator": "Residential Flex announcement",
+          "metrics": []
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p59-neso",
+      "publisher": "National Energy System Operator",
+      "url": "https://www.neso.energy/who-we-are/what-we-do",
+      "title": "About NESO",
+      "document_date": null,
+      "reporting_period": "Undated official remit inspected 26 December 2026",
+      "sha256": "564c1afe5d3c64551712445abd86f1657505240bdccd56c9f586a88b555d66eb",
+      "retrieved_at": "2026-12-26T19:19:08.212957+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-neso-remit",
+          "topic": "operations",
+          "title": "System operation and planning differ from asset ownership",
+          "observation": "NESO describes responsibilities established under the Energy Act 2023, combining system operations and energy planning across electricity and gas. This is a remit description, not a network asset valuation or investment outcome.",
+          "scope": "Great Britain · statutory system operator stated remit",
+          "locator": "About NESO and What we do",
+          "metrics": []
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p59-scottish-power-transmission",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-SPT.pdf",
+      "title": "RIIO-3 Final Determinations – Scottish Power Transmission (SPT)",
+      "document_date": "2025-12-04",
+      "reporting_period": "RIIO-ET3, April 2026–March 2031",
+      "sha256": "f03e2a5e3abd73e0bebee385bf792a4241b11a6c52f9d6b663853f62e2b76020",
+      "retrieved_at": "2026-12-26T19:19:35.227486+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p59_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p59-scottish-power-transmission-allowance",
+          "topic": "finance",
+          "title": "The regulated core allowance is below the submission",
+          "observation": "Ofgem determined core baseline totex of £1,999.4m against SPT’s submitted £2,224.2m; the decision shows £3,548.3m ex ante allowances including other categories. All are in 2023/24 prices and are regulatory allowances, not realised expenditure or the entire ScottishPower group investment plan.",
+          "scope": "Scottish Power Transmission · RIIO-ET3 final determination",
+          "locator": "Table 1, printed p. 5",
+          "metrics": [
+            [
+              "Core baseline totex allowance",
+              1999.4,
+              "GBP million"
+            ],
+            [
+              "Ex ante allowances",
+              3548.3,
+              "GBP million"
+            ]
+          ]
+        }
+      ],
+      "limitation": "Original public publisher bytes retrieved on 26 December 2026; isolated facts and original analytical paraphrases only. No canonical binding."
+    },
+    {
+      "id": "p510-national-gas",
+      "publisher": "National Gas",
+      "url": "https://www.nationalgas.com/about-us",
+      "title": "About us",
+      "document_date": null,
+      "reporting_period": "Public description inspected 2026-12-26",
+      "sha256": "3fd068a44473a94dc6ed963f0d218a2c9caf5c43986dd25cf196e64f8a5fe263",
+      "retrieved_at": "2026-12-26T20:18:48.242464+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p510_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p510-national-gas-role",
+          "topic": "operations",
+          "title": "Gas transmission",
+          "observation": "National Gas Transmission owns and operates the national gas transmission system moving gas from terminals and ports around Britain. Gas transmission should be distinguished from local distribution and retail supply.",
+          "scope": "Great Britain gas infrastructure; group role not regulated asset value",
+          "locator": "Our business; National Gas Transmission",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public factual role description; Great Britain gas infrastructure; group role not regulated asset value. No reproduced expression, figures, canonical binding or inferred contracts."
+    },
+    {
+      "id": "p510-cadent",
+      "publisher": "Cadent Gas Ltd",
+      "url": "https://cadentgas.com/about-us",
+      "title": "About us",
+      "document_date": null,
+      "reporting_period": "Public description inspected 2026-12-26",
+      "sha256": "863669ba598c7404c74ea70a8915115203083f9018e7d1511df54f4166af4d57",
+      "retrieved_at": "2026-12-26T20:18:48.297151+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p510_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p510-cadent-role",
+          "topic": "operations",
+          "title": "Gas distribution",
+          "observation": "Cadent describes a pipe network connecting homes and businesses, with gas mains replacement and engineering activity. This represents local gas-network operation, not retail energy supply.",
+          "scope": "Disclosed gas pipe network; no customer count or group financial measures",
+          "locator": "Who we are; future of gas",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public factual role description; Disclosed gas pipe network; no customer count or group financial measures. No reproduced expression, figures, canonical binding or inferred contracts."
+    },
+    {
+      "id": "p510-united-utilities",
+      "publisher": "United Utilities",
+      "url": "https://www.unitedutilities.com/corporate/about-us/",
+      "title": "About us",
+      "document_date": null,
+      "reporting_period": "Public description inspected 2026-12-26",
+      "sha256": "2d104daf45ee366b5ffb2febb5e670d5405fc111f165653451dbe34dda97f6db",
+      "retrieved_at": "2026-12-26T20:18:48.132161+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p510_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p510-united-utilities-role",
+          "topic": "operations",
+          "title": "Water and wastewater (adjacent utility)",
+          "observation": "United Utilities describes responsibility for water and wastewater in north-west England. These utility operations are outside the Ofgem gas and electricity allowances displayed on the energy overview.",
+          "scope": "Water and wastewater services; North West England; outside RIIO-3 energy funding",
+          "locator": "About Us",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public factual role description; Water and wastewater services; North West England; outside RIIO-3 energy funding. No reproduced expression, figures, canonical binding or inferred contracts."
+    },
+    {
+      "id": "p510-ofgem",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/about-us",
+      "title": "About us",
+      "document_date": null,
+      "reporting_period": "Public description inspected 2026-12-26",
+      "sha256": "2badc1c1a5369cc46f8d2def2e3ba087ba2d440beb2b80d1c20e444150037155",
+      "retrieved_at": "2026-12-26T20:18:50.021239+00:00",
+      "source_status": "not in bundled register; conditional or context only",
+      "repo_path": "cios/applications/flora/mundara_p510_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "p510-ofgem-role",
+          "topic": "operations",
+          "title": "Regulation and oversight",
+          "observation": "Ofgem describes its role as the regulator of energy in Great Britain and its status as a non-ministerial department. Regulatory allowances are not regulator revenue or realised spending.",
+          "scope": "Great Britain energy regulatory remit; not Northern Ireland",
+          "locator": "Who we are",
+          "metrics": []
+        }
+      ],
+      "limitation": "Public factual role description; Great Britain energy regulatory remit; not Northern Ireland. No reproduced expression, figures, canonical binding or inferred contracts."
+    },
+    {
+      "id": "national-grid-h127",
+      "publisher": "National Grid plc",
+      "url": "https://www.nationalgrid.com/document/601726/download",
+      "title": "National Grid 2026/27 Half Year Results Statement",
+      "document_date": "2026-11-05",
+      "reporting_period": "Six months ended 30 September 2026",
+      "sha256": "b18cec2a645beb5aea85cc71da1133291e407e6a65eab124e2ed75acd8af33f8",
+      "retrieved_at": "2026-12-12T03:11:00Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_public_evidence.py",
+      "claim_records": [
+        {
+          "claim_id": "grid-h127-profit",
+          "topic": "finance",
+          "title": "UK transmission and distribution followed different profit paths",
+          "observation": "Transmission statutory operating profit rose £337m (41.6%), while distribution fell £11m (2.3%). Both are on an actual-currency basis and on a matched half-year window. The comparison does not identify a tariff or profit margin.",
+          "scope": "National Grid UK Electricity Transmission and Distribution · actual-currency statutory operating profit",
+          "locator": "Printed page 3, financial performance",
+          "metrics": [
+            [
+              "Transmission HY27",
+              1147,
+              "GBP million"
+            ],
+            [
+              "Transmission HY26",
+              810,
+              "GBP million"
+            ],
+            [
+              "Distribution HY27",
+              477,
+              "GBP million"
+            ],
+            [
+              "Distribution HY26",
+              488,
+              "GBP million"
+            ]
+          ]
+        },
+        {
+          "claim_id": "grid-h127-connections",
+          "topic": "operations",
+          "title": "Transmission brought new generation and storage onto the network",
+          "observation": "The issuer reported 2.5 GW of connections energised during the half year, including Uskmouth battery storage and Sofia offshore wind. The individual examples are part of the aggregate, not new capacity to add to it.",
+          "scope": "National Grid UK Electricity Transmission · reported half-year energisations",
+          "locator": "Printed page 4, capital delivery",
+          "metrics": [
+            [
+              "All reported energisations",
+              "2.5",
+              "GW"
+            ],
+            [
+              "Sofia offshore wind",
+              "1.4",
+              "GW"
+            ],
+            [
+              "Uskmouth battery storage",
+              "0.35",
+              "GW"
+            ]
+          ]
+        },
+        {
+          "claim_id": "grid-h127-projects",
+          "topic": "timeline",
+          "title": "UK transmission projects moved through different delivery stages",
+          "observation": "The issuer reported September completion of the Grain to Tilbury main tunnel, end-of-October development consent for Sea Link and early-November consent submissions for Eastern Green Links 3 and 4. A submitted application, consent and completed work are separate milestones.",
+          "scope": "National Grid UK Electricity Transmission · September to November 2026",
+          "locator": "Printed page 4, capital delivery",
+          "metrics": []
+        },
+        {
+          "claim_id": "grid-h127-people",
+          "topic": "people",
+          "title": "Recruitment rose alongside a simplified executive structure",
+          "observation": "National Grid reported reducing the Group Executive Committee from 13 to eight members in August and recruiting more than 3,600 people in the half, including over 400 graduates and apprentices. The recruited headcount is a flow rather than a net workforce increase.",
+          "scope": "National Grid group · reported half-year recruitment and August operating model",
+          "locator": "Printed page 7, Leadership, People and Performance",
+          "metrics": []
+        }
+      ],
+      "limitation": "Re-inspected results PDF. This is the same revision used by the capital investment view."
+    },
+    {
+      "id": "nrg-ofgem-riio3-transcript",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3%20Investor%20Call%20%E2%80%93%20Final%20Determination%20transcript.pdf",
+      "title": "RIIO-3 final determination investor call",
+      "document_date": "2025-12-04",
+      "reporting_period": "2026-31",
+      "sha256": "6461dc1a3394196585695cab2e719a3704f8146c64ee2de1c879475c6e639b58",
+      "retrieved_at": "2026-12-07T00:00:00Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_investment.py",
+      "claim_records": [
+        {
+          "claim_id": "nrg-ofgem-riio3-transcript",
+          "locator": "page 2",
+          "observation": "£28.1bn total, £10.3bn ET, £3.2bn GT and £14.6bn GD; separate contradictory overview candidate below."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "nrg-ng-h127",
+      "publisher": "National Grid plc",
+      "url": "https://www.nationalgrid.com/document/601726/download",
+      "title": "2026/27 interim results",
+      "document_date": "2026-11-05",
+      "reporting_period": "six months ended 30 September 2026",
+      "sha256": "b18cec2a645beb5aea85cc71da1133291e407e6a65eab124e2ed75acd8af33f8",
+      "retrieved_at": "2026-12-07T00:00:00Z",
+      "source_status": "current",
+      "repo_path": "cios/applications/flora/mundara_investment.py",
+      "claim_records": [
+        {
+          "claim_id": "nrg-ng-h127-capex",
+          "locator": "Group capital investment table; actual exchange rates",
+          "observation": "UK Transmission £2,888m, £1,684m prior; UK Distribution £834m, £756m prior; group £6,707m. UK matched change £1,282m, +52.5%; not separate second document."
+        }
+      ],
+      "limitation": ""
+    }
+  ],
+  "unique_current_exact_pins": 10,
+  "conditional_pins": 11,
+  "context_prior_source_records": [
+    {
+      "id": "NSTA",
+      "url": "https://www.nstauthority.co.uk/news-publications/north-sea-production-emissions-down-six-years-in-a-row/",
+      "publisher": "North Sea Transition Authority",
+      "publication_or_update_date": null,
+      "scope": "UK offshore production2025, not all sectionB",
+      "retrieved_on": "2026-11-18",
+      "locator": "Emissions trajectory and platform electrification paragraphs",
+      "excerpt_sha256": "cfe13d7fee5577b200ad044f65dec6a0512aeb0cdd700e4a5b755dd87c1bd769",
+      "retrieval_reference": "turn55view2",
+      "extent": "original HTML passages inspected",
+      "original_bytes_acquired": false,
+      "original_bytes_sha256": null,
+      "rights_basis": "publisher_terms_unresolved",
+      "intended_use": "minimal factual research transcription and original analysis; no report/table wholesale redistribution",
+      "public_use_decision": "pending_existing_Source_owner",
+      "canonical_acceptance": false,
+      "verification": "original_primary_passage_review"
+    },
+    {
+      "id": "CAP",
+      "url": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026",
+      "publisher": "Ofgem",
+      "publication_or_update_date": "2026-08-26",
+      "scope": "GB default domestic energy tariffs1Oct–31Dec2026",
+      "retrieved_on": "2026-11-18",
+      "locator": "Opening change announcement",
+      "excerpt_sha256": "45d00b76a9cd78baf1371b8b2295daa380bfdfa9c07d81016456c7e6f82f8fb6",
+      "retrieval_reference": "turn56view0",
+      "extent": "original HTML passages inspected",
+      "original_bytes_acquired": false,
+      "original_bytes_sha256": null,
+      "rights_basis": "publisher_terms_unresolved",
+      "intended_use": "minimal factual research transcription and original analysis; no report/table wholesale redistribution",
+      "public_use_decision": "pending_existing_Source_owner",
+      "canonical_acceptance": false,
+      "verification": "original_primary_passage_review"
+    },
+    {
+      "id": "WATER",
+      "url": "https://www.gov.uk/government/publications/water-resources-2025-2026-analysis-of-the-water-industrys-annual-water-resources-performance/water-resources-2025-to-2026-analysis-of-the-water-industrys-annual-water-resources-performance",
+      "publisher": "Environment Agency",
+      "publication_or_update_date": "2026-10-29",
+      "scope": "England water-company FY2025/26, not waste/NI or allUK",
+      "retrieved_on": "2026-11-18",
+      "locator": "Foreword paragraphs on leakage/demand/variation",
+      "excerpt_sha256": "a717e9087e9d47278bfad4ddb372e322aa289c1b2dde3549eebb7e7f61f135d4",
+      "retrieval_reference": "turn55view0",
+      "extent": "original HTML passages inspected",
+      "original_bytes_acquired": false,
+      "original_bytes_sha256": null,
+      "rights_basis": "OGL_v3_except_identified_third_party_material; preserve attribution; no new runtime admission",
+      "intended_use": "minimal factual research transcription and original analysis; no report/table wholesale redistribution",
+      "public_use_decision": "pending_existing_Source_owner",
+      "canonical_acceptance": false,
+      "verification": "original_primary_passage_review"
+    },
+    {
+      "id": "ENERGY",
+      "url": "https://assets.publishing.service.gov.uk/media/6aba66a0a9c3d267bcccefa3/Energy_Trends_September_2026.pdf",
+      "publisher": "DESNZ",
+      "publication_or_update_date": "2026-09-29",
+      "scope": "UK Apr–Jun2026; generationTWh/share vsprimaryenergyMtoe",
+      "retrieved_on": "2026-11-18",
+      "locator": "Printedpage1 highlights; page0 visuallychecked",
+      "excerpt_sha256": "6a6cb8b2faf9dc5b15ae5b23032bedef8e1a917a69a54486b9d3db983a5c869a",
+      "retrieval_reference": "turn62view2; turn65view4",
+      "extent": "PDF text and page0 screenshot inspected; no original byte archive",
+      "original_bytes_acquired": false,
+      "original_bytes_sha256": null,
+      "rights_basis": "OGL_v3_except_identified_third_party_material; preserve attribution; no new runtime admission",
+      "intended_use": "minimal factual research transcription and original analysis; no report/table wholesale redistribution",
+      "public_use_decision": "pending_existing_Source_owner",
+      "canonical_acceptance": false,
+      "verification": "original_primary_passage_review"
+    },
+    {
+      "id": "GRID",
+      "url": "https://www.nationalgrid.com/document/601726/download",
+      "publisher": "National Grid plc",
+      "publication_or_update_date": "2026-11-05",
+      "scope": "Group UK/US H1to30Sep2026 vsfiveyearplan2026/27–2030/31",
+      "retrieved_on": "2026-11-18",
+      "locator": "Printedpage1 highlights/strategicprogress",
+      "excerpt_sha256": "256f53d8905deb675564ae401bd63220a887e1db61fc84c0c45902361ce1c516",
+      "retrieval_reference": "turn64view1",
+      "extent": "PDF textpage0 inspected; no original byte archive",
+      "original_bytes_acquired": false,
+      "original_bytes_sha256": null,
+      "rights_basis": "publisher_terms_unresolved",
+      "intended_use": "minimal factual research transcription and original analysis; no report/table wholesale redistribution",
+      "public_use_decision": "pending_existing_Source_owner",
+      "canonical_acceptance": false,
+      "verification": "original_primary_passage_review"
+    }
+  ],
+  "context_registers": [
+    {
+      "path": "docs/flora-runtime/mundara-sprint-1/README.md",
+      "finding": "Original NRG-001 archive digest fc3af5685a6e3fc5cc238a59e482aa8ae4c1c7acbdb39f9eb2aac027d42501bd; 55 files, 13 dossiers, 100 evidence, 100 sources, 36 unknowns, 5 contradictions, 1,124 relationships reported historically; archive not tracked/accessible, no canonical mapping or live import asserted."
+    },
+    {
+      "path": "docs/flora-runtime/research-enrich-all-w2-685/Retained-Industries.md",
+      "finding": "Prior NRG package unavailable; 80% secured supply-chain context not contract or procurement; water England variation not all E."
+    },
+    {
+      "path": "docs/flora-runtime/research-enrich-all-w2-685/Continuing-Waves.json",
+      "finding": "National Grid research context and pending exact package receipts."
+    },
+    {
+      "path": "docs/flora-runtime/research-enrich-all-w3-689/Continuing-Waves.json",
+      "finding": "Prior candidate National Grid newsroom, company economics and outcomes still incomplete."
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "finding": "6 scoped R2 routes; 7 with National Grid."
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "finding": "6 energy conditional additions; 13 total scoped."
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "finding": "4 energy role additions; 17 conditional/core routes."
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/enterprise-depth.md",
+      "finding": "SSE and EDF lenses, no full Twins."
+    }
+  ],
+  "p61_exact_candidates": [
+    {
+      "id": "L4OB",
+      "code": "D",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4ob/wgdp",
+      "sha256": "f0edd6c257ee037ae26cfe5ce4c39a3c9698514c110a79d32b75bb996bea923d",
+      "weight": "18.5",
+      "bytes": 59025,
+      "locator": "ONS WGDP series L4OB; Table, Period 2024, Value 18.5; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:39.674257+00:00",
+      "label": "Electricity and gas supply",
+      "source_label": "D : Electricity, gas, steam and air conditioning supply: Weights:CVM",
+      "scope": "UK SIC 2007 D · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "L4OC",
+      "code": "E",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4oc/wgdp",
+      "sha256": "9ae2b5551513c387a4b31233c23f84a9d62bf69e015bfde115167d62dc767ef5",
+      "weight": "11.6",
+      "bytes": 59190,
+      "locator": "ONS WGDP series L4OC; Table, Period 2024, Value 11.6; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:39.702164+00:00",
+      "label": "Water, sewerage and waste",
+      "source_label": "E : Water supply; sewerage, waste management and remediation activities: Weight",
+      "scope": "UK SIC 2007 E · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW4",
+      "code": "E36",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw4/wgdp",
+      "sha256": "e6f3e00abb558bf6353e6727178949333a0aa649b08acf6bf94b1010206c5d37",
+      "weight": "3.6",
+      "bytes": 58815,
+      "locator": "ONS WGDP series KZW4; Table, Period 2024, Value 3.6; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.858827+00:00",
+      "label": "Water supply",
+      "source_label": "36 : Water collection, treatment and supply: Weights:CVM",
+      "scope": "UK SIC 2007 E36 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW5",
+      "code": "E37",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw5/wgdp",
+      "sha256": "58bd68ede0528df5f7be5d418874d3133d28e4fd157363bc296bdf3d3ed442d8",
+      "weight": "3.6",
+      "bytes": 58365,
+      "locator": "ONS WGDP series KZW5; Table, Period 2024, Value 3.6; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.879062+00:00",
+      "label": "Sewerage",
+      "source_label": "37 : Sewerage: Weights:CVM",
+      "scope": "UK SIC 2007 E37 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW7",
+      "code": "E38",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw7/wgdp",
+      "sha256": "a0c9788d9985de5ed592dbcb794e34188c48931b56b417a669a5b741510e31ec",
+      "weight": "4.2",
+      "bytes": 59160,
+      "locator": "ONS WGDP series KZW7; Table, Period 2024, Value 4.2; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.886447+00:00",
+      "label": "Waste and materials recovery",
+      "source_label": "38 : Waste collection, treatment and disposal activities; materials recovery:CV",
+      "scope": "UK SIC 2007 E38 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW8",
+      "code": "E39",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw8/wgdp",
+      "sha256": "6740d68c5c4ed0f1c9bea0309479d460fa6f69d3e41bc5548b57e498721b7780",
+      "weight": "0.2",
+      "bytes": 59115,
+      "locator": "ONS WGDP series KZW8; Table, Period 2024, Value 0.2; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.830845+00:00",
+      "label": "Remediation and other waste services",
+      "source_label": "39 : Remediation activities and other waste management services: Weights:CVM",
+      "scope": "UK SIC 2007 E39 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "L4PP",
+      "code": "TOTAL",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+      "sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+      "weight": "1000.0",
+      "bytes": 58410,
+      "locator": "ONS WGDP series L4PP; Table, Period 2024, Value 1000.0; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.491086+00:00",
+      "label": "Total UK GDP output weight",
+      "source_label": "Total GDP : Weights:CVM",
+      "scope": "UK total GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW2",
+      "code": "D35.1",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw2/wgdp",
+      "sha256": "e6bdbebe39f5d0733966470b55fe6549f715ccf94f7f83138671fe3fa59598da",
+      "weight": "14.2",
+      "bytes": 59061,
+      "locator": "ONS WGDP series KZW2; Table, Period 2024, Value 14.2; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.506625+00:00",
+      "label": "Electricity generation and networks",
+      "source_label": "35.1 : Electric power generation, transmission & dist : Weights:CVM",
+      "scope": "UK SIC 2007 D35.1 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW3",
+      "code": "D35.2-3",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw3/wgdp",
+      "sha256": "764493042b5026dd669a366419760db1f38757aa712cb82de2c540a1482fb3bf",
+      "weight": "4.3",
+      "bytes": 59175,
+      "locator": "ONS WGDP series KZW3; Table, Period 2024, Value 4.3; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.053234+00:00",
+      "label": "Gas, steam and air conditioning",
+      "source_label": "35.2-3: Man of gas; distrib of gas fuels through mains; steam and air con supply",
+      "scope": "UK SIC 2007 D35.2-3 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    }
+  ]
+}
