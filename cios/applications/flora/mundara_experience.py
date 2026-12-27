@@ -214,9 +214,9 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     free = not signed_in() and not growth_url
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="application-name" content="Mundara"><meta name="description" content="Mundara — a living model of the economic world. Understand today. Explore tomorrow."><meta property="og:site_name" content="Mundara"><title>{e(title)} · Mundara</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="application-name" content="Groe"><meta name="description" content="Groe — Insight. Investment. Sales."><meta property="og:site_name" content="Groe"><title>{e(title)} · Groe</title>
     <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}{mundara_atlas.STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
-    <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
+    <header class="mast"><a class="brand" href="/">groe</a><span class="brand-strap">Insight. Investment. Sales.</span>{primary}
     </header><div class="frame">{body}</div>{navigation_status}{p5_script}</body></html>"""
 
 
@@ -495,7 +495,7 @@ def _country(view, topic=None):
             'A company investment figure is not a site connection commitment.', 'Published connection timing and the named operator.',
             'Which location and customer decision are linked?', _link(ENERGY+'?view=opportunities', 'Investigate network project signals'))
     main += resilience
-    main += _flow('Research lead: plausible issue', 'Buying signal: evidenced action', 'Qualified opportunity: governed in Mundara Growth') + _deck(INDUSTRIES)
+    main += _flow('Research lead: plausible issue', 'Buying signal: evidenced action', 'Qualified opportunity: governed in Groe Sales') + _deck(INDUSTRIES)
     desk = ('Power availability and operational resilience warrant targeted investigation.', 'The value comes from validating a specific decision and its constraints.',
             'An announced programme or policy is insufficient to establish buying intent.',
             'A named buyer, procurement notice or funded delivery milestone.', 'Who owns the decision and what evidence would show it is open?')

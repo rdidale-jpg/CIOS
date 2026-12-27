@@ -28,7 +28,7 @@ ART_ROUTES.update({f'/mundara/art/p55-{name}': f'p55-{name}.webp' for name in P5
 P5_ART = ("aviation-system", "banking-system", "airport-cutaway", "bank-cutaway", "aviation-topics", "banking-topics")
 ART_ROUTES.update({f"/mundara/art/{name}": f"p5/{name}.webp.b64" for name in P5_ART})
 CATALOGUE_CARD = (
-    '<article class="ux-card"><h2>Mundara Explore</h2>'
+    '<article class="ux-card"><h2>Groe Explore</h2>'
     '<p>Follow electricity investment from the UK to National Grid.</p>'
     '<a href="/mundara/uk">Explore UK energy investment →</a></article>'
 )

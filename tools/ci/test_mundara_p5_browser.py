@@ -190,7 +190,7 @@ def test_owner_refinement_nav_recovery_and_rail(engine,monkeypatch,tmp_path):
                         page.goto(base+origin,wait_until='domcontentloaded')
                         rail=page.locator('#p5-context')
                         before=rail.bounding_box()['height']
-                        rail.get_by_role('link',name='Ask Mundara',exact=True).click()
+                        rail.get_by_role('link',name='Ask Groe',exact=True).click()
                         assert page.locator('#p5-investigation').is_visible()
                         assert abs(rail.bounding_box()['height']-before)<=2
                         assert rail.locator('details.p5-ask').count()==0
@@ -389,7 +389,7 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                     coverage=page.locator('.atlas-intro')
                     assert coverage.count()==1
-                    assert page.locator('.atlas-map-links').get_by_role('link',name='How Mundara knows').is_visible()
+                    assert page.locator('.atlas-map-links').get_by_role('link',name='How Groe knows').is_visible()
                     assert page.locator('.atlas-map-links').get_by_role('link',name='Compare enterprises').is_visible()
                     if width>850:
                         assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']

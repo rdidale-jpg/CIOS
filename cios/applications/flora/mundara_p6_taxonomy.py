@@ -175,7 +175,7 @@ def _digital_composition(slug):
             _source_for_row(row),
             'Reported shares sum to 100.1% because of rounding; tile geometry alone is normalised. '
             'This is one broader DSIT denominator, including telecoms and media. It is not a split '
-            'of Mundara technology providers or of telecommunications activity.',
+            'of Groe technology providers or of telecommunications activity.',
         )
     except (KeyError, TypeError, ValueError, InvalidOperation):
         return None

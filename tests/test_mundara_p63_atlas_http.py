@@ -18,9 +18,9 @@ from tests.test_mundara_intelligence_delivery import owned
 
 def test_public_home_and_explainability(native_server):
     status,body=native_server('/')
-    assert status==200 and b'Mundara Today' in body and b'Insight Atlas' in body
+    assert status==200 and b'Groe Today' in body and b'Insight Atlas' in body
     assert b'p54-atlas-art' in body and b'Explore the intelligence world' in body
-    assert b'How Mundara knows' in body and b'Compare enterprises' in body
+    assert b'How Groe knows' in body and b'Compare enterprises' in body
     assert body.count(b'data-atlas-industry=')==6
     assert body.count(b'class="atlas-map-count"')==6
     assert b'evidence-backed profiles' in body and b'detailed profiles' in body
@@ -181,3 +181,34 @@ def test_p72_reference_art_in_exploration_canvas(native_server):
             assert b'Sources &amp; evidence' in body
         status, raw = native_server('/mundara/art/p55-ref-'+art)
         assert status == 200 and raw[:4] == b'RIFF'
+
+
+def test_groe_screen_brand_without_route_or_entitlement_change(native_server):
+    # Real public routes retain technical paths while sharing the new product identity.
+    import re
+    routes=('/', '/mundara/uk', '/mundara/uk/banking',
+            '/mundara/uk/banking/lloyds?view=inside', '/mundara/uk/aviation',
+            '/mundara/uk/aviation/easyjet?view=inside', '/mundara/uk/energy',
+            '/mundara/uk/technology','/mundara/uk/central-government',
+            '/mundara/uk/telecommunications', atlas.METHOD, '/mundara/compare',
+            '/auth/register')
+    for path in routes:
+        status,body=native_server(path)
+        assert status==200, path
+        assert b'<meta name="application-name" content="Groe">' in body, path
+        assert b'<meta property="og:site_name" content="Groe">' in body, path
+        assert re.search(rb'<title>[^<]+ \xc2\xb7 Groe</title>',body), path
+        assert b'<a class="brand" href="/">groe</a>' in body and b'Insight. Investment. Sales.' in body, path
+        assert b'Welcome to Mundara' not in body and b'Ask Mundara</' not in body, path
+        assert b'href="/mundara/uk"' in body, path
+    # Native fixture deliberately has no usable security store. Test the local
+    # unavailable screen without changing its fail-closed status, and inspect
+    # the managed sign-in presenter used by the real browser auth suite.
+    status,body=native_server('/auth/sign-in')
+    assert status==503 and b'<a href="/flora">groe</a>' in body
+    from cios.applications.flora.mundara_welcome import signin
+    welcome=signin('example-csrf')
+    assert 'Welcome to Groe' in welcome and 'Insight. Investment. Sales.' in welcome
+    assert 'action="/auth/sign-in"' in welcome and 'name="csrf"' in welcome
+    assert native_server('/mundara/my-atlas')[0]==403
+    assert native_server('/mundara/workspace/growth?view=pursue')[0]==403

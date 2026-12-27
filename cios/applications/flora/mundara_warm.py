@@ -121,7 +121,7 @@ def _workspace(title, body, items, *, label='Personal workspace'):
 def _cover(edition_label):
     return f"""<header class="hero weekly-cover">{x._art('home')}<div class="weekly-cover-copy">
     <span class="weekly-date"><strong>Research archive</strong><br>{e(edition_label)}</span>
-    <div><h1>Mundara Today</h1><p>Understand the changes that matter</p></div></div></header>"""
+    <div><h1>Groe Today</h1><p>Understand the changes that matter</p></div></div></header>"""
 
 
 def _story_tile(story, edition):
@@ -265,9 +265,9 @@ def _public_news(edition, available, coming, *, today=False, industry=None, pers
         atlas_intro=coverage.intro, atlas_desk=coverage.desk, explored=coverage.explored,
         atlas_counts=coverage.map_counts, atlas_links=coverage.links)
     body+=coverage.cards
-    body=body.replace('<h1>Mundara Today</h1>','<h1>Mundara Today · Insight Atlas</h1>',1)
+    body=body.replace('<h1>Groe Today</h1>','<h1>Groe Today · Insight Atlas</h1>',1)
     body+=atlas.ask(GALLERY_TARGETS[industry][1] if industry else '/', 'landscape', headers)
-    return x._document('Mundara Today · Insight Atlas','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
+    return x._document('Groe Today · Insight Atlas','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
 
 
 def editorial(edition='weekly', story_id=None, industry=None, headers=None):
@@ -293,7 +293,7 @@ def editorial(edition='weekly', story_id=None, industry=None, headers=None):
             return x._document('Story unavailable', _cover(label)+_panel('Story unavailable', x._link(_edition_url(edition),'Return to the edition')), '/', warm=True)
         key=next((key for key,(_,route,*_) in GALLERY_TARGETS.items() if story.destination.split('?')[0]==route or story.destination.startswith(route+'/')),None)
         back=EDITION+'?'+urlencode({'period':'weekly','industry':key}) if key else '/'
-        body = '<div class="p54-news p54-story"><p>'+x._link(back,'← Back to Mundara Today')+'</p>'
+        body = '<div class="p54-news p54-story"><p>'+x._link(back,'← Back to Groe Today')+'</p>'
         body += f'<p class="kicker">{e(story.sector)} · {story.published:%d %B %Y}</p><h1>{e(story.title)}</h1>'
         if story.value:
             body += f'<div class="p54-big">{e(story.value)}</div><p class="p54-note">{e(story.basis)}</p>'
@@ -375,7 +375,7 @@ def editorial(edition='weekly', story_id=None, industry=None, headers=None):
     {primary}<p><small>Selected, dated research. This archive is updated through reviewed editions.</small></p></div>
     <p class="kicker">UK edition · {e(label)}</p><h2>{title}</h2>{top}{personal}
     {coming}{archive}</section></main>"""
-    return x._document('Mundara Today',_cover(label)+body,'/',warm=True)
+    return x._document('Groe Today',_cover(label)+body,'/',warm=True)
 
 GALLERY_FILE = Path(__file__).with_name('mundara_art') / 'warm-gallery.json'
 GALLERY_TARGETS = {
@@ -709,7 +709,7 @@ def profile(headers=None, section=None):
         require_capability(headers or {}, 'commercial_context.view')
     except PermissionError:
         body = '<p>Sign in to manage your preferences.</p>'+x._link('/auth/sign-in','Sign in')
-        return x._document('Sign in', x._warm_banner('Mundara')+_panel('Sign in',body), PATH,warm=True)
+        return x._document('Sign in', x._warm_banner('Groe')+_panel('Sign in',body), PATH,warm=True)
     mission = resolve_commercial_mission(headers)
     active = section or unfinished(mission) or 'about'
     body = fields(headers, active, mission=mission)

@@ -240,9 +240,9 @@ def page(headers):
         body+='<p>Exploration tracking is off. You can still browse the entire public Atlas.</p>'+_form(headers,'enable','Enable private exploration tracking')
     csrf=cookie_token(headers,CSRF_COOKIE)
     if csrf:
-        body+='<h2>Beta feedback or correction</h2><p>Explicitly send a product note to the Mundara owner. This is separate from private exploration history. Do not include confidential, personal or client information.</p>'
+        body+='<h2>Beta feedback or correction</h2><p>Explicitly send a product note to the Groe owner. This is separate from private exploration history. Do not include confidential, personal or client information.</p>'
         body+=form(FEEDBACK,csrf,'<label>Your feedback<textarea name="feedback" maxlength="600" required rows="4"></textarea></label><label><input type="checkbox" name="share" value="yes" required> Share this note with the product owner</label>','Send feedback')
-    body+='<p>'+x._link('/','Return to Insight Atlas')+' · '+x._link(METHOD,'How Mundara knows')+'</p></main>'
+    body+='<p>'+x._link('/','Return to Insight Atlas')+' · '+x._link(METHOD,'How Groe knows')+'</p></main>'
     with x.navigation(headers):
         return x._document('My Intelligence Atlas',body,PERSONAL,warm=True)
 

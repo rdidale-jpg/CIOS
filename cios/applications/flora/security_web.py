@@ -30,7 +30,7 @@ def clean_target(handler):
 
 
 def page(title, content):
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)}</title><style>*{{box-sizing:border-box}}html{{background:#f7f3eb;color:#173e32}}body{{font:18px/1.5 system-ui;max-width:40rem;margin:2rem auto;padding:1rem}}h1{{font:42px/1.15 Georgia,serif;letter-spacing:-.03em}}input,select,button{{font:inherit;display:block;width:100%;max-width:100%;padding:.7rem;margin:.7rem 0;border:1px solid #9aab9c;border-radius:8px;background:#fffdf8;color:#173e32}}label{{display:block;margin-top:1rem}}button{{background:#173e32;color:#fffdf8;cursor:pointer;min-height:48px}}a{{display:inline-block;padding:.6rem;color:#173e32;min-height:44px}}a:first-child{{font-weight:600;letter-spacing:.15em;text-decoration:none}}:focus-visible{{outline:3px solid #996f25;outline-offset:4px}}@media(max-width:420px){{body{{margin:.5rem auto}}h1{{font-size:34px}}}}</style></head><body><a href="/flora">FLORA</a><h1>{escape(title)}</h1>{content}</body></html>'''
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)}</title><style>*{{box-sizing:border-box}}html{{background:#f7f3eb;color:#173e32}}body{{font:18px/1.5 system-ui;max-width:40rem;margin:2rem auto;padding:1rem}}h1{{font:42px/1.15 Georgia,serif;letter-spacing:-.03em}}input,select,button{{font:inherit;display:block;width:100%;max-width:100%;padding:.7rem;margin:.7rem 0;border:1px solid #9aab9c;border-radius:8px;background:#fffdf8;color:#173e32}}label{{display:block;margin-top:1rem}}button{{background:#173e32;color:#fffdf8;cursor:pointer;min-height:48px}}a{{display:inline-block;padding:.6rem;color:#173e32;min-height:44px}}a:first-child{{font-weight:600;letter-spacing:.15em;text-decoration:none}}:focus-visible{{outline:3px solid #996f25;outline-offset:4px}}@media(max-width:420px){{body{{margin:.5rem auto}}h1{{font-size:34px}}}}</style></head><body><a href="/flora">groe</a><h1>{escape(title)}</h1>{content}</body></html>'''
 
 
 def form(path, csrf, content, label):
@@ -59,8 +59,8 @@ def auth_get(handler, path):
             address = os.getenv('FLORA_MUNDARA_ACCESS_EMAIL','')
             request = (f'<p><a href="mailto:{escape(address, quote=True)}">Request access</a></p>'
                        if re.fullmatch(r'[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+', address)
-                       else '<p>Contact your Mundara workspace owner to request access.</p>')
-            handler._html(welcome_page('Request access', '<p>Mundara Alpha is invitation only. If you already have an invitation, open the link in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Back to sign in</a>','/auth/register'))
+                       else '<p>Contact your Groe workspace owner to request access.</p>')
+            handler._html(welcome_page('Request access', '<p>Groe Alpha is invitation only. If you already have an invitation, open the link in your email to set your password.</p>'+request+'<a href="/auth/sign-in">Back to sign in</a>','/auth/register'))
             return
         if path in PASSWORD_LINKS or path == '/auth/forgot-password':
             if not external:
@@ -98,7 +98,7 @@ def auth_get(handler, path):
             try:
                 Provider.configured()
             except PermissionError:
-                handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
+                handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Groe</a>',path),status=503)
                 return
         if path in {'/auth/sign-in','/auth/enroll','/pilot-sign-in'}:
             token, csrf = store.preauth()
@@ -128,7 +128,7 @@ def auth_get(handler, path):
                 form('/auth/sign-out', cookie_token(handler.headers, CSRF_COOKIE), destination, 'Sign out'), path))
     except (OSError,sqlite3.Error):
         if external:
-            handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Mundara</a>',path),status=503)
+            handler._html(welcome_page('Sign in unavailable','<p>You can continue exploring public intelligence.</p><a href="/mundara/uk">Explore Groe</a>',path),status=503)
             return
         handler._html(page('Privileged operations disabled','<p>Security storage unavailable. Public Banking remains readable.</p><a href="/auth/sign-in">Sign In</a>'),status=200 if path == '/pilot-sign-in' else 503)
     except PermissionError:

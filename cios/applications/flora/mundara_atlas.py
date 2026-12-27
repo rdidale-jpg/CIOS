@@ -259,7 +259,7 @@ def world(names, targets, *, selected=None, headers=None):
              f'<span><a href="{world_link}"><strong>{breadth}</strong> evidence-backed profiles</a></span>'
              f'<span><a href="{world_link}"><strong>{total_depth["Detailed"]}</strong> detailed profiles</a></span>'
              +'</div></section>')
-    links = ('<p class="atlas-map-links">'+personal+' · '+x._link(METHOD,'How Mundara knows')+' · '
+    links = ('<p class="atlas-map-links">'+personal+' · '+x._link(METHOD,'How Groe knows')+' · '
              +x._link('/mundara/compare','Compare enterprises')+'</p>'
              + ('<p class="atlas-map-links">'+progress+'</p>' if progress else ''))
     desk = ('<section class="atlas-discovery-desk"><h2>Latest intelligence by ecosystem</h2>'
@@ -332,8 +332,8 @@ def method():
     )
     arts=('warm-banking','aviation','warm-government','warm-technology','energy','warm-telecom')
     cards=''.join(f'<article class="atlas-stage">'+x.mundara_p51.image(art,'Conceptual illustration')+f'<h3>{e(t)}</h3><p>{e(v)}</p></article>' for (t,v),art in zip(stages,arts))
-    body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Mundara · Transparency</p>'
-          '<h1>How Mundara knows</h1>'+x._art('home')+'<p>Follow the chain from original disclosure to a usable business reading. '
+    body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Groe · Transparency</p>'
+          '<h1>How Groe knows</h1>'+x._art('home')+'<p>Follow the chain from original disclosure to a usable business reading. '
           'A beautiful view is not evidence in itself.</p><div class="atlas-process">'+cards+'</div>'
           '<h2>Explore available profiles</h2><div class="atlas-grid">'
           +''.join(f'<article class="atlas-stage"><h3>{x._link(url,label)}</h3><p>{e(note)}</p></article>' for url,label,note in (
@@ -348,10 +348,10 @@ def method():
           'Interpretations and scenario assumptions are distinguished from reported results. Unknown or contradictory evidence must remain visible; '
           'analytical questions are not established commercial opportunities. Not every view has all applicable domains connected. '
           'See the evidence details on each reading for source revision, reporting scope and dates.</p>'
-          '<h2>Ask a question or flag a correction</h2><p>Ask Mundara currently routes supported questions to the existing private research review workflow. '
+          '<h2>Ask a question or flag a correction</h2><p>Ask Groe currently routes supported questions to the existing private research review workflow. '
           'No live AI answers are being generated. Use the beta feedback form to send a correction to the product owner; please do not include confidential material.</p>'
           +(x._link(PERSONAL,'My Atlas and beta feedback') if x.signed_in() else 'Sign in to send feedback.')+' · '+x._link('/','Return to Insight Atlas')+'</main>')
-    return x._document('How Mundara knows',body,METHOD,warm=True)
+    return x._document('How Groe knows',body,METHOD,warm=True)
 
 
 def ask(path,view,headers):
@@ -361,14 +361,14 @@ def ask(path,view,headers):
     from .security_store import cookie_token
     from .security_web import CSRF_COOKIE, form
     if not x.commercial_navigation():
-        return ('<section class="atlas-private"><h2>Ask Mundara</h2><p>Research questions require an authorised workspace. '
-                'Live AI answers are not enabled.</p>'+x._link(METHOD,'How Mundara knows and feedback')+'</section>')
+        return ('<section class="atlas-private"><h2>Ask Groe</h2><p>Research questions require an authorised workspace. '
+                'Live AI answers are not enabled.</p>'+x._link(METHOD,'How Groe knows and feedback')+'</section>')
     choices=[(slug,label) for slug,label in PUBLIC_LABELS.items() if path==TWIN_PATHS.get(slug)]
     if not choices:
         choices=[(slug,label) for slug,label in PUBLIC_LABELS.items()
                  if TWIN_PATHS.get(slug,'').startswith(path+'/') or path=='/']
     if not choices:
-        return ('<section class="atlas-private"><h2>Ask Mundara</h2><p>Research intake is not yet connected to this subject.</p>'
+        return ('<section class="atlas-private"><h2>Ask Groe</h2><p>Research intake is not yet connected to this subject.</p>'
                 +x._link(PERSONAL,'Send beta feedback')+'</section>')
     csrf=cookie_token(headers,CSRF_COOKIE)
     if not csrf:
@@ -377,7 +377,7 @@ def ask(path,view,headers):
     fields='<label>Subject<select name="enterprise">'+''.join(f'<option value="{e(slug,quote=True)}">{e(label)}</option>' for slug,label in choices)+'</select></label>'
     fields+=f'<input type="hidden" name="perspective" value="{view}"><input type="hidden" name="pursuit" value="">'
     fields+='<label>What would you like to understand?<textarea name="question" maxlength="1000" required rows="2"></textarea></label><label>What is uncertain, or what evidence is needed?<textarea name="uncertainty" maxlength="1000" required rows="2"></textarea></label>'
-    return ('<section class="atlas-private"><h2>Ask Mundara</h2><p>Submit a private question to the existing research review workflow, not a live AI answer. '
+    return ('<section class="atlas-private"><h2>Ask Groe</h2><p>Submit a private question to the existing research review workflow, not a live AI answer. '
             'Your existing enterprise and employer permissions still apply.</p>'+form(PATH+'/submit',csrf,fields,'Submit for review')+'</section>')
 
 

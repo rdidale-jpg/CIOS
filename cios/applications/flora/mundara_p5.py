@@ -364,11 +364,11 @@ def rail(path, view, topic, main, evidence='', *, read_only=False):
     if not read_only and x.commercial_navigation() and entity and view in ('landscape','inside','forces'):
         from urllib.parse import urlencode
         # The existing authorised private research screen is the contextual panel.
-        ask = '<a class="p5-ask" href="'+escape(PATH+'?'+urlencode({'enterprise':entity,'perspective':view}),quote=True)+'">Ask Mundara</a>'
+        ask = '<a class="p5-ask" href="'+escape(PATH+'?'+urlencode({'enterprise':entity,'perspective':view}),quote=True)+'">Ask Groe</a>'
     else:
-        ask='<a class="p5-ask" href="#p5-investigation" aria-controls="p5-investigation" data-p5-ask>Ask Mundara</a>'
+        ask='<a class="p5-ask" href="#p5-investigation" aria-controls="p5-investigation" data-p5-ask>Ask Groe</a>'
         panel=('<section class="p53-investigation" id="p5-investigation" tabindex="-1" aria-labelledby="p5-investigation-title">'
-               '<div class="p53-panel-heading"><h2 id="p5-investigation-title">Ask Mundara</h2><a href="#content" data-p5-close-ask>Close</a></div>'
+               '<div class="p53-panel-heading"><h2 id="p5-investigation-title">Ask Groe</h2><a href="#content" data-p5-close-ask>Close</a></div>'
                '<p class="p51-note">Contextual investigation preview · '+escape(place.title+' · '+(label(path,view,topic) if view in ('landscape','inside','forces') else view))+'</p>'
                '<p>Explore the known evidence and unresolved questions for this subject. Live answers and private saving are not available in this preview.</p>'
                '<p><a href="#p5-source" data-p5-open-source>Inspect sources &amp; evidence</a>'

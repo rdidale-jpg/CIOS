@@ -145,7 +145,7 @@ def _industry_record(industry, rows):
                 ((_format(output,'GBP billion'),'Digital Sector GVA','2024 · current prices, provisional'),
                  ('+'+_format(digital,'%'),'Real Digital Sector GVA growth','2023–24 · provisional'),
                  ('+'+_format(uk,'%'),'Real UK all-industry GVA growth','2023–24 · same statistical vintage')),
-                'DSIT UK Digital Sector includes telecoms and media, and overlaps the wider economy. Not the sum of Mundara technology districts or corporate revenues.',
+                'DSIT UK Digital Sector includes telecoms and media, and overlaps the wider economy. Not the sum of Groe technology districts or corporate revenues.',
                 _proof(r)+_proof(growth), _bars('Real value-added growth', 'DSIT · same 2023–24 statistical vintage; all-industry figure includes digital',
                                                 (('Digital Sector',digital),('UK all industries',uk)), '%'))
     except (KeyError, TypeError, ValueError, InvalidOperation):

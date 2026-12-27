@@ -79,7 +79,7 @@ def section_scale(sic):
     data = basis(); row = next(r for r in data['districts'] if r['sic'] == sic)
     source = next(s for s in data['sources'] if s['id'] == row['source_id'])
     source_note('<p>' + e(row['label']) + ' is SIC 2007 section ' + e(sic) + '. Its ' + str(data['year'])
-        + ' UK GVA share is for that whole section, not the narrower researched industry or its sales market. Current basic prices; rounded ONS weights, not a Mundara estimate.</p><a href="'
+        + ' UK GVA share is for that whole section, not the narrower researched industry or its sales market. Current basic prices; rounded ONS weights, not a Groe estimate.</p><a href="'
         + e(source['url'], quote=True) + '">' + e(source['title']) + '</a>')
     return '<p class="ds-economy-context"><strong>' + f"{row['weight_per_thousand']/10:.1f}%" + '</strong> ' + e(row['label']) + ' · share of UK GVA, ' + str(data['year']) + '</p>'
 
@@ -106,7 +106,7 @@ def header(active='home', account_html='', headers=None, compact=False, embedded
                     '<section class="menu-sheet source-sheet" aria-label="Sources and methodology">'
                     + sources + '</section></details>') if sources and not compact else ''
         return ('<' + tag + ' class="product-header' + (' vex-global' if compact else '') + '">'
-                '<a class="wordmark" href="/">MUNDARA</a><nav aria-label="Primary product navigation">'
+                '<a class="wordmark" href="/">groe</a><nav aria-label="Primary product navigation">'
                 + links + details + evidence + '</nav></' + tag + '>')
     primary_keys = {'home', 'industries', 'enterprises', 'opportunities', 'pipeline'}
     primary = ''.join(
@@ -133,10 +133,10 @@ def header(active='home', account_html='', headers=None, compact=False, embedded
             + menu + '</div></details>')
     if compact:
         tag = 'div' if embedded else 'header'
-        return ('<' + tag + ' class="product-header vex-global"><a class="wordmark" href="/">MUNDARA</a>'
+        return ('<' + tag + ' class="product-header vex-global"><a class="wordmark" href="/">groe</a>'
                 '<nav aria-label="Primary product navigation">' + primary + more + '</nav></' + tag + '>')
     sources = ''.join(state['sources']) or '<p>Source periods, interpretation and material limitations remain with the existing view and its source owner.</p><a href="/research">Source research</a>'
-    return ('<header class="product-header"><span class="wordmark">MUNDARA</span><nav aria-label="Primary product navigation">'
+    return ('<header class="product-header"><span class="wordmark">groe</span><nav aria-label="Primary product navigation">'
             + primary + more
             + '<details class="sources-menu" name="flora-header"><summary>Sources & method</summary><section class="menu-sheet source-sheet" aria-label="Sources and methodology">'
             + sources + '</section></details></nav></header>')

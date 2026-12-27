@@ -129,7 +129,7 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
                      + f'<div class="p54-story-links">{x._link(destination,"Explore the context")}</div></div>'
                      + (f'<div class="p54-compact-stat">{value}</div>' if i and value else '')+'</article>')
     heading=names[industry] if industry else 'Published developments'
-    return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Mundara Today</h1>'
+    return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Groe Today</h1>'
             '<p>Understand the changes that matter.</p></div><p class="p54-note">'
             +(f'Latest reviewed publication in this news archive: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
             +'Reviewed research, not live news.</p></header><div class="p53-news-atlas p54-news-layout'
@@ -334,13 +334,13 @@ def mosaic(districts, year):
             elif sic=="D":route=(x.ENERGY,"Energy & Utilities")
             elif sic=="M":route=(x.connected.TECH,"Technology")
             related=(x._link(route[0],f'Explore {route[1]} as a related industry →') if route and route[0] in x.PLACES else '')
-            details.append(f'<div class="p54-detail" data-p54-panel="{sic}" hidden><p class="kicker">SIC {esc(sic)} · {esc(year)}</p><h3>{esc(title)} · {share:.1f}%</h3><p>{esc(r.get("share_scope") or "UK GVA share; broader than any related Mundara industry.")}</p>{related}<p>'+x._link(x._topic_url('landscape',key),'Explore the broader output group')+'</p></div>')
+            details.append(f'<div class="p54-detail" data-p54-panel="{sic}" hidden><p class="kicker">SIC {esc(sic)} · {esc(year)}</p><h3>{esc(title)} · {share:.1f}%</h3><p>{esc(r.get("share_scope") or "UK GVA share; broader than any related Groe industry.")}</p>{related}<p>'+x._link(x._topic_url('landscape',key),'Explore the broader output group')+'</p></div>')
         details.append(f'<div class="p54-detail" data-p54-panel="{key}"'+('' if idx==0 else ' hidden')+f'><h3>{esc(label)} · {weight/10:.1f}%</h3><div class="p54-mini-lines">'+''.join(mini)+'</div><p>'+x._link(x._topic_url('landscape',key),'Explore the output group')+'</p></div>')
     return ('<section class="p52-output p54-mosaic" id="structure" data-p54-select><h2>Where Britain creates value</h2>'
             f'<p>Each district is sized by its published share of {esc(year)} UK GVA. Select a sector to explore its context. Watercolours are interpretive; small or unillustrated districts retain their proportional area.</p>'
             '<div class="p54-econ-grid"><div class="p54-treemap" role="group" aria-label="Proportional UK gross value added mosaic">'+''.join(tiles)+'</div>'
             '<div class="p54-group-key" aria-label="Select output group">'+''.join(key_buttons)+'</div></div>'
-            +''.join(details)+f'<p class="p54-note">Geometry normalised to the sum of the published rounded SIC weights ({total/10:.1f}%); labels retain the reported shares. Related Mundara industries are narrower than their SIC section. Current basic prices, SIC 2007.</p></section>')
+            +''.join(details)+f'<p class="p54-note">Geometry normalised to the sum of the published rounded SIC weights ({total/10:.1f}%); labels retain the reported shares. Related Groe industries are narrower than their SIC section. Current basic prices, SIC 2007.</p></section>')
 
 
 def fiscal_charts(rows):

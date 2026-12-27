@@ -82,5 +82,5 @@ def signin(csrf):
              '<a href="/auth/forgot-password">Forgot your password?</a>'
              '<a href="/auth/register">Request access</a>'
              '<a href="/mundara/uk">Continue exploring as a guest</a></nav>')
-    return page('Welcome to Mundara', '<p>Sign in to your workspace to continue your commercial work.</p>'
+    return page('Welcome to Groe', '<p>Sign in to your workspace to continue your commercial work.</p>'
                 + form('/auth/sign-in', csrf, fields, 'Sign in') + links)

@@ -425,5 +425,5 @@ def _render(path, query, headers):
             + f'<script type="application/json" id="experience-config">{config}</script>'
             + f'<script type="application/json" id="experience-demo">{demo_json() if commercial_navigation() else '[]'}</script>'
             + f'<script src="{ASSET_BASE}interactions" defer></script>')
-    html = page('UK Technology — Mundara visual experience', body, headers, 'pipeline' if suffix in ('/pipeline', '/opportunity') else 'enterprises' if suffix in ('/enterprise','/operating-model') else 'industries', path)
+    html = page('UK Technology — Groe visual experience', body, headers, 'pipeline' if suffix in ('/pipeline', '/opportunity') else 'enterprises' if suffix in ('/enterprise','/operating-model') else 'industries', path)
     return html
