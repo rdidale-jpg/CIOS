@@ -9,7 +9,7 @@
     "full_Twin_research_candidates": 12
   },
   "progress": {
-    "existing_profiles_research_enriched": 64,
+    "existing_profiles_research_enriched": 93,
     "retained_non_route_candidates": 1,
     "new_completed_Twins": 0,
     "source_admissions": 0,
@@ -28,7 +28,7 @@
     "aviation_retained_conditional_pins": 7,
     "aviation_source_capture_attempts": 51,
     "aviation_eligible_admissions": 0,
-    "initial_pass_deep_partial_candidates": 33,
+    "initial_pass_deep_partial_candidates": 57,
     "government_existing_partial": 22,
     "government_deep_partial_subset": 9,
     "government_full_standard_review_priority": 2,
@@ -63,7 +63,26 @@
     "energy_direct_original_attempts": 70,
     "energy_direct_successes": 60,
     "energy_P61_exact_rechecks": 9,
-    "energy_source_admissions": 0
+    "energy_source_admissions": 0,
+    "technology_existing_partial": 29,
+    "technology_deep_partial_subset": 24,
+    "technology_full_standard_review_priority": 4,
+    "technology_additional_full_standard_review_candidate": 3,
+    "technology_non_route_partial": 2,
+    "technology_non_route_role_level": 1,
+    "technology_observation_groups": 150,
+    "technology_nonheld_direct_new_element_groups": 134,
+    "technology_held_groups": 5,
+    "technology_web_only_groups": 1,
+    "technology_context_revalidation_groups": 10,
+    "technology_retained_r2_source_keys": 223,
+    "technology_retained_r2_claim_rows": 289,
+    "technology_retained_exact_unique_pairs": 228,
+    "technology_retained_trace_rows": 306,
+    "technology_foundation_providers_indexed": 80,
+    "technology_source_manifest_records": 115,
+    "technology_P61_exact_rechecks": 7,
+    "technology_source_admissions": 0
   },
   "waves": [
     {
@@ -1112,10 +1131,457 @@
     },
     {
       "wave": 5,
-      "date": null,
+      "date": "2026-12-27",
       "industry": "Technology",
-      "state": "pending",
-      "original_daily_plan_date": "2026-12-31"
+      "state": "research_delivered_review_pending",
+      "original_daily_plan_date": "2026-12-31",
+      "records": [
+        {
+          "name": "Arm Holdings",
+          "existing_route_suffix": "technology/arm",
+          "maturity": "deep partial; full-standard priority review, not complete",
+          "observation_ids": [
+            "TC5-ARM01",
+            "TC5-ARM02",
+            "TC5-ARM03",
+            "TC5-ARM04",
+            "TC5-ARM05",
+            "TC5-ARM06",
+            "TC5-AWS03",
+            "TC5-UK01"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "NVIDIA",
+          "existing_route_suffix": "technology/nvidia",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-ARM04",
+            "TC5-NV01",
+            "TC5-NV02",
+            "TC5-NV03",
+            "TC5-NV04",
+            "TC5-NV05"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "AMD",
+          "existing_route_suffix": "technology/amd",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-AMD01",
+            "TC5-AMD02",
+            "TC5-AMD03",
+            "TC5-INT02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Intel",
+          "existing_route_suffix": "technology/intel",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-INT01",
+            "TC5-INT02",
+            "TC5-INT03"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Amazon Web Services",
+          "existing_route_suffix": "technology/aws",
+          "maturity": "deep partial; full-standard priority review, not complete",
+          "observation_ids": [
+            "TC5-AWS01",
+            "TC5-AWS02",
+            "TC5-AWS03",
+            "TC5-AWS04",
+            "TC5-AWS05",
+            "TC5-UK01",
+            "TP5-SN02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Google Cloud",
+          "existing_route_suffix": "technology/google-cloud",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-NV03",
+            "TC5-AWS05",
+            "TC5-GC01",
+            "TC5-GC02",
+            "TC5-GC03",
+            "TP5-OR02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Equinix",
+          "existing_route_suffix": "technology/equinix",
+          "maturity": "deep partial; full-standard priority review, not complete",
+          "observation_ids": [
+            "TC5-EQ01",
+            "TC5-EQ02",
+            "TC5-EQ03",
+            "TC5-EQ04"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Telehouse",
+          "existing_route_suffix": "technology/telehouse",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-TH01",
+            "TC5-TH02",
+            "TC5-TH03",
+            "TC5-TH04"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Pulsant",
+          "existing_route_suffix": "technology/pulsant",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-PU01",
+            "TC5-PU02",
+            "TC5-PU03",
+            "TC5-PU04"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Fractile",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route research candidate",
+          "observation_ids": [
+            "TC5-UK02",
+            "TC5-FR01",
+            "TC5-FR02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "OLIX",
+          "existing_route_suffix": null,
+          "maturity": "role-level non-route research candidate",
+          "observation_ids": [
+            "TC5-UK02",
+            "TC5-OL01"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Lumai",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route research candidate",
+          "observation_ids": [
+            "TC5-UK02",
+            "TC5-LUM01",
+            "TC5-LUM02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Microsoft",
+          "existing_route_suffix": "technology/microsoft",
+          "maturity": "deep partial; priority full-standard investigation",
+          "observation_ids": [
+            "TC5-NV03",
+            "TC5-AWS05",
+            "TP5-MS01",
+            "TP5-MS02",
+            "TP5-MS03",
+            "TP5-MS04",
+            "TP5-MS05",
+            "TP5-MS06",
+            "TP5-MS07",
+            "TP5-SN02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "SAP SE",
+          "existing_route_suffix": "technology/sap",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TP5-SAP01",
+            "TP5-SAP02",
+            "TP5-SAP03"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Oracle",
+          "existing_route_suffix": "technology/oracle",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TC5-NV03",
+            "TC5-INT02",
+            "TP5-OR01",
+            "TP5-OR02",
+            "TP5-OR03",
+            "TP5-SN02"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Salesforce",
+          "existing_route_suffix": "technology/salesforce",
+          "maturity": "deep partial with held UK programme/case claims",
+          "observation_ids": [
+            "TP5-CRM01",
+            "TP5-CRM02",
+            "TP5-CRM06",
+            "TP5-CRM03",
+            "TP5-CRM05"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "ServiceNow",
+          "existing_route_suffix": "technology/servicenow",
+          "maturity": "deep partial; priority full-standard investigation",
+          "observation_ids": [
+            "TP5-NOW01",
+            "TP5-NOW02",
+            "TP5-NOW03",
+            "TP5-NOW04"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Snowflake",
+          "existing_route_suffix": "technology/snowflake",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TP5-CRM05",
+            "TP5-SN01",
+            "TP5-SN02",
+            "TP5-SN03"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Databricks",
+          "existing_route_suffix": "technology/databricks",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TP5-DBX01",
+            "TP5-DBX02",
+            "TP5-DBX03",
+            "TP5-DBX04",
+            "TP5-DBX05"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Sage",
+          "existing_route_suffix": "technology/sage",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TP5-SG01",
+            "TP5-SG02",
+            "TP5-SG03",
+            "TP5-SG04",
+            "TP5-SG05"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Darktrace",
+          "existing_route_suffix": "technology/darktrace",
+          "maturity": "partial",
+          "observation_ids": [
+            "TP5-DT01",
+            "TP5-DT02",
+            "TP5-DT03"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Sopra Steria",
+          "existing_route_suffix": "technology/sopra-steria",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O001",
+            "TS5-O002",
+            "TS5-O003",
+            "TS5-O004"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Accenture",
+          "existing_route_suffix": "technology/accenture",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O005",
+            "TS5-O006",
+            "TS5-O007",
+            "TS5-O008"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Capgemini",
+          "existing_route_suffix": "technology/capgemini",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O009",
+            "TS5-O010",
+            "TS5-O011"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Kainos",
+          "existing_route_suffix": "technology/kainos",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O012",
+            "TS5-O013",
+            "TS5-O014",
+            "TS5-O015",
+            "TS5-O016",
+            "TS5-O017"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Computacenter",
+          "existing_route_suffix": "technology/computacenter",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O018",
+            "TS5-O019",
+            "TS5-O020",
+            "TS5-O021"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Softcat",
+          "existing_route_suffix": "technology/softcat",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O022",
+            "TS5-O023",
+            "TS5-O024",
+            "TS5-O025",
+            "TS5-O026"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "IBM",
+          "existing_route_suffix": "technology/ibm",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "TS5-O027",
+            "TS5-O028"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Version 1",
+          "existing_route_suffix": "technology/version-1",
+          "maturity": "partial",
+          "observation_ids": [
+            "TS5-O029",
+            "TS5-O030",
+            "TS5-O031",
+            "TS5-O032",
+            "TS5-O033",
+            "TS5-O034"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Equal Experts",
+          "existing_route_suffix": "technology/equal-experts",
+          "maturity": "partial",
+          "observation_ids": [
+            "TS5-O035",
+            "TS5-O036"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "NTT DATA",
+          "existing_route_suffix": "technology/ntt-data",
+          "maturity": "partial",
+          "observation_ids": [
+            "TS5-O037",
+            "TS5-O038",
+            "TS5-O039"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        },
+        {
+          "name": "Node4",
+          "existing_route_suffix": "technology/node4",
+          "maturity": "partial",
+          "observation_ids": [
+            "TS5-O040",
+            "TS5-O041",
+            "TS5-O042"
+          ],
+          "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+          "source_status": "research only; Source/identity owner and accepted completeness schedule review pending"
+        }
+      ],
+      "artifacts": [
+        "2026-12-27-wave-05-technology-economic-handoff.md",
+        "2026-12-27-wave-05-technology-economic-reconciliation.json",
+        "2026-12-27-wave-05-technology-enterprise-gaps.json",
+        "2026-12-27-wave-05-technology-handover.md",
+        "2026-12-27-wave-05-technology-observations.json",
+        "2026-12-27-wave-05-technology-retained-inventory.json",
+        "2026-12-27-wave-05-technology-source-manifest.json"
+      ],
+      "governance_blockers": [
+        "Effective owner live Source lifecycle inaccessible; exact bundled-current pins only within approved scope; all new captures remain candidates.",
+        "Five specifically held enterprise groups (unhashed Arm/AWS and query-bearing Salesforce/Accenture) and web-only Sage payroll separated; Kainos query-bearing PDF and copyright-reserved AIRR evaluation unused.",
+        "Held ONS workbook unchanged, ODS distinct not admitted. Regional/annual/company-based/SIC distinctions; semiconductor and cyber numerical contradictions, contract value/stage contradictions.",
+        "Full-standard proof absent; all 29 existing profiles partial; proposed v2 checklist not approved policy. Canonical group/legal/unit identity and buyer stage gates remain."
+      ],
+      "next_action": "Wave 6 Telecommunications, VodafoneThree and CityFibre first; reuse exact R2/Technology crosswalk without double counting. Then evidence-rich gap-closure and final cross-industry assurance."
     },
     {
       "wave": 6,
@@ -1133,13 +1599,13 @@
       "final_reconciliation_date": "2027-01-02"
     }
   ],
-  "next_wave": 5,
+  "next_wave": 6,
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 4,
-  "latest_verified_main": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
-  "branch_expected_parent": "2ac359be2f78a568e89c598f756b1322a3be0b88",
+  "run_index": 5,
+  "latest_verified_main": "c8d4d65f2eb019dcda2a61a0d98295c695c4c923",
+  "branch_expected_parent": "d0023f7b2a879d4bf51e11c0f81027da1a579c24",
   "run_history": [
     {
       "run_index": 1,
@@ -1184,6 +1650,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
       "prior_run_status": "Prior verified PR #809 exact head and run register 3; scheduler peek during this run did not expose matching prior task status; exact-head lease mandatory. No competing ref movement observed at starting check.",
       "capture_ledger": "2026-12-27-wave-04-energy-source-manifest.json"
+    },
+    {
+      "run_index": 5,
+      "date": "2026-12-27",
+      "wave": 5,
+      "kind": "18:00 scheduled opportunity",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "d0023f7b2a879d4bf51e11c0f81027da1a579c24",
+      "main_verified": "c8d4d65f2eb019dcda2a61a0d98295c695c4c923",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
+      "prior_run_status": "16:00 run completed at 16:23:53; 18:00 run only active both at opening and 18:16 pre-publication check; exact expected-head lease required before publication.",
+      "capture_ledger": "2026-12-27-wave-05-technology-source-manifest.json"
     }
   ]
 }
