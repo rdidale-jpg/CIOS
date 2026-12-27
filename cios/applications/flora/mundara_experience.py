@@ -1015,15 +1015,21 @@ def render(path, view='landscape', topic=None):
             from .mundara_research_request import PATH as RESEARCH
             selector = urlencode({'enterprise': brief.entity, 'perspective': view})
             main += '<p>' + _link(RESEARCH+'?'+selector, 'Submit a private research requirement') + '</p>'
+    # P6 adds only exact-source-conditioned editorial depth to the existing
+    # canonical provider route; no duplicate Telecom identity or entitlement.
+    if topic is None and view in {'landscape', 'inside', 'forces'}:
+        from .mundara_p6_enterprises import provider_context
+        main = provider_context(path, view) + main
     main, p5_evidence = mundara_p5.split_sources(main)
     # Calibrated Aviation and Banking already use the same mosaic in p51.overview.
     # Keep the existing evidence and route owner for the remaining industry roots.
     p55_overview = view == 'landscape' and topic is None and place.parent == ROOT and not place.enterprise
     if p55_overview:
         from . import mundara_p54, mundara_p57
+        from .mundara_p6_experience import overview_components
         executive = mundara_p57.industry(path.rsplit('/', 1)[-1])
         main = (mundara_p51.lead(place.title, executive.headline, executive.copy, place.art, kind='industry')
-                + mundara_p57.strip(executive) + mundara_p54.role_mosaic(path)
+                + mundara_p57.strip(executive) + overview_components(path)
                 + executive.chart + mundara_p55_intelligence.brief(path)
                 + mundara_p55_intelligence.reference_measures(path) + main)
         p5_evidence += executive.proof
@@ -1192,4 +1198,3 @@ def tools(path, back='landscape'):
                  _link('#forces-review', 'Review the source notes'))
     return_link = '<p>' + _link(_return_url(path, back), '← Return to ' + place.title) + '</p>'
     return _analysis_layout(place, 'Tools Library', centre, desk, links, return_link)
-

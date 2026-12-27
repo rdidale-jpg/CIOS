@@ -267,7 +267,7 @@ def role_mosaic(path):
             f'<h2>{esc("The funding-to-returns model" if path == B else "How the industry works")}</h2><p>Operating roles · equal-sized tiles, not market shares.</p>'
             '<div class="p54-role-grid" role="group" aria-label="Illustrated operating roles">'+''.join(buttons)+'</div>'
             '<div class="p54-role-selection" aria-live="polite">'+''.join(panels)+'</div>'
-            '<p class="p54-note">Interpretive watercolour · select a role to explore its context.</p></div></section>')
+            '<p class="p54-note">Interpretive watercolour · select a role to explore its context. These four mechanisms complement the economic structure.</p></div></section>')
 
 
 def _treemap(rows,x,y,w,h):
@@ -390,7 +390,8 @@ def economy():
         year=data['year']
         body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
     from .mundara_p55_intelligence import brief
-    body+=brief(U)+plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
+    from .mundara_p6_experience import country_value_flow
+    body+=country_value_flow()+brief(U)+plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
     return body,source+proof
 
 
@@ -418,7 +419,9 @@ def _financial_context(slug,lines):
         pair=_latest(lines,metric)
         if pair:
             line,fact=pair
-            cards.append(f'<div class="p54-metric"><div class="p54-big">{esc(_amount(fact))}</div><b>{esc(fact.text)}</b><small>{esc(fact.period)} · {esc(fact.basis)}<br>{esc(fact.scope)}</small></div>')
+            from .mundara_p6_experience import metric_explainer
+            cards.append(f'<div class="p54-metric"><div class="p54-big">{esc(_amount(fact))}</div><b>{esc(fact.text)}</b><small>{esc(fact.period)} · {esc(fact.basis)}<br>{esc(fact.scope)}</small>'
+                         + metric_explainer(metric) + '</div>')
     body='<div class="p54-profile-metrics">'+''.join(cards)+'</div>' if cards else '<p>No eligible selected financial measures are currently available.</p>'
     plots=[]
     for metric in compare:

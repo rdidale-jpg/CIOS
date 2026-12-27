@@ -718,3 +718,33 @@ def test_p510_role_crosswalk_and_current_source_journeys(native_server):
         assert target not in {path for item in brief.collect(bank) for path,_ in item.contributors}
         status, body = native_server(target)
         assert status == 200 and b'No eligible scoped evidence' in body and doc[6].encode() not in body
+
+
+# Keep the G1 workflow's explicit entrypoints fixed. These P6 modules can also
+# be run independently; the imports are local to avoid a fixture import cycle.
+def test_p6_native_experience_readings_and_mosaic():
+    from tests import test_mundara_p6_experience as p6
+    p6.test_p6_metric_readings_are_bound_to_displayed_metrics()
+    p6.test_p6_mosaic_area_guard_and_published_labels()
+
+
+def test_p6_native_experience_industry_and_country_journeys(native_server):
+    from tests.test_mundara_p6_experience import test_p6_all_industry_roles_and_native_journeys
+    test_p6_all_industry_roles_and_native_journeys(native_server)
+
+
+def test_p6_native_enterprise_exact_retained_projections():
+    from tests import test_mundara_p6_enterprises as p6
+    p6.test_p6_retained_balance_sheet_matches_original_review()
+    p6.test_p6_measure_uses_only_eligible_exact_reported_value()
+
+
+def test_p6_native_enterprise_all_twelve_journeys(native_server):
+    from tests.test_mundara_p6_enterprises import test_p6_enterprise_depth_native_journeys
+    test_p6_enterprise_depth_native_journeys(native_server)
+
+
+def test_p6_native_enterprise_source_withdrawals(native_server):
+    from tests import test_mundara_p6_enterprises as p6
+    p6.test_p6_withdrawal_removes_new_balance_sheet_headline_and_lenses(native_server)
+    p6.test_p6_provider_context_withdrawal_is_not_reconstructed(native_server)

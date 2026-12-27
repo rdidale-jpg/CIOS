@@ -1,0 +1,96 @@
+"""P6 native hierarchy and presentation-side fail-closed acceptance."""
+from decimal import Decimal as D
+from html.parser import HTMLParser
+
+import pytest
+
+from cios.applications.flora import mundara_p5 as p5, mundara_p57 as p57
+from cios.applications.flora import mundara_p6_experience as p6
+from cios.applications.flora.mundara_navigation import visitor_link
+from tests.test_mundara_p5_exploration import native_server
+from tests.test_flora_mundara_explore import Links
+
+
+class Regions(HTMLParser):
+    def __init__(self, raw):
+        super().__init__()
+        self.ids = set()
+        self.feed(raw.decode())
+
+    def handle_starttag(self, tag, attrs):
+        data = dict(attrs)
+        if 'id' in data:
+            self.ids.add(data['id'])
+
+
+def test_p6_metric_readings_are_bound_to_displayed_metrics():
+    item = p57.Overview('Heading', 'Explanation', (('2.0%', 'Net margin', 'forecast'),))
+    rendered = p57.strip(item)
+    assert 'p6-metric-reading' in rendered
+    assert '$2.00 of forecast net profit per $100 of revenue' in rendered
+    assert 'CET1' not in rendered
+    assert '$3.00 of forecast net profit' in p6.metric_explainer('Net margin','3.0%')
+    assert p6.metric_explainer('Unknown metric') == ''
+    assert 'p6-metric-reading' not in p57.strip(p57.Overview('No eligible figures','Scope'))
+
+
+def test_p6_mosaic_area_guard_and_published_labels():
+    # Artificial arithmetic fixture; production model must be supplied by
+    # the independent projection owner, not assembled by the UI.
+    source = {k:'test-only' for k in ('url','title','publisher','revision','locator','period','perimeter')}
+    model = dict(title='Fixture',perimeter='Fixture',period='Test',
+                 unit='% of test GVA',total=D('100.1'),source=source,
+                 scope_note='Rounding test',
+                 components=tuple(dict(label=label,value=value,share=value/D('100.1')*100)
+                                  for label,value in (('A',D('42.6')),('B',D('19.3')),('C',D('38.2')))))
+    rows = p6._component_rows(model)
+    assert len(rows) == 3
+    rectangles = p6.rectangles(rows)
+    for row,x,y,w,h in rectangles:
+        assert abs(w*h/D('10000')-row[1]/model['total']) < D('0.00000001')
+    assert abs(sum(w*h for _,x,y,w,h in rectangles)-D('10000')) < D('0.00000001')
+    output = p6.component_mosaic(model)
+    assert '42.6%' in output and '100.1% of test GVA' in output
+    assert 'Labels retain the reported percentages' in output
+    assert output.count('data-component=') == 3
+    assert p6.component_mosaic({**model,'total':D('100')}) == ''
+    assert p6.component_mosaic({**model,'source':{}}) == ''
+    invalid = tuple({**row,'share':D('0')} for row in model['components'])
+    assert p6.component_mosaic({**model,'components':invalid}) == ''
+
+
+def test_p6_all_industry_roles_and_native_journeys(native_server):
+    # Six industry overviews and national economy maintain current numbers
+    # and use a different reading composition from the enterprise directory.
+    root = p5.ROOT
+    for slug in ('banking','aviation','central-government','energy','technology','telecommunications'):
+        path=root+'/'+slug
+        status,overview=native_server(path)
+        assert status==200
+        assert overview.count(b'id="industry-structure"')==1
+        assert overview.count(b'class="p6-metric-reading"')>=3
+        assert b'Relationship to UK economic classifications' in overview
+        assert b'data-enterprise=' not in overview
+        status,inside=native_server(p5.url(path,'inside'))
+        assert status==200
+        assert inside.count(b'id="p6-activities"')==1
+        assert inside.count(b'class="p58-role"')==4
+        assert b'Conceptual' in inside or b'conceptual' in inside
+        assert all(visitor_link(href) for href in Links(overview).hrefs+Links(inside).hrefs)
+        group_links=[href for href in Links(overview).hrefs if '#p6-role-' in href]
+        assert len(group_links)>=2
+        assert all(link.split('#')[1] in Regions(inside).ids for link in group_links)
+        assert p5.url(path,'landscape','enterprises') in Links(inside).hrefs
+        if slug=='banking':
+            assert b'Investment banking and advisory' in inside
+            assert b'Debt purchasing and collection' in inside
+        status,directory=native_server(p5.url(path,'landscape','enterprises'))
+        assert status==200 and b'data-enterprise=' in directory
+    status,economy=native_server(p5.url(root,'landscape','economy'))
+    assert status==200
+    assert economy.count(b'class="p6-metric-reading"')>=3
+    assert b'class="p6-country-flow"' in economy
+    for topic in ('flows','infrastructure'):
+        href=p5.url(root,'inside',topic)
+        assert href in Links(economy).hrefs
+        assert native_server(href)[0]==200

@@ -90,6 +90,13 @@ def metric_plot(entity, identifier, selections, title):
             prior=Decimal(str(metrics['Headline cost per seat H1 FY25']['value']))-Decimal(str(metrics['Revenue per seat H1 FY25']['value']))
             current=Decimal(str(metrics['Headline cost per seat H1 FY26']['value']))-Decimal(str(metrics['Revenue per seat H1 FY26']['value']))
             chart+=f'<p class="p52-reading"><strong>£{abs(current):,.2f}</strong> {("cost above revenue" if current>=0 else "revenue above cost")} per seat in H1 FY26<small>£{abs(prior):,.2f} {("cost above revenue" if prior>=0 else "revenue above cost")} in H1 FY25; not like-for-like route economics.</small></p>'
+        readings = {
+            'ie1-air-full-year': 'Profit before tax describes reported earnings before tax. Headline and statutory amounts differ by reporting adjustments, not by a change in the number of passengers.',
+            'easyjet-h126-units': 'Revenue and cost per seat describe the airline unit economics; a period-level comparison is not a route-specific profit measure.',
+            'ie1-air-holidays': 'Headline operating earnings from the Holidays activity use the disclosed EBIT basis, not airline-only profit.',
+        }
+        if identifier in readings:
+            chart+=f'<p class="p6-metric-reading">{e(readings[identifier])}</p>'
         chart+='<ul class="bars">'
         chart+=''.join(f'<li data-tone="{("cost" if "cost" in m["label"].casefold() else "income")}"><span>{e(m["label"])}</span><meter min="0" max="{maximum}" value="{abs(Decimal(str(m["value"])))}" aria-label="{e(m["label"],quote=True)}"></meter><strong>{e(str(m["value"]))} {e(m["unit"])}</strong></li>' for m in rows)
         return chart+'</ul>'+('<p class="p51-note">Bar lengths show absolute magnitude; values retain their signs.</p>' if any(Decimal(str(m['value']))<0 for m in rows) else '')+'</section>',a.organisation_evidence(entity,row['topic'],include_r2=True,identifiers={identifier})
@@ -135,6 +142,7 @@ def lloyds_chart():
         if not selected:return '', ''
         limit=max(abs(line.value.amount) for _,line in selected) or 1
         chart='<section class="p51-chart"><h2>Where business profit is created</h2><p>H1 2026 · underlying profit before tax · absolute bar lengths, signed values</p><ul class="bars">'+''.join(f'<li><span>{e(label)}</span><meter min="0" max="{limit}" value="{abs(line.value.amount)}"></meter><strong>{e(g.economic_money(line))}</strong></li>' for label,line in selected)+'</ul></section>'
+        chart+='<p class="p6-metric-reading">Divisional underlying profit before tax shows how the reported businesses contribute to group pre-tax returns; central items may offset operating contributions.</p>'
         group=lines.get('group-underlying_profit_before_tax-2026')
         if len(selected)==4 and group:
             from .financial_intelligence.normalisation import SCALE_FACTORS
@@ -283,6 +291,7 @@ def overview(path):
         thesis,copy=executive.headline,executive.copy
     body=lead(title,thesis,copy,art,kind='industry' if path in (A,B) else 'enterprise')
     if executive:
+        from .mundara_p6_experience import overview_components
         body+=mundara_p57.strip(executive)
     system_entry='<section class="p51-system-preview"><div><h2>'+e(SYSTEMS[path][0])+'</h2><p>'+p.link(path,'inside',text='Inside '+title+' →')+'</p></div>'+image(p.MAPS[path][0])+'</section>'
     source=''
@@ -296,7 +305,7 @@ def overview(path):
                     with ip.editorial_view(): body+=reported(''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in remaining))
                 source+=''.join(ip.render(f) for f in facts)
         else:body+=reported('')
-        body+=mundara_p54.role_mosaic(path)
+        body+=overview_components(path)
         body+=p.scenario('margin-shock')
         with public_read():
             with ip.editorial_view():body+='<section><h2>Airport throughput</h2>'+''.join(ip.render(f)+f'<small>{e(f.scope)} · {e(f.period)}</small>' for f in market)+'<p>UK traffic and the global forecast cover different populations.</p>'+p.link(A,'inside','airports')+'</section>'
@@ -304,7 +313,7 @@ def overview(path):
         body+=stages('What makes a route profitable?','Demand & fare|Load factor|Aircraft time|Route cost',family='financial')
     elif path==B:
         value,source=reading(B,'funding-lending','finance')
-        body+=mundara_p54.role_mosaic(path)+executive.chart+reported(value)
+        body+=overview_components(path)+executive.chart+reported(value)
         source+=executive.proof
         body+='<section><details class="p52-coverage"><summary>Mortgage origination comparison coverage</summary><p>Matched new lending share by provider is not established by the retained projection. Outstanding mortgage balances are not a substitute.</p></details>'+p.link(B,'landscape','enterprises',text='Explore banking enterprises')+'</section>'
     elif path==L:
@@ -570,3 +579,8 @@ STYLE += """
 @media(max-width:600px){.p5-layout,.p5-layout[data-p5-layout="gallery"]{grid-template-columns:minmax(0,1fr)}.p5-layout>.p5-rail{position:static;display:grid;max-height:none;padding:0 0 10px;border-right:0;border-bottom:1px solid #d9ded4;width:100%;gap:0}.p5-layout>.p5-rail .p5-return{grid-template-columns:repeat(2,minmax(0,1fr))}.p5-layout>.p5-rail :is(.p5-return,.p5-perspectives,.p5-nav) a{min-height:44px}.p5-layout>.p5-rail :is(.p5-perspectives,.p5-nav){grid-template-columns:repeat(2,minmax(0,1fr))}.p5-layout>.p5-rail .p5-existing{grid-column:1/-1}.p51-system-preview{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.p51-lead[data-composition="country"],.p51-lead[data-composition="industry"]{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px}.p51-lead[data-composition="country"]>.p51-art,.p51-lead[data-composition="industry"]>.p51-art{height:120px}}
 @media print{.p53-navigation-status,.p53-investigation{display:none!important}.p5-layout{display:block}.p52-force-index .p5-forces{grid-template-columns:repeat(2,minmax(0,1fr))}}
 """
+
+
+
+from .mundara_p6_experience import STYLE as P6_STYLE
+STYLE += P6_STYLE

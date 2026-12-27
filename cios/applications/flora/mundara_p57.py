@@ -73,8 +73,9 @@ def strip(item):
         return ('<section class="p57-executive" aria-label="Defining statistics">'
                 '<p class="p51-gap">The selected evidence is currently unavailable or awaiting a scope review. '
                 'The operating model remains available below.</p></section>')
-    cells = ''.join(f'<div><strong>{e(value)}</strong><p>{e(label)}</p><small>{e(period)}</small></div>'
-                    for value,label,period in item.stats)
+    from .mundara_p6_experience import metric_explainer
+    cells = ''.join(f'<div><strong>{e(value)}</strong><p>{e(label)}</p><small>{e(period)}</small>'
+                    + metric_explainer(label,value) + '</div>' for value,label,period in item.stats)
     return ('<section class="p57-executive" aria-label="Defining statistics">'
             f'<div class="p51-measures p51-triple">{cells}</div>'
             f'<p class="p57-scope">{e(item.scope)}</p>'

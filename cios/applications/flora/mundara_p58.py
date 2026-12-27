@@ -204,7 +204,8 @@ def ecosystem(path):
         links = '<p class="p58-contributors">'+ ' · '.join(link for link, _ in participants)+'</p>' if participants else ''
         mechanism = '<p>'+p5.link(path,'inside',topic,text='Explore the detailed mechanism →')+'</p>' if topic else ''
         cards.append(f'<article class="p58-role"><h3>{e(label)}</h3><p>{e(logic)}</p>'+links+reading+mechanism+'</article>')
-    return ('<section class="p54-p58-ecosystem" aria-label="Industry ecosystem"><h2>Inside the industry ecosystem</h2>'
+    from .mundara_p6_experience import activities
+    return (activities(path) + '<section class="p54-p58-ecosystem" aria-label="Industry ecosystem"><h2>Inside the industry ecosystem</h2>'
             '<p>Follow the operating roles, then explore the enterprises and their evidence. The mechanisms are analytical; disclosures apply only to their stated scope.</p>'
             f'<p>{e(scope_note)}</p>'
             '<div class="p58-role-grid">'+''.join(cards)+'</div><p>'

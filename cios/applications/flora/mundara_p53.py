@@ -82,6 +82,11 @@ def _direct_rows(profile, rows):
     # slug matches. Existing five banking direct profiles retain their owner.
     identifiers = {row[0] for batch in (mundara_p59_evidence, mundara_p510_evidence)
                    for key in batch.ORGANISATION_SOURCES.get(profile.direct, ()) for row in batch.ROWS[key]}
+    # Do not whitelist a new source or other provider: two retained R3
+    # selections are tied to the existing exact P5.9 source owner.
+    from .mundara_p6_enterprise_evidence import rows_for
+    identifiers.update(row[0] for key in mundara_p59_evidence.ORGANISATION_SOURCES.get(profile.direct, ())
+                       for row in rows_for(key, mundara_p59_evidence.DOCUMENTS[key]))
     if not identifiers:
         return list(rows)
     return [row for row in rows if row['id'] in identifiers]
@@ -174,6 +179,10 @@ def render(path, view):
     from . import mundara_p51 as p51, mundara_p5 as p5, mundara_experience as x
     profile = PROFILES[path]
     records, lines = evidence(profile)
+    from .mundara_p6_enterprises import render as detailed_profile
+    detailed = detailed_profile(path, view, profile, records, lines)
+    if detailed is not None:
+        return detailed
     if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES or path in mundara_p510.NEW_PROFILES:
         return mundara_p58.scoped_profile(path, view, profile, records)
     parent = profile.parent
