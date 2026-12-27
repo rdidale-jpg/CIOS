@@ -47,8 +47,8 @@ P6_PLANS = {
     B+'/starling': Plan(B, 'Banking returns and software are different value drivers.',
       ('p59-r3tw-f018', 'p59-r3tw-f020'),
       (
-          Measure('p59-r3tw-f018', 'Statutory profit before tax', 'Read accounting profit separately from management-adjusted earnings.', '£217.118m'),
-          Measure('p6-r3-starling-balance', 'Customer funding', 'Funding is a balance-sheet stock, not revenue from customers.'),
+          Measure('p59-r3tw-f018', 'Statutory profit before tax', 'Profit before tax under accounting rules, not management-adjusted earnings.', '£217.118m'),
+          Measure('p6-r3-starling-balance', 'Customer funding', 'Money customers held with the bank at the reporting date, not sales over the period.'),
           Measure('p59-r3tw-f019', 'Gross mortgage balances', 'This is the mortgage sub-balance, not total lending.', '£4.989bn'),
       ), (
           Lens('Banking returns', 'p59-r3tw-f018', 'The accounting and management profit bases answer different questions.', 'How did net interest income, credit losses and costs contribute to profit?'),
@@ -70,7 +70,7 @@ P6_PLANS = {
     A+'/ryanair': Plan(A, 'Traffic and fares support returns. Costs still matter.',
       ('p59-ryanair-returns', 'p59-ryanair-unit'),
       (
-          Measure('p59-ryanair-returns', 'Passengers', 'Traffic is the reported group passenger count, not the UK market.'),
+          Measure('p59-ryanair-returns', 'Passengers', 'Passenger journeys carried by the group, not unique customers or the whole UK market.'),
           Measure('p59-ryanair-unit', 'Total revenue', 'Revenue includes the reported group business, not individual route profitability.'),
           Measure('p59-ryanair-returns', 'Pre-exceptional profit after tax', 'The measure excludes an exceptional provision; not statutory net profit.'),
       ), (
@@ -81,9 +81,9 @@ P6_PLANS = {
     A+'/gatwick': Plan(A, 'Airport capacity matters alongside passenger volume.',
       ('p59-gatwick-traffic', 'p59-gatwick-capacity'),
       (
-          Measure('p59-gatwick-traffic', 'Passengers', 'The airport’s throughput is distinct from an airline’s passenger count.'),
+          Measure('p59-gatwick-traffic', 'Passengers', 'Passenger journeys through the airport, not unique people or an individual airline’s traffic.'),
           Measure('p59-gatwick-traffic', 'Profit for the year', 'Airport operator earnings are not airline margins.'),
-          Measure('p59-gatwick-capacity', '2026 scheduled movements per hour (planned)', 'A planned scheduling limit is not actual movements or new runway delivery.', '57'),
+          Measure('p59-gatwick-capacity', '2026 scheduled movements per hour (planned)', 'Planned flights allowed per hour; not flights actually handled or a new runway delivered.', '57'),
       ), (
           Lens('Passenger throughput', 'p59-gatwick-traffic', 'A terminal and runway operator serves the demand carried by airlines.', 'How do passenger volumes and flight mix affect the airport’s revenue streams?'),
           Lens('Airfield scheduling', 'p59-gatwick-capacity', 'Runway scheduling limits are distinct from delivered throughput.', 'What evidence confirms the planned scheduling change was realised?'),
@@ -374,7 +374,9 @@ def render(path, view, profile, records, lines=()):
     # perspective, including records not selected for one executive lens.
     from .mundara_p5 import row_summary
     from .mundara_p53 import source_row, financial_line
-    body += '<details><summary>All eligible reviewed disclosures</summary>'+''.join(
+    from .mundara_p71_coverage import panel
+    body += panel(tuple(rows.values()),lines,path=path,view=view)
+    body += '<div id="p71-reviewed-evidence"></div><details><summary>All eligible reviewed disclosures</summary>'+''.join(
         row_summary(row)+_source(row)+_relationship_link(profile,row) for row in rows.values())+'</details>'
     if lines:
         body += '<details><summary>Eligible financial statement lines</summary>'+''.join(

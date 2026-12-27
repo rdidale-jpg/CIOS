@@ -426,7 +426,7 @@ def _financial_context(slug,lines):
             line,fact=pair
             from .mundara_p6_experience import metric_explainer
             cards.append(f'<div class="p54-metric"><div class="p54-big">{esc(_amount(fact))}</div><b>{esc(fact.text)}</b><small>{esc(fact.period)} · {esc(fact.basis)}<br>{esc(fact.scope)}</small>'
-                         + metric_explainer(metric) + '</div>')
+                         + metric_explainer(metric,_amount(fact),scope=fact.scope,period=fact.period) + '</div>')
     body='<div class="p54-profile-metrics">'+''.join(cards)+'</div>' if cards else '<p>No eligible selected financial measures are currently available.</p>'
     plots=[]
     for metric in compare:
@@ -487,6 +487,7 @@ def profile(path,view):
           +f'<p>{esc(lead) if eligible else "No eligible scoped evidence is currently available."}</p><small>Scoped research profile · not a completed enterprise twin</small></div></header>')
     if not eligible:
         return body+p.link(item.parent,'landscape','enterprises',text='All industry enterprises')+'</div>',''
+    from .mundara_p71_coverage import panel
     lenses=_profile_lenses(slug,records,lines)
     if view in ('landscape','inside'):
         body+='<div data-p54-select><figure class="p54-profile-hero"><div class="p54-picture">'+art(slug,f'{item.name} interpretive brand and business scene',eager=True)
@@ -507,7 +508,9 @@ def profile(path,view):
     if view=='landscape':
         from .mundara_p55_intelligence import brief
         body+=brief(path)
+    body+=panel(records,lines,path=path,view=view)
     # Full eligible evidence remains inspectable in the native body and rail.
+    body+='<div id="p71-reviewed-evidence"></div>'
     proof=''
     for row in records:
         body+='<div class="p54-source-row">'+p.row_summary(row)

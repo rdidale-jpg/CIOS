@@ -22,6 +22,9 @@ def test_public_home_and_explainability(native_server):
     assert b'p54-atlas-art' in body and b'Explore the intelligence world' in body
     assert b'How Mundara knows' in body and b'Compare enterprises' in body
     assert body.count(b'data-atlas-industry=')==6
+    assert b'selected readings' in body and b'detailed readings' in body
+    assert body.count(b'See selected readings and topics') == 6
+    assert b'/mundara/uk/banking?view=landscape&amp;topic=enterprises' in body
     assert b'My Atlas</a>' not in body
     assert native_server('/mundara/my-atlas')[0]==403
     assert native_server('/mundara/my-atlas','HEAD')[0]==403
@@ -41,9 +44,11 @@ def test_exact_source_withdrawal_updates_industry_atlas(native_server):
     owned([{'url':item[1],'sha256':item[6],'lifecycle':'current'}])
     status,body=native_server(target)
     assert status==200 and title.encode() in body
+    assert b'Ability to absorb losses' in native_server(x.BANKING)[1]
     owned([{'url':item[1],'sha256':item[6],'lifecycle':'withdrawn'}])
     status,withdrawn=native_server(target)
     assert status==200 and title.encode() not in withdrawn
+    assert b'Ability to absorb losses' not in native_server(x.BANKING)[1]
 
 
 @pytest.mark.real_security_boundary
@@ -144,3 +149,19 @@ def test_owner_feedback_storage_failure_is_explicit_and_does_not_bypass_authorit
     assert web('/mundara/twins',authenticated=False)[0]==403
     with pytest.raises(PermissionError):
         private.owner_feedback({})
+
+
+def test_p71_selected_reading_disappears_when_exact_source_withdrawn(native_server):
+    route = x.AVIATION+'/nats'
+    reading = next(r for r in atlas.inventory() if r.path == route)
+    assert reading.available and len(reading.rows) == 1
+    row = reading.rows[0]
+    key = {'url':row['original_url'],'sha256':row['revision']}
+    owned([{**key,'lifecycle':'current'}])
+    assert next(r for r in atlas.inventory() if r.path == route).available
+    status, body = native_server('/mundara/editions?period=weekly&industry=aviation')
+    assert status == 200 and b'NATS</a> \xc2\xb7 Focused' in body
+    owned([{**key,'lifecycle':'withdrawn'}])
+    assert not next(r for r in atlas.inventory() if r.path == route).available
+    status, body = native_server('/mundara/editions?period=weekly&industry=aviation')
+    assert status == 200 and b'NATS</a> \xc2\xb7 Focused' not in body

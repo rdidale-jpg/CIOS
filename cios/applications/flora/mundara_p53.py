@@ -234,6 +234,9 @@ def render(path, view):
                 body += '<section><h2>Reported financial context</h2><div class="p51-cards">'+''.join(
                     financial_line(line,fact) for line,fact in selected.values())+'</div></section>'
         body += '<h2>Reviewed disclosures</h2>'
+    from .mundara_p71_coverage import panel
+    body += panel(records,lines,path=path,view=view)
+    body += '<div id="p71-reviewed-evidence"></div>'
     if records:
         # The source details stay with the record wherever the claim is displayed.
         for row in records:

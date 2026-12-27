@@ -22,11 +22,11 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
             with sync_playwright() as w:
                 options={'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}
                 browser=getattr(w,engine).launch(**options)
-                for width,height in ((820,1180),(1194,834)):
+                for width,height in ((820,1180),(1194,834),(1440,900)):
                     page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
                     page.set_default_timeout(20000)
                     capture=os.environ.get('MUNDARA_PUBLIC_CAPTURE_DIR')
-                    for name,route in (('world','/'),('banking','/mundara/editions?period=weekly&industry=banking'),('method','/mundara/how-mundara-knows'),('comparison','/mundara/compare')):
+                    for name,route in (('world','/'),('banking','/mundara/editions?period=weekly&industry=banking'),('method','/mundara/how-mundara-knows'),('comparison','/mundara/compare'),('banking-metrics','/mundara/uk/banking')):
                         assert page.goto(base+route,wait_until='domcontentloaded').status==200
                         assert page.locator('main').count()==1
                         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(name,width)
@@ -34,6 +34,19 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                             assert page.locator('.p54-atlas-art img').first.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
                             assert page.locator('[data-atlas-industry]').count()==(6 if name=='world' else 1)
                             assert page.get_by_text('Browse the dated editions',exact=True).count()==1
+                            assert page.locator('.atlas-overview-strip').get_by_text('selected readings',exact=False).count()==1
+                            assert page.locator('.atlas-overview-strip').get_by_text('detailed readings',exact=False).count()==1
+                            region=page.locator('#atlas-banking')
+                            assert region.count()==1
+                            region.get_by_text('See selected readings and topics',exact=True).click()
+                            assert region.locator('.atlas-depth-list a').count()>0
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                            region.get_by_text('See selected readings and topics',exact=True).click()
+                        if name=='banking-metrics':
+                            cells=page.locator('.p57-executive .p6-metric-reading')
+                            assert cells.count()==3
+                            for meaning in ('Ability to absorb losses','Ability to meet short-term cash needs','Profitability for shareholders'):
+                                assert cells.get_by_text(meaning,exact=False).count()==1
                         if name=='comparison':
                             paths=page.locator('select[name="left"] option').evaluate_all('(opts)=>opts.map(o=>o.value).filter(Boolean)')
                             assert len(paths)>=2

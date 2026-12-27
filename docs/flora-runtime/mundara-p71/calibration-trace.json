@@ -1,0 +1,1298 @@
+{
+  "authority": "Isolated release fallback, not live owner state. Existing projection records only. Dot head 5295d82d51063f4ca21617673583331d988e2912 confirmed unchanged. A dossier source-pair match is not claim equivalence. No new Dot admissions.",
+  "profiles": [
+    {
+      "route": "/mundara/uk/banking/lloyds",
+      "depth": "Detailed",
+      "domains": [
+        "Economics",
+        "Suppliers and relationships",
+        "Strategy and forces",
+        "Market and customers"
+      ],
+      "existing_reused_observations": [
+        {
+          "id": "lloyds-q326-income",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "market",
+          "subject_perimeter": "Lloyds Banking Group divisions \u00b7 underlying other income, 9M FY26 against 9M FY25",
+          "period": "Nine months ended 30 September 2026",
+          "locator": "Printed page 7, review of performance, underlying other income",
+          "display_destination": "/mundara/uk/banking/lloyds",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "lloyds-q326-curve",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "timeline",
+          "subject_perimeter": "Lloyds Banking Group \u00b7 May transaction, reported in Q3 2026",
+          "period": "Nine months ended 30 September 2026",
+          "locator": "Printed page 10, capital and capital reconciliation",
+          "display_destination": "/mundara/uk/banking/lloyds",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "lloyds-q326-capital",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "strategy",
+          "subject_perimeter": "Lloyds Banking Group \u00b7 9M capital flow and September closing ratio",
+          "period": "Nine months ended 30 September 2026",
+          "locator": "Printed page 10, capital reconciliation",
+          "display_destination": "/mundara/uk/banking/lloyds",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "r2-customer-lloyds-platforms",
+          "revision": "f6f477288f219153fc544bca898ee707c3ffc47fdd1e56590a7f41b7efe6d6e2",
+          "topic": "partners",
+          "subject_perimeter": "July 2025 customer explanation",
+          "period": "July 2025 customer explanation",
+          "locator": "AI platform selection",
+          "display_destination": "/mundara/uk/banking/lloyds",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "ie1-bank-cost",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "finance",
+          "subject_perimeter": "Lloyds Banking Group \u00b7 underlying Group basis \u00b7 comparable 9M periods to 30 September",
+          "period": "Nine months ended 30 September 2026",
+          "locator": "Printed pages 2, 6 and 8, Group results and costs",
+          "display_destination": "/mundara/uk/banking/lloyds",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "ie1-bank-investment",
+          "revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562",
+          "topic": "strategy",
+          "subject_perimeter": "Lloyds Banking Group \u00b7 Q3 versus Q2 2026 operating costs",
+          "period": "Nine months ended 30 September 2026",
+          "locator": "Printed page 8, Total costs",
+          "display_destination": "/mundara/uk/banking/lloyds",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        }
+      ],
+      "existing_typed_financial_lines": [],
+      "dot_candidate_group_ids": [],
+      "dot_candidates": [],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/banking/natwest",
+      "depth": "Focused",
+      "domains": [
+        "Economics",
+        "Suppliers and relationships"
+      ],
+      "existing_reused_observations": [
+        {
+          "id": "r2-customer-natwest-openai",
+          "revision": "fa491bbf6d61683393b692f6507c3e9566a1ad150193a2684e1c08d1e67dfb66",
+          "topic": "partners",
+          "subject_perimeter": "March 2025 customer announcement",
+          "period": "March 2025 customer announcement",
+          "locator": "Customer announcement and CIO attribution",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "r2-platform-snow-natwest-case",
+          "revision": "4b785a105f12426d04f4f00de81963af8ba03ed6178f7863dce0457523545cf4",
+          "topic": "partners",
+          "subject_perimeter": "NatWest Group; historical provider case with customer attribution",
+          "period": "Undated historical case with 2020 goal",
+          "locator": "Fragmented management, implementation and service automation sections",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "r2-service-cognizant-natwest-tyl",
+          "revision": "a03725048d9e798dc457a0ae439adcea3fcfec50b8d962841a1240009a87765b",
+          "topic": "partners",
+          "subject_perimeter": "Tyl by NatWest merchant payments \u00b7 UK case with India delivery",
+          "period": "Case study inspected December 2026",
+          "locator": "Tyl by NatWest customer case and supplier role",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        }
+      ],
+      "existing_typed_financial_lines": [
+        {
+          "measurement_id": "nwg-h1-pbt-2026-06-30-consolidated-group",
+          "metric": "pbt",
+          "fiscal_year": 2026,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2026-01-01 to 2026-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1",
+          "source_revision": "b70d4a5b50e1514310b0d820d4042d5a331c118cab5bd36bfd0801f9876e2c45",
+          "measurement_revision": "45e93213183f9ca0771ea846b7c17ea071cdb93b3968d524a0ad5425088147e0",
+          "locator": "Condensed consolidated income statement \u00b7 H1 2026 \u00b7 Operating profit before tax",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-h1-pbt-2025-06-30-consolidated-group",
+          "metric": "pbt",
+          "fiscal_year": 2025,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2025-01-01 to 2025-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1",
+          "source_revision": "b70d4a5b50e1514310b0d820d4042d5a331c118cab5bd36bfd0801f9876e2c45",
+          "measurement_revision": "29c10fe5a6dcc1c9e71146dfb6a4061337b245466182e8f1eedf30329b400155",
+          "locator": "Condensed consolidated income statement \u00b7 H1 2025 \u00b7 Operating profit before tax",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-h1-peer_deposits-2026-06-30-consolidated-group",
+          "metric": "peer_deposits",
+          "fiscal_year": 2026,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2026-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1",
+          "source_revision": "b70d4a5b50e1514310b0d820d4042d5a331c118cab5bd36bfd0801f9876e2c45",
+          "measurement_revision": "66b5800269131bd9e59648838980f5643c61f8171441df16420c87511748df09",
+          "locator": "Condensed consolidated balance sheet \u00b7 30 June 2026 \u00b7 Customer deposits",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_income-2026-06-30",
+          "metric": "peer_income",
+          "fiscal_year": 2026,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2026-01-01 to 2026-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "2898296530e6756f41e8e936e6202558dd78c351057d5b09f2f7e44e7cf33f8b",
+          "locator": "Consolidated income statement \u00b7 Total income \u00b7 2026-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_expenses-2026-06-30",
+          "metric": "peer_expenses",
+          "fiscal_year": 2026,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2026-01-01 to 2026-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "92002db3170b314bceb1b0fd158c36d698b7a40248b658e06a3e34616f9ec07b",
+          "locator": "Consolidated income statement \u00b7 Operating expenses \u00b7 2026-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_impairment-2026-06-30",
+          "metric": "peer_impairment",
+          "fiscal_year": 2026,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2026-01-01 to 2026-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "b5a3daac9cc7e347434e15c802f89ac21d602cffea0f52fe09e998d980ae0446",
+          "locator": "Consolidated income statement \u00b7 Impairment losses \u00b7 2026-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_cet1-2026-06-30",
+          "metric": "peer_cet1",
+          "fiscal_year": 2026,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2026-06-30",
+          "basis": "UK prudential rules \u00b7 Regulatory capital",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "ccc2db58c10ebb9c8c7fafcaee6f79df4466ddb6149e659dd31a2a31c22f12f0",
+          "locator": "Regulatory capital metrics \u00b7 Common equity tier 1 capital ratio \u00b7 2026-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_income-2025-06-30",
+          "metric": "peer_income",
+          "fiscal_year": 2025,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2025-01-01 to 2025-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "5a3c03e7d695c3977f9b3c6adbc1d1722b19198d08febeba59c8e196b1d1ccce",
+          "locator": "Consolidated income statement \u00b7 Total income \u00b7 2025-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_expenses-2025-06-30",
+          "metric": "peer_expenses",
+          "fiscal_year": 2025,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2025-01-01 to 2025-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "b9cf12362af7ebee7c2f07e5c8cc0be032689c225e42cfee86a7d848b3a2adb5",
+          "locator": "Consolidated income statement \u00b7 Operating expenses \u00b7 2025-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_impairment-2025-06-30",
+          "metric": "peer_impairment",
+          "fiscal_year": 2025,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2025-01-01 to 2025-06-30",
+          "basis": "IFRS \u00b7 Statutory",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "960a1a27ce21c994313b6c1b2a9903a36fff2e75b97079687f90bfe1b1444837",
+          "locator": "Consolidated income statement \u00b7 Impairment losses \u00b7 2025-06-30",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nwg-peer_cet1-2025-12-31",
+          "metric": "peer_cet1",
+          "fiscal_year": 2025,
+          "scope": "NatWest Group plc \u00b7 Consolidated Group",
+          "period": "2025-12-31",
+          "basis": "UK prudential rules \u00b7 Regulatory capital",
+          "source_id": "NWG-EDGAR-2026-H1-POSITION",
+          "source_revision": "2060389d3e4a2d97d0ed1553efe8f7bace0cdc971399c6169173d966d8907579",
+          "measurement_revision": "c0c79381a0e948079d4d7a57f758ad44aae8ec98f5e59b79abb33aef621253a8",
+          "locator": "Regulatory capital metrics \u00b7 Common equity tier 1 capital ratio \u00b7 2025-12-31",
+          "display_destination": "/mundara/uk/banking/natwest",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        }
+      ],
+      "dot_candidate_group_ids": [],
+      "dot_candidates": [],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/banking/nationwide",
+      "depth": "Focused",
+      "domains": [
+        "Economics"
+      ],
+      "existing_reused_observations": [],
+      "existing_typed_financial_lines": [
+        {
+          "measurement_id": "nw-net_interest_income-2026",
+          "metric": "net_interest_income",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "dd90771dd469449e7fa4e2ed42efbfd9d48eee1a06e27b224ccefc99c1c88986",
+          "locator": "Printed p. 186 \u00b7 Group 2026 column \u00b7 Net interest income",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-net_interest_income-2025",
+          "metric": "net_interest_income",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "7c3a27f7427a70e25ae7a0ebc83eec75eda9be229cc276e354c8f82b6bcce17d",
+          "locator": "Printed p. 186 \u00b7 Group 2025 column \u00b7 Net interest income",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-total_income-2026",
+          "metric": "total_income",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "36ff7d09aabfcb37994a65a907ef8641e358bf0a765f3eb36c91886a9b976b11",
+          "locator": "Printed p. 186 \u00b7 Group 2026 column \u00b7 Total income",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-total_income-2025",
+          "metric": "total_income",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "96072ec6d5e99546869c5d6f1bc840d2952b7a34b66d5a36d806d9cb6dd156a3",
+          "locator": "Printed p. 186 \u00b7 Group 2025 column \u00b7 Total income",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-admin_expenses-2026",
+          "metric": "admin_expenses",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "3dbc8b97917f18a7b767b6daff7bd8522c647a326264b2a19cbbe48d1ab21725",
+          "locator": "Printed p. 186 \u00b7 Group 2026 column \u00b7 Administrative expenses",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-admin_expenses-2025",
+          "metric": "admin_expenses",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "1602399b9c508cda8814dc8fcf3cd49a616c49b10569b2906ca1a5e3dbc01d82",
+          "locator": "Printed p. 186 \u00b7 Group 2025 column \u00b7 Administrative expenses",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-pretax-2026",
+          "metric": "pretax",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "4cffb1ec3b8ed9e86966d31fcada9c830b0fd2b2f5fb6df62e919cea448a9419",
+          "locator": "Printed p. 186 \u00b7 Group 2026 column \u00b7 Profit before tax",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-pretax-2025",
+          "metric": "pretax",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "db0521ba11947be2749d231945b2fe52c76e98b7bf4b567a02a34d01be9d478e",
+          "locator": "Printed p. 186 \u00b7 Group 2025 column \u00b7 Profit before tax",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-posttax-2026",
+          "metric": "posttax",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "be45d34cb9b491502da8b20c476cc8608cd5e79505bd4c9d699d0d8e2ce827ed",
+          "locator": "Printed p. 186 \u00b7 Group 2026 column \u00b7 Profit after tax",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-posttax-2025",
+          "metric": "posttax",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "1feefcb5beef742f4514825ba3e4303138811808977301e98b6da5eec2e78edb",
+          "locator": "Printed p. 186 \u00b7 Group 2025 column \u00b7 Profit after tax",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-cash_central-2026",
+          "metric": "cash_central",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "3bfd0be433c7aa63f4af4564e0dfd456cb18b4319afca59349fc9d1b88534c35",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Cash and balances with central banks",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-cash_central-2025",
+          "metric": "cash_central",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "b72aec481fc7bbda779ccc77d02c6276ac8f431977348a991c2e1d2c99156c76",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Cash and balances with central banks",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-assets-2026",
+          "metric": "assets",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "f7c8791b01e3c4e65a404281b30a8a72cadc77c10ad034dd99abde646f81b55a",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Total assets",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-assets-2025",
+          "metric": "assets",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "fc50f10a0b43f798c73892ede28d544982cbc9e1d659be08a1dfaa2bff0dcfda",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Total assets",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-loans-2026",
+          "metric": "loans",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "174cdc4df491f7120f641a9888ef6961b476cb43aac04b38f75817939983e12f",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Loans and advances to customers",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-loans-2025",
+          "metric": "loans",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "4cf1956c171b00a51729426b1e2751ff1ec50975bb8bf1cf313984e8f1d06a5f",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Loans and advances to customers",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-liabilities-2026",
+          "metric": "liabilities",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "1875e86bea8752d7f66abcdeb6b9fff4569a2fc9730f56c8cb720c9e70582c4d",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Total liabilities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-liabilities-2025",
+          "metric": "liabilities",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "be4d5fe37c0c3338a504ed122a0f6ebb674cba7c8c26ca760ae3468f3b3ac355",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Total liabilities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-debt_securities-2026",
+          "metric": "debt_securities",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "b28259edf8086be6e55dc47572715d54cb4a0698eba84602c738b0f5f65b2dc7",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Debt securities in issue",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-debt_securities-2025",
+          "metric": "debt_securities",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "897b2203146e8fcf4ba4d923109efd17394a40a6b32b7541932fd6d30189965f",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Debt securities in issue",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-member_equity-2026",
+          "metric": "member_equity",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "72f65e7299040075cf61a9b7a5de8717722df2ea8087c8357c48b682078ef391",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Total members\u2019 interests and equity",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-member_equity-2025",
+          "metric": "member_equity",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "da8d985dfb76c250bf826ddae82107c87ab8103c4eef9cf6c60518788d8cb68e",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Total members\u2019 interests and equity",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-intangibles-2026",
+          "metric": "intangibles",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "f4d8b34102e04fe6e55082fae1f193feda31cbc919b040555c17c58a6b70bff7",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Intangible assets",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-intangibles-2025",
+          "metric": "intangibles",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "ecd45295bbdb89bf0c071c1cb32b2c303cef449bf6bea460dd7296ea59d81ad2",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Intangible assets",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-member_shares-2026",
+          "metric": "member_shares",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "90d9a3dad8ecb807606caca94dccd746de3514632d8b7edaa55e8f2dcbd2399d",
+          "locator": "Printed p. 188 \u00b7 Group 2026 column \u00b7 Shares",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-member_shares-2025",
+          "metric": "member_shares",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "bf171363bb3cd72fb5af6efa4141ed544093046d3445fd8c37f9f818e2def943",
+          "locator": "Printed p. 188 \u00b7 Group 2025 column \u00b7 Shares",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-operating_cash-2026",
+          "metric": "operating_cash",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "082b48b0357cba2c0050ad7b7830dfeabd3d01d4d731bed5e6114cc6c03643d5",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Net cash from operating activities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-operating_cash-2025",
+          "metric": "operating_cash",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "060ea1b0982abef43e93a20031b9df2d05e9fa0d6d537bebf5f8130cebe579b6",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Net cash from operating activities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-investing_cash-2026",
+          "metric": "investing_cash",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "ae7260c3cdcbfbec15225ebe18ad9a0bce62cf4c6f3686cea9dbeb98e65578f7",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Net cash from investing activities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-investing_cash-2025",
+          "metric": "investing_cash",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "d0989a210d2e597d0835d68a46f4c7627c0c50e13fc8487bf8b953158c3a92b2",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Net cash from investing activities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-financing_cash-2026",
+          "metric": "financing_cash",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "89367c24895cb1f375379ab091ba53580517308f6708149f9f42ac60f3827911",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Net cash from financing activities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-financing_cash-2025",
+          "metric": "financing_cash",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "fdc86694594f0bcbf6c9d23b571edd62229fa98d83374bfce87853fa0ddccefe",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Net cash from financing activities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-ppe_purchase-2026",
+          "metric": "ppe_purchase",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "abe667f45ffa924598260f236acf09e6e39b5d30c8a37d6530686116f1891d8c",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Purchases of property, plant and equipment",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-ppe_purchase-2025",
+          "metric": "ppe_purchase",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "c1c1fafc7f9d2da61945a9634e996628089707f883c712c517f3de045904292d",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Purchases of property, plant and equipment",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-debt_issue-2026",
+          "metric": "debt_issue",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "e7c9a538989393de12f0db9d1528f79dd429a0c31124ca0fb5d7fc775f782df2",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Issuance of financing liabilities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-debt_issue-2025",
+          "metric": "debt_issue",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "a024840e8fc664b1d0f56af052d1b4a8815142683b07bf26dc638745bf5c1539",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Issuance of financing liabilities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-debt_redemption-2026",
+          "metric": "debt_redemption",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "4d23128ba8befc7354ea65c1511f10ce79e22336cbdb8aa79f10f263c9a94587",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Redemption of financing liabilities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-debt_redemption-2025",
+          "metric": "debt_redemption",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "045913e600a58c07a727a4b7b71e5fb567bc5b7e058c2872b14763d435a4c023",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Redemption of financing liabilities",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-net_cash_movement-2026",
+          "metric": "net_cash_movement",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 full-year Virgin Money",
+          "period": "2025-04-01 to 2026-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "6489623104ab133b8dacd3da2ec775114d6a8b6a05498c3c60ab8433ebfb3961",
+          "locator": "Printed p. 191 \u00b7 Group 2026 column \u00b7 Net increase in cash and cash equivalents",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-net_cash_movement-2025",
+          "metric": "net_cash_movement",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group \u00b7 six months of Virgin Money",
+          "period": "2024-04-05 to 2025-03-31",
+          "basis": "UK-adopted IAS \u00b7 statutory consolidated",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "734b2b79243e66809cda10c8f8089dfac871ed933abd9354e42c29fbe4082cfa",
+          "locator": "Printed p. 191 \u00b7 Group 2025 column \u00b7 Net increase in cash and cash equivalents",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-cet1_ratio-2026",
+          "metric": "cet1_ratio",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "PRA Rulebook \u00b7 UK CRR / UK CRD V \u00b7 PRA regulatory capital",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "c45dd3f505cd2a5fedefe7405953b6294068c8816eb3330d2ebb321292ccf5ba",
+          "locator": "Printed p. 156 \u00b7 Group 2026 column \u00b7 CET1 ratio",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-cet1_ratio-2025",
+          "metric": "cet1_ratio",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "PRA Rulebook \u00b7 UK CRR / UK CRD V \u00b7 PRA regulatory capital",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "828f99344b7d3e7db01182bb72819ba2338f85ca954429868276473736c1f923",
+          "locator": "Printed p. 156 \u00b7 Group 2025 column \u00b7 CET1 ratio",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-leverage_ratio-2026",
+          "metric": "leverage_ratio",
+          "fiscal_year": 2026,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2026-03-31",
+          "basis": "PRA Rulebook \u00b7 UK CRR / UK CRD V \u00b7 PRA regulatory capital",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "7bbd9782b89cf13f26119c770f018e8eda2d4a76e10ce6a333a1315048395e52",
+          "locator": "Printed p. 156 \u00b7 Group 2026 column \u00b7 Leverage ratio",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        },
+        {
+          "measurement_id": "nw-leverage_ratio-2025",
+          "metric": "leverage_ratio",
+          "fiscal_year": 2025,
+          "scope": "Nationwide Building Society Group \u00b7 Nationwide Building Society consolidated Group",
+          "period": "2025-03-31",
+          "basis": "PRA Rulebook \u00b7 UK CRR / UK CRD V \u00b7 PRA regulatory capital",
+          "source_id": "EEI2B-NATIONWIDE-AR26",
+          "source_revision": "bc03522b15b789e1dad719b970b4f87d58cc241afbb05cfa1648852dd266f9b6",
+          "measurement_revision": "bd3bc753925cc5a9f28ab944e195eff3c3a739953a16bdb1633a7393648ea852",
+          "locator": "Printed p. 156 \u00b7 Group 2025 column \u00b7 Leverage ratio",
+          "display_destination": "/mundara/uk/banking/nationwide",
+          "access": "existing public typed projection; current eligibility re-evaluated at request"
+        }
+      ],
+      "dot_candidate_group_ids": [],
+      "dot_candidates": [],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/aviation/british-airways",
+      "depth": "Focused",
+      "domains": [
+        "Suppliers and relationships"
+      ],
+      "existing_reused_observations": [
+        {
+          "id": "r2-service-ntt-british-airways",
+          "revision": "5083ba9726a3bfbea790521b09a1759f8c0312e81ef47b196922c3d356fa3697",
+          "topic": "partners",
+          "subject_perimeter": "British Airways operational continuity \u00b7 UK-facing supplier account",
+          "period": "Case study inspected December 2026",
+          "locator": "Modernizing continuity operations and future-ready business continuity",
+          "display_destination": "/mundara/uk/aviation/british-airways",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        }
+      ],
+      "existing_typed_financial_lines": [],
+      "dot_candidate_group_ids": [
+        "AV02-BA01",
+        "AV02-BA02",
+        "AV02-BA03",
+        "AV02-BA04",
+        "AV02-BA05",
+        "AV02-BA06"
+      ],
+      "dot_candidates": [
+        {
+          "id": "AV02-BA01",
+          "original_source_revision": null,
+          "exact_original_locator": "https://www.iairgroup.com/media/ktnlp1jx/iag-annual-report-and-accounts-2025.pdf?pubDate=20261213#page=38",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-BA02",
+          "original_source_revision": null,
+          "exact_original_locator": "https://www.iairgroup.com/media/topmysei/final-prospectus.pdf#page=123",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-BA03",
+          "original_source_revision": "5207564ffce6b27b5ca18cc00f09c4a39f7919c1fd897ed7f7678a7eda210afe",
+          "exact_original_locator": "https://www.iairgroup.com/media/iag-annual-report-and-accounts-2025-cnmv-esef.htm",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-BA04",
+          "original_source_revision": "6e768699b0e4931858e97a5cc59e1905c370680a6539a0e3077088bb3f7f0c04",
+          "exact_original_locator": "https://www.iairgroup.com/media/ibblahwk/ba-fy24-signed-ara-final-signed.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-BA05",
+          "original_source_revision": "6e768699b0e4931858e97a5cc59e1905c370680a6539a0e3077088bb3f7f0c04",
+          "exact_original_locator": "https://www.iairgroup.com/media/ibblahwk/ba-fy24-signed-ara-final-signed.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-BA06",
+          "original_source_revision": "5207564ffce6b27b5ca18cc00f09c4a39f7919c1fd897ed7f7678a7eda210afe",
+          "exact_original_locator": "https://www.iairgroup.com/media/iag-annual-report-and-accounts-2025-cnmv-esef.htm",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        }
+      ],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/aviation/heathrow",
+      "depth": "Focused",
+      "domains": [
+        "Suppliers and relationships"
+      ],
+      "existing_reused_observations": [
+        {
+          "id": "r2-platform-salesforce-heathrow-heathrow",
+          "revision": "75952f3c6189a3bb48eb310b4fff2a27d6eb0989bae81bd808cbdc505f98ce6c",
+          "topic": "partners",
+          "subject_perimeter": "Heathrow Airport digital passenger and retail services; supplier case",
+          "period": "August 2023 customer case",
+          "locator": "Passenger messaging, service and integration sections",
+          "display_destination": "/mundara/uk/aviation/heathrow",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "r2-platform-oracle-heathrow-case",
+          "revision": "dbbd10cfdabbe68a35efa9db7df44699a3e3f9c3aa6d310d632a5a785702e3b0",
+          "topic": "partners",
+          "subject_perimeter": "Heathrow Airport finance and workforce analytics; vendor case with named customer attribution",
+          "period": "Undated customer case inspected",
+          "locator": "Selection of Oracle Fusion Data Intelligence and role attribution",
+          "display_destination": "/mundara/uk/aviation/heathrow",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        }
+      ],
+      "existing_typed_financial_lines": [],
+      "dot_candidate_group_ids": [
+        "AV02-H801",
+        "AV02-H802",
+        "AV02-H803",
+        "AV02-LHR01",
+        "AV02-LHR02",
+        "AV02-LHR03",
+        "AV02-LHR04"
+      ],
+      "dot_candidates": [
+        {
+          "id": "AV02-H801",
+          "original_source_revision": "a1ca0c5e2c69a302990da74fafb9b007c739b68175da5d935792e94ce5e9b89d",
+          "exact_original_locator": "https://www.caa.co.uk/newsroom/news/aviation-regulator-consults-on-heathrow-h8-final-proposals",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-H802",
+          "original_source_revision": "bdf20843c1abf685419f2e2bfe3c6472fc5d931fa6dc7244b549c6666c5329af",
+          "exact_original_locator": "https://www.caa.co.uk/media/vpkdlg1k/cap3301-h8-final-proposals-summary.pdf#page=5",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-H803",
+          "original_source_revision": "bdf20843c1abf685419f2e2bfe3c6472fc5d931fa6dc7244b549c6666c5329af",
+          "exact_original_locator": "https://www.caa.co.uk/media/vpkdlg1k/cap3301-h8-final-proposals-summary.pdf#page=5",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-LHR01",
+          "original_source_revision": "d2f8633bc2243e8978129a7def9f944bdaffc2a89adfa3ac44a2cc64f9fe1d2e",
+          "exact_original_locator": "https://www.heathrow.com/content/dam/heathrow/web/common/documents/company/investor/reports-and-presentations/annual-accounts/airport-ltd/HAL_ARA_2025.pdf#page=134",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-LHR02",
+          "original_source_revision": "d2f8633bc2243e8978129a7def9f944bdaffc2a89adfa3ac44a2cc64f9fe1d2e",
+          "exact_original_locator": "https://www.heathrow.com/content/dam/heathrow/web/common/documents/company/investor/reports-and-presentations/annual-accounts/airport-ltd/HAL_ARA_2025.pdf#page=134",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-LHR03",
+          "original_source_revision": "26add2803a0822a1fca19e4e61ca0fb3a581d3e2cf6d2f76a7a155c8500a51ac",
+          "exact_original_locator": "https://mediacentre.heathrow.com/pressrelease/detail/24843",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-LHR04",
+          "original_source_revision": "26add2803a0822a1fca19e4e61ca0fb3a581d3e2cf6d2f76a7a155c8500a51ac",
+          "exact_original_locator": "https://mediacentre.heathrow.com/pressrelease/detail/24843",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        }
+      ],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/aviation/nats",
+      "depth": "Focused",
+      "domains": [
+        "Operations"
+      ],
+      "existing_reused_observations": [
+        {
+          "id": "p59-growth-nats",
+          "revision": "5e84b3aebaa61492f72301015407091b5a08d9a5fb1c9d9360315cc3f2a032a4",
+          "topic": "operations",
+          "subject_perimeter": "NATS \u00b7 Programme submission",
+          "period": "Publication 2026-11-30",
+          "locator": "NR28 section, submission milestone",
+          "display_destination": "/mundara/uk/aviation/nats",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        }
+      ],
+      "existing_typed_financial_lines": [],
+      "dot_candidate_group_ids": [
+        "AV02-NATS01",
+        "AV02-NATS02",
+        "AV02-NATS03"
+      ],
+      "dot_candidates": [
+        {
+          "id": "AV02-NATS01",
+          "original_source_revision": "80dac50597d81e1395541e0ed9b37e7bcd24e5bcfc95bf53c1c463c6ffed9e04",
+          "exact_original_locator": "https://www.nats.aero/wp-content/uploads/2026/06/NATS11958_AnnualReport-2026-StrategicReport.pdf#page=14",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-NATS02",
+          "original_source_revision": "80dac50597d81e1395541e0ed9b37e7bcd24e5bcfc95bf53c1c463c6ffed9e04",
+          "exact_original_locator": "https://www.nats.aero/wp-content/uploads/2026/06/NATS11958_AnnualReport-2026-StrategicReport.pdf#page=14",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-NATS03",
+          "original_source_revision": "80dac50597d81e1395541e0ed9b37e7bcd24e5bcfc95bf53c1c463c6ffed9e04",
+          "exact_original_locator": "https://www.nats.aero/wp-content/uploads/2026/06/NATS11958_AnnualReport-2026-StrategicReport.pdf#page=14",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        }
+      ],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/aviation/easyjet",
+      "depth": "Detailed",
+      "domains": [
+        "Economics",
+        "Operations",
+        "Suppliers and relationships",
+        "Strategy and forces",
+        "Market and customers"
+      ],
+      "existing_reused_observations": [
+        {
+          "id": "easyjet-h126-units",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "operations",
+          "subject_perimeter": "easyJet airline \u00b7 H1 FY26 and H1 FY25",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed pages 1 and 5, highlights and airline unit economics",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "easyjet-h126-customer",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "market",
+          "subject_perimeter": "easyJet airline \u00b7 H1 FY26 operating indicators",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed page 1, operational highlights",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "easyjet-h126-liquidity",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "finance",
+          "subject_perimeter": "easyJet group \u00b7 31 March 2026 and 31 March 2025",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed page 2, balance sheet",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "easyjet-h126-fleet",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "strategy",
+          "subject_perimeter": "easyJet airline \u00b7 issuer plan from May 2026",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed page 1, execution priorities",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "r2-customer-easyjet-contact",
+          "revision": "634d26a4d48d8d0049213c4533ff42c838cf0d0bac9acd1554293dada1655b70",
+          "topic": "partners",
+          "subject_perimeter": "October 2026 supplier case",
+          "period": "October 2026 supplier case",
+          "locator": "Supplier customer story, opening and Copilot description",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "ie1-air-holidays",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "finance",
+          "subject_perimeter": "easyJet holidays \u00b7 H1 FY26 and H1 FY25 \u00b7 reported revenue and headline EBIT",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed page 12, Holidays Performance",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "ie1-air-channel",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "market",
+          "subject_perimeter": "easyJet airline and easyJet holidays \u00b7 respective direct bookings in H1 FY26",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed page 7, mobile app and direct bookings",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "ie1-air-recovery",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "operations",
+          "subject_perimeter": "easyJet airline \u00b7 issuer-described disrupted-customer self-service in H1 FY26",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed pages 2 and 7, CEO comments and Delivering ease and reliability",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        },
+        {
+          "id": "ie1-air-network",
+          "revision": "dfb0e779f299c031c2b69d543083ada43f1861a324e714c572e266c9e1975dc4",
+          "topic": "technology",
+          "subject_perimeter": "easyJet airline \u00b7 H1 FY26 issuer review and next financial year planning",
+          "period": "Six months ended 31 March 2026",
+          "locator": "Printed page 8, Delivering ease and reliability and Driving our low-cost model",
+          "display_destination": "/mundara/uk/aviation/easyjet",
+          "access": "existing public projection; effective eligibility re-evaluated at request"
+        }
+      ],
+      "existing_typed_financial_lines": [],
+      "dot_candidate_group_ids": [
+        "AV02-EJ01",
+        "AV02-EJ02",
+        "AV02-EJ03",
+        "AV02-EJ04",
+        "AV02-EJ05",
+        "AV02-EJ06",
+        "AV02-EJ07"
+      ],
+      "dot_candidates": [
+        {
+          "id": "AV02-EJ01",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-EJ02",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-EJ03",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-EJ04",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-EJ05",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-EJ06",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        },
+        {
+          "id": "AV02-EJ07",
+          "original_source_revision": "2327f4937ddabdd21dfce2b3cce20a4075b93194d74b5e86b013ff7622d54b31",
+          "exact_original_locator": "https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf",
+          "effective_owner_lifecycle": "not inspected; not established by offline snapshot",
+          "decision": "held pending independent claim/identity/current-source review; no new runtime display"
+        }
+      ],
+      "new_admissions": 0
+    },
+    {
+      "route": "/mundara/uk/banking/goldman-sachs",
+      "depth": "No selected evidence",
+      "domains": [],
+      "existing_reused_observations": [],
+      "existing_typed_financial_lines": [],
+      "dot_candidate_group_ids": [],
+      "dot_candidates": [],
+      "new_admissions": 0,
+      "decision": "Held: existing UK operations route does not establish identity equivalence to the UK-incorporated worldwide legal entity; no substitution, rename or metrics."
+    }
+  ]
+}
