@@ -1,0 +1,77 @@
+"""Pure projection contracts. Synthetic fixtures are test-only, not runtime facts."""
+import datetime
+import unittest
+
+from cios.applications.flora import mundara_atlas as atlas
+from cios.applications.flora import mundara_atlas_private as private
+from cios.applications.flora.mundara_navigation import visitor_link
+
+
+class AtlasProjectionTests(unittest.TestCase):
+    def test_publication_ignores_reporting_label_and_retrieval(self):
+        old={'id':'old','date':'2026-01-02','retrieved':'2026-12-09'}
+        newer={'id':'new','date':'2026-02-03','retrieved':'2026-02-04'}
+        missing={'id':'missing','period':'2026-12-11','retrieved':'2026-12-11'}
+        invalid={'id':'invalid','date':'2026 Q4'}
+        self.assertEqual(atlas.publication(old),datetime.date(2026,1,2))
+        self.assertIsNone(atlas.publication(missing))
+        self.assertIsNone(atlas.publication(invalid))
+        self.assertIs(atlas.latest([old,newer,missing,invalid]),newer)
+        self.assertIsNone(atlas.latest([missing,invalid]))
+
+    def test_findings_deduplicate_by_id_and_revision(self):
+        row={'id':'finding','revision':'source-a'}
+        same=dict(row)
+        revision={'id':'finding','revision':'source-b'}
+        self.assertEqual(len(atlas.unique([row,same,revision,{'id':'missing'}])),2)
+
+    def test_route_exists_is_not_eligible_evidence(self):
+        r=atlas.Reading('/example','Sample','/industry',(),0)
+        self.assertFalse(r.available)
+        self.assertTrue(atlas.Reading(r.path,r.label,r.industry,({'id':'test'},),0).available)
+        self.assertTrue(atlas.Reading(r.path,r.label,r.industry,(),1).available)
+
+    def test_private_routes_are_not_visitor_navigation(self):
+        for route in (atlas.PERSONAL,atlas.ACTION,atlas.FEEDBACK,'/mundara/twins'):
+            self.assertFalse(visitor_link(route))
+        self.assertTrue(visitor_link(atlas.METHOD))
+        self.assertTrue(visitor_link('/mundara/compare'))
+
+    def test_default_exploration_disabled(self):
+        self.assertEqual(private.Exploration(),private.Exploration(False,()))
+
+    def test_private_state_finite(self):
+        import sqlite3
+        import json
+        db=sqlite3.connect(':memory:')
+        db.execute('CREATE TABLE meta(key TEXT PRIMARY KEY,value TEXT)')
+        self.assertFalse(private._state(db,'anonymous').enabled)
+        db.execute('INSERT INTO meta VALUES (?,?)',(private._PREFIX+'self',json.dumps({'enabled':True,'topics':['a','a','b']})))
+        self.assertEqual(private._state(db,'self').topics,('a','b'))
+        self.assertFalse(private._state(db,'other').enabled)
+        db.execute('UPDATE meta SET value=?',(json.dumps({'enabled':True,'topics':[None]}),))
+        with self.assertRaises(ValueError):
+            private._state(db,'self')
+
+
+if __name__=='__main__':
+    unittest.main()
+
+
+def test_p64_exact_compatibility_guards_are_not_wildcards():
+    import hashlib
+    from pathlib import Path
+    from tools.research.ux_unify_compatibility import ATLAS_CUTS, atlas_predecessor
+    root=Path(__file__).resolve().parents[1]
+    for path,cut in ATLAS_CUTS.items():
+        current=(root/path).read_bytes()
+        # The historical bytes themselves are verified in the legacy suites
+        # (full history checkout). This workflow uses a shallow checkout.
+        assert hashlib.sha256(current).hexdigest()==cut[0]
+        mutated=current+b'\n# unrelated change\n'
+        assert atlas_predecessor(root,path,mutated)==mutated
+        prior=current
+        for new,old in cut[2]:
+            assert prior.count(new)==1
+            prior=prior.replace(new,old,1)
+        assert hashlib.sha256(prior).hexdigest()==cut[1]

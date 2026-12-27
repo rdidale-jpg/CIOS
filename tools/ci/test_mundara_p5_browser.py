@@ -387,16 +387,46 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert page.locator('.p54-featured h2').is_visible()
                     atlas=page.locator('.p54-atlas-art img')
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                    coverage=page.locator('.atlas-intro')
+                    assert coverage.count()==1
+                    assert coverage.get_by_role('link',name='How Mundara knows').is_visible()
+                    assert coverage.get_by_role('link',name='Compare enterprises').is_visible()
                     if width>850:
                         assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']
                         box=atlas.bounding_box()
                         layout=page.locator('.p54-news-layout').bounding_box()
+                        # The coverage panel is part of the right-hand desk, not
+                        # an extra full-width row pushing the atlas off-screen.
+                        coverage_box=coverage.bounding_box()
+                        assert coverage_box['x']>=box['x']+box['width'],(width,box,coverage_box)
+                        assert abs(coverage_box['y']-box['y'])<=2,(width,box,coverage_box)
                         gap=page.locator('.p54-news-layout').evaluate('el=>parseFloat(getComputedStyle(el).columnGap)')
-                        # 90% of the old 75% map allocation; give the desk the reclaimed width.
+                        # Living Atlas: fit the whole UK map in a short landscape
+                        # viewport so all six hotspots are discoverable, leaving
+                        # a readable desk beside it. Keep the original artwork
+                        # aspect ratio and verify the actual geometry, not just CSS.
+                        desk=page.locator('.p54-desk').bounding_box()
                         usable=layout['width']-gap
-                        assert abs(box['width']-min(usable*.675,usable-230))<2, (width, box, layout)
-                        assert box['width']>layout['width']*.65, (width, box, layout)
-                        assert box['y']+box['height']>height, (width, box)
+                        assert box['width']>=min(350,usable*.35), (width,box,layout)
+                        assert desk['width']>=min(350,usable*.45), (width,desk,layout)
+                        assert box['x']+box['width']<=desk['x']-gap/2, (width,box,desk)
+                        assert box['y']>=0 and box['y']+box['height']<=height+2, (width,box,height)
+                        ratio=atlas.evaluate('i=>i.naturalWidth/i.naturalHeight')
+                        assert abs(box['width']/box['height']-ratio)<.01, (width,box,ratio)
+                        for hotspot in page.locator('.p54-map-labels a').all():
+                            hot=hotspot.bounding_box()
+                            assert hot['x']>=box['x']-1 and hot['x']+hot['width']<=box['x']+box['width']+1
+                            assert hot['y']>=box['y']-1 and hot['y']+hot['height']<=height+2
+                        # Simulate coverage line wrapping / signed-in progress
+                        # growing by 80px. It must not move or shrink the map.
+                        taller=page.add_style_tag(content='.atlas-intro{padding-bottom:80px!important}')
+                        grown=atlas.bounding_box()
+                        assert abs(grown['y']-box['y'])<=1 and abs(grown['height']-box['height'])<=1,(width,box,grown)
+                        assert grown['y']+grown['height']<=height+2,(width,grown)
+                        taller.evaluate('el=>el.remove()')
+                    else:
+                        coverage_box=coverage.bounding_box()
+                        assert coverage_box['y']+coverage_box['height']<=atlas.bounding_box()['y'],(width,coverage_box)
                     # Owner's Safari PDF showed the eligible values pushing these headlines
                     # into a one-character column. Require both readable blocks and links.
                     stories=page.locator('.p54-news-item.p54-compact:has(.p54-compact-stat)')
@@ -820,7 +850,7 @@ def test_p6_enterprise_depth_tablet_journeys(engine, monkeypatch, tmp_path):
                     assert flow_heading.count()==1 and flow_heading.is_visible()
                     technology_districts={depth.T+'/microsoft':'Software and applications',
                                           depth.T+'/kainos':'Technology services'}
-                    for path,plan in depth.PLANS.items():
+                    for path,plan in depth.P6_PLANS.items():
                         directory=p5.url(plan.industry,'landscape','enterprises')
                         assert page.goto(base+directory,wait_until='domcontentloaded').status==200
                         selector='a[href="'+path+'"]'
@@ -913,6 +943,77 @@ def test_p61_exact_economic_mosaics_on_ipad(engine,monkeypatch,tmp_path):
                         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
                         proof.locator('summary').click()
                     assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p62_representative_enterprise_tablet_journeys(engine, monkeypatch, tmp_path):
+    """All six ecosystems, quantifiable and scoped enabling examples; no duplicate routes.
+
+    The complete set of P6.2 native journeys and withdrawals is covered in the
+    native G1 tests. Representative browser checks retain both iPad orientations.
+    """
+    from cios.applications.flora import mundara_p6_enterprises as depth
+    from tests.test_mundara_p62_enterprises import exact_pins
+    from tests.test_mundara_intelligence_delivery import owned
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    owned(exact_pins())
+    paths=(depth.B+'/monzo',depth.B+'/bank-of-england',depth.A+'/virgin-atlantic',
+           depth.G+'/dwp',depth.N+'/scottish-power-transmission',depth.T+'/aws',
+           depth.C+'/bt',depth.T+'/equinix')
+    with ThreadingHTTPServer(('127.0.0.1',0), FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path in paths:
+                        plan=depth.P62_PLANS[path]
+                        directory=p5.url(plan.industry,'landscape','enterprises')
+                        assert page.goto(base+directory,wait_until='domcontentloaded').status==200
+                        selector='a[href="'+path+'"]'
+                        route=page.locator('.p54-directory .p54-gallery '+selector)
+                        assert route.count()==1,(path,directory,width)
+                        if not route.is_visible():
+                            district=page.locator('.p56-districts > details').filter(has=page.locator(selector))
+                            assert district.count()==1 and district.get_attribute('open') is None
+                            summary=district.locator('summary')
+                            assert summary.count()==1 and summary.is_visible()
+                            summary.click()
+                            assert district.get_attribute('open') is not None
+                        assert route.is_visible(),(path,directory,width)
+                        route.click()
+                        page.wait_for_url(base+path,wait_until='domcontentloaded')
+                        for view in ('landscape','inside','forces'):
+                            if view!='landscape':
+                                target=p5.url(path,view)
+                                page.locator('nav[aria-label="Perspectives"] a[href="'+target+'"]').click()
+                                page.wait_for_url(base+target,wait_until='domcontentloaded')
+                            region=page.locator('[data-p6-enterprise="'+path+'"]')
+                            assert region.count()==1 and region.is_visible(),(path,view,width)
+                            assert region.get_by_text('not a completed enterprise twin',exact=False).first.is_visible()
+                            if view=='landscape':
+                                assert region.locator('[data-p6-measure]').count()==len(plan.measures)
+                            elif view=='inside':
+                                assert region.locator('[data-p6-lens]').count()==len(plan.lenses)
+                            else:
+                                assert region.get_by_text('Question to investigate',exact=True).first.is_visible()
+                            assert region.locator('details.p53-source-line').count()>0
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,view,width)
+                        assert not errors,errors
                     page.close()
                 browser.close()
         finally:

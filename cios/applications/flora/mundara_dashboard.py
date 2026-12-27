@@ -77,7 +77,10 @@ def render(headers):
         x.PLACES[path].title.casefold() for path in intake.TWIN_PATHS.values()}
     research_count = sum(len(inventory[k]) for k in SUPPLIERS)
     offer_count = sum(sum(not offer.sources[0].startswith('r2-') for offer in available(k).values()) for k in SUPPLIERS)
-    body = ('<p class="kicker">World coverage · '+today+'</p>' + x._deck([
+    from .mundara_atlas import owner_summary
+    from .mundara_atlas_private import owner_feedback
+    from .mundara_atlas_assessment import schedule_summary
+    body = (owner_summary()+schedule_summary(headers)+owner_feedback(headers)+'<p class="kicker">World coverage · '+today+'</p>' + x._deck([
         (f'{len(x.INDUSTRIES)} industries', '#portfolio', f'{len(recognised)} distinct organisation labels across Explore and the provider directory'),
         (f'{len(inventory)} enterprise views at R1', '#portfolio', f'{sum(bool(v) for v in inventory.values())} with current public findings'),
         (f'{len(rows)} findings', '#progress', f'{len({r["revision"] for r in rows})} source revisions in this view'),
@@ -86,7 +89,7 @@ def render(headers):
           'No separate production deployment is inferred.</p><h2 id="portfolio">Research portfolio</h2>')
     if progress is None:
         body += '<p>Reviewed commissioning requires an authorised employer workspace.</p>'
-    nav = []
+    nav = [('#owner-atlas','Owner Intelligence Atlas',False),('#atlas-schedules','Research readiness',False),('#atlas-beta-feedback','Beta feedback',False)]
     for label, route, _ in x.INDUSTRIES:
         anchor = route.split('/')[-1]
         nav.append(('#'+anchor, label, False))

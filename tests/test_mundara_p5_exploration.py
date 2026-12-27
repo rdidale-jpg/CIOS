@@ -748,3 +748,18 @@ def test_p6_native_enterprise_source_withdrawals(native_server):
     from tests import test_mundara_p6_enterprises as p6
     p6.test_p6_withdrawal_removes_new_balance_sheet_headline_and_lenses(native_server)
     p6.test_p6_provider_context_withdrawal_is_not_reconstructed(native_server)
+
+
+def test_p62_native_enterprise_journeys(native_server):
+    from tests.test_mundara_p62_enterprises import test_p62_exact_readings_and_existing_routes
+    test_p62_exact_readings_and_existing_routes(native_server)
+
+
+def test_p62_native_enterprise_withdrawals(native_server):
+    from tests.test_mundara_p62_enterprises import test_p62_source_loss_hides_selected_readings
+    test_p62_source_loss_hides_selected_readings(native_server)
+
+
+def test_p62_existing_release_batch_identity():
+    from tests.test_mundara_p62_enterprises import test_p62_no_source_delivery_or_protected_scope_change
+    test_p62_no_source_delivery_or_protected_scope_change()
