@@ -1,0 +1,1289 @@
+{
+  "run": 3,
+  "verified_main": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
+  "retrieval_date": "2026-12-27",
+  "document_captures": 45,
+  "all_direct_original_successes": 45,
+  "exact_retained_r4_account_matches": 20,
+  "new_direct_captures": 25,
+  "sources": [
+    {
+      "id": "01",
+      "name": "Defra",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "expected": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bytes": 3979195,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:26.786380+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S01",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_date": "2026-07-15 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Department for Environment, Food and Rural Affairs annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-01",
+      "prior_binding": "R4 Defra exact bundled-current",
+      "source_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate"
+    },
+    {
+      "id": "02",
+      "name": "DWP",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e3a53895317eadc35459e/dwp_annual_report_and_accounts_2025_to_2026.pdf",
+      "expected": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a4e3a53895317eadc35459e/dwp_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817",
+      "bytes": 4980025,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:34.028038+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S02",
+      "publisher": "Department for Work and Pensions",
+      "document_date": "2026-07-09 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Department for Work and Pensions annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-02",
+      "prior_binding": "P5.9 p59-dwp; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "03",
+      "name": "HMRC",
+      "url": "https://www.gov.uk/api/content/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2025-to-2026-our-accounts-and-annexes",
+      "expected": "46736d788a41b3ab627b153b959610642f7e19dc579ed0f2a94064775a169e00",
+      "resolved": "https://www.gov.uk/api/content/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2025-to-2026-our-accounts-and-annexes",
+      "sha256": "46736d788a41b3ab627b153b959610642f7e19dc579ed0f2a94064775a169e00",
+      "bytes": 452717,
+      "type": "json",
+      "retrieved": "2026-12-27T13:59:25.280938+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S03",
+      "publisher": "HM Revenue & Customs",
+      "document_date": "2026-07-09 public content update; API metadata first_published_at 2026-10-02 (inconsistent chronology; no date inference)",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "HM Revenue & Customs annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-03",
+      "prior_binding": "P5.9 p59-hmrc; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "04",
+      "name": "Home Office",
+      "url": "https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf",
+      "expected": "c8cda7ee5f28700b4a2174b3889cb203c410503c60222e6a03102d92642c1350",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf",
+      "sha256": "c8cda7ee5f28700b4a2174b3889cb203c410503c60222e6a03102d92642c1350",
+      "bytes": 18763104,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:27.998606+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S04",
+      "publisher": "Home Office",
+      "document_date": "2026-07-14 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Home Office annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-04",
+      "prior_binding": "P5.9 p59-home-office; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "05",
+      "name": "Ministry of Defence",
+      "url": "https://assets.publishing.service.gov.uk/media/6a5740ec2f6185941a9a650a/Ministry_of_Defence_annual_report_and_accounts_2025_to_2026.pdf",
+      "expected": "4d1a1f186c6915563b3be8bd7409f4871e2e8b44ecdcd4efee32ae0233dd8eb6",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a5740ec2f6185941a9a650a/Ministry_of_Defence_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "4d1a1f186c6915563b3be8bd7409f4871e2e8b44ecdcd4efee32ae0233dd8eb6",
+      "bytes": 7677411,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:26.430678+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S05",
+      "publisher": "Ministry of Defence",
+      "document_date": "2026-07-15 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Ministry of Defence annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-05",
+      "prior_binding": "P5.9 p59-ministry-of-defence; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "06",
+      "name": "Ministry of Justice",
+      "url": "https://assets.publishing.service.gov.uk/media/6afc3324c8c31a0a6a745b98/moj-annual-report-accounts-2025-26.pdf",
+      "expected": "be4c501749b6509da1ef4673b4d351ecab26c19c9681488798b4fdc0789fd352",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6afc3324c8c31a0a6a745b98/moj-annual-report-accounts-2025-26.pdf",
+      "sha256": "be4c501749b6509da1ef4673b4d351ecab26c19c9681488798b4fdc0789fd352",
+      "bytes": 17008768,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:26.553533+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S06",
+      "publisher": "Ministry of Justice",
+      "document_date": "2026-11-17 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Ministry of Justice annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-06",
+      "prior_binding": "P5.9 p59-ministry-of-justice; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "07",
+      "name": "Department for Transport",
+      "url": "https://www.gov.uk/api/content/government/publications/dft-annual-report-and-accounts-2025-to-2026/department-for-transport-annual-report-and-accounts-2025-to-2026-html-version",
+      "expected": "d67206ad14ed80910a6ca2800e07f226b74b78a6b5b8339b4327d0c632badce8",
+      "resolved": "https://www.gov.uk/api/content/government/publications/dft-annual-report-and-accounts-2025-to-2026/department-for-transport-annual-report-and-accounts-2025-to-2026-html-version",
+      "sha256": "d67206ad14ed80910a6ca2800e07f226b74b78a6b5b8339b4327d0c632badce8",
+      "bytes": 675078,
+      "type": "json",
+      "retrieved": "2026-12-27T13:59:25.061284+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S07",
+      "publisher": "Department for Transport",
+      "document_date": "2026-07-15 public content update; API first_published_at 2026-10-09 (inconsistent metadata)",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Department for Transport annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-07",
+      "prior_binding": "P5.9 p59-department-for-transport; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "08",
+      "name": "DHSC",
+      "url": "https://assets.publishing.service.gov.uk/media/6b055dcdaa643aef2ee3b575/dhsc-annual-report-and-accounts-2025-2026-print-ready-corrected-23-november.pdf",
+      "expected": "a2a6459adc66628bb2d5504f3fc78715183936331a92bbbe60b4fe957bfc3978",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6b055dcdaa643aef2ee3b575/dhsc-annual-report-and-accounts-2025-2026-print-ready-corrected-23-november.pdf",
+      "sha256": "a2a6459adc66628bb2d5504f3fc78715183936331a92bbbe60b4fe957bfc3978",
+      "bytes": 25330721,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:26.828235+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S08",
+      "publisher": "Department of Health and Social Care",
+      "document_date": "2026-10-29 laid; correction 2026-11-23",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Department of Health and Social Care annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-08",
+      "prior_binding": "P5.9 p59-dhsc; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "09",
+      "name": "NHS England",
+      "url": "https://assets.publishing.service.gov.uk/media/6a992bc45a0c25165ae46825/nhs-england-annual-report-and-accounts-2025-2026.pdf",
+      "expected": "9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a992bc45a0c25165ae46825/nhs-england-annual-report-and-accounts-2025-2026.pdf",
+      "sha256": "9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e",
+      "bytes": 2189473,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:25.357365+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S09",
+      "publisher": "NHS England",
+      "document_date": "2026-09-03 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "NHS England annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-09",
+      "prior_binding": "P5.9 p59-nhs-england; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "10",
+      "name": "Cabinet Office",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "expected": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "bytes": 12923666,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:27.074405+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S10",
+      "publisher": "Cabinet Office",
+      "document_date": "2026-09-14 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Cabinet Office annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-10",
+      "prior_binding": "P5.9 p59-cabinet-office; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "11",
+      "name": "Former DSIT and successor GDS/DDCMS remit (historical crosswalk)",
+      "url": "https://www.gov.uk/api/content/government/publications/dsit-annual-report-and-accounts-2025-to-2026/dsit-annual-report-and-accounts-2025-to-2026",
+      "expected": "cdb717abc82d934c8de32f528a32808ed68c059c2cc59baabb61bce3f3f61847",
+      "resolved": "https://www.gov.uk/api/content/government/publications/dsit-annual-report-and-accounts-2025-to-2026/dsit-annual-report-and-accounts-2025-to-2026",
+      "sha256": "cdb717abc82d934c8de32f528a32808ed68c059c2cc59baabb61bce3f3f61847",
+      "bytes": 849580,
+      "type": "json",
+      "retrieved": "2026-12-27T13:59:27.701401+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S11",
+      "publisher": "former Department for Science, Innovation and Technology",
+      "document_date": "2026-07-14 public content update; API first_published_at 2026-08-04 (metadata chronology inconsistent)",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "former Department for Science, Innovation and Technology annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-11",
+      "prior_binding": "historical DSIT/DBT; held for MoG reconciliation",
+      "source_status": "held historical MoG candidate; do not repoint"
+    },
+    {
+      "id": "12",
+      "name": "BIST / former DBT (historical crosswalk)",
+      "url": "https://assets.publishing.service.gov.uk/media/6a5609d42cbe5d1c179a6439/dbt-annual-report-and-accounts-2025-to-2026-web-accessible.pdf",
+      "expected": "a6ff1425f619b274bf2a3d83c9ba48f6d09ded04f02165a4cff0962980744eb5",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a5609d42cbe5d1c179a6439/dbt-annual-report-and-accounts-2025-to-2026-web-accessible.pdf",
+      "sha256": "a6ff1425f619b274bf2a3d83c9ba48f6d09ded04f02165a4cff0962980744eb5",
+      "bytes": 2079919,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:32.688820+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S12",
+      "publisher": "former Department for Business and Trade",
+      "document_date": "2026-07-15 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "former Department for Business and Trade annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-12",
+      "prior_binding": "historical DSIT/DBT; held for MoG reconciliation",
+      "source_status": "held historical MoG candidate; do not repoint"
+    },
+    {
+      "id": "13",
+      "name": "Department for Education",
+      "url": "https://assets.publishing.service.gov.uk/media/6b21615efb80a545f4290e61/DfE_consolidated_annual_report_and_accounts_2025_to_2026_web_optimised.pdf",
+      "expected": "3e482bf0526c752d5dc99aac8d727609ddef754859cf0bd5b6ea2545ee76733d",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6b21615efb80a545f4290e61/DfE_consolidated_annual_report_and_accounts_2025_to_2026_web_optimised.pdf",
+      "sha256": "3e482bf0526c752d5dc99aac8d727609ddef754859cf0bd5b6ea2545ee76733d",
+      "bytes": 10924616,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:39.618281+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S13",
+      "publisher": "Department for Education",
+      "document_date": "2026-11-19 laid; 2026-12-10 corrected",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Department for Education annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-13",
+      "prior_binding": "P5.9 p59-department-for-education; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "14",
+      "name": "DESNZ",
+      "url": "https://www.gov.uk/api/content/government/publications/desnz-annual-report-and-accounts-2025-to-2026/performance-report",
+      "expected": "87282893179ffc30d10828d0563b9510fd96e569cf1b5a8bfac420a3ada6c68d",
+      "resolved": "https://www.gov.uk/api/content/government/publications/desnz-annual-report-and-accounts-2025-to-2026/performance-report",
+      "sha256": "87282893179ffc30d10828d0563b9510fd96e569cf1b5a8bfac420a3ada6c68d",
+      "bytes": 287238,
+      "type": "json",
+      "retrieved": "2026-12-27T13:59:27.316967+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S14",
+      "publisher": "Department for Energy Security and Net Zero",
+      "document_date": "2026-07-24 first published, 2026-08-19 public update",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Department for Energy Security and Net Zero annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-14",
+      "prior_binding": "P5.9 p59-desnz; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "15",
+      "name": "HM Treasury",
+      "url": "https://assets.publishing.service.gov.uk/media/6a7462d75a472b60f4ea6cbb/HM_Treasury_ARA_25-26.pdf",
+      "expected": "bc61f2cc3eb3456bd87e0a5458af2d7cee95825043e8bcbc1e6cb182cbacaf3b",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a7462d75a472b60f4ea6cbb/HM_Treasury_ARA_25-26.pdf",
+      "sha256": "bc61f2cc3eb3456bd87e0a5458af2d7cee95825043e8bcbc1e6cb182cbacaf3b",
+      "bytes": 10179817,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:29.760134+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S15",
+      "publisher": "HM Treasury",
+      "document_date": "2026-07-15 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "HM Treasury annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-15",
+      "prior_binding": "P5.9 p59-hm-treasury; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "16",
+      "name": "MHCLG",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0e76fa1467fac8f01bd970/MHCLG_annual_report_and_accounts_2025_to_2026.pdf",
+      "expected": "d28808c9637757a395704f39c7aa352f6cb1c212ee2197430c4e6550d45cb162",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6b0e76fa1467fac8f01bd970/MHCLG_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "d28808c9637757a395704f39c7aa352f6cb1c212ee2197430c4e6550d45cb162",
+      "bytes": 3234609,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:28.071125+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S16",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "document_date": "2026-12-01 replacement (original laid 2026-07-15)",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Ministry of Housing, Communities and Local Government annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-16",
+      "prior_binding": "P5.9 p59-mhclg; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "17",
+      "name": "DVLA",
+      "url": "https://assets.publishing.service.gov.uk/media/6a54c7872467584757371df3/DVLA_annual_report_and_accounts_2025_to_2026.pdf",
+      "expected": "abe20f7f5987819c396800777e294e34dc175daa34781054c0de7873f9b338d4",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a54c7872467584757371df3/DVLA_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "abe20f7f5987819c396800777e294e34dc175daa34781054c0de7873f9b338d4",
+      "bytes": 9947406,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:28.263833+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S17",
+      "publisher": "Driver and Vehicle Licensing Agency",
+      "document_date": "2026-07-14 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Driver and Vehicle Licensing Agency annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-17",
+      "prior_binding": "P5.9 p59-dvla; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "18",
+      "name": "Environment Agency",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4fd7392467584757371cb7/EA-ARA-2025-26-Accessible_v2-E03579986.pdf",
+      "expected": "17013ae59ec76e7de2b8408cda4cb41bd321e23f46afd8b236aae8691df4e263",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a4fd7392467584757371cb7/EA-ARA-2025-26-Accessible_v2-E03579986.pdf",
+      "sha256": "17013ae59ec76e7de2b8408cda4cb41bd321e23f46afd8b236aae8691df4e263",
+      "bytes": 3370945,
+      "type": "pdf",
+      "retrieved": "2026-12-27T13:59:28.579279+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S18",
+      "publisher": "Environment Agency",
+      "document_date": "2026-07-09 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Environment Agency annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-18",
+      "prior_binding": "P5.9 p59-environment-agency; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "19",
+      "name": "Rural Payments Agency",
+      "url": "https://www.gov.uk/api/content/government/publications/rural-payments-agency-annual-report-and-accounts-2025-to-2026/rural-payments-agency-annual-report-and-accounts-2025-to-2026",
+      "expected": "e3c7f71b823cb3dc5488c60113800bfd0e1d1d15e291e96273e1da1a4d9fd273",
+      "resolved": "https://www.gov.uk/api/content/government/publications/rural-payments-agency-annual-report-and-accounts-2025-to-2026/rural-payments-agency-annual-report-and-accounts-2025-to-2026",
+      "sha256": "e3c7f71b823cb3dc5488c60113800bfd0e1d1d15e291e96273e1da1a4d9fd273",
+      "bytes": 371286,
+      "type": "json",
+      "retrieved": "2026-12-27T13:59:30.152385+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S19",
+      "publisher": "Rural Payments Agency",
+      "document_date": "2026-08-25 public metadata",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Rural Payments Agency annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-19",
+      "prior_binding": "P5.9 p59-rural-payments-agency; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "20",
+      "name": "Companies House",
+      "url": "https://www.gov.uk/api/content/government/publications/companies-house-annual-report-and-accounts-2025-to-2026/companies-house-annual-report-and-accounts-2025-to-2026",
+      "expected": "d4df49b67bc6fced05d4b2221aa269ba2536539fb61644728e3bff82eba004fe",
+      "resolved": "https://www.gov.uk/api/content/government/publications/companies-house-annual-report-and-accounts-2025-to-2026/companies-house-annual-report-and-accounts-2025-to-2026",
+      "sha256": "d4df49b67bc6fced05d4b2221aa269ba2536539fb61644728e3bff82eba004fe",
+      "bytes": 456527,
+      "type": "json",
+      "retrieved": "2026-12-27T13:59:30.079334+00:00",
+      "match": true,
+      "status": "200",
+      "document_id": "CG03-S20",
+      "publisher": "Companies House",
+      "document_date": "2026-07-14 first published, 2026-07-16 updated",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Companies House annual report and accounts 2025–26 (exact retained R4 locator)",
+      "retained_r4_profile_id": "r4-priority-20",
+      "prior_binding": "P5.9 p59-companies-house; strict live exact-revision check required",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "id": "21",
+      "name": "GCA FY26 accounts",
+      "url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "resolved": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "sha256": "73f4c1f32635808cf47413af136c2981e3a19d63e617e153e686d82610a0d37f",
+      "bytes": 874456,
+      "type": "html",
+      "retrieved": "2026-12-27T13:59:30.250335+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S21",
+      "publisher": "Government Commercial Agency (predecessor CCS account)",
+      "document_date": "2026-07-15 published/laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "GCA FY26 accounts",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "22",
+      "name": "HMRC Performance",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2024-to-2025-performance-analysis",
+      "resolved": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2024-to-2025-performance-analysis",
+      "sha256": "d0bf7545c0b2d97b5a0b192c1242411fb7de3769b484d3feec71cca7eaff0951",
+      "bytes": 421770,
+      "type": "html",
+      "retrieved": "2026-12-27T13:59:30.024954+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S22",
+      "publisher": "HM Revenue & Customs",
+      "document_date": "2026-07-09 published",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "HMRC Performance",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "23",
+      "name": "GCA transition",
+      "url": "https://www.gca.gov.uk/about-gca/crown-commercial-service-ccs",
+      "resolved": "https://www.gca.gov.uk/about-gca/crown-commercial-service-ccs",
+      "sha256": "37db24563ae514508d06c85866de7d3535cdbf792dd0ae671eabe194766151db",
+      "bytes": 66372,
+      "type": "html",
+      "retrieved": "2026-12-27T13:59:32.555895+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S23",
+      "publisher": "Government Commercial Agency",
+      "document_date": "undated transition explainer; effective 2026-04-01 expressly stated",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "GCA transition",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "24",
+      "name": "MoJ Performance",
+      "url": "https://www.gov.uk/government/publications/ministry-of-justice-annual-report-and-accounts-2025-to-2026/annual-report-and-accounts-2025-26-performance",
+      "resolved": "https://www.gov.uk/government/publications/ministry-of-justice-annual-report-and-accounts-2025-to-2026/annual-report-and-accounts-2025-26-performance",
+      "sha256": "9424cb4196734df9fbdc053293e3662d88e0c175d9381d3edf38f572caf5ae37",
+      "bytes": 658276,
+      "type": "html",
+      "retrieved": "2026-12-27T13:59:30.136883+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S24",
+      "publisher": "Ministry of Justice",
+      "document_date": "2026-11-17 laid; updated 2026-11-27",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "MoJ Performance",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "25",
+      "name": "NISTA CSV landing",
+      "url": "https://www.gov.uk/government/publications/nista-major-projects-annual-report-2025-26",
+      "resolved": "https://www.gov.uk/government/publications/nista-major-projects-annual-report-2025-26",
+      "sha256": "60d8006f248deeb1e0e38d7692552f807579bba705a89df595a8709d0375dac5",
+      "bytes": 76993,
+      "type": "html",
+      "retrieved": "2026-12-27T13:59:32.283688+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S25",
+      "publisher": "National Infrastructure and Service Transformation Authority",
+      "document_date": "publication date not present in inspected body; reporting snapshot 2026-03-31",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "NISTA CSV landing",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "26",
+      "name": "DWP welfare cap report Dec 2026",
+      "url": "https://www.gov.uk/government/publications/welfare-cap-report-december-2026/welfare-cap-report-2026",
+      "resolved": "https://www.gov.uk/government/publications/welfare-cap-report-december-2026/welfare-cap-report-2026",
+      "sha256": "27b840e504e5ecdd6ed969d005f3e7376dd95ca1f938dd6c705176af02cbaa2d",
+      "bytes": 154452,
+      "type": "html",
+      "retrieved": "2026-12-27T13:59:32.325303+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S26",
+      "publisher": "Department for Work and Pensions",
+      "document_date": "updated 2026-12-18",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "DWP welfare cap report Dec 2026",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "27",
+      "name": "National Highways FY26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a54ecd3a4890e65cce64de4/Annual_report__and_accounts_2026.pdf",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a54ecd3a4890e65cce64de4/Annual_report__and_accounts_2026.pdf",
+      "sha256": "5134d24e614374ed6dd77e17d9b2531f3998c1f6931b34343a15bd186fb13ab3",
+      "bytes": 16344182,
+      "type": "pdf",
+      "retrieved": "2026-12-27T14:01:12.816572+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S27",
+      "publisher": "National Highways",
+      "document_date": "2026-07-13 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "National Highways FY26",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "28",
+      "name": "Cafcass FY26",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2006308f020e3a04c7305f/cafcass-annual-report-accounts-2025-2026.pdf",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6b2006308f020e3a04c7305f/cafcass-annual-report-accounts-2025-2026.pdf",
+      "sha256": "f235f50fad5191de0d4b28b6da6b22e461971ef55215a8fc594f910ea062256c",
+      "bytes": 12509761,
+      "type": "pdf",
+      "retrieved": "2026-12-27T14:01:12.053068+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S28",
+      "publisher": "Cafcass",
+      "document_date": "2026-12-15 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Cafcass FY26",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "29",
+      "name": "Acas FY26",
+      "url": "https://assets.publishing.service.gov.uk/media/6a45317ad200ca05e289e2e7/acas-annual-report-accounts-2025-2026.pdf",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a45317ad200ca05e289e2e7/acas-annual-report-accounts-2025-2026.pdf",
+      "sha256": "a2d567bcb3b8b1de53a22b92eb9f585de149969a0f8af3b8ece6f7776f2de272",
+      "bytes": 3070247,
+      "type": "pdf",
+      "retrieved": "2026-12-27T14:01:12.764651+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S29",
+      "publisher": "Acas",
+      "document_date": "2026-07-02 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Acas FY26",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "30",
+      "name": "Met Office FY26",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae378e2976f73ef5cfb687d/met-office-annual-report-and-accounts-2025-2026-web-optimised.pdf",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6ae378e2976f73ef5cfb687d/met-office-annual-report-and-accounts-2025-2026-web-optimised.pdf",
+      "sha256": "204df0d57e8ffd947fa216ca674d3ffc5746a16c321504ffdd236afab5004a9a",
+      "bytes": 15168725,
+      "type": "pdf",
+      "retrieved": "2026-12-27T14:01:14.119459+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S30",
+      "publisher": "Met Office",
+      "document_date": "2026-10-29 laid",
+      "reporting_period": "FY ended 31 March 2026",
+      "title": "Met Office FY26",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "31",
+      "name": "MoG reshuffle",
+      "url": "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet",
+      "resolved": "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet",
+      "sha256": "fb4a9b9a5b7e199f71e509fa4e2f209a694b0ad2d578215d07495f880b769850",
+      "bytes": 78027,
+      "type": "html",
+      "retrieved": "2026-12-27T14:01:11.343344+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S31",
+      "publisher": "Cabinet Office / GOV.UK",
+      "document_date": "2026-07-22 published; 27 July acronym update",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "MoG reshuffle",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "32",
+      "name": "NISTA original CSV",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4fb28da6586e258d371bfd/NISTA_Major_Projects_Annual_Report_2025-2026_Data.csv",
+      "format": "csv",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a4fb28da6586e258d371bfd/NISTA_Major_Projects_Annual_Report_2025-2026_Data.csv",
+      "sha256": "434e3667308157be0539f4ce85f208e7b69af373a2638df457f40c1197d8524e",
+      "bytes": 521941,
+      "type": "csv",
+      "retrieved": "2026-12-27T14:01:10.771270+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S32",
+      "publisher": "National Infrastructure and Service Transformation Authority",
+      "document_date": "snapshot 2026-03-31; publication day not present in inspected landing body",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "NISTA original CSV",
+      "period": "31 March 2026",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "33",
+      "name": "Treasury July 2026 PESA",
+      "url": "https://assets.publishing.service.gov.uk/media/6a5771e2822fbe6b8245c99f/PESA_2026.pdf",
+      "resolved": "https://assets.publishing.service.gov.uk/media/6a5771e2822fbe6b8245c99f/PESA_2026.pdf",
+      "sha256": "3b2ea53eaef6aa4ef1353791ce3f3c892dc2a150a669f0914fa896ac67e02adc",
+      "bytes": 3685550,
+      "type": "pdf",
+      "retrieved": "2026-12-27T14:01:11.508867+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S33",
+      "publisher": "HM Treasury",
+      "document_date": "July 2026 (document cover)",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "Treasury July 2026 PESA",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "34",
+      "name": "Treasury Nov spending statistics",
+      "url": "https://www.gov.uk/government/statistics/public-spending-statistics-release-november-2026/public-spending-statistics-november-2026",
+      "resolved": "https://www.gov.uk/government/statistics/public-spending-statistics-release-november-2026/public-spending-statistics-november-2026",
+      "sha256": "352d26c3878d97fdef67f8340dda93188c304c4c0125ae8f199d239c17d761fc",
+      "bytes": 118076,
+      "type": "html",
+      "retrieved": "2026-12-27T14:01:11.361177+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S34",
+      "publisher": "HM Treasury",
+      "document_date": "2026-11-18 published",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "Treasury Nov spending statistics",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "35",
+      "name": "DWP future debt",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000698-2026",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000698-2026",
+      "sha256": "71318d62adf2eb9ff291cad7c721c705be880acc8fde2980d8511d5745be7fe8",
+      "bytes": 23024,
+      "type": "json",
+      "retrieved": "2026-12-27T14:01:11.347443+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S35",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "000698-2026: 2026-01-06T14:11:27Z",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "000698-2026",
+          "date": "2026-01-06T14:11:27Z",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/000698-2026"
+        }
+      ],
+      "title": "Official OCDS release package — DWP future debt",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "36",
+      "name": "DWP conversational AI",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000007-2026",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/000007-2026",
+      "sha256": "baeb24c947f6d564fa7cd2783ebe6ff72453e206f3357865d32724bd7b36aa54",
+      "bytes": 23246,
+      "type": "json",
+      "retrieved": "2026-12-27T14:01:11.353200+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S36",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "000007-2026: 2026-01-02T09:53:17Z",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "000007-2026",
+          "date": "2026-01-02T09:53:17Z",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/000007-2026"
+        }
+      ],
+      "title": "Official OCDS release package — DWP conversational AI",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "37",
+      "name": "HMRC CCaaS",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/024333-2025",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/024333-2025",
+      "sha256": "97f9e6311db103673defd4efcd8f83acc2f6b8fe39a770bb29dde5dcc960e593",
+      "bytes": 11840,
+      "type": "json",
+      "retrieved": "2026-12-27T14:01:11.356088+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S37",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "024333-2025: 2025-05-21T17:41:52+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "024333-2025",
+          "date": "2025-05-21T17:41:52+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/024333-2025"
+        }
+      ],
+      "title": "Official OCDS release package — HMRC CCaaS",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "38",
+      "name": "Defra FHAS",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/049843-2025",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/049843-2025",
+      "sha256": "9346cebaa3a4c3b16a2e58870790786de62b12f3302b74011c43125c91def7c5",
+      "bytes": 19288,
+      "type": "json",
+      "retrieved": "2026-12-27T14:01:13.214914+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S38",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "049843-2025: 2025-08-19T13:55:15+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "049843-2025",
+          "date": "2025-08-19T13:55:15+01:00",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "tenderUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/049843-2025"
+        }
+      ],
+      "title": "Official OCDS release package — Defra FHAS",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "39",
+      "name": "Home Office CtB",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/033814-2024",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/033814-2024",
+      "sha256": "342a9f4d357df06514e2425a0978c49b2e3337dcc24be19f61d437f5279de88f",
+      "bytes": 12559,
+      "type": "json",
+      "retrieved": "2026-12-27T14:01:13.211320+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S39",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "033814-2024: 2024-10-18T15:25:25+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "033814-2024",
+          "date": "2024-10-18T15:25:25+01:00",
+          "ocid": "ocds-h6vhtk-04addf",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/033814-2024"
+        }
+      ],
+      "title": "Official OCDS release package — Home Office CtB",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "41",
+      "name": "NHS FDP contract explainer",
+      "url": "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/",
+      "resolved": "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/",
+      "sha256": "118e7a04a8f5638307f1e8c50003e0003141713a08c5d71b71976637fb918f75",
+      "bytes": 58022,
+      "type": "html",
+      "retrieved": "2026-12-27T14:01:13.743302+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S41",
+      "publisher": "NHS England",
+      "document_date": "undated live page; March 2024 start and November 2026 extension stated",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "title": "NHS FDP contract explainer",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "42",
+      "name": "DWP debt chain",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051b05",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051b05",
+      "sha256": "dab312900501a7294b1ce6b613c7738961058538a64784fc89d19fecbb4658a0",
+      "bytes": 102073,
+      "type": "json",
+      "retrieved": "2026-12-27T14:02:16.380195+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S42",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "112210-2026: 2026-11-26T15:06:55Z; 000698-2026: 2026-01-06T14:11:27Z; 080710-2025: 2025-12-08T15:27:07Z; 055087-2025: 2025-09-09T15:10:41+01:00; 053438-2025: 2025-09-03T10:48:39+01:00; 029508-2025: 2025-06-03T13:45:59+01:00; 029329-2025: 2025-06-02T18:30:30+01:00; 023986-2025: 2025-05-21T14:26:09+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "112210-2026",
+          "date": "2026-11-26T15:06:55Z",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/112210-2026"
+        },
+        {
+          "notice_id": "000698-2026",
+          "date": "2026-01-06T14:11:27Z",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/000698-2026"
+        },
+        {
+          "notice_id": "080710-2025",
+          "date": "2025-12-08T15:27:07Z",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "planningUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/080710-2025"
+        },
+        {
+          "notice_id": "055087-2025",
+          "date": "2025-09-09T15:10:41+01:00",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "planningUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/055087-2025"
+        },
+        {
+          "notice_id": "053438-2025",
+          "date": "2025-09-03T10:48:39+01:00",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/053438-2025"
+        },
+        {
+          "notice_id": "029508-2025",
+          "date": "2025-06-03T13:45:59+01:00",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "planningUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/029508-2025"
+        },
+        {
+          "notice_id": "029329-2025",
+          "date": "2025-06-02T18:30:30+01:00",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/029329-2025"
+        },
+        {
+          "notice_id": "023986-2025",
+          "date": "2025-05-21T14:26:09+01:00",
+          "ocid": "ocds-h6vhtk-051b05",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/023986-2025"
+        }
+      ],
+      "title": "Official OCDS release package — DWP debt chain",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "43",
+      "name": "DWP AI chain",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0547fa",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0547fa",
+      "sha256": "c5a2ec7cb365417182fd03fd6f366a29da15a1da46fea616da3988637d46fce4",
+      "bytes": 78534,
+      "type": "json",
+      "retrieved": "2026-12-27T14:02:16.320141+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S43",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "105091-2026: 2026-11-05T11:35:21Z; 000007-2026: 2026-01-02T09:53:17Z; 076129-2025: 2025-11-21T15:24:12Z; 057693-2025: 2025-09-18T12:44:52+01:00; 035680-2025: 2025-06-27T11:07:32+01:00; 032056-2025: 2025-06-12T16:07:16+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "105091-2026",
+          "date": "2026-11-05T11:35:21Z",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "tenderCancellation"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/105091-2026"
+        },
+        {
+          "notice_id": "000007-2026",
+          "date": "2026-01-02T09:53:17Z",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/000007-2026"
+        },
+        {
+          "notice_id": "076129-2025",
+          "date": "2025-11-21T15:24:12Z",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "planningUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/076129-2025"
+        },
+        {
+          "notice_id": "057693-2025",
+          "date": "2025-09-18T12:44:52+01:00",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/057693-2025"
+        },
+        {
+          "notice_id": "035680-2025",
+          "date": "2025-06-27T11:07:32+01:00",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/035680-2025"
+        },
+        {
+          "notice_id": "032056-2025",
+          "date": "2025-06-12T16:07:16+01:00",
+          "ocid": "ocds-h6vhtk-0547fa",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/032056-2025"
+        }
+      ],
+      "title": "Official OCDS release package — DWP AI chain",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "44",
+      "name": "HMRC CCaaS chain",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05085d",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05085d",
+      "sha256": "3f0ebf139efe745cafd7d6df4b542e671f2ed628289554b1ee1e22d7e37a5380",
+      "bytes": 98515,
+      "type": "json",
+      "retrieved": "2026-12-27T14:02:16.351260+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S44",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "080494-2026: 2026-08-24T15:48:59+01:00; 051827-2026: 2026-06-02T12:02:16+01:00; 037972-2026: 2026-04-27T12:00:49+01:00; 028620-2025: 2025-05-29T18:48:29+01:00; 028613-2025: 2025-05-29T17:37:30+01:00; 024333-2025: 2025-05-21T17:41:52+01:00; 017308-2025: 2025-04-28T13:50:58+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "080494-2026",
+          "date": "2026-08-24T15:48:59+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/080494-2026"
+        },
+        {
+          "notice_id": "051827-2026",
+          "date": "2026-06-02T12:02:16+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/051827-2026"
+        },
+        {
+          "notice_id": "037972-2026",
+          "date": "2026-04-27T12:00:49+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/037972-2026"
+        },
+        {
+          "notice_id": "028620-2025",
+          "date": "2025-05-29T18:48:29+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "tenderUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/028620-2025"
+        },
+        {
+          "notice_id": "028613-2025",
+          "date": "2025-05-29T17:37:30+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/028613-2025"
+        },
+        {
+          "notice_id": "024333-2025",
+          "date": "2025-05-21T17:41:52+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/024333-2025"
+        },
+        {
+          "notice_id": "017308-2025",
+          "date": "2025-04-28T13:50:58+01:00",
+          "ocid": "ocds-h6vhtk-05085d",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/017308-2025"
+        }
+      ],
+      "title": "Official OCDS release package — HMRC CCaaS chain",
+      "source_status": "candidate held for named HMRC validator; no commercial/identity promotion"
+    },
+    {
+      "id": "45",
+      "name": "Defra FHAS chain",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051e88",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051e88",
+      "sha256": "0bd707734d775c12b1294fe23efb160a3e52fca08f7864c1f8e47a6b54cc73ae",
+      "bytes": 90387,
+      "type": "json",
+      "retrieved": "2026-12-27T14:02:16.347941+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S45",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "121984-2026: 2026-12-23T14:10:08Z; 109590-2026: 2026-11-19T10:28:51Z; 049845-2025: 2025-08-19T13:55:40+01:00; 049843-2025: 2025-08-19T13:55:15+01:00; 047419-2025: 2025-08-08T16:32:00+01:00; 025089-2025: 2025-05-22T15:19:17+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "121984-2026",
+          "date": "2026-12-23T14:10:08Z",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/121984-2026"
+        },
+        {
+          "notice_id": "109590-2026",
+          "date": "2026-11-19T10:28:51Z",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/109590-2026"
+        },
+        {
+          "notice_id": "049845-2025",
+          "date": "2025-08-19T13:55:40+01:00",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "tenderUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/049845-2025"
+        },
+        {
+          "notice_id": "049843-2025",
+          "date": "2025-08-19T13:55:15+01:00",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "tenderUpdate"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/049843-2025"
+        },
+        {
+          "notice_id": "047419-2025",
+          "date": "2025-08-08T16:32:00+01:00",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/047419-2025"
+        },
+        {
+          "notice_id": "025089-2025",
+          "date": "2025-05-22T15:19:17+01:00",
+          "ocid": "ocds-h6vhtk-051e88",
+          "tags": [
+            "planning"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/025089-2025"
+        }
+      ],
+      "title": "Official OCDS release package — Defra FHAS chain",
+      "source_status": "direct original candidate/not admitted"
+    },
+    {
+      "id": "46",
+      "name": "Home Office CtB chain",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-04addf",
+      "resolved": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-04addf",
+      "sha256": "ef98a6f8d8a3eed7ea7673447827840d426b7c15530c32e47cb10afae90cce4a",
+      "bytes": 12566,
+      "type": "json",
+      "retrieved": "2026-12-27T14:02:16.339207+00:00",
+      "match": null,
+      "status": "200",
+      "document_id": "CG03-S46",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "033814-2024: 2024-10-18T15:25:25+01:00",
+      "reporting_period": "see individual notice, snapshot or observation",
+      "notice_releases": [
+        {
+          "notice_id": "033814-2024",
+          "date": "2024-10-18T15:25:25+01:00",
+          "ocid": "ocds-h6vhtk-04addf",
+          "tags": [
+            "tender"
+          ],
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/033814-2024"
+        }
+      ],
+      "title": "Official OCDS release package — Home Office CtB chain",
+      "source_status": "direct original candidate/not admitted"
+    }
+  ],
+  "not_captured": [
+    "Original Find a Tender notice HTML returned 403 for five historic notices; official OCDS API per exact notice and OCID succeeded. No claim of separate direct PDF capture.",
+    "Hansard page returned HTTP403; retained preview only, not admitted.",
+    "Effective operator-owned Source register was not exposed. Bundled snapshot not substituted."
+  ],
+  "retained_p510_role": {
+    "id": "p510-met-office",
+    "url": "https://www.gov.uk/government/organisations/met-office/about",
+    "sha256": "943443dc30ffaf0463396b5c390bb44a866de158070c29a01386d3652898afc5",
+    "retrieved_at": "2026-12-26T20:18:48.414889+00:00",
+    "status": "conditional retained exact pin; stale DSIT owner wording requires reconciliation against CG03-S30, not automatic overwrite"
+  },
+  "contract_chains": [
+    {
+      "source_id": "CG03-S42",
+      "ocid": "ocds-h6vhtk-051b05",
+      "release_ids": [
+        "112210-2026",
+        "000698-2026",
+        "080710-2025",
+        "055087-2025",
+        "053438-2025",
+        "029508-2025",
+        "029329-2025",
+        "023986-2025"
+      ],
+      "latest_release": "112210-2026",
+      "latest_notice_url": "https://www.find-tender.service.gov.uk/Notice/112210-2026"
+    },
+    {
+      "source_id": "CG03-S43",
+      "ocid": "ocds-h6vhtk-0547fa",
+      "release_ids": [
+        "105091-2026",
+        "000007-2026",
+        "076129-2025",
+        "057693-2025",
+        "035680-2025",
+        "032056-2025"
+      ],
+      "latest_release": "105091-2026",
+      "latest_notice_url": "https://www.find-tender.service.gov.uk/Notice/105091-2026"
+    },
+    {
+      "source_id": "CG03-S44",
+      "ocid": "ocds-h6vhtk-05085d",
+      "release_ids": [
+        "080494-2026",
+        "051827-2026",
+        "037972-2026",
+        "028620-2025",
+        "028613-2025",
+        "024333-2025",
+        "017308-2025"
+      ],
+      "latest_release": "080494-2026",
+      "latest_notice_url": "https://www.find-tender.service.gov.uk/Notice/080494-2026"
+    },
+    {
+      "source_id": "CG03-S45",
+      "ocid": "ocds-h6vhtk-051e88",
+      "release_ids": [
+        "121984-2026",
+        "109590-2026",
+        "049845-2025",
+        "049843-2025",
+        "047419-2025",
+        "025089-2025"
+      ],
+      "latest_release": "121984-2026",
+      "latest_notice_url": "https://www.find-tender.service.gov.uk/Notice/121984-2026"
+    },
+    {
+      "source_id": "CG03-S46",
+      "ocid": "ocds-h6vhtk-04addf",
+      "release_ids": [
+        "033814-2024"
+      ],
+      "latest_release": "033814-2024",
+      "latest_notice_url": "https://www.find-tender.service.gov.uk/Notice/033814-2024"
+    }
+  ],
+  "preserve_hold": "Query-bearing ONS workbook remains held; no new Source status, raw document retention or eligibility mutation."
+}

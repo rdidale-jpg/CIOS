@@ -9,7 +9,7 @@
     "full_Twin_research_candidates": 12
   },
   "progress": {
-    "existing_profiles_research_enriched": 25,
+    "existing_profiles_research_enriched": 47,
     "retained_non_route_candidates": 1,
     "new_completed_Twins": 0,
     "source_admissions": 0,
@@ -23,12 +23,30 @@
     "aviation_new_observation_groups": 71,
     "aviation_nonheld_new_candidate_groups": 66,
     "aviation_held_candidate_groups": 5,
-    "note": "Counts are research delivery not accepted intelligence. Deep research designations are not accepted full standard; no scalar fact count across heterogeneous pilots. Retained_non_route_candidates=1 LINK (Wave 1), separate from Wave 2 new partial/role reports.",
+    "note": "Counts are research delivery, not accepted intelligence. Deep designations are not full-standard certification. No scalar fact count across heterogeneous industry waves. Non-route, role-level and held relationships kept separate.",
     "aviation_retained_current_pins": 17,
     "aviation_retained_conditional_pins": 7,
     "aviation_source_capture_attempts": 51,
     "aviation_eligible_admissions": 0,
-    "initial_pass_deep_partial_candidates": 14
+    "initial_pass_deep_partial_candidates": 23,
+    "government_existing_partial": 22,
+    "government_deep_partial_subset": 9,
+    "government_full_standard_review_priority": 2,
+    "government_additional_full_standard_review_candidate": 2,
+    "government_non_route_partial": 2,
+    "government_non_route_deep_subset": 1,
+    "government_role_only_historical_crosswalk": 1,
+    "government_provider_relationship_only": 4,
+    "government_observation_groups": 59,
+    "government_nonheld_new_candidate_groups": 53,
+    "government_held_new_primary_groups": 1,
+    "government_bounded_negative_checks": 1,
+    "government_retained_revalidated_groups": 4,
+    "government_retained_r4_accounts": 20,
+    "government_retained_bundled_current_pins": 16,
+    "government_retained_conditional_pins": 18,
+    "government_original_captures": 45,
+    "government_source_admissions": 0
   },
   "waves": [
     {
@@ -442,10 +460,350 @@
     },
     {
       "wave": 3,
-      "date": null,
+      "date": "2026-12-27",
       "industry": "Central Government",
-      "state": "pending",
-      "original_daily_plan_date": "2026-12-29"
+      "state": "research_delivered_review_pending",
+      "original_daily_plan_date": "2026-12-29",
+      "run_index": 3,
+      "verified_main": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
+      "expected_parent": "cdfb75484c503289bb6ab6b0f98bcac06944dd1c",
+      "counts": {
+        "existing_partial": 22,
+        "deep_partial_subset": 9,
+        "full_Twin_qualifying": 0,
+        "priority_full_standard_review": 2,
+        "additional_review": 2,
+        "nonroute_partial": 2,
+        "nonroute_deep_partial_subset": 1,
+        "historical_held_role_crosswalk": 1,
+        "new_provider_relationship_only": 4,
+        "retained_R4_profiles": 20,
+        "retained_R4_observation_groups": 40,
+        "retained_R4_source_captures_indexed": 298,
+        "retained_unique_bundled_current_pins": 16,
+        "retained_R2_exact_role_pins": 15,
+        "retained_Defra_current_exact_pin": 1,
+        "conditional_p59_accounts": 17,
+        "conditional_p510_role": 1,
+        "held_historic_accounts": 2,
+        "observation_groups": 59,
+        "nonheld_new_candidate_groups": 53,
+        "held_new_primary_groups": 1,
+        "bounded_negative_checks": 1,
+        "retained_revalidated_groups": 4,
+        "original_capture_successes": 45,
+        "exact_R4_original_account_matches": 20,
+        "other_direct_captures": 25,
+        "original_nista_exact_published_ids": 187,
+        "original_nista_numeric_cells_checked": 645,
+        "original_nista_numeric_mismatches": 0,
+        "July_PESA_rows_revalidated": 30,
+        "November_PSS_rows_revalidated": 24,
+        "source_admissions": 0
+      },
+      "records": [
+        {
+          "name": "Defra",
+          "existing_route_suffix": "central-government/defra",
+          "maturity": "deep partial; priority full-standard review",
+          "observation_ids": [
+            "CG03-O001",
+            "CG03-O002",
+            "CG03-O003",
+            "CG03-O004"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Department for Work and Pensions",
+          "existing_route_suffix": "central-government/dwp",
+          "maturity": "deep partial; priority full-standard review",
+          "observation_ids": [
+            "CG03-O005",
+            "CG03-O006",
+            "CG03-O007",
+            "CG03-O008",
+            "CG03-O057"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "HM Revenue & Customs",
+          "existing_route_suffix": "central-government/hmrc",
+          "maturity": "partial; commercial hold",
+          "observation_ids": [
+            "CG03-O009",
+            "CG03-O010",
+            "CG03-O011"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Home Office",
+          "existing_route_suffix": "central-government/home-office",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O012",
+            "CG03-O013",
+            "CG03-O014"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Ministry of Defence",
+          "existing_route_suffix": "central-government/ministry-of-defence",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O015",
+            "CG03-O016"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Ministry of Justice",
+          "existing_route_suffix": "central-government/ministry-of-justice",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O017",
+            "CG03-O018",
+            "CG03-O019"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Department for Transport",
+          "existing_route_suffix": "central-government/department-for-transport",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O020",
+            "CG03-O021"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Department of Health and Social Care",
+          "existing_route_suffix": "central-government/dhsc",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O022",
+            "CG03-O023"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "NHS England",
+          "existing_route_suffix": "central-government/nhs-england",
+          "maturity": "deep partial; additional full-standard review priority",
+          "observation_ids": [
+            "CG03-O024",
+            "CG03-O025",
+            "CG03-O026"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Cabinet Office",
+          "existing_route_suffix": "central-government/cabinet-office",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "CG03-O027",
+            "CG03-O028"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Department for Education",
+          "existing_route_suffix": "central-government/department-for-education",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O029"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Department for Energy Security and Net Zero",
+          "existing_route_suffix": "central-government/desnz",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O030",
+            "CG03-O031"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "HM Treasury",
+          "existing_route_suffix": "central-government/hm-treasury",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O032"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Ministry of Housing, Communities and Local Government",
+          "existing_route_suffix": "central-government/mhclg",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O033",
+            "CG03-O034"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Driver and Vehicle Licensing Agency",
+          "existing_route_suffix": "central-government/dvla",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "CG03-O035",
+            "CG03-O036"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Environment Agency",
+          "existing_route_suffix": "central-government/environment-agency",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O037",
+            "CG03-O038"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Rural Payments Agency",
+          "existing_route_suffix": "central-government/rural-payments-agency",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "CG03-O039",
+            "CG03-O040"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Companies House",
+          "existing_route_suffix": "central-government/companies-house",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O041",
+            "CG03-O042"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "National Highways",
+          "existing_route_suffix": "central-government/national-highways",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "CG03-O043",
+            "CG03-O044"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Cafcass",
+          "existing_route_suffix": "central-government/cafcass",
+          "maturity": "deep partial",
+          "observation_ids": [
+            "CG03-O045",
+            "CG03-O046"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Acas",
+          "existing_route_suffix": "central-government/acas",
+          "maturity": "partial",
+          "observation_ids": [
+            "CG03-O047",
+            "CG03-O048"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Met Office",
+          "existing_route_suffix": "central-government/met-office",
+          "maturity": "deep partial; additional full-standard review priority",
+          "observation_ids": [
+            "CG03-O049",
+            "CG03-O050",
+            "CG03-O051",
+            "CG03-O058"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Government Commercial Agency / predecessor CCS",
+          "existing_route_suffix": null,
+          "maturity": "deep partial non-route candidate",
+          "observation_ids": [
+            "CG03-O052",
+            "CG03-O053",
+            "CG03-O059"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "National Infrastructure and Service Transformation Authority",
+          "existing_route_suffix": null,
+          "maturity": "partial non-route candidate",
+          "observation_ids": [
+            "CG03-O054",
+            "CG03-O055"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        },
+        {
+          "name": "Former DSIT / DBT, successor MoG crosswalk",
+          "existing_route_suffix": null,
+          "maturity": "historical role-only/held (not current profile)",
+          "observation_ids": [
+            "CG03-O056"
+          ],
+          "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+          "source_status": "research only; exact claim / Source owner and architect review pending"
+        }
+      ],
+      "artifacts": [
+        "2026-12-27-wave-03-government-economic-handoff.md",
+        "2026-12-27-wave-03-government-economic-reconciliation.json",
+        "2026-12-27-wave-03-government-enterprise-gaps.json",
+        "2026-12-27-wave-03-government-handover.md",
+        "2026-12-27-wave-03-government-observations.json",
+        "2026-12-27-wave-03-government-retained-inventory.json",
+        "2026-12-27-wave-03-government-source-manifest.json"
+      ],
+      "governance_blockers": [
+        "Effective operator-owned current Source lifecycle unavailable; bundled current 16 exact retained pairs not confirmation of live admission; 17 P5.9 account and 1 P5.10 role conditional; new claims require owner decision.",
+        "HMRC named validator commercial/identity hold persists despite primary UK7 corroboration; former DSIT/DBT MoG and Met Office ownership crosswalk held for identity review.",
+        "EA R4 drainage runtime exact URL differs from original matched hash; no fallback. Workbook query-bearing hold unchanged.",
+        "FHAS structured dates differ from narrative and earlier estimate; Future Debt UK7 not found; conversational AI cancelled; Home Office historic-only check; NHS FDP terms/perimeter and proposed future competition distinct.",
+        "No full applicable completeness schedule fulfilled; exact gap records list governance, evidence, operating/technology/financial/relationship gaps. P6.1 and P6.2 independent."
+      ],
+      "next_action": "Wave 4 Energy & Utilities; use current DESNZ policy context only, distinct market participants, retain Source controls; then Technology and Telecom."
     },
     {
       "wave": 4,
@@ -477,13 +835,13 @@
       "final_reconciliation_date": "2027-01-02"
     }
   ],
-  "next_wave": 3,
+  "next_wave": 4,
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 2,
-  "latest_verified_main": "47dc68823cbd3a90d14d5154158a3e5f21e9ea4a",
-  "branch_expected_parent": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
+  "run_index": 3,
+  "latest_verified_main": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
+  "branch_expected_parent": "cdfb75484c503289bb6ab6b0f98bcac06944dd1c",
   "run_history": [
     {
       "run_index": 1,
@@ -504,6 +862,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
       "prior_run_status": "10:00 staged tree 4f76d76671f67cd82b8c4ee6eadd600727d9acdf existed without commit/ref movement; recovered and extended; not a completed prior run. Separate scheduler status not exposed; PR/register no concurrent branch changes.",
       "capture_ledger": "2026-12-27-wave-02-aviation-capture-assurance.json"
+    },
+    {
+      "run_index": 3,
+      "date": "2026-12-27",
+      "wave": 3,
+      "kind": "14:00 scheduled opportunity",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "cdfb75484c503289bb6ab6b0f98bcac06944dd1c",
+      "main_verified": "2dc76cccd4a31fdfb2d0e275078da0396328a1df",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
+      "prior_run_status": "12:00 scheduler completed 12:21:06; PR #809 exact head and run register 2; latest scheduler inspection before publication showed only current 14:00 run active; 10:00 scheduler completion was unpublished staging recovered in run 2, not counted as a distinct delivered research run.",
+      "capture_ledger": "2026-12-27-wave-03-government-source-manifest.json"
     }
   ]
 }
