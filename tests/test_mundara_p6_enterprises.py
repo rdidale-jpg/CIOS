@@ -171,3 +171,83 @@ def test_p73_exact_source_withdrawal_and_conflicts_remove_role_evidence(native_s
     owned([dict(row,lifecycle='withdrawn') if row['sha256']==doc[6] else row for row in pins])
     assert b'class="p73-journey"' not in native_server(p5.url(path,'inside'))[1]
     owned(pins)
+
+
+def test_p75_field_projection_native_scope_withdrawal_and_dedup(native_server):
+    from cios.applications.flora import mundara_p75_fields as fields
+    from cios.applications.flora import mundara_p73_depth as depth
+    owned(exact_pins())
+    assert set(fields.ROLE_LABELS) == set(depth.JOURNEYS)
+    for path in fields.ROLE_LABELS:
+        records, lines = p53.evidence(p53.PROFILES[path])
+        selected = fields.collect(path, records, lines)
+        assert selected == fields.collect(path, [*records,*records], lines)
+        assert set(selected) == set(fields.FIELDS)
+        row_ids = [entry['id'] for group in selected.values()
+                   for kind, entry in group if kind == 'row']
+        assert len(row_ids) == len(set(row_ids))
+        for view in ('landscape','inside','forces'):
+            status, body = native_server(p5.url(path,view))
+            assert status == 200
+            assert body.count(b'id="p75-fields"') == 1, (path,view)
+            assert body.count(b'data-p75-field=') == fields.VIEWS.count(view)
+            assert b'not a completeness score' in body
+            assert b'DOT07-' not in body and b'DOT08-' not in body
+            assert all(experience.visitor_link(href) for href in Links(body).hrefs)
+        assert native_server(path+'?view=opportunities')[0] == 403
+    path = p6.B+'/starling'
+    records, lines = p53.evidence(p53.PROFILES[path])
+    row = next(row for row in records if row['id']=='p59-r3tw-f020')
+    assert row['id'] in fields.render(path,'inside',records,lines)
+    assert fields.collect(path, [row,dict(row,id='zz-alias')], ()) == fields.collect(path,[row],())
+    conflicting = [*records,dict(row,summary='Conflicting observation')]
+    assert row['id'] not in fields.render(path,'inside',conflicting,lines)
+    assert row['id'] not in fields.render(path,'inside',[dict(row,status='withdrawn')],())
+    assert not fields.render(p6.A+'/easyjet','inside',records,lines)
+    pins=exact_pins()
+    doc=p59.DOCUMENTS['p59-starling']
+    owned([dict(pin,lifecycle='withdrawn') if pin['sha256']==doc[6] else pin for pin in pins])
+    assert b'id="p75-fields"' not in native_server(p5.url(path,'inside'))[1]
+    owned(pins)
+
+
+def test_p75_typed_subject_and_conflict_guard():
+    from cios.applications.flora import mundara_p75_fields as fields
+    owned(exact_pins())
+    nw=p6.B+'/natwest'
+    na=p6.B+'/nationwide'
+    _, nw_lines=p53.evidence(p53.PROFILES[nw])
+    _, na_lines=p53.evidence(p53.PROFILES[na])
+    assert any(kind=='typed' for kind,_ in fields.collect(nw,(),nw_lines)['economics'])
+    assert not fields.collect(nw,(),na_lines)['economics']
+    pair=next((line,fact) for line,fact in nw_lines if line.metric=='peer_income' and line.fiscal_year==2026)
+    result=fields.collect(nw,(),[*nw_lines,pair])
+    assert all(entry[0].metric!='peer_income' for kind,entry in result['economics'] if kind=='typed')
+
+
+def test_p75_reconciliation_manifest_is_deterministic_and_fail_closed(tmp_path):
+    import importlib.util
+    path=Path(__file__).parents[1]/'tools/research/groe_p75_review.py'
+    spec=importlib.util.spec_from_file_location('p75_review',path)
+    review=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(review)
+    r={'id':'synthetic-a','profiles':['NATS'],'field':'forces','novelty':'new_candidate',
+       'scope':'NERL','observation':'Example proposed work','measurement_basis':'proposal only',
+       'source_refs':[{'id':'x','original_url':'https://example.test/a','sha256':'a'*64,
+                       'locator':'p. 1','reporting_period':'2026'}]}
+    ledgers={f:{k:[]} for f,k in review.FILES}
+    _,(f,k)=review.FILES
+    ledgers[f][k]=[r,dict(r,id='synthetic-b'),dict(r,id='synthetic-held',novelty='held'),
+                   dict(r,id='synthetic-other-scope',scope='NATS Holdings')]
+    snapshot={'revisions':[{'url':'https://example.test/a','sha256':'b'*64,'lifecycle':'current'}]}
+    result=review.reconcile(ledgers,snapshot,checkpoint='x',main='y')
+    assert [row['disposition'] for row in result['rows']]==[
+        'held_for_source_identity_and_claim_review','exact_duplicate_candidate',
+        'held_original_research','held_for_source_identity_and_claim_review']
+    assert result['rows'][1]['duplicate_of']=='synthetic-a'
+    assert not any(row['new_admission'] or row['new_render'] for row in result['rows'])
+    assert result['rows'][0]['source_refs'][0]['source_review'].startswith('changed')
+    target=tmp_path/'review.json'
+    assert review.write_if_changed(target,result)
+    assert not review.write_if_changed(target,review.reconcile(ledgers,snapshot,checkpoint='x',main='y'))
+    assert review.write_if_changed(target,review.reconcile(ledgers,snapshot,checkpoint='new',main='y'))

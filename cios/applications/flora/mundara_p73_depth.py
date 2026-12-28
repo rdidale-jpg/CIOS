@@ -184,12 +184,14 @@ def render(path, view, records, lines):
         return ''
     from .mundara_p53 import financial_line
     from .mundara_p5 import link
+    from .mundara_p75_fields import render as field_readout
+    fields = field_readout(path, view, records, lines)
     if view == 'landscape':
         # Overview focuses on economics and points to the deeper journey.
         return (_financial_visual(path,lines)+
                 f'<section class="p73-journey"><h2>{e(journey.title)}</h2>'
                 f'<p>{e(journey.role)} · explore the business activities and their disclosed evidence.</p>'
-                +link(path,'inside',text='Explore operating activities and evidence →')+'</section>')
+                +link(path,'inside',text='Explore operating activities and evidence →')+'</section>'+fields)
     heading = journey.title if view == 'inside' else 'What evidence would establish change?'
     intro = ('Analytical operating map, not a verified organisation chart or integrated technology estate. '
              'Open a stage for its disclosed context; missing evidence stays visible.' if view == 'inside' else
@@ -203,4 +205,4 @@ def render(path, view, records, lines):
                      + ('<details><summary>Selected supporting evidence</summary>'+facts+'</details>' if connected
                         else '<p class="p73-gap">No selected eligible evidence for this stage.</p>')+'</article>')
     return (f'<section class="p73-journey" aria-label="{e(heading,quote=True)}"><h2>{e(heading)}</h2>'
-            f'<p>{e(intro)}</p><div class="p73-map">{"".join(cards)}</div></section>')
+            f'<p>{e(intro)}</p><div class="p73-map">{"".join(cards)}</div></section>'+fields)

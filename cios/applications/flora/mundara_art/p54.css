@@ -321,3 +321,12 @@
 .p73-track i{display:block;background:#527d69;height:100%;border-radius:3px}.p73-track i.p73-negative{background:#aa8056}
 @media(max-width:650px){.p73-map{grid-template-columns:1fr}.p73-bars li{grid-template-columns:minmax(0,1fr) auto}.p73-track{grid-column:1/-1;grid-row:2}}
 @media print{.p73-stage{break-inside:avoid}.p73-track i{print-color-adjust:exact}}
+
+/* P7.5 field evidence is an accessible disclosure, not a new maturity badge. */
+.p75-fields{margin:20px 0;min-width:0;scroll-margin-top:16px}
+.p75-fields h2{font:1.5rem Georgia,serif;color:var(--p54-ink,#244c3c)}
+.p75-field{border-bottom:1px solid var(--p54-line,#d1dbcc);padding:5px 0;overflow-wrap:anywhere}
+.p75-field summary{cursor:pointer;font-weight:650;min-height:44px;align-content:center}
+.p75-claim{padding:10px 14px;margin:8px 0;background:#f6f7ef;border-left:3px solid #567d68;min-width:0;overflow-wrap:anywhere}
+.p75-claim h4{margin:0 0 5px;color:#244c3c}
+.p75-claim code{overflow-wrap:anywhere;white-space:normal;font-size:.8rem}

@@ -1102,6 +1102,18 @@ def test_p73_banking_aviation_role_specific_tablet_depth(engine, monkeypatch, tm
                             assert page.goto(base+p5.url(path,view),wait_until='domcontentloaded').status==200
                             region=page.locator('section.p73-journey')
                             assert region.count()==1 and region.is_visible(),(path,view,width)
+                            fields=page.locator('#p75-fields')
+                            assert fields.count()==1 and fields.is_visible()
+                            first=fields.locator('details.p75-field').first
+                            first.locator('summary').click()
+                            assert first.get_attribute('open') is not None
+                            for field_proof in fields.locator('details[data-p75-status="connected"]').all():
+                                if field_proof.get_attribute('open') is None:
+                                    field_proof.locator('summary').click()
+                                assert field_proof.locator('article.p75-claim').first.is_visible()
+                                assert field_proof.locator('code').first.is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+
                             if view=='landscape':
                                 if path in (depth.B+'/natwest', depth.B+'/nationwide'):
                                     visual=page.locator('section.p73-financial')
