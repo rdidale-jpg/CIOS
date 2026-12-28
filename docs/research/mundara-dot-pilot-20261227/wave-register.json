@@ -128,7 +128,34 @@
       "cumulative_initial_deep_partial_checkpoint": 63,
       "deep_partial_unique_research_candidates_after_run": 65,
       "benchmark_recheck_only": 1
-    }
+    },
+    "wave7_run8": {
+      "existing_profiles_deep_partial_strengthened": 3,
+      "revisited_initial_profiles": 3,
+      "first_dot_enrichment_existing_route": 0,
+      "new_profile_names_or_routes": 0,
+      "full_Twins_certified": 0,
+      "new_Source_admissions": 0,
+      "role_level_only_new_profiles": 0,
+      "new_candidate_observation_groups": 44,
+      "held_observation_groups": 5,
+      "context_or_revalidation_groups": 2,
+      "retained_trace_rows": 119,
+      "unique_exact_pairs": 81,
+      "unique_current_pairs": 19,
+      "unique_noncurrent_or_unlisted_pairs": 62,
+      "claim_pointer_count": 200,
+      "all_bundled_lifecycle_rows_checked": 304,
+      "source_retrieval_attempts": 63,
+      "source_retrieval_ok": 62,
+      "candidate_source_documents": 41,
+      "field_rows": 21,
+      "arithmetic_checks": 38,
+      "cumulative_existing_profiles_enriched": 103,
+      "deep_partial_unique_research_candidates_after_run": 65,
+      "benchmark_recheck_only": 1
+    },
+    "deep_partial_candidates_after_run_8": 65
   },
   "waves": [
     {
@@ -1925,6 +1952,132 @@
             "2026-12-27-run-07-banking-depth-economics-handoff.json"
           ],
           "next": "Continue Wave 7 Aviation BA, Heathrow and NATS next, then HSBC UK, Ryanair, Virgin Atlantic, Gatwick and highest-value recurring gaps; final independent reconciliation 2 January after last substantive run."
+        },
+        {
+          "run_index": 8,
+          "date": "2026-12-28",
+          "wave": 7,
+          "industry": "Aviation depth gap closure: BA, Heathrow and NATS",
+          "state": "research_delivered_review_pending",
+          "expected_parent": "0c11504ccaee707b1f860b571cd405c23af24c62",
+          "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+          "counts": {
+            "existing_profiles_deep_partial_strengthened": 3,
+            "revisited_initial_profiles": 3,
+            "first_dot_enrichment_existing_route": 0,
+            "new_profile_names_or_routes": 0,
+            "full_Twins_certified": 0,
+            "new_Source_admissions": 0,
+            "role_level_only_new_profiles": 0,
+            "new_candidate_observation_groups": 44,
+            "held_observation_groups": 5,
+            "context_or_revalidation_groups": 2,
+            "retained_trace_rows": 119,
+            "unique_exact_pairs": 81,
+            "unique_current_pairs": 19,
+            "unique_noncurrent_or_unlisted_pairs": 62,
+            "claim_pointer_count": 200,
+            "all_bundled_lifecycle_rows_checked": 304,
+            "source_retrieval_attempts": 63,
+            "source_retrieval_ok": 62,
+            "candidate_source_documents": 41,
+            "field_rows": 21,
+            "arithmetic_checks": 38,
+            "cumulative_existing_profiles_enriched": 103,
+            "deep_partial_unique_research_candidates_after_run": 65,
+            "benchmark_recheck_only": 1
+          },
+          "records": [
+            {
+              "name": "British Airways",
+              "existing_route_suffix": "aviation/british-airways",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT08-BA01",
+                "DOT08-BA02",
+                "DOT08-BA03",
+                "DOT08-BA04",
+                "DOT08-BA05",
+                "DOT08-BA06",
+                "DOT08-BA07",
+                "DOT08-BA08",
+                "DOT08-BA09",
+                "DOT08-BAH1",
+                "DOT08-BAH2",
+                "DOT08-BAH3",
+                "DOT08-BAH4",
+                "DOT08-LH08",
+                "DOT08-LH13",
+                "DOT08-BA10"
+              ],
+              "field_matrix": "2026-12-28-run-08-aviation-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "Heathrow",
+              "existing_route_suffix": "aviation/heathrow",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT08-LH01",
+                "DOT08-LH02",
+                "DOT08-LH03",
+                "DOT08-LH04",
+                "DOT08-LH05",
+                "DOT08-LH06",
+                "DOT08-LH07",
+                "DOT08-LH08",
+                "DOT08-LH09",
+                "DOT08-LH10",
+                "DOT08-LH11",
+                "DOT08-LH12",
+                "DOT08-LH13",
+                "DOT08-LH14",
+                "DOT08-NA09",
+                "DOT08-LH15",
+                "DOT08-LHH1"
+              ],
+              "field_matrix": "2026-12-28-run-08-aviation-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "NATS",
+              "existing_route_suffix": "aviation/nats",
+              "maturity": "deep partial research only; no certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT08-NA01",
+                "DOT08-NA02",
+                "DOT08-NA03",
+                "DOT08-NA04",
+                "DOT08-NA05",
+                "DOT08-NA06",
+                "DOT08-NA07",
+                "DOT08-NA08",
+                "DOT08-NA09",
+                "DOT08-NA10",
+                "DOT08-NA11",
+                "DOT08-NA12",
+                "DOT08-NA13",
+                "DOT08-NA14",
+                "DOT08-NA15",
+                "DOT08-NA16",
+                "DOT08-NA17",
+                "DOT08-NA18",
+                "DOT08-NA19",
+                "DOT08-NACTX"
+              ],
+              "field_matrix": "2026-12-28-run-08-aviation-depth-field-gap-matrix.json"
+            }
+          ],
+          "artifacts": [
+            "2026-12-28-run-08-aviation-depth-handover.md",
+            "2026-12-28-run-08-aviation-depth-observations.json",
+            "2026-12-28-run-08-aviation-depth-field-gap-matrix.json",
+            "2026-12-28-run-08-aviation-depth-source-manifest.json",
+            "2026-12-28-run-08-aviation-depth-retained-inventory.json",
+            "2026-12-28-run-08-aviation-depth-economics-handoff.json"
+          ],
+          "next": "Wave 7 iterative depth: HSBC UK next, then Ryanair, Virgin Atlantic and Gatwick, enabling roles and highest-value remaining cross-sector gaps; protect Lloyds/easyJet benchmarks and GSI legal scope hold. Final reconciliation 2 January after last substantive run."
         }
       ]
     }
@@ -1933,9 +2086,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 7,
+  "run_index": 8,
   "latest_verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
-  "branch_expected_parent": "35262a1e05148c33e1dbf3c3f46c461a4fad036e",
+  "branch_expected_parent": "0c11504ccaee707b1f860b571cd405c23af24c62",
   "run_history": [
     {
       "run_index": 1,
@@ -2016,6 +2169,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227 only",
       "prior_run_status": "Run 6 exact published head verified; scheduler lookup did not expose matching task/run; no competing ref movement at start; exact expected-head lease and pre/post scope checks required. Prior registers kept; no rebase.",
       "capture_ledger": "2026-12-27-run-07-banking-depth-source-manifest.json"
+    },
+    {
+      "run_index": 8,
+      "date": "2026-12-28",
+      "wave": 7,
+      "kind": "Aviation depth gap closure; not a new industry wave",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "0c11504ccaee707b1f860b571cd405c23af24c62",
+      "main_verified": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "Run 7 published register and branch head verified. Separate scheduler lookup did not expose matching task/run status. No competing ref movement at opening; exact expected-head lease and pre/post changed-path checks mandatory. No rebase.",
+      "capture_ledger": "2026-12-28-run-08-aviation-depth-source-manifest.json"
     }
   ]
 }

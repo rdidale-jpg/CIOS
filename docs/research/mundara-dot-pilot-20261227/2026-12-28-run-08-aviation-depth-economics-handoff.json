@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-28",
+  "run_index": 8,
+  "wave": 7,
+  "industry": "Commercial Aviation",
+  "authority": "research candidate only; no admission, maturity, canonical or rendered change",
+  "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "expected_parent": "0c11504ccaee707b1f860b571cd405c23af24c62",
+  "P61": "Independent research handoff only, no P6.1 edits. Existing P6.1 partition distinguishes H51 air transport from broader H52; Aviation ecosystem includes airports, navigation, handling, engineering, technology and other roles without claiming entire H52 belongs to it. Review role coverage rather than rename based on turnover.",
+  "workbook_hold": "Query-bearing ONS workbook unchanged, not fetched or used. No new ONS series, statistical admission, allocation or GVA arithmetic.",
+  "candidates": [
+    {
+      "candidate": "BA legal/operating company",
+      "observation_ids": [
+        "DOT08-BA01",
+        "DOT08-BA03",
+        "DOT08-BA04",
+        "DOT08-BAH1"
+      ],
+      "economic_role": "Passenger air transport, cargo and ancillary handling; UK ecosystem role distinct from SIC.",
+      "mapping": "SIC H51 air transport and H52 supporting activities potential economic partition; Companies House registered 51101/51102, 52230/52242 are not weights. IAG reporting label is global, not UK GVA.",
+      "additivity": "Do not add BA legal and IAG operating-company amounts; BA Holidays scope change, FY24 residual held. Cargo CTK is activity not GVA.",
+      "next": "P6.1 researcher test official UK geography/product/activity allocation against accepted taxonomy and independently eligible primary; no new estimate."
+    },
+    {
+      "candidate": "Heathrow",
+      "observation_ids": [
+        "DOT08-LH01",
+        "DOT08-LH03",
+        "DOT08-LH04",
+        "DOT08-LH07",
+        "DOT08-LH08",
+        "DOT08-LH09"
+      ],
+      "economic_role": "Airport operation, retail/concessions and regulated infrastructure services.",
+      "mapping": "Airport service role in broader H52; retail and other activities require separately supported economic classification. SP financing group vs HAL operator distinct.",
+      "additivity": "Revenue mix is not net output/GVA; RAB, debt, investment cap and proposed future costs not output. Do not add financing or airport users; nominal cap vs real H8 proposal.",
+      "next": "Review exact UK operator accounts and any official activity partition; maintain non-additive roles and common reference periods."
+    },
+    {
+      "candidate": "NATS",
+      "observation_ids": [
+        "DOT08-NA01",
+        "DOT08-NA02",
+        "DOT08-NA03",
+        "DOT08-NA04",
+        "DOT08-NA06",
+        "DOT08-NA08",
+        "DOT08-NA09"
+      ],
+      "economic_role": "En-route air navigation, airports/engineering, defence and international service roles.",
+      "mapping": "H52 air transport support may cover specific UK output, not whole legal group, defence or overseas service portfolio; enroute vs airports distinct operating roles, not official SIC assignments.",
+      "additivity": "Group IFRS eliminates interco; CY regulatory figures not IFRS. Heathrow/NATS related-party transaction is a shared flow, not extra industry value. UKATS regulatory charges are not economic GVA.",
+      "next": "Request official industry allocation and geography, reconciled group/external service accounts; no estimate or Source admission."
+    }
+  ]
+}
