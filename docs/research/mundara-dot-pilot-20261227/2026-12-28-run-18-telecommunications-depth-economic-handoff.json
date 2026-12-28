@@ -1,0 +1,1534 @@
+{
+  "run_index": 18,
+  "date": "2026-12-28",
+  "retained_statistical_basis": "SIC 2007 Section J (Information and communication), division J61 Telecommunications. Existing exact P6.1 ONS KZZ5 2024 13.7/1,000; L4PP total 1,000; J 65.8/1,000; prior recaptured Wave06 not refetched this run. Analytical J61/J geometry 20.82%, no new GVA fraction, no change P6.1.",
+  "original_refs": [
+    "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+    "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp"
+  ],
+  "prior_exact_handoff": "2026-12-28-run-11-telecommunications-depth-economics-handoff.json",
+  "prior_partitions": [
+    {
+      "role": "Mobile network and retail service",
+      "evidence": [
+        "DOT11-VT-12",
+        "DOT11-VT-14",
+        "R11-REG-005",
+        "R11-REG-007"
+      ],
+      "boundary": "MNOs serve retail/wholesale; brands, EUR segment and GBP standalone overlap; no direct SIC assignment or summed turnover."
+    },
+    {
+      "role": "Fixed wholesale access & network build",
+      "evidence": [
+        "DOT11-CF-06",
+        "DOT11-CF-07",
+        "R11-REG-017",
+        "DOT11-BD-01"
+      ],
+      "boundary": "Network build/passed/ready/connect distinct; household service relationship may overlap with retail ISP; footprint not market share or additive population."
+    },
+    {
+      "role": "Retail ISP and MVNO distribution",
+      "evidence": [
+        "DOT11-CF-21",
+        "DOT11-VT-22",
+        "DOT11-VT-23",
+        "R11-REG-007"
+      ],
+      "boundary": "Customer and wholesale exposure interlock; no double counting output."
+    },
+    {
+      "role": "Network supply, software/technical support and PIA",
+      "evidence": [
+        "DOT11-CF-17",
+        "R11-REG-015",
+        "DOT11-VT-24"
+      ],
+      "boundary": "Distinct enabling activities may span C, J, M and other sections; registered entity SIC codes administrative evidence, not actual production allocation."
+    },
+    {
+      "role": "Government/regulator and funding",
+      "evidence": [
+        "DOT11-BD-02",
+        "DOT11-BD-04",
+        "DOT11-BD-05",
+        "DOT11-BD-06",
+        "R11-REG-002"
+      ],
+      "boundary": "Payer grant/expenditure and company grant liability/cash/recognition not the same measure; no GVA, revenue, margin or savings inference."
+    }
+  ],
+  "crosswalk_rules": [
+    {
+      "partition": "Industry taxonomy vs institutional scope",
+      "scope": "UK telecommunications ecosystem includes distinct retail communications, network access/build, wholesale, tower, backhaul, satellite, devices, cloud and network service roles. Existing routes for some telecom providers sit in Technology (VMO2, VodafoneThree, CityFibre), not a separate economic universe.",
+      "p61_recommendation": "Maintain one canonical entity; UK SIC J61 is an activity division, not an enterprise brand or the whole connected ecosystem. Do not reclassify or duplicate routes."
+    },
+    {
+      "partition": "BT Group vs CFUs and legal entities",
+      "scope": "BT Group continuing operations, Consumer, Business and Openreach CFU are reporting views; BT legal company vs Openreach Limited agency/employment and network asset ownership have distinct accounts.",
+      "p61_recommendation": "Use consolidation and external/intersegment/elimination bridge; agency recharge/CFU turnover not additive. Distinguish international disposal and H1 restatement, verify date legal name change."
+    },
+    {
+      "partition": "Retail/wholesale shared edge",
+      "scope": "Openreach network wholesale services used by ISPs; own group downstream EE/BT/Plusnet and external market brands. VMO2 retail, wholesale, B2B, JV and nexfibre arrangements interlock.",
+      "p61_recommendation": "Where named evidence supports, record contract, service role and state once. No double-count of wholesale access and retail customer payment, shared sites or internal charges. No assumption that customer/brand maps to legal contract."
+    },
+    {
+      "partition": "Accounting perimeter change",
+      "scope": "Daisy and legacy VMO2 consolidated vs pro forma period not equivalent; debt issuer, group issuer, segment and JV ownership and accounting may differ. BT TalkTalk/PXC transaction stages distinct from consolidation.",
+      "p61_recommendation": "Report comparative like-for-like separately; do not add standalone historic figures to post-acquisition group, or include plans as actual. No figures used as UK GVA without producer/territory basis."
+    },
+    {
+      "partition": "Availability and adoption",
+      "scope": "Ofcom nation-specific residential coverage, conditional take-up at served premises, business + residential connection totals, outdoor/indoor road/landmass coverage and network plans have distinct denominators.",
+      "p61_recommendation": "Map stock of premises, service adoption and conditional capacity separately. Jan forecast base not July actual; overlapping networks not unique premises or subscriber market shares. No regional GVA derived."
+    },
+    {
+      "partition": "Sector resilience and modernisation",
+      "scope": "Provider, physical network operator, wholesale and downstream CP roles carry differing customer notice, resilience and migration responsibilities. Energy/cloud/data infrastructure may be outside J61.",
+      "p61_recommendation": "Show cross-sector service dependencies and conditional regulatory practice without allocating output or implying provider compliance. No inference of commercial opportunity/intent."
+    },
+    {
+      "partition": "Customer quality and affordability",
+      "scope": "Ofcom complaint rate per 100,000 by service and brand not complaint count or all customers. Social tariffs price and speed eligible/cohort-limited.",
+      "p61_recommendation": "Do not aggregate rates without matched denominators; no brand-level ranking, assessed strength score, revenue, UK GVA or commercial intent. No service-level conclusions from a different measure."
+    },
+    {
+      "partition": "Source lifecycle",
+      "scope": "ONS query-bearing workbook hold remains; no new statistical series or data-set download to circumvent. Prior retained weights only, scope/owner review still required.",
+      "p61_recommendation": "P6.1 handoff not new integration; no production changes or weight revisions. P6.2 candidate views only. GSI legal scope held distinct from UK operations."
+    }
+  ],
+  "new_context": [
+    {
+      "id": "D18-CTX-01",
+      "field": "functions and service flows",
+      "observation": "England: residential full fibre availability 85%; take-up where available 50% versus 41%. Gigabit availability 91% versus 88%. 2025 levels derived by subtracting reported percentage-point change for coverage.",
+      "period": "July 2025–July 2026",
+      "measurement": [
+        {
+          "metric": "FTTP availability 2025",
+          "value": 79,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "FTTP availability 2026",
+          "value": 85,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "gigabit availability 2025",
+          "value": 88,
+          "unit": "%",
+          "basis": "residential premises"
+        },
+        {
+          "metric": "gigabit availability 2026",
+          "value": 91,
+          "unit": "%",
+          "basis": "residential premises"
+        },
+        {
+          "metric": "FTTP take-up 2025",
+          "value": 41,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "FTTP take-up 2026",
+          "value": 50,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        }
+      ],
+      "perimeter": "Nation-specific fixed network coverage and take-up",
+      "limitation": "Residential availability and take-up denominator differ; no operator-specific share, no addition across competing networks, no GVA.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "England / Broadband: availability and take-up paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-02",
+      "field": "functions and service flows",
+      "observation": "Northern Ireland: residential full fibre availability 96%; take-up where available 67% versus 62%. About 800,000 homes able to access full fibre; no 2025 coverage or gigabit value inferred.",
+      "period": "July 2025–July 2026",
+      "measurement": [
+        {
+          "metric": "FTTP availability 2026",
+          "value": 96,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "FTTP take-up 2025",
+          "value": 62,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "FTTP take-up 2026",
+          "value": 67,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "homes covered approximate",
+          "value": 800000,
+          "unit": "homes",
+          "basis": "rounded"
+        }
+      ],
+      "perimeter": "Nation-specific fixed network coverage and take-up",
+      "limitation": "Residential availability and take-up denominator differ; no operator-specific share, no addition across competing networks, no GVA.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Northern Ireland / Broadband: availability and take-up paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-03",
+      "field": "functions and service flows",
+      "observation": "Scotland: residential full fibre availability 78%; take-up where available 51% versus 43%. Gigabit availability 86% versus 81%. Additional 210,000 residential premises; prior full fibre and take-up derived from reported point change.",
+      "period": "July 2025–July 2026",
+      "measurement": [
+        {
+          "metric": "FTTP availability 2025",
+          "value": 71,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "FTTP availability 2026",
+          "value": 78,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "gigabit availability 2025",
+          "value": 81,
+          "unit": "%",
+          "basis": "residential premises"
+        },
+        {
+          "metric": "gigabit availability 2026",
+          "value": 86,
+          "unit": "%",
+          "basis": "residential premises"
+        },
+        {
+          "metric": "FTTP take-up 2025",
+          "value": 43,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "FTTP take-up 2026",
+          "value": 51,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "incremental premises",
+          "value": 210000,
+          "unit": "premises",
+          "basis": "approximate residential 2025 to 2026"
+        }
+      ],
+      "perimeter": "Nation-specific fixed network coverage and take-up",
+      "limitation": "Residential availability and take-up denominator differ; no operator-specific share, no addition across competing networks, no GVA.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Scotland / Broadband: availability and take-up paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-04",
+      "field": "functions and service flows",
+      "observation": "Wales: residential full fibre availability 86%; take-up where available 57% versus 49%. About 130,000 additional residential premises; 770,000 connected residential and business premises; prior percentages derived by subtraction.",
+      "period": "July 2025–July 2026",
+      "measurement": [
+        {
+          "metric": "FTTP availability 2025",
+          "value": 78,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "FTTP availability 2026",
+          "value": 86,
+          "unit": "%",
+          "basis": "residential premises; reported or derived as noted"
+        },
+        {
+          "metric": "FTTP take-up 2025",
+          "value": 49,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "FTTP take-up 2026",
+          "value": 57,
+          "unit": "%",
+          "basis": "where full fibre available; report-specific premises denominator"
+        },
+        {
+          "metric": "additional residential premises",
+          "value": 130000,
+          "unit": "premises",
+          "basis": "approximate"
+        },
+        {
+          "metric": "FTTP connected premises",
+          "value": 770000,
+          "unit": "premises",
+          "basis": "approximate residential and business"
+        }
+      ],
+      "perimeter": "Nation-specific fixed network coverage and take-up",
+      "limitation": "Residential availability and take-up denominator differ; no operator-specific share, no addition across competing networks, no GVA.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Wales / Broadband: availability and take-up paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-05",
+      "field": "functions and service flows",
+      "observation": "Wales urban full-fibre availability 91% vs rural 71%; prior-year point gains 8 and 12 respectively. Anglesey +17pp, Ceredigion +14pp and Powys +13pp. Rural take-up where available 62%.",
+      "period": "July 2026 vs July 2025",
+      "measurement": [
+        {
+          "metric": "availability urban",
+          "value": 91,
+          "unit": "%",
+          "basis": "residential"
+        },
+        {
+          "metric": "availability rural",
+          "value": 71,
+          "unit": "%",
+          "basis": "residential"
+        },
+        {
+          "metric": "change urban",
+          "value": 8,
+          "unit": "pp",
+          "basis": "annual coverage change"
+        },
+        {
+          "metric": "change rural",
+          "value": 12,
+          "unit": "pp",
+          "basis": "annual coverage change"
+        },
+        {
+          "metric": "change Anglesey",
+          "value": 17,
+          "unit": "pp",
+          "basis": "annual coverage change"
+        },
+        {
+          "metric": "change Ceredigion",
+          "value": 14,
+          "unit": "pp",
+          "basis": "annual coverage change"
+        },
+        {
+          "metric": "change Powys",
+          "value": 13,
+          "unit": "pp",
+          "basis": "annual coverage change"
+        },
+        {
+          "metric": "rural take-up",
+          "value": 62,
+          "unit": "%",
+          "basis": "where available"
+        }
+      ],
+      "perimeter": "Welsh residential availability; conditional take-up",
+      "limitation": "Distinct local and urban/rural partitions; no enterprise or programme attribution.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Wales / Broadband: urban and rural coverage",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-06",
+      "field": "functions and service flows",
+      "observation": "Scotland average maximum download rate 354 Mbit/s versus 273; Northern Ireland 407 Mbit/s and average fixed connection data usage 652 GB per month.",
+      "period": "2025–26",
+      "measurement": [
+        {
+          "metric": "average maximum download Scotland 2025",
+          "value": 273,
+          "unit": "Mbit/s",
+          "basis": "average maximum, not achieved real-time"
+        },
+        {
+          "metric": "average maximum download Scotland 2026",
+          "value": 354,
+          "unit": "Mbit/s",
+          "basis": "average maximum, not achieved real-time"
+        },
+        {
+          "metric": "average maximum download NI 2026",
+          "value": 407,
+          "unit": "Mbit/s",
+          "basis": "average maximum, not achieved real-time"
+        },
+        {
+          "metric": "NI fixed data usage 2026",
+          "value": 652,
+          "unit": "GB/month",
+          "basis": "mean per fixed connection"
+        }
+      ],
+      "perimeter": "Nation-wide reported fixed-service metrics",
+      "limitation": "Do not compare speed and data volumes on a common axis or infer network SLA.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Scotland and Northern Ireland / Broadband: download and usage",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-07",
+      "field": "functions and service flows",
+      "observation": "All-four-MNO landmass coverage England 90% unchanged, Scotland 70% versus 67%, Wales 79% versus 77%.",
+      "period": "July 2025–26",
+      "measurement": [
+        {
+          "metric": "4G geographic coverage England 2025",
+          "value": 90,
+          "unit": "%",
+          "basis": "all four networks; Wales comparator derived"
+        },
+        {
+          "metric": "4G geographic coverage England 2026",
+          "value": 90,
+          "unit": "%",
+          "basis": "all four networks; Wales comparator derived"
+        },
+        {
+          "metric": "4G geographic coverage Scotland 2025",
+          "value": 67,
+          "unit": "%",
+          "basis": "all four networks; Wales comparator derived"
+        },
+        {
+          "metric": "4G geographic coverage Scotland 2026",
+          "value": 70,
+          "unit": "%",
+          "basis": "all four networks; Wales comparator derived"
+        },
+        {
+          "metric": "4G geographic coverage Wales 2025",
+          "value": 77,
+          "unit": "%",
+          "basis": "all four networks; Wales comparator derived"
+        },
+        {
+          "metric": "4G geographic coverage Wales 2026",
+          "value": 79,
+          "unit": "%",
+          "basis": "all four networks; Wales comparator derived"
+        }
+      ],
+      "perimeter": "Landmass coverage from all four MNO networks",
+      "limitation": "NI outside-premises metric is different; no legal company count or indoor coverage inferred.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "England, Scotland, Wales / Mobile: 4G geographic coverage",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-08",
+      "field": "functions and service flows",
+      "observation": "Northern Ireland all-MNO outside-premises 4G coverage 97% unchanged; 71% of major roads in-vehicle. England indoor 4G ranges across networks: rural 80–86%, urban 98–99%.",
+      "period": "2026, 2025 comparison where stated",
+      "measurement": [
+        {
+          "metric": "coverage NI outside premises",
+          "value": 97,
+          "unit": "%",
+          "basis": "distinct geographic/environmental metrics"
+        },
+        {
+          "metric": "coverage NI major roads in-vehicle",
+          "value": 71,
+          "unit": "%",
+          "basis": "distinct geographic/environmental metrics"
+        },
+        {
+          "metric": "coverage England rural low",
+          "value": 80,
+          "unit": "%",
+          "basis": "distinct geographic/environmental metrics"
+        },
+        {
+          "metric": "coverage England rural high",
+          "value": 86,
+          "unit": "%",
+          "basis": "distinct geographic/environmental metrics"
+        },
+        {
+          "metric": "coverage England urban low",
+          "value": 98,
+          "unit": "%",
+          "basis": "distinct geographic/environmental metrics"
+        },
+        {
+          "metric": "coverage England urban high",
+          "value": 99,
+          "unit": "%",
+          "basis": "distinct geographic/environmental metrics"
+        }
+      ],
+      "perimeter": "Outside-premises vs in-vehicle road measures vs indoor coverage",
+      "limitation": "No combined rank or national weighted average.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Northern Ireland / Mobile; England / Mobile rural vs urban",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-09",
+      "field": "technology and dependencies",
+      "observation": "High-confidence individual-network predicted 5G outdoor coverage ranges England 76–97% vs 67–91%, Scotland 66–92% vs 59–84%, Wales 25–96% vs 23–89%.",
+      "period": "July 2025–26",
+      "measurement": [
+        {
+          "metric": "range endpoint England 2025 min",
+          "value": 67,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint England 2025 max",
+          "value": 91,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint England 2026 min",
+          "value": 76,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint England 2026 max",
+          "value": 97,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Scotland 2025 min",
+          "value": 59,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Scotland 2025 max",
+          "value": 84,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Scotland 2026 min",
+          "value": 66,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Scotland 2026 max",
+          "value": 92,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Wales 2025 min",
+          "value": 23,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Wales 2025 max",
+          "value": 89,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Wales 2026 min",
+          "value": 25,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        },
+        {
+          "metric": "range endpoint Wales 2026 max",
+          "value": 96,
+          "unit": "%",
+          "basis": "predicted coverage range"
+        }
+      ],
+      "perimeter": "Individual MNO networks range, outside premises predicted high-confidence",
+      "limitation": "No min/max assigned to named operator; not actual service experience or UK population.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "England, Scotland, Wales / Mobile: 5G outside premises",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-10",
+      "field": "technology and dependencies",
+      "observation": "NI all-network high-confidence outdoor 5G 46% vs 25%; NI standalone individual network high-confidence 48–98%, very high 31–93%. England standalone high-confidence range 68–89% vs 47–67%.",
+      "period": "July 2025–26",
+      "measurement": [
+        {
+          "metric": "coverage NI all 2025",
+          "value": 25,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage NI all 2026",
+          "value": 46,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage NI SA HC min",
+          "value": 48,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage NI SA HC max",
+          "value": 98,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage NI SA VHC min",
+          "value": 31,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage NI SA VHC max",
+          "value": 93,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage England SA HC 2025 min",
+          "value": 47,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage England SA HC 2025 max",
+          "value": 67,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage England SA HC 2026 min",
+          "value": 68,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        },
+        {
+          "metric": "coverage England SA HC 2026 max",
+          "value": 89,
+          "unit": "%",
+          "basis": "different network and confidence cohorts"
+        }
+      ],
+      "perimeter": "Coverage ranges; standalone network cohort separately scoped",
+      "limitation": "All-network coverage not average of individual operator rates; no attribution to operator.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "Northern Ireland and England / Mobile: 5G all-MNO and standalone",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-11",
+      "field": "technology and dependencies",
+      "observation": "Fixed line/fixed wireless USO gaps England ~26,000; NI ~1,400 vs ~1,800; Wales ~5,000 (0.3%), about 1,000 fewer. Satellite affordability and availability vary. Welsh Starlink active connections >17,000 vs >7,500; almost 80% rural, >2,400 without decent fixed/FWA broadband.",
+      "period": "2025–26",
+      "measurement": [
+        {
+          "metric": "fixed/FWA gap England",
+          "value": 26000,
+          "unit": "premises",
+          "basis": "approximate"
+        },
+        {
+          "metric": "fixed/FWA gap NI 2025",
+          "value": 1800,
+          "unit": "premises",
+          "basis": "approximate"
+        },
+        {
+          "metric": "fixed/FWA gap NI 2026",
+          "value": 1400,
+          "unit": "premises",
+          "basis": "approximate"
+        },
+        {
+          "metric": "fixed/FWA gap Wales",
+          "value": 5000,
+          "unit": "premises",
+          "basis": "approximate"
+        },
+        {
+          "metric": "Wales gap share",
+          "value": 0.3,
+          "unit": "%",
+          "basis": "all premises"
+        },
+        {
+          "metric": "Wales gap decrease",
+          "value": 1000,
+          "unit": "premises",
+          "basis": "approximately"
+        },
+        {
+          "metric": "Wales Starlink 2025 lower bound",
+          "value": 7500,
+          "unit": "connections",
+          "basis": "more than"
+        },
+        {
+          "metric": "Wales Starlink 2026 lower bound",
+          "value": 17000,
+          "unit": "connections",
+          "basis": "more than"
+        },
+        {
+          "metric": "Wales rural share",
+          "value": 80,
+          "unit": "%",
+          "basis": "almost"
+        },
+        {
+          "metric": "Wales Starlink users without decent fixed/FWA",
+          "value": 2400,
+          "unit": "premises",
+          "basis": "more than"
+        }
+      ],
+      "perimeter": "Premises lacking fixed/fixed-wireless USO-compliant availability; satellite separate",
+      "limitation": "Conditional availability is not legal compliance, universal accessibility or subscriber equality. No national satellite duplicate.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-nations",
+          "identity": "DOT18-S-c46678a0faf11cdecfc0",
+          "exact_locator": "England, Northern Ireland, Wales / Broadband: USO and satellite",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-12",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "January 2026 actual planned-report baseline full-fibre 24.9m homes (82%), gigabit 27.1m (89%); if all plans achieved January 2029 28.1m (92%), 29m (95%). Jan 2028 all-plans 90% vs prior forecast 95%; high-confidence 87% vs 86%, rising to 88% by Jan 2029.",
+      "period": "Plans as at Jan 2026; Jan 2028/29 forecast",
+      "measurement": [
+        {
+          "metric": "premises covered FTTP Jan26",
+          "value": 24.9,
+          "unit": "million homes",
+          "basis": "publisher reported actual baseline or conditional plan"
+        },
+        {
+          "metric": "premises covered FTTP Jan29 all plans",
+          "value": 28.1,
+          "unit": "million homes",
+          "basis": "publisher reported actual baseline or conditional plan"
+        },
+        {
+          "metric": "premises covered gigabit Jan26",
+          "value": 27.1,
+          "unit": "million homes",
+          "basis": "publisher reported actual baseline or conditional plan"
+        },
+        {
+          "metric": "premises covered gigabit Jan29 all plans",
+          "value": 29,
+          "unit": "million homes",
+          "basis": "publisher reported actual baseline or conditional plan"
+        },
+        {
+          "metric": "coverage FTTP Jan26",
+          "value": 82,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage FTTP Jan29 all",
+          "value": 92,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage gigabit Jan26",
+          "value": 89,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage gigabit Jan29 all",
+          "value": 95,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage Jan28 previous forecast all",
+          "value": 95,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage Jan28 current all",
+          "value": 90,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage Jan28 previous high confidence",
+          "value": 86,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage Jan28 current high confidence",
+          "value": 87,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        },
+        {
+          "metric": "coverage Jan29 current high confidence",
+          "value": 88,
+          "unit": "%",
+          "basis": "baseline vs conditional forecast; not achieved"
+        }
+      ],
+      "perimeter": "UK residential premises on same 30.5m baseline",
+      "limitation": "High confidence = committed funds and at least low-level design complete. Not actual build; do not join to July 2026 different snapshot without denominator review.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-plans",
+          "identity": "DOT18-S-085a5d2643641bbc5281",
+          "exact_locator": "Key findings first two paragraphs; footnotes 1–3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-13",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Conditional gigabit urban coverage 24.2m (93%) to 25.3m (97%); rural 2.9m (66%) to 3.7m (86%). If plans realise, 73% (~22.2m) homes have at least two gigabit networks and 36% (~11.1m) at least three by Jan 2029.",
+      "period": "Jan 2026 baseline to Jan 2029",
+      "measurement": [
+        {
+          "metric": "homes urban 2026",
+          "value": 24.2,
+          "unit": "million homes",
+          "basis": "baseline or conditional"
+        },
+        {
+          "metric": "homes urban 2029",
+          "value": 25.3,
+          "unit": "million homes",
+          "basis": "baseline or conditional"
+        },
+        {
+          "metric": "homes rural 2026",
+          "value": 2.9,
+          "unit": "million homes",
+          "basis": "baseline or conditional"
+        },
+        {
+          "metric": "homes rural 2029",
+          "value": 3.7,
+          "unit": "million homes",
+          "basis": "baseline or conditional"
+        },
+        {
+          "metric": "homes at least two 2029",
+          "value": 22.2,
+          "unit": "million homes",
+          "basis": "baseline or conditional"
+        },
+        {
+          "metric": "homes at least three 2029",
+          "value": 11.1,
+          "unit": "million homes",
+          "basis": "baseline or conditional"
+        },
+        {
+          "metric": "coverage urban 2026",
+          "value": 93,
+          "unit": "%",
+          "basis": "overlapping networks or urban rural"
+        },
+        {
+          "metric": "coverage urban 2029",
+          "value": 97,
+          "unit": "%",
+          "basis": "overlapping networks or urban rural"
+        },
+        {
+          "metric": "coverage rural 2026",
+          "value": 66,
+          "unit": "%",
+          "basis": "overlapping networks or urban rural"
+        },
+        {
+          "metric": "coverage rural 2029",
+          "value": 86,
+          "unit": "%",
+          "basis": "overlapping networks or urban rural"
+        },
+        {
+          "metric": "coverage at least two 2029",
+          "value": 73,
+          "unit": "%",
+          "basis": "overlapping networks or urban rural"
+        },
+        {
+          "metric": "coverage at least three 2029",
+          "value": 36,
+          "unit": "%",
+          "basis": "overlapping networks or urban rural"
+        }
+      ],
+      "perimeter": "UK residential premises; overlapping network availability",
+      "limitation": "Overlapping networks are not independent premises, sum or enterprise revenues; no build commitment inferred.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-plans",
+          "identity": "DOT18-S-085a5d2643641bbc5281",
+          "exact_locator": "Key findings: rural/urban and overlapping networks",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-14",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "About 6,950 geographically distinct fixed-wireless masts planned or upgraded for at least 100 Mbit/s service.",
+      "period": "Jan 2026–Jan 2029 plans",
+      "measurement": [
+        {
+          "metric": "new/upgraded geographically distinct FWA masts",
+          "value": 6950,
+          "unit": "masts",
+          "basis": "approximate conditional plan"
+        },
+        {
+          "metric": "minimum download speed",
+          "value": 100,
+          "unit": "Mbit/s",
+          "basis": "planned high speed"
+        }
+      ],
+      "perimeter": "UK FWA operator plans",
+      "limitation": "Plans may change; not installed masts, fixed fibre premises or operator contracts.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-plans",
+          "identity": "DOT18-S-085a5d2643641bbc5281",
+          "exact_locator": "Key findings: FWA expansion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-15",
+      "field": "functions and service flows",
+      "observation": "Q2 2026 Ofcom-received fixed broadband complaints rate: BT 7, EE 7, Plusnet 5, Virgin Media 4; industry average 6 per 100,000 subscriptions. EE increased and BT unchanged quarter on quarter.",
+      "period": "Apr–Jun 2026",
+      "measurement": [
+        {
+          "metric": "complaint rate BT",
+          "value": 7,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed, industry avg reused"
+        },
+        {
+          "metric": "complaint rate EE",
+          "value": 7,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed, industry avg reused"
+        },
+        {
+          "metric": "complaint rate Plusnet",
+          "value": 5,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed, industry avg reused"
+        },
+        {
+          "metric": "complaint rate Virgin Media",
+          "value": 4,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed, industry avg reused"
+        },
+        {
+          "metric": "complaint rate industry avg retained",
+          "value": 6,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed, industry avg reused"
+        }
+      ],
+      "perimeter": "Selected UK provider brands, regulator complaints",
+      "limitation": "Only new provider cells; average and Vodafone comparator already R11-REG-010; displayed rates do not imply exact ranking/tie. Complaints to Ofcom, not internal complaint count, fault or SLA.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-complaints",
+          "identity": "DOT18-S-02cd8d5f7d738b6bdfd7",
+          "exact_locator": "Main findings broadband",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-bbchart",
+          "identity": "DOT18-S-159179aaeadc513e6149",
+          "exact_locator": "Broadband complaints chart: Virgin Media, Plusnet, EE, BT, industry average",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-16",
+      "field": "functions and service flows",
+      "observation": "Q2 pay-monthly mobile rates EE 1, giffgaff 1, O2 2, industry average 2 per 100,000. Ofcom identifies O2 among most-complained group; reported main drivers faults, service and connections.",
+      "period": "Apr–Jun 2026",
+      "measurement": [
+        {
+          "metric": "complaint rate EE",
+          "value": 1,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate giffgaff",
+          "value": 1,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate O2",
+          "value": 2,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate industry avg retained",
+          "value": 2,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        }
+      ],
+      "perimeter": "Selected pay-monthly brands, not merged corporate groups",
+      "limitation": "Vodafone/Three and industry average reused R11-REG-011. Unrounded grouping differs from rounded equality; no MVNO host SLA attribution.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-complaints",
+          "identity": "DOT18-S-02cd8d5f7d738b6bdfd7",
+          "exact_locator": "Main findings mobile",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-mobilechart",
+          "identity": "DOT18-S-058f65cff3cc207d4ca8",
+          "exact_locator": "Mobile chart: EE, Giffgaff, O2, industry average",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-17",
+      "field": "functions and service flows",
+      "observation": "Q2 landline rates Plusnet 10, BT 5, EE 4, Virgin Media 2, market average 3 per 100,000. Plusnet mainly complaint handling.",
+      "period": "Apr–Jun 2026",
+      "measurement": [
+        {
+          "metric": "complaint rate Plusnet",
+          "value": 10,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate BT",
+          "value": 5,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate EE",
+          "value": 4,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate Virgin Media",
+          "value": 2,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        },
+        {
+          "metric": "complaint rate industry avg retained",
+          "value": 3,
+          "unit": "per 100,000 subscribers",
+          "basis": "rounded displayed"
+        }
+      ],
+      "perimeter": "Selected landline provider brands",
+      "limitation": "Average and Vodafone already R11-REG-012. Cannot aggregate without subscriber counts; not Ofcom breach finding.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-complaints",
+          "identity": "DOT18-S-02cd8d5f7d738b6bdfd7",
+          "exact_locator": "Main findings landline",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-landlinechart",
+          "identity": "DOT18-S-3a25ef4f483245869bd0",
+          "exact_locator": "Landline chart: Plusnet, BT, EE, Virgin Media, average",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-18",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Retained R11-REG-013 revision and series distinction unchanged: EE 2024 broadband/landline fault data and industry averages corrected in separate 2025 customer service report; Q2 complaints not that dataset.",
+      "period": "2024 underlying service quality; September/October 2026 publications",
+      "measurement": [],
+      "perimeter": "Correction context",
+      "limitation": "Original corrected tables not captured under this run; no fresh numeric faults or eligible revision. Do not confuse complaint rates with faults.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-quality",
+          "identity": "DOT18-S-1c0216f88546e59a1ff3",
+          "exact_locator": "Update 18 September 2026 reissue",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-complaints",
+          "identity": "DOT18-S-02cd8d5f7d738b6bdfd7",
+          "exact_locator": "Publication and Q2 context",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D18-CTX-19",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Over last 18 months Ofcom worked with 10 providers on complaints handling; two changed early termination fee calculations and seven still under work; five smaller providers joined ADR, two more under information review. Revised ADR escalation six rather than eight weeks.",
+      "period": "18 months to Nov 2026",
+      "measurement": [
+        {
+          "metric": "provider count complaint handling",
+          "value": 10,
+          "unit": "providers",
+          "basis": "reported intervention cohorts"
+        },
+        {
+          "metric": "provider count ETC changed",
+          "value": 2,
+          "unit": "providers",
+          "basis": "reported intervention cohorts"
+        },
+        {
+          "metric": "provider count ETC ongoing",
+          "value": 7,
+          "unit": "providers",
+          "basis": "reported intervention cohorts"
+        },
+        {
+          "metric": "provider count ADR joined",
+          "value": 5,
+          "unit": "providers",
+          "basis": "reported intervention cohorts"
+        },
+        {
+          "metric": "provider count ADR information ongoing",
+          "value": 2,
+          "unit": "providers",
+          "basis": "reported intervention cohorts"
+        },
+        {
+          "metric": "ADR waiting time previous",
+          "value": 8,
+          "unit": "weeks",
+          "basis": "revised rules"
+        },
+        {
+          "metric": "ADR waiting time revised",
+          "value": 6,
+          "unit": "weeks",
+          "basis": "revised rules"
+        }
+      ],
+      "perimeter": "Regulator reported intervention cohorts, not whole market",
+      "limitation": "Overlapping or unnamed cohorts cannot be summed or attributed to BT, VMO2 or others. No normalised outcomes.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-supervision",
+          "identity": "DOT18-S-1202dee4cecaa4dc0c92",
+          "exact_locator": "Improved complaints handling; early termination charges; independent support",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-20",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Ofcom secured website vulnerability-information changes at 15 providers since summer 2025, stopped two smaller providers preselecting add-ons, includes small businesses with ten or fewer employees in supervision.",
+      "period": "Summer 2025–Nov 2026",
+      "measurement": [
+        {
+          "metric": "provider count vulnerability information",
+          "value": 15,
+          "unit": "providers",
+          "basis": "reported"
+        },
+        {
+          "metric": "provider count preselected extras stopped",
+          "value": 2,
+          "unit": "providers",
+          "basis": "reported"
+        },
+        {
+          "metric": "small-business employee limit",
+          "value": 10,
+          "unit": "employees",
+          "basis": "at most"
+        }
+      ],
+      "perimeter": "Industry supervisory cohorts",
+      "limitation": "No attribution to unnamed operator, no outcome beyond changes described.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-supervision",
+          "identity": "DOT18-S-1202dee4cecaa4dc0c92",
+          "exact_locator": "Vulnerability, automatic extras and small business paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-21",
+      "field": "technology and dependencies",
+      "observation": "Ofcom updated RAN backup power expectations after examining overlapping coverage and energy dependencies. Telecom and energy bodies improved major-incident coordination; technical resilience depends also on provider architecture and external power and data infrastructure.",
+      "period": "June and October 2026",
+      "measurement": [],
+      "perimeter": "Regulatory guidance and cross-sector dependencies",
+      "limitation": "No operator-specific backup capacity, SLA, compliance or outage reduction inferred. Exact linked PDF not used where query-bearing; HTML scoped guidance only.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-resilience",
+          "identity": "DOT18-S-464c28a5176b687beee5",
+          "exact_locator": "Interdependencies and roles",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-resilienceguide",
+          "identity": "DOT18-S-c2b6903c85211c96161f",
+          "exact_locator": "Updated 16 June 2026, paragraphs on RAN backup and cross-sector coordination",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-22",
+      "field": "supplier/customer/contract role and state",
+      "observation": "Voluntary fixed-modernisation charter differentiates network operator-to-communications provider 12 months notice and direct customer minimum 60 days; public announcement 12 months before own service/network closure. PSTN network charter requires suitable migration coordination and confirmed compatible telecare where known.",
+      "period": "March and Oct 2026",
+      "measurement": [
+        {
+          "metric": "NO to CP notice",
+          "value": 12,
+          "unit": "months",
+          "basis": "minimum"
+        },
+        {
+          "metric": "public announcement",
+          "value": 12,
+          "unit": "months",
+          "basis": "minimum"
+        },
+        {
+          "metric": "direct customer notice",
+          "value": 60,
+          "unit": "days",
+          "basis": "minimum"
+        }
+      ],
+      "perimeter": "Signatory roles and exceptions, not contract terms",
+      "limitation": "Preannounced legacy/repair exceptions per text; names are roles, not proven legal contracting parties or actual implementation.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-fixedcharter",
+          "identity": "DOT18-S-e93ff18c3a49eecab1e3",
+          "exact_locator": "Charter commitments and signatories",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-networkcharter",
+          "identity": "DOT18-S-e2f3894b46d84db885fb",
+          "exact_locator": "Commitments; technical notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-23",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Communications provider PSTN charter commits to verified compatible and functioning telecare before migration, additional checks of involuntary migrations, and work toward exceeding minimum one-hour emergency access battery-backup criterion where provided.",
+      "period": "January/March 2026 charter snapshots",
+      "measurement": [
+        {
+          "metric": "minimum emergency access criterion referred to",
+          "value": 1,
+          "unit": "hour",
+          "basis": "charter cites Ofcom minimum; ambition beyond"
+        }
+      ],
+      "perimeter": "Voluntary communications provider and network operator roles",
+      "limitation": "Not a guaranteed service duration, actual compliance, individual customer outcome or commercial contract.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-pstncharter",
+          "identity": "DOT18-S-cc46c2aee725728bd068",
+          "exact_locator": "Commitments 1–5 and technical notes",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-networkcharter",
+          "identity": "DOT18-S-e2f3894b46d84db885fb",
+          "exact_locator": "Telecare compatibility",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-24",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Industry OTS deadline April 2023 missed; launched for most customers 12 Sep 2024. Jan 2025 information request to BT, Sky, Vodafone, TalkTalk, VMO2. Programme closed 11 June 2026 after regulator found majority switching via OTS and was satisfied identified alternative-switch usage stopped. Monitoring continues.",
+      "period": "Apr 2023–June 2026",
+      "measurement": [],
+      "perimeter": "Industry enforcement case CW/01268/03/23; residential fixed switching",
+      "limitation": "No exact match-rate or universal compliance. Distinct individual enforcement cases; no attribution of alternative method to named providers. Gaining/losing provider roles separate.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-switch",
+          "identity": "DOT18-S-67e8849a3a674169b79f",
+          "exact_locator": "Closing text 11 June 2026; Update 19 June 2025; 31 January 2025 request",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-25",
+      "field": "supplier/customer/contract role and state",
+      "observation": "As listed December 2026, BT Home Essentials no-income (Universal Credit with zero income) £16.50/36 Mbit/s; ordinary 36 and 67 tiers £22 and £25; EE Basics £12 up to 25; O2 Essential £10 mobile 5G where available; Virgin Media Essential £12.50/54 and Plus £20/132.",
+      "period": "Updated 2 Dec 2026",
+      "measurement": [
+        {
+          "metric": "monthly tariff BT no income",
+          "value": 16.5,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "monthly tariff BT 36 tier",
+          "value": 22,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "monthly tariff BT 67 tier",
+          "value": 25,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "monthly tariff EE Basics",
+          "value": 12,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "monthly tariff O2 Essential",
+          "value": 10,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "monthly tariff VM Essential",
+          "value": 12.5,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "monthly tariff VM Plus",
+          "value": 20,
+          "unit": "GBP/month",
+          "basis": "listed price; eligibility differs"
+        },
+        {
+          "metric": "listed speed BT no income",
+          "value": 36,
+          "unit": "Mbit/s",
+          "basis": "listed average except EE up to"
+        },
+        {
+          "metric": "listed speed BT standard",
+          "value": 36,
+          "unit": "Mbit/s",
+          "basis": "listed average except EE up to"
+        },
+        {
+          "metric": "listed speed BT 67",
+          "value": 67,
+          "unit": "Mbit/s",
+          "basis": "listed average except EE up to"
+        },
+        {
+          "metric": "listed speed EE up to",
+          "value": 25,
+          "unit": "Mbit/s",
+          "basis": "listed average except EE up to"
+        },
+        {
+          "metric": "listed speed VM Essential",
+          "value": 54,
+          "unit": "Mbit/s",
+          "basis": "listed average except EE up to"
+        },
+        {
+          "metric": "listed speed VM Plus",
+          "value": 132,
+          "unit": "Mbit/s",
+          "basis": "listed average except EE up to"
+        }
+      ],
+      "perimeter": "Selected published tariff labels and monthly prices; specific eligibility and location restrictions",
+      "limitation": "Not full customer price distribution, contract, adoption, realised savings or margins; mobile and fixed speeds not comparable. Publisher headline range inconsistent with table £25—retain specific dated row, flag for review.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-social",
+          "identity": "DOT18-S-9e9083e7b8be35f1f6b6",
+          "exact_locator": "Full list: BT Home Essentials rows and footnote **; EE Basics; O2 Essential Plan; Virgin Media Essential Broadband/Plus",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    },
+    {
+      "id": "D18-CTX-26",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "observation": "Ofcom describes research suggesting potential switch savings above £100 per year for many out-of-contract bundled broadband, landline and pay-TV users; social tariff visibility and applications improved, one provider removed termination charge moving to social tariff.",
+      "period": "November/December 2026",
+      "measurement": [
+        {
+          "metric": "estimated potential annual savings lower bound",
+          "value": 100,
+          "unit": "GBP/year",
+          "basis": "more than; for many eligible out-of-contract bundle users"
+        }
+      ],
+      "perimeter": "Regulator-reported potential savings and supervision",
+      "limitation": "Not verified realised savings, universal entitlement, supplier identity or buyer intent. No overlap with individual case groups.",
+      "source_refs": [
+        {
+          "alias": "D18-CTX-S-supervision",
+          "identity": "DOT18-S-1202dee4cecaa4dc0c92",
+          "exact_locator": "Cost-of-living challenges and social tariffs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D18-CTX-S-social",
+          "identity": "DOT18-S-9e9083e7b8be35f1f6b6",
+          "exact_locator": "How a social tariff could help you",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "disposition": "new_industry_context_not_admitted"
+    }
+  ],
+  "acceptance": "Research candidate only. No new weights, Source admission, statistical estimate or implementation. KZZ5 13.7/1000, L4PP 1000, J 65.8/1000 retained; 13.7/65.8 ≈20.82% analytical geometry only. No workbook access; UK GVA not enterprise turnover, EBITDA, footprint or price."
+}
