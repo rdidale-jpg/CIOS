@@ -42,11 +42,26 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                             assert region.locator('.atlas-depth-list a').count()>0
                             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
                             region.get_by_text('Explore profiles and topics',exact=True).click()
+                        assert page.locator('.p8-mark').count()==1
+                        assert page.get_by_role('link',name='Explainability',exact=True).count()==1
+                        if name=='method':
+                            art=page.locator('[data-p8-model] img')
+                            assert art.count()==6
+                            for img in art.all():
+                                img.scroll_into_view_if_needed()
+                                assert img.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                            page.get_by_role('link',name='The living Digital Twin',exact=True).click()
+                            assert page.url.endswith('#twin')
                         if name=='banking-metrics':
                             cells=page.locator('.p57-executive .p6-metric-reading')
                             assert cells.count()==3
                             for meaning in ('Ability to absorb losses','Ability to meet short-term cash needs','Profitability for shareholders'):
                                 assert cells.get_by_text(meaning,exact=False).count()==1
+                            page.get_by_role('link',name='Explainability',exact=True).click()
+                            assert page.url.endswith('/mundara/how-mundara-knows#twin')
+                            page.go_back()
+                            assert page.url.endswith('/mundara/uk/banking')
                         if name=='comparison':
                             paths=page.locator('select[name="left"] option').evaluate_all('(opts)=>opts.map(o=>o.value).filter(Boolean)')
                             assert len(paths)>=2

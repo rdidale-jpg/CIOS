@@ -28,6 +28,7 @@ ART_ROUTES.update({f'/mundara/art/p55-{name}': f'p55-{name}.webp' for name in P5
 # P7.4: original component scenes stored as text-encoded WebP assets.
 P74_ART = ('insurance-pensions', 'financial-auxiliaries', 'land-transport', 'water-transport', 'warehousing-support', 'postal-courier', 'water-supply', 'sewerage', 'waste-recovery', 'remediation', 'publishing', 'broadcasting', 'information-services', 'other-digital', 'residential-care', 'social-work')
 ART_ROUTES.update({f'/mundara/art/p74-{name}': f'p74-{name}.webp.b64' for name in P74_ART})
+ART_ROUTES.update({f'/mundara/art/p8-{name}': f'p8-{name}.webp.b64' for name in ('atlas','twin','economy','enterprise','forces','commercial','evidence')})
 P5_ART = ("aviation-system", "banking-system", "airport-cutaway", "bank-cutaway", "aviation-topics", "banking-topics")
 ART_ROUTES.update({f"/mundara/art/{name}": f"p5/{name}.webp.b64" for name in P5_ART})
 CATALOGUE_CARD = (

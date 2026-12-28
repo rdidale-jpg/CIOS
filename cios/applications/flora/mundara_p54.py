@@ -21,6 +21,15 @@ ATLAS = {
     'telecommunications': ('Manchester',(55,49),(29,43)),
     'energy-utilities': ('North Sea',(82,26),(77,19)),
 }
+# P8 owner-approved relief artwork: representative anchors, not geocoding.
+ATLAS_P8 = {
+    'aviation': ('Heathrow',(68,77),(23,81)),
+    'banking': ('City of London',(78,76),(78,72)),
+    'central-government': ('Westminster',(73,78),(72,90)),
+    'technology': ('Cambridge',(78,65),(72,53)),
+    'telecommunications': ('Manchester',(57,54),(27,43)),
+    'energy-utilities': ('North Sea',(78,29),(74,22)),
+}
 # Compact visible atlas names; the full industry name remains the link's accessible name.
 ATLAS_LABELS = {
     'aviation': 'Aviation',
@@ -81,33 +90,46 @@ def art(name, alt, *, eager=False):
     return p51.image('p54-'+name, alt, eager=eager)
 
 
-def atlas(names, targets, active, filter_url, explored=frozenset(), *, intro="", counts=None, links=""):
-    lines,pins,banners=[],[],[]
+def atlas(names, targets, active, filter_url, explored=frozenset(), *, intro="", counts=None, links="", dates=None):
+    lines,pins,banners,extra=[],[],[],[]
+    public = bool(intro)
+    geometry = ATLAS_P8 if public else ATLAS
     for key in targets:
-        _city,point,label=ATLAS[key]
-        px,py=point; lx,ly=label
-        lines.append(f'<line x1="{lx}" y1="{ly}" x2="{px}" y2="{py}" stroke="#385141" stroke-width="1.2" vector-effect="non-scaling-stroke"/>')
-        pins.append(f'<span class="p54-map-pin" style="left:{px}%;top:{py}%" aria-hidden="true"></span>')
         current=' aria-current="page"' if active==key else ''
-        # The centred label cannot extend beyond either edge of the atlas.
-        # One percentage point on each side also leaves focus-ring room.
-        label_limit=2*min(lx,100-lx)-2
         visit_class = ' class="atlas-explored"' if key in explored else ''
         visit_label = ' · marked explored' if key in explored else ''
         count = (counts or {}).get(key)
         count_id = 'atlas-map-count-'+key
         count_copy = f'<small id="{esc(count_id)}" class="atlas-map-count">{count[0]} profiles · {count[1]} detailed</small>' if count is not None else ''
         description = f' aria-describedby="{esc(count_id)}"' if count is not None else ''
-        banners.append(f'<a{visit_class} href="{esc(filter_url(key))}"{current}{description} aria-label="{esc(names[key]+visit_label)}" style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%"><span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}{count_copy}</span></a>')
-    return ('<figure class="p53-atlas p54-atlas"><div class="p54-atlas-art">'
-            '<img src="/mundara/art/p54-atlas" width="1122" height="1402" alt="Illustrated relief atlas of the UK with cities, ports, airports and energy infrastructure" decoding="async">'
-            '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)+intro
-            +'<nav aria-label="Explore news by industry" class="p54-map-labels">'+''.join(banners)+'</nav></div>'
-            '<figcaption>Illustrated representative centres, not an exhaustive or to-scale location map. '
-            '<a href="/mundara/uk">All industries</a>'+links+'</figcaption></figure>')
+        when = (dates or {}).get(key)
+        date_copy = (f'<time class="p8-map-date" datetime="{when.isoformat()}">{when:%d %b %Y} disclosure</time>'
+                     if when else '<span class="p8-map-date">No dated disclosure</span>') if public else ''
+        link = f'<a{visit_class} href="{esc(filter_url(key))}"{current}{description} aria-label="{esc(names[key]+visit_label)}"'
+        chip = f'<span class="p55-map-chip">{esc(ATLAS_LABELS.get(key,names[key]))}{count_copy}{date_copy}</span></a>'
+        if key not in geometry:
+            # Added industries stay discoverable without inventing a place.
+            extra.append(link+'>'+chip)
+            continue
+        _city,point,label=geometry[key]
+        px,py=point; lx,ly=label
+        lines.append(f'<line x1="{lx}" y1="{ly}" x2="{px}" y2="{py}" stroke="#385141" stroke-width="1.2" vector-effect="non-scaling-stroke"/>')
+        pins.append(f'<span class="p54-map-pin" style="left:{px}%;top:{py}%" aria-hidden="true"></span>')
+        label_limit=2*min(lx,100-lx)-2
+        banners.append(link+f' style="left:{lx}%;top:{ly}%;--p54-label-limit:{label_limit}%">'+chip)
+    more = ('<nav class="p8-extra-industries" aria-label="Other industries">'+''.join(extra)+'</nav>') if extra else ''
+    asset = 'p8-atlas' if public else 'p54-atlas'
+    layout = ' p8-public-atlas' if public else ''
+    return (f'<figure class="p53-atlas p54-atlas{layout}">'+intro+'<div class="p54-atlas-art">'
+            f'<img src="/mundara/art/{asset}" width="1122" height="1402" alt="Illustrated relief atlas of the UK with cities, ports, airports and energy infrastructure" decoding="async">'
+            '<svg class="p54-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+''.join(lines)+'</svg>'+''.join(pins)
+            +'<nav aria-label="Explore news by industry" class="p54-map-labels">'+''.join(banners)+'</nav></div>'+more
+            +'<figcaption>Illustrated representative centres, not an exhaustive or to-scale location map. '
+            +('Counts describe eligible knowledge depth; dates are latest eligible publications, not integration dates. ' if public else '')
+            +'<a href="/mundara/uk">All industries</a>'+links+'</figcaption></figure>')
 
 
-def news_front(entries, stories, names, targets, industry, filter_url, context, *, personal='', preferences='', coming='', archive='', atlas_intro='', atlas_desk='', explored=frozenset(), atlas_counts=None, atlas_links=''):
+def news_front(entries, stories, names, targets, industry, filter_url, context, *, personal='', preferences='', coming='', archive='', atlas_intro='', atlas_desk='', explored=frozenset(), atlas_counts=None, atlas_links='', atlas_dates=None):
     """All retained editorial entries, in one image-free desk.
 
     Existing story routes and chronology are supplied by the editorial owner.
@@ -134,7 +156,7 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
             +(f'Latest reviewed publication in this news archive: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
             +'Reviewed research, not live news.</p></header><div class="p53-news-atlas p54-news-layout'
             +(' p64-atlas-layout' if atlas_intro else '')+'">'
-            +atlas(names,targets,industry,filter_url,explored,intro=atlas_intro,counts=atlas_counts,links=atlas_links)
+            +atlas(names,targets,industry,filter_url,explored,intro=atlas_intro,counts=atlas_counts,links=atlas_links,dates=atlas_dates)
             +f'<section class="p54-desk">'+atlas_desk+f'<div class="p54-desk-head"><h2>{esc(heading)}</h2>'
             +(x._link('/','All reviewed news') if industry else '')+'</div>'+context
             +'<div class="p54-desk-stories">'+(''.join(cards) or '<p>No eligible reviewed developments for this industry in the retained editions. Explore its connected intelligence above.</p>')

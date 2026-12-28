@@ -373,9 +373,11 @@ def rail(path, view, topic, main, evidence='', *, read_only=False):
                '<p>Explore the known evidence and unresolved questions for this subject. Live answers and private saving are not available in this preview.</p>'
                '<p><a href="#p5-source" data-p5-open-source>Inspect sources &amp; evidence</a>'
                + (' · <a href="/auth/sign-in">Sign in</a>' if not x.signed_in() else '')+'</p></section>')
+    from . import mundara_p8
+    explain = mundara_p8.explain_link(path, view, topic)
     layout = ' data-p5-layout="gallery"' if path == ROOT and view == 'landscape' and topic == 'industries' else ''
     return (f'<div class="p5-layout"{layout}><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
-            f'{parents}<h2>{escape(place.title)}</h2><nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
+            f'{parents}<h2>{escape(place.title)}</h2><nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{explain}{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
             f'<main class="centre public-main p5-main" id="content" tabindex="-1">{panel}{main}</main></div>')
 
 
