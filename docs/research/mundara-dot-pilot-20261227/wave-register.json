@@ -155,7 +155,38 @@
       "deep_partial_unique_research_candidates_after_run": 65,
       "benchmark_recheck_only": 1
     },
-    "deep_partial_candidates_after_run_8": 65
+    "deep_partial_candidates_after_run_8": 65,
+    "wave7_run9": {
+      "existing_profiles_deep_partial_strengthened": 2,
+      "revisited_initial_profiles": 2,
+      "first_dot_enrichment_existing_route": 0,
+      "new_profile_names_or_routes": 0,
+      "full_Twins_certified": 0,
+      "new_Source_admissions": 0,
+      "role_level_only_new_profiles": 0,
+      "new_candidate_observation_groups": 44,
+      "held_observation_groups": 1,
+      "context_or_revalidation_groups": 4,
+      "retained_trace_rows": 194,
+      "unique_exact_pairs": 135,
+      "unique_current_pairs": 18,
+      "unique_noncurrent_or_unlisted_pairs": 117,
+      "claim_pointer_count": 512,
+      "all_bundled_lifecycle_rows_checked": 304,
+      "source_retrieval_attempts": 77,
+      "source_retrieval_ok": 73,
+      "candidate_source_documents": 65,
+      "exact_retained_original_recaptures": 11,
+      "exact_retained_originals_underpinning_new_elements": 8,
+      "field_rows": 14,
+      "arithmetic_checks": 85,
+      "typed_measurement_review_rows": 143,
+      "typed_relationship_review_rows": 9,
+      "cumulative_existing_profiles_enriched": 103,
+      "deep_partial_unique_research_candidates_after_run": 66,
+      "benchmark_recheck_only": 2
+    },
+    "deep_partial_candidates_after_run_9": 66
   },
   "waves": [
     {
@@ -2078,6 +2109,123 @@
             "2026-12-28-run-08-aviation-depth-economics-handoff.json"
           ],
           "next": "Wave 7 iterative depth: HSBC UK next, then Ryanair, Virgin Atlantic and Gatwick, enabling roles and highest-value remaining cross-sector gaps; protect Lloyds/easyJet benchmarks and GSI legal scope hold. Final reconciliation 2 January after last substantive run."
+        },
+        {
+          "run_index": 9,
+          "date": "2026-12-28",
+          "wave": 7,
+          "industry": "Banking and Aviation depth closure: HSBC UK and Ryanair Holdings",
+          "state": "research_delivered_review_pending",
+          "expected_parent": "28f95653ffa0c6bf423e50c7e5089f77e00a5d82",
+          "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+          "counts": {
+            "existing_profiles_deep_partial_strengthened": 2,
+            "revisited_initial_profiles": 2,
+            "first_dot_enrichment_existing_route": 0,
+            "new_profile_names_or_routes": 0,
+            "full_Twins_certified": 0,
+            "new_Source_admissions": 0,
+            "role_level_only_new_profiles": 0,
+            "new_candidate_observation_groups": 44,
+            "held_observation_groups": 1,
+            "context_or_revalidation_groups": 4,
+            "retained_trace_rows": 194,
+            "unique_exact_pairs": 135,
+            "unique_current_pairs": 18,
+            "unique_noncurrent_or_unlisted_pairs": 117,
+            "claim_pointer_count": 512,
+            "all_bundled_lifecycle_rows_checked": 304,
+            "source_retrieval_attempts": 77,
+            "source_retrieval_ok": 73,
+            "candidate_source_documents": 65,
+            "exact_retained_original_recaptures": 11,
+            "exact_retained_originals_underpinning_new_elements": 8,
+            "field_rows": 14,
+            "arithmetic_checks": 85,
+            "typed_measurement_review_rows": 143,
+            "typed_relationship_review_rows": 9,
+            "cumulative_existing_profiles_enriched": 103,
+            "deep_partial_unique_research_candidates_after_run": 66,
+            "benchmark_recheck_only": 2
+          },
+          "records": [
+            {
+              "name": "HSBC UK",
+              "existing_route_suffix": "banking/hsbc-uk",
+              "maturity": "deep partial research only; newly deepened from Wave01 substantial partial, not product maturity",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT09-H01",
+                "DOT09-H02",
+                "DOT09-H03",
+                "DOT09-H04",
+                "DOT09-H05",
+                "DOT09-H06",
+                "DOT09-H07",
+                "DOT09-H08",
+                "DOT09-H09",
+                "DOT09-H10",
+                "DOT09-H11",
+                "DOT09-H12",
+                "DOT09-H13",
+                "DOT09-H14",
+                "DOT09-H15",
+                "DOT09-H16",
+                "DOT09-H17",
+                "DOT09-H18",
+                "DOT09-H19",
+                "DOT09-H20",
+                "DOT09-H21",
+                "DOT09-H22",
+                "DOT09-HCTX",
+                "DOT09-HCTX2"
+              ],
+              "field_matrix": "2026-12-28-run-09-banking-aviation-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "Ryanair Holdings",
+              "existing_route_suffix": "aviation/ryanair",
+              "maturity": "existing deep partial research strengthened; not product maturity",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "DOT09-R01",
+                "DOT09-R02",
+                "DOT09-R03",
+                "DOT09-R04",
+                "DOT09-R05",
+                "DOT09-R06",
+                "DOT09-R07",
+                "DOT09-R08",
+                "DOT09-R09",
+                "DOT09-R10",
+                "DOT09-R11",
+                "DOT09-R12",
+                "DOT09-R13",
+                "DOT09-R14",
+                "DOT09-R15",
+                "DOT09-R16",
+                "DOT09-R17",
+                "DOT09-R18",
+                "DOT09-R19",
+                "DOT09-R20",
+                "DOT09-R21",
+                "DOT09-R22",
+                "DOT09-RH1",
+                "DOT09-RCTX",
+                "DOT09-RCTX2"
+              ],
+              "field_matrix": "2026-12-28-run-09-banking-aviation-depth-field-gap-matrix.json"
+            }
+          ],
+          "artifacts": [
+            "2026-12-28-run-09-banking-aviation-depth-handover.md",
+            "2026-12-28-run-09-banking-aviation-depth-observations.json",
+            "2026-12-28-run-09-banking-aviation-depth-field-gap-matrix.json",
+            "2026-12-28-run-09-banking-aviation-depth-source-manifest.json",
+            "2026-12-28-run-09-banking-aviation-depth-retained-inventory.json",
+            "2026-12-28-run-09-banking-aviation-depth-economics-handoff.json"
+          ],
+          "next": "Wave 7 iterative depth: Virgin Atlantic and Gatwick next, and relevant enabling roles where material; then highest-value remaining banking/aviation and all-six-industry gaps. Keep Lloyds/easyJet reference coverage independently under review; preserve GSI legal-entity scope hold. Final reconciliation 2 January after last substantive run."
         }
       ]
     }
@@ -2086,9 +2234,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 8,
+  "run_index": 9,
   "latest_verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
-  "branch_expected_parent": "0c11504ccaee707b1f860b571cd405c23af24c62",
+  "branch_expected_parent": "28f95653ffa0c6bf423e50c7e5089f77e00a5d82",
   "run_history": [
     {
       "run_index": 1,
@@ -2181,6 +2329,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
       "prior_run_status": "Run 7 published register and branch head verified. Separate scheduler lookup did not expose matching task/run status. No competing ref movement at opening; exact expected-head lease and pre/post changed-path checks mandatory. No rebase.",
       "capture_ledger": "2026-12-28-run-08-aviation-depth-source-manifest.json"
+    },
+    {
+      "run_index": 9,
+      "date": "2026-12-28",
+      "wave": 7,
+      "kind": "Banking and Aviation depth gap closure; not a new industry wave",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "28f95653ffa0c6bf423e50c7e5089f77e00a5d82",
+      "main_verified": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "Run 8 published branch head, exact cumulative register and draft PR verified. Final scheduler check: preceding 00:00 slot recorded completed 28 Dec 00:27:00Z; current 02:00 slot recorded in progress (this run); no earlier in-progress slot in recent exposed history. Exact ref rechecked before write, no concurrent overwrite/rebase; non-force expected-head lease required.",
+      "capture_ledger": "2026-12-28-run-09-banking-aviation-depth-source-manifest.json"
     }
   ]
 }

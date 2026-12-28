@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-28",
+  "wave": 7,
+  "run_index": 9,
+  "industry": "Banking and Commercial Aviation depth gap closure",
+  "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "expected_parent": "28f95653ffa0c6bf423e50c7e5089f77e00a5d82",
+  "authority": "Research only. No Source admission, factual/canonical promotion, full Twin certification, new product or rendered coverage, merge or deployment. No runtime change.",
+  "audience": "P6.1 independent research handoff only. Existing UK SIC 2007 crosswalk and statistical basis preserved; no new denominator, GVA estimate, official series, weighting or applied implementation.",
+  "partitions": [
+    {
+      "ecosystem": "Banking/wider Financial Services",
+      "official_host": "K, particularly division 64 (financial service activities excluding insurance and pensions); SIC 64191 registration for HSBC UK Bank plc; K65 insurance/pensions, K66 auxiliaries separately, N82.91 collections/credit bureaus related host as current crosswalk.",
+      "functional_scope": "retail mortgage/deposit, commercial lending and advice, institutional network banking, private bank/wealth, corporate centre/shared services, payment and embedded accounting providers; related joint venture and finance customer separately.",
+      "candidate_groups": [
+        "DOT09-H01",
+        "DOT09-H02",
+        "DOT09-H03",
+        "DOT09-H04",
+        "DOT09-H07",
+        "DOT09-H12",
+        "DOT09-H15",
+        "DOT09-H16",
+        "DOT09-H19",
+        "DOT09-H22"
+      ],
+      "basis": "GBP m H1 bank reporting; combined internal segment eliminations zero, credit impairment and expenses, stock not flow. Post transfer brand not separate enterprise. Customer-account total includes parent deposits; fee and net interest income are not UK GVA.",
+      "potential_explanation": "Sector nomenclature should retain financial services and insurance breadth rather than equate Banking route to full K. Compare within-entity segment economics; never sum intergroup or cross-company totals to mosaic.",
+      "remaining": "P6.1 named eligible statistical series and disjoint partitions only; no geographic legal-to-statistical allocation from bank disclosures. No GSI scope promotion."
+    },
+    {
+      "ecosystem": "Commercial Aviation",
+      "official_host": "H51 air transport; Ryanair UK CH SIC 51101. H52 related support includes non-aviation; C aircraft manufacturing/MRO, N travel/leasing, K finance/insurance related hosts per existing crosswalk; role is not SIC allocation.",
+      "functional_scope": "Group low-cost passenger airline vs UK licensed AOC, origins/airports, distribution/PSS and GDS, engine MRO and aircraft supply, airport/ground handling and financing distinct.",
+      "candidate_groups": [
+        "DOT09-R01",
+        "DOT09-R02",
+        "DOT09-R03",
+        "DOT09-R04",
+        "DOT09-R08",
+        "DOT09-R09",
+        "DOT09-R10",
+        "DOT09-R11",
+        "DOT09-R12",
+        "DOT09-R13",
+        "DOT09-R14",
+        "DOT09-R17",
+        "DOT09-R18",
+        "DOT09-R19"
+      ],
+      "basis": "EUR m group revenue by country-of-origin FY26 UK 2272.9; H1 UK departing 1489.5; not UK affiliate financial result. CAA CY2025 UK-AOC 4,847,340 uplifts (not unique customers); Group OTP metric separately scoped. Slot/service role not value added.",
+      "potential_explanation": "Distinct activity/fleet/traffic context alongside official weights if Source qualifies; no all UK departures assigned to UK AOC or airport-output isolation from H52. UK geography not UK GVA.",
+      "remaining": "UK legal accounts held, annual CAA all/fleet discrepancy and flight mismatch, geography definition compatibility, strict source usage and original statistical denominator review."
+    }
+  ],
+  "global_limits": [
+    "Existing P6.1 ONS 2024 SIC 2007 named source basis unchanged. No 2026 SIC migration or new ONS series, no query-bearing workbook fetch. No conversion of currency or period to invent comparable results.",
+    "Financial services and wider Aviation labels are functional ecosystems, not additive unique enterprise populations. Preserve group/legal/geographic and intercompany overlaps.",
+    "Handoff for explanation and scoped factual review, not economic allocation, production integration, Source admission or independent workstream update."
+  ]
+}
