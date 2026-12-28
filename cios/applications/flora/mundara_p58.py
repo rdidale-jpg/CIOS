@@ -244,6 +244,8 @@ def scoped_profile(path, view, profile, records):
                  '<li>Which responsibilities and suppliers are confirmed, and which remain unverified?</li></ul>')
     else:
         body += '<h2>What is known</h2><p>Retained reviewed disclosures give a starting point. No enterprise-wide financial, market-share or operating claims are inferred.</p>'
+    from .mundara_p75_depth import render as dot_depth
+    body += dot_depth(path,view,records)
     for row in records:
         body += p5.row_summary(row)
         provider = next((key for key, identifier in profile.relationships if identifier == row['id']), None)

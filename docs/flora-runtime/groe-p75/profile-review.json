@@ -1,0 +1,1719 @@
+{
+  "scope": "Initial wave register entries, not unique enterprise identities; Wave 7 subruns are in structured checkpoint index",
+  "source": "wave-register.json",
+  "source_blob": "5325e425e1cebb83688822f42000152f102636b9",
+  "reported_research_enriched": 103,
+  "reported_deep_partial": 66,
+  "entries": [
+    {
+      "wave": 1,
+      "name": "NatWest Group",
+      "author_maturity": "deep-Twin research candidate; incomplete",
+      "dossier": "core-banks.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/natwest",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Nationwide Building Society",
+      "author_maturity": "deep-Twin research candidate; incomplete",
+      "dossier": "core-banks.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/nationwide",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Barclays / Barclays Bank UK",
+      "author_maturity": "partial; group vs legal entity scopes",
+      "dossier": "core-banks.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/barclays",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "HSBC UK Bank",
+      "author_maturity": "partial; legal entity vs group scope",
+      "dossier": "core-banks.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/hsbc-uk",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "3i Group",
+      "author_maturity": "partial; investment scope",
+      "dossier": "wider-finance.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/3i",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Aviva",
+      "author_maturity": "partial; group and UK scope",
+      "dossier": "wider-finance.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/aviva",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "London Stock Exchange Group",
+      "author_maturity": "partial; global reporting",
+      "dossier": "wider-finance.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/lseg",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Schroders",
+      "author_maturity": "partial; post-combination identity hold",
+      "dossier": "wider-finance.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/schroders",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Goldman Sachs International",
+      "author_maturity": "deep partial; distinct UK-incorporated worldwide legal entity",
+      "dossier": "goldman-sachs-international.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/goldman-sachs",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Pay.UK",
+      "author_maturity": "partial; held material excluded",
+      "dossier": "finance-enablers.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/pay-uk",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Experian",
+      "author_maturity": "partial; group and UK&I separate",
+      "dossier": "finance-enablers.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/experian",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "Lowell",
+      "author_maturity": "partial; UK service vs group financial scope",
+      "dossier": "finance-enablers.md",
+      "observation_ids": [],
+      "route_candidate": "/mundara/uk/banking/lowell",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 1,
+      "name": "LINK",
+      "author_maturity": "retained R3 research candidate only; no live route assumed",
+      "dossier": "finance-enablers.md",
+      "observation_ids": [],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "easyJet",
+      "author_maturity": "deep partial; priority full-standard review",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-EJ01",
+        "AV02-EJ02",
+        "AV02-EJ03",
+        "AV02-EJ04",
+        "AV02-EJ05",
+        "AV02-EJ06",
+        "AV02-EJ07"
+      ],
+      "route_candidate": "/mundara/uk/aviation/easyjet",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "British Airways",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-BA01",
+        "AV02-BA02",
+        "AV02-BA03",
+        "AV02-BA04",
+        "AV02-BA05",
+        "AV02-BA06"
+      ],
+      "route_candidate": "/mundara/uk/aviation/british-airways",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Ryanair",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-RY01",
+        "AV02-RY02",
+        "AV02-RY03",
+        "AV02-RY04"
+      ],
+      "route_candidate": "/mundara/uk/aviation/ryanair",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Virgin Atlantic",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-VA01",
+        "AV02-VA02",
+        "AV02-VA03"
+      ],
+      "route_candidate": "/mundara/uk/aviation/virgin-atlantic",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Heathrow",
+      "author_maturity": "deep partial; priority full-standard review",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-LHR01",
+        "AV02-LHR02",
+        "AV02-LHR03",
+        "AV02-LHR04",
+        "AV02-H801",
+        "AV02-H802",
+        "AV02-H803"
+      ],
+      "route_candidate": "/mundara/uk/aviation/heathrow",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Gatwick",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-LGW01",
+        "AV02-LGW02",
+        "AV02-LGW03",
+        "AV02-LGW04"
+      ],
+      "route_candidate": "/mundara/uk/aviation/gatwick",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "MAG",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-MAG01",
+        "AV02-MAG02",
+        "AV02-MAG03"
+      ],
+      "route_candidate": "/mundara/uk/aviation/mag",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Stansted",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-STN01"
+      ],
+      "route_candidate": "/mundara/uk/aviation/london-stansted",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Luton",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-LTN01",
+        "AV02-LTN02"
+      ],
+      "route_candidate": "/mundara/uk/aviation/london-luton",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "NATS",
+      "author_maturity": "deep partial; additional full-standard review candidate",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-NATS01",
+        "AV02-NATS02",
+        "AV02-NATS03"
+      ],
+      "route_candidate": "/mundara/uk/aviation/nats",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Rolls-Royce Civil Aerospace",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-RR01",
+        "AV02-RR02",
+        "AV02-RR03",
+        "AV02-RR04",
+        "AV02-RR05",
+        "AV02-RR06"
+      ],
+      "route_candidate": "/mundara/uk/aviation/rolls-royce-civil-aerospace",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Menzies",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-MEN01",
+        "AV02-MEN02",
+        "AV02-MEN03",
+        "AV02-MEN04",
+        "AV02-MEN05",
+        "AV02-MEN06",
+        "AV02-MEN07"
+      ],
+      "route_candidate": "/mundara/uk/aviation/menzies",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "CAA",
+      "author_maturity": "deep partial regulator",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-H801",
+        "AV02-H802",
+        "AV02-CAA01",
+        "AV02-CAA02",
+        "AV02-CAA03",
+        "AV02-CAA04",
+        "AV02-CAA05",
+        "AV02-CAA06"
+      ],
+      "route_candidate": "/mundara/uk/aviation/caa",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Jet2",
+      "author_maturity": "partial non-route; existing issuer hold",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-JET01",
+        "AV02-JET02",
+        "AV02-MEN03"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Lufthansa Technik UK",
+      "author_maturity": "partial non-route candidate",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-LHT01",
+        "AV02-LHT02"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Air Charter Service",
+      "author_maturity": "partial non-route candidate",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-ACS01",
+        "AV02-ACS02"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "STS Aviation",
+      "author_maturity": "role-level non-route candidate",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-STS01"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "Wizz Air",
+      "author_maturity": "held; relationship reference only",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-MEN04"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 2,
+      "name": "IAG Cargo",
+      "author_maturity": "partial non-route candidate",
+      "dossier": "2026-12-27-wave-02-aviation-enterprise-gaps.json",
+      "observation_ids": [
+        "AV02-CG01",
+        "AV02-CG02",
+        "AV02-CG03",
+        "AV02-CG04",
+        "AV02-CG05"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Defra",
+      "author_maturity": "deep partial; priority full-standard review",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O001",
+        "CG03-O002",
+        "CG03-O003",
+        "CG03-O004"
+      ],
+      "route_candidate": "/mundara/uk/central-government/defra",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Department for Work and Pensions",
+      "author_maturity": "deep partial; priority full-standard review",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O005",
+        "CG03-O006",
+        "CG03-O007",
+        "CG03-O008",
+        "CG03-O057"
+      ],
+      "route_candidate": "/mundara/uk/central-government/dwp",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "HM Revenue & Customs",
+      "author_maturity": "partial; commercial hold",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O009",
+        "CG03-O010",
+        "CG03-O011"
+      ],
+      "route_candidate": "/mundara/uk/central-government/hmrc",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Home Office",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O012",
+        "CG03-O013",
+        "CG03-O014"
+      ],
+      "route_candidate": "/mundara/uk/central-government/home-office",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Ministry of Defence",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O015",
+        "CG03-O016"
+      ],
+      "route_candidate": "/mundara/uk/central-government/ministry-of-defence",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Ministry of Justice",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O017",
+        "CG03-O018",
+        "CG03-O019"
+      ],
+      "route_candidate": "/mundara/uk/central-government/ministry-of-justice",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Department for Transport",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O020",
+        "CG03-O021"
+      ],
+      "route_candidate": "/mundara/uk/central-government/department-for-transport",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Department of Health and Social Care",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O022",
+        "CG03-O023"
+      ],
+      "route_candidate": "/mundara/uk/central-government/dhsc",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "NHS England",
+      "author_maturity": "deep partial; additional full-standard review priority",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O024",
+        "CG03-O025",
+        "CG03-O026"
+      ],
+      "route_candidate": "/mundara/uk/central-government/nhs-england",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Cabinet Office",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O027",
+        "CG03-O028"
+      ],
+      "route_candidate": "/mundara/uk/central-government/cabinet-office",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Department for Education",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O029"
+      ],
+      "route_candidate": "/mundara/uk/central-government/department-for-education",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Department for Energy Security and Net Zero",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O030",
+        "CG03-O031"
+      ],
+      "route_candidate": "/mundara/uk/central-government/desnz",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "HM Treasury",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O032"
+      ],
+      "route_candidate": "/mundara/uk/central-government/hm-treasury",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Ministry of Housing, Communities and Local Government",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O033",
+        "CG03-O034"
+      ],
+      "route_candidate": "/mundara/uk/central-government/mhclg",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Driver and Vehicle Licensing Agency",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O035",
+        "CG03-O036"
+      ],
+      "route_candidate": "/mundara/uk/central-government/dvla",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Environment Agency",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O037",
+        "CG03-O038"
+      ],
+      "route_candidate": "/mundara/uk/central-government/environment-agency",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Rural Payments Agency",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O039",
+        "CG03-O040"
+      ],
+      "route_candidate": "/mundara/uk/central-government/rural-payments-agency",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Companies House",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O041",
+        "CG03-O042"
+      ],
+      "route_candidate": "/mundara/uk/central-government/companies-house",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "National Highways",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O043",
+        "CG03-O044"
+      ],
+      "route_candidate": "/mundara/uk/central-government/national-highways",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Cafcass",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O045",
+        "CG03-O046"
+      ],
+      "route_candidate": "/mundara/uk/central-government/cafcass",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Acas",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O047",
+        "CG03-O048"
+      ],
+      "route_candidate": "/mundara/uk/central-government/acas",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Met Office",
+      "author_maturity": "deep partial; additional full-standard review priority",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O049",
+        "CG03-O050",
+        "CG03-O051",
+        "CG03-O058"
+      ],
+      "route_candidate": "/mundara/uk/central-government/met-office",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Government Commercial Agency / predecessor CCS",
+      "author_maturity": "deep partial non-route candidate",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O052",
+        "CG03-O053",
+        "CG03-O059"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "National Infrastructure and Service Transformation Authority",
+      "author_maturity": "partial non-route candidate",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O054",
+        "CG03-O055"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 3,
+      "name": "Former DSIT / DBT, successor MoG crosswalk",
+      "author_maturity": "historical role-only/held (not current profile)",
+      "dossier": "2026-12-27-wave-03-government-enterprise-gaps.json",
+      "observation_ids": [
+        "CG03-O056"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "National Grid",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-NG01",
+        "EN04-NG02"
+      ],
+      "route_candidate": "/mundara/uk/energy/national-grid",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "SSE",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-SSE01",
+        "EN04-SSE02",
+        "EN04-SSE03",
+        "EN04-SSE04",
+        "EN04-SSE05",
+        "EN04-SSE06"
+      ],
+      "route_candidate": "/mundara/uk/energy/sse",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "EDF Energy",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-EDF01",
+        "EN04-EDF02",
+        "EN04-EDF03",
+        "EN04-EDF04",
+        "EN04-EDF05",
+        "EN04-EDF06"
+      ],
+      "route_candidate": "/mundara/uk/energy/edf-energy",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Octopus Energy Group",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-OCT01",
+        "EN04-OCT02",
+        "EN04-OCT03",
+        "EN04-OCT04",
+        "EN04-OCT05"
+      ],
+      "route_candidate": "/mundara/uk/energy/octopus-energy",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "E.ON Next",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-EON01",
+        "EN04-EON02",
+        "EN04-EON03",
+        "EN04-EON04"
+      ],
+      "route_candidate": "/mundara/uk/energy/eon-next",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "NESO",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-NES01",
+        "EN04-NES02",
+        "EN04-NES03",
+        "EN04-NES04",
+        "EN04-NES05",
+        "EN04-NES06"
+      ],
+      "route_candidate": "/mundara/uk/energy/neso",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Scottish Power Transmission",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-SPT01"
+      ],
+      "route_candidate": "/mundara/uk/energy/scottish-power-transmission",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Centrica",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-CEN01",
+        "EN04-CEN02",
+        "EN04-CEN03"
+      ],
+      "route_candidate": "/mundara/uk/energy/centrica",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Electricity North West",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-ENW01",
+        "EN04-ENW02"
+      ],
+      "route_candidate": "/mundara/uk/energy/electricity-north-west",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Aggreko",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-AGG01"
+      ],
+      "route_candidate": "/mundara/uk/energy/aggreko",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "bp",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-SER03",
+        "EN04-BP01",
+        "EN04-BP02"
+      ],
+      "route_candidate": "/mundara/uk/energy/bp",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Ørsted",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-ORS01",
+        "EN04-ORS02",
+        "EN04-ORS03"
+      ],
+      "route_candidate": "/mundara/uk/energy/orsted",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Serica Energy",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-SER01",
+        "EN04-SER02",
+        "EN04-SER03",
+        "EN04-BP01",
+        "EN04-BP02"
+      ],
+      "route_candidate": "/mundara/uk/energy/serica-energy",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "National Gas",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-GAS01",
+        "EN04-GAS02",
+        "EN04-GAS03",
+        "EN04-GAS04"
+      ],
+      "route_candidate": "/mundara/uk/energy/national-gas",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Cadent",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-CAD01",
+        "EN04-CAD02",
+        "EN04-CAD03"
+      ],
+      "route_candidate": "/mundara/uk/energy/cadent",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "United Utilities",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-UU01",
+        "EN04-UU02",
+        "EN04-UU03",
+        "EN04-UU04"
+      ],
+      "route_candidate": "/mundara/uk/energy/united-utilities",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Ofgem",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-OFG01",
+        "EN04-OFG02"
+      ],
+      "route_candidate": "/mundara/uk/energy/ofgem",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Kraken",
+      "author_maturity": "non-route partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-OCT04",
+        "EN04-OCT05",
+        "EN04-EON01",
+        "EN04-EON02"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Field",
+      "author_maturity": "non-route partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-FIELD01",
+        "EN04-FIELD02"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "Smart DCC / DCC2 (identity boundary)",
+      "author_maturity": "non-route deep partial",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-DCC01",
+        "EN04-DCC02",
+        "EN04-DCC03",
+        "EN04-DCC04",
+        "EN04-DCC05"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 4,
+      "name": "OVO",
+      "author_maturity": "role-level crosswalk only",
+      "dossier": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "observation_ids": [
+        "EN04-EON03",
+        "EN04-EON04"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Arm Holdings",
+      "author_maturity": "deep partial; full-standard priority review, not complete",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-ARM01",
+        "TC5-ARM02",
+        "TC5-ARM03",
+        "TC5-ARM04",
+        "TC5-ARM05",
+        "TC5-ARM06",
+        "TC5-AWS03",
+        "TC5-UK01"
+      ],
+      "route_candidate": "/mundara/uk/technology/arm",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "NVIDIA",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-ARM04",
+        "TC5-NV01",
+        "TC5-NV02",
+        "TC5-NV03",
+        "TC5-NV04",
+        "TC5-NV05"
+      ],
+      "route_candidate": "/mundara/uk/technology/nvidia",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "AMD",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-AMD01",
+        "TC5-AMD02",
+        "TC5-AMD03",
+        "TC5-INT02"
+      ],
+      "route_candidate": "/mundara/uk/technology/amd",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Intel",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-INT01",
+        "TC5-INT02",
+        "TC5-INT03"
+      ],
+      "route_candidate": "/mundara/uk/technology/intel",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Amazon Web Services",
+      "author_maturity": "deep partial; full-standard priority review, not complete",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-AWS01",
+        "TC5-AWS02",
+        "TC5-AWS03",
+        "TC5-AWS04",
+        "TC5-AWS05",
+        "TC5-UK01",
+        "TP5-SN02"
+      ],
+      "route_candidate": "/mundara/uk/technology/aws",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Google Cloud",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-NV03",
+        "TC5-AWS05",
+        "TC5-GC01",
+        "TC5-GC02",
+        "TC5-GC03",
+        "TP5-OR02"
+      ],
+      "route_candidate": "/mundara/uk/technology/google-cloud",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Equinix",
+      "author_maturity": "deep partial; full-standard priority review, not complete",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-EQ01",
+        "TC5-EQ02",
+        "TC5-EQ03",
+        "TC5-EQ04"
+      ],
+      "route_candidate": "/mundara/uk/technology/equinix",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Telehouse",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-TH01",
+        "TC5-TH02",
+        "TC5-TH03",
+        "TC5-TH04"
+      ],
+      "route_candidate": "/mundara/uk/technology/telehouse",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Pulsant",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-PU01",
+        "TC5-PU02",
+        "TC5-PU03",
+        "TC5-PU04"
+      ],
+      "route_candidate": "/mundara/uk/technology/pulsant",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Fractile",
+      "author_maturity": "partial non-route research candidate",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-UK02",
+        "TC5-FR01",
+        "TC5-FR02"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "OLIX",
+      "author_maturity": "role-level non-route research candidate",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-UK02",
+        "TC5-OL01"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Lumai",
+      "author_maturity": "partial non-route research candidate",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-UK02",
+        "TC5-LUM01",
+        "TC5-LUM02"
+      ],
+      "route_candidate": null,
+      "route_status": "not matched; identity review",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Microsoft",
+      "author_maturity": "deep partial; priority full-standard investigation",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-NV03",
+        "TC5-AWS05",
+        "TP5-MS01",
+        "TP5-MS02",
+        "TP5-MS03",
+        "TP5-MS04",
+        "TP5-MS05",
+        "TP5-MS06",
+        "TP5-MS07",
+        "TP5-SN02"
+      ],
+      "route_candidate": "/mundara/uk/technology/microsoft",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "SAP SE",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-SAP01",
+        "TP5-SAP02",
+        "TP5-SAP03"
+      ],
+      "route_candidate": "/mundara/uk/technology/sap",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Oracle",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TC5-NV03",
+        "TC5-INT02",
+        "TP5-OR01",
+        "TP5-OR02",
+        "TP5-OR03",
+        "TP5-SN02"
+      ],
+      "route_candidate": "/mundara/uk/technology/oracle",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Salesforce",
+      "author_maturity": "deep partial with held UK programme/case claims",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-CRM01",
+        "TP5-CRM02",
+        "TP5-CRM06",
+        "TP5-CRM03",
+        "TP5-CRM05"
+      ],
+      "route_candidate": "/mundara/uk/technology/salesforce",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "ServiceNow",
+      "author_maturity": "deep partial; priority full-standard investigation",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-NOW01",
+        "TP5-NOW02",
+        "TP5-NOW03",
+        "TP5-NOW04"
+      ],
+      "route_candidate": "/mundara/uk/technology/servicenow",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Snowflake",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-CRM05",
+        "TP5-SN01",
+        "TP5-SN02",
+        "TP5-SN03"
+      ],
+      "route_candidate": "/mundara/uk/technology/snowflake",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Databricks",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-DBX01",
+        "TP5-DBX02",
+        "TP5-DBX03",
+        "TP5-DBX04",
+        "TP5-DBX05"
+      ],
+      "route_candidate": "/mundara/uk/technology/databricks",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Sage",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-SG01",
+        "TP5-SG02",
+        "TP5-SG03",
+        "TP5-SG04",
+        "TP5-SG05"
+      ],
+      "route_candidate": "/mundara/uk/technology/sage",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Darktrace",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TP5-DT01",
+        "TP5-DT02",
+        "TP5-DT03"
+      ],
+      "route_candidate": "/mundara/uk/technology/darktrace",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Sopra Steria",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O001",
+        "TS5-O002",
+        "TS5-O003",
+        "TS5-O004"
+      ],
+      "route_candidate": "/mundara/uk/technology/sopra-steria",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Accenture",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O005",
+        "TS5-O006",
+        "TS5-O007",
+        "TS5-O008"
+      ],
+      "route_candidate": "/mundara/uk/technology/accenture",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Capgemini",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O009",
+        "TS5-O010",
+        "TS5-O011"
+      ],
+      "route_candidate": "/mundara/uk/technology/capgemini",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Kainos",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O012",
+        "TS5-O013",
+        "TS5-O014",
+        "TS5-O015",
+        "TS5-O016",
+        "TS5-O017"
+      ],
+      "route_candidate": "/mundara/uk/technology/kainos",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Computacenter",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O018",
+        "TS5-O019",
+        "TS5-O020",
+        "TS5-O021"
+      ],
+      "route_candidate": "/mundara/uk/technology/computacenter",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Softcat",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O022",
+        "TS5-O023",
+        "TS5-O024",
+        "TS5-O025",
+        "TS5-O026"
+      ],
+      "route_candidate": "/mundara/uk/technology/softcat",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "IBM",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O027",
+        "TS5-O028"
+      ],
+      "route_candidate": "/mundara/uk/technology/ibm",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Version 1",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O029",
+        "TS5-O030",
+        "TS5-O031",
+        "TS5-O032",
+        "TS5-O033",
+        "TS5-O034"
+      ],
+      "route_candidate": "/mundara/uk/technology/version-1",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Equal Experts",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O035",
+        "TS5-O036"
+      ],
+      "route_candidate": "/mundara/uk/technology/equal-experts",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "NTT DATA",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O037",
+        "TS5-O038",
+        "TS5-O039"
+      ],
+      "route_candidate": "/mundara/uk/technology/ntt-data",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 5,
+      "name": "Node4",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-05-technology-enterprise-gaps.json",
+      "observation_ids": [
+        "TS5-O040",
+        "TS5-O041",
+        "TS5-O042"
+      ],
+      "route_candidate": "/mundara/uk/technology/node4",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "VodafoneThree",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O001",
+        "TEL6-O002",
+        "TEL6-O003",
+        "TEL6-O004",
+        "TEL6-O005",
+        "TEL6-O006",
+        "TEL6-O007",
+        "TEL6-O008",
+        "TEL6-O009",
+        "TEL6-O010",
+        "TEL6-O011",
+        "TEL6-O012",
+        "TEL6-O013",
+        "TEL6-O014",
+        "TEL6-O015"
+      ],
+      "route_candidate": "/mundara/uk/technology/vodafonethree",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "CityFibre",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O016",
+        "TEL6-O017",
+        "TEL6-O018",
+        "TEL6-O019",
+        "TEL6-O020",
+        "TEL6-O021",
+        "TEL6-O022",
+        "TEL6-O023",
+        "TEL6-O024",
+        "TEL6-O025",
+        "TEL6-O026",
+        "TEL6-O027",
+        "TEL6-O028",
+        "TEL6-O029",
+        "TEL6-O030",
+        "TEL6-O031",
+        "TEL6-O032"
+      ],
+      "route_candidate": "/mundara/uk/technology/cityfibre",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "BT Group",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O033",
+        "TEL6-O034",
+        "TEL6-O035",
+        "TEL6-O036",
+        "TEL6-O037",
+        "TEL6-O038",
+        "TEL6-O039",
+        "TEL6-O040",
+        "TEL6-O041"
+      ],
+      "route_candidate": "/mundara/uk/telecommunications/bt",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "Virgin Media O2",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O044",
+        "TEL6-O045",
+        "TEL6-O046",
+        "TEL6-O047",
+        "TEL6-O048",
+        "TEL6-O049",
+        "TEL6-O050",
+        "TEL6-O051"
+      ],
+      "route_candidate": "/mundara/uk/technology/virgin-media-o2",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "Cellnex UK",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O056",
+        "TEL6-O057",
+        "TEL6-O058",
+        "TEL6-O059",
+        "TEL6-O060"
+      ],
+      "route_candidate": "/mundara/uk/telecommunications/cellnex-uk",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "nexfibre",
+      "author_maturity": "deep partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O052",
+        "TEL6-O053",
+        "TEL6-O054",
+        "TEL6-O055"
+      ],
+      "route_candidate": "/mundara/uk/telecommunications/nexfibre",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "giffgaff",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O061",
+        "TEL6-O062"
+      ],
+      "route_candidate": "/mundara/uk/telecommunications/giffgaff",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "TalkTalk",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O063",
+        "TEL6-O064",
+        "TEL6-O065"
+      ],
+      "route_candidate": "/mundara/uk/telecommunications/talktalk",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    },
+    {
+      "wave": 6,
+      "name": "PlatformX Communications",
+      "author_maturity": "partial",
+      "dossier": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "observation_ids": [
+        "TEL6-O066",
+        "TEL6-O067",
+        "TEL6-O068"
+      ],
+      "route_candidate": "/mundara/uk/telecommunications/pxc",
+      "route_status": "exact historical P7.0 route pointer; not legal identity",
+      "owner_disposition": "review required; no maturity promotion"
+    }
+  ]
+}
