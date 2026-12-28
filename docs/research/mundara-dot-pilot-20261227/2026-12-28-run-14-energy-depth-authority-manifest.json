@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-28",
+  "run_index": 14,
+  "verified_main": "00fc830375dddd464a96946c6c344573afe9323d",
+  "expected_parent": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+  "pr_809": {
+    "head_sha": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+    "head": "codex/mundara-dot-pilot-20261227",
+    "base": "main",
+    "draft": true,
+    "state": "open",
+    "merged": false
+  },
+  "previous_run_completed": "2026-12-28T10:26:47.421335Z",
+  "repo_refs": [
+    {
+      "n": "contract",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "standard",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "doctrine",
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "root",
+      "path": "README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "AI",
+      "path": "CIOS-AI.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "ce768853335c2e8edb15f1d6077e767353487486",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "authority",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "schedules",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "models",
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "tech",
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "factual",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "experience",
+      "path": "docs/product/flora-experience/FLORA-Experience-Contract-v1.0.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "0d99bf4ff6d25b066c2b7d7eccc6e63f745c5419",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "delivery",
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "presentation",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "lloyds",
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "sourcepolicy",
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "lifecycle",
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "07bd044c49d41105fc21cc440cb21fd0f93f9e50",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p58",
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p59doc",
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "revisions",
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p59",
+      "path": "cios/applications/flora/mundara_p59_evidence.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p62doc",
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p58doc",
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p6doc",
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p61doc",
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p6evidence",
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p6tax",
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p61e",
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p61evidence",
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p6enterprise",
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "r2",
+      "path": "cios/applications/flora/mundara_r2.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "3933b6993f68d74a4989ab97a85dbdbda224821f",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "r2economics",
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "r2customers",
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "r2services",
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "r2platforms",
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p71",
+      "path": "docs/flora-runtime/mundara-p71/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "186a673d968f5c082d0d097b65b8053c34d2cb3c",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p70",
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "arch",
+      "path": "ARCHITECTURE.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "researchguide",
+      "path": "architecture/research/Commercial-Digital-Twin-Research-Agent-Guide.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "2fe098b72fba77dd3a5c92506b7ba8165d70f633",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "breadth",
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "r22",
+      "path": "cios/applications/flora/mundara_r22.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "f0a2e336df64bba67815fdd43d489eb7853a15d4",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p510",
+      "path": "cios/applications/flora/mundara_p510_evidence.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p510doc",
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "public",
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p71coverage",
+      "path": "cios/applications/flora/mundara_p71_coverage.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "514448bdd2d1b374bcadffdf6fa9d1fdd9d3d9bc",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p71trace",
+      "path": "docs/flora-runtime/mundara-p71/calibration-trace.json",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "d846eabf49d6bce9ce85ee8f736f2eaeb0f97896",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p62audit",
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p70profiles",
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "hfcontract",
+      "path": "architecture/specifications/industry-twins/High-Fidelity-Twin-Completeness-Contract.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "db79897a2aa7026e29246ddd0eff7c97cdabebf8",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "sectorplaybook",
+      "path": "docs/CBOK/Playbooks/SECTOR_PLAYBOOK_ENERGY.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "4bfc71a88579257b749d20ba9e5d83411081b484",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p62plan",
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p6experience",
+      "path": "cios/applications/flora/mundara_p6_experience.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "0034ca55dfd04c34fe143c0f1a9a627ec0e92d0b",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-economic-handoff.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-handoff.md",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "e007b51d480d8b0c21af2996b4d75fd466ca67e6",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-economic-reconciliation.json",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "198f4116ce59b0dad835c1bcf683caa3633f3228",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-enterprise-gaps.json",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "3543891a1c22012ee9d1573e426b9bd11d32c058",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-handover.md",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "207381cbaea966238669d14dfcba4ed871f61e1f",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-observations.json",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "6d28c103ff504d83e91eb6f8640210540e3148ef",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-retained-inventory.json",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "03e02db6dc98396c4fbef5b354394d5cd9fa0e0e",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-04-energy-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-04-energy-source-manifest.json",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "d3d75c8a6feabc6eef972c1fc839b6f0e000d018",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "README.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "92aedbe1c46eed8b618a8d4eeba5cfeb9ba150c3",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "wave-register.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "95ee05c4a2cf359a16c8e31d082165c973726d65",
+      "sha": "6dd35536c21f086b11ea7acc27220122ae011ef7",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p72",
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p72csv",
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p73",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p72snapshot",
+      "path": "docs/flora-runtime/mundara-p72/audit-snapshot.json",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p72visual",
+      "path": "docs/flora-runtime/mundara-p72/live-visual-sample.json",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p74readme",
+      "path": "docs/flora-runtime/groe-p74-p75/README.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p74commission",
+      "path": "docs/flora-runtime/groe-p74-p75/Codex-commission.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p74dot",
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    },
+    {
+      "n": "p74implementation",
+      "path": "docs/flora-runtime/groe-p74-p75/Implementation-01.md",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p74routes",
+      "path": "docs/flora-runtime/groe-p74-p75/Route-declarations.csv",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "e84a2ff8435bb4eb1ec87bb4b8ec09ade13a6a3d",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p73depth",
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "atlas",
+      "path": "cios/applications/flora/mundara_atlas.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "6c536cd13193a4e079ea8096a5b22d45487913dd",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p54",
+      "path": "cios/applications/flora/mundara_p54.py",
+      "ref": "00fc830375dddd464a96946c6c344573afe9323d",
+      "sha": "61df99f7a6af8581bbb500bf002795841c40eed0",
+      "method": "same immutable main ref; verified previous exact blob and re-read bytes",
+      "match": true
+    },
+    {
+      "n": "p73draft",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "method": "fresh exact ref lookup and byte hash match",
+      "match": true
+    }
+  ],
+  "context_pulls": [
+    {
+      "number": 808,
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c",
+      "base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+      "draft": false,
+      "state": "closed",
+      "merged": true,
+      "title": "Mundara P6 \u2014 Understanding the world of business"
+    },
+    {
+      "number": 816,
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7",
+      "base": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "draft": false,
+      "state": "closed",
+      "merged": true,
+      "title": "Groe P7.2 \u2014 Atlas map coverage, screen branding and benchmark audit"
+    },
+    {
+      "number": 817,
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "base": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "draft": true,
+      "state": "open",
+      "merged": false,
+      "title": "Mundara P7.3 \u2014 Banking and Aviation role-specific enterprise depth"
+    }
+  ],
+  "prior_paths": 107,
+  "scope_checked": true
+}

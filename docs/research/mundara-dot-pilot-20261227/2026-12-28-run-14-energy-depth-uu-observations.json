@@ -1,0 +1,3191 @@
+{
+  "run_index": 14,
+  "date": "2026-12-28",
+  "strand": "United Utilities",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D14-UU-01",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF p120/printed 118 group structure; p137/printed 135 signed legal identity"
+        },
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p193/printed 191 legal identity; p239/printed 237 A7"
+        }
+      ],
+      "observation": "The listed UUG plc (06559020) is ultimate parent; United Utilities PLC and United Utilities North West Limited are non-operating intermediate holdings; UUW Ltd (02366678) operates regulated North West water and wastewater. UUW owns UU Water Finance plc. UUG subsidiary list includes separate wholly owned energy-generation entities and United Utilities Bioresources Limited; Water Plus Group is 50% jointly controlled with Severn Trent rather than fully consolidated.",
+      "reporting_period": "2026-03-31 group/legal snapshot",
+      "scope": "UK group; distinct regulated company, financial entity and wholesale-retail JV; not separate pilot routes",
+      "metrics": [
+        {
+          "name": "UUW ownership",
+          "value": 100,
+          "unit": "%",
+          "basis": "directly from UUNW"
+        },
+        {
+          "name": "Water Plus Group ownership",
+          "value": 50,
+          "unit": "%",
+          "basis": "equity-accounted JV"
+        }
+      ],
+      "limitations": "Legacy/legal nature of business not official disjoint SIC output. No separate enterprise route or double-count of group and subsidiaries. Retained p510 water/wastewater role only context.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Entity hierarchy and dotted JV ownership; label legal and operating scope.",
+        "explanatory_wording": "The listed UUG plc (06559020) is ultimate parent; United Utilities PLC and United Utilities North West Limited are non-operating intermediate holdings; UUW Ltd (02366678) operates regulated North West water and wastewater. UUW owns UU Water Finance plc. UUG subsidiary list includes separate wholly owned energy-generation entities and United Utilities Bioresources Limited; Water Plus Group is 50% jointly controlled with Severn Trent rather than fully consolidated.",
+        "drill_down": "UUW p118 structure; group note A7; review canonical IDs",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "p510-united-utilities-role"
+      ],
+      "canonical_measure_key": "6382a4cb7233dc727987dbdd93c52a7b3e27de844eaaa8d159b167821635dc05",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF p120/printed 118 group structure; p137/printed 135 signed legal identity",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p193/printed 191 legal identity; p239/printed 237 A7",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Legacy/legal nature of business not official disjoint SIC output. No separate enterprise route or double-count of group and subsidiaries. Retained p510 water/wastewater role only context.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Entity hierarchy and dotted JV ownership; label legal and operating scope.",
+        "explanatory_wording": "The listed UUG plc (06559020) is ultimate parent; United Utilities PLC and United Utilities North West Limited are non-operating intermediate holdings; UUW Ltd (02366678) operates regulated North West water and wastewater. UUW owns UU Water Finance plc. UUG subsidiary list includes separate wholly owned energy-generation entities and United Utilities Bioresources Limited; Water Plus Group is 50% jointly controlled with Severn Trent rather than fully consolidated.",
+        "drill_down": "UUW p118 structure; group note A7; review canonical IDs",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-02",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-uufin",
+          "location": "PDF p1 registered number; p4/printed 3 principal activity; p13/printed 12 statement of financial position; p20/printed 19 notes 8–9"
+        }
+      ],
+      "observation": "UU Water Finance plc (09227416) raises debt and passes proceeds to immediate parent UUW on matching terms, guaranteed by UUW; group treasury manages risk. FY26/FY25 noncurrent borrowings £6,618.903m/£5,640.302m, current nil/£143.769m; total assets £6,728.897m/£5,875.899m. Management fee £50k each year; issuer reports no employees.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "Legal finance subsidiary, GBP thousands converted to GBP million, no physical production",
+      "metrics": [
+        {
+          "name": "noncurrent borrowings",
+          "value": [
+            6618.903,
+            5640.302
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "current borrowings",
+          "value": [
+            0,
+            143.769
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "total assets",
+          "value": [
+            6728.897,
+            5875.899
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "management fee",
+          "value": [
+            50000,
+            50000
+          ],
+          "unit": "GBP",
+          "basis": "intercompany fee"
+        }
+      ],
+      "limitations": "Do not add back-to-back legal debt to consolidated group; no new financial services enterprise or industry contribution.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Financing-company flow only: external funding→finance subsidiary→regulated entity; no geographic asset inference.",
+        "explanatory_wording": "UU Water Finance plc (09227416) raises debt and passes proceeds to immediate parent UUW on matching terms, guaranteed by UUW; group treasury manages risk. FY26/FY25 noncurrent borrowings £6,618.903m/£5,640.302m, current nil/£143.769m; total assets £6,728.897m/£5,875.899m. Management fee £50k each year; issuer reports no employees.",
+        "drill_down": "Standalone accounts principal activity and financial statement/guarantee note",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "3ef129be36544651c62fd812536976b9b7b6dff2a551ce876536ebe95333a270",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-uufin",
+          "identity": "DOT14-S-765ddfd1dc17ea82acaa",
+          "exact_locator": "PDF p1 registered number; p4/printed 3 principal activity; p13/printed 12 statement of financial position; p20/printed 19 notes 8–9",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not add back-to-back legal debt to consolidated group; no new financial services enterprise or industry contribution.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Financing-company flow only: external funding→finance subsidiary→regulated entity; no geographic asset inference.",
+        "explanatory_wording": "UU Water Finance plc (09227416) raises debt and passes proceeds to immediate parent UUW on matching terms, guaranteed by UUW; group treasury manages risk. FY26/FY25 noncurrent borrowings £6,618.903m/£5,640.302m, current nil/£143.769m; total assets £6,728.897m/£5,875.899m. Management fee £50k each year; issuer reports no employees.",
+        "drill_down": "Standalone accounts principal activity and financial statement/guarantee note",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-03",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p192/printed 190 consolidated income statement"
+        },
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF p136/printed 134 consolidated income statement"
+        },
+        {
+          "source_id": "D14-UU-S-uuw25",
+          "location": "PDF p141/printed 139 audited 2024 comparator"
+        }
+      ],
+      "observation": "Consolidated UUG FY26/FY25 revenue £2,616.3m/£2,145.2m; operating profit £1,099.4m/£631.5m; PBT £779.0m/£355.0m and PAT £586.8m/£264.7m. Separate UUW legal/group FY26/FY25/FY24 revenue £2,615.5m/£2,138.8m/£1,948.4m; operating profit £1,111.9m/£635.1m/£486.3m; PBT £768.3m/£332.0m/£135.1m; PAT £579.4m/£248.1m/£102.2m. Group FY26 revenue exceeds UUW £0.8m while its operating profit is £12.5m lower; difference is a derived residual, not an attributed segment.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31; FY24 archived audited comparator",
+      "scope": "Statutory GBP m, group versus UUW; separate audited bases",
+      "metrics": [
+        {
+          "name": "UUG revenue",
+          "value": [
+            2616.3,
+            2145.2
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUG operating profit",
+          "value": [
+            1099.4,
+            631.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUG PBT",
+          "value": [
+            779,
+            355
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUG PAT",
+          "value": [
+            586.8,
+            264.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW revenue FY26/FY25/FY24",
+          "value": [
+            2615.5,
+            2138.8,
+            1948.4
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW operating profit FY26/FY25/FY24",
+          "value": [
+            1111.9,
+            635.1,
+            486.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW PBT FY26/FY25/FY24",
+          "value": [
+            768.3,
+            332,
+            135.1
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW PAT FY26/FY25/FY24",
+          "value": [
+            579.4,
+            248.1,
+            102.2
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "FY results distinct from retained half year; no adding group and legal or equating turnover with GVA. UUW FY26 strategic APM table has conflicting endpoints, dealt with separately.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two separate annual statutory trend panels with perimeter labels; no derived sector shares.",
+        "explanatory_wording": "Consolidated UUG FY26/FY25 revenue £2,616.3m/£2,145.2m; operating profit £1,099.4m/£631.5m; PBT £779.0m/£355.0m and PAT £586.8m/£264.7m. Separate UUW legal/group FY26/FY25/FY24 revenue £2,615.5m/£2,138.8m/£1,948.4m; operating profit £1,111.9m/£635.1m/£486.3m; PBT £768.3m/£332.0m/£135.1m; PAT £579.4m/£248.1m/£102.2m. Group FY26 revenue exceeds UUW £0.8m while its operating profit is £12.5m lower; difference is a derived residual, not an attributed segment.",
+        "drill_down": "Signed statements; source cross-check and hold D14-UU-08",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "425fd9ec9f0c1573f8a94981658e011302a03bbe91da68ad48c54f9ab03c7ebf",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p192/printed 190 consolidated income statement",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF p136/printed 134 consolidated income statement",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-uuw25",
+          "identity": "DOT14-S-b0e4042f504eb1347bee",
+          "exact_locator": "PDF p141/printed 139 audited 2024 comparator",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "FY results distinct from retained half year; no adding group and legal or equating turnover with GVA. UUW FY26 strategic APM table has conflicting endpoints, dealt with separately.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two separate annual statutory trend panels with perimeter labels; no derived sector shares.",
+        "explanatory_wording": "Consolidated UUG FY26/FY25 revenue £2,616.3m/£2,145.2m; operating profit £1,099.4m/£631.5m; PBT £779.0m/£355.0m and PAT £586.8m/£264.7m. Separate UUW legal/group FY26/FY25/FY24 revenue £2,615.5m/£2,138.8m/£1,948.4m; operating profit £1,111.9m/£635.1m/£486.3m; PBT £768.3m/£332.0m/£135.1m; PAT £579.4m/£248.1m/£102.2m. Group FY26 revenue exceeds UUW £0.8m while its operating profit is £12.5m lower; difference is a derived residual, not an attributed segment.",
+        "drill_down": "Signed statements; source cross-check and hold D14-UU-08",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-04",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p201/printed 199 notes 1 and 2"
+        },
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF p144/printed 142 notes 1 and 2"
+        }
+      ],
+      "observation": "UUG and UUW each report one financial segment. All consolidated service revenue arises within UK; FY26/FY25 disclosed components are wholesale water £1,073.9m/£897.7m; wholesale wastewater £1,362.6m/£1,113.7m; household retail £136m/£90.5m, other UUG £43.8m/£43.3m versus UUW £43.0m/£36.9m. Sums reconcile independently to the two statutory totals.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "IFRS 15 UK service revenue disaggregations; wholesale and household retail are separate charge/service categories, not separate legal entities",
+      "metrics": [
+        {
+          "name": "Wholesale water revenue",
+          "value": [
+            1073.9,
+            897.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "Wholesale wastewater revenue",
+          "value": [
+            1362.6,
+            1113.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "Household retail revenue",
+          "value": [
+            136.0,
+            90.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUG other revenue",
+          "value": [
+            43.8,
+            43.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW other revenue",
+          "value": [
+            43,
+            36.9
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Revenue split is candidate operating role partition for P6.1, not separate SIC weights or direct UK GVA; do not allocate household retail across upstream production without an evidenced driver.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Stack each independently reconciled statutory revenue total with 4 categories, no GVA caption.",
+        "explanatory_wording": "UUG and UUW each report one financial segment. All consolidated service revenue arises within UK; FY26/FY25 disclosed components are wholesale water £1,073.9m/£897.7m; wholesale wastewater £1,362.6m/£1,113.7m; household retail £136m/£90.5m, other UUG £43.8m/£43.3m versus UUW £43.0m/£36.9m. Sums reconcile independently to the two statutory totals.",
+        "drill_down": "Notes 1/2 IFRS 15 and explicit reconciliation",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "dd2ea9a54682b95aa646f16210d7ec0b7f7bad3ce69eb291cc22e2260329f7be",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p201/printed 199 notes 1 and 2",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF p144/printed 142 notes 1 and 2",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Revenue split is candidate operating role partition for P6.1, not separate SIC weights or direct UK GVA; do not allocate household retail across upstream production without an evidenced driver.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Stack each independently reconciled statutory revenue total with 4 categories, no GVA caption.",
+        "explanatory_wording": "UUG and UUW each report one financial segment. All consolidated service revenue arises within UK; FY26/FY25 disclosed components are wholesale water £1,073.9m/£897.7m; wholesale wastewater £1,362.6m/£1,113.7m; household retail £136m/£90.5m, other UUG £43.8m/£43.3m versus UUW £43.0m/£36.9m. Sums reconcile independently to the two statutory totals.",
+        "drill_down": "Notes 1/2 IFRS 15 and explicit reconciliation",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-05",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF pp136,145/printed pp134,143 statutory income and operating costs"
+        },
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF pp192,202/printed pp190,200 statutory income and staffing/cost notes"
+        }
+      ],
+      "observation": "FY26/FY25 UUW statutory cost structure: staff expense £252.3m/£218.8m; other costs £702.5m/£625.3m; PPE depreciation £471.1m/£435.6m; amortisation £29.1m/£29.2m; IRE £38.1m/£191.1m; total £1,503.6m/£1,503.7m. Other costs include power £182.4m/£154.3m, materials £160.3m/£144.1m, hired/contracted services £147.0m/£133.5m, regulatory fees £53.4m/£44.8m.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW statutory accrued expenditure; selected cost series excluding unknown balance",
+      "metrics": [
+        {
+          "name": "staff costs",
+          "value": [
+            252.3,
+            218.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "other op costs",
+          "value": [
+            702.5,
+            625.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "PPE depreciation",
+          "value": [
+            471.1,
+            435.6
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "amortisation",
+          "value": [
+            29.1,
+            29.2
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "IRE expense",
+          "value": [
+            38.1,
+            191.1
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "total operating expenses",
+          "value": [
+            1503.6,
+            1503.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "power",
+          "value": [
+            182.4,
+            154.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "materials",
+          "value": [
+            160.3,
+            144.1
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "hired contracted services",
+          "value": [
+            147.0,
+            133.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "regulatory fees",
+          "value": [
+            53.4,
+            44.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "IRE policy change affects comparisons; note an expense reduction does not establish cash saving or improved productivity. Detail subset of other costs; never sum subset with parent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two-period expense waterfall plus subcategory panel; explicit IRE adjustment.",
+        "explanatory_wording": "FY26/FY25 UUW statutory cost structure: staff expense £252.3m/£218.8m; other costs £702.5m/£625.3m; PPE depreciation £471.1m/£435.6m; amortisation £29.1m/£29.2m; IRE £38.1m/£191.1m; total £1,503.6m/£1,503.7m. Other costs include power £182.4m/£154.3m, materials £160.3m/£144.1m, hired/contracted services £147.0m/£133.5m, regulatory fees £53.4m/£44.8m.",
+        "drill_down": "UUW statement + note 4; separate cost subclass",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "d6630a2e134fc42754179c98a20173e24bb8bc2e49e39d803b587e32af1909c5",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF pp136,145/printed pp134,143 statutory income and operating costs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF pp192,202/printed pp190,200 statutory income and staffing/cost notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "IRE policy change affects comparisons; note an expense reduction does not establish cash saving or improved productivity. Detail subset of other costs; never sum subset with parent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two-period expense waterfall plus subcategory panel; explicit IRE adjustment.",
+        "explanatory_wording": "FY26/FY25 UUW statutory cost structure: staff expense £252.3m/£218.8m; other costs £702.5m/£625.3m; PPE depreciation £471.1m/£435.6m; amortisation £29.1m/£29.2m; IRE £38.1m/£191.1m; total £1,503.6m/£1,503.7m. Other costs include power £182.4m/£154.3m, materials £160.3m/£144.1m, hired/contracted services £147.0m/£133.5m, regulatory fees £53.4m/£44.8m.",
+        "drill_down": "UUW statement + note 4; separate cost subclass",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-06",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF pp193,196/printed pp191,194 financial position and cash flow"
+        },
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF pp137,139/printed pp135,137 statements"
+        }
+      ],
+      "observation": "UUG FY26/FY25 operating cash flow £1,381.9m/£918.1m; PPE purchases £1,492.1m/£988.5m; assets £18,127.0m/£16,769.5m. UUW operating cash £1,373.7m/£903.7m; PPE purchases £1,492.2m/£987.9m; intangibles £42.8m/£9.4m; assets £17,764.2m/£16,441.8m; equity £1,761.3m/£1,414.6m; cash/deposits £1,556.3m/£1,485.9m at 31 March. UUW FY25 cash-flow closing cash equivalent £1,482.3m differs from financial position due to cash-equivalents definition, not forced.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "Statutory stocks at March year end and annual cash flows; group vs legal",
+      "metrics": [
+        {
+          "name": "UUG operating cash",
+          "value": [
+            1381.9,
+            918.1
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUG PPE purchases",
+          "value": [
+            1492.1,
+            988.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUG total assets",
+          "value": [
+            18127,
+            16769.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW operating cash",
+          "value": [
+            1373.7,
+            903.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW PPE purchases",
+          "value": [
+            1492.2,
+            987.9
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW intangibles purchases",
+          "value": [
+            42.8,
+            9.4
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW total assets",
+          "value": [
+            17764.2,
+            16441.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW equity",
+          "value": [
+            1761.3,
+            1414.6
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "UUW cash balance",
+          "value": [
+            1556.3,
+            1485.9
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Cash purchase vs capex deliverables vs totex, statutory assets vs RCV, and cash/deposit definitions differ. No sum of UUW and UUG.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Annual cash/investment comparison, stock values separate; drill into deposits/cash definition.",
+        "explanatory_wording": "UUG FY26/FY25 operating cash flow £1,381.9m/£918.1m; PPE purchases £1,492.1m/£988.5m; assets £18,127.0m/£16,769.5m. UUW operating cash £1,373.7m/£903.7m; PPE purchases £1,492.2m/£987.9m; intangibles £42.8m/£9.4m; assets £17,764.2m/£16,441.8m; equity £1,761.3m/£1,414.6m; cash/deposits £1,556.3m/£1,485.9m at 31 March. UUW FY25 cash-flow closing cash equivalent £1,482.3m differs from financial position due to cash-equivalents definition, not forced.",
+        "drill_down": "Group consolidated and UUW audited statements",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "bdc2983efc4f60512247e188328254ac9428842216c6c436449b29f14de3c844",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF pp193,196/printed pp191,194 financial position and cash flow",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF pp137,139/printed pp135,137 statements",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Cash purchase vs capex deliverables vs totex, statutory assets vs RCV, and cash/deposit definitions differ. No sum of UUW and UUG.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Annual cash/investment comparison, stock values separate; drill into deposits/cash definition.",
+        "explanatory_wording": "UUG FY26/FY25 operating cash flow £1,381.9m/£918.1m; PPE purchases £1,492.1m/£988.5m; assets £18,127.0m/£16,769.5m. UUW operating cash £1,373.7m/£903.7m; PPE purchases £1,492.2m/£987.9m; intangibles £42.8m/£9.4m; assets £17,764.2m/£16,441.8m; equity £1,761.3m/£1,414.6m; cash/deposits £1,556.3m/£1,485.9m at 31 March. UUW FY25 cash-flow closing cash equivalent £1,482.3m differs from financial position due to cash-equivalents definition, not forced.",
+        "drill_down": "Group consolidated and UUW audited statements",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-07",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF pp98–99/printed pp96–97 APM definitions and bridge"
+        }
+      ],
+      "observation": "UUG FY26 reported EBIT £1,099.4m minus £39.9m HS2 revenue = underlying £1,059.5m. FY25 reported £631.5m plus £2.3m Fleetwood outfall and £151.9m IRE capitalization pro forma = £785.7m; FY26 change in IRE accounting technique is not a realized physical saving. FY26 net finance £−315.8m minus £1.1m = £−316.9m underlying; FY25 £−265.7m −18.7m +23.1m = £−261.3m. FY26/FY25 underlying PBT £738m/£513.6m, PAT £730m/£513.3m. HS2 allowance collected in AMP8 is due to be returned via AMP9 revenue reductions.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUG issuer APM (FY25 comparative represented) vs statutory",
+      "metrics": [
+        {
+          "name": "FY26 HS2 adjustment",
+          "value": -39.9,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FY25 Fleetwood adjustment",
+          "value": 2.3,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FY25 IRE comparative adjustment",
+          "value": 151.9,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "underlying operating profit",
+          "value": [
+            1059.5,
+            785.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "underlying net finance expense",
+          "value": [
+            -316.9,
+            -261.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "underlying PBT",
+          "value": [
+            738.0,
+            513.6
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "underlying PAT",
+          "value": [
+            730.0,
+            513.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Management APM not IFRS; underlying series not cross-company comparable, avoid misreading 2025 comparative presentation as statutory restatement.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Reconciliation waterfall separated by annual period; bridge to actual and future HS2 allowance separately.",
+        "explanatory_wording": "UUG FY26 reported EBIT £1,099.4m minus £39.9m HS2 revenue = underlying £1,059.5m. FY25 reported £631.5m plus £2.3m Fleetwood outfall and £151.9m IRE capitalization pro forma = £785.7m; FY26 change in IRE accounting technique is not a realized physical saving. FY26 net finance £−315.8m minus £1.1m = £−316.9m underlying; FY25 £−265.7m −18.7m +23.1m = £−261.3m. FY26/FY25 underlying PBT £738m/£513.6m, PAT £730m/£513.3m. HS2 allowance collected in AMP8 is due to be returned via AMP9 revenue reductions.",
+        "drill_down": "APM table and definitions",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "95467200f921b5020eb651686c888193fe1e5cb9943ffe24d6e5b0369c080f40",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF pp98–99/printed pp96–97 APM definitions and bridge",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Management APM not IFRS; underlying series not cross-company comparable, avoid misreading 2025 comparative presentation as statutory restatement.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Reconciliation waterfall separated by annual period; bridge to actual and future HS2 allowance separately.",
+        "explanatory_wording": "UUG FY26 reported EBIT £1,099.4m minus £39.9m HS2 revenue = underlying £1,059.5m. FY25 reported £631.5m plus £2.3m Fleetwood outfall and £151.9m IRE capitalization pro forma = £785.7m; FY26 change in IRE accounting technique is not a realized physical saving. FY26 net finance £−315.8m minus £1.1m = £−316.9m underlying; FY25 £−265.7m −18.7m +23.1m = £−261.3m. FY26/FY25 underlying PBT £738m/£513.6m, PAT £730m/£513.3m. HS2 allowance collected in AMP8 is due to be returned via AMP9 revenue reductions.",
+        "drill_down": "APM table and definitions",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-08",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "source_revision_contradiction",
+      "novelty": "held_only",
+      "source_status": "held_only",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF p99/printed p97 APM table; p136/printed p134 signed statement"
+        },
+        {
+          "source_id": "D14-UU-S-uuw25",
+          "location": "PDF p101/printed p99 APM table; p141/printed p139 audited statement"
+        }
+      ],
+      "observation": "Conflict: UUW FY26 APM table gives reported EBIT £1,111.8m, signed income statement £1,111.9m. FY26 APM table prints FY25 PBT £322.0m; signed FY26 comparative and FY25 audited statement both report £332.0m. Its £480.6m underlying PBT reconciles arithmetically to 322.0 +154.2+4.4, not audited 332.0, which would give 490.6. FY25 original APM operating profit £637.4m differs from FY26 presented comparative £789.3m by £151.9m IRE methodology adjustment.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW statutory and APM revision contradiction",
+      "metrics": [
+        {
+          "name": "FY26 EBIT APM printed vs signed",
+          "value": [
+            1111.8,
+            1111.9
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FY25 PBT APM printed vs signed",
+          "value": [
+            322.0,
+            332.0
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FY25 underlying PBT printed",
+          "value": 480.6,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FY25 alternative arithmetic only",
+          "value": 490.6,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FY25 original and re-presented APM EBIT",
+          "value": [
+            637.4,
+            789.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "No correction or selection of a revised APM without source-owner clarification. Preserve signed statutory values separately; arithmetic alternative is diagnostic only and not issuer-reported.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No graphic for disputed underlying values; explicit conflict notice and separate statutory panel.",
+        "explanatory_wording": "Conflict: UUW FY26 APM table gives reported EBIT £1,111.8m, signed income statement £1,111.9m. FY26 APM table prints FY25 PBT £322.0m; signed FY26 comparative and FY25 audited statement both report £332.0m. Its £480.6m underlying PBT reconciles arithmetically to 322.0 +154.2+4.4, not audited 332.0, which would give 490.6. FY25 original APM operating profit £637.4m differs from FY26 presented comparative £789.3m by £151.9m IRE methodology adjustment.",
+        "drill_down": "Compare APM table to both signed statements; request owner correction",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "963138d4255c293f02c50a889afa5fbeccbec5137b2d7f32d6cf1765bbbee553",
+      "hold_boundary": "Disputed FY26 APM EBIT and FY25 PBT bridge; no release or silent correction.",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF p99/printed p97 APM table; p136/printed p134 signed statement",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-uuw25",
+          "identity": "DOT14-S-b0e4042f504eb1347bee",
+          "exact_locator": "PDF p101/printed p99 APM table; p141/printed p139 audited statement",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No correction or selection of a revised APM without source-owner clarification. Preserve signed statutory values separately; arithmetic alternative is diagnostic only and not issuer-reported.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No graphic for disputed underlying values; explicit conflict notice and separate statutory panel.",
+        "explanatory_wording": "Conflict: UUW FY26 APM table gives reported EBIT £1,111.8m, signed income statement £1,111.9m. FY26 APM table prints FY25 PBT £322.0m; signed FY26 comparative and FY25 audited statement both report £332.0m. Its £480.6m underlying PBT reconciles arithmetically to 322.0 +154.2+4.4, not audited 332.0, which would give 490.6. FY25 original APM operating profit £637.4m differs from FY26 presented comparative £789.3m by £151.9m IRE methodology adjustment.",
+        "drill_down": "Compare APM table to both signed statements; request owner correction",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D14-UU-09",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-hy27",
+          "location": "PDF pp10–11 revenue/operating profit explanation; p19 APM table"
+        }
+      ],
+      "observation": "H1 FY27 reported-to-underlying EBIT removes £20.5m HS2 and £34.6m HARP timing revenue. Prior FY26 H1 pro forma additionally removes £19.9m HS2. Exact bridge from the previously retained endpoints: 633.8−20.5−34.6=578.7; 561.5−19.9=541.6. HARP collection/cost phasing is separate from HS2 refunds. H1 FY27 net finance −£94.6m to underlying −£166.8m after −£72.2m fair-value adjustment; pro forma comparator adjusts FY25 change to index-linked debt estimation.",
+      "reporting_period": "Six months ended 2026-09-30 and same period 2025",
+      "scope": "UUG interim APM; exact prior uu revision, new adjustment fields only",
+      "metrics": [
+        {
+          "name": "HS2 FY27 half-year adjustment",
+          "value": -20.5,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "HARP FY27 half-year adjustment",
+          "value": -34.6,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "HS2 prior pro forma adjustment",
+          "value": -19.9,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "net finance FY27 reported/underlying",
+          "value": [
+            -94.6,
+            -166.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "fair value FY27 adjustment",
+          "value": -72.2,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Retained EN04-UU01 endpoints not recounted; timing revenues not new delivered infrastructure or cash expenditure.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Incremental APM bridge labels; exact prior headline retained not new.",
+        "explanatory_wording": "H1 FY27 reported-to-underlying EBIT removes £20.5m HS2 and £34.6m HARP timing revenue. Prior FY26 H1 pro forma additionally removes £19.9m HS2. Exact bridge from the previously retained endpoints: 633.8−20.5−34.6=578.7; 561.5−19.9=541.6. HARP collection/cost phasing is separate from HS2 refunds. H1 FY27 net finance −£94.6m to underlying −£166.8m after −£72.2m fair-value adjustment; pro forma comparator adjusts FY25 change to index-linked debt estimation.",
+        "drill_down": "Interim p19 APM notes, then annual FY26 APM",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-UU01"
+      ],
+      "canonical_measure_key": "83744dc51ff7b9a7c2a58a095d2b8cf9e0166dd21a763a6eb9c29c3de97f0f7e",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-hy27",
+          "identity": "DOT14-S-1e07c214105b6eeb529a",
+          "exact_locator": "PDF pp10–11 revenue/operating profit explanation; p19 APM table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Retained EN04-UU01 endpoints not recounted; timing revenues not new delivered infrastructure or cash expenditure.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Incremental APM bridge labels; exact prior headline retained not new.",
+        "explanatory_wording": "H1 FY27 reported-to-underlying EBIT removes £20.5m HS2 and £34.6m HARP timing revenue. Prior FY26 H1 pro forma additionally removes £19.9m HS2. Exact bridge from the previously retained endpoints: 633.8−20.5−34.6=578.7; 561.5−19.9=541.6. HARP collection/cost phasing is separate from HS2 refunds. H1 FY27 net finance −£94.6m to underlying −£166.8m after −£72.2m fair-value adjustment; pro forma comparator adjusts FY25 change to index-linked debt estimation.",
+        "drill_down": "Interim p19 APM notes, then annual FY26 APM",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-10",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p11/printed pp20–21 wholesale expenditure table and incentive mechanism"
+        }
+      ],
+      "observation": "UUW FY26 PR24 final-determination assumption converted to outturn prices versus actual totex: water resources £158m/£138m; water network plus £809m/£855m; wastewater network plus £1,480m/£1,253m; bioresources £177m/£199m; total £2,624m/£2,444m. Headline variance £−180m, issuer explains reprofiled delivery; over/underspends are subject to differentiated price-control cost sharing and final AMP reconciliation.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW appointed wholesale four price controls; regulatory totex in 2025/26 outturn prices; rounded table",
+      "metrics": [
+        {
+          "name": "FD/actual water resources",
+          "value": [
+            158,
+            138
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FD/actual water network plus",
+          "value": [
+            809,
+            855
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FD/actual wastewater network plus",
+          "value": [
+            1480,
+            1253
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FD/actual bioresources",
+          "value": [
+            177,
+            199
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "FD/actual total",
+          "value": [
+            2624,
+            2444
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "total actual minus FD",
+          "value": -180,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Not statutory cost/capex and not efficiency/outperformance or future customer saving. Individual actual rounded components sum £2,445m versus reported £2,444m; variance components −179m versus reported −180m. No forced reconciliation.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Separate 4 regulatory price-control matched bars; disclose rounding and no SIC equivalence.",
+        "explanatory_wording": "UUW FY26 PR24 final-determination assumption converted to outturn prices versus actual totex: water resources £158m/£138m; water network plus £809m/£855m; wastewater network plus £1,480m/£1,253m; bioresources £177m/£199m; total £2,624m/£2,444m. Headline variance £−180m, issuer explains reprofiled delivery; over/underspends are subject to differentiated price-control cost sharing and final AMP reconciliation.",
+        "drill_down": "APR spread p11 and reconciled regulated table basis",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "9501634444de0ae509a1585fa9636daa907acb69f52d11efd62273791f206f98",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p11/printed pp20–21 wholesale expenditure table and incentive mechanism",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not statutory cost/capex and not efficiency/outperformance or future customer saving. Individual actual rounded components sum £2,445m versus reported £2,444m; variance components −179m versus reported −180m. No forced reconciliation.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Separate 4 regulatory price-control matched bars; disclose rounding and no SIC equivalence.",
+        "explanatory_wording": "UUW FY26 PR24 final-determination assumption converted to outturn prices versus actual totex: water resources £158m/£138m; water network plus £809m/£855m; wastewater network plus £1,480m/£1,253m; bioresources £177m/£199m; total £2,624m/£2,444m. Headline variance £−180m, issuer explains reprofiled delivery; over/underspends are subject to differentiated price-control cost sharing and final AMP reconciliation.",
+        "drill_down": "APR spread p11 and reconciled regulated table basis",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-11",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p66/printed pp130–131 additional Table 1A narrative, RAG 1A bridge; p65/printed pp128–129 explanation"
+        }
+      ],
+      "observation": "UUW APR statutory-to-regulatory PBT net adjustment £−32.465m: reported adjustments include revenue recognition £+9.401m, innovation fund £+12.794m, water efficiency fund +£3.003m, capitalization of borrowing costs −£57.663m. Statutory-to-RAG net asset adjustment −£387.662m, including −£582.165m borrowing-cost capitalization, +£49.180m revenue recognition, +£55.062m funds, +£90.765m deferred tax and −£0.503m other. RAG borrowings £12,010.610m notional from IFRS £11,644.450m carrying value using valuation/bond discount and accrued-interest changes.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW statutory IFRS to regulatory RAG reconciliation, exact GBP m as reported",
+      "metrics": [
+        {
+          "name": "PBT net adjustment",
+          "value": -32.465,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "PBT revenue recognition",
+          "value": 9.401,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "PBT innovation fund",
+          "value": 12.794,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "PBT water efficiency fund",
+          "value": 3.003,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "PBT borrowing cost adjustment",
+          "value": -57.663,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "net assets adjustment",
+          "value": -387.662,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "regulatory borrowings",
+          "value": [
+            11644.45,
+            12010.61
+          ],
+          "unit": "GBP million",
+          "basis": "IFRS/RAG notional"
+        }
+      ],
+      "limitations": "Regulatory reporting reclassifies timing and measurement; no aggregating with statutory amounts. Table narrative is additional unaudited information; source-owner review necessary.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Signed adjustments waterfall, label RAG versus IFRS; no new economic market share.",
+        "explanatory_wording": "UUW APR statutory-to-regulatory PBT net adjustment £−32.465m: reported adjustments include revenue recognition £+9.401m, innovation fund £+12.794m, water efficiency fund +£3.003m, capitalization of borrowing costs −£57.663m. Statutory-to-RAG net asset adjustment −£387.662m, including −£582.165m borrowing-cost capitalization, +£49.180m revenue recognition, +£55.062m funds, +£90.765m deferred tax and −£0.503m other. RAG borrowings £12,010.610m notional from IFRS £11,644.450m carrying value using valuation/bond discount and accrued-interest changes.",
+        "drill_down": "APR 1A/1C/1E statutory-to-RAG detailed bridge",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "fd158ac8d9af742e5fee7c021cb8eb48003c1ab11e89e61f161d61057f5439e8",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p66/printed pp130–131 additional Table 1A narrative, RAG 1A bridge; p65/printed pp128–129 explanation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Regulatory reporting reclassifies timing and measurement; no aggregating with statutory amounts. Table narrative is additional unaudited information; source-owner review necessary.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Signed adjustments waterfall, label RAG versus IFRS; no new economic market share.",
+        "explanatory_wording": "UUW APR statutory-to-regulatory PBT net adjustment £−32.465m: reported adjustments include revenue recognition £+9.401m, innovation fund £+12.794m, water efficiency fund +£3.003m, capitalization of borrowing costs −£57.663m. Statutory-to-RAG net asset adjustment −£387.662m, including −£582.165m borrowing-cost capitalization, +£49.180m revenue recognition, +£55.062m funds, +£90.765m deferred tax and −£0.503m other. RAG borrowings £12,010.610m notional from IFRS £11,644.450m carrying value using valuation/bond discount and accrued-interest changes.",
+        "drill_down": "APR 1A/1C/1E statutory-to-RAG detailed bridge",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-12",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p68/printed pp134–135 Table 2A recharge analysis and Table 2C cost analysis retail"
+        }
+      ],
+      "observation": "FY26/FY25 residential retail cost-to-serve drivers: customer services £34.1m/£26.2m, debt management £15.3m/£13.8m, doubtful debt £73.6m/£60.8m, meter reading £4.2m/£3.8m, other opex £17.6m/£16.7m, opex excluding third party £144.9m/£121.4m. Total retail costs excluding third-party and pension deficit repair £152.1m/£129.8m; debt write-offs separate £54.1m/£46.9m. Principal-use recharges between regulatory price controls £17.7m/£17.6m with net total nil.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW household retail RAG cost activity; recharge internal; rounded rows",
+      "metrics": [
+        {
+          "name": "customer service",
+          "value": [
+            34.1,
+            26.2
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "debt management",
+          "value": [
+            15.3,
+            13.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "doubtful debts",
+          "value": [
+            73.6,
+            60.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "meter reading",
+          "value": [
+            4.2,
+            3.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "other opex",
+          "value": [
+            17.6,
+            16.7
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "opex excluding third parties",
+          "value": [
+            144.9,
+            121.4
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "retail costs excluding third party and pension",
+          "value": [
+            152.1,
+            129.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "debt write-offs",
+          "value": [
+            54.1,
+            46.9
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "gross principal-use recharges",
+          "value": [
+            17.7,
+            17.6
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "No external sales or direct GVA inference from internal charges. Doubtful debt charge and write-offs separate; rounded subtotal may not exactly sum.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Retail process-cost breakdown and internal-charge elimination.",
+        "explanatory_wording": "FY26/FY25 residential retail cost-to-serve drivers: customer services £34.1m/£26.2m, debt management £15.3m/£13.8m, doubtful debt £73.6m/£60.8m, meter reading £4.2m/£3.8m, other opex £17.6m/£16.7m, opex excluding third party £144.9m/£121.4m. Total retail costs excluding third-party and pension deficit repair £152.1m/£129.8m; debt write-offs separate £54.1m/£46.9m. Principal-use recharges between regulatory price controls £17.7m/£17.6m with net total nil.",
+        "drill_down": "APR Table 2A/2C additional narrative",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "0291b657b15fdb9ff1db5efaa0a687c9ae6d466965ed058a4e6feba3a62257ff",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p68/printed pp134–135 Table 2A recharge analysis and Table 2C cost analysis retail",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No external sales or direct GVA inference from internal charges. Doubtful debt charge and write-offs separate; rounded subtotal may not exactly sum.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Retail process-cost breakdown and internal-charge elimination.",
+        "explanatory_wording": "FY26/FY25 residential retail cost-to-serve drivers: customer services £34.1m/£26.2m, debt management £15.3m/£13.8m, doubtful debt £73.6m/£60.8m, meter reading £4.2m/£3.8m, other opex £17.6m/£16.7m, opex excluding third party £144.9m/£121.4m. Total retail costs excluding third-party and pension deficit repair £152.1m/£129.8m; debt write-offs separate £54.1m/£46.9m. Principal-use recharges between regulatory price controls £17.7m/£17.6m with net total nil.",
+        "drill_down": "APR Table 2A/2C additional narrative",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-13",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p19/printed pp36–37 RCV/Net debt/Gearing and RoRE charts; p12/printed pp22–23 performance table"
+        }
+      ],
+      "observation": "UUW regulatory RCV per Ofwat £16,487m/£15,020m/£13,969m as at March26/25/24, regulatory net debt £10,454m/£9,889m/£9,357m; regulatory gearing 63.4%/65.8%/67.0%. This differs from group gearing and issuer adjusted UUW RCV retained EN04-UU02. APR ring-fence addresses UUW standalone resilience irrespective of parent group actions.",
+      "reporting_period": "As at March 2026, 2025, 2024",
+      "scope": "UUW regulatory RAG balance, Ofwat RCV and regulatory debt stock",
+      "metrics": [
+        {
+          "name": "RCV March26/25/24",
+          "value": [
+            16487,
+            15020,
+            13969
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "regulatory debt",
+          "value": [
+            10454,
+            9889,
+            9357
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "gearing",
+          "value": [
+            63.4,
+            65.8,
+            67.0
+          ],
+          "unit": "%",
+          "basis": "regulatory gearing"
+        }
+      ],
+      "limitations": "Do not replace EN04-UU02 adjusted UU Water RCV or consolidated debt; exact basis label and separate traceable stocks.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Regulatory stock history paired debt and RCV; separate group stock charts.",
+        "explanatory_wording": "UUW regulatory RCV per Ofwat £16,487m/£15,020m/£13,969m as at March26/25/24, regulatory net debt £10,454m/£9,889m/£9,357m; regulatory gearing 63.4%/65.8%/67.0%. This differs from group gearing and issuer adjusted UUW RCV retained EN04-UU02. APR ring-fence addresses UUW standalone resilience irrespective of parent group actions.",
+        "drill_down": "APR RCV/debt chart, ring-fence and stock date",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-UU02"
+      ],
+      "canonical_measure_key": "12ac3619b44a0c4ca61bfd35b2b6314ec278d47908bf099f8e98ad1e09da91d4",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p19/printed pp36–37 RCV/Net debt/Gearing and RoRE charts; p12/printed pp22–23 performance table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not replace EN04-UU02 adjusted UU Water RCV or consolidated debt; exact basis label and separate traceable stocks.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Regulatory stock history paired debt and RCV; separate group stock charts.",
+        "explanatory_wording": "UUW regulatory RCV per Ofwat £16,487m/£15,020m/£13,969m as at March26/25/24, regulatory net debt £10,454m/£9,889m/£9,357m; regulatory gearing 63.4%/65.8%/67.0%. This differs from group gearing and issuer adjusted UUW RCV retained EN04-UU02. APR ring-fence addresses UUW standalone resilience irrespective of parent group actions.",
+        "drill_down": "APR RCV/debt chart, ring-fence and stock date",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-14",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact_with_explicit_conflict",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p13/printed pp24–25 Table 1F financial flow summary; p65/printed pp128–129 actual returns table"
+        }
+      ],
+      "observation": "Detailed APR table reports notional real RoRE 7.52% FY26 vs 1.05% FY25, against base 5.24% and 4.03%; FY26 actual equity basis return 9.43% before 3.45% indexation and −0.27% voluntary sharing, yielding 12.61% total shareholder return; dividends 4.27%, retained 8.34%. FY26 actual-equity bridge comprises base +5.24%, gearing +0.61, financing +4.61, totex −0.15, ODIs −0.71, retail −0.28, PCD +0.02, other +0.09. Detailed table conflicts with exec summary 6.1%; separate held group.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW regulatory returns, notional and actual-equity bases explicit; no render until contradiction reviewed",
+      "metrics": [
+        {
+          "name": "detailed notional real RoRE",
+          "value": [
+            7.52,
+            1.05
+          ],
+          "unit": "%",
+          "basis": "APR table 1F.19"
+        },
+        {
+          "name": "base return",
+          "value": [
+            5.24,
+            4.03
+          ],
+          "unit": "%",
+          "basis": "notional"
+        },
+        {
+          "name": "actual pre-indexation RoRE",
+          "value": 9.43,
+          "unit": "%",
+          "basis": "actual equity"
+        },
+        {
+          "name": "total shareholder return",
+          "value": 12.61,
+          "unit": "%",
+          "basis": "actual equity nominal"
+        },
+        {
+          "name": "dividend distribution",
+          "value": 4.27,
+          "unit": "%",
+          "basis": "actual equity"
+        },
+        {
+          "name": "retained return",
+          "value": 8.34,
+          "unit": "%",
+          "basis": "actual equity"
+        }
+      ],
+      "limitations": "Detailed reported table is evidence of the disclosure, not certified return or reconciliation of conflicting narrative. FY26 actual return not directly comparable to listed-company shareholder TSR or profit margin. No chart pending contradiction.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Detailed return bridge candidate only; hold rendering until summary vs table confirmed.",
+        "explanatory_wording": "Detailed APR table reports notional real RoRE 7.52% FY26 vs 1.05% FY25, against base 5.24% and 4.03%; FY26 actual equity basis return 9.43% before 3.45% indexation and −0.27% voluntary sharing, yielding 12.61% total shareholder return; dividends 4.27%, retained 8.34%. FY26 actual-equity bridge comprises base +5.24%, gearing +0.61, financing +4.61, totex −0.15, ODIs −0.71, retail −0.28, PCD +0.02, other +0.09. Detailed table conflicts with exec summary 6.1%; separate held group.",
+        "drill_down": "APR Table 1F and supplementary actual-equity return lines",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "c1d2e516ac38998e6b580ae5aa8ee5bf7339ca688624284b69d4a2f0fb0b2387",
+      "hold_boundary": "Detailed APR table is evidence of disclosure only, not accepted return. Contradictory executive summary D14-UU-15 remains held; no chart or selected value pending owner resolution.",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p13/printed pp24–25 Table 1F financial flow summary; p65/printed pp128–129 actual returns table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Detailed reported table is evidence of the disclosure, not certified return or reconciliation of conflicting narrative. FY26 actual return not directly comparable to listed-company shareholder TSR or profit margin. No chart pending contradiction.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Detailed return bridge candidate only; hold rendering until summary vs table confirmed.",
+        "explanatory_wording": "Detailed APR table reports notional real RoRE 7.52% FY26 vs 1.05% FY25, against base 5.24% and 4.03%; FY26 actual equity basis return 9.43% before 3.45% indexation and −0.27% voluntary sharing, yielding 12.61% total shareholder return; dividends 4.27%, retained 8.34%. FY26 actual-equity bridge comprises base +5.24%, gearing +0.61, financing +4.61, totex −0.15, ODIs −0.71, retail −0.28, PCD +0.02, other +0.09. Detailed table conflicts with exec summary 6.1%; separate held group.",
+        "drill_down": "APR Table 1F and supplementary actual-equity return lines",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D14-UU-15",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "multi-period economics and reconciliations",
+      "classification": "source_revision_contradiction",
+      "novelty": "held_only",
+      "source_status": "held_only",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p10/printed pp18–19 executive summary; p13/printed pp24–25 detailed return narrative; p19/printed pp36–37 chart"
+        }
+      ],
+      "observation": "APR executive summary says RoRE 6.1%, base 4.0%, outperformance 2.1%; detailed 2025/26 table states 7.52% and base 5.24%, and detailed narrative says 6.1% was AMP7 average. The summary may refer to another period but does not label this clearly. Preserve both without substituting a presumed typo.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "Conflicting issuer APR narrative vs detailed return table",
+      "metrics": [
+        {
+          "name": "summary vs detailed RoRE",
+          "value": [
+            6.1,
+            7.52
+          ],
+          "unit": "%",
+          "basis": "disclosed bases / discrepancy not reconciliation"
+        }
+      ],
+      "limitations": "No selection, score or chart pending exact owner review/confirmation of correct revision; table values preserved as disclosure only.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Explicit contradiction note, no plotted return.",
+        "explanatory_wording": "APR executive summary says RoRE 6.1%, base 4.0%, outperformance 2.1%; detailed 2025/26 table states 7.52% and base 5.24%, and detailed narrative says 6.1% was AMP7 average. The summary may refer to another period but does not label this clearly. Preserve both without substituting a presumed typo.",
+        "drill_down": "APR exec summary and detailed Table 1F",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "c222082596830f4a1e2e920dd2563d91a3a77b1756771c31d2611be1492e90f8",
+      "hold_boundary": "RoRE label and headline contradiction; detailed table candidate not renderable before resolution.",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p10/printed pp18–19 executive summary; p13/printed pp24–25 detailed return narrative; p19/printed pp36–37 chart",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No selection, score or chart pending exact owner review/confirmation of correct revision; table values preserved as disclosure only.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Explicit contradiction note, no plotted return.",
+        "explanatory_wording": "APR executive summary says RoRE 6.1%, base 4.0%, outperformance 2.1%; detailed 2025/26 table states 7.52% and base 5.24%, and detailed narrative says 6.1% was AMP7 average. The summary may refer to another period but does not label this clearly. Preserve both without substituting a presumed typo.",
+        "drill_down": "APR exec summary and detailed Table 1F",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D14-UU-16",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p9/printed p7 Our core activities"
+        },
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p11/printed pp20–21 wholesale and retail controls"
+        }
+      ],
+      "observation": "Operating flow begins with raw water from lakes, rivers, boreholes and reservoirs; catchment management covers over 56,000 hectares. At FY26 reporting water treatment uses 96 works, 43,000 km network and delivers 1.8bn litres per day to around eight million people and businesses; wastewater network exceeds 79,000 km, 54% also conveys rainwater, leading to 583 treatment works. Sewage sludge digestion treats more than 200,000 dry tonnes annually, produces biogas for energy and biosolids used as fertiliser. Household service via meters, billing, account and efficiency support, telephone/social/live chat; the wholesale company exited competitive non-household retail in 2017 and Water Plus JV remains distinct.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "Physical operating-disclosure snapshot North West; service stock and daily/annual rates; no common denominator",
+      "metrics": [
+        {
+          "name": "catchment land",
+          "value": 56000,
+          "unit": "hectares",
+          "basis": "over"
+        },
+        {
+          "name": "water treatment works",
+          "value": 96,
+          "unit": "works",
+          "basis": "stock"
+        },
+        {
+          "name": "water pipes",
+          "value": 43000,
+          "unit": "km",
+          "basis": "stock"
+        },
+        {
+          "name": "drinking water daily",
+          "value": 1.8,
+          "unit": "billion litres/day",
+          "basis": "reported rate"
+        },
+        {
+          "name": "population served",
+          "value": 8,
+          "unit": "million people/businesses",
+          "basis": "approximate"
+        },
+        {
+          "name": "wastewater pipes",
+          "value": 79000,
+          "unit": "km",
+          "basis": "over"
+        },
+        {
+          "name": "rainwater carrying share",
+          "value": 54,
+          "unit": "%",
+          "basis": "of wastewater network"
+        },
+        {
+          "name": "wastewater treatment works",
+          "value": 583,
+          "unit": "works",
+          "basis": "stock"
+        },
+        {
+          "name": "sludge processed",
+          "value": 200000,
+          "unit": "dry tonnes/year",
+          "basis": "over"
+        }
+      ],
+      "limitations": "Service-flow connections not supply contracts or economic shares; bioresources physical chain only, distinct from historic procurement claims parent researched. No counted inferred downstream energy output.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role-to-role process flow with separate physical units; no proportional Sankey across incomparable flow units.",
+        "explanatory_wording": "Operating flow begins with raw water from lakes, rivers, boreholes and reservoirs; catchment management covers over 56,000 hectares. At FY26 reporting water treatment uses 96 works, 43,000 km network and delivers 1.8bn litres per day to around eight million people and businesses; wastewater network exceeds 79,000 km, 54% also conveys rainwater, leading to 583 treatment works. Sewage sludge digestion treats more than 200,000 dry tonnes annually, produces biogas for energy and biosolids used as fertiliser. Household service via meters, billing, account and efficiency support, telephone/social/live chat; the wholesale company exited competitive non-household retail in 2017 and Water Plus JV remains distinct.",
+        "drill_down": "FY26 model p7; regulatory controls and retail market",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "bee68dc5f206b63832c517585efb96dea0c36b624759f9f1a633525d9c974212",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p9/printed p7 Our core activities",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p11/printed pp20–21 wholesale and retail controls",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Service-flow connections not supply contracts or economic shares; bioresources physical chain only, distinct from historic procurement claims parent researched. No counted inferred downstream energy output.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role-to-role process flow with separate physical units; no proportional Sankey across incomparable flow units.",
+        "explanatory_wording": "Operating flow begins with raw water from lakes, rivers, boreholes and reservoirs; catchment management covers over 56,000 hectares. At FY26 reporting water treatment uses 96 works, 43,000 km network and delivers 1.8bn litres per day to around eight million people and businesses; wastewater network exceeds 79,000 km, 54% also conveys rainwater, leading to 583 treatment works. Sewage sludge digestion treats more than 200,000 dry tonnes annually, produces biogas for energy and biosolids used as fertiliser. Household service via meters, billing, account and efficiency support, telephone/social/live chat; the wholesale company exited competitive non-household retail in 2017 and Water Plus JV remains distinct.",
+        "drill_down": "FY26 model p7; regulatory controls and retail market",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-17",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p202/printed p200 note 3 and operating cost table"
+        }
+      ],
+      "observation": "Average group staff headcount in FY26/FY25 6,807/6,203; total staff costs £542.2m/£451.5m, charged to regulatory capital and other areas £281.3m/£227.4m, staff costs in income statement £260.9m/£224.1m. The bridge ties gross staff to operating charge, not externally purchased labour.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUG consolidated; average number of employed staff; not recorded as FTE in this locator",
+      "metrics": [
+        {
+          "name": "average staff",
+          "value": [
+            6807,
+            6203
+          ],
+          "unit": "persons",
+          "basis": "average over year"
+        },
+        {
+          "name": "gross staff costs",
+          "value": [
+            542.2,
+            451.5
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "allocated to other areas",
+          "value": [
+            281.3,
+            227.4
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "operating staff costs",
+          "value": [
+            260.9,
+            224.1
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "No productivity or average pay inference; nonpermanent wages and group personnel scope differ from legal employment.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two annual staff counts and gross-to-expensed bridge.",
+        "explanatory_wording": "Average group staff headcount in FY26/FY25 6,807/6,203; total staff costs £542.2m/£451.5m, charged to regulatory capital and other areas £281.3m/£227.4m, staff costs in income statement £260.9m/£224.1m. The bridge ties gross staff to operating charge, not externally purchased labour.",
+        "drill_down": "Note 3 and allocated capital/staff methodology",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "178f4ff2db7952576fec6afb2308cea4265a056d6feea12ec2fef3856982a68c",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p202/printed p200 note 3 and operating cost table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No productivity or average pay inference; nonpermanent wages and group personnel scope differ from legal employment.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two annual staff counts and gross-to-expensed bridge.",
+        "explanatory_wording": "Average group staff headcount in FY26/FY25 6,807/6,203; total staff costs £542.2m/£451.5m, charged to regulatory capital and other areas £281.3m/£227.4m, staff costs in income statement £260.9m/£224.1m. The bridge ties gross staff to operating charge, not externally purchased labour.",
+        "drill_down": "Note 3 and allocated capital/staff methodology",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-18",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p68/printed pp134–135 Table 2C and customer support narrative"
+        }
+      ],
+      "observation": "Around 330,000 customers were receiving discounted social tariffs during FY26, total discount £68.2m; company £15.2m and other residential customers £53m fund it. Around 45,000 customers benefited from payment matching programme. United Utilities PLC charitable trust funding £3.8m includes £2.8m arrears assistance; do not combine these customer groups or payment mechanisms without overlap information.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW residential affordability support, approximate programme population and nominal funding",
+      "metrics": [
+        {
+          "name": "social tariff recipients",
+          "value": 330000,
+          "unit": "customers",
+          "basis": "around"
+        },
+        {
+          "name": "social tariff discounts",
+          "value": 68.2,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "company funded discount",
+          "value": 15.2,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "cross-subsidy from residential customers",
+          "value": 53,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "payment matching recipients",
+          "value": 45000,
+          "unit": "customers",
+          "basis": "around"
+        },
+        {
+          "name": "UU PLC trust funding",
+          "value": 3.8,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "arrears support subset",
+          "value": 2.8,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Counts may overlap and are programme-reported; trust money not additive to same discount. No named households or demand intent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Funding mechanism stacked bar for tariff discount, separate programme counts.",
+        "explanatory_wording": "Around 330,000 customers were receiving discounted social tariffs during FY26, total discount £68.2m; company £15.2m and other residential customers £53m fund it. Around 45,000 customers benefited from payment matching programme. United Utilities PLC charitable trust funding £3.8m includes £2.8m arrears assistance; do not combine these customer groups or payment mechanisms without overlap information.",
+        "drill_down": "APR affordability and debt section",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "7d0b35d36473df5a002b1b42aa32d705b62fb098e8f014c31be5ab2e772cce69",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p68/printed pp134–135 Table 2C and customer support narrative",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Counts may overlap and are programme-reported; trust money not additive to same discount. No named households or demand intent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Funding mechanism stacked bar for tariff discount, separate programme counts.",
+        "explanatory_wording": "Around 330,000 customers were receiving discounted social tariffs during FY26, total discount £68.2m; company £15.2m and other residential customers £53m fund it. Around 45,000 customers benefited from payment matching programme. United Utilities PLC charitable trust funding £3.8m includes £2.8m arrears assistance; do not combine these customer groups or payment mechanisms without overlap information.",
+        "drill_down": "APR affordability and debt section",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-19",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "leadership and accountability",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-exec",
+          "location": "Named executive biographies (live roster at retrieval)"
+        },
+        {
+          "source_id": "D14-UU-S-board",
+          "location": "Board member biographies (live roster)"
+        },
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF pp104–105/printed pp102–103 directors; pp112–113/printed pp110–111 governance"
+        }
+      ],
+      "observation": "Current disclosed executive remits: Louise Beardmore CEO since Mar23, Phil Aspin CFO since Jul20, Matt Hemmings COO since Sep24 (water, wastewater, bioresources); James Bullock Regulation & Compliance (price reviews); Mike Gauterin Customer Services & Technology; Jo Harrison Asset Management (25-year plans and catchments); Neil Gillespie Transformation/Strategic Programmes (HARP, innovation, data); Jane Simpson Commercial/Engineering/Capital Delivery (appointed 2023); Adrienne McFarland People & H&S; Simon Gardiner General Counsel/Company Secretary. Sir David Higgins chaired FY26 board. Group governance assigns committee oversight in addition to named executive remits.",
+      "reporting_period": "FY26 board and live executive roster 2026-12-28",
+      "scope": "Group management accountability and historic appointment dates when stated",
+      "metrics": [],
+      "limitations": "Role titles and functional remit, not procurement decision rights, personal targets or inferred reporting chains. Live roster is dated observation rather than appointment notice.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Functional accountable role map, not an unverified reporting-line org chart.",
+        "explanatory_wording": "Current disclosed executive remits: Louise Beardmore CEO since Mar23, Phil Aspin CFO since Jul20, Matt Hemmings COO since Sep24 (water, wastewater, bioresources); James Bullock Regulation & Compliance (price reviews); Mike Gauterin Customer Services & Technology; Jo Harrison Asset Management (25-year plans and catchments); Neil Gillespie Transformation/Strategic Programmes (HARP, innovation, data); Jane Simpson Commercial/Engineering/Capital Delivery (appointed 2023); Adrienne McFarland People & H&S; Simon Gardiner General Counsel/Company Secretary. Sir David Higgins chaired FY26 board. Group governance assigns committee oversight in addition to named executive remits.",
+        "drill_down": "Executive profiles and governance map; obtain dated appointment notices if necessary",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "365a1e0b6699ffab5dd549ec29401340ddc4fca64dfbe4f5fa3127263e9f30b7",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-exec",
+          "identity": "DOT14-S-cabf13bac7faaaff8c7c",
+          "exact_locator": "Named executive biographies (live roster at retrieval)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-board",
+          "identity": "DOT14-S-a3b93e81c0c4968e8107",
+          "exact_locator": "Board member biographies (live roster)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF pp104–105/printed pp102–103 directors; pp112–113/printed pp110–111 governance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Role titles and functional remit, not procurement decision rights, personal targets or inferred reporting chains. Live roster is dated observation rather than appointment notice.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Functional accountable role map, not an unverified reporting-line org chart.",
+        "explanatory_wording": "Current disclosed executive remits: Louise Beardmore CEO since Mar23, Phil Aspin CFO since Jul20, Matt Hemmings COO since Sep24 (water, wastewater, bioresources); James Bullock Regulation & Compliance (price reviews); Mike Gauterin Customer Services & Technology; Jo Harrison Asset Management (25-year plans and catchments); Neil Gillespie Transformation/Strategic Programmes (HARP, innovation, data); Jane Simpson Commercial/Engineering/Capital Delivery (appointed 2023); Adrienne McFarland People & H&S; Simon Gardiner General Counsel/Company Secretary. Sir David Higgins chaired FY26 board. Group governance assigns committee oversight in addition to named executive remits.",
+        "drill_down": "Executive profiles and governance map; obtain dated appointment notices if necessary",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-20",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "technology and dependencies",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-ai",
+          "location": "16 July 2025 announcement introduction and how tool works"
+        },
+        {
+          "source_id": "D14-UU-S-dwmp",
+          "location": "PDF p18 Fig 8 and digital innovations; p19 customer behaviour initiatives"
+        }
+      ],
+      "observation": "Dynamic Network Management sewer monitoring feeds algorithmic alerts using telemetry, weather, hydraulic behaviour and history; an Overflow Investigation Tool was introduced to triage overflow events. Issuer drainage plan estimates around 8,000 blockages detected, over 3,000 flooding and 400 pollution events avoided to date; VAPAR video sewer defect coding embedded, metagenomics explored with Newcastle University; 10,000 additional monitoring devices planned for AMP8. Separate Stop the Block activity reports 27% fewer wet wipe blockages FY21–25.",
+      "reporting_period": "2025-07-16 and May 2026 strategic plan; cumulative as disclosed",
+      "scope": "Wastewater operation analytics, issued outcome estimates/monitoring plans",
+      "metrics": [
+        {
+          "name": "blockages detected",
+          "value": 8000,
+          "unit": "events",
+          "basis": "approximately cumulative to plan date"
+        },
+        {
+          "name": "flood events avoided",
+          "value": 3000,
+          "unit": "events",
+          "basis": "more than; issuer attribution"
+        },
+        {
+          "name": "pollution events avoided",
+          "value": 400,
+          "unit": "events",
+          "basis": "issuer attribution"
+        },
+        {
+          "name": "additional monitoring devices",
+          "value": 10000,
+          "unit": "devices",
+          "basis": "planned AMP8"
+        },
+        {
+          "name": "wet wipe blockages change",
+          "value": -27,
+          "unit": "%",
+          "basis": "FY21–FY25"
+        }
+      ],
+      "limitations": "Counterfactual avoided events issuer estimate, method/independent validation not provided; cannot attribute all wet-wipe reduction solely to campaign. No conflation of installed and planned devices, no inference of technology vendor terms.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "State-labelled sensor→triage→field response chain; separate reported estimated/actual/planned KPIs.",
+        "explanatory_wording": "Dynamic Network Management sewer monitoring feeds algorithmic alerts using telemetry, weather, hydraulic behaviour and history; an Overflow Investigation Tool was introduced to triage overflow events. Issuer drainage plan estimates around 8,000 blockages detected, over 3,000 flooding and 400 pollution events avoided to date; VAPAR video sewer defect coding embedded, metagenomics explored with Newcastle University; 10,000 additional monitoring devices planned for AMP8. Separate Stop the Block activity reports 27% fewer wet wipe blockages FY21–25.",
+        "drill_down": "2025 launch and DWMP operational digital section; seek evidence of rollout coverage",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "7c0e6de470cd6acb2a7b416063489a76fac02a16cd0da57a1ee4fb754b982d19",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-ai",
+          "identity": "DOT14-S-2e69f252b2a80bb93d3a",
+          "exact_locator": "16 July 2025 announcement introduction and how tool works",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-dwmp",
+          "identity": "DOT14-S-9e57f58138063712a531",
+          "exact_locator": "PDF p18 Fig 8 and digital innovations; p19 customer behaviour initiatives",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Counterfactual avoided events issuer estimate, method/independent validation not provided; cannot attribute all wet-wipe reduction solely to campaign. No conflation of installed and planned devices, no inference of technology vendor terms.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "State-labelled sensor→triage→field response chain; separate reported estimated/actual/planned KPIs.",
+        "explanatory_wording": "Dynamic Network Management sewer monitoring feeds algorithmic alerts using telemetry, weather, hydraulic behaviour and history; an Overflow Investigation Tool was introduced to triage overflow events. Issuer drainage plan estimates around 8,000 blockages detected, over 3,000 flooding and 400 pollution events avoided to date; VAPAR video sewer defect coding embedded, metagenomics explored with Newcastle University; 10,000 additional monitoring devices planned for AMP8. Separate Stop the Block activity reports 27% fewer wet wipe blockages FY21–25.",
+        "drill_down": "2025 launch and DWMP operational digital section; seek evidence of rollout coverage",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-21",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "technology and dependencies",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-moata",
+          "location": "17 February 2026 digital carbon management announcement, tool use and supply chain"
+        },
+        {
+          "source_id": "D14-UU-S-sap",
+          "location": "Supplier-facing payment procedure, purchase order and SAP invoice controls"
+        }
+      ],
+      "observation": "Issuer describes use of Mott MacDonald Moata Carbon Portal across capital project delivery with tier-one and tier-two participants: whole-life construction and operational carbon factors held in common repository. Supplier payment procedure requires valid purchase order and receipt plus correctly invoiced contracting entity; SAP supports matching transaction. These are separate documented enterprise tools and mechanisms.",
+      "reporting_period": "2026-02-17 carbon tool; payment procedure retrieved 2026-12-28",
+      "scope": "Capital delivery alliance and supplier-facing procurement control; reported current state",
+      "metrics": [],
+      "limitations": "No licensed version, cloud host, contract value, enterprise-wide adoption, SLA, quantified carbon reduction or proof of compliant supplier payment.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two limited workflow diagrams; no invented estate topology.",
+        "explanatory_wording": "Issuer describes use of Mott MacDonald Moata Carbon Portal across capital project delivery with tier-one and tier-two participants: whole-life construction and operational carbon factors held in common repository. Supplier payment procedure requires valid purchase order and receipt plus correctly invoiced contracting entity; SAP supports matching transaction. These are separate documented enterprise tools and mechanisms.",
+        "drill_down": "Issuer carbon platform disclosure and supplier invoice instructions",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "33ed779381bedbd1254403eafaac1452521f7db7e7863106b2b445feccb31487",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-moata",
+          "identity": "DOT14-S-5c57804c91a52d40479c",
+          "exact_locator": "17 February 2026 digital carbon management announcement, tool use and supply chain",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-sap",
+          "identity": "DOT14-S-cf9c7cc0c7f477121971",
+          "exact_locator": "Supplier-facing payment procedure, purchase order and SAP invoice controls",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No licensed version, cloud host, contract value, enterprise-wide adoption, SLA, quantified carbon reduction or proof of compliant supplier payment.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two limited workflow diagrams; no invented estate topology.",
+        "explanatory_wording": "Issuer describes use of Mott MacDonald Moata Carbon Portal across capital project delivery with tier-one and tier-two participants: whole-life construction and operational carbon factors held in common repository. Supplier payment procedure requires valid purchase order and receipt plus correctly invoiced contracting entity; SAP supports matching transaction. These are separate documented enterprise tools and mechanisms.",
+        "drill_down": "Issuer carbon platform disclosure and supplier invoice instructions",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-22",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p221/printed p219 note 17 credit risk"
+        },
+        {
+          "source_id": "D14-UU-S-uuw26",
+          "location": "PDF p175/printed p173 note A5 related party transactions"
+        },
+        {
+          "source_id": "D14-UU-S-hy27",
+          "location": "PDF p49 note 21 related-party transactions"
+        }
+      ],
+      "observation": "Water Plus is disclosed as group largest debtor, amounts outstanding for wholesale service £35.6m at FY26 and £27.4m FY25; sales of wholesale services £378.7m/£338.8m in FY26/FY25 also reconcile to UUW related party sales. H1 FY27/FY26 JV sales of service £209.3m/£191.3m mainly wholesale. This is a named evidenced wholesale customer and related-party link; not separate operating segment.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31; Six months ended 2026-09-30 and same period 2025",
+      "scope": "UUG credit exposure, UUW legal/group related-party sales and group interim JV sales; same underlying wholesale flow",
+      "metrics": [
+        {
+          "name": "Water Plus outstanding wholesale debtor",
+          "value": [
+            35.6,
+            27.4
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "annual wholesale sales",
+          "value": [
+            378.7,
+            338.8
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "H1 sales of JV service",
+          "value": [
+            209.3,
+            191.3
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Do not add UUW to UUG, annual to interim, or sales and debtor balance. No inference of credit default or customer opportunity.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "One evidenced relationship edge with time/perimeter labels; separate sales and debtor rates.",
+        "explanatory_wording": "Water Plus is disclosed as group largest debtor, amounts outstanding for wholesale service £35.6m at FY26 and £27.4m FY25; sales of wholesale services £378.7m/£338.8m in FY26/FY25 also reconcile to UUW related party sales. H1 FY27/FY26 JV sales of service £209.3m/£191.3m mainly wholesale. This is a named evidenced wholesale customer and related-party link; not separate operating segment.",
+        "drill_down": "Group note credit risk and UUW legal related-party note plus interim comparison",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "1dfa169298557c1dba5441fc457ce1269ba5fc6fdea8fe3ddcd4f26d42599e50",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p221/printed p219 note 17 credit risk",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-uuw26",
+          "identity": "DOT14-S-93c4393aec5d9e929b31",
+          "exact_locator": "PDF p175/printed p173 note A5 related party transactions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-hy27",
+          "identity": "DOT14-S-1e07c214105b6eeb529a",
+          "exact_locator": "PDF p49 note 21 related-party transactions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not add UUW to UUG, annual to interim, or sales and debtor balance. No inference of credit default or customer opportunity.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "One evidenced relationship edge with time/perimeter labels; separate sales and debtor rates.",
+        "explanatory_wording": "Water Plus is disclosed as group largest debtor, amounts outstanding for wholesale service £35.6m at FY26 and £27.4m FY25; sales of wholesale services £378.7m/£338.8m in FY26/FY25 also reconcile to UUW related party sales. H1 FY27/FY26 JV sales of service £209.3m/£191.3m mainly wholesale. This is a named evidenced wholesale customer and related-party link; not separate operating segment.",
+        "drill_down": "Group note credit risk and UUW legal related-party note plus interim comparison",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-23",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-wpcontract",
+          "location": "PDF pp2–5 parties, clauses 3.2, 3.4, 4.1–4.2 and 6.2; dated 3 March 2026"
+        }
+      ],
+      "observation": "Public credit support supplement between UUW Ltd (02366678) as wholesaler and Water Plus Limited (04141390) as retailer, dated 3 March 2026, provides additional unsecured credit allowance capped at £200,000 subject to baseline support and market code. Repeated payment failure (at least three late payments within rolling 12 months) or qualifying breaches can justify withdrawal of allowance; UUW may end supplement on 60 days’ notice or qualifying breach, retailer may give written notice. Underlying wholesale contract prevails over supplement.",
+      "reporting_period": "2026-03-03 contract terms",
+      "scope": "Specifically named legal counterparties / supplemental wholesale credit facility only",
+      "metrics": [
+        {
+          "name": "maximum extra unsecured allowance",
+          "value": 200000,
+          "unit": "GBP",
+          "basis": "contract cap, not total support or outstanding"
+        },
+        {
+          "name": "late payment trigger",
+          "value": 3,
+          "unit": "payments",
+          "basis": "rolling 12 months"
+        },
+        {
+          "name": "wholesaler notice",
+          "value": 60,
+          "unit": "days",
+          "basis": "ordinary termination"
+        }
+      ],
+      "limitations": "Do not infer exercised termination, credit breach, signed status beyond dated published text, total procurement value, or present compliance. No attribution to Water Plus Group instead of retailer company.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Counterparty/contract state card; no facility utilisation chart.",
+        "explanatory_wording": "Public credit support supplement between UUW Ltd (02366678) as wholesaler and Water Plus Limited (04141390) as retailer, dated 3 March 2026, provides additional unsecured credit allowance capped at £200,000 subject to baseline support and market code. Repeated payment failure (at least three late payments within rolling 12 months) or qualifying breaches can justify withdrawal of allowance; UUW may end supplement on 60 days’ notice or qualifying breach, retailer may give written notice. Underlying wholesale contract prevails over supplement.",
+        "drill_down": "Contract parties; credit adjustment, review and termination conditions",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "9ee16a5ebd93dd0f6973c238077b36565e5ba3dc2b02f15df9ce94b9a0fd469a",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-wpcontract",
+          "identity": "DOT14-S-53de4d8dca4c30e40b1f",
+          "exact_locator": "PDF pp2–5 parties, clauses 3.2, 3.4, 4.1–4.2 and 6.2; dated 3 March 2026",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not infer exercised termination, credit breach, signed status beyond dated published text, total procurement value, or present compliance. No attribution to Water Plus Group instead of retailer company.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Counterparty/contract state card; no facility utilisation chart.",
+        "explanatory_wording": "Public credit support supplement between UUW Ltd (02366678) as wholesaler and Water Plus Limited (04141390) as retailer, dated 3 March 2026, provides additional unsecured credit allowance capped at £200,000 subject to baseline support and market code. Repeated payment failure (at least three late payments within rolling 12 months) or qualifying breaches can justify withdrawal of allowance; UUW may end supplement on 60 days’ notice or qualifying breach, retailer may give written notice. Underlying wholesale contract prevails over supplement.",
+        "drill_down": "Contract parties; credit adjustment, review and termination conditions",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "deduplication_note": "Actual dated public provision is separate from financial JV metrics D14-UU-22/24; execution and current state not confirmed.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-24",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p209/printed p207 note 12 joint ventures"
+        }
+      ],
+      "observation": "Group converted £12.5m of its loan balance to Water Plus Group JV equity in March 2026. Historic unrecognised losses £9.5m offset the conversion leaving incremental £3m carrying effect; FY26 recognised share of loss £4.6m, additional £0.6m unrecognised; carrying value nil versus £1.6m FY25.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "Issuer consolidated JV investment accounting; equity-method entries",
+      "metrics": [
+        {
+          "name": "loan converted",
+          "value": 12.5,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "historic loss offset",
+          "value": 9.5,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "incremental carrying effect",
+          "value": 3,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "recognised FY26 share loss",
+          "value": 4.6,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "unrecognised FY26 share loss",
+          "value": 0.6,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "carrying amount",
+          "value": [
+            0,
+            1.6
+          ],
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Accounting loss and zero carrying value are not evidence of insolvency; do not add investment balance to water revenue or infer commercial intent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Equity-method carrying value bridge.",
+        "explanatory_wording": "Group converted £12.5m of its loan balance to Water Plus Group JV equity in March 2026. Historic unrecognised losses £9.5m offset the conversion leaving incremental £3m carrying effect; FY26 recognised share of loss £4.6m, additional £0.6m unrecognised; carrying value nil versus £1.6m FY25.",
+        "drill_down": "Group note 12; review investment impairment and current balances",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "6f17995e51baaebc462132d3397a2e2f156127d8246009218e5cc1c5ee566b67",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p209/printed p207 note 12 joint ventures",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Accounting loss and zero carrying value are not evidence of insolvency; do not add investment balance to water revenue or infer commercial intent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Equity-method carrying value bridge.",
+        "explanatory_wording": "Group converted £12.5m of its loan balance to Water Plus Group JV equity in March 2026. Historic unrecognised losses £9.5m offset the conversion leaving incremental £3m carrying effect; FY26 recognised share of loss £4.6m, additional £0.6m unrecognised; carrying value nil versus £1.6m FY25.",
+        "drill_down": "Group note 12; review investment impairment and current balances",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-25",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-harpsign",
+          "location": "21 August 2025 award and project description"
+        },
+        {
+          "source_id": "D14-UU-S-strabag",
+          "location": "21 August 2025 award financial close, contract party and delivery scope"
+        },
+        {
+          "source_id": "D14-UU-S-harpworks",
+          "location": "12 November 2026 community update, work in progress"
+        }
+      ],
+      "observation": "Issuer named Cascade Infrastructure on HARP signed deal 21 Aug25; STRABAG confirms financial close with Equitix and GLIL Infrastructure consortium, STRABAG UK design/construction planned across nine years and 25-year maintenance. Project replaces six tunnel sections; original 110 km aqueduct carries 570 million litres/day for about 2.5m customers. £3bn is estimated construction cost, not disclosed fixed contract consideration. 12 Nov26 issuer identifies construction compound works at Woodgate Hill delivered by STRABAG UK on behalf of Cascade, actual site progress not total completion.",
+      "reporting_period": "2025-08-21 award; 2026-11-12 site state",
+      "scope": "HARP customer-side and counterparty confirmations; project-estimated cost versus existing service capacity",
+      "metrics": [
+        {
+          "name": "estimated construction cost",
+          "value": 3,
+          "unit": "GBP billion",
+          "basis": "issuer approximate; not contract price"
+        },
+        {
+          "name": "sections to replace",
+          "value": 6,
+          "unit": "sections",
+          "basis": "planned"
+        },
+        {
+          "name": "design construction",
+          "value": 9,
+          "unit": "years",
+          "basis": "planned"
+        },
+        {
+          "name": "maintenance",
+          "value": 25,
+          "unit": "years",
+          "basis": "planned"
+        },
+        {
+          "name": "aqueduct length",
+          "value": 110,
+          "unit": "km",
+          "basis": "existing"
+        },
+        {
+          "name": "aqueduct flow",
+          "value": 570,
+          "unit": "million litres/day",
+          "basis": "existing stated rate"
+        },
+        {
+          "name": "aqueduct customers",
+          "value": 2.5,
+          "unit": "million",
+          "basis": "approximate"
+        }
+      ],
+      "limitations": "No current contract balance, exact CAP terms, cost realised or definitive legal consent: regulator direct URLs returned 403 and Equitix challenge. No new relationship from unverified consent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Named project relationship map with contract award, site work and future stages separately.",
+        "explanatory_wording": "Issuer named Cascade Infrastructure on HARP signed deal 21 Aug25; STRABAG confirms financial close with Equitix and GLIL Infrastructure consortium, STRABAG UK design/construction planned across nine years and 25-year maintenance. Project replaces six tunnel sections; original 110 km aqueduct carries 570 million litres/day for about 2.5m customers. £3bn is estimated construction cost, not disclosed fixed contract consideration. 12 Nov26 issuer identifies construction compound works at Woodgate Hill delivered by STRABAG UK on behalf of Cascade, actual site progress not total completion.",
+        "drill_down": "Both 2025 issuer disclosures and dated site update; legal consent review",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "528e4e6bc1f3a302a403a79abf69c5dbc523f50d198d702641eae6e8e312bfb5",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-harpsign",
+          "identity": "DOT14-S-336b82a240a94bda9a90",
+          "exact_locator": "21 August 2025 award and project description",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-strabag",
+          "identity": "DOT14-S-0c3cb7499b745c1ce989",
+          "exact_locator": "21 August 2025 award financial close, contract party and delivery scope",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-harpworks",
+          "identity": "DOT14-S-dfc741335b16cd1df3fa",
+          "exact_locator": "12 November 2026 community update, work in progress",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No current contract balance, exact CAP terms, cost realised or definitive legal consent: regulator direct URLs returned 403 and Equitix challenge. No new relationship from unverified consent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Named project relationship map with contract award, site work and future stages separately.",
+        "explanatory_wording": "Issuer named Cascade Infrastructure on HARP signed deal 21 Aug25; STRABAG confirms financial close with Equitix and GLIL Infrastructure consortium, STRABAG UK design/construction planned across nine years and 25-year maintenance. Project replaces six tunnel sections; original 110 km aqueduct carries 570 million litres/day for about 2.5m customers. £3bn is estimated construction cost, not disclosed fixed contract consideration. 12 Nov26 issuer identifies construction compound works at Woodgate Hill delivered by STRABAG UK on behalf of Cascade, actual site progress not total completion.",
+        "drill_down": "Both 2025 issuer disclosures and dated site update; legal consent review",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "deduplication_note": "Prior HARP reference not counted; consortium roles, financial close, planned duration and dated site progress added. No fixed price or actual full completion.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-26",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p65/printed pp128–129 HARP Direct Procurement for Customers accounting"
+        },
+        {
+          "source_id": "D14-UU-S-hy27",
+          "location": "PDF pp10 and 19 HARP interim revenue timing (already D14-UU-09)"
+        }
+      ],
+      "observation": "UUW advanced FY26 land and connected-asset outlay £3.8m; cumulative £26.9m since AMP7. Cascade reimbursement £35.6m includes £5.2m forecast future spend and £3.5m time value; cumulative basis 26.9+5.2+3.5=35.6. Costs reclassified non-appointed to avoid counting again in unitary charges; no IFRS16 CAP assets held in FY26. Monthly unitary CAP charges/customer allowances began Apr26 as issuer describes. The distinct £34.6m interim revenue timing is already D14-UU-09, not a second claim.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31 with post-year-end April26",
+      "scope": "UUW RAG accounting project advance costs, reimbursement and time value",
+      "metrics": [
+        {
+          "name": "FY26 advanced project cost",
+          "value": 3.8,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "cumulative advanced project cost",
+          "value": 26.9,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "future forecast inclusion",
+          "value": 5.2,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "time-value inclusion",
+          "value": 3.5,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "Cascade reimbursement",
+          "value": 35.6,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        }
+      ],
+      "limitations": "Not HARP total capex, contract consideration, revenue, or GVA; separate Water Plus £35.6m debtor unrelated. No legal consent conclusion from issuer accounting narrative.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Project reimbursement bridge and explicitly separate IFRS/RAG treatment.",
+        "explanatory_wording": "UUW advanced FY26 land and connected-asset outlay £3.8m; cumulative £26.9m since AMP7. Cascade reimbursement £35.6m includes £5.2m forecast future spend and £3.5m time value; cumulative basis 26.9+5.2+3.5=35.6. Costs reclassified non-appointed to avoid counting again in unitary charges; no IFRS16 CAP assets held in FY26. Monthly unitary CAP charges/customer allowances began Apr26 as issuer describes. The distinct £34.6m interim revenue timing is already D14-UU-09, not a second claim.",
+        "drill_down": "APR DPC discussion, separate H1 APM adjustment D14-UU-09",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "6dd3f6104f9d8bec107820710495c89475a4f4cd80e26b7406fa5c31f9da95a3",
+      "deduplication_note": "Distinct from HARP award/flow estimate and D14-UU-09 timing item; duplicate £35.6m values refer to unrelated entities.",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p65/printed pp128–129 HARP Direct Procurement for Customers accounting",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-hy27",
+          "identity": "DOT14-S-1e07c214105b6eeb529a",
+          "exact_locator": "PDF pp10 and 19 HARP interim revenue timing (already D14-UU-09)",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not HARP total capex, contract consideration, revenue, or GVA; separate Water Plus £35.6m debtor unrelated. No legal consent conclusion from issuer accounting narrative.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Project reimbursement bridge and explicitly separate IFRS/RAG treatment.",
+        "explanatory_wording": "UUW advanced FY26 land and connected-asset outlay £3.8m; cumulative £26.9m since AMP7. Cascade reimbursement £35.6m includes £5.2m forecast future spend and £3.5m time value; cumulative basis 26.9+5.2+3.5=35.6. Costs reclassified non-appointed to avoid counting again in unitary charges; no IFRS16 CAP assets held in FY26. Monthly unitary CAP charges/customer allowances began Apr26 as issuer describes. The distinct £34.6m interim revenue timing is already D14-UU-09, not a second claim.",
+        "drill_down": "APR DPC discussion, separate H1 APM adjustment D14-UU-09",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-27",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-design",
+          "location": "18 July 2024 appointments announcement"
+        },
+        {
+          "source_id": "D14-UU-S-network",
+          "location": "11 November 2024 two framework appointments"
+        }
+      ],
+      "observation": "Three design delivery partners selected in Jul24: AtkinsRéalis, Mott MacDonald and Stantec. Nov24 issuer names seven network modelling partners (AtkinsRéalis, Jacobs, Stantec, Binnies, Mott MacDonald, RPS, WSP) and six specialist design partners (Aqua Consultants Ltd, GHD, Long O Donnell Associates Ltd, Metis Consultants Ltd, Ove Arup & Partners Ltd, SYSTRA Ltd). These were historical selections for intended AMP8 programme and different role scopes.",
+      "reporting_period": "2024-07-18 and 2024-11-11",
+      "scope": "UU procurement framework/role selection brand and legal names as issuer published",
+      "metrics": [
+        {
+          "name": "DDP appointments",
+          "value": 3,
+          "unit": "roles/partners",
+          "basis": "2024-07-18"
+        },
+        {
+          "name": "network modelling partners",
+          "value": 7,
+          "unit": "roles/partners",
+          "basis": "2024-11-11"
+        },
+        {
+          "name": "specialist design partners",
+          "value": 6,
+          "unit": "roles/partners",
+          "basis": "2024-11-11"
+        }
+      ],
+      "limitations": "Names repeat across distinct framework roles; dedup counterparties, not engagements; no value, actual call-off, contract signature or award expiry.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two dated role-group tables and DDP relationship, no spend chart.",
+        "explanatory_wording": "Three design delivery partners selected in Jul24: AtkinsRéalis, Mott MacDonald and Stantec. Nov24 issuer names seven network modelling partners (AtkinsRéalis, Jacobs, Stantec, Binnies, Mott MacDonald, RPS, WSP) and six specialist design partners (Aqua Consultants Ltd, GHD, Long O Donnell Associates Ltd, Metis Consultants Ltd, Ove Arup & Partners Ltd, SYSTRA Ltd). These were historical selections for intended AMP8 programme and different role scopes.",
+        "drill_down": "Issuer appointment lists; reconcile legal IDs and active call-off records",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "96e3255ec7a5fc30c0ec751664340d6fe56a40bfd2d1b2311acf64bdf1543991",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-design",
+          "identity": "DOT14-S-0950959cebbb6aa2617b",
+          "exact_locator": "18 July 2024 appointments announcement",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-network",
+          "identity": "DOT14-S-0552bc80cd7d76c9e7a9",
+          "exact_locator": "11 November 2024 two framework appointments",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Names repeat across distinct framework roles; dedup counterparties, not engagements; no value, actual call-off, contract signature or award expiry.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two dated role-group tables and DDP relationship, no spend chart.",
+        "explanatory_wording": "Three design delivery partners selected in Jul24: AtkinsRéalis, Mott MacDonald and Stantec. Nov24 issuer names seven network modelling partners (AtkinsRéalis, Jacobs, Stantec, Binnies, Mott MacDonald, RPS, WSP) and six specialist design partners (Aqua Consultants Ltd, GHD, Long O Donnell Associates Ltd, Metis Consultants Ltd, Ove Arup & Partners Ltd, SYSTRA Ltd). These were historical selections for intended AMP8 programme and different role scopes.",
+        "drill_down": "Issuer appointment lists; reconcile legal IDs and active call-off records",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-28",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-dupont",
+          "location": "11 February 2026 preferred MBR supplier announcement, Enterprise and locations"
+        },
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p91/printed p89 board discussions AMP8 supply chain"
+        }
+      ],
+      "observation": "DuPont named preferred supplier for membrane bioreactors planned at Wigan, Eccles and Salford; Wigan design intended future growth to more than 437,000 people. Integrated Enterprise partners identified as C2V, Costain, Jacobs, Murphy, Kier Group, Mott MacDonald Bentley and MWH Treatment. Board FY26 discusses matching programme complexity to delivery partner tiers, with complex work assigned to Tier 1 and simpler build packages suited to smaller local companies.",
+      "reporting_period": "2026-02-11 preferred selection and FY26 governance",
+      "scope": "Named programme partners and preferred MBR supply state; stated design scope",
+      "metrics": [
+        {
+          "name": "Wigan future population",
+          "value": 437000,
+          "unit": "people",
+          "basis": "more than; proposed design capacity"
+        }
+      ],
+      "limitations": "Preferred selection is not executed contract or commissioning. Existing partner lists and framework appointments are not new standalone enterprises; no inferred spend allocations or buyer intent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role/selection-state table and intended installations; not supplier expenditure visual.",
+        "explanatory_wording": "DuPont named preferred supplier for membrane bioreactors planned at Wigan, Eccles and Salford; Wigan design intended future growth to more than 437,000 people. Integrated Enterprise partners identified as C2V, Costain, Jacobs, Murphy, Kier Group, Mott MacDonald Bentley and MWH Treatment. Board FY26 discusses matching programme complexity to delivery partner tiers, with complex work assigned to Tier 1 and simpler build packages suited to smaller local companies.",
+        "drill_down": "Announcement and FY26 board programme discussions; verify signed order, delivery and commissioning",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "556b0a631af68a3ac70e4f3cdda600dbd99fe7d27b2f16de6040f650762bfe5f",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-dupont",
+          "identity": "DOT14-S-1f96a8da1e35bab471e6",
+          "exact_locator": "11 February 2026 preferred MBR supplier announcement, Enterprise and locations",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p91/printed p89 board discussions AMP8 supply chain",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Preferred selection is not executed contract or commissioning. Existing partner lists and framework appointments are not new standalone enterprises; no inferred spend allocations or buyer intent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role/selection-state table and intended installations; not supplier expenditure visual.",
+        "explanatory_wording": "DuPont named preferred supplier for membrane bioreactors planned at Wigan, Eccles and Salford; Wigan design intended future growth to more than 437,000 people. Integrated Enterprise partners identified as C2V, Costain, Jacobs, Murphy, Kier Group, Mott MacDonald Bentley and MWH Treatment. Board FY26 discusses matching programme complexity to delivery partner tiers, with complex work assigned to Tier 1 and simpler build packages suited to smaller local companies.",
+        "drill_down": "Announcement and FY26 board programme discussions; verify signed order, delivery and commissioning",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-29",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF p15/printed p13 planning framework; p91/printed p89 board risk practices"
+        },
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p11/printed pp20–21 water/wastewater control and cost sharing"
+        }
+      ],
+      "observation": "Issuer strategy spans AMP8 five-year settlement and operational plans towards 2035/2100, including water resources, drainage/wastewater and drought planning. Ofwat determines service/totex allowance and cost-sharing/penalty mechanisms; board periodically reviews programme/risks and cyber exercises. This documents mechanism and accountability rather than automatic SWOT opportunity.",
+      "reporting_period": "FY26 strategic plan and FY26–30 AMP8",
+      "scope": "UUW regulated planning with group governance oversight",
+      "metrics": [],
+      "limitations": "Documented regulatory mechanism; no materiality score, independent force judgment or evidence cyber controls effective. No implied realised investment value.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Timeline of planning horizons → settlement → delivery → review; separate regulatory and physical KPI evidence.",
+        "explanatory_wording": "Issuer strategy spans AMP8 five-year settlement and operational plans towards 2035/2100, including water resources, drainage/wastewater and drought planning. Ofwat determines service/totex allowance and cost-sharing/penalty mechanisms; board periodically reviews programme/risks and cyber exercises. This documents mechanism and accountability rather than automatic SWOT opportunity.",
+        "drill_down": "Strategic plan framework and APR control mechanisms",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "83cc47447dbbf9388298a1d5fc3e42df72e033ae7a71247a6e760da594c47174",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF p15/printed p13 planning framework; p91/printed p89 board risk practices",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p11/printed pp20–21 water/wastewater control and cost sharing",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Documented regulatory mechanism; no materiality score, independent force judgment or evidence cyber controls effective. No implied realised investment value.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Timeline of planning horizons → settlement → delivery → review; separate regulatory and physical KPI evidence.",
+        "explanatory_wording": "Issuer strategy spans AMP8 five-year settlement and operational plans towards 2035/2100, including water resources, drainage/wastewater and drought planning. Ofwat determines service/totex allowance and cost-sharing/penalty mechanisms; board periodically reviews programme/risks and cyber exercises. This documents mechanism and accountability rather than automatic SWOT opportunity.",
+        "drill_down": "Strategic plan framework and APR control mechanisms",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-30",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-apr",
+          "location": "PDF spread p21/printed pp40–41 performance table; p10/printed pp18–19 executive summary; p24/printed pp46–47 internal/external flooding; p39/printed pp76–77 mains repairs and unplanned outage"
+        }
+      ],
+      "observation": "FY26 APR 10 of 21 commitments with targets attained or exceeded (47%); total commitment list 25, four without targets. Net outcome delivery underperformance £35.190m excluding MeX. Recorded 708 internally flooded incidents and normalised level 2.01 vs threshold 2.44 per 10,000 connections. Repaired 4,509 mains bursts =104.2/1,000 km vs target 111.3; 155.8 km mains renewed vs 129 km deliverable; unplanned production outage 1.34% vs 3.55% target.",
+      "reporting_period": "FY ended 2026-03-31 and FY ended 2025-03-31",
+      "scope": "UUW RAG performance measures, distinct denominator and regulatory incentive basis",
+      "metrics": [
+        {
+          "name": "targets met",
+          "value": [
+            10,
+            21
+          ],
+          "unit": "count",
+          "basis": "met/targeted"
+        },
+        {
+          "name": "net ODI performance excluding MeX",
+          "value": -35.19,
+          "unit": "GBP million",
+          "basis": "FY26/FY25 chronological-labelled matched source figures where array"
+        },
+        {
+          "name": "internal flooding incidents",
+          "value": 708,
+          "unit": "incidents",
+          "basis": "issuer FY26 count"
+        },
+        {
+          "name": "internal flooding actual/target",
+          "value": [
+            2.01,
+            2.44
+          ],
+          "unit": "incidents per 10000 connections",
+          "basis": "normalised commitment"
+        },
+        {
+          "name": "mains repairs",
+          "value": 4509,
+          "unit": "repairs",
+          "basis": "year"
+        },
+        {
+          "name": "mains repairs actual/target",
+          "value": [
+            104.2,
+            111.3
+          ],
+          "unit": "per 1000km",
+          "basis": "normalised"
+        },
+        {
+          "name": "mains renewal actual/target",
+          "value": [
+            155.8,
+            129
+          ],
+          "unit": "km",
+          "basis": "PCD"
+        },
+        {
+          "name": "production outages actual/target",
+          "value": [
+            1.34,
+            3.55
+          ],
+          "unit": "%",
+          "basis": "unplanned capacity"
+        }
+      ],
+      "limitations": "Selected metrics are not all commitments and no aggregated performance score or peer ranking. Normalised internal flooding line may not equal incident total/actual denominator; use issuer basis, not derive denominator.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Small multiples by metric with its target and direction; separate financial ODI result.",
+        "explanatory_wording": "FY26 APR 10 of 21 commitments with targets attained or exceeded (47%); total commitment list 25, four without targets. Net outcome delivery underperformance £35.190m excluding MeX. Recorded 708 internally flooded incidents and normalised level 2.01 vs threshold 2.44 per 10,000 connections. Repaired 4,509 mains bursts =104.2/1,000 km vs target 111.3; 155.8 km mains renewed vs 129 km deliverable; unplanned production outage 1.34% vs 3.55% target.",
+        "drill_down": "APR summary and detailed performance narrative",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "d5edacbcb6b927763f5e72275ad8d8145f2e08d5a699f4eb154b9317ee078041",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-apr",
+          "identity": "DOT14-S-72434e09f46d373c62e9",
+          "exact_locator": "PDF spread p21/printed pp40–41 performance table; p10/printed pp18–19 executive summary; p24/printed pp46–47 internal/external flooding; p39/printed pp76–77 mains repairs and unplanned outage",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Selected metrics are not all commitments and no aggregated performance score or peer ranking. Normalised internal flooding line may not equal incident total/actual denominator; use issuer basis, not derive denominator.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Small multiples by metric with its target and direction; separate financial ODI result.",
+        "explanatory_wording": "FY26 APR 10 of 21 commitments with targets attained or exceeded (47%); total commitment list 25, four without targets. Net outcome delivery underperformance £35.190m excluding MeX. Recorded 708 internally flooded incidents and normalised level 2.01 vs threshold 2.44 per 10,000 connections. Repaired 4,509 mains bursts =104.2/1,000 km vs target 111.3; 155.8 km mains renewed vs 129 km deliverable; unplanned production outage 1.34% vs 3.55% target.",
+        "drill_down": "APR summary and detailed performance narrative",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-31",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-g26",
+          "location": "PDF pp12,70,77/printed pp10,68,75 overflow narrative"
+        },
+        {
+          "source_id": "D14-UU-S-dwmp",
+          "location": "May 2026 plan wastewater actions; prior half-year evidence EN04-UU03 not recounted"
+        }
+      ],
+      "observation": "Issuer reports spill-frequency per overflow fell 23% versus 2024 and 47% versus 2020. It targets 60% reduction by 2030 versus 2020, and average no more than ten spills per overflow per year by 2050. These are measured historical comparisons and future objectives with separate methodology; no causal credit to AI or investment.",
+      "reporting_period": "2025 performance relative to 2024/2020; objectives 2030/2050",
+      "scope": "Wastewater environmental performance in original issuer scope",
+      "metrics": [
+        {
+          "name": "spill rate relative to 2024",
+          "value": -23,
+          "unit": "%",
+          "basis": "issuer comparison"
+        },
+        {
+          "name": "spill rate relative to 2020",
+          "value": -47,
+          "unit": "%",
+          "basis": "issuer comparison"
+        },
+        {
+          "name": "2030 target",
+          "value": -60,
+          "unit": "%",
+          "basis": "versus 2020 baseline"
+        },
+        {
+          "name": "2050 target",
+          "value": 10,
+          "unit": "spills/overflow/year",
+          "basis": "maximum average"
+        }
+      ],
+      "limitations": "Not comparable to different pollution incidents/leakage summary; changes to incident exclusions and weather should be reconciled with regulators. No interim EN04-UU03 repeat.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Reported percent change bars and clearly distinguished future target; not a causal forecast.",
+        "explanatory_wording": "Issuer reports spill-frequency per overflow fell 23% versus 2024 and 47% versus 2020. It targets 60% reduction by 2030 versus 2020, and average no more than ten spills per overflow per year by 2050. These are measured historical comparisons and future objectives with separate methodology; no causal credit to AI or investment.",
+        "drill_down": "Environmental performance section and drainage strategy",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-UU03"
+      ],
+      "canonical_measure_key": "8c3bd41d157a2a0357461d66e42175b7618b11aac710851d6807dc2b1f109372",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-g26",
+          "identity": "DOT14-S-d3d7a9561285765db8d3",
+          "exact_locator": "PDF pp12,70,77/printed pp10,68,75 overflow narrative",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-dwmp",
+          "identity": "DOT14-S-9e57f58138063712a531",
+          "exact_locator": "May 2026 plan wastewater actions; prior half-year evidence EN04-UU03 not recounted",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not comparable to different pollution incidents/leakage summary; changes to incident exclusions and weather should be reconciled with regulators. No interim EN04-UU03 repeat.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Reported percent change bars and clearly distinguished future target; not a causal forecast.",
+        "explanatory_wording": "Issuer reports spill-frequency per overflow fell 23% versus 2024 and 47% versus 2020. It targets 60% reduction by 2030 versus 2020, and average no more than ten spills per overflow per year by 2050. These are measured historical comparisons and future objectives with separate methodology; no causal credit to AI or investment.",
+        "drill_down": "Environmental performance section and drainage strategy",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "deduplication_note": "CY2024→25 spill-frequency decrease shared with EA D14-REG-UU13; count issuer long-horizon baseline and stated 2030/2050 goals only as new scope; no causal attribution.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D14-UU-32",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-rnsdec",
+          "location": "PDF pp1–2 15 Dec 2026 announcement, final decision comparison table"
+        },
+        {
+          "source_id": "D14-UU-S-payment",
+          "location": "15 Dec 2026 issuer named project locations; prior Wave04 headline"
+        }
+      ],
+      "observation": "15 Dec26 issuer says final cost change approval corresponds to approximately £622m in 2022/23 prices and £750m nominal previously captured, assuming 3% inflation. Table 2022/23-price final amounts growth £249m, asset health £281m, Windermere £93m; total final £622m vs original £718m, draft £607m and response £685m. Excluded £341m mainly reflects timing/treatment issues including digital/clean energy. Existing £11.5bn AMP8 programme unchanged; future submissions March–May 2027. Named approved activity includes Cheshire, Rochdale, Fazakerley and Windermere.",
+      "reporting_period": "2026-12-15 final issuer decision; AMP8 and 2027 submission plan",
+      "scope": "Regulatory cost-change issuer disclosure; real price base 2022/23 not nominal (£750m prior)",
+      "metrics": [
+        {
+          "name": "final growth",
+          "value": 249,
+          "unit": "GBP million",
+          "basis": "2022/23 prices"
+        },
+        {
+          "name": "final asset health",
+          "value": 281,
+          "unit": "GBP million",
+          "basis": "2022/23 prices"
+        },
+        {
+          "name": "final Windermere",
+          "value": 93,
+          "unit": "GBP million",
+          "basis": "2022/23 prices"
+        },
+        {
+          "name": "approved progression",
+          "value": [
+            718,
+            607,
+            685,
+            622
+          ],
+          "unit": "GBP million",
+          "basis": "submission/draft/response/final; 2022/23"
+        },
+        {
+          "name": "excluded final",
+          "value": 341,
+          "unit": "GBP million",
+          "basis": "2022/23 prices"
+        },
+        {
+          "name": "assumed inflation",
+          "value": 3,
+          "unit": "%",
+          "basis": "conversion assumption"
+        }
+      ],
+      "limitations": "Categories round £623m vs headline £622m; do not force. Prior £750m and £11.5bn headline not new and not additive. No approval→contract award or buyer intent. Independent Ofwat determination not retrieved.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Four-stage decision comparison and real-price category bars with rounding; nominal linkage not separate addition.",
+        "explanatory_wording": "15 Dec26 issuer says final cost change approval corresponds to approximately £622m in 2022/23 prices and £750m nominal previously captured, assuming 3% inflation. Table 2022/23-price final amounts growth £249m, asset health £281m, Windermere £93m; total final £622m vs original £718m, draft £607m and response £685m. Excluded £341m mainly reflects timing/treatment issues including digital/clean energy. Existing £11.5bn AMP8 programme unchanged; future submissions March–May 2027. Named approved activity includes Cheshire, Rochdale, Fazakerley and Windermere.",
+        "drill_down": "Issuer RNS decision table, prior EN04-UU04 and locations",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-UU04"
+      ],
+      "canonical_measure_key": "4a0af5535714e9c9a496d2e6531062eabf8a633bb7b6827dcb62fcac4d80477b",
+      "deduplication_note": "Only new real price basis, component histories and location/next-date fields counted; £750m prior headline preserved.",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-rnsdec",
+          "identity": "DOT14-S-9617c4706e92bdd75531",
+          "exact_locator": "PDF pp1–2 15 Dec 2026 announcement, final decision comparison table",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D14-UU-S-payment",
+          "identity": "DOT14-S-5ded731cc2557ec03e40",
+          "exact_locator": "15 Dec 2026 issuer named project locations; prior Wave04 headline",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Categories round £623m vs headline £622m; do not force. Prior £750m and £11.5bn headline not new and not additive. No approval→contract award or buyer intent. Independent Ofwat determination not retrieved.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Four-stage decision comparison and real-price category bars with rounding; nominal linkage not separate addition.",
+        "explanatory_wording": "15 Dec26 issuer says final cost change approval corresponds to approximately £622m in 2022/23 prices and £750m nominal previously captured, assuming 3% inflation. Table 2022/23-price final amounts growth £249m, asset health £281m, Windermere £93m; total final £622m vs original £718m, draft £607m and response £685m. Excluded £341m mainly reflects timing/treatment issues including digital/clean energy. Existing £11.5bn AMP8 programme unchanged; future submissions March–May 2027. Named approved activity includes Cheshire, Rochdale, Fazakerley and Windermere.",
+        "drill_down": "Issuer RNS decision table, prior EN04-UU04 and locations",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "hold_boundary": "Issuer confirms price-basis bridge and category disclosure, not independent final determination. Existing £750m nominal and £11.5bn anchors not recounted. Blocked Ofwat final D14-REG-UU23 and £639.4m discovery unresolved, rounding not forced; no definitive regulator total.",
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D14-UU-33",
+      "enterprise": "United Utilities",
+      "existing_route": "energy/united-utilities",
+      "field": "dated strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D14-UU-S-hy27",
+          "location": "PDF pp14–15 treasury risk and gearing discussion"
+        }
+      ],
+      "observation": "April 2026 equity raise £0.8bn informs capital funding; group treasury reports 33% of group net debt RPI-linked and 14% CPI/CPIH-linked exposure at September26 with medium-term combined inflation-linked target around one third. These items qualify group finance-risk mechanism, not duplicate previously retained H1 RCV/debt figures.",
+      "reporting_period": "2026-04 and as at 2026-09-30",
+      "scope": "Consolidated capital structure and interest/inflation exposure as disclosed",
+      "metrics": [
+        {
+          "name": "equity raise",
+          "value": 0.8,
+          "unit": "GBP billion",
+          "basis": "issuer net/gross as disclosed; approximate"
+        },
+        {
+          "name": "RPI exposure",
+          "value": 33,
+          "unit": "%",
+          "basis": "index-linked basis"
+        },
+        {
+          "name": "CPI/CPIH exposure",
+          "value": 14,
+          "unit": "%",
+          "basis": "index-linked basis"
+        },
+        {
+          "name": "medium term index-linked target",
+          "value": 33,
+          "unit": "%",
+          "basis": "around one third"
+        }
+      ],
+      "limitations": "Not a new loan/commitment or future achieved target; precise exposure denominator in treasury section, no addition to prior debt figure.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Separate historical funding event and exposure breakdown; distinguish target.",
+        "explanatory_wording": "April 2026 equity raise £0.8bn informs capital funding; group treasury reports 33% of group net debt RPI-linked and 14% CPI/CPIH-linked exposure at September26 with medium-term combined inflation-linked target around one third. These items qualify group finance-risk mechanism, not duplicate previously retained H1 RCV/debt figures.",
+        "drill_down": "Interim treasury section and retained EN04-UU02",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-UU02"
+      ],
+      "canonical_measure_key": "d91aca36bdc3e33537a18dfc6e6cd36b42e18ed9c717ccf815fde19579a088f9",
+      "source_identity_refs": [
+        {
+          "alias": "D14-UU-S-hy27",
+          "identity": "DOT14-S-1e07c214105b6eeb529a",
+          "exact_locator": "PDF pp14–15 treasury risk and gearing discussion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not a new loan/commitment or future achieved target; precise exposure denominator in treasury section, no addition to prior debt figure.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Separate historical funding event and exposure breakdown; distinguish target.",
+        "explanatory_wording": "April 2026 equity raise £0.8bn informs capital funding; group treasury reports 33% of group net debt RPI-linked and 14% CPI/CPIH-linked exposure at September26 with medium-term combined inflation-linked target around one third. These items qualify group finance-risk mechanism, not duplicate previously retained H1 RCV/debt figures.",
+        "drill_down": "Interim treasury section and retained EN04-UU02",
+        "render_status": "not published; pending separate Source owner and architecture review"
+      },
+      "entities": [
+        "United Utilities"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    }
+  ],
+  "qa": {
+    "annual_revenue_reconciliation_UUG": {
+      "FY26": [
+        1073.9,
+        1362.6,
+        136,
+        43.8,
+        2616.3
+      ],
+      "FY25": [
+        897.7,
+        1113.7,
+        90.5,
+        43.3,
+        2145.2
+      ]
+    },
+    "annual_revenue_reconciliation_UUW": {
+      "FY26": [
+        1073.9,
+        1362.6,
+        136,
+        43,
+        2615.5
+      ],
+      "FY25": [
+        897.7,
+        1113.7,
+        90.5,
+        36.9,
+        2138.8
+      ]
+    },
+    "known_conflicts": [
+      "D14-UU-08 UUW APM reported FY26 EBIT and FY25 PBT differ from signed statements; held.",
+      "D14-UU-15 APR RoRE summary vs detailed table, held; detailed return disclosure D14-UU-14 not for rendering before resolution.",
+      "Rounded totex components £2445m vs total £2444m; explicit rounding not inferred residual.",
+      "Final cost change components £623m vs issuer total £622m; explicit rounding.",
+      "HARP reimbursement and Water Plus outstanding both £35.6m, unrelated entities and bases.",
+      "Water Plus agreement signature blocks only; no execution/active utilization claim."
+    ],
+    "whole_repository_duplicate_check": "Retained Wave04 and main p510/p59/P7.2 rows inspected; deeper group/legal new relative to read evidence. Cross-run independent bioresources project evidence intentionally left with parent. Global dedup across subsequent runs parent to reconcile.",
+    "source_access": "HTTP 403 Ofwat HARP (3); Equitix challenge HTTP202; draft RNS 404; no signed URL or held workbook accessed."
+  }
+}
