@@ -1,0 +1,2809 @@
+{
+  "date": "2026-12-28",
+  "run_index": 17,
+  "counts": {
+    "wave03_prior_observations": 59,
+    "wave03_prior_capture_rows": 45,
+    "wave03_R4_source_index": 298,
+    "wave03_retained_r2_roles": 15,
+    "R4_ledger_counts": {
+      "r4-priority-profiles.json": {
+        "None": 20
+      },
+      "r4-priority-profile-seeds.json": {
+        "profiles": 20
+      },
+      "r4-agency-foundations.json": {
+        "None": 93
+      },
+      "r4-organisation-census.json": {
+        "departments": 43,
+        "affiliations": 384,
+        "priority_research_queue": 93
+      },
+      "r4-programme-census.json": {
+        "march_programmes": 189,
+        "april_portfolio": 81,
+        "identity_quarantines": 4
+      },
+      "r4-notice-research.json": {
+        "procurements": 177,
+        "investigations": 55
+      },
+      "r4-contract-supplier-register.json": {
+        "contract_chains_and_allocated_programmes": 17,
+        "retained_r2_role_references": 15
+      },
+      "r4-commercial-programme-screen.json": {
+        "cases": 62
+      },
+      "r4-departmental-economics.json": {
+        "comparison_of_july_and_november_outturn_labels": 24
+      }
+    },
+    "trace_rows": 439,
+    "unique_exact_pairs": 344,
+    "current_exact_pairs": 14,
+    "noncurrent_or_unlisted_pairs": 330,
+    "claim_relationship_pointers": 1399,
+    "all_bundled_lifecycle_rows_checked": 304,
+    "bundled_states": {
+      "current": 301,
+      "superseded": 3
+    },
+    "ambiguous_bundled_url_count": 0,
+    "p70_total_reviewed": 346,
+    "p70_wave03_dispositions": 59,
+    "p70_cross_sector_relevant_dispositions": 8,
+    "p70_profile_rows_inspected": 110,
+    "target_W03_prior_groups_reused": 9,
+    "target_retained_claim_anchors": 35,
+    "target_source_trace_pointers": 22,
+    "target_R4_ledger_pointers": 47,
+    "run16_source_manifest_rows_indexed": 101,
+    "run16_candidate_groups_available_for_dedup": 144,
+    "run16_shared_context_pointers": 26
+  },
+  "verified_main": "eddf09fc4984c46948914e4b0ff5e7f9d241f629",
+  "expected_parent": "8c69b61ae1fddebe21c9b50949e2bddc245da284",
+  "prior_full_inventory": {
+    "file": "2026-12-28-run-16-government-depth-retained-inventory.json",
+    "blob_sha": "4e28e6408670fdf7f13801c9035f8197e98d3ee9",
+    "reuse": "unchanged exact full 439 trace/344 pair/1399 pointer inventory; rechecked every pair against unchanged current main lifecycle; not counted as fresh re-research; inventory path exact and present"
+  },
+  "target_prior_observation_groups": [
+    {
+      "id": "CG03-O001",
+      "profile_key": "defra",
+      "source_id": "CG03-S01",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_date": "2026-07-15 laid",
+      "reporting_period_and_scope": "FY26; England infrastructure/environmental regulation",
+      "retrieved_at": "2026-12-27T13:59:26.786380+00:00",
+      "locator": "PDF p20, Lead Environmental Regulator",
+      "domain": "operating model",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "Three pilots: Lower Thames Crossing, Falmouth Docks and East West Rail, for coordination of environmental regulation.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Pilot sites are not additional contracts or evidence of success.",
+      "source_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O002",
+      "profile_key": "defra",
+      "source_id": "CG03-S01",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_date": "2026-07-15 laid",
+      "reporting_period_and_scope": "FY26; Defra group digital delivery",
+      "retrieved_at": "2026-12-27T13:59:26.786380+00:00",
+      "locator": "PDF p59, digital and data technology services",
+      "domain": "technology",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "181 services moved to cloud infrastructure; automation processed more than 2.5m transactions with estimated 220,000 staff hours saved.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Reported activity and estimate, not an audited cash saving or supplier attribution. The same page's 1.5bn invoice statement needs owner validation and is excluded.",
+      "source_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O003",
+      "profile_key": "defra",
+      "source_id": "CG03-S01",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_date": "2026-07-15 laid",
+      "reporting_period_and_scope": "FY26; producer-responsibility scheme funding to local authorities",
+      "retrieved_at": "2026-12-27T13:59:26.786380+00:00",
+      "locator": "PDF p59, extended producer responsibility",
+      "domain": "operations",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "£1.4bn reached local authorities through the packaging extended producer responsibility arrangements.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Transfer/funding flow, not Defra revenue or UK value added.",
+      "source_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O004",
+      "profile_key": "defra",
+      "source_id": "CG03-S45",
+      "original_url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051e88",
+      "publisher": "Find a Tender, buyer-issued OCDS notices",
+      "document_date": "121984-2026: 2026-12-23T14:10:08Z; 109590-2026: 2026-11-19T10:28:51Z; 049845-2025: 2025-08-19T13:55:40+01:00; 049843-2025: 2025-08-19T13:55:15+01:00; 047419-2025: 2025-08-08T16:32:00+01:00; 025089-2025: 2025-05-22T15:19:17+01:00",
+      "reporting_period_and_scope": "23 Dec 2026 notice; signed 3 Dec; six-body UK estate",
+      "retrieved_at": "2026-12-27T14:02:16.347941+00:00",
+      "locator": "release 121984-2026, awards/suppliers and contracts/value, description and period",
+      "domain": "supplier / mechanism",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "IBM United Kingdom Limited (GB-PPON-PNQM-8935-PYGQ) signed FHAS; £156,036,387.43 excl VAT estimated TCV, approximately £127m implementation/BAU/projects plus £29m termination assistance; consolidation of six hosting/storage support contracts.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "TCV is estimated ceiling/perimeter, not realised spend. Exact structured end 2 Jan 2032, max 2 Jan 2034 differs from earlier dates and narrative five plus two; verify schedules before any expiry. Explicit exclusions are not new demand.",
+      "source_status": "direct original candidate/not admitted",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O027",
+      "profile_key": "cabinet-office",
+      "source_id": "CG03-S10",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "publisher": "Cabinet Office",
+      "document_date": "2026-09-14 laid",
+      "reporting_period_and_scope": "Jul 2026 onward, intended 1 Apr 2027",
+      "retrieved_at": "2026-12-27T13:59:27.074405+00:00",
+      "locator": "PDF p19, future organisational changes; p43, commercial function",
+      "domain": "operating model",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "No10 North established July 2026; OneGov Delivery Agency planned formally from 1 April 2027, operational services at arm's length.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Future agency not operating at FY26 or December 2026; do not treat planned remit as consolidated accounting.",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O028",
+      "profile_key": "cabinet-office",
+      "source_id": "CG03-S10",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "publisher": "Cabinet Office",
+      "document_date": "2026-09-14 laid",
+      "reporting_period_and_scope": "FY26; Cabinet Office and separately CCS commercial function",
+      "retrieved_at": "2026-12-27T13:59:27.074405+00:00",
+      "locator": "PDF pp27,43, spending graphic and commercial function",
+      "domain": "economics",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "£1,717m total net expenditure of department; commercial function reports £41.6bn public sector spend through agreements; CCS not consolidated.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Departmental expenditure vs procurement throughput; £41.6bn rounded to GCA £42bn, not additive.",
+      "source_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O052",
+      "profile_key": "gca",
+      "source_id": "CG03-S21",
+      "original_url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "publisher": "Government Commercial Agency (predecessor CCS account)",
+      "document_date": "2026-07-15 published/laid",
+      "reporting_period_and_scope": "FY26 predecessor CCS trading fund; UK public-sector customers",
+      "retrieved_at": "2026-12-27T13:59:30.250335+00:00",
+      "locator": "CEO statement and performance overview, commercial spend and benefits",
+      "domain": "economics / operating model",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "£42bn facilitated common goods/services spend, £5bn commercial benefits, 18,800 customers, 4,400 suppliers, about 97,000 transactions.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Not trading fund revenue, GVA or cash budget; £41.6bn in Cabinet Office report is overlapping rounded flow. Benefits methodology needs validation.",
+      "source_status": "direct original candidate/not admitted",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O053",
+      "profile_key": "gca",
+      "source_id": "CG03-S23",
+      "original_url": "https://www.gca.gov.uk/about-gca/crown-commercial-service-ccs",
+      "publisher": "Government Commercial Agency",
+      "document_date": "undated transition explainer; effective 2026-04-01 expressly stated",
+      "reporting_period_and_scope": "from 1 Apr 2026; current agency remit",
+      "retrieved_at": "2026-12-27T13:59:32.555895+00:00",
+      "locator": "GCA transition, CCS information page",
+      "domain": "identity / strategy",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "GCA successor to CCS with enhanced commercial remit from 1 April 2026.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "FY26 CCS performance not current GCA combined operational accounts; legal and sponsor perimeter to verify.",
+      "source_status": "direct original candidate/not admitted",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    },
+    {
+      "id": "CG03-O059",
+      "profile_key": "gca",
+      "source_id": "CG03-S21",
+      "original_url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "publisher": "Government Commercial Agency (predecessor CCS account)",
+      "document_date": "2026-07-15 published/laid",
+      "reporting_period_and_scope": "FY26 reporting published July 2026, transition context",
+      "retrieved_at": "2026-12-27T13:59:30.250335+00:00",
+      "locator": "Chair's statement and CEO introduction",
+      "domain": "leadership / strategy",
+      "evidence_kind": "publisher-reported fact (candidate)",
+      "observation": "Sam Ulyatt identified as CEO and first full year in FY26; Cabinet Office commercial teams joined CCS after year end to form enhanced agency.",
+      "measure_basis": "Number/unit/period and denominator, where disclosed, given in observation and reporting_period_and_scope; GBP nominal unless explicitly otherwise; no conversion or unpublished estimates",
+      "limit": "Leadership as reported in July, not independently current at retrieval. Separate successor operating perimeter, no assumed combined financial record.",
+      "source_status": "direct original candidate/not admitted",
+      "research_status": "newly_extracted_or_new_primary_candidate"
+    }
+  ],
+  "target_prior_gap_records": [
+    {
+      "profile_key": "defra",
+      "name": "Defra",
+      "existing_route_suffix": "central-government/defra",
+      "research_maturity": "deep partial; priority full-standard review",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Ministerial policy and group sponsor; DDTS services six bodies, not a legal identity for each",
+      "leadership_as_reported_not_current_verified": "Paul Kissack, Permanent Secretary, 01 PDF p9",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O001",
+        "CG03-O002",
+        "CG03-O003",
+        "CG03-O004"
+      ],
+      "source_ids": [
+        "CG03-S01",
+        "CG03-S45"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-01",
+          "source_revision": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+          "locator": "PDF page 36, performance report",
+          "additional_evidence_locator": "PDF pages 46 and 67",
+          "programme_refs": [
+            "DEFRA_0015_2122-Q1",
+            "DEFRA_0587_2526-Q3",
+            "DEFRA_0348_2324-Q4",
+            "DEFRA_0008_2021-Q1",
+            "DEFRA_0007_2021-Q1",
+            "march-2026-source-line-182",
+            "DEFRA_0014_2021-Q4",
+            "DEFRA_0236_2324-Q1",
+            "DEFRA_0040_2122-Q3",
+            "DEFRA_0190_2223-Q3",
+            "DEFRA_0013_2021-Q4",
+            "DEFRA_0349_2324-Q4"
+          ],
+          "contract_refs": [
+            "defra-fhas",
+            "defra-adms"
+          ],
+          "treasury_group_refs": [
+            {
+              "group": "Environment, Food and Rural Affairs",
+              "source_locator": "L1239",
+              "fy25_26_july_outturn_gbp_m": 7313,
+              "fy26_27_july_plan_gbp_m": 7577,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [
+        "r2-platform-snow-defra-hr-programme",
+        "r2-platform-snow-defra-training-programme",
+        "r2-kainos-defra-ipaffs",
+        "r2-kainos-defra-adms"
+      ],
+      "outstanding_evidence": "Finance: reconcile group DEL vs Treasury DEL, agency transfer/consolidation. Map DDTS workflow, estates, FTE, RPA and EA delegated authority; obtain IBM signed schedules and current ServiceNow/Kainos workshare; validated baselines and risks.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "cabinet-office",
+      "name": "Cabinet Office",
+      "existing_route_suffix": "central-government/cabinet-office",
+      "research_maturity": "deep partial",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "Centre of government, cross-government functions; GCA not consolidated, OneGov future delivery agency",
+      "leadership_as_reported_not_current_verified": "Catherine Little, COO Civil Service, Permanent Secretary and accounting officer, 10 p10; Antonia Romeo Cabinet Secretary p73",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O027",
+        "CG03-O028"
+      ],
+      "source_ids": [
+        "CG03-S10"
+      ],
+      "retained_profile_links": [
+        {
+          "r4_id": "r4-priority-10",
+          "source_revision": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+          "locator": "PDF pages 14 and 22, performance overview",
+          "additional_evidence_locator": "PDF page 22, Government Property",
+          "programme_refs": [
+            "CO_0176_2223-Q3",
+            "CO_0438_2425-Q3",
+            "CO_0027_2021-Q4",
+            "CO_0120_2223-Q1"
+          ],
+          "contract_refs": [],
+          "treasury_group_refs": [
+            {
+              "group": "Cabinet Office",
+              "source_locator": "L1244",
+              "fy25_26_july_outturn_gbp_m": 1134,
+              "fy26_27_july_plan_gbp_m": 1777,
+              "state": "historical July PESA label only; not legal entity, ICT spend or contract value"
+            }
+          ]
+        }
+      ],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Reconcile Cabinet Office net vs DEL, current OneGov service transfer effective dates incl pensions, contracts and outcomes; GCA predecessor perimeter not combined.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    },
+    {
+      "profile_key": "gca",
+      "name": "Government Commercial Agency / predecessor CCS",
+      "existing_route_suffix": null,
+      "research_maturity": "deep partial non-route candidate",
+      "full_twin_qualifying": false,
+      "identity_and_operating_remit": "GCA combined CCS and selected Cabinet Office commercial teams 1 Apr 2026; FY26 predecessor trading fund",
+      "leadership_as_reported_not_current_verified": "Sam Ulyatt, CEO as reported July 2026, 21 chair statement",
+      "new_and_reconciled_observation_ids": [
+        "CG03-O052",
+        "CG03-O053",
+        "CG03-O059"
+      ],
+      "source_ids": [
+        "CG03-S21",
+        "CG03-S23"
+      ],
+      "retained_profile_links": [],
+      "retained_r2_role_ids": [],
+      "outstanding_evidence": "Full legal/sponsor identity and own FY26 predecessor income/resources vs £42bn facilitated flow; current combined profile, framework calloffs and unique sector buyers, staff and delivery controls.",
+      "domain_coverage": {
+        "L01/L02/I01/I02": "partial remit and dated leadership; full verified legal/sponsor/board/role edge map missing",
+        "L03/L05": "reported economic or service measures where cited; full reconciled comparable history and operating drivers not established",
+        "L04/L06-L10": "partial service/strategy/programme context; all material units, investment milestones, revised baselines, targets and governance gaps",
+        "I03-I09/I11-I12": "specific supported mechanisms and metrics only; estate/workforce/control, end-to-end process and systems graph incomplete",
+        "I10": "specific bounded named roles only; signed agreement, exact buyer/supplier binding, scope, terms and lifecycle incomplete unless expressly evidenced",
+        "F01-F05 and remaining Forces families": "no complete evidence-backed forces/peer/SWOT analysis; distinguish external policy and internal response; no unsupported score or Pipeline promotion"
+      },
+      "review_gate": "Source owner exact claim and current lifecycle; enterprise architect canonical identity/relationships and completeness; independent researcher fact/period checks; no release authority."
+    }
+  ],
+  "target_source_trace_pointers": [
+    {
+      "origin": "Wave03 source manifest",
+      "id": "01",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "prior_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "period": "FY ended 31 March 2026",
+      "retrieval": "2026-12-27T13:59:26.786380+00:00",
+      "published_document": "CG03-S01"
+    },
+    {
+      "origin": "Wave03 source manifest",
+      "id": "10",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "prior_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+      "period": "FY ended 31 March 2026",
+      "retrieval": "2026-12-27T13:59:27.074405+00:00",
+      "published_document": "CG03-S10"
+    },
+    {
+      "origin": "Wave03 source manifest",
+      "id": "21",
+      "url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "sha256": "73f4c1f32635808cf47413af136c2981e3a19d63e617e153e686d82610a0d37f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "prior_status": "direct original candidate/not admitted",
+      "period": "FY ended 31 March 2026",
+      "retrieval": "2026-12-27T13:59:30.250335+00:00",
+      "published_document": "CG03-S21"
+    },
+    {
+      "origin": "Wave03 source manifest",
+      "id": "23",
+      "url": "https://www.gca.gov.uk/about-gca/crown-commercial-service-ccs",
+      "sha256": "37db24563ae514508d06c85866de7d3535cdbf792dd0ae671eabe194766151db",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "prior_status": "direct original candidate/not admitted",
+      "period": "see individual notice, snapshot or observation",
+      "retrieval": "2026-12-27T13:59:32.555895+00:00",
+      "published_document": "CG03-S23"
+    },
+    {
+      "origin": "Current main R4 source capture ledger",
+      "id": "c6ec975723e634106c740f2100b861a7f5eb67a13f941691a28f506f31e134d2",
+      "url": "https://www.gov.uk/api/content/government/organisations/government-commercial-agency",
+      "sha256": "c6ec975723e634106c740f2100b861a7f5eb67a13f941691a28f506f31e134d2",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "retrieval": "2026-12-19T13:25:47.006502+00:00",
+      "bytes": 29805
+    },
+    {
+      "origin": "Current main R4 source capture ledger",
+      "id": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "retrieval": "2026-12-19T13:26:44.022041+00:00",
+      "bytes": 3979195
+    },
+    {
+      "origin": "Current main R4 source capture ledger",
+      "id": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "retrieval": "2026-12-19T13:26:53.419300+00:00",
+      "bytes": 12923666
+    },
+    {
+      "origin": "current main adapter r2customers",
+      "id": "r2-customer-dwp-hpe",
+      "url": "https://www.gca.gov.uk/news/dwp-digital-make-savings-on-digital-transformation-with-pay-as-you-use-model",
+      "sha256": "5d5a7a1e84078f476cf479931ebacb494a4fe761e1db097cd6d144872bccd3c8",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "publisher": "Government Commercial Agency",
+      "document_date": "2023-08-03",
+      "period": "August 2023 procurement-body case",
+      "organisation_keys": [
+        "hpe"
+      ],
+      "claim_ids": [
+        "r2-customer-dwp-hpe"
+      ]
+    },
+    {
+      "origin": "current main adapter r2services",
+      "id": "r2-service-kainos-defra-ipaffs",
+      "url": "https://www.kainos.com/insights/news/defra-award-win-news-2025",
+      "sha256": "e236a59af3195dd320fe687d9a532ef1fc0149ab4432d3a829e8bd77a17b0169",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "publisher": "Kainos",
+      "document_date": null,
+      "period": "Case study inspected December 2026",
+      "organisation_keys": [
+        "kainos"
+      ],
+      "claim_ids": [
+        "r2-service-kainos-defra-ipaffs"
+      ]
+    },
+    {
+      "origin": "current main adapter r2services",
+      "id": "r2-service-kainos-defra-adms",
+      "url": "https://www.kainos.com/insights/news/kainos-and-defras-digital-first-ambitions",
+      "sha256": "02bff096ae311dad41b5625a4e6727867c01fb25f4b664b684e4aa785ba1e00e",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "publisher": "Kainos",
+      "document_date": null,
+      "period": "Case study inspected December 2026",
+      "organisation_keys": [
+        "kainos"
+      ],
+      "claim_ids": [
+        "r2-service-kainos-defra-adms"
+      ]
+    },
+    {
+      "origin": "current main adapter p59",
+      "id": "p59-cabinet-office",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "publisher": "Cabinet Office",
+      "document_date": null,
+      "period": "2025–26 annual reporting",
+      "organisation_keys": [
+        "cabinet-office"
+      ],
+      "claim_ids": [
+        "p59-r4-priority-10",
+        "p59-r4-priority-10-context"
+      ]
+    },
+    {
+      "origin": "current main adapter public",
+      "id": "defra-2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_date": "2026-07-15",
+      "period": "Year ended 31 March 2026",
+      "organisation_keys": [
+        "defra"
+      ],
+      "claim_ids": [
+        "defra-fy26-outturn",
+        "defra-fy26-fte",
+        "defra-fy26-flood",
+        "defra-fy26-remit"
+      ]
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O001",
+      "prior_determination": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O002",
+      "prior_determination": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S01",
+      "url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O003",
+      "prior_determination": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S10",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O027",
+      "prior_determination": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S10",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O028",
+      "prior_determination": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S21",
+      "url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "sha256": "73f4c1f32635808cf47413af136c2981e3a19d63e617e153e686d82610a0d37f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O052",
+      "prior_determination": "direct original candidate/not admitted"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S23",
+      "url": "https://www.gca.gov.uk/about-gca/crown-commercial-service-ccs",
+      "sha256": "37db24563ae514508d06c85866de7d3535cdbf792dd0ae671eabe194766151db",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O053",
+      "prior_determination": "direct original candidate/not admitted"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "CG03-S21",
+      "url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+      "sha256": "73f4c1f32635808cf47413af136c2981e3a19d63e617e153e686d82610a0d37f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "CG03-O059",
+      "prior_determination": "direct original candidate/not admitted"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "TS5-S022",
+      "url": "https://www.equalexperts.com/blog/public-sector/how-weve-built-efficiency-innovation-and-trust-in-24-months-with-defra/",
+      "sha256": "d21d0a4458c518f78730ece5035b84a9c0628023e15331eb808e0e0627e160f1",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "TS5-O035",
+      "prior_determination": "new original candidate; not Source-admitted; lifecycle/withdrawal check required"
+    },
+    {
+      "origin": "P7.0 prior review",
+      "id": "TS5-S022",
+      "url": "https://www.equalexperts.com/blog/public-sector/how-weve-built-efficiency-innovation-and-trust-in-24-months-with-defra/",
+      "sha256": "d21d0a4458c518f78730ece5035b84a9c0628023e15331eb808e0e0627e160f1",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission",
+      "candidate_id": "TS5-O036",
+      "prior_determination": "new original candidate; not Source-admitted; lifecycle/withdrawal check required"
+    }
+  ],
+  "target_retained_claim_anchors": [
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O001",
+      "enterprise": "defra",
+      "source_id": "CG03-S01",
+      "locator": "PDF p20, Lead Environmental Regulator",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O002",
+      "enterprise": "defra",
+      "source_id": "CG03-S01",
+      "locator": "PDF p59, digital and data technology services",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O003",
+      "enterprise": "defra",
+      "source_id": "CG03-S01",
+      "locator": "PDF p59, extended producer responsibility",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O004",
+      "enterprise": "defra",
+      "source_id": "CG03-S45",
+      "locator": "release 121984-2026, awards/suppliers and contracts/value, description and period",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O027",
+      "enterprise": "cabinet-office",
+      "source_id": "CG03-S10",
+      "locator": "PDF p19, future organisational changes; p43, commercial function",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O028",
+      "enterprise": "cabinet-office",
+      "source_id": "CG03-S10",
+      "locator": "PDF pp27,43, spending graphic and commercial function",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O052",
+      "enterprise": "gca",
+      "source_id": "CG03-S21",
+      "locator": "CEO statement and performance overview, commercial spend and benefits",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O053",
+      "enterprise": "gca",
+      "source_id": "CG03-S23",
+      "locator": "GCA transition, CCS information page",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "Wave03 prior candidate",
+      "id": "CG03-O059",
+      "enterprise": "gca",
+      "source_id": "CG03-S21",
+      "locator": "Chair's statement and CEO introduction",
+      "disposition": "prior only; not new"
+    },
+    {
+      "origin": "current main r4-priority-profiles.json",
+      "record_family": null,
+      "id": "r4-priority-01",
+      "row": 1,
+      "source_revision": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+      "locator": "PDF page 36, performance report",
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-priority-profiles.json",
+      "record_family": null,
+      "id": "r4-priority-10",
+      "row": 10,
+      "source_revision": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+      "locator": "PDF pages 14 and 22, performance overview",
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-agency-foundations.json",
+      "record_family": null,
+      "id": "R4-BODY-001",
+      "row": 1,
+      "source_revision": "c6ec975723e634106c740f2100b861a7f5eb67a13f941691a28f506f31e134d2",
+      "source_url": "https://www.gov.uk/api/content/government/organisations/government-commercial-agency",
+      "locator": null,
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-organisation-census.json",
+      "record_family": "departments",
+      "id": "Cabinet Office",
+      "row": 2,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L78",
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-organisation-census.json",
+      "record_family": "affiliations",
+      "id": "Government Commercial Agency",
+      "row": 9,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L96",
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-organisation-census.json",
+      "record_family": "affiliations",
+      "id": "Defra's Science Advisory Council",
+      "row": 149,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L325",
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-organisation-census.json",
+      "record_family": "priority_research_queue",
+      "id": "Government Commercial Agency",
+      "row": 1,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-contract-supplier-register.json",
+      "record_family": "contract_chains_and_allocated_programmes",
+      "id": "defra-fhas",
+      "row": 16,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-contract-supplier-register.json",
+      "record_family": "contract_chains_and_allocated_programmes",
+      "id": "defra-adms",
+      "row": 17,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-contract-supplier-register.json",
+      "record_family": "retained_r2_role_references",
+      "id": "r2-platform-snow-defra-hr-programme",
+      "row": 1,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": "retained R2 attribution; no new source capture, active term or legal-ID binding established",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-contract-supplier-register.json",
+      "record_family": "retained_r2_role_references",
+      "id": "r2-platform-snow-defra-training-programme",
+      "row": 2,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": "retained R2 attribution; no new source capture, active term or legal-ID binding established",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-contract-supplier-register.json",
+      "record_family": "retained_r2_role_references",
+      "id": "r2-kainos-defra-ipaffs",
+      "row": 8,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": "retained R2 attribution; no new source capture, active term or legal-ID binding established",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-contract-supplier-register.json",
+      "record_family": "retained_r2_role_references",
+      "id": "r2-kainos-defra-adms",
+      "row": 9,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": "retained R2 attribution; no new source capture, active term or legal-ID binding established",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "id": "r4-programme-CO_0176_2223-Q3",
+      "row": 1,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L64-L73",
+      "research_state": "discovery_only",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "id": "r4-programme-CO_0120_2223-Q1",
+      "row": 2,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L78-L84",
+      "research_state": "discovery_only",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "id": "r4-programme-CO_0027_2021-Q4",
+      "row": 3,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L77-L77",
+      "research_state": "discovery_only",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "id": "r4-programme-CO_0033_2122-Q1",
+      "row": 24,
+      "source_revision": null,
+      "source_url": null,
+      "locator": "L622-L627",
+      "research_state": "discovery_only",
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main r4-departmental-economics.json",
+      "record_family": "comparison_of_july_and_november_outturn_labels",
+      "id": "Cabinet Office",
+      "row": 20,
+      "source_revision": null,
+      "source_url": null,
+      "locator": null,
+      "research_state": null,
+      "disposition": "prior retained pointer; not a new claim or eligibility"
+    },
+    {
+      "origin": "current main adapter r2services",
+      "id": "r2-service-kainos-defra-ipaffs",
+      "source_id": "r2-service-kainos-defra-ipaffs",
+      "topic": "partners",
+      "locator": "Project account and Defra delivery director statement",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter r2services",
+      "id": "r2-service-kainos-defra-adms",
+      "source_id": "r2-service-kainos-defra-adms",
+      "topic": "partners",
+      "locator": "Announcement and About the contract",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter p59",
+      "id": "p59-r4-priority-10",
+      "source_id": "p59-cabinet-office",
+      "topic": "strategy",
+      "locator": "PDF pages 14 and 22, performance overview",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter p59",
+      "id": "p59-r4-priority-10-context",
+      "source_id": "p59-cabinet-office",
+      "topic": "strategy",
+      "locator": "PDF page 22, Government Property",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter public",
+      "id": "defra-fy26-outturn",
+      "source_id": "defra-2026",
+      "topic": "finance",
+      "locator": "Printed page 61, group spend against net budgets",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter public",
+      "id": "defra-fy26-fte",
+      "source_id": "defra-2026",
+      "topic": "people",
+      "locator": "Printed page 10, regional FTE table",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter public",
+      "id": "defra-fy26-flood",
+      "source_id": "defra-2026",
+      "topic": "operations",
+      "locator": "Printed page 40, key performance information and figure 15",
+      "disposition": "retained literal claim; not new"
+    },
+    {
+      "origin": "current main adapter public",
+      "id": "defra-fy26-remit",
+      "source_id": "defra-2026",
+      "topic": "strategy",
+      "locator": "Printed page 5, Defra’s structure and business model",
+      "disposition": "retained literal claim; not new"
+    }
+  ],
+  "target_R4_ledger_pointers": [
+    {
+      "ledger": "r4-priority-profiles.json",
+      "record_family": null,
+      "row": 1,
+      "identifiers": {
+        "id": "r4-priority-01",
+        "name": "Defra",
+        "source_revision": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+        "locator": "PDF page 36, performance report"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profiles.json",
+      "record_family": null,
+      "row": 10,
+      "identifiers": {
+        "id": "r4-priority-10",
+        "name": "Cabinet Office",
+        "source_revision": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+        "locator": "PDF pages 14 and 22, performance overview"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profiles.json",
+      "record_family": null,
+      "row": 18,
+      "identifiers": {
+        "id": "r4-priority-18",
+        "name": "Environment Agency",
+        "source_revision": "17013ae59ec76e7de2b8408cda4cb41bd321e23f46afd8b236aae8691df4e263",
+        "locator": "PDF page 58, drainage board programme"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profiles.json",
+      "record_family": null,
+      "row": 19,
+      "identifiers": {
+        "id": "r4-priority-19",
+        "name": "Rural Payments Agency",
+        "source_revision": "e3c7f71b823cb3dc5488c60113800bfd0e1d1d15e291e96273e1da1a4d9fd273",
+        "locator": "Online annual report, mapping and geospatial services; inspections"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profile-seeds.json",
+      "record_family": "profiles",
+      "row": 1,
+      "identifiers": {
+        "research_profile_key": "r4-priority-01",
+        "name": "Defra"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profile-seeds.json",
+      "record_family": "profiles",
+      "row": 10,
+      "identifiers": {
+        "research_profile_key": "r4-priority-10",
+        "name": "Cabinet Office"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profile-seeds.json",
+      "record_family": "profiles",
+      "row": 18,
+      "identifiers": {
+        "research_profile_key": "r4-priority-18",
+        "name": "Environment Agency"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-priority-profile-seeds.json",
+      "record_family": "profiles",
+      "row": 19,
+      "identifiers": {
+        "research_profile_key": "r4-priority-19",
+        "name": "Rural Payments Agency"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 14,
+      "identifiers": {
+        "research_key": "DEFRA_0015_2122-Q1",
+        "source_locator": "L145-L150"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 15,
+      "identifiers": {
+        "research_key": "DEFRA_0587_2526-Q3",
+        "source_locator": "L151-L156"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 16,
+      "identifiers": {
+        "research_key": "DEFRA_0348_2324-Q4",
+        "source_locator": "L157-L165"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 17,
+      "identifiers": {
+        "research_key": "DEFRA_0008_2021-Q1",
+        "source_locator": "L166-L174"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 18,
+      "identifiers": {
+        "research_key": "DEFRA_0007_2021-Q1",
+        "source_locator": "L175-L181"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 19,
+      "identifiers": {
+        "research_key": "march-2026-source-line-182",
+        "source_locator": "L182-L183"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 20,
+      "identifiers": {
+        "research_key": "DEFRA_0014_2021-Q4",
+        "source_locator": "L184-L192"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 21,
+      "identifiers": {
+        "research_key": "DEFRA_0236_2324-Q1",
+        "source_locator": "L193-L195"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 22,
+      "identifiers": {
+        "research_key": "DEFRA_0040_2122-Q3",
+        "source_locator": "L196-L210"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 23,
+      "identifiers": {
+        "research_key": "DEFRA_0190_2223-Q3",
+        "source_locator": "L211-L222"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 24,
+      "identifiers": {
+        "research_key": "DEFRA_0013_2021-Q4",
+        "source_locator": "L223-L233"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "march_programmes",
+      "row": 25,
+      "identifiers": {
+        "research_key": "DEFRA_0349_2324-Q4",
+        "source_locator": "L234-L239"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "april_portfolio",
+      "row": 5,
+      "identifiers": {
+        "programme_id": "DEFRA_0040_2122-Q3",
+        "source_locator": "L76",
+        "state": "reported April portfolio membership only; not an award or procurement requirement"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "april_portfolio",
+      "row": 6,
+      "identifiers": {
+        "programme_id": "DEFRA_0007_2021-Q1",
+        "source_locator": "L77",
+        "state": "reported April portfolio membership only; not an award or procurement requirement"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "april_portfolio",
+      "row": 7,
+      "identifiers": {
+        "programme_id": "DEFRA_0008_2021-Q1",
+        "source_locator": "L78",
+        "state": "reported April portfolio membership only; not an award or procurement requirement"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "april_portfolio",
+      "row": 8,
+      "identifiers": {
+        "programme_id": "DEFRA_0587_2526-Q3",
+        "source_locator": "L79",
+        "state": "reported April portfolio membership only; not an award or procurement requirement"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "april_portfolio",
+      "row": 9,
+      "identifiers": {
+        "programme_id": "DEFRA_0590_2526-Q3",
+        "source_locator": "L80",
+        "state": "reported April portfolio membership only; not an award or procurement requirement"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-programme-census.json",
+      "record_family": "april_portfolio",
+      "row": 10,
+      "identifiers": {
+        "programme_id": "DEFRA_0236_2324-Q1",
+        "source_locator": "L81",
+        "state": "reported April portfolio membership only; not an award or procurement requirement"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 1,
+      "identifiers": {
+        "notice_id": "089992-2026",
+        "source_revision": "557f66b94465fc3fc6c573d2e45267da5ca469ad15805fb2b37f3620f2157117"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 2,
+      "identifiers": {
+        "notice_id": "105230-2026",
+        "source_revision": "5bb3250366deffe787f13f7144b0abaf5343c003e0899033b5e96986ac312460"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 3,
+      "identifiers": {
+        "notice_id": "105230-2026",
+        "source_revision": "5bb3250366deffe787f13f7144b0abaf5343c003e0899033b5e96986ac312460"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 4,
+      "identifiers": {
+        "notice_id": "107556-2026",
+        "source_revision": "0644038427cc241a5e48ab680fc5deba813e164fdc9b8ae979cfea9f93f2f812"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 5,
+      "identifiers": {
+        "notice_id": "108336-2026",
+        "source_revision": "47e65f7469b2d114797cffb4aab9cf2a0bd1d381197d1b6927ed66666bb0d74e"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 6,
+      "identifiers": {
+        "notice_id": "108405-2026",
+        "source_revision": "8b664aed1a405924670a60c8d9df1cb6bdafd40bff2f64a17890b2ab0e24e99d"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-notice-research.json",
+      "record_family": "procurements",
+      "row": 95,
+      "identifiers": {
+        "notice_id": "075057-2026",
+        "source_revision": "e40bb728446c89bb41b90c57b4300121e5f3a75c53cb7cdb07db9391a68ab2c2"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-contract-supplier-register.json",
+      "record_family": "contract_chains_and_allocated_programmes",
+      "row": 1,
+      "identifiers": {
+        "id": "synergy-shared-services",
+        "source_locator": "ministerial statement 17 November 2026"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-contract-supplier-register.json",
+      "record_family": "contract_chains_and_allocated_programmes",
+      "row": 16,
+      "identifiers": {
+        "id": "defra-fhas"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-contract-supplier-register.json",
+      "record_family": "contract_chains_and_allocated_programmes",
+      "row": 17,
+      "identifiers": {
+        "id": "defra-adms"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 1,
+      "identifiers": {
+        "research_case_id": "r4-programme-CO_0176_2223-Q3",
+        "source_locator": "L64-L73",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 2,
+      "identifiers": {
+        "research_case_id": "r4-programme-CO_0120_2223-Q1",
+        "source_locator": "L78-L84",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 3,
+      "identifiers": {
+        "research_case_id": "r4-programme-CO_0027_2021-Q4",
+        "source_locator": "L77-L77",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 4,
+      "identifiers": {
+        "research_case_id": "r4-programme-DEFRA_0587_2526-Q3",
+        "source_locator": "L151-L156",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 5,
+      "identifiers": {
+        "research_case_id": "r4-programme-DEFRA_0348_2324-Q4",
+        "source_locator": "L157-L165",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 6,
+      "identifiers": {
+        "research_case_id": "r4-programme-DEFRA_0008_2021-Q1",
+        "source_locator": "L166-L174",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 7,
+      "identifiers": {
+        "research_case_id": "r4-programme-DEFRA_0040_2122-Q3",
+        "source_locator": "L196-L210",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 8,
+      "identifiers": {
+        "research_case_id": "r4-programme-DEFRA_0190_2223-Q3",
+        "source_locator": "L211-L222",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 9,
+      "identifiers": {
+        "research_case_id": "r4-programme-DEFRA_0349_2324-Q4",
+        "source_locator": "L234-L239",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-commercial-programme-screen.json",
+      "record_family": "cases",
+      "row": 24,
+      "identifiers": {
+        "research_case_id": "r4-programme-CO_0033_2122-Q1",
+        "source_locator": "L622-L627",
+        "disposition": "discovery_only"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    },
+    {
+      "ledger": "r4-departmental-economics.json",
+      "record_family": "comparison_of_july_and_november_outturn_labels",
+      "row": 20,
+      "identifiers": {
+        "reporting_group": "Cabinet Office"
+      },
+      "scope": "related index pointer only, measurement and status in exact retained ledger; not new claim"
+    }
+  ],
+  "p70_context_dispositions": [
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O001",
+      "source_id": "CG03-S01",
+      "source_trace": {
+        "manifest_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+        "original_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+        "original_sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+        "exact_bundled_lifecycle": "current",
+        "exact_main_source_keys": [
+          "mundara_public_evidence:defra-2026"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": [
+        "/mundara/uk/central-government/defra"
+      ]
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O002",
+      "source_id": "CG03-S01",
+      "source_trace": {
+        "manifest_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+        "original_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+        "original_sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+        "exact_bundled_lifecycle": "current",
+        "exact_main_source_keys": [
+          "mundara_public_evidence:defra-2026"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": [
+        "/mundara/uk/central-government/defra"
+      ]
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O003",
+      "source_id": "CG03-S01",
+      "source_trace": {
+        "manifest_status": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+        "original_url": "https://assets.publishing.service.gov.uk/media/6a74a43abde92a23046b24a0/Defra-ARA-2025-26-laid-15July26.pdf",
+        "original_sha256": "95b32ab98981b7bad6d18bd1f4661251dc592e23bd285cbc7ada292fbe491945",
+        "exact_bundled_lifecycle": "current",
+        "exact_main_source_keys": [
+          "mundara_public_evidence:defra-2026"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "eligible retained exact bundled-current PIN (effective owner lifecycle not visible); newly extracted facts remain candidate",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": [
+        "/mundara/uk/central-government/defra"
+      ]
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O004",
+      "source_id": "CG03-S45",
+      "source_trace": {
+        "manifest_status": "direct original candidate/not admitted",
+        "original_url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051e88",
+        "original_sha256": "0bd707734d775c12b1294fe23efb160a3e52fca08f7864c1f8e47a6b54cc73ae",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "direct original candidate/not admitted",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": [
+        "/mundara/uk/central-government/defra"
+      ]
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O027",
+      "source_id": "CG03-S10",
+      "source_trace": {
+        "manifest_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+        "original_url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+        "original_sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p59_evidence:p59-cabinet-office"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": [
+        "/mundara/uk/central-government/cabinet-office"
+      ]
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O028",
+      "source_id": "CG03-S10",
+      "source_trace": {
+        "manifest_status": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+        "original_url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+        "original_sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [
+          "mundara_p59_evidence:p59-cabinet-office"
+        ],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "retained original R4 exact, conditional P5.9; effective live eligibility unverified; candidate only",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": [
+        "/mundara/uk/central-government/cabinet-office"
+      ]
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O052",
+      "source_id": "CG03-S21",
+      "source_trace": {
+        "manifest_status": "direct original candidate/not admitted",
+        "original_url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+        "original_sha256": "73f4c1f32635808cf47413af136c2981e3a19d63e617e153e686d82610a0d37f",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "direct original candidate/not admitted",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": []
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O053",
+      "source_id": "CG03-S23",
+      "source_trace": {
+        "manifest_status": "direct original candidate/not admitted",
+        "original_url": "https://www.gca.gov.uk/about-gca/crown-commercial-service-ccs",
+        "original_sha256": "37db24563ae514508d06c85866de7d3535cdbf792dd0ae671eabe194766151db",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "direct original candidate/not admitted",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": []
+    },
+    {
+      "wave": 3,
+      "candidate_id": "CG03-O059",
+      "source_id": "CG03-S21",
+      "source_trace": {
+        "manifest_status": "direct original candidate/not admitted",
+        "original_url": "https://www.gov.uk/government/publications/government-commercial-agency-annual-report-and-accounts-2025-to-2026/gca-annual-report-and-accounts-2025-to-2026-accessible-version",
+        "original_sha256": "73f4c1f32635808cf47413af136c2981e3a19d63e617e153e686d82610a0d37f",
+        "exact_bundled_lifecycle": "not present",
+        "exact_main_source_keys": [],
+        "same_literal_url_other_revision": false,
+        "effective_owner_lifecycle": "not inspected; not established by offline snapshot"
+      },
+      "source_disposition": "direct original candidate/not admitted",
+      "exact_claim_equivalence": "not established by document match",
+      "new_dot_eligibility": "review pending; no Dot admission",
+      "route_references": []
+    }
+  ],
+  "baseline_public_audit_rows": [
+    {
+      "industry": "Banking",
+      "profile": "Lloyds Banking Group",
+      "route": "/mundara/uk/banking/lloyds",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/bank-cutaway | /mundara/art/lloyds",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "843",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "3",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/bank-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "283",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "10",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/banking-topics | /mundara/art/lloyds",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "271",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    },
+    {
+      "industry": "Central Government",
+      "profile": "Defra",
+      "route": "/mundara/uk/central-government/defra",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Operations · Leadership and people · Strategy and forces",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "819",
+      "landscape_chrome_images": "/mundara/art/p55-ref-defra",
+      "landscape_flow_markers": "3",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "4",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "1101",
+      "inside_chrome_images": "/mundara/art/p55-ref-defra",
+      "inside_flow_markers": "4",
+      "inside_tables": "0",
+      "inside_linked_topics": "4",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "362",
+      "forces_chrome_images": "/mundara/art/p55-ref-defra",
+      "forces_flow_markers": "1",
+      "forces_tables": "0",
+      "forces_linked_topics": "1"
+    },
+    {
+      "industry": "Central Government",
+      "profile": "Cabinet Office",
+      "route": "/mundara/uk/central-government/cabinet-office",
+      "role": "Departments and policy owners",
+      "live_depth": "Focused",
+      "live_evidence_topics": "Strategy and forces",
+      "native_calibration": "False",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "0",
+      "landscape_text_words": "88",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "0",
+      "inside_status": "200",
+      "inside_images": "",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "0",
+      "inside_text_words": "78",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "0",
+      "forces_status": "200",
+      "forces_images": "",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "80",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "0"
+    },
+    {
+      "industry": "Commercial Aviation",
+      "profile": "easyJet",
+      "route": "/mundara/uk/aviation/easyjet",
+      "role": "Native reference/provider",
+      "live_depth": "Detailed",
+      "live_evidence_topics": "Economics · Operations · Suppliers and relationships · Strategy and forces · Market and customers",
+      "native_calibration": "True",
+      "dedicated_p54_art": "False",
+      "landscape_status": "200",
+      "landscape_images": "/mundara/art/airport-cutaway | /mundara/art/easyjet",
+      "landscape_bad_art": "",
+      "landscape_main": "True",
+      "landscape_visuals": "1",
+      "landscape_text_words": "1081",
+      "landscape_chrome_images": "",
+      "landscape_flow_markers": "0",
+      "landscape_tables": "0",
+      "landscape_linked_topics": "1",
+      "inside_status": "200",
+      "inside_images": "/mundara/art/airport-cutaway",
+      "inside_bad_art": "",
+      "inside_main": "True",
+      "inside_visuals": "2",
+      "inside_text_words": "271",
+      "inside_chrome_images": "",
+      "inside_flow_markers": "0",
+      "inside_tables": "0",
+      "inside_linked_topics": "8",
+      "forces_status": "200",
+      "forces_images": "/mundara/art/aviation-topics | /mundara/art/easyjet",
+      "forces_bad_art": "",
+      "forces_main": "True",
+      "forces_visuals": "0",
+      "forces_text_words": "262",
+      "forces_chrome_images": "",
+      "forces_flow_markers": "0",
+      "forces_tables": "0",
+      "forces_linked_topics": "6"
+    }
+  ],
+  "dedup_run16_shared_context": [
+    {
+      "id": "D16-CTX-01",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Table 6 FYTD receipts; notes 1 and rounded differences",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "April–November 2026 vs April–November 2025",
+      "perimeter": "UK central government national accounts subsector; not individual department",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-02",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Table 7; footnotes on transfers, interest and net investment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "April–November 2026 vs April–November 2025",
+      "perimeter": "UK central government national accounts subsector; not individual department",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-03",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Table 8 FYTD ONS estimates / OBR Oct26 forecast",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "April–November 2026 vs April–November 2025",
+      "perimeter": "UK fiscal subsectors estimate vs October 2026 OBR forecast",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-04",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psf",
+          "identity": "DOT16-S-028104b7f8b7c3cb1c7b",
+          "exact_locator": "Section 2 threshold freeze; Main points and table 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "November 2026; repayment threshold freeze April 2027–April 2030",
+      "perimeter": "Public sector finance statistical classification",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-05",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-pesa",
+          "identity": "DOT16-S-5eaed922c44e47b1ca4e",
+          "exact_locator": "Printed p88 Table 6.5, FY24/25 FY25/26, 2026/27 plan; footnote 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY24/25–FY25/26 outturn; July 2026 vintage",
+      "perimeter": "PESA central government own expenditure, excluding temporary reclassified banks",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-06",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-pesa",
+          "identity": "DOT16-S-5eaed922c44e47b1ca4e",
+          "exact_locator": "Printed p88 Table 6.5 current and capital procurement, pay and grants",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY24/25–FY25/26 outturn; FY26/27 plan",
+      "perimeter": "PESA central government own expenditure on services by economic category",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-07",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-pesa",
+          "identity": "DOT16-S-5eaed922c44e47b1ca4e",
+          "exact_locator": "Printed pp76–77 Tables 5.5,5.6 public sector procurement by function",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY24/25–FY25/26 outturn",
+      "perimeter": "Public sector expenditure on services; functional categories not departments or SIC",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-08",
+      "field": "identity and legal/reporting perimeter",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "Printed pp78–80 statements and pp197–198 C&AG report",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-wganao",
+          "identity": "DOT16-S-9f5a6db1d18b686b8cbe",
+          "exact_locator": "Overview audit opinion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY ended 31 March 2025",
+      "perimeter": "WGA public sector accounting perimeter as presented",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-09",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "Printed p78 Statement of Revenue and Expenditure",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY24/25 vs FY23/24",
+      "perimeter": "WGA consolidated, disclaimed true-and-fair opinion",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-10",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "Printed p80 Statement of Financial Position; Notes 21/25",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "31 Mar 2025 vs 31 Mar 2024",
+      "perimeter": "WGA disclaimed consolidated balance-sheet measures",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-11",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "C&AG report printed pp197–198 missing and unaudited submissions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY22/23–FY24/25",
+      "perimeter": "WGA components (not number of individual entities within consolidated components)",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-12",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-wga",
+          "identity": "DOT16-S-89722504c36b408a15dc",
+          "exact_locator": "C&AG report printed pp197–198 impact estimates",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY24/25",
+      "perimeter": "WGA auditor-reported HMT estimates; not corrected accounts",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-13",
+      "field": "functions and service flows",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-employment",
+          "identity": "DOT16-S-10ee1fe97f982cddecf9",
+          "exact_locator": "Main points and section 4, revised seasonal parameters",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Sep 2026",
+      "perimeter": "ONS institutional headcount estimates, UK",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-14",
+      "field": "identity and legal/reporting perimeter",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-employment",
+          "identity": "DOT16-S-10ee1fe97f982cddecf9",
+          "exact_locator": "Main points; section 4 data sources and quality",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Sep 2026 vs Sep 2025 / June 2026",
+      "perimeter": "UK headcount and classification movements",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-15",
+      "field": "functions and service flows",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-civil",
+          "identity": "DOT16-S-25950cc0a2fa337be406",
+          "exact_locator": "Sections 1–3: overview, headcount and grade; tables 11/20 referred",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "31 March 2026",
+      "perimeter": "Cabinet Office annual workforce census; earlier QPSES measurement",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-16",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psp",
+          "identity": "DOT16-S-f1dc98097c3aa4472edd",
+          "exact_locator": "Sections 1–3, figures 1 and 2; methodology",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Four quarters to June 2026 vs preceding four quarters",
+      "perimeter": "Official statistics in development; UK public-service/health system",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-17",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-psp",
+          "identity": "DOT16-S-f1dc98097c3aa4472edd",
+          "exact_locator": "Main points, section 5 revisions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-pspprior",
+          "identity": "DOT16-S-16e4b53df9ebf5b4e9c5",
+          "exact_locator": "Main points prior Aug release",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "2024–25 and rolling four quarters to Mar26; Aug and Nov 2026 releases",
+      "perimeter": "UK statistics in development, different dataset vintages",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-18",
+      "field": "technology and dependencies",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed pp7–9 summary; pp15,23–24 Figures 1/4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "NAO study late 2025; report March 2026",
+      "perimeter": "Cross-government shared-services programme",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-19",
+      "field": "economic and financial performance",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed p4 key facts, pp17–18 Figure 3, pp23–24 Figure 4 notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Study snapshots through November 2025; SR25 2026/27–28/29",
+      "perimeter": "Central shared-services programme, varying source bases",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-20",
+      "field": "technology and dependencies",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed pp15–16,23–24 Fig 4, para 2.9",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Nov 2025 planning snapshot",
+      "perimeter": "Cluster projected users and in-scope bodies",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-21",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-shared",
+          "identity": "DOT16-S-a27932cfb13564e3fa5b",
+          "exact_locator": "Printed pp10–12 summary, 34–36 para 3.16 ATS reset",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-cabinet",
+          "identity": "DOT16-S-291f0e236497e1012ba5",
+          "exact_locator": "Printed p24 Cabinet Office cross-government productivity",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Oct/Nov 2025; reported March 2026 and Dec overview",
+      "perimeter": "Cabinet Office and cross-government transformation",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-22",
+      "field": "supplier/customer/contract role and state",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-payment",
+          "identity": "DOT16-S-f783fadba6e566fef51c",
+          "exact_locator": "Paras 3–8, 15–17, 29 official guidance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Guidance July 2026; applicable from April 2026",
+      "perimeter": "Government contract-payment publication regime",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-23",
+      "field": "supplier/customer/contract role and state",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-payment",
+          "identity": "DOT16-S-f783fadba6e566fef51c",
+          "exact_locator": "Paras 11–14,25–34",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "Guidance 2026",
+      "perimeter": "UK central digital procurement platform, qualifying payments",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-24",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-eval",
+          "identity": "DOT16-S-f74ac5f6491ac1a54adc",
+          "exact_locator": "Introduction; April 2025 review/action plan",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "April 2025 evaluation review; May 2026 report; 1 Apr 2026 reset context",
+      "perimeter": "ETF cross-government major project evaluation",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-25",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-eval",
+          "identity": "DOT16-S-f74ac5f6491ac1a54adc",
+          "exact_locator": "Table 1 action plan; outstanding commitments",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-CTX-S-nista",
+          "identity": "DOT16-S-dd1b3d6e31add21575aa",
+          "exact_locator": "Publication and snapshot date",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "May 2026 progress; next report target March 2028",
+      "perimeter": "Cross-government evaluation governance",
+      "disposition": "new_industry_context_not_admitted",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    },
+    {
+      "id": "D16-CTX-26",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "source_refs": [
+        {
+          "alias": "D16-CTX-S-naoaudit",
+          "identity": "DOT16-S-298dceb44361e5e6b7d5",
+          "exact_locator": "Modified 2025–26 opinions list, 24 August 2026",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "period": "FY25/26; NAO update 24 Aug 2026",
+      "perimeter": "Departmental audit overview",
+      "disposition": "context_or_retained_revalidation",
+      "reuse": "context only; not duplicated in Run17; original factors/limitations retained"
+    }
+  ],
+  "prior_manifest_sources_index": [
+    {
+      "id": "DOT16-S-5005354562fdf6962a94",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07"
+    },
+    {
+      "id": "DOT16-S-926937fe186ea0ff2b38",
+      "url": "https://assets.publishing.service.gov.uk/media/687e5d318adf4250705c96d8/HMRC_annual_report_and_accounts_2024_to_2025.pdf",
+      "sha256": "329b0361592691407b6c1c11be52986cbca9e367405aa2112ba7ba626e69c6f7"
+    },
+    {
+      "id": "DOT16-S-da34c8ea69a266513d03",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026",
+      "sha256": "3a76ec57a28bf57bbaec39971395970f0f91c774a2216053806b0584768e99ea"
+    },
+    {
+      "id": "DOT16-S-1d063909370e73754247",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2024-to-2025-performance-analysis",
+      "sha256": "7019f60f3840875ce0c764cc21d424c34445be2ee96b161e1a11340e439ab957"
+    },
+    {
+      "id": "DOT16-S-1a05e76950ec00d77d77",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2024-to-2025-financial-review",
+      "sha256": "941d0d0de23edcf0499890b8ed79c17339588f9067a497ab136622a6b47138c2"
+    },
+    {
+      "id": "DOT16-S-f02a581d1d52300eada3",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2025-to-2026-our-accounts-and-annexes",
+      "sha256": "6e876ea9d30d7743c1706c4286e778043b41088e8c5da0c2c5e8e938471207b7"
+    },
+    {
+      "id": "DOT16-S-556bb102ed45789e56af",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2024-to-2025-our-accountability",
+      "sha256": "4ca8f98bbcb6cd3547f811f8c220a864ccb482772ba48c9ed183baa25f7dfbbd"
+    },
+    {
+      "id": "DOT16-S-5e89cdbbcae6975383a7",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-external-commitments-supplementary-note",
+      "sha256": "9efcbc9aadf419c4afbfd40dafad418aedf17b7b86c71868f12cba4c0255063d"
+    },
+    {
+      "id": "DOT16-S-39c1e9bd3ac6c90c86a4",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/charter-stakeholder-group-2025-to-2026-report",
+      "sha256": "5d6f695e94935bf9ff43af1b813020778d17668318d791c66bcd095e8ab6fdc3"
+    },
+    {
+      "id": "DOT16-S-402af4def5da23281a60",
+      "url": "https://www.gov.uk/government/publications/hmrc-performance-update-october-2026/hmrc-performance-data-2026-to-2027-october",
+      "sha256": "c63cc8cd9aba06a427bb13d848dd890e3f21e385040e3222df4c601ce798ecd5"
+    },
+    {
+      "id": "DOT16-S-6793416c08ec75a15e85",
+      "url": "https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/hmrc-performance-update-2026-to-2027-quarter-2",
+      "sha256": "882aa4fd5d2f42cdd97a1d6552d35073b0551c57c5198ee9fa02fc9f6210abe1"
+    },
+    {
+      "id": "DOT16-S-9b038a8f542dffd65c01",
+      "url": "https://www.gov.uk/government/statistics/measuring-tax-gaps/1-tax-gaps-summary",
+      "sha256": "47229112c9c293aeaf8bfaf1ae7e52fd588faaec490c89a1752caf20f2efd0bc"
+    },
+    {
+      "id": "DOT16-S-07863267a023073dad1b",
+      "url": "https://www.gov.uk/government/statistics/measuring-tax-gaps/tax-gaps-main-findings",
+      "sha256": "86c2d906e443a3f3649cadacabc1acc236571beb4b4f0eb716261cd9a92740ea"
+    },
+    {
+      "id": "DOT16-S-31050670edbc8a6ab435",
+      "url": "https://www.nao.org.uk/reports/hmrcs-management-of-tax-debt/",
+      "sha256": "972e135be86b67f5764cb697ccd9e7fb7408db59c6230f1dc9a086b5ed04f576"
+    },
+    {
+      "id": "DOT16-S-27623c39878a2a0107d3",
+      "url": "https://www.nao.org.uk/reports/hm-revenue-customs-2025-26-accounts/",
+      "sha256": "4897f06cc04b0619d7eeb77c12e1e946a8341f6e4aa09582b54f8443bcd8a6be"
+    },
+    {
+      "id": "DOT16-S-74f2f9a8c50d74caa561",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/11/hm-revenue-customs-do-2025-26.pdf",
+      "sha256": "36e1c41b9376c70d0997542adf1d2eb656920f92bdf2b5f3b52cd71d5fac95fe"
+    },
+    {
+      "id": "DOT16-S-3f09dea8287128bc76bb",
+      "url": "https://www.gov.uk/government/publications/enterprise-customer-relationship-management-programme-summary-business-case/enterprise-customer-relationship-management-programme-ecrm-summary-business-case",
+      "sha256": "7d051e75e1e0283095b9d8d2339ec34f4faab56f84ec7d9f1bab1a37c17b7828"
+    },
+    {
+      "id": "DOT16-S-c8ee95e6c57b32f3aa44",
+      "url": "https://assets.publishing.service.gov.uk/media/6a6765b1dbf59f1cdb3622e0/Transformation_Roadmap_2026.pdf",
+      "sha256": "92fdbcf6765582f1986b485de8c1b2872110ed73614d8860b3dd4441e854a15a"
+    },
+    {
+      "id": "DOT16-S-80d8f77d36080d5e8830",
+      "url": "https://www.gov.uk/government/organisations/hm-revenue-customs/about",
+      "sha256": "8cf249f2500cb8ba01a03483f5cc72d2af8806c1e3b0afb9635cc6cb2f71fd0d"
+    },
+    {
+      "id": "DOT16-S-b19d2a491c7ce50ca2c0",
+      "url": "https://www.gov.uk/government/publications/administrative-burdens-advisory-board-annual-report-2026/administrative-burdens-advisory-board-abab-annual-report-2026-better-tax-for-better-business",
+      "sha256": "a3aae56bade8ee46e04fe72c1a37bec80309f146bf00db5bb0669b115b44574b"
+    },
+    {
+      "id": "DOT16-S-98f51673783ad754099e",
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026-technical-notes",
+      "sha256": "0b96e8c08d479ac811101c331c4a861c2598a0cd26509a278b7a8d320148b4cc"
+    },
+    {
+      "id": "DOT16-S-6e65a197c629dc16db58",
+      "url": "https://www.gov.uk/government/organisations/valuation-office-agency/about",
+      "sha256": "59728615bf1176e95c0a099da3cf0e5b1e1a265d3352792782e41ee76437913f"
+    },
+    {
+      "id": "DOT16-S-57bf705791fdfd28bb2e",
+      "url": "https://www.gov.uk/api/content/government/publications/hmrc-annual-report-and-accounts-2025-to-2026/hmrcs-annual-report-and-accounts-2025-to-2026-our-accounts-and-annexes",
+      "sha256": "46736d788a41b3ab627b153b959610642f7e19dc579ed0f2a94064775a169e00"
+    },
+    {
+      "id": "DOT16-S-947215612a066d16af9a",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/10/HM-Revenue-Customs-management-of-tax-debt.pdf",
+      "sha256": "5bd34011f94e626277c96ec8658f96d600902d7715300cbf427ef3a7ee630542"
+    },
+    {
+      "id": "DOT16-S-9d588308e345bfab8c55",
+      "url": "https://www.gov.uk/government/news/valuation-office-joins-hm-revenue-and-customs",
+      "sha256": "080ca8a5dc43d2ec6f10e6e0ad24d240be825f7b17d9c9c79a76f7f135e9628a"
+    },
+    {
+      "id": "DOT16-S-a842706563f39a915ed7",
+      "url": "https://www.gov.uk/government/publications/hm-revenue-and-customs-organisation-chart/organisation-chart",
+      "sha256": "3f30bbb8bde05a512b5bd35f223756381e9310db6b09ff74bb4366ae7b564b86"
+    },
+    {
+      "id": "DOT16-S-11f0ba81191b7a238a60",
+      "url": "https://www.gov.uk/government/organisations/hm-revenue-customs/about/our-governance",
+      "sha256": "98992699b689a0f9faf0a75ea3892d79ebde72ce3ff9c999b3c37e67cf421b2c"
+    },
+    {
+      "id": "DOT16-S-6ef370e2803ae01598f2",
+      "url": "https://www.gov.uk/government/people/john-paul-marks",
+      "sha256": "a77465f26192b425d0c13e4b9ccabd94ef2b46f1c6a8461d4b87c61c97d10236"
+    },
+    {
+      "id": "DOT16-S-ff87ee41ccb8ea9a1c37",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/097304-2026",
+      "sha256": "02fa612cd2346221eeb463504e1f385b8801901800de7e038c1f7c11a775e387"
+    },
+    {
+      "id": "DOT16-S-67c952ce94fbe02493ac",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/036824-2025",
+      "sha256": "be4976f831a43096f51a01255532e829268080e92021bb1fea626b2171390982"
+    },
+    {
+      "id": "DOT16-S-070e44a8852f247f4799",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05085d",
+      "sha256": "03533a9b95d7717193ba00f1d0ea5ea34e4c0c610c9d2c557c8b5776a7a58e05"
+    },
+    {
+      "id": "DOT16-S-1eb18602db0772348436",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/releases/f272f218-af7d-4712-b09f-5d84dfb76b24.json",
+      "sha256": "11b1d649c5000493e57d010d593094bd44c36e72283604578bc4a56d5205f755"
+    },
+    {
+      "id": "DOT16-S-984f8028d0b3864e9662",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0584b5",
+      "sha256": "02edc8ed37c2c133142bdd5d17bacee76432d1e20a27f868fd43e960e33a65c6"
+    },
+    {
+      "id": "DOT16-S-e89a5a011a56a2a080de",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-050568",
+      "sha256": "f02d114a18d5fc0611c1562734893204ba9169fac948a9d4df1c8ea8bd46b742"
+    },
+    {
+      "id": "DOT16-S-2c147478db7dc6ae9c8c",
+      "url": "https://assets.publishing.service.gov.uk/media/6a992bc45a0c25165ae46825/nhs-england-annual-report-and-accounts-2025-2026.pdf",
+      "sha256": "9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e"
+    },
+    {
+      "id": "DOT16-S-6c5309dc37f6c0daa77b",
+      "url": "https://assets.publishing.service.gov.uk/media/69036ef05c84b1206832a86f/nhs-england-annual-report-and-accounts-2024-to-2025.pdf",
+      "sha256": "3ea850a600bc503001dbd5e9ea92b9e07ac78a7f30a5494ba2370ffdc4dfd802"
+    },
+    {
+      "id": "DOT16-S-13ef5816a7c54dea245b",
+      "url": "https://assets.publishing.service.gov.uk/media/6ada2d4a9223b6191dab3312/consolidated-nhs-provider-accounts-2025-to-2026-print.pdf",
+      "sha256": "571b67fa9d171cd32f2ef4d17cef7374d748159e3d2c3cfe9330d53253a0c0b1"
+    },
+    {
+      "id": "DOT16-S-40877de0934c02f5bcbe",
+      "url": "https://assets.publishing.service.gov.uk/media/6b055dcdaa643aef2ee3b575/dhsc-annual-report-and-accounts-2025-2026-print-ready-corrected-23-november.pdf",
+      "sha256": "a2a6459adc66628bb2d5504f3fc78715183936331a92bbbe60b4fe957bfc3978"
+    },
+    {
+      "id": "DOT16-S-339e1e9e63aa21b288d3",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf",
+      "sha256": "7d9580cf4c49728939b627097add67fe34549152f274efd39f9ad85a2b3ea9cb"
+    },
+    {
+      "id": "DOT16-S-9fb8b9792e7fa9c2236a",
+      "url": "https://assets.publishing.service.gov.uk/media/6aa13630c5796a7a179c64e8/health-bill-abolishing-nhs-england-impact-assessment.pdf",
+      "sha256": "2a148d77bc22a3cee35326c96336b23f3225b3719edc1abdd6dc692e5ad08770"
+    },
+    {
+      "id": "DOT16-S-37670fd7963dac0d1db1",
+      "url": "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+      "sha256": "a2a0539b08907c0f98c1f5ee512323d9fb97c07ca02fcd2d8005ead0befb9f33"
+    },
+    {
+      "id": "DOT16-S-d9a637a95ab5d3fb32b5",
+      "url": "https://assets.publishing.service.gov.uk/media/6accc0e3b016250bca013c13/261009_-_FDP_letter.pdf",
+      "sha256": "ae09348d636e2c89c2829ce9a9b46b1e8657688553c8a1fab8346ade87ad29a7"
+    },
+    {
+      "id": "DOT16-S-aef602115096cd17e29c",
+      "url": "https://osr.statisticsauthority.gov.uk/correspondence/ed-humpherson-to-rob-thompson-communicating-changes-to-published-federated-data-platform-fdp-figures/",
+      "sha256": "3226fea8693c6b7c52826b0c1de2541a58d9e9055e1ac574196d984fff337ec4"
+    },
+    {
+      "id": "DOT16-S-57c35d3b984c48f7534a",
+      "url": "https://assets.publishing.service.gov.uk/media/69c3f3b5471d520038d0f5e6/2026-to-2027-financial-directions-to-NHS-England.pdf",
+      "sha256": "051c3710549390974bbfd8c8688636d9db0ee104de082b0aa0cfea1c3d9afc4d"
+    },
+    {
+      "id": "DOT16-S-7b3a35982e9ba73a18ea",
+      "url": "https://bills-api.parliament.uk/api/v1/Bills/4124",
+      "sha256": "a4429819246ccd194bc85fcda8c2a16498a74aabd1d5f49c86df547dfa4a8512"
+    },
+    {
+      "id": "DOT16-S-23fe64c4f714c5c1dfe3",
+      "url": "https://bills-api.parliament.uk/api/v1/Bills/4124/Stages",
+      "sha256": "f91d7c5eb2e2692a4388b0970f05a4cff519af1c536dc9fb92e2f3bfec338044"
+    },
+    {
+      "id": "DOT16-S-242aa5c519fa37b86bda",
+      "url": "https://www.england.nhs.uk/nhs-commercial/supplying-to-the-nhs/",
+      "sha256": "24bf8de2eb66e3e81b1fc4579b6139d07c1d1fec174e605a71874847df701ec4"
+    },
+    {
+      "id": "DOT16-S-f0ecdbfa982ad8b2b660",
+      "url": "https://www.england.nhs.uk/nhs-commercial/nhs-england-procurement/",
+      "sha256": "c7ec31bf891069ecc51b654a42555f70ad3bdec138562f189e773f526d075ba5"
+    },
+    {
+      "id": "DOT16-S-c4f56e164b05568af9c3",
+      "url": "https://pcse.england.nhs.uk/services",
+      "sha256": "0c24585745f961280480d93239867c85db958a080c682466b7d42c52528cea5b"
+    },
+    {
+      "id": "DOT16-S-98aa51634388648d2518",
+      "url": "https://www.england.nhs.uk/patients-registered-with-gp-practices/",
+      "sha256": "d00464fd0cd930f21c1436a8f8e82cad36a84802b79261488e7873ea4cdd46bd"
+    },
+    {
+      "id": "DOT16-S-2a712f06e5c564f3b03b",
+      "url": "https://pcse.england.nhs.uk/legal",
+      "sha256": "6e28c43009ee979b27d7646bf78a7c124cad5efa0ba529857c4044589fb45abf"
+    },
+    {
+      "id": "DOT16-S-6d728dbb19bf75c0b9c4",
+      "url": "https://www.contractsfinder.service.gov.uk/Published/Notice/Records/ocds-b5fd17-4b5218f5-6dca-4081-afa9-68360a84717e.json",
+      "sha256": "e2bea8983d2a65a720a5d9785b68c8ca9ed74787426e3beb1f4c240f0cf9f4ba"
+    },
+    {
+      "id": "DOT16-S-aa0c2df8e69eb3976dd4",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/037776-2023",
+      "sha256": "29318fe687a075551132a2a804b11bbacdda024587a21b3952939c3ebf9c3480"
+    },
+    {
+      "id": "DOT16-S-50e876fe478e26ecdd23",
+      "url": "https://www.england.nhs.uk/about/nhs-england-board/our-leadership-team/",
+      "sha256": "05267dffaf864c69c20ae8dde5008d0b2162e759bca3bda48d9749eb93dbf895"
+    },
+    {
+      "id": "DOT16-S-2e82ae53d19fd99a2c71",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e3a53895317eadc35459e/dwp_annual_report_and_accounts_2025_to_2026.pdf",
+      "sha256": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817"
+    },
+    {
+      "id": "DOT16-S-222dbd7744fbd6d03176",
+      "url": "https://www.gov.uk/government/publications/dwp-annual-report-and-accounts-2025-to-2026",
+      "sha256": "c31a3cbc3b62856464aa9477ca430131d3e8accf1d3484adcfc50874e9141490"
+    },
+    {
+      "id": "DOT16-S-66fae83b06584987ab80",
+      "url": "https://www.gov.uk/government/publications/dwp-annual-report-and-accounts-2024-to-2025/dwp-annual-report-and-accounts-2024-to-2025",
+      "sha256": "7caf5cbeb6174ba1401d900eccbebd914a20cd9e9e9cbc6466b0894b83af4bcb"
+    },
+    {
+      "id": "DOT16-S-87203febb5b8c48b97d1",
+      "url": "https://www.nao.org.uk/reports/department-for-work-and-pensions-accounts-2025-26/",
+      "sha256": "bca2c33169e39912e3318ed0b2f09b21c02776ee95d73185538a6d751899c43e"
+    },
+    {
+      "id": "DOT16-S-d5b6c7c26e1aca6eeb7f",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/10/dwps-approach-to-innovation.pdf",
+      "sha256": "dbb5681153f51ca1ba2da10e0ad649025f4d9f38bc01adf27d2b59a7f60afa29"
+    },
+    {
+      "id": "DOT16-S-1a5ac9049e478b983bb3",
+      "url": "https://www.nao.org.uk/reports/dwps-approach-to-innovation/",
+      "sha256": "6c9f131aeb1f6d99e8594bf45c1cc91018fb3ca612f0359b0f584487c2a6dbf8"
+    },
+    {
+      "id": "DOT16-S-b767a7bb79787d867f90",
+      "url": "https://www.nao.org.uk/reports/the-access-to-work-scheme/",
+      "sha256": "ae44a1f7e86d55868aa2f8ced55794c5ede13a528675ace034cc412150491c1e"
+    },
+    {
+      "id": "DOT16-S-d02d50ea635f614e5c62",
+      "url": "https://www.nao.org.uk/reports/tackling-benefit-overpayments-due-to-fraud-and-error/",
+      "sha256": "b3271ae3ec5b468db3450522eb06c86bf29a4edd0e838ad5c6f815d1628fbc64"
+    },
+    {
+      "id": "DOT16-S-16459b161831a93a2f60",
+      "url": "https://www.gov.uk/government/statistics/fraud-and-error-in-the-benefit-system-financial-year-ending-fye-2026-estimates/fraud-and-error-in-the-benefit-system-financial-year-ending-fye-2026-estimates",
+      "sha256": "86e6285f5abfd30c4c04a3c790e1eda810ce576f7913329ae4c65c059e604c37"
+    },
+    {
+      "id": "DOT16-S-8cee80c0bb47e70ed99a",
+      "url": "https://www.gov.uk/government/statistics/dwp-complaints-statistics-to-september-2026/dwp-complaints-statistics-to-september-2026",
+      "sha256": "45b396ee2b510b5757be178ec372ffba7e5e33434dd991e1c12bd589ae99867b"
+    },
+    {
+      "id": "DOT16-S-95f74f46ae2d970b4ebe",
+      "url": "https://www.gov.uk/government/news/new-permanent-secretary-of-the-department-for-work-and-pensions-appointed",
+      "sha256": "42f9659039b7e84fc76863001d2794927d325a6e14a454512dffd502f11cd522"
+    },
+    {
+      "id": "DOT16-S-5d75bc184bcb1aeeea9b",
+      "url": "https://www.gov.uk/government/people/sarah-healey",
+      "sha256": "68e5d3a3a27db5859e0f8f2521adf97b25ada61ce72baa6a1a63e401cac4b211"
+    },
+    {
+      "id": "DOT16-S-d742e3832d00a44ba339",
+      "url": "https://www.gov.uk/government/ministers/secretary-of-state-for-work-and-pensions",
+      "sha256": "db296223bf074ac896133be8030a9b2059d95bc3afc59d4091e6eebc54589cb2"
+    },
+    {
+      "id": "DOT16-S-99e09e12cdd1e45a13a9",
+      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+      "sha256": "ad343f4d52848de458d267c3012433bf2a147873e596eeae2832ce369718c46c"
+    },
+    {
+      "id": "DOT16-S-2ab4fb8d0a86693bef1b",
+      "url": "https://assets.publishing.service.gov.uk/media/6b1fbe1aaa474bcabefc4718/E03724372__CP_1727_Welfare_cap_report.pdf",
+      "sha256": "c20218be2fa23a0a2276bda71b897587bb2f289614d20fc1c47f1178e3fe990a"
+    },
+    {
+      "id": "DOT16-S-1176d73650a20c573a77",
+      "url": "https://www.find-tender.service.gov.uk/Notice/019483-2026/PDF",
+      "sha256": null
+    },
+    {
+      "id": "DOT16-S-5ca627bc303ecffd8cd3",
+      "url": "https://www.gov.uk/government/publications/departmental-efficiency-delivery-plans/departmental-efficiency-plans",
+      "sha256": "2970eef05a68569eee7ffab17670bd1087e8fd126a3e7b4d78027649f3562ee5"
+    },
+    {
+      "id": "DOT16-S-6103d8aef70b000d63bb",
+      "url": "https://www.gov.uk/government/news/thousands-to-be-supported-into-work-as-government-reforms-welfare-system",
+      "sha256": "92ab07cf6b9c5030de192a300caf83a9d54d2e111826e784544af1f759399925"
+    },
+    {
+      "id": "DOT16-S-8deaa2d467b3c65c58ef",
+      "url": "https://www.nao.org.uk/overviews/department-for-work-pensions-2025-26/",
+      "sha256": "1283e81eec7cbe9a6fa321b0fd2ccbb38c77b217ae5ea06a87fb101782d62913"
+    },
+    {
+      "id": "DOT16-S-299a40502d303ac0a57b",
+      "url": "https://www.gov.uk/government/publications/8-april-2026-synergy-programme-summary-business-case/8-april-2026-synergy-programme-summary-business-case",
+      "sha256": "24133065e467430a973b5156368ae1c6dc89c0279caef7e79df28b1692b5a83f"
+    },
+    {
+      "id": "DOT16-S-c75e3082456a08a1f0e1",
+      "url": "https://www.gov.uk/government/publications/dwp-accounting-officer-assessments-for-the-government-major-projects-portfolio/synergy-programme-accounting-officer-assessment-april-2026",
+      "sha256": "f6317b88adcb82c30ba695cbe793c41e1b43fd3a69f62b197d785c74bb5b6ba5"
+    },
+    {
+      "id": "DOT16-S-89157921238b1545419c",
+      "url": "https://www.gov.uk/service-standard-reports/dwp-synergy-absence-and-expenses-alpha-reassessment",
+      "sha256": "ea2d5686593eb2ad4f013addda8c3b8e9b1cbc401e4ecdcb7fd86d81a20f0840"
+    },
+    {
+      "id": "DOT16-S-3b8b80107ad83d943082",
+      "url": "https://www.gov.uk/government/publications/clinical-governance-annual-report-2025-to-2026/clinical-governance-annual-report-2025-to-2026",
+      "sha256": "4383a53c97f4c8762150610a4534677fb055f3f029a8512d68511163c7ad1294"
+    },
+    {
+      "id": "DOT16-S-a12a85580540a4c4cf5b",
+      "url": "https://www.gov.uk/government/publications/clinical-governance-annual-report-2025-to-2026",
+      "sha256": "ee8761e9612a2756fc93cf87eb16963a9484482fbd9a3cda871d4b0fa6e52b8f"
+    },
+    {
+      "id": "DOT16-S-761d3426ed7bc9cc0146",
+      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions/about/our-governance",
+      "sha256": "14d730d1d299976fb36dc334592b6a5bc5a3ef8514f493f5b85b49e7fecaaea5"
+    },
+    {
+      "id": "DOT16-S-94c58636cf0fe03aa5d9",
+      "url": "https://www.gov.uk/government/publications/the-timms-review-final-report/glossary",
+      "sha256": "48381b18026ad69d0dc88071937a14d12c5ddb448b912acd48d11d7850b8992d"
+    },
+    {
+      "id": "DOT16-S-c0f193eca60f2f2faf4e",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/02/the-access-to-work-scheme.pdf",
+      "sha256": "4d2a772b93e5e0b4ad1b45047184b9656e1008e07f915676c2877b06c8e3340f"
+    },
+    {
+      "id": "DOT16-S-6615a2019619eab28d09",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-066218",
+      "sha256": "b76d7bc577a1672eac6c0a74d58cb74d247e1a413a19501de98451c7371fdafe"
+    },
+    {
+      "id": "DOT16-S-49b104c90886374ad3f2",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/019483-2026",
+      "sha256": "5ce58039fecbff595024f391a7f96a20ea08f221148f9035a2cd5de8cd09a8c6"
+    },
+    {
+      "id": "DOT16-S-028104b7f8b7c3cb1c7b",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+      "sha256": "67641157c8e55d6d5fb2ddbd91a1a91e59c43ac8d56dc056b77529f11b535f0e"
+    },
+    {
+      "id": "DOT16-S-7e8c81d3bd6a39c4292e",
+      "url": "https://assets.publishing.service.gov.uk/media/6b294707e5a4867a05ed2a3d/PSF_Bulletin_November_2026.pdf",
+      "sha256": "5a41392484e2390cd3c79db2c3f45016ec10b2db98b54585c22f4b682ac295fd"
+    },
+    {
+      "id": "DOT16-S-f1dc98097c3aa4472edd",
+      "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/publicservicesproductivity/bulletins/publicserviceproductivityquarterlyuk/apriltojune2026",
+      "sha256": "f8d559c7f2e5efe0860a94ba2714e18674bd0356eacf6e42fc81ac47ec50eb16"
+    },
+    {
+      "id": "DOT16-S-16e4b53df9ebf5b4e9c5",
+      "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/publicservicesproductivity/bulletins/publicserviceproductivityquarterlyuk/januarytomarch2026",
+      "sha256": "f8cf2204d0ed032b69a264a92d06a37f2a85d5936d645c3b99851a491b30d4bb"
+    },
+    {
+      "id": "DOT16-S-10ee1fe97f982cddecf9",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/publicsectoremployment/september2026",
+      "sha256": "752bbc8d9e9bb58f5442e297f1e9c6a3db11a7cc07889a11344f5142bb7d558f"
+    },
+    {
+      "id": "DOT16-S-25950cc0a2fa337be406",
+      "url": "https://www.gov.uk/government/statistics/civil-service-statistics-2026/statistical-bulletin-civil-service-statistics-2026",
+      "sha256": "292705bce2cf647ef1debe4978a40436dd76788284564ad4fa0db331205f859d"
+    },
+    {
+      "id": "DOT16-S-89722504c36b408a15dc",
+      "url": "https://assets.publishing.service.gov.uk/media/6a326e66c6e94f095f3ef936/HMT_Whole_of_Gov_Accounts_2024-25_Web_Accessible.pdf",
+      "sha256": "e9fcbf6fcbb166e0d7e1ec902af5409bac5eae7805125651bda584d8d86df6cf"
+    },
+    {
+      "id": "DOT16-S-9f5a6db1d18b686b8cbe",
+      "url": "https://www.nao.org.uk/reports/whole-of-government-accounts-2024-25/",
+      "sha256": "9b614670cc78e396a95d7ea12fe17e60cfbb5eede7e71a5ba89cd70bc87b39b2"
+    },
+    {
+      "id": "DOT16-S-2d28475c728b2f11e9ee",
+      "url": "https://www.gov.uk/government/publications/whole-of-government-accounts-2024-25",
+      "sha256": "c33c71e2919d194e125c972fa7a511887b9cb8e834cb7dd988faa24c01680e54"
+    },
+    {
+      "id": "DOT16-S-5eaed922c44e47b1ca4e",
+      "url": "https://assets.publishing.service.gov.uk/media/6a5771e2822fbe6b8245c99f/PESA_2026.pdf",
+      "sha256": "3b2ea53eaef6aa4ef1353791ce3f3c892dc2a150a669f0914fa896ac67e02adc"
+    },
+    {
+      "id": "DOT16-S-a27932cfb13564e3fa5b",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/03/update-on-government-shared-services.pdf",
+      "sha256": "1eb78842927f9ca9e1c7c24e281a1c30fac9e510b6d12f6fc70d6532c3199ea8"
+    },
+    {
+      "id": "DOT16-S-291f0e236497e1012ba5",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/12/cabinet-office-do-2025-26.pdf",
+      "sha256": "14eec3816ea1d21c9511da07cc26f6a8ed4abe1aab677e6a4815109044579c05"
+    },
+    {
+      "id": "DOT16-S-f783fadba6e566fef51c",
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-manage-phase/guidance-contract-payment-information-html",
+      "sha256": "426270affca2abc76b6b06f3aa27f52c86a73a4c11d2b705adfdbce9c99b9598"
+    },
+    {
+      "id": "DOT16-S-f74ac5f6491ac1a54adc",
+      "url": "https://www.gov.uk/government/publications/progress-report-on-the-government-major-projects-evaluation-review-action-plan/progress-report-on-the-government-major-projects-evaluation-review-action-plan-html",
+      "sha256": "1714f47ce90aabb298215e309e138c92599a8b57f7f5ca68b01106c39cc9d18a"
+    },
+    {
+      "id": "DOT16-S-db72ca328a62c3e23b45",
+      "url": "https://www.gov.uk/government/publications/government-major-projects-portfolio",
+      "sha256": "9960972ab3b75baec73b42a9834866645f69e2f37c8ad832f7a78194819e22d7"
+    },
+    {
+      "id": "DOT16-S-dd1b3d6e31add21575aa",
+      "url": "https://www.gov.uk/government/publications/nista-major-projects-annual-report-2025-26",
+      "sha256": "9e76450af0df1f074050bdcbaf4ed1f08270fe76f6ef86c574029a758adfd895"
+    },
+    {
+      "id": "DOT16-S-298dceb44361e5e6b7d5",
+      "url": "https://www.nao.org.uk/our-work/financial-audits-overview/",
+      "sha256": "56aafdc0bf9e17c148fbfa5cecc275d854984ed4a4e387f7e68c2c846bae6f48"
+    },
+    {
+      "id": "DOT16-S-6cc9c83a829c83e70d93",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/12/dcms-bbc-2025-26.pdf",
+      "sha256": "f5c216df3689f36bec2d781a006e87948af06ed3a9e4bacbfb84ecf25892466e"
+    }
+  ],
+  "control": "No owner receipt, no new Source admission or existing claim equivalence asserted. Exact bundled current pins only revalidated; all other pairs held/conditional for owner review. Existing GCA non-route profile not counted as new route. Preserve historical lifecycle and ONS hold; no raw source docs."
+}
