@@ -801,5 +801,5 @@ def render(query, headers):
         body += f'<main class="warm-panel" id="content">{heading}{stages if view != "home" else ""}{main}{actions}</main></div>'
     else:
         body += _workspace(title,main,nav,label='Private Growth')+'</div>'
-    return x._document(title, x._warm_banner('Mundara Growth · Private workspace') + body, PATH, warm=True,
+    return x._document(title, x._warm_banner('Groe Sales · Private workspace') + body, PATH, warm=True,
                        growth_url=url('home', **available_filters))

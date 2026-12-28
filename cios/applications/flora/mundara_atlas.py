@@ -4,7 +4,7 @@ A presentation of available *readings*, not a canonical Twin registry. The
 same finite route catalogue and Source adapters own identity/evidence. No
 knowledge, claims, lifecycle, admission, Pipeline or source is written here.
 """
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, timedelta
 from html import escape as e
 from urllib.parse import urlencode
@@ -45,14 +45,24 @@ STYLE = """
 .atlas-pill{display:inline-block;border:1px solid #9bb2a1;padding:2px 8px;border-radius:20px;color:#315542;font-size:.83rem}
 .atlas-owner-table{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .atlas-owner-table article>img{width:100%;height:110px;object-fit:cover;border-radius:6px}.atlas-owner-table article{background:#fffdf6;padding:12px;border:1px solid #d1dbcc;border-radius:8px}
-/* Keep coverage alongside the artwork so variable text wrapping cannot move
-   the entire map below the fold. DOM order remains coverage, map, desk for
-   portrait, print and keyboard reading. The map spans the two desk rows. */
+/* The map owns coverage; the desk starts with intelligence. The compact
+   translucent legend sits above the first hotspot, in the artwork itself. */
+.p54-atlas-art>.atlas-intro{position:absolute;inset:7px 7px auto;z-index:3;padding:0;background:#fffdf4f5;border:1px solid #a9baa5;border-radius:5px;box-shadow:0 2px 10px #25352c24}
+.p54-atlas-art>.atlas-intro .atlas-overview-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:0;padding:4px 0;text-align:center}
+.p54-atlas-art>.atlas-intro .atlas-overview-strip span{padding:2px 3px;font-size:clamp(.66rem,1vw,.82rem);line-height:1.15}
+.p54-atlas-art>.atlas-intro .atlas-overview-strip span+span{border-left:1px solid #d2ddcc}
+.p54-atlas-art>.atlas-intro .atlas-overview-strip strong{font-size:clamp(1.15rem,2vw,1.55rem);display:block;line-height:1.05}
+.p64-atlas-layout .p54-atlas figcaption{display:block}
+.p54-atlas .atlas-map-links{font-size:.8rem;margin:5px 0;color:var(--muted)}
+/* Count-bearing chips may wrap the count onto two lines: compact only the
+   visible label, not the separate 44px link target. Keep both text sizes. */
+.p54-map-labels .p55-map-chip:has(>.atlas-map-count){padding:2px 4px;line-height:1.05}
+.p54-map-labels .p55-map-chip .atlas-map-count{display:block;font-size:.64rem;line-height:1.05;margin-top:1px;letter-spacing:0;white-space:normal}
+.p54-map-labels a[aria-current] .atlas-map-count,.p54-map-labels a.atlas-explored .atlas-map-count{color:#fffdf5}
 @media screen and (min-width:851px){
-.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-rows:auto 1fr;column-gap:24px;row-gap:12px}
-.p64-atlas-layout>.atlas-intro{grid-column:2;grid-row:1;min-width:0;padding:0}
-.p64-atlas-layout>.p54-atlas{grid-column:1;grid-row:1 / span 2;align-self:start}
-.p64-atlas-layout>.p54-desk{grid-column:2;grid-row:2}
+.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-rows:auto;column-gap:24px;row-gap:12px}
+.p64-atlas-layout>.p54-atlas{grid-column:1;grid-row:1;align-self:start}
+.p64-atlas-layout>.p54-desk{grid-column:2;grid-row:1}
 }
 @media screen and (min-width:851px) and (max-height:1000px){
 .p5-main .p54-news .p54-news-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:24px}
@@ -60,6 +70,12 @@ STYLE = """
 .p5-main .p54-news .atlas-discovery-desk{padding-top:0}
 .p5-main .p54-news .atlas-desk-row{padding:4px 0}
 .p5-main .p54-news .atlas-desk-row p{margin:3px 0;line-height:1.35}
+}
+@media(max-width:550px){
+.p54-atlas-art>.atlas-intro{inset:4px 4px auto}
+.p54-atlas-art>.atlas-intro .atlas-overview-strip span{font-size:.6rem}
+.p54-atlas-art>.atlas-intro .atlas-overview-strip strong{font-size:1rem}
+.p54-map-labels .p55-map-chip .atlas-map-count{font-size:.56rem}
 }
 .atlas-private-map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}.atlas-private-map .p54-atlas{margin:0;min-width:0}.atlas-private-map .p54-atlas-art{max-width:480px}.atlas-private-map .atlas-grid{grid-template-columns:1fr 1fr}
 @media(max-width:850px){.atlas-private-map{grid-template-columns:1fr}.atlas-private-map .p54-atlas-art{max-width:420px}}
@@ -175,6 +191,8 @@ class World:
     desk: str
     cards: str
     explored: frozenset
+    map_counts: dict = field(default_factory=dict)
+    links: str = ""
 
 
 def world(names, targets, *, selected=None, headers=None):
@@ -193,7 +211,10 @@ def world(names, targets, *, selected=None, headers=None):
     progress = (f'<span><strong>{len(explored)}/{len(targets)}</strong> industry areas marked explored</span>'
                 if state and state.enabled else '')
     cards, desk, changes = [], [], []
+    map_counts = {}
     for key, art, route, entries, newest in parts:
+        available, depths = coverage.summary(entries)
+        map_counts[key] = (available, depths["Detailed"])
         if selected and key != selected:
             continue
         marker = ('<span class="atlas-pill">Explored</span>' if route in visited else
@@ -216,42 +237,42 @@ def world(names, targets, *, selected=None, headers=None):
                 if line.supersedes:
                     changes.append(f'<li>{x._link(reading.path,reading.label)} · {e(fact.text)} · {e(fact.period)} · '
                                    f'{e(str(fact.value))} {e(fact.unit)} (restated; materiality unassessed)</li>')
-        available, depths = coverage.summary(entries)
         breakdown = (f'{depths["Detailed"]} detailed · {depths["Focused"]} focused'
                      + (f' · {depths["Depth unassessed"]} depth unassessed' if depths['Depth unassessed'] else ''))
         directory = native_url(route, 'landscape', 'enterprises')
-        target = f'#atlas-{key}'
         desk.append(f'<article class="atlas-desk-row"><h3>{x._link(route,names[key])}</h3>'
-                    f'<p class="atlas-depth">{x._link(target, f"{available} selected readings")} · {e(breakdown)}</p><p>{short}</p></article>')
+                    f'<p>{short}</p></article>')
         reading_items = []
         for reading in sorted((r for r in entries if r.available), key=lambda r:r.label.casefold()):
             d = coverage.for_reading(reading)
             reading_items.append(f'<li>{x._link(reading.path,reading.label)} · {e(d.label)}'
                                  + (f'<br><small>{e(" · ".join(d.domains))}</small>' if d.domains else '') + '</li>')
-        detail = ('<details><summary>See selected readings and topics</summary><ul class="atlas-depth-list">'
-                  +''.join(reading_items)+'</ul></details>') if reading_items else '<p>No selected public reading at present.</p>'
+        detail = ('<details><summary>Explore profiles and topics</summary><ul class="atlas-depth-list">'
+                  +''.join(reading_items)+'</ul></details>') if reading_items else '<p>No evidence-backed profile at present.</p>'
         cards.append(f'<article class="atlas-region" id="atlas-{e(key,quote=True)}" data-atlas-industry="{e(key,quote=True)}">'
                      + x.mundara_p51.image(art, 'Conceptual illustration of '+names[key])
                      +f'<div class="atlas-region-body"><h3>{x._link(route,names[key])}</h3>{marker}'
-                     +f'<p><strong>{available}</strong> selected evidence-backed readings · {e(breakdown)}</p>'
+                     +f'<p><strong>{available}</strong> evidence-backed profiles · {e(breakdown)}</p>'
                      +detail
                      +evidence+'<p>'+x._link(directory,'Explore enterprise directory →')+' · '+x._link(route,'Industry overview')+'</p></div></article>')
     personal = x._link(PERSONAL,'My Intelligence Atlas') if x.signed_in() else 'Sign in to enable your private Atlas.'
     world_link = "/#intelligence-world" if selected else "#intelligence-world"
     intro = ('<section class="atlas-intro" aria-label="Insight Atlas coverage"><div class="atlas-overview-strip">'
              f'<span><a href="{world_link}"><strong>{len(targets)}</strong> industries</a></span>'
-             f'<span><a href="{world_link}"><strong>{breadth}</strong> selected readings</a></span>'
-             f'<span><a href="{world_link}"><strong>{total_depth["Detailed"]}</strong> detailed readings</a></span>'
-             +progress+'</div><p class="atlas-note">'+personal+' · '+x._link(METHOD,'How Mundara knows')+' · '
-             +x._link('/mundara/compare','Compare enterprises')+'</p></section>')
+             f'<span><a href="{world_link}"><strong>{breadth}</strong> evidence-backed profiles</a></span>'
+             f'<span><a href="{world_link}"><strong>{total_depth["Detailed"]}</strong> detailed profiles</a></span>'
+             +'</div></section>')
+    links = ('<p class="atlas-map-links">'+personal+' · '+x._link(METHOD,'How Groe knows')+' · '
+             +x._link('/mundara/compare','Compare enterprises')+'</p>'
+             + ('<p class="atlas-map-links">'+progress+'</p>' if progress else ''))
     desk = ('<section class="atlas-discovery-desk"><h2>Latest intelligence by ecosystem</h2>'
             '<p class="atlas-note">Dated eligible disclosures, not live news or newly generated analysis.</p>'+''.join(desk)+'</section>')
     cards = ('<section class="atlas-world" id="intelligence-world"><h2>Explore the intelligence world</h2>'
-             '<p>Selected public readings, not Twin completeness. Detailed means three or more distinct supported topics, including economics or operations. Focused means fewer qualifying topics; unassessed means depth could not be classified. Dates are eligible disclosure dates.</p>'
+             '<p>Profiles include enterprises and ecosystem organisations with selected evidence. Detailed means evidence across at least three topics, including economics or operations; it does not mean the profile is complete. Focused means fewer topics; unassessed means depth could not be classified.</p>'
              '<div class="atlas-grid">'+''.join(cards)+'</div><h3>Documented changes</h3>'
              + ('<ul>'+''.join(dict.fromkeys(changes))+'</ul>' if changes else '<p>No eligible explicit restatement in these selected statement histories.</p>')
-             + '<p class="atlas-note">A new date is not proof of a material change. Change-event history and materiality are not yet assessed across all readings.</p></section>')
-    return World(intro, desk, cards, explored)
+             + '<p class="atlas-note">A new date is not proof of a material change. Change-event history and materiality are not yet assessed across all profiles.</p></section>')
+    return World(intro, desk, cards, explored, map_counts, links)
 
 
 def owner_summary():
@@ -279,13 +300,13 @@ def owner_summary():
         links=''.join('<li>'+x._link(r.path,r.label)+' · '+(e(scoped.PROFILES[r.path].group)+' · ' if r.path in scoped.PROFILES else '')+(
             f'{len(r.rows)} selected findings; {r.financial_lines} statement lines' if r.available
             else 'No selected eligible records; research connection unconfirmed')+'</li>' for r in entries)
-        parts.append(f'<article>'+x.mundara_p51.image(next(t[0] for t in warm.GALLERY_TARGETS.values() if t[1]==route),'Conceptual industry illustration')+f'<h3>{x._link(route,label)}</h3><p>{len(covered)} / {len(entries)} native enterprise readings with selected evidence</p>'
+        parts.append(f'<article>'+x.mundara_p51.image(next(t[0] for t in warm.GALLERY_TARGETS.values() if t[1]==route),'Conceptual industry illustration')+f'<h3>{x._link(route,label)}</h3><p>{len(covered)} / {len(entries)} enterprise and ecosystem profiles with selected evidence</p>'
                      f'<meter class="atlas-progress" min="0" max="{max(1,len(entries))}" value="{len(covered)}"></meter>'
                      f'<p>{len(finding_rows)} distinct finding/revision pairs. Completeness not assessed by this count.</p>'
                      f'<details><summary>Readings and evidence gaps</summary><ul>{links}</ul></details></article>')
     return ('<section class="atlas-world" id="owner-atlas"><h2>Owner Intelligence Atlas</h2>'
             '<div class="atlas-metrics">'+_metric(len(x.INDUSTRIES),'Industry landscapes')
-            +_metric(sum(r.available for r in readings),'Native enterprise readings with selected evidence')
+            +_metric(sum(r.available for r in readings),'Enterprise and ecosystem profiles with selected evidence')
             +_metric(len(all_rows),'Distinct eligible finding/revision pairs')
             +_metric(len(stale_retrievals),'Represented source revisions retrieved over 90 days ago')+'</div>'
             '<div class="atlas-owner-table">'+''.join(parts)+'</div>'
@@ -293,8 +314,8 @@ def owner_summary():
             '<dt>Candidate</dt><dd>Proposed research and validation outputs, not accepted.</dd>'
             '<dt>Retained</dt><dd>Existing assessment overlays and repository evidence, not assumed eligible.</dd>'
             '<dt>Eligible</dt><dd>Exact finding and revision pairs selected by existing Source owners.</dd>'
-            '<dt>Connected</dt><dd>Native readings with eligible selected material in this candidate.</dd>'
-            '<dt>Published</dt><dd>Displayed eligible native readings in this running instance; production deployment not inferred.</dd></dl><p><p>Candidate research and retained work are not Source eligibility. '
+            '<dt>Connected</dt><dd>Native profiles with eligible selected material in this candidate.</dd>'
+            '<dt>Published</dt><dd>Displayed eligible native profiles in this running instance; production deployment not inferred.</dd></dl><p><p>Candidate research and retained work are not Source eligibility. '
             'The counts above are drawn from the existing public adapters, not canonical acceptance or completed Twins. '
             'Existing assessment overlays below retain candidate observations, primary verification, contradictions and gaps. '
             'The industry, enterprise and participant requirement schedules (IT-001 / EI-001 / EIF-001, v1) '
@@ -310,30 +331,30 @@ def method():
         ('Observation','A dated factual or attributed statement, not an invented opportunity or a forecast.'),
         ('Governed model','Enterprise and industry models organise supported facts, relationships, gaps and contradictions. A partial reading is not a complete Twin.'),
         ('Insight engines','Existing operating mechanisms, economics, external forces, scoped comparison and evidence-conditioned investigation make the intelligence explorable.'),
-        ('Published intelligence','Public readings disclose eligible material and dates. Private workspace decisions, candidates and commercial pursuits remain separately authorised.'),
+        ('Published intelligence','Public profiles disclose eligible material and dates. Private workspace decisions, candidates and commercial pursuits remain separately authorised.'),
     )
     arts=('warm-banking','aviation','warm-government','warm-technology','energy','warm-telecom')
     cards=''.join(f'<article class="atlas-stage">'+x.mundara_p51.image(art,'Conceptual illustration')+f'<h3>{e(t)}</h3><p>{e(v)}</p></article>' for (t,v),art in zip(stages,arts))
-    body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Mundara · Transparency</p>'
-          '<h1>How Mundara knows</h1>'+x._art('home')+'<p>Follow the chain from original disclosure to a usable business reading. '
+    body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Groe · Transparency</p>'
+          '<h1>How Groe knows</h1>'+x._art('home')+'<p>Follow the chain from original disclosure to a usable business reading. '
           'A beautiful view is not evidence in itself.</p><div class="atlas-process">'+cards+'</div>'
-          '<h2>Explore implemented readings</h2><div class="atlas-grid">'
+          '<h2>Explore available profiles</h2><div class="atlas-grid">'
           +''.join(f'<article class="atlas-stage"><h3>{x._link(url,label)}</h3><p>{e(note)}</p></article>' for url,label,note in (
               (x.ROOT+'?topic=economy','UK economy','Official output and contextual partitions; boundaries and units matter.'),
               (x.BANKING+'?view=inside','Operating models','Business mechanisms, roles and reported operating economics.'),
               (x.ROOT+'?view=forces','PESTLE and external forces','External context is not automatically enterprise impact.'),
               (x.BANKING+'?view=landscape&topic=enterprises','Enterprise exploration','Compare only reconciled scope, period and metric; missing values stay missing.'),
-              (x.BANKING+'/lloyds?view=forces','SWOT and enterprise interpretation','Pressure and response are analytical readings, not proof of outcomes.'),
+              (x.BANKING+'/lloyds?view=forces','SWOT and enterprise interpretation','Pressure and response are analytical interpretations, not proof of outcomes.'),
               ('/mundara/compare','Comparison','Reported measures retain their own scope, period and accounting basis.'),
               (x.AVIATION+'?view=forces','Foresight questions','Questions and hypotheses, not established intent, predictions or recommendations.'),
           ))+'</div><h2>Knowledge, interpretation and uncertainty</h2><p>Facts are attributed to their original source. '
           'Interpretations and scenario assumptions are distinguished from reported results. Unknown or contradictory evidence must remain visible; '
           'analytical questions are not established commercial opportunities. Not every view has all applicable domains connected. '
           'See the evidence details on each reading for source revision, reporting scope and dates.</p>'
-          '<h2>Ask a question or flag a correction</h2><p>Ask Mundara currently routes supported questions to the existing private research review workflow. '
+          '<h2>Ask a question or flag a correction</h2><p>Ask Groe currently routes supported questions to the existing private research review workflow. '
           'No live AI answers are being generated. Use the beta feedback form to send a correction to the product owner; please do not include confidential material.</p>'
           +(x._link(PERSONAL,'My Atlas and beta feedback') if x.signed_in() else 'Sign in to send feedback.')+' · '+x._link('/','Return to Insight Atlas')+'</main>')
-    return x._document('How Mundara knows',body,METHOD,warm=True)
+    return x._document('How Groe knows',body,METHOD,warm=True)
 
 
 def ask(path,view,headers):
@@ -343,14 +364,14 @@ def ask(path,view,headers):
     from .security_store import cookie_token
     from .security_web import CSRF_COOKIE, form
     if not x.commercial_navigation():
-        return ('<section class="atlas-private"><h2>Ask Mundara</h2><p>Research questions require an authorised workspace. '
-                'Live AI answers are not enabled.</p>'+x._link(METHOD,'How Mundara knows and feedback')+'</section>')
+        return ('<section class="atlas-private"><h2>Ask Groe</h2><p>Research questions require an authorised workspace. '
+                'Live AI answers are not enabled.</p>'+x._link(METHOD,'How Groe knows and feedback')+'</section>')
     choices=[(slug,label) for slug,label in PUBLIC_LABELS.items() if path==TWIN_PATHS.get(slug)]
     if not choices:
         choices=[(slug,label) for slug,label in PUBLIC_LABELS.items()
                  if TWIN_PATHS.get(slug,'').startswith(path+'/') or path=='/']
     if not choices:
-        return ('<section class="atlas-private"><h2>Ask Mundara</h2><p>Research intake is not yet connected to this subject.</p>'
+        return ('<section class="atlas-private"><h2>Ask Groe</h2><p>Research intake is not yet connected to this subject.</p>'
                 +x._link(PERSONAL,'Send beta feedback')+'</section>')
     csrf=cookie_token(headers,CSRF_COOKIE)
     if not csrf:
@@ -359,7 +380,7 @@ def ask(path,view,headers):
     fields='<label>Subject<select name="enterprise">'+''.join(f'<option value="{e(slug,quote=True)}">{e(label)}</option>' for slug,label in choices)+'</select></label>'
     fields+=f'<input type="hidden" name="perspective" value="{view}"><input type="hidden" name="pursuit" value="">'
     fields+='<label>What would you like to understand?<textarea name="question" maxlength="1000" required rows="2"></textarea></label><label>What is uncertain, or what evidence is needed?<textarea name="uncertainty" maxlength="1000" required rows="2"></textarea></label>'
-    return ('<section class="atlas-private"><h2>Ask Mundara</h2><p>Submit a private question to the existing research review workflow, not a live AI answer. '
+    return ('<section class="atlas-private"><h2>Ask Groe</h2><p>Submit a private question to the existing research review workflow, not a live AI answer. '
             'Your existing enterprise and employer permissions still apply.</p>'+form(PATH+'/submit',csrf,fields,'Submit for review')+'</section>')
 
 
@@ -378,12 +399,12 @@ def compare(selection):
             f'<option value="{e(r.path,quote=True)}"{" selected" if r.path==chosen else ""}>{e(r.label)}</option>'
             for r in sorted(available.values(),key=lambda r:(r.industry,r.label.casefold())))+'</select></label>'
     body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Evidence-led comparison</p>'
-          '<h1>Compare enterprise readings</h1><p>Review reported measures and operating context alongside each other. '
+          '<h1>Compare enterprise profiles</h1><p>Review reported measures and operating context alongside each other. '
           'Values are not harmonised, ranked or treated as market shares. Reporting periods, scope and units remain alongside each measure.</p>'
           '<form method="get" action="/mundara/compare" class="atlas-read-control">'+select('left',left)+select('right',right)+'<button type="submit">Compare</button></form>')
     if left and right:
         if left==right or left not in available or right not in available:
-            body+='<p>Choose two different currently available readings. Withdrawn or unavailable evidence cannot be compared.</p>'
+            body+='<p>Choose two different currently available profiles. Withdrawn or unavailable evidence cannot be compared.</p>'
         else:
             panels=[]
             for r in (available[left],available[right]):
@@ -405,4 +426,4 @@ def compare(selection):
                               +'</div></div>')
             body+='<div class="atlas-owner-table">'+''.join(panels)+'</div><p>Matching labels alone do not establish a comparable measure; consult the underlying scope and accounting basis. No synthetic values fill gaps.</p>'
     body+='<p>'+x._link('/','Return to Insight Atlas')+'</p></main>'
-    return x._document('Compare enterprise readings',body,'/mundara/compare',warm=True)
+    return x._document('Compare enterprise profiles',body,'/mundara/compare',warm=True)

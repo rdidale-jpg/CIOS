@@ -63,6 +63,7 @@ INDUSTRIES = (
 )
 
 STYLE = """
+ .p72-reference-lead{margin:0 0 14px}.p72-reference-lead h1{font-size:clamp(1.65rem,3.5vw,2.75rem);margin:0 0 10px}.p72-reference-lead figure{margin:0}.p72-reference-lead figure img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;object-position:center;background:#f2f0e7;border-radius:7px}.p72-reference-lead figcaption{font-size:.75rem;color:var(--muted);margin:4px 0}
 :root{--ink:#244c3c;--muted:#5b6c5f;--bg:#f4f1e7;--panel:#fffdf6;--desk:#ececdf;--line:#d1dbcc;--gold:#aa8756}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,sans-serif}
 a{color:inherit;text-decoration-color:#8da78d;text-underline-offset:.22em}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -213,9 +214,9 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     free = not signed_in() and not growth_url
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mundara</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="application-name" content="Groe"><meta name="description" content="Groe — Insight. Investment. Sales."><meta property="og:site_name" content="Groe"><title>{e(title)} · Groe</title>
     <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}{mundara_atlas.STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
-    <header class="mast"><a class="brand" href="/">MUNDARA</a><span class="brand-strap">Understand today. Explore tomorrow.</span>{primary}
+    <header class="mast"><a class="brand" href="/">groe</a><span class="brand-strap">Insight. Investment. Sales.</span>{primary}
     </header><div class="frame">{body}</div>{navigation_status}{p5_script}</body></html>"""
 
 
@@ -494,7 +495,7 @@ def _country(view, topic=None):
             'A company investment figure is not a site connection commitment.', 'Published connection timing and the named operator.',
             'Which location and customer decision are linked?', _link(ENERGY+'?view=opportunities', 'Investigate network project signals'))
     main += resilience
-    main += _flow('Research lead: plausible issue', 'Buying signal: evidenced action', 'Qualified opportunity: governed in Flora') + _deck(INDUSTRIES)
+    main += _flow('Research lead: plausible issue', 'Buying signal: evidenced action', 'Qualified opportunity: governed in Groe Sales') + _deck(INDUSTRIES)
     desk = ('Power availability and operational resilience warrant targeted investigation.', 'The value comes from validating a specific decision and its constraints.',
             'An announced programme or policy is insufficient to establish buying intent.',
             'A named buyer, procurement notice or funded delivery milestone.', 'Who owns the decision and what evidence would show it is open?')
@@ -604,10 +605,10 @@ def _sector(path, place, view, topic=None):
         selected = [item for item in facts if marker.casefold() in item.text.casefold()]
         proof = ''.join(presentation.render(item, compact=True) for item in selected)
         main = _article(title, text) + '<article><h2>Reported evidence</h2>' + (proof or '<p>There is no eligible disclosure for this topic.</p>') + '</article>'
-        return title, main + _deck([('Detailed Flora analysis', _detail(place, view), 'Continue in the existing operating view')]), _desk(
+        return title, main + _deck([('Detailed intelligence', _detail(place, view), 'Continue in the existing operating view')]), _desk(
             title, text, 'The measure or policy applies only to its named scope and period.',
             'Evidence of operating performance, timing or changes in exposure.', model['question'],
-            proof or _link(_detail(place, view), 'Inspect existing Flora analysis'))
+            proof or _link(_detail(place, view), 'Inspect detailed intelligence'))
     if topic == 'divisions':
         title = 'Divisional returns'
         comparison = _lloyds_comparisons() or '<p>The comparable reported division figures are currently unavailable.</p>'
@@ -655,7 +656,7 @@ def _sector(path, place, view, topic=None):
             main += '<p>' + _link(_detail(place, view), 'Inspect existing detailed analysis') + '</p>'
     desk = _desk(steps[0], text, 'The operating sequence is an analytical model. Disclosures apply only to their named entity and period.',
                  'Evidence of an actual change in cost, capacity, demand or customer outcomes.', model['question'],
-                 facts_html or '<p>Use the detailed Flora view to inspect the available sources.</p>')
+                 facts_html or '<p>Use the detailed intelligence view to inspect the available sources.</p>')
     if public_industry and not signed_in():
         desk = ''
     elif outlook is not None:
@@ -1041,6 +1042,16 @@ def render(path, view='landscape', topic=None):
         main = mundara_p58.industry_inside(path, place) + main
     if view == 'landscape' and topic is None and path != ROOT and not p55_overview:
         main += mundara_p55_intelligence.brief(path)
+    # Four established reference routes previously showed the approved artwork
+    # only as a compact masthead crop. Bring it into the exploration canvas
+    # without adding claims, changing evidence, or claiming benchmark parity.
+    reference_art = {connected.ARM: 'p55-ref-arm', connected.BT: 'p55-ref-bt',
+                     connected.GOV + '/defra': 'p55-ref-defra', GRID: 'p55-ref-grid'}
+    p72_reference = topic is None and view in {'landscape', 'inside'} and path in reference_art
+    if p72_reference:
+        main = (f'<header class="p72-reference-lead"><h1>{e(place.title)}</h1>'
+                f'<figure>{mundara_p51.image(reference_art[path], "Conceptual illustration of " + place.title, eager=True)}'
+                '<figcaption>Conceptual illustration</figcaption></figure></header>' + main)
     if not signed_in():
         if path == ROOT:
             current = 'economy' if view in {'inside', 'landscape'} else view
@@ -1055,11 +1066,11 @@ def render(path, view='landscape', topic=None):
         if topic is None:
             opening = mundara_free.opening(path, view)
             if not p58_inside and (path, view) not in {(AVIATION, 'landscape'), (AVIATION, 'inside'), (BANKING, 'landscape'), (BANKING, 'inside'), (connected.GOV, 'inside')}:
-                main = main + opening if p55_overview else opening + main
+                main = main + opening if p55_overview or p72_reference else opening + main
         # Public perspectives start with the intelligence, not a collection
         # of extra navigation. Deep-link selectors remain valid in the router.
         identity = mundara_p41.industry_header(path, place, '', '')
-        if p55_overview or p58_inside:
+        if p55_overview or p58_inside or p72_reference:
             identity = ''
         return _document(place.title, identity +
                          mundara_p5.rail(path,view,topic,subject+main+desk,p5_evidence),
@@ -1081,7 +1092,7 @@ def render(path, view='landscape', topic=None):
     if view in {'landscape', 'forces', 'inside'}:
         # Retain authorised evidence and actions, using the same return navigation.
         identity = mundara_p41.industry_header(path, place, '', '')
-        if p55_overview or p58_inside:
+        if p55_overview or p58_inside or p72_reference:
             identity = ''
         return _document(place.title, identity + mundara_p5.rail(path,view,topic,main+desk,p5_evidence),ROOT,warm=True)
     body = f"""{heading}<div class="shell">

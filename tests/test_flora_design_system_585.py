@@ -30,8 +30,8 @@ def body(html): return html.split('<main',1)[1].split('>',1)[1].split('</main>',
 def test_canonical_home_opens_living_insight_atlas_and_links_to_explore(web):
     status, html, _ = web('/', authenticated=False)
     assert status == 200
-    assert '<title>Mundara Today · Insight Atlas · Mundara</title>' in html
-    assert '<h1>Mundara Today · Insight Atlas</h1>' in html
+    assert '<title>Groe Today · Insight Atlas · Groe</title>' in html
+    assert '<h1>Groe Today · Insight Atlas</h1>' in html
     assert 'data-atlas-industry=' in html and 'p54-atlas-art' in html
     assert any(tag == 'a' and attrs.get('href') == '/mundara/uk' for tag, attrs in DOM(html).nodes)
     assert not any('data-sic' in attrs for _, attrs in DOM(html).nodes)
@@ -62,7 +62,7 @@ def test_shared_header_and_one_optional_source_location(path,query):
     assert sum(t=='nav' and a.get('aria-label')=='Primary product navigation' for t,a in dom.nodes)==1
     assert html.count('Sources & method</summary>')==1
     assert all(s not in body(html) for s in ['More from Flora','commercial-district-nav','commercial-jumps','Inspect evidence'])
-    assert 'FLORA' in html and '/design-system/assets/styles' in html
+    assert re.search(r'<(?:a|span) class="wordmark"[^>]*>groe</(?:a|span)>', html) and '/design-system/assets/styles' in html
     assert sum(t=='h1' for t,a in dom.nodes)==1
 
 

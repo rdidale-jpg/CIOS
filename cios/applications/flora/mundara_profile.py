@@ -113,7 +113,7 @@ def fields(headers, section, *, mission):
     if mission and key in mission.profile_sections:
         body += '<p>Showing your saved values. Edit any field and save to update this section.</p>'
     if key == 'display':
-        body += '<p>Mundara will prioritise your selections. The wider economic world remains available.</p>'
+        body += '<p>Groe will prioritise your selections. The wider economic world remains available.</p>'
     if key == 'organisation':
         choices_by_reference = organisations()
         body += '<p>Match an organisation or enter its name yourself. This is a personal declaration.</p>'

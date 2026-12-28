@@ -120,14 +120,16 @@ def test_compatibility_cut_is_exact_and_does_not_accept_unreviewed_functions():
         checked_cut, UX_RECOVERY_BASE, UX_RECOVERY_CUTS, PREVIEW_BASE,
         PREVIEW_CUTS, PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS,
     )
-    from tools.research.ux_unify_compatibility import mundara_predecessor
+    from tools.research.ux_unify_compatibility import mundara_predecessor, p72_brand_predecessor
     root=Path(__file__).resolve().parents[1]
     for path,(_,functions) in UX_RECOVERY_CUTS.items():
         actual=(root/path).read_bytes()
         mutation=actual+b"\n# Unreviewed Mundara owner change\n"
         assert mundara_predecessor(root,path,mutation)==mutation
         assert checked_cut(root,path,mutation,PUBLIC_ALPHA_BASE,PUBLIC_ALPHA_CUTS)==mutation
-        current=checked_cut(root,path,actual,PUBLIC_ALPHA_BASE,PUBLIC_ALPHA_CUTS)
+        # Reverse the exact P7.2 label-only cut before the earlier public-alpha cut.
+        current=p72_brand_predecessor(root,path,actual)
+        current=checked_cut(root,path,current,PUBLIC_ALPHA_BASE,PUBLIC_ALPHA_CUTS)
         current=mundara_predecessor(root,path,current)
         # Retain the original recovery proof after the separately exact-checked
         # optional-preview frame extension; all historical cut bytes stay pinned.

@@ -40,7 +40,7 @@ def test_welcome_journey(actor, monkeypatch, tmp_path, engine):
                 assert nav.get_by_role('link',name='Sign in',exact=True).count()==1
                 assert not nav.get_by_role('link',name='Register').count()
                 nav.get_by_role('link',name='Sign in',exact=True).click()
-                page.get_by_role('heading',name='Welcome to Mundara').wait_for()
+                page.get_by_role('heading',name='Welcome to Groe').wait_for()
                 password = page.get_by_label('Password', exact=True)
                 password.fill(PASSWORD)
                 show = page.get_by_role('button', name='Show password', exact=True)

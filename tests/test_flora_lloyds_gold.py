@@ -190,9 +190,14 @@ def test_public_private_equivalence_without_financial_run_discovery(authority,tm
 
 def test_original_assets_and_default_renderers_are_byte_unchanged_except_optional_preview_link():
     from tools.research.eei2b_compatibility import PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS, checked_cut
+    from tools.research.ux_unify_compatibility import p72_brand_predecessor
 
     path = 'cios/applications/flora/visual_panels.py'
-    current = checked_cut(ROOT, path, (ROOT / path).read_bytes(), PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS)
+    actual = (ROOT / path).read_bytes()
+    reviewed = p72_brand_predecessor(ROOT, path, actual)
+    mutation = actual + b'\n# Unreviewed title or renderer edit\n'
+    assert p72_brand_predecessor(ROOT, path, mutation) == mutation
+    current = checked_cut(ROOT, path, reviewed, PUBLIC_ALPHA_BASE, PUBLIC_ALPHA_CUTS)
     assert current == subprocess.check_output(['git', 'show', BASE + ':' + path], cwd=ROOT)
     art=ROOT/'cios/applications/flora/visual_stream_assets'/(gold.twin.ART+'.webp')
     assert sha256(art.read_bytes()).hexdigest()=='13827db67c3077e5a390965499c38ec2a93d3003cde580895d86eac82140d80f'

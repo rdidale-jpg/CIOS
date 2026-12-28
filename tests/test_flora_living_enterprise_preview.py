@@ -200,16 +200,21 @@ def test_preview_compatibility_cut_is_exact_and_preserves_every_historical_cut()
     import ast
     import subprocess
     from tools.research import eei2b_compatibility as compatibility
+    from tools.research.ux_unify_compatibility import p72_brand_predecessor
     root=Path(__file__).resolve().parents[1]
     for path,(expected,functions) in compatibility.PREVIEW_CUTS.items():
         actual = (root / path).read_bytes()
+        # Verify the exact owner-approved P7.2 title cut before the historical
+        # public-alpha and preview cuts. The original byte/AST pins stay exact.
+        reviewed = p72_brand_predecessor(root, path, actual)
         current = compatibility.checked_cut(
-            root, path, actual, compatibility.PUBLIC_ALPHA_BASE, compatibility.PUBLIC_ALPHA_CUTS,
+            root, path, reviewed, compatibility.PUBLIC_ALPHA_BASE, compatibility.PUBLIC_ALPHA_CUTS,
         )
         assert current == subprocess.check_output(
             ['git', 'show', compatibility.PUBLIC_ALPHA_BASE + ':' + path], cwd=root,
         )
         unreviewed = actual + b'\n# Unreviewed navigation mutation\n'
+        assert p72_brand_predecessor(root, path, unreviewed) == unreviewed
         assert compatibility.checked_cut(
             root, path, unreviewed, compatibility.PUBLIC_ALPHA_BASE, compatibility.PUBLIC_ALPHA_CUTS,
         ) == unreviewed
@@ -247,3 +252,34 @@ def test_route_evolution_pins_are_exact_and_reject_unreviewed_bytes(monkeypatch)
         if isinstance(node,ast.Assign) and len(node.targets)==1 and isinstance(node.targets[0],ast.Name):
             name=node.targets[0].id
             if name.isupper():assert getattr(compatibility,name)==ast.literal_eval(node.value),name
+
+
+def test_p72_groe_legacy_title_equivalence_is_exact_and_fail_closed():
+    """The historical proof may reverse the one approved title, never other bytes."""
+    import runpy
+    helper = runpy.run_path(str(Path(__file__).resolve().parents[1] /
+        'docs/flora-runtime/living-enterprise-preview/groe_title_compatibility.py'))
+    normalize, title = helper['checksum_html'], helper['expected_title']
+    for stream in ('landscape', 'inside', 'forces'):
+        live = v.render('/enterprises/lloyds/legacy', {'stream': [stream]})
+        original = f'<title>{title(stream, "before")}</title>'
+        candidate = f'<title>{title(stream, "after")}</title>'
+        assert live.count(candidate) == 1
+        expected = live.replace(candidate, original, 1)
+        assert normalize(live, stream, 'after') == expected
+        assert normalize(expected, stream, 'before') == expected
+        # Stale/unknown titles, duplicate titles, wrong stream and extra title
+        # attributes are not approved. A non-title mutation stays in the hash.
+        for bad in (expected, live.replace(candidate, candidate * 2, 1),
+                    live.replace(candidate, '<title>Other</title>', 1),
+                    live.replace(candidate, candidate.replace('<title>', '<title id="x">'), 1)):
+            with pytest.raises(AssertionError):
+                normalize(bad, stream, 'after')
+        with pytest.raises(AssertionError):
+            normalize(live, stream, 'before')
+        wrong_stream = next(s for s in ('landscape', 'inside', 'forces') if s != stream)
+        with pytest.raises(AssertionError):
+            normalize(live, wrong_stream, 'after')
+        mutation = live.replace('</main>', '<p>Unreviewed change</p></main>', 1)
+        assert mutation != live
+        assert normalize(mutation, stream, 'after') != expected

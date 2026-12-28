@@ -117,7 +117,7 @@ def _crumb(bank=None, insight=False):
         ds.context_link('/industries/'+domain,domain.title())
         if bank: ds.context_link('/enterprises/'+bank.slug,bank.name)
         return ''
-    parts = ["<a href='/'>FLORA</a>", "<a href='/intelligence?tab=industries'>Industries</a>",
+    parts = ["<a href='/'>groe</a>", "<a href='/intelligence?tab=industries'>Industries</a>",
              f"<a href='{ROOT}'>Banking</a>"]
     if bank:
         parts.append(f"<a href='{ROOT}/{bank.slug}'>{e(bank.name)}</a>")
@@ -229,7 +229,7 @@ def industry_page(headers=None):
 <p class='ex-tag'>Conceptual industry model · not an exhaustive registry</p>
 </div>
 <div class='ex-card'>
-<h3>Go deeper with existing FLORA views</h3>
+<h3>Go deeper with existing Groe views</h3>
 <p>
 <a href='/flora/banking/outlook'>Industry outlook</a>
 </p>
@@ -245,13 +245,13 @@ def industry_page(headers=None):
 </div>
 </section>"""
     from .navigation import compatibility_body
-    return _page('Banking Industry Explorer | FLORA', compatibility_body(body,'/industries/banking','Banking Explorer context'), headers)
+    return _page('Banking Industry Explorer | Groe', compatibility_body(body,'/industries/banking','Banking Explorer context'), headers)
 
 
 def enterprise_page(slug, headers=None, insights=False):
     bank = BANKS.get(slug)
     if bank is None:
-        return _page('Enterprise not available | FLORA', _crumb()+f"<section class='ex-card' id='explorer-content'><h1>Enterprise not available</h1><p>This reference experience contains five curated bank profiles.</p><a href='{ROOT}'>Choose a supported enterprise</a></section>", headers),404
+        return _page('Enterprise not available | Groe', _crumb()+f"<section class='ex-card' id='explorer-content'><h1>Enterprise not available</h1><p>This reference experience contains five curated bank profiles.</p><a href='{ROOT}'>Choose a supported enterprise</a></section>", headers),404
     base = f'{ROOT}/{bank.slug}'
     nav = f"""<nav class='ex-subnav' aria-label='Enterprise exploration'>
 <a href='{base}' {'aria-current=page' if not insights else ''}>Overview & landscape</a>
@@ -284,7 +284,7 @@ def enterprise_page(slug, headers=None, insights=False):
 <div>
 <h2>The enterprise in context.</h2>
 <p>{e(bank.outlook)}</p>
-<p class='ex-tag'>FLORA interpretation · validation required</p>
+<p class='ex-tag'>Groe interpretation · validation required</p>
 </div>
 <div class='ex-card'>
 <h3>Strategic priorities</h3>{_list(bank.priorities)}</div>

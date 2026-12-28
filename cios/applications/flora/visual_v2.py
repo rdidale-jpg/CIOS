@@ -204,5 +204,5 @@ def render(path, query, headers=None):
     pestle = path.endswith('/pestle')
     body = _pestle(factor) if pestle else _home()
     ds.source_note(_sources(factor))
-    return ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>FLORA · ' + ('PESTLE' if pestle else 'United Kingdom') + '</title><link rel="stylesheet" href="' + BASE + '/assets/styles">' + ds.head() + '</head><body class="ds-page visual-world"><a class="skip" href="#visual-content">Skip to visual</a>'
+    return ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Groe · ' + ('PESTLE' if pestle else 'United Kingdom') + '</title><link rel="stylesheet" href="' + BASE + '/assets/styles">' + ds.head() + '</head><body class="ds-page visual-world"><a class="skip" href="#visual-content">Skip to visual</a>'
         + ds.header('pestle' if pestle else 'home', headers=headers) + '<main id="visual-content" tabindex="-1" data-market="GB">' + body + '</main></body></html>')

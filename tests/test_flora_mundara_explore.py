@@ -47,7 +47,7 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert status == 304 and body == b'' and dict(headers)['ETag'] == art_headers['ETag']
 
             status, _, home = request('/')
-            assert status == 200 and b'Mundara Today' in home
+            assert status == 200 and b'Groe Today' in home
             assert b'Understand the changes that matter' in home
             navigation = home.split(b'<nav aria-label="Primary">',1)[1].split(b'</nav>',1)[0]
             import re
@@ -80,7 +80,7 @@ def test_anonymous_explore_and_protected_routes(monkeypatch, tmp_path):
             assert b'invitation only' in request('/auth/register')[2]
             assert request('/mundara/manage-users')[0] == 403
             denied, _, recovery = request('/mundara/workspace/growth')
-            assert denied == 403 and b'Workspace unavailable' in recovery and b'Explore Mundara' in recovery
+            assert denied == 403 and b'Workspace unavailable' in recovery and b'Explore Groe' in recovery
             assert b'My Opportunities' not in recovery
             assert b'The shape of the UK economy' in request('/flora')[2]
             assert b'Public commercial evidence' in request('/mundara/opportunities')[2]

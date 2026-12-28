@@ -61,10 +61,14 @@ if __name__=='__main__':
 def test_p64_exact_compatibility_guards_are_not_wildcards():
     import hashlib
     from pathlib import Path
-    from tools.research.ux_unify_compatibility import ATLAS_CUTS, atlas_predecessor
+    from tools.research.ux_unify_compatibility import ATLAS_CUTS, atlas_predecessor, reverse_p72_brand
     root=Path(__file__).resolve().parents[1]
     for path,cut in ATLAS_CUTS.items():
-        current=(root/path).read_bytes()
+        shipping=(root/path).read_bytes()
+        current=reverse_p72_brand(path,shipping)
+        mutation=shipping+b'\n# unrelated shipping change\n'
+        assert reverse_p72_brand(path,mutation)==mutation
+        assert atlas_predecessor(root,path,mutation)==mutation
         # The historical bytes themselves are verified in the legacy suites
         # (full history checkout). This workflow uses a shallow checkout.
         assert hashlib.sha256(current).hexdigest()==cut[0]
@@ -92,3 +96,51 @@ def test_p71_depth_dedup_and_unknown():
     assert c.depth((b,d),((None,SimpleNamespace(scope='test',period='test',basis='test')),)).label == 'Detailed'
     r = atlas.Reading('/example','Sample','/industry',(a,b,d),0)
     assert c.summary((r,r,atlas.Reading('/empty','Empty','/industry',(),0))) == (1,{'Detailed':1,'Focused':0,'Depth unassessed':0})
+
+
+def test_p72_brand_cut_reverses_only_exact_screen_labels():
+    """The commercial workflow uses a deliberately shallow checkout.
+
+    Verify both full byte digests and exact reversible labels here. Its
+    historical-owner workflows independently apply the unchanged Git-backed
+    predecessor assertions; they must not fall back to digest-only checking.
+    """
+    from hashlib import sha256
+    from pathlib import Path
+    from tools.research.ux_unify_compatibility import (
+        P72_BRAND_CUTS, reverse_p72_brand, p72_brand_predecessor,
+    )
+    root = Path(__file__).resolve().parents[1]
+    assert len(P72_BRAND_CUTS) == 9
+    for path, (new_digest, old_digest, _) in P72_BRAND_CUTS.items():
+        current = (root / path).read_bytes()
+        assert sha256(current).hexdigest() == new_digest
+        prior = reverse_p72_brand(path, current)
+        assert current != prior and sha256(prior).hexdigest() == old_digest
+        for mutation in (current + b'\n# unreviewed edit\n', current.replace(b'Groe', b'Other', 1),
+                         current.replace(b'groe', b'other', 1)):
+            if mutation != current:
+                assert reverse_p72_brand(path, mutation) == mutation
+                assert p72_brand_predecessor(root, path, mutation) == mutation
+        assert reverse_p72_brand(path, prior) == prior
+    assert reverse_p72_brand('unrelated.py', b'unchanged') == b'unchanged'
+
+
+def test_p72_full_history_comparison_still_requires_git(monkeypatch):
+    """Do not permit a missing or mismatched historical object in owner checks."""
+    import subprocess
+    import pytest
+    from pathlib import Path
+    from tools.research.ux_unify_compatibility import P72_BRAND_BASE, p72_brand_predecessor
+    root = Path(__file__).resolve().parents[1]
+    path = 'cios/applications/flora/design_system.py'
+    current = (root / path).read_bytes()
+    def missing(command, **kwargs):
+        assert command == ['git', 'show', f'{P72_BRAND_BASE}:{path}']
+        raise subprocess.CalledProcessError(128, command)
+    monkeypatch.setattr(subprocess, 'check_output', missing)
+    with pytest.raises(subprocess.CalledProcessError):
+        p72_brand_predecessor(root, path, current)
+    monkeypatch.setattr(subprocess, 'check_output', lambda *a, **k: b'wrong predecessor')
+    with pytest.raises(AssertionError):
+        p72_brand_predecessor(root, path, current)

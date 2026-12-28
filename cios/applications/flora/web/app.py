@@ -202,7 +202,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 from cios.applications.flora.mundara_welcome import page as welcome_page
                 self._html(welcome_page('Workspace unavailable',
                     '<p>Sign in and select an authorised workspace to continue.</p>'
-                    '<p><a href="/auth/sign-in">Sign in</a> · <a href="/mundara/uk">Explore Mundara</a></p>',
+                    '<p><a href="/auth/sign-in">Sign in</a> · <a href="/mundara/uk">Explore Groe</a></p>',
                     parsed.path), status=403)
             else:
                 self.send_error(403, ACCESS_UNAVAILABLE)
@@ -269,7 +269,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                         body = mundara_warm.serve(parsed.path, selection, self.headers)
                     self._body(body.encode('utf-8'), 'text/html; charset=utf-8', 200)
                 else:
-                    self.send_error(404, 'Mundara view unavailable')
+                    self.send_error(404, 'Groe view unavailable')
             elif parsed.path == "/deployment":
                 self._json(deployment_payload())
             elif parsed.path == "/operations/storage-recovery":
@@ -1778,9 +1778,9 @@ def _flora_question_page(query: dict[str, list[str]], headers=None) -> str:
     if not question:
         return _flora_home_page(headers, question_error="Enter a question before asking Flora.")
     if not _supports_banking_question(question):
-        return _flora_v2_page("Ask Flora", "home", f"<section class='hero'><p class='eyebrow'>Ask Flora</p><h1>{escape(question)}</h1><p class='lead'>This question is not yet supported by the current Enterprise Intelligence prototype.</p></section><p><a href='/'>Back to Home</a></p>", _account_context_html(blueprint_upload_authorisation(headers or {})))
+        return _flora_v2_page("Ask Groe", "home", f"<section class='hero'><p class='eyebrow'>Ask Groe</p><h1>{escape(question)}</h1><p class='lead'>This question is not yet supported by the current Enterprise Intelligence prototype.</p></section><p><a href='/'>Back to Home</a></p>", _account_context_html(blueprint_upload_authorisation(headers or {})))
     run=_banking_run()
-    return _flora_v2_page("Ask Flora", "home", _brief_sections(run), _account_context_html(blueprint_upload_authorisation(headers or {})))
+    return _flora_v2_page("Ask Groe", "home", _brief_sections(run), _account_context_html(blueprint_upload_authorisation(headers or {})))
 
 
 def _flora_evidence_detail_page(object_id: str, headers=None) -> str:

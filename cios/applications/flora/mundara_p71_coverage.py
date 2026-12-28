@@ -72,5 +72,5 @@ def panel(rows, statements, *, path, view, anchor="p71-reviewed-evidence"):
     topics = e(" · ".join(result.domains))
     link = f'<a href="{e(url(path,view),quote=True)}#{e(anchor,quote=True)}">Read the selected disclosures and statements</a>'
     return (f'<section class="atlas-profile-depth" aria-label="Selected evidence coverage">'
-            f'<p><strong>{e(result.label)} selected reading</strong> · {len(result.domains)} evidence topics</p>'
+            f'<p><strong>{e(result.label)} profile evidence</strong> · {len(result.domains)} evidence topics</p>'
             f'<p>{topics}</p><p>{link}</p><small>Selected eligible material, not Twin completeness.</small></section>')

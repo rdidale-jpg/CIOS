@@ -313,7 +313,96 @@ def atlas_predecessor(root, path, current):
     return prior
 
 
+# P7.2: owner-authorised Groe screen wordmark/copy rename only. Match the
+# complete candidate and predecessor digests; undo only exact finite labels.
+# Shallow consumer tests can prove the digest-bound reversal without Git.
+# Full-history owner checks additionally require the exact pinned Git bytes.
+# Unknown edits remain visible to all original assertions; runtime is unchanged.
+P72_BRAND_BASE = '8b3ea34ced3470b8512db6619acb03ab3331261a'
+P72_BRAND_CUTS = {'cios/applications/flora/banking_explorer.py': ('b2b15950abb75a96a2941edb5c3c2c3ce0293becec9ef3d42c31c5bb987668f8',
+                                                 'f531a516f1bb5e7c52f7ba337017ac2b726349aa515858ae948d6fdaddf7ab7f',
+                                                 ((b'>groe</a>', b'>FLORA</a>', 1),
+                                                  (b'existing Groe views', b'existing FLORA views', 1),
+                                                  (b'Explorer | Groe', b'Explorer | FLORA', 1),
+                                                  (b'available | Groe', b'available | FLORA', 1),
+                                                  (b'Groe interpretation', b'FLORA interpretation', 1))),
+ 'cios/applications/flora/design_system.py': ('e612f9fa64e7e1ce82584decfa11646e56ebe2a51894464a4a9d4dc15d78963b',
+                                              '2805131065f908e1acd82d7707d8d0a8e1f7284eca4e7eaa23199189167de22e',
+                                              ((b'not a Groe estimate', b'not a FLORA estimate', 1),
+                                               (b'class="wordmark" href="/">groe</a><nav aria-label="Prima'
+                                                b'ry product navigation">',
+                                                b'class="wordmark" href="/">MUNDARA</a><nav aria-label="Pr'
+                                                b'imary product navigation">',
+                                                1),
+                                               (b'vex-global"><a class="wordmark" href="/">groe</a>',
+                                                b'vex-global"><a class="wordmark" href="/">FLORA</a>',
+                                                1),
+                                               (b'>groe</span>', b'>FLORA</span>', 1))),
+ 'cios/applications/flora/research_intelligence/macro_views.py': ('44fbbcafc98e90c95c08ac0088919b1eb39cf663b75e2fe151bbe3ca8ffe731d',
+                                                                  '79f7589c38dbceb91578570f1cb94ede5fc5a65605b74ca70d3aed9ade935be5',
+                                                                  ((b'Groe Global & Macro Intelligence',
+                                                                    b'FLORA Global & Macro Intelligence',
+                                                                    1),
+                                                                   (b'Groe / Global & Macro Intelligence',
+                                                                    b'FLORA / Global & Macro Intelligence',
+                                                                    1))),
+ 'cios/applications/flora/research_intelligence/technology_experience.py': ('0e4e917800b36098ae5e70019a41aa27b918413622c909eb5eee09f9191bebf4',
+                                                                            'ac5a0f0f4f6bb0146d5b590edfaba9b49e033afa9d0767b1ed21755351bd1b39',
+                                                                            ((b'Groe visual experience',
+                                                                              b'Flora visual experience',
+                                                                              1),)),
+ 'cios/applications/flora/research_intelligence/unified_views.py': ('274718d2e6738b740bbfac99f938bf503348c56e2364b4f0732986e35abc18a3',
+                                                                    'dd29dd520a5ecc5179e7498773e896b3538eeed282f2eef9007d0f28d2705994',
+                                                                    ((b'Groe / Commercial intelligence',
+                                                                      b'FLORA / Commercial intelligence',
+                                                                      1),
+                                                                     (b'{title} / Groe',
+                                                                      b'{title} / FLORA',
+                                                                      1))),
+ 'cios/applications/flora/visual_v2.py': ('1431e091eca1c44db6c17b4eb6b74abf99dc17227d3dba47260e36a946957674',
+                                          '2a5de618c693cabb130faa65a3ba7beb9353e969d721ab5d40817181383a4fd6',
+                                          ((b'<title>Groe \xc2\xb7 ', b'<title>FLORA \xc2\xb7 ', 1),)),
+ 'cios/applications/flora/visual_panels.py': ('5e82329c0308e08fb4527ad7d921e75550aecf0f0f80078f7f1503bb0901eb25',
+                                              '1ccd855444fb06cae66ef094fd8e810e97f24ed4d66f5641a0ab2eb77877ab0e',
+                                              ((b' \xc2\xb7 Groe</title>', b' \xc2\xb7 FLORA</title>', 2),)),
+ 'cios/applications/flora/web/app.py': ('359ed2a9141d08b70518807c643fc94e90c5af83883ab6e9d6a9b5d860c2f0e0',
+                                        'e3ce594b1d6204eb381b2357de6efa466273114467b2f849a8aad7270cd05135',
+                                        ((b'Explore Groe', b'Explore Mundara', 1),
+                                         (b'Groe view unavailable', b'Mundara view unavailable', 1),
+                                         (b'Ask Groe', b'Ask Flora', 3))),
+ 'cios/applications/flora/security_web.py': ('c50bd57b8cdd9060755eb3b734041cefa172fe137db797b3ee25fceb87bde81e',
+                                             '52133565fee4b610fda82887ff34de96a69437f29cc52a30cdb7d12fbd5ee906',
+                                             ((b'Groe workspace owner', b'Mundara workspace owner', 1),
+                                              (b'Groe Alpha', b'Mundara Alpha', 1),
+                                              (b'Explore Groe', b'Explore Mundara', 2),
+                                              (b'<a href="/flora">groe</a>',
+                                               b'<a href="/flora">FLORA</a>',
+                                               1)))}
+
+
+def reverse_p72_brand(path, current):
+    """Digest-bound, pure presentation reversal usable in shallow checkout tests."""
+    cut = P72_BRAND_CUTS.get(path)
+    if cut is None or sha256(current).hexdigest() != cut[0]:
+        return current
+    prior = current
+    for new, old, count in cut[2]:
+        assert prior.count(new) == count, 'Unexpected P7.2 visible label edit: ' + path
+        prior = prior.replace(new, old, count)
+    assert sha256(prior).hexdigest() == cut[1], 'Unexpected P7.2 predecessor: ' + path
+    return prior
+
+
+def p72_brand_predecessor(root, path, current):
+    prior = reverse_p72_brand(path, current)
+    if prior != current:
+        # Keep the historical assurance fail-closed when Git data is absent.
+        assert prior == subprocess.check_output(['git', 'show', f'{P72_BRAND_BASE}:{path}'], cwd=root)
+    return prior
+
+
 def mundara_predecessor(root, path, current):
+    current = p72_brand_predecessor(root, path, current)
     current = atlas_predecessor(root, path, current)
     # P5.7.1 adds precisely the guarded, non-HTTP Source delivery startup call.
     # Retain every earlier owner pin; reverse only this exact two-line hook.
