@@ -328,6 +328,43 @@ def exercise(config, records, atoms, source_register, raw):
             assert classify({**ev,'accounting_basis':''})=='unresolved'
             assert classify({**ev,'enterprise_id':'unrelated-owner'})=='unresolved'
         out['typed_claim_comparison_exact_corroborating_conflicting_scope_period_missing_owner']=True
+        # Owner inventory uses the existing exact Canvas ACL and membership;
+        # no raw memory export or production authority. Fixture only.
+        from cios.applications.flora.memory.twin_inventory import inventory, reconcile, targets, fingerprints, receipt_panel
+        from tests.flora_security_fixtures import existing_resource_acl
+        existing_resource_acl(enterprise_id=owner,workspace_id=owner,principal_id=reviewer)
+        owner_headers={**hdr,'X-Flora-Roles':'cios_owner','X-Flora-Active-Workspace':owner}
+        candidate_rows=[r['payload'] for r in records if r['record_class']=='evidence']
+        with patch.dict(os.environ,{'FLORA_AUTH_PROVIDER':'supabase'}):
+            assert owner in targets(owner_headers)
+            from base64 import b64decode
+            protected_paths=[model_path,ObservationRepository().path,EvidenceRepository().path,lifecycle_path()]
+            protected_bytes={str(p):sha(p.read_bytes()) for p in protected_paths}
+            receipt = inventory(owner,owner_headers)
+            assert receipt['counts']=={'scoped_evidence':2,'scoped_observations':2,'scoped_model_attributes':2},receipt
+            assert len(receipt['typed_claims'])==2,receipt
+            assert all(fingerprints(row) in receipt['typed_claims'] for row in candidate_rows)
+            assert all(r['disposition']=='exact_claim_and_source_candidate' for r in reconcile(owner,candidate_rows,owner_headers))
+            assert 'source_url' not in json.dumps(receipt) and 'atomic_statement' not in json.dumps(receipt)
+            panel=receipt_panel(owner,owner_headers)
+            assert 'canonical-twin-inventory-json' in panel
+            import re
+            from_html=json.loads(re.search(r'id="canonical-twin-inventory-json">(.*?)</script>',panel).group(1))
+            download=json.loads(b64decode(re.search(r'data:application/json;base64,([^"]+)',panel).group(1)))
+            assert from_html==download and from_html['typed_claims']==receipt['typed_claims']
+            for denied in ({},hdr,{**owner_headers,'X-Flora-Active-Workspace':'other'},
+                           {**owner_headers,'X-Flora-User':'other-principal'}):
+                try: inventory(owner,denied)
+                except PermissionError: pass
+                else: raise AssertionError('Inventory cross-scope/role read accepted')
+                assert not receipt_panel(owner,denied)
+            assert protected_bytes=={str(p):sha(p.read_bytes()) for p in protected_paths}
+        out['owner_inventory_scoped_receipt_counts']=receipt['counts']
+        out['owner_inventory_current_typed_claims']=len(receipt['typed_claims'])
+        out['owner_inventory_scope_denials_passed']=True
+        out['owner_inventory_export_no_raw_evidence_or_claim_contents']=True
+        out['owner_inventory_embedded_json_and_download_match']=True
+        out['owner_inventory_evidence_observation_model_lifecycle_bytes_unchanged']=True
         # Withdraw the exact Source revision. Both selected facts depend on it.
         # Evidence read is withdrawn; model history remains intact; effective
         # current state and re-projection are fail-closed.
@@ -338,6 +375,13 @@ def exercise(config, records, atoms, source_register, raw):
         assert all(svc._project_observation(a['observation_id'])['status']=='not_projected' for a in atoms)
         assert sha(model_path.read_bytes())==fp
         out['source_withdrawal_effective_model_noncurrent_and_history_unchanged']=True
+        with patch.dict(os.environ,{'FLORA_AUTH_PROVIDER':'supabase'}):
+            after=inventory(owner,owner_headers)
+            assert len(after['typed_claims'])==0
+            assert after['counts']['scoped_model_attributes']==2
+            assert all(r['disposition']=='unresolved' for r in reconcile(owner,candidate_rows,owner_headers))
+            assert sha(model_path.read_bytes())==fp
+        out['owner_inventory_withdrawal_hides_matching_index_preserves_history']=True
         assert 'Historical ·' in factual_digital_twin_workspace(owner,title=config[0])
         # A current lifecycle does not grant a public audience. Explicit test
         # restoration verifies idempotent view/retry, not an owner decision.

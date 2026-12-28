@@ -80,3 +80,86 @@ The fixture test checks the frozen Dot file and bundled baseline Source register
 4. A second research cycle against genuine retained inventory must show knowledge gaps closed, changed/new/corroborated evidence appropriately reconciled and no duplicate canonical mutations. Only then revise the live Research Dot prompt from TPC-001's proposed atomic candidate contract and schedule the separate governed Integration Dot. Explicitly no scheduled automated production writes, merges or deployments without owner authority.
 
 **GO** for engineering review and an owner-scoped non-production inventory/calibration step. **NO GO** for production admission, declaring completed Twins, automatic public publication, live Research Dot prompt replacement or daily integration schedule.
+
+## TPC-003 — Owner-scoped inventory without Render sign-in
+
+Owner directed us not to request Render sign-in. Use Flora's existing verified
+human session, active workspace, package.inspect role, and exact persisted
+Enterprise Canvas ACL. No new credential, machine impersonation, public
+endpoint, route allowlist, secret, production-store access, Render dashboard
+sign-in or logging of private contents was introduced. The web dispatcher is
+byte-identical to accepted main. The existing owner dashboard links to the
+existing per-enterprise private Canvas; the owner-only Canvas section embeds an
+inert machine-readable JSON receipt, plus a private download and copyable JSON.
+Only one selected enterprise is inspected. The receipt is explicitly incomplete;
+it can be consumed from the existing authorised page or a separately authorised
+owner-provided copy. The integrity fingerprints are not anonymity and must not
+be treated as public data or automatically shared with a Dot.
+
+The read service uses the existing Evidence, Observation and Enterprise Model
+owners and the typed claim comparator. Exact persisted identity and resource
+scope are mandatory. Legacy unbound or mixed-workspace model attribute lineage
+is not exposed (not even its domain/count). A scoped observation needs all its
+Evidence IDs to be in the same authorised workspace and exact canonical owner.
+Only unambiguous, currently supported, revision-managed typed financial facts
+can contribute an equality index. Counts distinguish scoped observations,
+Evidence and model attributes; managed-current versus requiring review are
+grouped by existing domains. The receipt exposes no raw statement, amount,
+source locator, workspace ID, ACL, identity token, prior values or unknown
+content. It is not a portable admission or Source-use receipt. An empty or
+partial index does not establish novelty, and the comparison service returns
+advisory dispositions only. Human/legacy facts and general nonfinancial
+semantics are not reverified by this narrow contract.
+
+### Observed live public profile baseline — 28 December 2026
+
+These are actual live **public** page observations, not private canonical
+inventory:
+
+| Target | Overview observed | Candidate measurement baseline |
+|---|---|---|
+| NatWest | Two evidence topics: economics and suppliers/relationships. H1 2026 total income £8.862bn, operating profit before tax £4.318bn; H1 2025 £3.585bn profit before tax. Relationships with OpenAI, ServiceNow and Cognizant. | The selected 9M 2026 and 9M 2025 operating-profit candidates are different periods; do not deduplicate against the H1 figures. |
+| British Airways | One topic: supplier relationship, NTT DATA continuity application and production IT disaster recovery; proposed integration explicitly not delivered. No eligible comparable enterprise financial observations in this profile. | No displayed comparison for the selected IAG operating-company pre-exceptional profit atoms. |
+| NATS | One topic: operations/NR28 business plan submission; regulatory determination separate. No eligible quantified enterprise measures for this executive reading. | No displayed comparison for the selected consolidated NATS Holdings revenue atoms. |
+
+All three explicitly label themselves scoped profiles rather than completed
+enterprise Twins. Accepted repository research includes NatWest asset
+BK-ENT-002 (version 1.0, validated research, cut-off 17 July 2026); its document
+is not proof of the runtime identifier, current scope or canonical admission.
+The production owner dashboard returned 403 to an unsigned request, exactly as
+designed. Thus 0 of the 6 selected atoms were established as exact matches
+against the observed public overviews; the actual private canonical claim match
+count remains **unknown**. The 53 candidate groups must not be confused with six
+typed atoms or three scoped profiles.
+
+### Verification and deployment gate
+
+Replayed the original frozen Dot assets through the isolated Blueprint fixture
+with test-only authority for all three targets. Each receipt contains 2 scoped
+Evidence records, 2 Observations, 2 model attributes and 2 typed claim index
+entries; each candidate was compared using the existing typed comparator. Four
+denials per target (anonymous, insufficient role, wrong workspace, different
+principal) passed; no export contents on denial. Downloaded and embedded JSON
+agree, and withdrawal removes the whole current matching index for each target
+without changing the historical model. Original Evidence, Observation, model
+and lifecycle bytes were verified unchanged by the read. This is **fixture
+proof only** with the documented local Argon2 fail-on-use shim. A new hosted
+real-CIOS-authority test uses the existing isolated Supabase-provider fixture
+and asserts no cross-workspace attribute/count leakage, no ACL grant on read,
+withdrawal, no data mutation and revocation. It has not yet been run in hosted
+CI. No production deploy or data changes made.
+
+The previous repaired head passed 14 of 17 hosted workflows at the time of
+extension, three in progress (Flora validation, Enterprise Economics and
+release gate). The inventory extension requires fresh hosted checks. Do not
+merge or deploy on the basis of an isolated replay.
+
+Next, validate the released private receipt against the real canonical
+enterprise identities once an existing authorised Flora owner context or
+owner-approved scoped receipt is available. Never request Render sign-in,
+infer an ACL/identity from a public profile, share a human cookie or create a
+public/private bypass. Automated Research and Integration Dot consumption
+requires a separately approved scoped service-identity/connector contract or
+an owner-approved transfer of a minimal receipt; the human-only CIOS authority
+is deliberately not expanded here. No Research Dot instruction changes prior
+to actual inventory/reconciliation and a second real research cycle.
