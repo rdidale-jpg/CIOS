@@ -9,7 +9,7 @@ from datetime import date, timedelta
 from html import escape as e
 from urllib.parse import urlencode
 
-from . import mundara_p71_coverage as coverage
+from . import mundara_p71_coverage as coverage, mundara_twin_certification as certification
 
 METHOD = '/mundara/how-mundara-knows'
 PERSONAL = '/mundara/my-atlas'
@@ -19,6 +19,7 @@ STYLE = """
 .atlas-intro,.atlas-world,.atlas-method,.atlas-private{padding:18px 0}
 .atlas-intro{padding:4px 0 14px}.atlas-overview-strip{display:flex;flex-wrap:wrap;gap:12px 24px;padding:9px 0;border-block:1px solid #d2ddcc}.atlas-overview-strip strong{font:1.6rem Georgia,serif;color:#2b5948}.atlas-overview-strip span{font-size:.92rem;color:#315542}.atlas-intro .atlas-note{margin:6px 0}.atlas-overview-strip a{color:inherit;text-decoration:none}.atlas-overview-strip a:hover{text-decoration:underline}.atlas-depth{font-size:.84rem;color:#315542}.atlas-depth-list{padding-left:1.1rem;margin:6px 0}.atlas-depth-list li{margin-bottom:6px}.atlas-profile-depth{padding:10px 12px;margin:12px 0;border-left:3px solid #72977f;background:#edf0e5}.atlas-profile-depth p{margin:4px 0;font-size:.86rem}.atlas-profile-depth small{color:#536d59}
 .atlas-discovery-desk{padding:10px 0 14px;border-bottom:1px solid #bdcbb7}.atlas-discovery-desk h2{font:1.5rem Georgia,serif;margin:0 0 4px}.atlas-desk-row{border-top:1px solid #e1e6d7;padding:8px 0}.atlas-desk-row h3{font:1rem Georgia,serif;margin:0}.atlas-desk-row p{font-size:.88rem;line-height:1.4;margin:4px 0;overflow-wrap:anywhere}.atlas-desk-row time{color:#536d59}.p54-map-labels a.atlas-explored .p55-map-chip{background:#315d4c;color:#fffdf5;border-color:#426b57}.atlas-next{margin:12px 0}.atlas-method .atlas-stage{border-top:0;background:#f7f6ed;border:1px solid #d4dfcb}.atlas-stage img{display:block;max-width:100%;height:100px;width:100%;object-fit:cover;border-radius:5px;margin-bottom:12px}
+.atlas-certification{display:flex;justify-content:center;margin:2px 0 7px;scroll-margin-top:115px}.atlas-certification a{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px 8px;min-height:44px;max-width:100%;padding:5px 8px;color:#315542;text-decoration:none;border-radius:5px;font-size:clamp(.8rem,1vw,.93rem);text-align:center}.atlas-certification a:hover,.atlas-certification a:focus-visible{text-decoration:underline}.atlas-certification-label{font-weight:650}.atlas-certification-state{color:#536d59;font-size:.88em}.twin-cert-mark{display:inline-grid;place-items:center;position:relative;flex:none;vertical-align:middle;width:1.55rem;height:1.55rem;background:#315d4c;border-radius:50%;clip-path:polygon(50% 0%,62% 9%,77% 7%,84% 22%,98% 29%,94% 45%,100% 58%,88% 68%,84% 84%,68% 86%,55% 100%,42% 91%,26% 94%,19% 80%,4% 73%,8% 56%,0% 42%,12% 31%,16% 16%,32% 14%)}.twin-cert-mark::before{content:'';position:absolute;inset:4px;border-radius:50%;background:#f7f6ed}.twin-cert-mark::after{content:'';position:absolute;width:6px;height:10px;border:solid #315d4c;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}.twin-cert-mark-key{background:#55756a}#twin-certification{scroll-margin-top:115px}.atlas-method dt{font-weight:650;margin-top:10px}.atlas-method dd{margin:4px 0 10px}
 .atlas-owner-table details{overflow-wrap:anywhere}.atlas-assessments{margin:22px 0}.atlas-assessments article{margin:12px 0;padding:14px;background:#f7f6ed;border:1px solid #d4dfcb;border-radius:8px}.atlas-assessments summary{font-weight:600;cursor:pointer}
 
 .atlas-metrics{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
@@ -254,7 +255,7 @@ def world(names, targets, *, selected=None, headers=None):
                   +''.join(reading_items)+'</ul></details>') if reading_items else '<p>No evidence-backed profile at present.</p>'
         cards.append(f'<article class="atlas-region" id="atlas-{e(key,quote=True)}" data-atlas-industry="{e(key,quote=True)}">'
                      + x.mundara_p51.image(art, 'Conceptual illustration of '+names[key])
-                     +f'<div class="atlas-region-body"><h3>{x._link(route,names[key])}</h3>{marker}'
+                     +f'<div class="atlas-region-body"><h3>{x._link(route,names[key])}</h3>{marker}'+certification.directory_status()
                      +f'<p><strong>{available}</strong> evidence-backed profiles · {e(breakdown)}</p>'
                      +detail
                      +evidence+'<p>'+x._link(directory,'Explore enterprise directory →')+' · '+x._link(route,'Industry overview')+'</p></div></article>')
@@ -264,7 +265,7 @@ def world(names, targets, *, selected=None, headers=None):
              f'<span><a href="{world_link}"><strong>{len(targets)}</strong> industries</a></span>'
              f'<span><a href="{world_link}"><strong>{breadth}</strong> evidence-backed profiles</a></span>'
              f'<span><a href="{world_link}"><strong>{total_depth["Detailed"]}</strong> detailed profiles</a></span>'
-             +'</div></section>')
+             +'</div>'+certification.discovery()+'</section>')
     links = ('<p class="atlas-map-links">'+personal+' · '
              +x._link('/mundara/compare','Compare enterprises')+'</p>'
              + ('<p class="atlas-map-links">'+progress+'</p>' if progress else ''))
@@ -272,7 +273,7 @@ def world(names, targets, *, selected=None, headers=None):
             '<p class="atlas-note">Dated eligible disclosures, not live news or newly generated analysis.</p>'+''.join(markup for _when,markup in sorted(desk,key=lambda item:item[0],reverse=True))+'</section>')
     cards = ('<section class="atlas-world" id="intelligence-world"><h2>Explore the intelligence world</h2>'
              '<p>Profiles include enterprises and ecosystem organisations with selected evidence. Detailed means evidence across at least three topics, including economics or operations; it does not mean the profile is complete. Focused means fewer topics; unassessed means depth could not be classified.</p>'
-             '<div class="atlas-grid">'+''.join(cards)+'</div><h3>Documented changes</h3>'
+             +'<div class="atlas-grid">'+''.join(cards)+'</div><h3>Documented changes</h3>'
              + ('<ul>'+''.join(dict.fromkeys(changes))+'</ul>' if changes else '<p>No eligible explicit restatement in these selected statement histories.</p>')
              + '<p class="atlas-note">A new date is not proof of a material change. Change-event history and materiality are not yet assessed across all profiles.</p></section>')
     return World(intro, desk, cards, explored, map_counts, links, map_dates)
@@ -355,7 +356,7 @@ def method():
           ))+'</div><h2>What we know and what we don’t</h2><p>We link reported facts to their original sources and distinguish them from our interpretation. '
           'If evidence is missing or sources disagree, we say so. A new question does not mean a commercial opportunity has been confirmed. '
           'Some profiles are more complete than others; the source details show the reporting scope, dates and revisions.</p>'
-          '<h2>Ask a question or flag a correction</h2><p>Ask Groe sends supported questions for private research review. '
+          +certification.explained()+'<h2>Ask a question or flag a correction</h2><p>Ask Groe sends supported questions for private research review. '
           'No live AI answers are being generated. If something looks wrong, use beta feedback to tell us; please don’t include confidential information.</p>'
           +(x._link(PERSONAL,'My Atlas and beta feedback') if x.signed_in() else 'Sign in to send feedback.')+' · '+x._link('/','Return to Insight Atlas')+mundara_p8.membership()+'</main>')
     return x._document('Explained',body,METHOD,warm=True)

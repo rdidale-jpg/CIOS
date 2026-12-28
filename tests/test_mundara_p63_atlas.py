@@ -159,3 +159,7 @@ def test_p8_unpositioned_industry_and_eligible_date():
     assert 'Public / Free' in mundara_p8.account(False)
     assert 'Signed in' in mundara_p8.account(True)
     assert 'Associate' not in mundara_p8.account(True)
+
+
+# Explicitly collect the isolated P8-TC contract in the existing hosted Atlas job.
+from tests.test_mundara_twin_certification import TestTwinCertification

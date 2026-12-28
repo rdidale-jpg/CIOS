@@ -42,6 +42,22 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                             assert page.get_by_text('Browse the dated editions',exact=True).count()==1
                             assert page.locator('.atlas-overview-strip').get_by_text('evidence-backed profiles',exact=False).count()==1
                             assert page.locator('.atlas-overview-strip').get_by_text('detailed profiles',exact=False).count()==1
+                            status=page.locator('.atlas-intro #twin-certification')
+                            assert status.count()==1 and status.is_visible()
+                            assert status.get_by_text('No certificates published yet',exact=True).is_visible()
+                            seal=status.locator('[data-twin-certification-legend="true"]')
+                            box=seal.bounding_box()
+                            assert box and box['width']>=20 and box['height']>=20
+                            assert status.locator('a').bounding_box()['height']>=44
+                            assert page.get_by_text('Certification not assessed',exact=True).count()==0
+                            assert page.locator('[data-twin-certification="certified"]').count()==0
+                            if name=='world':
+                                status.locator('a').click()
+                                assert page.url.endswith('/mundara/how-mundara-knows#twin-certification')
+                                assert page.get_by_role('heading',name='Twin certification',exact=True).is_visible()
+                                page.go_back()
+                                assert page.url==base+'/'
+
                             region=page.locator('#atlas-banking')
                             assert region.count()==1
                             region.get_by_text('Explore profiles and topics',exact=True).click()
