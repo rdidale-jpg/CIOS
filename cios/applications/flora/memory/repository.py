@@ -142,6 +142,13 @@ class EnterpriseModelRepository:
             return EnterpriseModel(enterprise_id=enterprise_id)
         return EnterpriseModel.from_dict(json.loads(path.read_text(encoding="utf-8")))
 
+    def get_effective(self, enterprise_id: str, *, observations=None, evidence=None) -> EnterpriseModel:
+        """Current-support view; get() remains the historical storage snapshot."""
+        from .support import effective_model
+        obs = observations if observations is not None else ObservationRepository().list()
+        ev = evidence if evidence is not None else EvidenceRepository().list()
+        return effective_model(self.get(enterprise_id), obs, ev)
+
     def save(self, model: EnterpriseModel) -> EnterpriseModel:
         model.enterprise_id = canonical_enterprise_id(model.enterprise_id) or model.enterprise_id
         path = self.path_for(model.enterprise_id)

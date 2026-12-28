@@ -12,11 +12,14 @@ from cios.applications.flora.memory.calibration import inspection_rows
 def enterprise_memory_panel(enterprise_id: str, models: EnterpriseModelRepository | None = None, observations: ObservationRepository | None = None) -> str:
     """Render maintained Enterprise Model state without rebuilding it from raw Evidence."""
     enterprise_id = canonical_enterprise_id(enterprise_id) or enterprise_id
-    model = (models or EnterpriseModelRepository()).get(enterprise_id)
     obs_repo = observations or ObservationRepository()
+    model = (models or EnterpriseModelRepository()).get_effective(enterprise_id, observations=obs_repo.list())
     rows = []
     for key, attr in sorted(model.attributes.items()):
-        certainty = "Contradicted — do not present as certain" if attr.contradiction_state == "contradicted" else "Maintained model state"
+        certainty = ("Historical value — current support unavailable" if attr.trust_state == 'support_unavailable'
+                     else "Contradicted — do not present as certain" if attr.contradiction_state == "contradicted"
+                     else "Historical value — "+attr.trust_state if attr.trust_state != 'trusted'
+                     else "Maintained model state")
         observation_links = "".join(f"<a href='#obs-{escape(str(oid))}'>{escape(str(oid))}</a> " for oid in attr.observation_ids)
         evidence_links = "".join(f"<a href='#evidence-{escape(str(eid))}'>{escape(str(eid))}</a> " for eid in attr.evidence_ids)
         rows.append(f"<tr><th>{escape(key)}</th><td>{escape(str(attr.current_value))}</td><td>{attr.confidence}</td><td>{escape(attr.freshness)}</td><td>{escape(attr.last_observed_date)}</td><td>{escape(certainty)}</td><td>{observation_links}</td><td>{evidence_links}</td></tr>")
@@ -66,15 +69,16 @@ from cios.applications.flora.memory.factual_twin import coverage_for_model, matu
 def factual_digital_twin_workspace(enterprise_id: str, models: EnterpriseModelRepository | None = None, observations: ObservationRepository | None = None, evidence_items: list[dict] | None = None, *, title: str = "BT Digital Twin", isolated_workspace: str = "") -> str:
     """Render model-first factual Digital Twin workspace with drill-down lineage."""
     enterprise_id = canonical_enterprise_id(enterprise_id) or enterprise_id
-    model = (models or EnterpriseModelRepository()).get(enterprise_id)
     obs_repo = observations or ObservationRepository()
-    evidence_items = evidence_items or EvidenceRepository().list()
+    evidence_items = EvidenceRepository().list() if evidence_items is None else evidence_items
+    model = (models or EnterpriseModelRepository()).get_effective(
+        enterprise_id, observations=obs_repo.list(), evidence=evidence_items)
     evidence_by_id = {str(e.get("evidence_id")): e for e in evidence_items}
     coverage = coverage_for_model(model)
     maturity = maturity_for_model(model)
     obs_ids = {oid for a in model.attributes.values() for oid in a.observation_ids}
     evidence_ids = {eid for a in model.attributes.values() for eid in a.evidence_ids}
-    overview = f"""<section class='card action'><h1>{escape(title)}</h1><p>Status: <strong>{escape(maturity)}</strong></p><p>Canonical ID: {escape(enterprise_id)}</p><p>Sector: {escape(str(model.attributes.get('identity.sector').current_value if model.attributes.get('identity.sector') else 'Unknown'))}</p><p>Last refreshed: {escape(model.updated_at)}</p><p><a href='/financial-intelligence'>Financial Intelligence</a> · <a href='/financial-intelligence'>Refresh Financial Intelligence</a></p><p>Active Observation count: {len(obs_ids)} · Supporting Evidence count: {len(evidence_ids)} · Retired or superseded Observation count: {len([o for o in obs_repo.list() if o.retired_at or o.lifecycle_state in {'retired','superseded'}])} · Unknown count: {len(model.unknowns)} · Contradiction count: {len([a for a in model.attributes.values() if a.contradiction_state == 'contradicted'])} · Stale attribute count: 0</p></section>"""
+    overview = f"""<section class='card action'><h1>{escape(title)}</h1><p>Status: <strong>{escape(maturity)}</strong></p><p>Canonical ID: {escape(enterprise_id)}</p><p>Sector: {escape(str(model.attributes.get('identity.sector').current_value if model.attributes.get('identity.sector') and model.attributes['identity.sector'].trust_state=='trusted' else 'Unknown'))}</p><p>Last refreshed: {escape(model.updated_at)}</p><p><a href='/financial-intelligence'>Financial Intelligence</a> · <a href='/financial-intelligence'>Refresh Financial Intelligence</a></p><p>Retained Observation count: {len(obs_ids)} · Retained Evidence count: {len(evidence_ids)} · Retired or superseded Observation count: {len([o for o in obs_repo.list() if o.enterprise_id == enterprise_id and (o.retired_at or o.lifecycle_state in {'retired','superseded'})])} · Unknown count: {len(model.unknowns)} · Contradiction count: {len([a for a in model.attributes.values() if a.contradiction_state == 'contradicted'])} · Stale or unsupported attribute count: {sum(a.trust_state != "trusted" for a in model.attributes.values())}</p></section>"""
     cov_rows = ''.join(f"<tr><th>{escape(d)}</th><td>{c['coverage_percent']}%</td><td>{len(c['expected_attributes'])}</td><td>{len(c['populated_attributes'])}</td><td>{len(c['unsupported_attributes'])}</td><td>{len(c['contradicted_attributes'])}</td><td>{c['source_count']}</td></tr>" for d,c in coverage.items())
     tabs = "<nav>Overview | Structure | Financials | Strategy | Leadership | Timeline | Unknowns | Evidence</nav>"
     attr_rows=[]
@@ -92,10 +96,28 @@ def factual_digital_twin_workspace(enterprise_id: str, models: EnterpriseModelRe
         metric = parts[2].replace('_', ' ').title().replace('Ebitda', 'EBITDA') if len(parts) > 2 else key
         period = parts[3] if len(parts) > 3 else 'reported period'
         state = parts[4] if len(parts) > 4 else 'actual'
+        from decimal import Decimal, InvalidOperation
+        from datetime import date
+        from .service import _financial_model_value
+        from .support import observation_active
+        from ..blueprint_import.mapping import evidence_is_current
         display_value = str(attr.current_value)
-        for oid in attr.observation_ids:
-            obs = obs_repo.get(oid)
-            if obs:
+        if attr.trust_state != 'trusted':
+            display_value = 'Historical · '+display_value
+        elif attr.contradiction_state != 'none':
+            display_value = 'Disputed · '+display_value
+        else:
+            for oid in attr.observation_ids:
+                obs = obs_repo.get(oid)
+                if (not obs or not observation_active(obs,date.today())
+                        or attr.last_observed_date not in {obs.observation_date,obs.last_confirmed_date}
+                        or not all(evidence_is_current(evidence_by_id.get(ref)) for ref in obs.supporting_evidence_ids)):
+                    continue
+                try:
+                    if Decimal(str(_financial_model_value(obs.atomic_statement))) != Decimal(str(attr.current_value)):
+                        continue
+                except InvalidOperation:
+                    continue
                 m = re.search(r'(£\s*[0-9][0-9,]*(?:\.[0-9]+)?\s*(?:bn|billion|m|million)?)', obs.atomic_statement, re.I)
                 if m:
                     display_value = m.group(1).replace(' ', '').replace('billion', 'bn').replace('million', 'm')
@@ -120,7 +142,7 @@ def factual_digital_twin_workspace(enterprise_id: str, models: EnterpriseModelRe
     return (
         "<style>@media (max-width: 900px) { .factual-workspace table { display: block; overflow-x: auto; max-width: 100%; } }</style>"
         + "<div class='factual-workspace'>" + overview + sections + tabs + domains_html
-        + f"<section class='card'><h2>Domain coverage</h2><table><thead><tr><th>Domain</th><th>Coverage</th><th>Expected</th><th>Populated</th><th>Unsupported</th><th>Contradicted</th><th>Sources</th></tr></thead><tbody>{cov_rows}</tbody></table></section>" + f"<section class='card'><h2>Attribute Detail</h2><table><tbody>{''.join(attr_rows) or '<tr><td>No factual attributes yet.</td></tr>'}</tbody></table></section>" + f"<section class='card'><h2>Evidence Detail</h2><table><thead><tr><th>Evidence</th><th>Metric</th><th>Reported</th><th>Normalised</th><th>Period / state / scope / basis</th><th>Source page</th><th>Table context</th><th>Excerpt</th><th>Extraction</th><th>Lineage</th></tr></thead><tbody>{ev_rows or '<tr><td>No evidence detail loaded.</td></tr>'}</tbody></table></section></div>"
+        + f"<section class='card'><h2>Domain coverage</h2><table><thead><tr><th>Domain</th><th>Coverage</th><th>Expected</th><th>Populated</th><th>Unsupported</th><th>Contradicted</th><th>Retained source refs</th></tr></thead><tbody>{cov_rows}</tbody></table></section>" + f"<section class='card'><h2>Attribute Detail</h2><table><tbody>{''.join(attr_rows) or '<tr><td>No factual attributes yet.</td></tr>'}</tbody></table></section>" + f"<section class='card'><h2>Evidence Detail</h2><table><thead><tr><th>Evidence</th><th>Metric</th><th>Reported</th><th>Normalised</th><th>Period / state / scope / basis</th><th>Source page</th><th>Table context</th><th>Excerpt</th><th>Extraction</th><th>Lineage</th></tr></thead><tbody>{ev_rows or '<tr><td>No evidence detail loaded.</td></tr>'}</tbody></table></section></div>"
     )
 
 

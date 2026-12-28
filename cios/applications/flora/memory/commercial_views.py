@@ -27,7 +27,7 @@ def _change_card(row, observation):
 
 def replay_sections(enterprise, workspace, *, perspective=None, insight=False, native=False):
     """Render accepted memory for an explicitly scoped isolated preview."""
-    model = EnterpriseModelRepository().get(enterprise)
+    model = EnterpriseModelRepository().get_effective(enterprise)
     observations = {o.observation_id: o for o in ObservationRepository().list()
                     if o.enterprise_id == enterprise and o.lifecycle_state in {'accepted', 'Validated'}
                     and not o.retired_at}
@@ -41,7 +41,7 @@ def replay_sections(enterprise, workspace, *, perspective=None, insight=False, n
     analyses = []
     metrics = defaultdict(list)
     for attribute in model.attributes.values():
-        if attribute.contradiction_state != 'none':
+        if attribute.contradiction_state != 'none' or attribute.trust_state != 'trusted':
             continue
         for observation_id in attribute.observation_ids:
             observation = observations.get(observation_id)
