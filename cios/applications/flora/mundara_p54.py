@@ -151,8 +151,8 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
                      + f'<div class="p54-story-links">{x._link(destination,"Explore the context")}</div></div>'
                      + (f'<div class="p54-compact-stat">{value}</div>' if i and value else '')+'</article>')
     heading=names[industry] if industry else 'Published developments'
-    return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Groe Today</h1>'
-            '<p>Understand the changes that matter.</p></div><p class="p54-note">'
+    return ('<section class="p54-news"><header class="p54-news-heading"><div><h1>Insight Atlas</h1>'
+            '<p>Explore the industries shaping the UK — and what’s changing.</p></div><p class="p54-note">'
             +(f'Latest reviewed publication in this news archive: <strong>{latest:%d %B %Y}</strong><br>' if latest else '')
             +'Reviewed research, not live news.</p></header><div class="p53-news-atlas p54-news-layout'
             +(' p64-atlas-layout' if atlas_intro else '')+'">'

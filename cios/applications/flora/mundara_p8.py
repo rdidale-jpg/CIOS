@@ -2,63 +2,99 @@
 from html import escape
 
 METHOD = '/mundara/how-mundara-knows'
-TOPICS = (
-    ('twin', 'The living Digital Twin', 'How evidence becomes a business model',
-     'Exploded architectural layers: source documents, a network of relationships, an enterprise and its external environment.',
-     'A Twin connects evidence-backed knowledge about an enterprise or an industry. It is not a replica of every system, a complete inventory or an autonomous prediction.',
-     ('Source & evidence|Inspectable publication and precise reporting scope',
-      'Observation|Dated fact or attributed statement',
-      'Governed model|Relationships, gaps and contradictions',
-      'Published intelligence|An eligible executive reading, with uncertainty retained'),
-     'A view is only as complete as its supported knowledge. A beautiful illustration is not evidence.',
-     '/mundara/uk?topic=industries','Explore the industry models'),
-    ('economy', 'The connected UK economy', 'From the national economy to industry ecosystems',
-     'Watercolour panorama of connected UK farms, factories, ports, cities, energy and transportation.',
-     'National activity provides context. Industries create and exchange goods, services and capital; enterprises operate within these intersecting systems. An industry classification is not a supply-chain relationship.',
-     ('Economy|Output, investment, labour and demand',
-      'Industry ecosystems|Participants, flows and operating context',
-      'Enterprises|Specific operations, economics and evidence'),
-     'Metrics keep their units, time periods and statistical boundaries. The illustration does not encode economic share.',
-     '/mundara/uk?topic=economy','Explore the UK economy'),
-    ('enterprise', 'Inside an enterprise', 'Understand the operating model, not just its organisation chart',
-     'Detailed cutaway of an organisation with people, systems, services, infrastructure and financial activity.',
-     'Explore how leadership, customers, operations, economics, technology and supplier relationships fit together. Connections express supported relationships when a specific enterprise has evidence.',
-     ('Leadership|Decisions and accountability',
-      'Customers|Demand and service outcomes',
-      'Operations|Activities and capabilities',
-      'Economics|Income, costs and capital',
-      'Technology|Systems, data and dependencies',
-      'Suppliers|Partner roles and contracts'),
-     'The six lenses are conceptual, not a declaration of completeness or a score for any enterprise.',
-     '/mundara/uk/banking?view=inside','Explore banking operating models'),
-    ('forces', 'Forces shaping the future', 'Separate external pressures from how an enterprise responds',
-     'Landscape of an enterprise surrounded by transport, renewable energy, a city, society and changing weather.',
-     'PESTLE frames external political, economic, social, technological, legal and environmental forces. SWOT interprets enterprise strengths, weaknesses, opportunities and threats in context.',
-     ('Political · Economic|Policy, markets and affordability',
-      'Social · Technological|People, demand and capabilities',
-      'Legal · Environmental|Obligations and physical conditions',
-      'Enterprise response|Documented response or explicitly labelled hypothesis'),
-     'A pressure is not proof of an impact or an opportunity. Seek evidence for the connection and its timing.',
-     '/mundara/uk?view=forces','Explore forces and future'),
-    ('commercial', 'From insight to investigation', 'Distinguish a business question from a qualified opportunity',
-     'Conceptual landscape of a bridge joining a business ecosystem to a decision-making workshop.',
-     'A documented pressure may suggest a transformation question. A plausible hypothesis needs a named organisation, scope, supporting evidence and a reason to investigate before it is treated as a commercial decision.',
-     ('Documented pressure|What is actually changing?',
-      'Business question|Which activity or outcome might be affected?',
-      'Testable hypothesis|What proof would confirm or disprove it?',
-      'Governed decision|Review and existing workspace permissions'),
-     'This is an explanatory journey, not an opportunity qualification algorithm, a prediction or an assertion of buying intent.',
-     '/mundara/compare','Compare evidence-backed enterprises'),
-    ('evidence', 'How intelligence stays trustworthy', 'Follow the source, dates and uncertainty',
-     'Editorial research desk with sourced documents, magnifying glass, evidence notes and a connected knowledge landscape.',
-     'When eligible information changes, a published view can change with it. Reported facts, attributed claims, interpretation and unresolved evidence remain distinct. A new publication is not automatically new knowledge.',
-     ('Reporting period|What time does the measurement describe?',
-      'Publication|When did the source make it public?',
-      'Observation|When was the claim recorded?',
-      'Review & publication|What is eligible to display, with provenance?'),
-     'Source governs eligibility; withdrawal or supersession may remove or update a finding. Unknown values remain unknown. Changes are not proof of materiality.',
-     '/','Explore the latest eligible disclosures'),
-)
+TOPICS = (('twin',
+  'The living Digital Twin',
+  'A picture of a business that grows as we learn more.',
+  'Four illustrated layers: original documents, connected facts, an enterprise and its wider environment.',
+  'Imagine being able to see how a business works, from the people who run it to the systems it relies on. '
+  'Groe builds that picture from published information and adds to it when new information has been checked '
+  'and is ready to use. You can follow connections rather than start a new search every time.',
+  ('Find the evidence|Start with a report, announcement or another reliable source.',
+   'Record what it tells us|Keep the fact, its date and where it came from.',
+   'Connect the pieces|Build on what we already know about the business.',
+   'Show the picture|Explore how the pieces fit together, with source links.'),
+  'A Twin is never a perfect copy of a business. If we don’t know something, we leave that gap visible.',
+  '/mundara/uk?topic=industries',
+  'Explore the UK industries'),
+ ('economy',
+  'The connected UK economy',
+  'See the big picture, then go deeper.',
+  'A connected British landscape showing industry, services, transport, energy and communities.',
+  'No industry operates on its own. Banks provide finance, energy companies power the economy, and '
+  'technology supports almost every business. Start with the UK as a whole, explore an industry, then move '
+  'into the individual organisations you’re interested in.',
+  ('UK economy|How is the economy performing?',
+   'Industries|Who makes up each part of it?',
+   'Enterprises|How do individual businesses operate?'),
+  'Figures are shown with their reporting period and units. The picture is illustrative, not a map of '
+  'economic size. Industry classifications do not by themselves prove that two businesses trade with each '
+  'other.',
+  '/mundara/uk?topic=economy',
+  'Explore the UK economy'),
+ ('enterprise',
+  'Inside an enterprise',
+  'Understand what makes a business tick.',
+  'Illustrated enterprise cutaway showing people, services, buildings and systems.',
+  'Who makes the decisions? Where does the money come from, and where does it go? What are the most '
+  'important activities, and which suppliers and technology help deliver them? Groe brings these questions '
+  'together so you can understand the business, not just read about it.',
+  ('Leadership|Who makes decisions?',
+   'Customers|Who does the business serve?',
+   'Operations|How does it deliver?',
+   'Economics|How does it earn and spend money?',
+   'Technology|Which systems and data matter?',
+   'Suppliers|Which partners help it operate?'),
+  'Some businesses are better documented than others. We show what we have evidence for rather than fill the '
+  'gaps with guesses.',
+  '/mundara/uk/banking?view=inside',
+  'See inside UK banking'),
+ ('forces',
+  'What’s changing',
+  'Spot the forces that could change a business.',
+  'A business surrounded by changing weather, infrastructure, government, technology and communities.',
+  'Interest rates, new rules, customer behaviour and technology can all change the way an industry works. '
+  'Groe looks at these outside forces and asks how they might affect a particular organisation — and whether '
+  'there is evidence that it is responding. We use PESTLE to group outside pressures and SWOT to consider a '
+  'business’s strengths, weaknesses, opportunities and threats.',
+  ('Outside pressures|Politics, the economy, society, technology, law and the environment.',
+   'Business strengths and weaknesses|What helps this organisation adapt, and what might hold it back?',
+   'Possible effects|Which parts of the business could be affected?',
+   'Response|What has the organisation actually announced or done?'),
+  'A pressure is not proof that a business will act. We distinguish what has happened from what might '
+  'happen.',
+  '/mundara/uk?view=forces',
+  'Explore the forces shaping the UK'),
+ ('commercial',
+  'From insight to a decision',
+  'Turn business understanding into better questions.',
+  'An illustrated bridge from a wider ecosystem to business decision-making.',
+  'Knowing that a business is under pressure is useful. Knowing why, where and who is affected is much more '
+  'useful. Groe helps you investigate what might need to change, then find the evidence you would need '
+  'before deciding what to do next.',
+  ('Notice a change|What has happened?',
+   'Ask a better question|Which part of the business could be affected?',
+   'Test the idea|What evidence would support or challenge it?',
+   'Decide what to do|Make an informed decision in your own workspace.'),
+  'A possible opportunity is not a confirmed buying decision. Research helps you investigate; it does not '
+  'make that decision for you. Existing workspace permissions still apply to private commercial work.',
+  '/mundara/compare',
+  'Compare businesses'),
+ ('evidence',
+  'How we know',
+  'See the evidence behind what you read.',
+  'Illustrated research desk with documents, evidence notes and a connected landscape.',
+  'We want you to be able to check our work. Where a figure comes from, what period it covers and when it '
+  'was published all matter. When a new source changes our understanding, we can update what we show. If a '
+  'source is withdrawn or information conflicts, we keep that uncertainty visible.',
+  ('Original source|Where did this information come from?',
+   'Date and period|When was it published, and what time does it cover?',
+   'What it says|Is this a reported fact, someone’s claim or our interpretation?',
+   'Keep it current|Does newer information change the picture?'),
+  'A recently published item is not necessarily new knowledge. We do not claim a change simply because its '
+  'date is newer. If newer information replaces an earlier figure, or a source can no longer be used, what '
+  'we show may change.',
+  '/',
+  'Return to the Insight Atlas'))
 
 
 def account(verified):
@@ -85,15 +121,15 @@ def topic_for(path, view='', topic=None):
 
 def explain_link(path, view='', topic=None):
     fragment = topic_for(path, view, topic)
-    return f'<a class="p8-explain-link" href="{METHOD}#{fragment}">Explainability</a>'
+    return f'<a class="p8-explain-link" href="{METHOD}#{fragment}">How this works</a>'
 
 
 def utility(body, current):
-    """Only wrap native pages without the existing contextual rail."""
-    if 'id="p5-context"' in body:
+    """Keep the existing reading rail only where it helps orientation. The Atlas owns its full width."""
+    if current == "/" or 'id="p5-context"' in body:
         return body
     if current == METHOD:
-        nav = ('<a class="p8-explain-link" href="#content" aria-current="page">Explainability</a>'
+        nav = ('<a class="p8-explain-link" href="#content" aria-current="page">Overview</a>'
                + ''.join(f'<a href="#{key}">{escape(title)}</a>' for key,title,*_ in TOPICS)
                + '<a href="#membership">Membership</a><a href="/">Insight Atlas</a>')
     else:
@@ -112,9 +148,9 @@ def illustrations():
             f'<header><h2>{escape(title)}</h2><p>{escape(sub)}</p></header>'
             f'<figure class="p8-art"><img src="/mundara/art/p8-{key}" width="1152" height="768" '
             f'alt="{escape(alt,quote=True)}" loading="{"eager" if key=="twin" else "lazy"}" decoding="async">'
-            '<figcaption>Conceptual illustration · not a factual diagram of a specific enterprise</figcaption></figure>'
+            '<figcaption>Illustration of the idea, rather than a real business.</figcaption></figure>'
             f'<p class="p8-model-intro">{escape(intro)}</p>'
-            f'<ol class="p8-diagram p8-diagram-{key}" aria-label="{escape(title,quote=True)} conceptual relationships">{diagram}</ol>'
+            f'<ol class="p8-diagram p8-diagram-{key}" aria-label="{escape(title,quote=True)} how it works">{diagram}</ol>'
             f'<p class="p8-model-note">{escape(note)}</p><p><a class="p8-context-link" href="{escape(url,quote=True)}">{escape(label)} →</a></p></article>')
     return ''.join(sections)
 
@@ -123,21 +159,22 @@ def membership():
     return ('<section id="membership" class="p8-membership"><h2>Access and membership</h2>'
             '<p>Public intelligence is available without an account. Sign in for authorised workspace features and private feedback. '
             'The proposed membership model is for beta discussion; paid tiers and subscription checkout are not enabled.</p>'
-            '<div class="p8-membership-grid"><article><h3>Public / Free</h3><p>Explore eligible public intelligence and its evidence. No account required.</p></article>'
-            '<article><h3>Associate · proposed</h3><p>Deeper investigation and saved intelligence, subject to future entitlement design.</p></article>'
+            '<div class="p8-membership-grid"><article><h3>Public / Free</h3><p>Explore public information and check its sources. No account required.</p></article>'
+            '<article><h3>Associate · proposed</h3><p>Investigate more deeply and save your research, if introduced.</p></article>'
             '<article><h3>Professional · proposed</h3><p>Commercial investigation and pursuit tools, subject to existing workspace and record permissions.</p></article></div>'
             '<p><a href="/auth/sign-in">Sign in to an existing account</a> · <a href="/">Continue exploring without signing in</a></p></section>')
 
 
 STYLE = """
-/* Connected Intelligence: native text remains the accessible brand name. */
-.mast a.brand{display:inline-flex;align-items:center;gap:11px;font:700 40px/.9 Georgia,serif;letter-spacing:-3px;color:#285e4c;white-space:nowrap}
-.p8-mark{width:38px;height:38px;display:inline-block;flex:none;position:relative;color:#285e4c;border:2px solid currentColor;border-radius:50%;transform:rotate(-18deg)}
-.p8-mark:before{content:"";position:absolute;inset:6px;border:1.5px solid currentColor;border-radius:50% 50% 38% 50%;transform:rotate(45deg)}
-.p8-mark:after{content:"";position:absolute;width:8px;height:8px;background:#b69155;border-radius:50%;left:29px;top:1px;box-shadow:-26px 27px 0 -1px #285e4c}
-.p8-account{margin-left:auto;display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-size:.8rem;color:#345741}
-.p8-account span{background:#e8eddf;border:1px solid #bacbb4;border-radius:24px;padding:5px 9px;white-space:nowrap;font-weight:650}
-.p8-account a{padding:7px 2px}
+/* P8.1 logo A: the connected orbit replaces the o, inheriting header ink
+   on both the dark screen mast and the light print mast. */
+.mast a.brand{display:inline-flex;align-items:center;gap:0;font:700 36px/.9 Georgia,serif;letter-spacing:-2.5px;color:inherit;white-space:nowrap}
+.p8-mark{width:21px;height:21px;display:inline-block;flex:none;position:relative;color:inherit;border:2px solid currentColor;border-radius:50%;margin:0 1px;transform:translateY(1px) rotate(-18deg)}
+.p8-mark:before{content:"";position:absolute;inset:3px;border:1px solid currentColor;border-radius:50% 50% 36% 50%;transform:rotate(45deg)}
+.p8-mark:after{content:"";position:absolute;width:6px;height:6px;background:#ddc181;border-radius:50%;right:-1px;top:0;box-shadow:-14px 14px 0 -1px currentColor}
+.p8-account{margin-left:auto;display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-size:.8rem;color:inherit}
+.p8-account span{background:#e8eddf;color:#284735;border:1px solid #bacbb4;border-radius:24px;padding:5px 9px;white-space:nowrap;font-weight:650}
+.p8-account a{padding:7px 2px;color:inherit}
 .p8-utility-shell{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:start}
 .p8-utility{position:sticky;top:90px;display:grid;gap:4px;padding:8px 0}
 .p8-utility>a,.p8-explain-link{display:block;min-height:44px;padding:10px 8px;line-height:1.3;overflow-wrap:anywhere;text-decoration:none;border-bottom:1px solid #d3ddce}
@@ -177,8 +214,8 @@ STYLE = """
 .p8-map-date{display:block;font-size:.69rem;margin-top:3px;font-weight:500;line-height:1.2}
 .p8-extra-industries{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;padding:8px 0}
 .p8-extra-industries a{padding:10px;border:1px solid #b9c9b5;background:#f8f7ee;min-height:44px}
-@media screen and (min-width:1050px){.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,63fr) minmax(0,37fr);gap:20px;align-items:start}}
-@media screen and (max-width:1049px){.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,1fr);gap:16px}.p64-atlas-layout>.p54-atlas,.p64-atlas-layout>.p54-desk{grid-column:1;grid-row:auto}.p5-main .p54-news .p8-public-atlas .p54-atlas-art{max-width:710px}}
+@media screen and (min-width:1050px){.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,67fr) minmax(0,33fr);gap:clamp(18px,2.4vw,36px);align-items:start}}
+@media screen and (max-width:1049px){.p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,1fr);gap:16px}.p64-atlas-layout>.p54-atlas,.p64-atlas-layout>.p54-desk{grid-column:1;grid-row:auto}.p5-main .p54-news .p8-public-atlas .p54-atlas-art{max-width:none}}
 @media(max-width:1000px){.p8-utility-shell{grid-template-columns:minmax(0,1fr);gap:3px}.p8-utility{position:static;display:flex;flex-wrap:wrap;gap:5px;padding:0}.p8-utility a{min-height:44px;padding:9px}.p8-diagram{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:550px){.mast a.brand{font-size:34px}.p8-mark{width:32px;height:32px}.p8-mark:after{left:23px;top:1px;box-shadow:-21px 21px 0 -1px #285e4c}.p8-account{margin-left:0}.p8-diagram,.p8-membership-grid{grid-template-columns:1fr}.p8-public-atlas .p54-atlas-art .p54-map-labels{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px 0;pointer-events:auto}.p54-news .p8-public-atlas .p54-map-labels a{position:static;transform:none;max-width:none;width:100%;min-height:44px}.p8-public-atlas .p54-leaders,.p8-public-atlas .p54-map-pin{display:none}.p8-public-atlas .atlas-overview-strip span{font-size:.72rem}}
+@media(max-width:550px){.mast a.brand{font-size:31px}.p8-mark{width:19px;height:19px}.p8-mark:after{width:5px;height:5px;box-shadow:-12px 12px 0 -1px currentColor}.p8-account{margin-left:0}.p8-diagram,.p8-membership-grid{grid-template-columns:1fr}.p8-public-atlas .p54-atlas-art .p54-map-labels{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px 0;pointer-events:auto}.p54-news .p8-public-atlas .p54-map-labels a{position:static;transform:none;max-width:none;width:100%;min-height:44px}.p8-public-atlas .p54-leaders,.p8-public-atlas .p54-map-pin{display:none}.p8-public-atlas .atlas-overview-strip span{font-size:.72rem}}
 """
