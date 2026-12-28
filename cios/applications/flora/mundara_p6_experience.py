@@ -91,8 +91,8 @@ COMPONENT_ART = {
     'Electricity and gas supply': 'energy',
     'Electricity generation and networks': 'p55-role-energy-0',
     'Gas, steam and air conditioning': 'p55-role-energy-1',
-    'Residential care': 'p55-gva-Q',
-    'Social work without accommodation': 'p55-gva-Q',
+    'Residential care': 'p74-residential-care',
+    'Social work without accommodation': 'p74-social-work',
     'Human health and social work': 'p55-gva-Q',
     'Programming, consultancy and related activities': 'p55-role-technology-2',
     'Education': 'p55-gva-P',
@@ -103,6 +103,23 @@ COMPONENT_ART = {
     'Electricity transmission': 'p55-role-energy-1',
     'Gas transmission': 'p55-role-energy-1',
     'Gas distribution': 'p55-role-energy-1',
+    # P7.4: original interpretive scenes for the expanded exact P6.1 labels.
+    'Insurance and pensions': 'p74-insurance-pensions',
+    'Financial and insurance auxiliaries': 'p74-financial-auxiliaries',
+    'Land transport and pipelines': 'p74-land-transport',
+    'Water transport': 'p74-water-transport',
+    'Warehousing and transport support': 'p74-warehousing-support',
+    'Postal and courier activities': 'p74-postal-courier',
+    'Water supply': 'p74-water-supply',
+    'Sewerage': 'p74-sewerage',
+    'Waste and materials recovery': 'p74-waste-recovery',
+    'Remediation and other waste services': 'p74-remediation',
+    'Publishing': 'p74-publishing',
+    'Film, TV and broadcasting': 'p74-broadcasting',
+    'Information services': 'p74-information-services',
+    'Film, TV, video, radio and music': 'p74-broadcasting',
+    'Other Digital Sector subgroups': 'p74-other-digital',
+    'Water & waste': 'p74-water-supply',
 }
 COLORS = ('#355d4a','#436b58','#577359','#3f6671','#7b694c','#526e79','#677e65')
 
@@ -370,7 +387,8 @@ STYLE = """
 .p6-component-visual{position:relative;width:100%;height:clamp(190px,30vw,340px);overflow:hidden;background:#e9ede3}
 .p6-component-tile{box-sizing:border-box;position:absolute;background:var(--tile);color:#fff;isolation:isolate;border:1px solid #f8f7ef;padding:9px;overflow:hidden;display:flex;flex-direction:column;justify-content:end;min-width:0}
 .p61-focus{outline:3px solid #e7c678;outline-offset:-4px}.p6-composition details code{overflow-wrap:anywhere}.p6-component-tile img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;z-index:-2}
-.p6-component-tile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#172f24ed 0%,#172f2475 45%,#244c3c0a 100%)}
+.p6-component-tile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#172f24f5 0%,#172f24bc 32%,#172f2433 62%,transparent 100%)}
+.p6-component-tile.p6-tiny:after{background:linear-gradient(0deg,#172f2430,transparent)}
 .p6-component-tile span{font:1rem/1.1 Georgia,serif;overflow-wrap:anywhere}.p6-component-tile b{font:600 1.35rem/1.2 Georgia,serif}
 .p6-tiny span,.p6-tiny b{display:none}.p6-component-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px;padding:0!important;list-style:none}
 .p6-component-key li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;align-items:start;gap:6px;padding:7px 0;border-bottom:1px solid #d7dece;line-height:1.35;font-size:.85rem;min-width:0}

@@ -369,6 +369,41 @@ def fiscal_charts(rows):
     return ('<section class="p54-section p52-fiscal-first" data-p54-select><h2>Public finances over time</h2><p>Compare retained annual observations on the same measure.</p><div class="p54-choice-bar">' + ''.join(buttons)+'</div>'+''.join(charts)+'<p class="p54-note">Nominal GDP at market prices is not GVA at basic prices. Debt is a December stock; spending and borrowing are flows. Taxes and NICs are only part of receipts.</p></section>',''.join(proof))
 
 
+def national_accounts_table(data):
+    """Same reviewed country extract as the mosaic, now readable in Groe.
+    The caller must apply the existing exact presentation fingerprint gate.
+    """
+    districts = sorted(data['districts'], key=lambda row: row['sic'])
+    total = sum(row['weight_per_thousand'] for row in districts)
+    related = {
+        'H': ((A, 'Commercial Aviation'),),
+        'K': ((B, 'Banking'),),
+        'J': ((U + '/technology', 'Technology'), (U + '/telecommunications', 'Telecommunications')),
+    }
+    rows = []
+    for row in districts:
+        links = ' · '.join(p.link(path, 'landscape', text=label)
+                           for path, label in related.get(row['sic'], ()))
+        rows.append(f'<tr data-sic="{esc(row["sic"])}" data-weight="{row["weight_per_thousand"]}">'
+                    f'<td>{esc(row["sic"])}</td><th scope="row">{esc(row["label"])}'
+                    + (f'<small class="p74-related">{links}</small>' if links else '')
+                    + f'</th><td>{row["weight_per_thousand"]/10:.1f}%</td></tr>')
+    return ('<details id="national-accounts" class="p74-national-accounts"><summary>All 20 national-accounts sectors</summary>'
+            '<p>GVA is output less the goods and services used to produce it, not company revenue or GDP at market prices. '
+            f'{esc(data["display_total"])} at current basic prices in {esc(data["year"])}. '
+            'SIC 2007 matches these data; section U (extraterritorial activity) is outside the domestic denominator. '
+            'Real estate includes imputed owner-occupier rents.</p>'
+            '<table><caption>UK GVA shares · published weights divided by ten</caption>'
+            '<thead><tr><th scope="col">Section</th><th scope="col">Industry</th><th scope="col">Share</th></tr></thead>'
+            '<tbody>'+''.join(rows)+'</tbody></table>'
+            f'<p>Displayed rounded section shares total {total/10:.1f}%; table values are not normalised. '
+            'The proportional mosaic normalises geometry only. The retained source note gives a different rounded total; '
+            'the exact original file is not archived, so the discrepancy is retained for review. '
+            'Industry links open narrower, sometimes overlapping research perimeters rather than representing an allocation of section GVA. '
+            'No unsupported sub-sector share, employment or growth estimates are shown.</p>'
+            '<p>ONS data: Crown copyright, Open Government Licence. See Sources &amp; evidence for the retained reporting basis.</p></details>')
+
+
 def economy():
     from . import mundara_experience as x, visual_v2, leadership_agenda as agenda
     from .mundara_fiscal import observations
@@ -397,7 +432,7 @@ def economy():
     body+=mundara_p57.strip(executive)
     if reviewed:
         year=data['year']
-        body+=mosaic(data['districts'],year)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
+        body+=mosaic(data['districts'],year)+national_accounts_table(data)+'<p class="p54-note">Retained reviewed national-accounts extract; original source bytes were not archived. See Sources &amp; evidence for the reporting basis and limitations.</p>'
     from .mundara_p55_intelligence import brief
     from .mundara_p6_experience import country_value_flow
     body+=country_value_flow()+brief(U)+plot+'<div class="p54-native-row">'+p.link(U,'landscape','industries',text='Explore UK industries →')+'</div>'+p51.related(U,'landscape','economy',exclude=(p.url(U,'landscape','industries'),))+'</div>'
@@ -493,15 +528,19 @@ def profile(path,view):
         return body+p.link(item.parent,'landscape','enterprises',text='All industry enterprises')+'</div>',''
     from .mundara_p71_coverage import panel
     lenses=_profile_lenses(slug,records,lines)
+    from .mundara_p73_depth import render as role_depth
+    exploration = role_depth(path,view,records,lines)
     if view in ('landscape','inside'):
         body+='<div data-p54-select><figure class="p54-profile-hero"><div class="p54-picture">'+art(slug,f'{item.name} interpretive brand and business scene',eager=True)
         if view=='inside' and lenses:
             body+=f'<div class="p54-art-lenses" style="--lens-count:{len(lenses)}">'+''.join(f'<button type="button" data-p54-choice="lens-{i}" aria-pressed="{str(i==0).lower()}">{esc(lens[0])}</button>' for i,lens in enumerate(lenses))+'</div>'
         body+='</div><figcaption>Interpretive artwork · not a photograph or verified physical asset map.'+(' Select a lens to inspect disclosed context.' if view=='inside' else '')+'</figcaption></figure>'
-        if view=='landscape':body+=_financial_context(slug,lines)
+        if view=='landscape':body+=_financial_context(slug,lines)+exploration
         body+=_profile_model(lenses,MODEL_HEAD[slug])+'</div>'
+        if view=='inside':body+=exploration
         if view=='inside' and not records:body+='<p class="p54-note">Only financial disclosures are connected here; enterprise-specific operational and technology implementation is not established.</p>'
     else:
+        body+=exploration
         body+='<section class="p54-section"><h2>Analytical questions</h2><p>Watch conditions, not verified changes or buying signals.</p><div class="p54-watch-grid">'+''.join(f'<article><p class="kicker">Hypothesis / monitoring</p><h3>{esc(t)}</h3><p>{esc(q)}</p></article>' for t,q in PROFILE_WATCH[slug])+'</div></section>'
         # External forces are contextual hypotheses, not claims of enterprise effects.
         topics=('funding-lending','technology-ecosystem','risk-resilience') if item.parent==B else ('fuel-cost','distribution','capacity-mechanism')

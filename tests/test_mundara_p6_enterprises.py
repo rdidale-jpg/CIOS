@@ -114,3 +114,60 @@ def test_p6_provider_context_withdrawal_is_not_reconstructed(native_server):
     status,body=native_server(target)
     assert status==200 and b'data-p6-enterprise' not in body
     assert plan.headline.encode() not in body
+
+
+def test_p73_role_specific_native_journeys_and_boundaries(native_server):
+    from cios.applications.flora import mundara_p73_depth as depth
+    # Use real existing source-owner pins, not a fixture that admits Dot claims.
+    owned(exact_pins())
+    assert len(depth.JOURNEYS) == 7
+    for path, journey in depth.JOURNEYS.items():
+        for view in ('landscape','inside','forces'):
+            status,body = native_server(p5.url(path,view))
+            assert status == 200 and b'class="p73-journey"' in body, (path,view)
+            assert b'Back a screen' in body and b'UK home' in body
+            if view != 'landscape':
+                assert body.count(b'class="p73-stage" data-p73-status=') == len(journey.stages)
+                assert b'data-p73-status="connected"' in body
+                assert b'data-p73-status="gap"' in body
+            assert all(experience.visitor_link(href) for href in Links(body).hrefs), (path,view)
+        assert native_server(path+'?view=opportunities')[0]==403
+    # Do not imply the broader UK-operations route is the GSI legal entity.
+    assert b'class="p73-journey"' not in native_server(p6.B+'/goldman-sachs')[1]
+
+
+def test_p73_natwest_exact_reconciliation_and_nationwide_stock_context(native_server):
+    from cios.applications.flora import mundara_p73_depth as depth
+    # These lines are obtained through the existing public typed owner.
+    nw = p6.B+'/natwest'
+    na = p6.B+'/nationwide'
+    _, lines = p53.evidence(p53.PROFILES[nw])
+    output = depth._financial_visual(nw,lines)
+    for expected in ('How reported income becomes profit','£8,862m','−£4,121m','−£423m','£4,318m'):
+        assert expected in output
+    assert 'two eligible retained source revisions' in output
+    assert not depth._financial_visual(nw,[p for p in lines if p[0].metric!='peer_impairment'])
+    latest = next(p for p in lines if p[0].metric=='peer_income' and p[0].fiscal_year==2026)
+    assert not depth._financial_visual(nw,tuple(lines)+(latest,))
+    assert b'How reported income becomes profit' in native_server(nw)[1]
+    _, lines = p53.evidence(p53.PROFILES[na])
+    stocks=depth._financial_visual(na,lines)
+    assert 'Member funding and lending balances' in stocks and '£217,052m' in stocks and '£311,483m' in stocks
+    assert 'do not reconcile to one another' in stocks
+    assert not depth._financial_visual(na,[p for p in lines if p[0].metric!='loans'])
+
+
+def test_p73_exact_source_withdrawal_and_conflicts_remove_role_evidence(native_server):
+    from cios.applications.flora import mundara_p73_depth as depth
+    pins=exact_pins()
+    owned(pins)
+    path=p6.B+'/starling'
+    records,lines=p53.evidence(p53.PROFILES[path])
+    selected=next(row for row in records if row['id']=='p59-r3tw-f020')
+    assert selected['title'] in depth.render(path,'inside',records,lines)
+    conflicting=[*records,dict(selected,summary='Conflicting observation')]
+    assert selected['title'] not in depth.render(path,'inside',conflicting,lines)
+    doc=p59.DOCUMENTS['p59-starling']
+    owned([dict(row,lifecycle='withdrawn') if row['sha256']==doc[6] else row for row in pins])
+    assert b'class="p73-journey"' not in native_server(p5.url(path,'inside'))[1]
+    owned(pins)
