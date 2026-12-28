@@ -78,7 +78,6 @@ def public_route_catalog(include_owner_inspection=False):
     add((EDITION,), 'mundara_editorial', 'Dated, eligible public Source records only', ('period','story','industry'))
     add((PROFILE,), 'mundara_workbench', 'Profile presentation with separate commercial authority', ('section',))
     add(('/mundara/how-mundara-knows',), 'mundara_atlas_method', 'Public explanation of existing evidence and analysis owners')
-    add(('/mundara/membership',), 'mundara_membership', 'Fixed public membership proposal only; no identity, billing, entitlement or records')
     add(('/mundara/compare',), 'mundara_atlas_compare', 'Public eligible reading comparison only', ('left','right'))
     add(ART_ROUTES, 'mundara_artwork', 'Exact repository-owned artwork')
     add(('/industries','/enterprises'), 'unified_catalogue', 'Repository-owned public research navigation only')

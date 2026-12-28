@@ -2,7 +2,7 @@
 from html import escape
 
 METHOD = '/mundara/how-mundara-knows'
-MEMBERSHIP = '/mundara/membership'
+MEMBERSHIP = METHOD + '#membership'
 TOPICS = (('twin',
   'The living Digital Twin',
   'A picture of a business that grows as we learn more.',
@@ -128,12 +128,12 @@ def explain_link(path, view='', topic=None):
 
 def utility(body, current):
     """Keep the existing reading rail only where it helps orientation. The Atlas owns its full width."""
-    if current in ("/", MEMBERSHIP) or 'id="p5-context"' in body:
+    if current == "/" or 'id="p5-context"' in body:
         return body
     if current == METHOD:
         nav = ('<a class="p8-explain-link" href="#content" aria-current="page">Overview</a>'
                + ''.join(f'<a href="#{key}">{escape(title)}</a>' for key,title,*_ in TOPICS)
-               + f'<a href="{MEMBERSHIP}">Membership</a><a href="/">Insight Atlas</a>')
+               + '<a href="#membership">Membership</a><a href="/">Insight Atlas</a>')
     else:
         nav = explain_link(current)
     return ('<div class="p8-utility-shell"><aside class="p8-utility" aria-label="Reading navigation">'
@@ -157,13 +157,6 @@ def illustrations():
     return ''.join(sections)
 
 
-def membership():
-    """Legacy Explained anchor remains useful; membership has its own screen."""
-    return ('<section id="membership" class="p8-membership"><h2>Access and membership</h2>'
-            '<p>Explore Groe for free. See the proposed Standard and Premium plans and what each would offer.</p>'
-            f'<p><a class="p8-context-link" href="{MEMBERSHIP}">Explore membership</a></p></section>')
-
-
 PLANS = (
     ('free', 'Free', '£0', 'Explore', 'Understand the world around a business.',
      ('Public Insight Atlas and dated intelligence',
@@ -183,8 +176,8 @@ PLANS = (
 )
 
 
-def membership_page():
-    """Public commercial proposition only; no plan assignment or checkout."""
+def membership():
+    """Public commercial proposition within the existing authorised Explained route."""
     from . import mundara_experience as x
     cards = []
     for key, name, price, outcome, description, benefits in PLANS:
@@ -193,26 +186,25 @@ def membership_page():
         action = ('<a class="p8-membership-cta" href="/mundara/uk">Explore free</a>' if key == 'free'
                   else '<p class="p8-membership-pending">Not yet available for purchase</p>')
         cards.append(f'<article class="p8-plan p8-plan-{key}" data-membership-plan="{key}">'
-                     f'<p class="p8-plan-state">{state}</p><h2>{escape(name)}</h2>'
+                     f'<p class="p8-plan-state">{state}</p><h3>{escape(name)}</h3>'
                      f'<p class="p8-plan-price"><strong>{escape(price)}</strong><span> / month</span></p>'
-                     f'<h3>{escape(outcome)}</h3><p>{escape(description)}</p>'
+                     f'<h4>{escape(outcome)}</h4><p>{escape(description)}</p>'
                      f'<ul>{items}</ul>{action}</article>')
-    body = ('<main id="content" class="warm-panel p8-membership-page" tabindex="-1">'
+    return ('<section id="membership" class="p8-membership p8-membership-page" tabindex="-1" aria-labelledby="membership-title">'
             '<a class="p8-membership-back" href="/">← Insight Atlas</a>'
-            '<header class="p8-membership-intro"><h1>Explore membership</h1>'
+            '<header class="p8-membership-intro"><h2 id="membership-title">Explore membership</h2>'
             '<p>Choose how far you want to take your intelligence — from exploring the economy '
             'to investigating businesses and pursuing opportunities.</p>'
             '<p class="p8-membership-notice">Free is available now. Standard and Premium are proposed '
-            'monthly memberships; paid subscriptions, checkout and final VAT treatment are not yet available.</p></header>'
+            'monthly memberships; paid tiers and subscription checkout are not enabled. VAT treatment is to be confirmed.</p></header>'
             '<section class="p8-membership-grid" aria-label="Compare membership plans">' + ''.join(cards) + '</section>'
-            '<section class="p8-membership-foot"><h2>One intelligence foundation</h2>'
+            '<section class="p8-membership-foot"><h3>One intelligence foundation</h3>'
             '<p>Every plan is built around evidence. Public information and its sources stay accessible. '
             'Personal and commercial features require an authorised account and the appropriate workspace permissions. '
             'The proposed plans do not change your existing access.</p>'
             + ('<p>You are signed in. Your current access is unchanged.</p>' if x.signed_in() else
                '<p><a href="/auth/sign-in">Sign in to an existing account</a></p>') +
-            '<p><a href="/mundara/how-mundara-knows">How Groe builds its intelligence</a></p></section></main>')
-    return x._document('Explore membership', body, MEMBERSHIP, warm=True)
+            '<p><a href="/mundara/how-mundara-knows">How Groe builds its intelligence</a></p></section></section>')
 
 
 STYLE = """
@@ -252,10 +244,18 @@ STYLE = """
 .p8-model-note{border-left:3px solid #b39859;padding:8px 12px;background:#f6f0df;color:#465444;font-size:.95rem}
 .p8-context-link{display:inline-block;min-height:44px;padding:10px 0;font-weight:650}
 .p8-membership{margin:30px 0;scroll-margin-top:110px}
+/* Focused membership view within the existing Explained route. Without :has,
+   the normal fragment scroll still reaches the same accessible pricing section. */
+@supports selector(:has(*)){
+  .atlas-method:has(> #membership:target)>:not(#membership){display:none}
+  .p8-utility-shell:has(.atlas-method>#membership:target){display:block}
+  .p8-utility-shell:has(.atlas-method>#membership:target)>.p8-utility{display:none}
+  .atlas-method:has(> #membership:target){max-width:none}
+}
 .p8-membership-page{max-width:1120px;margin:0 auto;padding:clamp(16px,3vw,40px)}
 .p8-membership-back{display:inline-flex;align-items:center;min-height:44px;color:#214b39;font-weight:650}
 .p8-membership-intro{max-width:76ch;margin:10px 0 28px}
-.p8-membership-intro h1{font:clamp(2.4rem,5vw,4rem)/1.06 Georgia,serif;color:#214b39;margin:0 0 12px}
+.atlas-method .p8-membership-intro h2{font:clamp(2.4rem,5vw,4rem)/1.06 Georgia,serif;color:#214b39;margin:0 0 12px}
 .p8-membership-intro>p{font-size:1.08rem;line-height:1.55}
 .p8-membership-notice{padding:10px 14px;background:#f6f0df;border-left:3px solid #b39859}
 .p8-membership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);align-items:stretch}
@@ -263,11 +263,11 @@ STYLE = """
 .p8-membership-grid .p8-plan-standard{background:#edf0e4;border-top-color:#507858}
 .p8-membership-grid .p8-plan-premium{background:#e3eadc;border-top-color:#214b39}
 .p8-plan-state{font-size:.8rem;font-weight:650;color:#456247;margin:0}
-.p8-plan h2{font:1.8rem Georgia,serif;color:#214b39;margin:0}
+.atlas-method .p8-plan h3{font:1.8rem Georgia,serif;color:#214b39;margin:0}
 .p8-plan .p8-plan-price{margin:0 0 8px;line-height:1.15;color:#214b39}
 .p8-plan-price strong{font:700 clamp(2.25rem,4.5vw,3.35rem)/1 Georgia,serif;letter-spacing:-1px}
 .p8-plan-price span{font-size:.9rem;white-space:nowrap}
-.p8-plan h3{margin:0;color:#214b39;font:1.25rem Georgia,serif}
+.p8-plan h4{margin:0;color:#214b39;font:1.25rem Georgia,serif}
 .p8-plan>p:not(.p8-plan-price):not(.p8-plan-state){margin:0;line-height:1.45}
 .p8-plan ul{padding:0 0 0 1.2em;margin:8px 0 18px;display:grid;gap:9px;line-height:1.43}
 .p8-plan .p8-membership-cta,.p8-plan .p8-membership-pending{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:10px 12px;border-radius:4px;margin-top:auto!important;font-weight:650}

@@ -14,7 +14,7 @@ OPPORTUNITIES = commercial.OPPORTUNITIES
 PROFILE = '/mundara/profile'
 EDITION = '/mundara/editions'
 GALLERY = x.ROOT
-PAGES = frozenset((OPPORTUNITIES, PROFILE, EDITION, commercial.GROWTH, '/mundara/scenarios', '/mundara/how-mundara-knows', '/mundara/membership', '/mundara/compare'))
+PAGES = frozenset((OPPORTUNITIES, PROFILE, EDITION, commercial.GROWTH, '/mundara/scenarios', '/mundara/how-mundara-knows', '/mundara/compare'))
 EDITIONS = {
     'weekly': ('9–15 November 2026', date(2026,11,9), date(2026,11,15)),
     'monthly': ('November 2026', date(2026,11,1), date(2026,11,30)),
@@ -763,9 +763,6 @@ def serve(path, selection, headers=None):
     view = selection.get('view', 'landscape')
     if path == EDITION:
         return editorial(selection.get('period','weekly'), selection.get('story'), selection.get('industry'), headers=headers)
-    if path == '/mundara/membership':
-        from .mundara_p8 import membership_page
-        return membership_page()
     if path == '/mundara/how-mundara-knows':
         from .mundara_atlas import method
         return method()

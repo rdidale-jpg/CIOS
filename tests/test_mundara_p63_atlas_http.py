@@ -35,20 +35,23 @@ def test_public_home_and_explainability(native_server):
     assert b'No live AI answers' in body
     assert native_server(atlas.METHOD+'?arbitrary=1')[0]==403
     from cios.applications.flora.mundara_p8 import MEMBERSHIP
-    assert b'id="membership"' in body and b'href="/mundara/membership"' in body
-    assert b'href="/mundara/membership">Explore membership</a>' in native_server('/')[1]
-    status, plans = native_server(MEMBERSHIP)
-    assert status == 200 and b'<h1>Explore membership</h1>' in plans
+    assert MEMBERSHIP == atlas.METHOD+'#membership'
+    assert b'id="membership"' in body
+    assert ('href="'+MEMBERSHIP+'">Explore membership</a>').encode() in native_server('/')[1]
+    # Fragments are client presentation state, never new request selectors.
+    plans = body.split(b'<section id="membership"',1)[1]
+    assert b'Explore membership</h2>' in plans
     assert plans.count(b'data-membership-plan=') == 3
     for name, price in (('Free','£0'),('Standard','£60'),('Premium','£120')):
-        assert f'<h2>{name}</h2>'.encode() in plans
+        assert f'<h3>{name}</h3>'.encode() in plans
         assert f'<strong>{price}</strong>'.encode() in plans
-    assert b'paid subscriptions, checkout' in plans
-    assert b'Not yet available for purchase' in plans
+    assert b'paid tiers and subscription checkout are not enabled' in plans
+    assert plans.count(b'Not yet available for purchase') == 2
     assert b'<form' not in plans
-    assert native_server(MEMBERSHIP,'HEAD')[0]==200
-    for invalid in ('?plan=premium','?arbitrary=1','/','/premium','?workspace=other'):
-        assert native_server(MEMBERSHIP+invalid)[0]==403
+    assert native_server(atlas.METHOD,'HEAD')[0]==200
+    assert native_server('/mundara/membership')[0]==403
+    for invalid in ('?plan=premium','?arbitrary=1','/','?workspace=other'):
+        assert native_server(atlas.METHOD+invalid)[0]==403
     assert native_server('/mundara/workspace/growth')[0]==403
     assert native_server('/mundara/my-atlas')[0]==403
     assert native_server('/mundara/compare')[0]==200
@@ -131,7 +134,7 @@ from tests.test_flora_sales_pipeline import web
 @pytest.mark.real_security_boundary
 def test_owner_schedule_readiness_scope_and_candidate_states(web, actor):
     assert web('/mundara/twins',authenticated=False)[0]==403
-    status, plan_html, _ = web('/mundara/membership')
+    status, plan_html, _ = web(atlas.METHOD)
     assert status == 200 and 'You are signed in. Your current access is unchanged.' in plan_html
     assert '<span>Signed in</span>' in plan_html
     assert 'Not yet available for purchase' in plan_html

@@ -55,13 +55,14 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                                 page.go_back()
                                 assert page.url==base+'/'
                                 page.get_by_role('link',name='Explore membership',exact=True).click()
-                                assert page.url==base+'/mundara/membership'
-                                assert page.get_by_role('heading',name='Explore membership',level=1).count()==1
+                                assert page.url==base+'/mundara/how-mundara-knows#membership'
+                                assert page.get_by_role('heading',name='Explore membership',level=2).is_visible()
                                 assert page.locator('main').count()==1
-                                assert page.locator('.p8-utility-shell').count()==0
+                                assert not page.locator('.p8-utility').is_visible()
+                                assert not page.get_by_role('heading',name='Explained',level=1,include_hidden=True).is_visible()
                                 cards=page.locator('[data-membership-plan]')
                                 assert cards.count()==3
-                                assert cards.locator('h2').all_text_contents()==['Free','Standard','Premium']
+                                assert cards.locator('h3').all_text_contents()==['Free','Standard','Premium']
                                 assert cards.locator('.p8-plan-price strong').all_text_contents()==['£0','£60','£120']
                                 assert page.get_by_text('Not yet available for purchase',exact=True).count()==2
                                 assert page.locator('main form').count()==0
@@ -78,7 +79,7 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                                 page.get_by_role('link',name='Explore free',exact=True).click()
                                 assert page.url==base+'/mundara/uk'
                                 page.go_back()
-                                assert page.url==base+'/mundara/membership'
+                                assert page.url==base+'/mundara/how-mundara-knows#membership'
                                 page.go_back()
                                 assert page.url==base+'/'
                         brand=page.get_by_role('link',name='groe',exact=True)
