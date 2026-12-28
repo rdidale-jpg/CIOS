@@ -213,13 +213,14 @@ def component_mosaic(model):
         + (f'<br>Original locator: <code>{e(proof["original_locator"])}</code>' if proof.get('original_locator') else '')
         + f'<br>{e(proof.get("authority","Reviewed source"))}: <code>{e(proof["revision"])}</code></p>'
         for proof in proofs)
+    from .mundara_human_understanding import mosaic_reading
     focus = model.get('focus')
     focus_html = (f'<p class="p54-note">Focus: <strong>{e(focus)}</strong> within this broader economic host.</p>'
                   if focus and any(label == focus for label, _, _ in rows) else '')
     return ('<section class="p6-composition" data-p6-composition="proportional">'
             f'<h3>{e(model["title"])}</h3><p>{e(model["perimeter"])} · {e(model["period"])}</p>'
             f'<p class="p6-largest"><strong>{e(_value(Decimal(model["total"]),model["unit"]))}</strong> · sum of displayed component values</p>'
-            +focus_html+
+            +focus_html+f'<p class="p6-metric-reading p8-hu-reading">{e(mosaic_reading(model["unit"]))}</p>'+
             '<div class="p6-component-visual" aria-hidden="true">'+''.join(tiles)+'</div>'
             '<ul class="p6-component-key" aria-label="Reported component values">'+''.join(legend)+'</ul>'
             '<p class="p54-note">Tile areas are normalised to the sum of the displayed components. Labels retain the reported percentages where applicable; otherwise they show the component share. Illustrations are interpretive.</p>'

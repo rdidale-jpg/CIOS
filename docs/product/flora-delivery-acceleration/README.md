@@ -61,6 +61,10 @@ Passing applicable CI is necessary for technical correctness. Establish usefulne
 
 Retain eligible financial measures, comparisons and their provenance when simplifying a view. Use conceptual diagrams to explain mechanisms alongside supported evidence. Keep a bounded Source exception attached to the affected operation and continue eligible research under the existing factual-use category. Technical checks, PR counts and visual polish are insufficient evidence of intelligence depth. Reopen accepted product decisions only when material new evidence changes the decision or invalidates its assumptions.
 
+## Human Understanding Standard — owner direction (P8-HU proposal)
+
+For all future product releases and research outputs/integrations apply [HU-001 v1.0](Human-Understanding-Standard-v1.0.md), proposed for reviewed adoption. Use the [review record](Human-Understanding-Review-Template.md) within the existing PR or research handover for applicable new/changed human-facing content, evidence-linked meaning and actual navigation. Separate automated guards from independent human acceptance; retain the exact technical meaning, scope and source boundaries. Existing protected release, Source, model, security and owner authority remain unchanged. This proposal is not an accepted release-gate change or retroactive certification.
+
 ## Completion report
 
 Use the existing PR and report only: **what changed; what can now be tested; tests passed/material failures; genuine blockers; merge SHA and rollback**. Include browser evidence or a necessary source/financial qualification where relevant. No additional release package or approval report by default. A blocked or partial journey must remain labelled as such.

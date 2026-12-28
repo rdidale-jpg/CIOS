@@ -39,3 +39,7 @@ For each opportunity theme, preserve who, why now, why them, what evidence and w
 ## Executive next actions
 
 List proportionate next actions as validation, monitoring, engagement, evidence demand or governance actions. Do not present research uncertainty as sales certainty.
+
+## Human understanding and integration review (HU-001 draft)
+
+Use the pack HU-001 review template within this handover/lineage ledger. Inventory material human-facing elements and recipient destinations. For each record scope, precise meaning, value/unit/period/basis where applicable, exact eligible claim/source revision and locator, uncertainty/contradiction, commercial relevance or hypothesis, justified next action, and publication/access limitations. Mark editorial assessment and automated evidence separately from human acceptance; where a person has not demonstrated understanding, record pending. Recipient reviews the actual rendered output and evidence navigation before claiming publication. No new canonical fields, authority or certification.

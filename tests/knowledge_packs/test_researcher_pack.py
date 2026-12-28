@@ -346,3 +346,15 @@ def test_rg002_workspace_conformance_controls():
         assert phrase in combined
     assert 'generic BLOCKED terminal' in combined
     assert 'Workspace Package using the existing governed Knowledge Pack exchange mechanism' in combined
+
+
+def test_hu_candidate_sources_are_linked_and_checksum_bound():
+    documents=MANIFEST.read_text()
+    assert 'document_id: HU-001' in documents
+    assert 'document_id: HU-REVIEW-001' in documents
+    base=ROOT/'knowledge-packs/researcher'
+    assert 'human_understanding: [HU-001, HU-REVIEW-001' in (base/'source-map.yaml').read_text()
+    assert 'HU-001' in (base/'configuration/Researcher-GPT-Instructions.md').read_text()
+    assert 'HU-001' in (base/'operating-guidance/RG-001-Commercial-Digital-Twin-Research-Agent-Guide.md').read_text()
+    assert 'HU-001' in (base/'templates/Executive-Intelligence-Handover-Template.md').read_text()
+    assert 'proposed-owner-directed-product-and-research-guidance' in documents

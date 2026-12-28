@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.9.0
+
+- Proposed HU-001 v1.0 human understanding standard and evidence-linked review template for all future producer and recipient outputs, with research instructions and handover references.
+- No change to canonical objects, missions in progress, source admission, publication authority or official pack release. Candidate requires review and deterministic build validation.
+
 ## 2.8.0
 
 - Expanded the existing Research Mission subsystem to ten versioned templates and twenty reusable contract modules.
