@@ -1,0 +1,2922 @@
+{
+  "run_index": 16,
+  "date": "2026-12-28",
+  "strand": "NHS England",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D16-NHS-01",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "pp12,129–130; note 1.3 group accounting boundary, 1.5 going concern"
+        }
+      ],
+      "observation": "NHS England is distinct from DHSC and the delivery-provider sector. Consolidation includes parent, 42 ICBs and Supply Chain Coordination Ltd; commissioning support units sit within the parent. Intra-group balances/transactions eliminated; NHS trusts/foundation trusts reported separately.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS England consolidated group (England, not provider consolidation)",
+      "metrics": [
+        {
+          "name": "ICBs consolidated",
+          "value": 42,
+          "unit": "legal bodies",
+          "basis": "at 31 March 2026"
+        }
+      ],
+      "limitations": "Public-sector grant-in-aid / adapted FReM-GAM; group does not encompass NHS providers or whole UK NHS.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Parent/ICB/SCCL boundary tree; providers outside accounting box.",
+        "explanatory_wording": "NHS England is distinct from DHSC and the delivery-provider sector. Consolidation includes parent, 42 ICBs and Supply Chain Coordination Ltd; commissioning support units sit within the parent. Intra-group balances/transactions eliminated; NHS trusts/foundation trusts reported separately.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-01",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "pp12,129–130; note 1.3 group accounting boundary, 1.5 going concern",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Public-sector grant-in-aid / adapted FReM-GAM; group does not encompass NHS providers or whole UK NHS.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Parent/ICB/SCCL boundary tree; providers outside accounting box.",
+        "explanatory_wording": "NHS England is distinct from DHSC and the delivery-provider sector. Consolidation includes parent, 42 ICBs and Supply Chain Coordination Ltd; commissioning support units sit within the parent. Intra-group balances/transactions eliminated; NHS trusts/foundation trusts reported separately.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-02",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p168 note 20 events after reporting period; p12 ICB footprint"
+        }
+      ],
+      "observation": "ICB legal structure changed from 42 to 36 on 1 April 2026 (six new bodies, 12 abolished); clustering is distinguishable from legal merger. Non-adjusting subsequent event for year-end reporting.",
+      "reporting_period": "31 March/1 April 2026",
+      "scope": "England ICB population",
+      "metrics": [
+        {
+          "name": "ICBs",
+          "value": {
+            "31-Mar-2026": 42,
+            "1-Apr-2026": 36
+          },
+          "unit": "legal bodies",
+          "basis": "non-adjusting post-balance-sheet event"
+        }
+      ],
+      "limitations": "Do not compare unharmonised individual ICB boundaries or infer FY26 restatement.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Two dated boundary counts and hierarchy, no unsupported map segmentation.",
+        "explanatory_wording": "ICB legal structure changed from 42 to 36 on 1 April 2026 (six new bodies, 12 abolished); clustering is distinguishable from legal merger. Non-adjusting subsequent event for year-end reporting.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-02",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p168 note 20 events after reporting period; p12 ICB footprint",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not compare unharmonised individual ICB boundaries or infer FY26 restatement.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Two dated boundary counts and hierarchy, no unsupported map segmentation.",
+        "explanatory_wording": "ICB legal structure changed from 42 to 36 on 1 April 2026 (six new bodies, 12 abolished); clustering is distinguishable from legal merger. Non-adjusting subsequent event for year-end reporting.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-03",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p130 note 1.5 going concern"
+        },
+        {
+          "source_id": "D16-NHS-S-api-bill",
+          "location": "billId 4124 fields isAct/currentStage/lastUpdate"
+        },
+        {
+          "source_id": "D16-NHS-S-api-stages",
+          "location": "Lords Committee stage and Report stage sittings"
+        }
+      ],
+      "observation": "NHS England financial reporting uses service continuation basis; proposed cessation around 31 March 2027 with functions transferring from April subject to legislation. Health Bill 4124 API as of 28 December 2026 shows not yet an Act and planned Lords Report stage in January 2027.",
+      "reporting_period": "FY26 accounts; parliamentary state 28 Dec 2026",
+      "scope": "NHS England / UK Parliament",
+      "metrics": [
+        {
+          "name": "isAct",
+          "value": false,
+          "unit": "Boolean",
+          "basis": "Parliament bills API"
+        }
+      ],
+      "limitations": "No enacted transfer, commencement order, new legal identity or contract novation inferred; original Bill body retrieval blocked.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Dated proposed transition with explicit legislative gate; no successor live boundary.",
+        "explanatory_wording": "NHS England financial reporting uses service continuation basis; proposed cessation around 31 March 2027 with functions transferring from April subject to legislation. Health Bill 4124 API as of 28 December 2026 shows not yet an Act and planned Lords Report stage in January 2027.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-03",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p130 note 1.5 going concern",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-api-bill",
+          "identity": "DOT16-S-7b3a35982e9ba73a18ea",
+          "exact_locator": "billId 4124 fields isAct/currentStage/lastUpdate",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-api-stages",
+          "identity": "DOT16-S-23fe64c4f714c5c1dfe3",
+          "exact_locator": "Lords Committee stage and Report stage sittings",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No enacted transfer, commencement order, new legal identity or contract novation inferred; original Bill body retrieval blocked.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Dated proposed transition with explicit legislative gate; no successor live boundary.",
+        "explanatory_wording": "NHS England financial reporting uses service continuation basis; proposed cessation around 31 March 2027 with functions transferring from April subject to legislation. Health Bill 4124 API as of 28 December 2026 shows not yet an Act and planned Lords Report stage in January 2027.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-04",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p124 statement of comprehensive net expenditure"
+        },
+        {
+          "source_id": "D16-NHS-S-ara25",
+          "location": "p126 statement of comprehensive net expenditure"
+        }
+      ],
+      "observation": "Operating income and expenses across three audited fiscal years should be presented separately by parent and group. Income is not total public funding or commercial turnover.",
+      "reporting_period": "FY26/FY25/FY24",
+      "scope": "Parent and consolidated group, separate columns",
+      "metrics": [
+        {
+          "name": "parent operating income",
+          "value": {
+            "FY26": 589.017,
+            "FY25": 611.118,
+            "FY24": 552.174
+          },
+          "unit": "GBP million",
+          "basis": "income magnitude; FY25 ARA provides FY24"
+        },
+        {
+          "name": "group operating income",
+          "value": {
+            "FY26": 6790.489,
+            "FY25": 6411.826,
+            "FY24": 5879.423
+          },
+          "unit": "GBP million",
+          "basis": "same"
+        },
+        {
+          "name": "parent operating expenses",
+          "value": {
+            "FY26": 201311.936,
+            "FY25": 191433.736,
+            "FY24": 175047.512
+          },
+          "unit": "GBP million",
+          "basis": "expense magnitude"
+        },
+        {
+          "name": "group operating expenses",
+          "value": {
+            "FY26": 208844.058,
+            "FY25": 197094.889,
+            "FY24": 179978.692
+          },
+          "unit": "GBP million",
+          "basis": "expense magnitude"
+        }
+      ],
+      "limitations": "FY25 exact duplicate comparator reused once; parent/group not additive. No UK GVA or health-system turnover.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Separate small multipanel three-year trends with scope labels, no ratios implying profit.",
+        "explanatory_wording": "Operating income and expenses across three audited fiscal years should be presented separately by parent and group. Income is not total public funding or commercial turnover.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-04",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p124 statement of comprehensive net expenditure",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-ara25",
+          "identity": "DOT16-S-6c5309dc37f6c0daa77b",
+          "exact_locator": "p126 statement of comprehensive net expenditure",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "FY25 exact duplicate comparator reused once; parent/group not additive. No UK GVA or health-system turnover.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Separate small multipanel three-year trends with scope labels, no ratios implying profit.",
+        "explanatory_wording": "Operating income and expenses across three audited fiscal years should be presented separately by parent and group. Income is not total public funding or commercial turnover.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-05",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p124 statement comprehensive net expenditure"
+        },
+        {
+          "source_id": "D16-NHS-S-ara25",
+          "location": "p126 statement comprehensive net expenditure"
+        }
+      ],
+      "observation": "Total net expenditure after gains/absorption, before any separate OCI revaluation reported on both perimeters; materially differs from operating expense due to income and other accounting lines.",
+      "reporting_period": "FY26/FY25/FY24",
+      "scope": "Parent and consolidated group separately",
+      "metrics": [
+        {
+          "name": "parent total net expenditure",
+          "value": {
+            "FY26": 200751.282,
+            "FY25": 190840.037,
+            "FY24": 174612.218
+          },
+          "unit": "GBP million",
+          "basis": "reported total net expenditure line, not comprehensive total after separate OCI"
+        },
+        {
+          "name": "group total net expenditure",
+          "value": {
+            "FY26": 202087.763,
+            "FY25": 190707.58,
+            "FY24": 174220.663
+          },
+          "unit": "GBP million",
+          "basis": "reported total net expenditure line, not comprehensive total after separate OCI"
+        }
+      ],
+      "limitations": "Not equivalent to cash outflow or economic output; do not sum parent and group.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Income/expense/net expenditure reconciliation with remaining lines explicitly noted, no profit waterfall.",
+        "explanatory_wording": "Total net expenditure after gains/absorption, before any separate OCI revaluation reported on both perimeters; materially differs from operating expense due to income and other accounting lines.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-05",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p124 statement comprehensive net expenditure",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-ara25",
+          "identity": "DOT16-S-6c5309dc37f6c0daa77b",
+          "exact_locator": "p126 statement comprehensive net expenditure",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not equivalent to cash outflow or economic output; do not sum parent and group.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Income/expense/net expenditure reconciliation with remaining lines explicitly noted, no profit waterfall.",
+        "explanatory_wording": "Total net expenditure after gains/absorption, before any separate OCI revaluation reported on both perimeters; materially differs from operating expense due to income and other accounting lines.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-06",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p125 statement of financial position"
+        }
+      ],
+      "observation": "Intangible balance increased at both perimeters; closing consolidated assets fell. These are balance-sheet stocks rather than cash investment or UK asset market value.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "Parent and consolidated group separately",
+      "metrics": [
+        {
+          "name": "parent intangible assets",
+          "value": {
+            "FY26": 702.18,
+            "FY25": 537.979
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "group intangible assets",
+          "value": {
+            "FY26": 741.601,
+            "FY25": 583.482
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "parent total assets",
+          "value": {
+            "FY26": 2145.209,
+            "FY25": 2338.033
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "group total assets",
+          "value": {
+            "FY26": 4181.131,
+            "FY25": 4484.719
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        }
+      ],
+      "limitations": "No asset valuation by project or software vendor; closing value not capex.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Paired closing-stock bars per scope; no investment or market value inference.",
+        "explanatory_wording": "Intangible balance increased at both perimeters; closing consolidated assets fell. These are balance-sheet stocks rather than cash investment or UK asset market value.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-06",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p125 statement of financial position",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No asset valuation by project or software vendor; closing value not capex.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Paired closing-stock bars per scope; no investment or market value inference.",
+        "explanatory_wording": "Intangible balance increased at both perimeters; closing consolidated assets fell. These are balance-sheet stocks rather than cash investment or UK asset market value.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-07",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "functions and value flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p146 note 4 operating expenses, footnotes on consolidation"
+        }
+      ],
+      "observation": "Commissioning flows include separately identifiable purchases from foundation trusts, other NHS trusts, non-NHS providers, GP, prescribing, pharmaceutical, dental and social care. Parent group-funding payments eliminated.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS England consolidated group (England, not provider consolidation)",
+      "metrics": [
+        {
+          "name": "foundation trust services",
+          "value": {
+            "FY26": 92051.624,
+            "FY25": 86707.407
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "other NHS trust services",
+          "value": {
+            "FY26": 41554.333,
+            "FY25": 40285.209
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "non-NHS healthcare",
+          "value": {
+            "FY26": 21967.373,
+            "FY25": 20363.312
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "GP services",
+          "value": {
+            "FY26": 14751.655,
+            "FY25": 13681.967
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "prescribing",
+          "value": {
+            "FY26": 10692.813,
+            "FY25": 10547.895
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "pharmaceutical services",
+          "value": {
+            "FY26": 2614.135,
+            "FY25": 2242.177
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "dental services",
+          "value": {
+            "FY26": 3896.788,
+            "FY25": 3718.746
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "social care",
+          "value": {
+            "FY26": 1407.715,
+            "FY25": 1325.063
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "parent funding to group bodies (eliminated)",
+          "value": {
+            "FY26": 169801.18,
+            "FY25": 151026.114
+          },
+          "unit": "GBP million",
+          "basis": "parent cash funding drawn down by ICBs; eliminated on consolidation (note 4 fn203)"
+        }
+      ],
+      "limitations": "Selected expense categories not exhaustive/non-exclusive economic roles; no provider sales or customer identities implied; do not add eliminated parent funding.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Comparative destination flows, marked subset, no full Sankey.",
+        "explanatory_wording": "Commissioning flows include separately identifiable purchases from foundation trusts, other NHS trusts, non-NHS providers, GP, prescribing, pharmaceutical, dental and social care. Parent group-funding payments eliminated.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-07",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p146 note 4 operating expenses, footnotes on consolidation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Selected expense categories not exhaustive/non-exclusive economic roles; no provider sales or customer identities implied; do not add eliminated parent funding.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Comparative destination flows, marked subset, no full Sankey.",
+        "explanatory_wording": "Commissioning flows include separately identifiable purchases from foundation trusts, other NHS trusts, non-NHS providers, GP, prescribing, pharmaceutical, dental and social care. Parent group-funding payments eliminated.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-08",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "functions and value flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "pp166–167 note 18 operating segments"
+        }
+      ],
+      "observation": "Reported consolidated segment net expenditure separates ICB, direct commissioning, NHS England, education/training, SCCL and other/eliminations. ICB/direct mix shifted materially during FY26; cannot assume all change due to specialist commissioning without bridge.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS England consolidated group (England, not provider consolidation)",
+      "metrics": [
+        {
+          "name": "ICB",
+          "value": {
+            "FY26": 171137.703,
+            "FY25": 150894.165
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "direct commissioning",
+          "value": {
+            "FY26": 14409.633,
+            "FY25": 24293.761
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "NHS England segment",
+          "value": {
+            "FY26": 10816.759,
+            "FY25": 10065.028
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "education/training",
+          "value": {
+            "FY26": 5880.06,
+            "FY25": 5319.354
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "SCCL",
+          "value": {
+            "FY26": -0.043,
+            "FY25": -0.064
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "other/eliminations",
+          "value": {
+            "FY26": -156.349,
+            "FY25": 135.336
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        }
+      ],
+      "limitations": "Accounting segment flow not UK GVA; changed delegation/role scope can shift rows. No mix trend without a restated basis.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Signed segment net-expenditure bridge; mark negative/elimination rows and separate years.",
+        "explanatory_wording": "Reported consolidated segment net expenditure separates ICB, direct commissioning, NHS England, education/training, SCCL and other/eliminations. ICB/direct mix shifted materially during FY26; cannot assume all change due to specialist commissioning without bridge.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-08",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "pp166–167 note 18 operating segments",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Accounting segment flow not UK GVA; changed delegation/role scope can shift rows. No mix trend without a restated basis.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Signed segment net-expenditure bridge; mark negative/elimination rows and separate years.",
+        "explanatory_wording": "Reported consolidated segment net expenditure separates ICB, direct commissioning, NHS England, education/training, SCCL and other/eliminations. ICB/direct mix shifted materially during FY26; cannot assume all change due to specialist commissioning without bridge.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-09",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p43 RDEL table; pp168–169 note 21 financial performance"
+        }
+      ],
+      "observation": "Statutory limits and outturn distinguish general RDEL, total revenue resource and ring-fenced administration and capital; expenditure below limit is budget variance, not profit.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS England consolidated group (England, not provider consolidation)",
+      "metrics": [
+        {
+          "name": "general RDEL FY26",
+          "value": {
+            "limit": 202470,
+            "actual": 201283.646,
+            "underspend": 1186.354
+          },
+          "unit": "GBP million",
+          "basis": "statutory resource basis"
+        },
+        {
+          "name": "total revenue resource",
+          "value": {
+            "FY26": {
+              "limit": 203813,
+              "actual": 202087.763
+            },
+            "FY25": {
+              "limit": 191883,
+              "actual": 190707.58
+            }
+          },
+          "unit": "GBP million",
+          "basis": "RDEL+AME+technical), all relevant resource"
+        },
+        {
+          "name": "admin RDEL",
+          "value": {
+            "FY26": {
+              "limit": 2497,
+              "actual": 2106.75
+            },
+            "FY25": {
+              "limit": 2161,
+              "actual": 1768.542
+            }
+          },
+          "unit": "GBP million",
+          "basis": "administration sublimit, not additive"
+        },
+        {
+          "name": "total capital",
+          "value": {
+            "FY26": {
+              "limit": 781,
+              "actual": 686.672
+            },
+            "FY25": {
+              "limit": 639,
+              "actual": 610.963
+            }
+          },
+          "unit": "GBP million",
+          "basis": "capital departmental limits"
+        }
+      ],
+      "limitations": "Limit basis different from operating expenses; admin is subset; no enterprise financial return inferred.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Limits vs outturn by distinct resource basis, admin clearly inset not extra spend.",
+        "explanatory_wording": "Statutory limits and outturn distinguish general RDEL, total revenue resource and ring-fenced administration and capital; expenditure below limit is budget variance, not profit.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-09",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p43 RDEL table; pp168–169 note 21 financial performance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Limit basis different from operating expenses; admin is subset; no enterprise financial return inferred.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Limits vs outturn by distinct resource basis, admin clearly inset not extra spend.",
+        "explanatory_wording": "Statutory limits and outturn distinguish general RDEL, total revenue resource and ring-fenced administration and capital; expenditure below limit is budget variance, not profit.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-10",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-provider",
+          "location": "printed p11 (PDF p15), Review of financial performance of NHS providers, NHS outturn table"
+        }
+      ],
+      "observation": "Provider accounts reconcile NHS England and provider government-reporting positions to whole-system resource outturn. NHS charities added in FY26 definition.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS providers + NHSE group via government-reporting bridge",
+      "metrics": [
+        {
+          "name": "NHS budget excluding depreciation",
+          "value": {
+            "FY26": 198095,
+            "FY25": 186838
+          },
+          "unit": "GBP million",
+          "basis": "rounded, government reporting basis"
+        },
+        {
+          "name": "NHSE net government-reporting outturn",
+          "value": {
+            "FY26": -201284,
+            "FY25": -190193
+          },
+          "unit": "GBP million",
+          "basis": "signed reconciliation"
+        },
+        {
+          "name": "provider sector outturn",
+          "value": {
+            "FY26": 3300,
+            "FY25": 3299
+          },
+          "unit": "GBP million",
+          "basis": "government reporting not statutory profit"
+        },
+        {
+          "name": "overall position before charity adjustment",
+          "value": {
+            "FY26": 111,
+            "FY25": -56
+          },
+          "unit": "GBP million",
+          "basis": "rounded"
+        },
+        {
+          "name": "FY26 charity adjustment",
+          "value": -36,
+          "unit": "GBP million",
+          "basis": "unaudited charity estimate"
+        },
+        {
+          "name": "overall final position",
+          "value": {
+            "FY26": 75,
+            "FY25": -56
+          },
+          "unit": "GBP million",
+          "basis": "FY26 includes charities, FY25 does not"
+        }
+      ],
+      "limitations": "Definition changes and rounding; no adding gross audited accounts or interpreting provider bottom line as profit.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Waterfall reconciles scope; charity adjustment separately flagged.",
+        "explanatory_wording": "Provider accounts reconcile NHS England and provider government-reporting positions to whole-system resource outturn. NHS charities added in FY26 definition.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-10",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-provider",
+          "identity": "DOT16-S-13ef5816a7c54dea245b",
+          "exact_locator": "printed p11 (PDF p15), Review of financial performance of NHS providers, NHS outturn table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Definition changes and rounding; no adding gross audited accounts or interpreting provider bottom line as profit.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Waterfall reconciles scope; charity adjustment separately flagged.",
+        "explanatory_wording": "Provider accounts reconcile NHS England and provider government-reporting positions to whole-system resource outturn. NHS charities added in FY26 definition.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-11",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-dir",
+          "location": "Annex A1 pp2–3 opening resource and capital limits"
+        }
+      ],
+      "observation": "Opening FY27 whole NHS resource allocation includes distinct treatment of depreciation and impairments in AME; capital scope separately includes provider, NHS England and AME.",
+      "reporting_period": "2026/27 opening directions 25 March 2026",
+      "scope": "NHS England, providers and relevant charities net of intra-sector transactions",
+      "metrics": [
+        {
+          "name": "resource use total",
+          "value": 215352,
+          "unit": "GBP million",
+          "basis": "opening statutory resource limit; includes technical budget"
+        },
+        {
+          "name": "resource partition",
+          "value": {
+            "RDEL excl depreciation and impairments": 205235,
+            "AME": 8116,
+            "technical": 2000
+          },
+          "unit": "GBP million",
+          "basis": "components rounded"
+        },
+        {
+          "name": "capital limit partition",
+          "value": {
+            "total": 5028,
+            "provider CDEL": 4163,
+            "NHSE CDEL": 852,
+            "CAME": 13
+          },
+          "unit": "GBP million",
+          "basis": "opening limits, specified exceptions"
+        }
+      ],
+      "limitations": "Not historical outturn, spending forecast or FY26 comparison; later amendments not excluded. Rounded components differ by £1m.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Separate planned resource/capital bars, no overlay with audited actuals.",
+        "explanatory_wording": "Opening FY27 whole NHS resource allocation includes distinct treatment of depreciation and impairments in AME; capital scope separately includes provider, NHS England and AME.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-11",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-dir",
+          "identity": "DOT16-S-57c35d3b984c48f7534a",
+          "exact_locator": "Annex A1 pp2–3 opening resource and capital limits",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not historical outturn, spending forecast or FY26 comparison; later amendments not excluded. Rounded components differ by £1m.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Separate planned resource/capital bars, no overlay with audited actuals.",
+        "explanatory_wording": "Opening FY27 whole NHS resource allocation includes distinct treatment of depreciation and impairments in AME; capital scope separately includes provider, NHS England and AME.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-12",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-dir",
+          "location": "Annex A2 pp6–7 tables 6A/B"
+        }
+      ],
+      "observation": "Opening FY27 NHS England group relevant limit and sublimits differ from whole-system figure, with separate administration and depreciation-and-impairment provision.",
+      "reporting_period": "2026/27 opening directions",
+      "scope": "NHS England group only",
+      "metrics": [
+        {
+          "name": "total relevant revenue limit",
+          "value": 211002,
+          "unit": "GBP million",
+          "basis": "RDEL 209840 + AME 912 + technical 250"
+        },
+        {
+          "name": "ring-fenced D&I funding",
+          "value": 4604,
+          "unit": "GBP million",
+          "basis": "group sublimit, not additional"
+        },
+        {
+          "name": "admin limit",
+          "value": 2383,
+          "unit": "GBP million",
+          "basis": "subset"
+        },
+        {
+          "name": "NHSE admin sublimit",
+          "value": 949,
+          "unit": "GBP million",
+          "basis": "subset of admin"
+        },
+        {
+          "name": "capital relevant limit",
+          "value": 865,
+          "unit": "GBP million",
+          "basis": "opening capital limit"
+        }
+      ],
+      "limitations": "Opening limits only; no direct comparability to system actual. Do not add sublimits.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Group limit nested in separately labelled system scope.",
+        "explanatory_wording": "Opening FY27 NHS England group relevant limit and sublimits differ from whole-system figure, with separate administration and depreciation-and-impairment provision.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-12",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-dir",
+          "identity": "DOT16-S-57c35d3b984c48f7534a",
+          "exact_locator": "Annex A2 pp6–7 tables 6A/B",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Opening limits only; no direct comparability to system actual. Do not add sublimits.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Group limit nested in separately labelled system scope.",
+        "explanatory_wording": "Opening FY27 NHS England group relevant limit and sublimits differ from whole-system figure, with separate administration and depreciation-and-impairment provision.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-13",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-board",
+          "location": "PDF page 102 Table 1; Month 6 NHS system finance position"
+        }
+      ],
+      "observation": "FY27 month-six non-ring-fenced RDEL outturn is £184m above plan; provider/ICB overplan partly offset by central underspends. The reported compliance count is 170 of 238 organisations plan or better.",
+      "reporting_period": "six months to 30 September 2026",
+      "scope": "NHS system accounting performance, board paper interim",
+      "metrics": [
+        {
+          "name": "allocation",
+          "value": 99593,
+          "unit": "GBP million",
+          "basis": "YTD allocation"
+        },
+        {
+          "name": "plan",
+          "value": 100508,
+          "unit": "GBP million",
+          "basis": "YTD plan"
+        },
+        {
+          "name": "actual",
+          "value": 100692,
+          "unit": "GBP million",
+          "basis": "YTD expenditure"
+        },
+        {
+          "name": "provider/ICB plan/actual",
+          "value": {
+            "plan": 87955,
+            "actual": 88239
+          },
+          "unit": "GBP million",
+          "basis": "YTD aggregate"
+        },
+        {
+          "name": "organisations on/better plan",
+          "value": {
+            "count": 170,
+            "denominator": 238
+          },
+          "unit": "organisations",
+          "basis": "board reported"
+        }
+      ],
+      "limitations": "Interim not audited actual and not whole FY27; causes/technical adjustments not assigned individually.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "YTD plan vs outturn, clearly separate from annual limits; no extrapolation.",
+        "explanatory_wording": "FY27 month-six non-ring-fenced RDEL outturn is £184m above plan; provider/ICB overplan partly offset by central underspends. The reported compliance count is 170 of 238 organisations plan or better.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-13",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-board",
+          "identity": "DOT16-S-37670fd7963dac0d1db1",
+          "exact_locator": "PDF page 102 Table 1; Month 6 NHS system finance position",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Interim not audited actual and not whole FY27; causes/technical adjustments not assigned individually.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "YTD plan vs outturn, clearly separate from annual limits; no extrapolation.",
+        "explanatory_wording": "FY27 month-six non-ring-fenced RDEL outturn is £184m above plan; provider/ICB overplan partly offset by central underspends. The reported compliance count is 170 of 238 organisations plan or better.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-14",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "functions and value flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-board",
+          "location": "PDF pages 19,25, Primary Care table and clinically urgent same-day GP appointment trend"
+        }
+      ],
+      "observation": "Clinically urgent appointments on same day as patient contact rose from 78.0% in Aug26 to 78.5% Sep26 (74.6% Sep25).",
+      "reporting_period": "August/September 2026 and September 2025",
+      "scope": "England general practice performance",
+      "metrics": [
+        {
+          "name": "urgent same-day",
+          "value": {
+            "Sep26": 78.5,
+            "Aug26": 78.0,
+            "Sep25": 74.6
+          },
+          "unit": "percent",
+          "basis": "clinically urgent GP appointments same day as patient contact"
+        }
+      ],
+      "limitations": "Operational system measure, not staff productivity per NHS England legal entity; provisional board metrics.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Three comparable time points with metric definition and denominators requested.",
+        "explanatory_wording": "Clinically urgent appointments on same day as patient contact rose from 78.0% in Aug26 to 78.5% Sep26 (74.6% Sep25).",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-14",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-board",
+          "identity": "DOT16-S-37670fd7963dac0d1db1",
+          "exact_locator": "PDF pages 19,25, Primary Care table and clinically urgent same-day GP appointment trend",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Operational system measure, not staff productivity per NHS England legal entity; provisional board metrics.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Three comparable time points with metric definition and denominators requested.",
+        "explanatory_wording": "Clinically urgent appointments on same day as patient contact rose from 78.0% in Aug26 to 78.5% Sep26 (74.6% Sep25).",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-15",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "functions and value flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-board",
+          "location": "PDF pages 27,29 elective care performance and RTT trend"
+        }
+      ],
+      "observation": "Board performance table reports elective RTT pathways at 18 weeks or less: 65.8% September 2026, 65.2% August 2026 and 61.8% September 2025.",
+      "reporting_period": "Sep26/Aug26/Sep25",
+      "scope": "England elective patient pathways",
+      "metrics": [
+        {
+          "name": "elective RTT pathways 18 weeks or less",
+          "value": {
+            "Sep26": 65.8,
+            "Aug26": 65.2,
+            "Sep25": 61.8
+          },
+          "unit": "percent",
+          "basis": "board reported RTT patient/pathway performance"
+        }
+      ],
+      "limitations": "Not same denominator as app adoption or waiting list count. Do not imply NHS England directly delivered treatment. PDF p27 table uses 18 weeks or less; p29 narrative says less than 18 weeks. Hold any more precise threshold claim pending publisher definition check.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Trend dots with waiting-time threshold; no unsupported forecast.",
+        "explanatory_wording": "Board performance table reports elective RTT pathways at 18 weeks or less: 65.8% September 2026, 65.2% August 2026 and 61.8% September 2025.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-15",
+      "hold_boundary": "Do not conflate table and narrative exact boundary wording; table criterion only; formal definition pending.",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-board",
+          "identity": "DOT16-S-37670fd7963dac0d1db1",
+          "exact_locator": "PDF pages 27,29 elective care performance and RTT trend",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not same denominator as app adoption or waiting list count. Do not imply NHS England directly delivered treatment. PDF p27 table uses 18 weeks or less; p29 narrative says less than 18 weeks. Hold any more precise threshold claim pending publisher definition check.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Trend dots with waiting-time threshold; no unsupported forecast.",
+        "explanatory_wording": "Board performance table reports elective RTT pathways at 18 weeks or less: 65.8% September 2026, 65.2% August 2026 and 61.8% September 2025.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-NHS-16",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p40 Chief Financial Officer report"
+        }
+      ],
+      "observation": "NHS context reports efficiency delivery £10.2bn in FY26 compared with £8.7bn FY25, and agency staffing spend £1.2bn vs £2.1bn. Distinct outcomes, no assertion they reconcile to each other.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS system performance reported by NHS England",
+      "metrics": [
+        {
+          "name": "efficiencies",
+          "value": {
+            "FY26": 10.2,
+            "FY25": 8.7
+          },
+          "unit": "GBP billion",
+          "basis": "reported system efficiency benefit"
+        },
+        {
+          "name": "agency staffing spend",
+          "value": {
+            "FY26": 1.2,
+            "FY25": 2.1
+          },
+          "unit": "GBP billion",
+          "basis": "reported system spend"
+        }
+      ],
+      "limitations": "Not NHSE legal-entity cash saving; avoid attributing difference to FDP or any single intervention.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Side-by-side historical measures with non-causal caption.",
+        "explanatory_wording": "NHS context reports efficiency delivery £10.2bn in FY26 compared with £8.7bn FY25, and agency staffing spend £1.2bn vs £2.1bn. Distinct outcomes, no assertion they reconcile to each other.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-16",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p40 Chief Financial Officer report",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not NHSE legal-entity cash saving; avoid attributing difference to FDP or any single intervention.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Side-by-side historical measures with non-causal caption.",
+        "explanatory_wording": "NHS context reports efficiency delivery £10.2bn in FY26 compared with £8.7bn FY25, and agency staffing spend £1.2bn vs £2.1bn. Distinct outcomes, no assertion they reconcile to each other.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-17",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "leadership and accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p51 directors and appointment footnotes"
+        },
+        {
+          "source_id": "D16-NHS-S-lead",
+          "location": "Our leadership team, Chair and CEO entries"
+        }
+      ],
+      "observation": "Penny Dash chair through March 2029 per annual report; Sir James Mackey CEO since 1 April 2025. These roles continued on official leadership page at retrieval.",
+      "reporting_period": "FY26 appointment record; retrieved 28 Dec 2026",
+      "scope": "NHS England Board",
+      "metrics": [
+        {
+          "name": "CEO appointment",
+          "value": "2025-04-01",
+          "unit": "date",
+          "basis": "ARA board footnote"
+        },
+        {
+          "name": "chair term ending",
+          "value": "2029-03-31",
+          "unit": "date",
+          "basis": "ARA governance term"
+        }
+      ],
+      "limitations": "Future term not guarantee under legislation; roles may change. No full executive mandate/decision rights asserted.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated two-tier governance cards, not a guessed org chart.",
+        "explanatory_wording": "Penny Dash chair through March 2029 per annual report; Sir James Mackey CEO since 1 April 2025. These roles continued on official leadership page at retrieval.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-17",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p51 directors and appointment footnotes",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-lead",
+          "identity": "DOT16-S-50e876fe478e26ecdd23",
+          "exact_locator": "Our leadership team, Chair and CEO entries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Future term not guarantee under legislation; roles may change. No full executive mandate/decision rights asserted.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Dated two-tier governance cards, not a guessed org chart.",
+        "explanatory_wording": "Penny Dash chair through March 2029 per annual report; Sir James Mackey CEO since 1 April 2025. These roles continued on official leadership page at retrieval.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-18",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "leadership and accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p51 appointment footnotes 58–62, 68"
+        },
+        {
+          "source_id": "D16-NHS-S-lead",
+          "location": "Our leadership team; Director General Finance and Strategy/Healthcare Policy; CNO"
+        }
+      ],
+      "observation": "Report documents David Probert deputy CEO May 2025 and interim DG delivery Nov 2025; Elizabeth O’Mahony CFO Apr25, interim DG Finance Nov25 then substantive Dec11; Paul Dinkin appointed Jan12 2026; Duncan Burton CNO. Current public biography corroborates finance, strategy and nursing role; does not prove same interim delivery incumbent.",
+      "reporting_period": "FY26 appointments and public page retrieval 28 Dec 2026",
+      "scope": "NHS England governance roles",
+      "metrics": [],
+      "limitations": "Keep historical appointments separate from current page. Finance biography describes November start; ARA gives interim vs substantive detail. No implied reporting lines.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated leadership ledger; mark current vs period-only.",
+        "explanatory_wording": "Report documents David Probert deputy CEO May 2025 and interim DG delivery Nov 2025; Elizabeth O’Mahony CFO Apr25, interim DG Finance Nov25 then substantive Dec11; Paul Dinkin appointed Jan12 2026; Duncan Burton CNO. Current public biography corroborates finance, strategy and nursing role; does not prove same interim delivery incumbent.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-18",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p51 appointment footnotes 58–62, 68",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-lead",
+          "identity": "DOT16-S-50e876fe478e26ecdd23",
+          "exact_locator": "Our leadership team; Director General Finance and Strategy/Healthcare Policy; CNO",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Keep historical appointments separate from current page. Finance biography describes November start; ARA gives interim vs substantive detail. No implied reporting lines.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Dated leadership ledger; mark current vs period-only.",
+        "explanatory_wording": "Report documents David Probert deputy CEO May 2025 and interim DG delivery Nov 2025; Elizabeth O’Mahony CFO Apr25, interim DG Finance Nov25 then substantive Dec11; Paul Dinkin appointed Jan12 2026; Duncan Burton CNO. Current public biography corroborates finance, strategy and nursing role; does not prove same interim delivery incumbent.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-19",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "leadership and accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p12 operating model and joint executive; p130 note1.5"
+        },
+        {
+          "source_id": "D16-NHS-S-dhsc",
+          "location": "printed p176 (PDF p183), NHS England/DHSC integration oversight and governance"
+        }
+      ],
+      "observation": "Joint executive arrangements initiated November 2025; DHSC and NHS England senior accountability jointly oversees transformation through Transformation Executive Group, pending legislative and operating model changes.",
+      "reporting_period": "November 2025–FY26 reporting",
+      "scope": "DHSC sponsor and NHSE as distinct entities",
+      "metrics": [],
+      "limitations": "Cross-organisation governance not consolidation/transfer of statutory responsibilities. Corrected DHSC report independently retained; no reuse of unrelated ONS material.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two legal entities connected by dated transformation governance edge, not merged box.",
+        "explanatory_wording": "Joint executive arrangements initiated November 2025; DHSC and NHS England senior accountability jointly oversees transformation through Transformation Executive Group, pending legislative and operating model changes.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-19",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p12 operating model and joint executive; p130 note1.5",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-dhsc",
+          "identity": "DOT16-S-40877de0934c02f5bcbe",
+          "exact_locator": "printed p176 (PDF p183), NHS England/DHSC integration oversight and governance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Cross-organisation governance not consolidation/transfer of statutory responsibilities. Corrected DHSC report independently retained; no reuse of unrelated ONS material.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two legal entities connected by dated transformation governance edge, not merged box.",
+        "explanatory_wording": "Joint executive arrangements initiated November 2025; DHSC and NHS England senior accountability jointly oversees transformation through Transformation Executive Group, pending legislative and operating model changes.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-20",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "technology and dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "printed p17 Part One EPR implementation and minimum capability, paragraph 1.8; note3"
+        }
+      ],
+      "observation": "NAO reports trusts meeting EPR minimum capability standards rose from 49/212 in 2022 (23%) to 156/205 in 2026 (76%); different denominators. Separate from retained 94% EPR implementation anchor.",
+      "reporting_period": "2022 and 2026",
+      "scope": "Frontline Digitisation programme trusts including non-acute categories",
+      "metrics": [
+        {
+          "name": "minimum capability",
+          "value": {
+            "2022": {
+              "numerator": 49,
+              "denominator": 212,
+              "percent": 23
+            },
+            "2026": {
+              "numerator": 156,
+              "denominator": 205,
+              "percent": 76
+            }
+          },
+          "unit": "trusts / percent",
+          "basis": "NAO analysis of NHSE data"
+        }
+      ],
+      "limitations": "Not universal interoperability, technical compliance or NHS England adoption; no added count to retained 94%.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Paired denominator-labelled bars for capability; no conflating installed vs capable.",
+        "explanatory_wording": "NAO reports trusts meeting EPR minimum capability standards rose from 49/212 in 2022 (23%) to 156/205 in 2026 (76%); different denominators. Separate from retained 94% EPR implementation anchor.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O024"
+      ],
+      "canonical_measure_key": "D16-NHS-20",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "printed p17 Part One EPR implementation and minimum capability, paragraph 1.8; note3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not universal interoperability, technical compliance or NHS England adoption; no added count to retained 94%.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Paired denominator-labelled bars for capability; no conflating installed vs capable.",
+        "explanatory_wording": "NAO reports trusts meeting EPR minimum capability standards rose from 49/212 in 2022 (23%) to 156/205 in 2026 (76%); different denominators. Separate from retained 94% EPR implementation anchor.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-21",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "technology and dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "printed p26 Fig 5; Part Two pp25–26, October 2026 module uptake"
+        },
+        {
+          "source_id": "D16-NHS-S-osr",
+          "location": "December 1 correspondence: withdrawal/pause of uptake/benefits publication"
+        }
+      ],
+      "observation": "NAO historical October26 analysis reported 78 of 118 acute non-specialist trusts used at least one early FDP module, with 49 inpatient, 36 discharge, 34 RTT validation, 10 Cancer360 and 5 patient-led modules. Overlapping counts; OSR reported later removal/pause of NHS England uptake and benefit statistics.",
+      "reporting_period": "October 2026 historical observation; publication lifecycle 1 Dec 2026",
+      "scope": "118 acute non-specialist trusts",
+      "metrics": [
+        {
+          "name": "any early module",
+          "value": {
+            "numerator": 78,
+            "denominator": 118
+          },
+          "unit": "trusts",
+          "basis": "NAO historical October analysis"
+        },
+        {
+          "name": "early module counts",
+          "value": {
+            "inpatient": 49,
+            "discharge": 36,
+            "RTT validation": 34,
+            "Cancer360": 10,
+            "patient-led": 5
+          },
+          "unit": "trusts",
+          "basis": "overlapping, historical"
+        }
+      ],
+      "limitations": "Held for current coverage, chart or inference pending Source owner and OSR review. Not current adoption; historical NAO-source facts distinct from retained NHSE anchor.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No current chart; attributed historical record and publication status only.",
+        "explanatory_wording": "NAO historical October26 analysis reported 78 of 118 acute non-specialist trusts used at least one early FDP module, with 49 inpatient, 36 discharge, 34 RTT validation, 10 Cancer360 and 5 patient-led modules. Overlapping counts; OSR reported later removal/pause of NHS England uptake and benefit statistics.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O025",
+        "CG03-O023"
+      ],
+      "canonical_measure_key": "D16-NHS-21",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "printed p26 Fig 5; Part Two pp25–26, October 2026 module uptake",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-osr",
+          "identity": "DOT16-S-aef602115096cd17e29c",
+          "exact_locator": "December 1 correspondence: withdrawal/pause of uptake/benefits publication",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Held for current coverage, chart or inference pending Source owner and OSR review. Not current adoption; historical NAO-source facts distinct from retained NHSE anchor.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No current chart; attributed historical record and publication status only.",
+        "explanatory_wording": "NAO historical October26 analysis reported 78 of 118 acute non-specialist trusts used at least one early FDP module, with 49 inpatient, 36 discharge, 34 RTT validation, 10 Cancer360 and 5 patient-led modules. Overlapping counts; OSR reported later removal/pause of NHS England uptake and benefit statistics.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-NHS-22",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "printed p27 Part Two para2.8 and cost footnote 5"
+        },
+        {
+          "source_id": "D16-NHS-S-osr",
+          "location": "1 December correspondence concerning publication pause"
+        }
+      ],
+      "observation": "Business case expanded expected benefit items from 13 to 56; seven-year forecast increased from £777m to £2.5bn after methodological/scoping changes. NAO records NHSE-reported March26 cumulative benefits £245m against £241m programme cost (£211m core and £30m wider).",
+      "reporting_period": "original business case vs May 2026 revision and March 2026 reported outturn",
+      "scope": "FDP programme forecast/reported benefit measures",
+      "metrics": [
+        {
+          "name": "expected benefit items",
+          "value": {
+            "initial": 13,
+            "revised": 56
+          },
+          "unit": "items",
+          "basis": "business-case definition changed"
+        },
+        {
+          "name": "7-year forecast benefit",
+          "value": {
+            "initial": 777,
+            "revised": 2500
+          },
+          "unit": "GBP million",
+          "basis": "not comparable like-for-like"
+        },
+        {
+          "name": "reported cumulative benefits",
+          "value": 245,
+          "unit": "GBP million",
+          "basis": "historical NHSE estimate as reported by NAO"
+        },
+        {
+          "name": "programme cost",
+          "value": 241,
+          "unit": "GBP million",
+          "basis": "211 core + 30 wider"
+        }
+      ],
+      "limitations": "Held current benefits interpretation/ROI. Benefits not necessarily cash savings; no ratio or net gain; OSR publication pause.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "No ROI graphic. Historical versions and methodological breaks only.",
+        "explanatory_wording": "Business case expanded expected benefit items from 13 to 56; seven-year forecast increased from £777m to £2.5bn after methodological/scoping changes. NAO records NHSE-reported March26 cumulative benefits £245m against £241m programme cost (£211m core and £30m wider).",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O025"
+      ],
+      "canonical_measure_key": "D16-NHS-22",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "printed p27 Part Two para2.8 and cost footnote 5",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-osr",
+          "identity": "DOT16-S-aef602115096cd17e29c",
+          "exact_locator": "1 December correspondence concerning publication pause",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Held current benefits interpretation/ROI. Benefits not necessarily cash savings; no ratio or net gain; OSR publication pause.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "No ROI graphic. Historical versions and methodological breaks only.",
+        "explanatory_wording": "Business case expanded expected benefit items from 13 to 56; seven-year forecast increased from £777m to £2.5bn after methodological/scoping changes. NAO records NHSE-reported March26 cumulative benefits £245m against £241m programme cost (£211m core and £30m wider).",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D16-NHS-23",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-fts-api",
+          "location": "release 037776-2023, OCID ocds-h6vhtk-0328ce, awards[0], contracts[0] and buyer fields"
+        }
+      ],
+      "observation": "Original FTS OCDS award/contract release identifies NHS England and Palantir Technologies UK Ltd, contract signed 22 Nov 2023, announced contract amount £182,242,760. Published 22 Dec 2023. Separate from retained consortium narrative and future extension scope.",
+      "reporting_period": "22 Nov/22 Dec 2023 historical award",
+      "scope": "NHS England direct contract / named lead supplier",
+      "metrics": [
+        {
+          "name": "contract value",
+          "value": 182242760,
+          "unit": "GBP",
+          "basis": "historical OCDS contracts[0].value; not cash paid"
+        }
+      ],
+      "limitations": "OCDS period not supplied; historical active status alone is not current performance, all consortium members, extension, cap or payment. Query-free request; response URI has self-pagination metadata not used.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Single dated contract edge and historical value label; no payment bar.",
+        "explanatory_wording": "Original FTS OCDS award/contract release identifies NHS England and Palantir Technologies UK Ltd, contract signed 22 Nov 2023, announced contract amount £182,242,760. Published 22 Dec 2023. Separate from retained consortium narrative and future extension scope.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O025",
+        "CG03-O026"
+      ],
+      "canonical_measure_key": "D16-NHS-23",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-fts-api",
+          "identity": "DOT16-S-aa0c2df8e69eb3976dd4",
+          "exact_locator": "release 037776-2023, OCID ocds-h6vhtk-0328ce, awards[0], contracts[0] and buyer fields",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "OCDS period not supplied; historical active status alone is not current performance, all consortium members, extension, cap or payment. Query-free request; response URI has self-pagination metadata not used.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Single dated contract edge and historical value label; no payment bar.",
+        "explanatory_wording": "Original FTS OCDS award/contract release identifies NHS England and Palantir Technologies UK Ltd, contract signed 22 Nov 2023, announced contract amount £182,242,760. Published 22 Dec 2023. Separate from retained consortium narrative and future extension scope.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-24",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "printed pp30–31, paras2.14–2.16 and Figure 7"
+        }
+      ],
+      "observation": "NAO records original seven-year programme contract estimate £214m including contingency and revised Jan26 estimate £330m. It also distinguishes original five-year forecast £163m and revised five-year forecast £570m by November26, different scope/assumptions.",
+      "reporting_period": "original forecast, Jan26 and Nov26 forecast versions",
+      "scope": "FDP contract/programme forecast and distinct five-year cost basis",
+      "metrics": [
+        {
+          "name": "seven-year estimate",
+          "value": {
+            "original": 214,
+            "Jan26 estimate": 330
+          },
+          "unit": "GBP million",
+          "basis": "NAO described contract estimate incl original contingency"
+        },
+        {
+          "name": "five-year forecast",
+          "value": {
+            "original": 163,
+            "Nov26": 570
+          },
+          "unit": "GBP million",
+          "basis": "NAO comparison, wider/revised scope"
+        }
+      ],
+      "limitations": "Not additional realised award amounts, contractual obligations or payments; verify base/licences/extensions and latest original business case. No summing four amounts or conflating historical FTS contract value.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Forecast version table only; avoid single escalating spend chart.",
+        "explanatory_wording": "NAO records original seven-year programme contract estimate £214m including contingency and revised Jan26 estimate £330m. It also distinguishes original five-year forecast £163m and revised five-year forecast £570m by November26, different scope/assumptions.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O025"
+      ],
+      "canonical_measure_key": "D16-NHS-24",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "printed pp30–31, paras2.14–2.16 and Figure 7",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not additional realised award amounts, contractual obligations or payments; verify base/licences/extensions and latest original business case. No summing four amounts or conflating historical FTS contract value.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Forecast version table only; avoid single escalating spend chart.",
+        "explanatory_wording": "NAO records original seven-year programme contract estimate £214m including contingency and revised Jan26 estimate £330m. It also distinguishes original five-year forecast £163m and revised five-year forecast £570m by November26, different scope/assumptions.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-25",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "technology and dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "printed p37, paras3.11–3.13"
+        }
+      ],
+      "observation": "NAO reports staff losses in NHS trust and ICB digital roles of around 2,000 in year to April26, against existing estimated 35% vacancy rate; temporary national digital leadership gap Oct25–May26. Outsourcing estimate 2–3 times substantive costs is not observed contract spend.",
+      "reporting_period": "year to April 2026; leadership period October 2025–May 2026",
+      "scope": "Trust/ICB digital workforce and national NHSE leadership, separate levels",
+      "metrics": [
+        {
+          "name": "digital role losses",
+          "value": 2000,
+          "unit": "approximate staff",
+          "basis": "NAO reported trust/ICB losses"
+        },
+        {
+          "name": "vacancy rate",
+          "value": 35,
+          "unit": "approximate percent",
+          "basis": "existing rate as described by NAO"
+        },
+        {
+          "name": "outsourced cost factor",
+          "value": [
+            2,
+            3
+          ],
+          "unit": "times",
+          "basis": "NAO described estimate, not actual spend"
+        }
+      ],
+      "limitations": "Do not infer NHS England parent redundancies or causal effect on particular supplier.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Labelled reported workforce constraint and separate estimate, no aggregate forecast.",
+        "explanatory_wording": "NAO reports staff losses in NHS trust and ICB digital roles of around 2,000 in year to April26, against existing estimated 35% vacancy rate; temporary national digital leadership gap Oct25–May26. Outsourcing estimate 2–3 times substantive costs is not observed contract spend.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-25",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "printed p37, paras3.11–3.13",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not infer NHS England parent redundancies or causal effect on particular supplier.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Labelled reported workforce constraint and separate estimate, no aggregate forecast.",
+        "explanatory_wording": "NAO reports staff losses in NHS trust and ICB digital roles of around 2,000 in year to April26, against existing estimated 35% vacancy rate; temporary national digital leadership gap Oct25–May26. Outsourcing estimate 2–3 times substantive costs is not observed contract spend.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-26",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "technology and dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ndg",
+          "location": "9 Oct 2026 NDG letter, interoperability and trust/recommendations"
+        },
+        {
+          "source_id": "D16-NHS-S-osr",
+          "location": "1 Dec official correspondence, publication changes"
+        }
+      ],
+      "observation": "National Data Guardian raised governance, transparency and interoperability concerns in October FDP correspondence. Publication change in December is a separate statistics-governance event. Distinguish documented concerns and recommendations from proven negative outcomes.",
+      "reporting_period": "9 Oct letter (published 12 Oct), 1 Dec 2026",
+      "scope": "NHS digital data governance",
+      "metrics": [],
+      "limitations": "No causal attribution to opt-outs, security incident claim or automated PESTLE assignment. Regulatory/oversight observations only.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Dated governance milestones with recommendation label; no score.",
+        "explanatory_wording": "National Data Guardian raised governance, transparency and interoperability concerns in October FDP correspondence. Publication change in December is a separate statistics-governance event. Distinguish documented concerns and recommendations from proven negative outcomes.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-26",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ndg",
+          "identity": "DOT16-S-d9a637a95ab5d3fb32b5",
+          "exact_locator": "9 Oct 2026 NDG letter, interoperability and trust/recommendations",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-osr",
+          "identity": "DOT16-S-aef602115096cd17e29c",
+          "exact_locator": "1 Dec official correspondence, publication changes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No causal attribution to opt-outs, security incident claim or automated PESTLE assignment. Regulatory/oversight observations only.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Dated governance milestones with recommendation label; no score.",
+        "explanatory_wording": "National Data Guardian raised governance, transparency and interoperability concerns in October FDP correspondence. Publication change in December is a separate statistics-governance event. Distinguish documented concerns and recommendations from proven negative outcomes.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-27",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p164 note 16.2 other financial commitments, covenant scope"
+        }
+      ],
+      "observation": "Non-cancellable contracts excluding leases/PFI/service concessions total £2,886.464m for group and £2,237.414m for parent FY26, with prior-year comparators. Named descriptions include NHSmail Collaboration Licensing Platform and CSDP; those are commitments not necessarily individual contract values.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "Parent/group financial commitment note",
+      "metrics": [
+        {
+          "name": "group non-cancellable commitments",
+          "value": {
+            "FY26": 2886.464,
+            "FY25": 3484.064
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "parent non-cancellable commitments",
+          "value": {
+            "FY26": 2237.414,
+            "FY25": 2098.085
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        }
+      ],
+      "limitations": "Do not add parent to group, infer supplier from acronym or equate commitments to annual expenditure.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Scope-separated commitments with linked named schedules, not a supplier market-share graphic.",
+        "explanatory_wording": "Non-cancellable contracts excluding leases/PFI/service concessions total £2,886.464m for group and £2,237.414m for parent FY26, with prior-year comparators. Named descriptions include NHSmail Collaboration Licensing Platform and CSDP; those are commitments not necessarily individual contract values.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-27",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p164 note 16.2 other financial commitments, covenant scope",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not add parent to group, infer supplier from acronym or equate commitments to annual expenditure.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Scope-separated commitments with linked named schedules, not a supplier market-share graphic.",
+        "explanatory_wording": "Non-cancellable contracts excluding leases/PFI/service concessions total £2,886.464m for group and £2,237.414m for parent FY26, with prior-year comparators. Named descriptions include NHSmail Collaboration Licensing Platform and CSDP; those are commitments not necessarily individual contract values.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-28",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-acc-cf-api",
+          "location": "OCDS record ocds-b5fd17-4b5218f5-6dca-4081-afa9-68360a84717e; releases 434d...-778699 / 1832...-793633; awards and contractPeriod"
+        },
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p164 other financial commitments, NHSmail Collaboration Licensing Platform"
+        }
+      ],
+      "observation": "NHS England award notice identifies Accenture (UK) Limited for NHSmail Collaboration Licensing Platform: £223m award 16 Aug 2024; contract period 1 Oct 2024–30 Sep 2029. October release repeats August amount, supplier and period under another award ID; one economic candidate edge held against duplicates, not £446m.",
+      "reporting_period": "award 16 Aug 2024, original release 20 Aug; revised 14 Oct; notice period 2024–29",
+      "scope": "Named NHSE contracting role and Accenture UK supplier",
+      "metrics": [
+        {
+          "name": "award value",
+          "value": 223000000,
+          "unit": "GBP",
+          "basis": "identical repeated OCDS award values; one candidate amount"
+        },
+        {
+          "name": "notice period",
+          "value": {
+            "start": "2024-10-01",
+            "end": "2029-09-30"
+          },
+          "unit": "date",
+          "basis": "OCDS award.contractPeriod"
+        }
+      ],
+      "limitations": "Signed contract, changes, payment and performance unverified; compiled record duplicate award IDs not assumed separate commitments. Notice dates not actual service acceptance.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "One deduplicated buyer-to-supplier edge with dated value and original amendment history.",
+        "explanatory_wording": "NHS England award notice identifies Accenture (UK) Limited for NHSmail Collaboration Licensing Platform: £223m award 16 Aug 2024; contract period 1 Oct 2024–30 Sep 2029. October release repeats August amount, supplier and period under another award ID; one economic candidate edge held against duplicates, not £446m.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-28",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-acc-cf-api",
+          "identity": "DOT16-S-6d728dbb19bf75c0b9c4",
+          "exact_locator": "OCDS record ocds-b5fd17-4b5218f5-6dca-4081-afa9-68360a84717e; releases 434d...-778699 / 1832...-793633; awards and contractPeriod",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p164 other financial commitments, NHSmail Collaboration Licensing Platform",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Signed contract, changes, payment and performance unverified; compiled record duplicate award IDs not assumed separate commitments. Notice dates not actual service acceptance.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "One deduplicated buyer-to-supplier edge with dated value and original amendment history.",
+        "explanatory_wording": "NHS England award notice identifies Accenture (UK) Limited for NHSmail Collaboration Licensing Platform: £223m award 16 Aug 2024; contract period 1 Oct 2024–30 Sep 2029. October release repeats August amount, supplier and period under another award ID; one economic candidate edge held against duplicates, not £446m.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-29",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-pcse-data",
+          "location": "Patients registered with GP practices; Purposes for processing and Sources of data"
+        },
+        {
+          "source_id": "D16-NHS-S-pcse-legal",
+          "location": "Terms/conditions identification and attribution"
+        }
+      ],
+      "observation": "NHS England explicitly identifies Capita Business Services Ltd, trading as Primary Care Support England, as contracted service provider and data processor for GP registration list support. Role includes record transfers, patient-list accuracy and selected payment administration.",
+      "reporting_period": "official live pages retrieved 28 Dec 2026",
+      "scope": "NHSE contracting authority; PCSE service, England GP register",
+      "metrics": [],
+      "limitations": "Legal entity identified; award value, signed term, extension and payment unverified; data source scope includes some Wales/Isle of Man registers, not a broader NHS England geographic remit.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Named contract-role edge with data-processor label and no value.",
+        "explanatory_wording": "NHS England explicitly identifies Capita Business Services Ltd, trading as Primary Care Support England, as contracted service provider and data processor for GP registration list support. Role includes record transfers, patient-list accuracy and selected payment administration.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-29",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-pcse-data",
+          "identity": "DOT16-S-98aa51634388648d2518",
+          "exact_locator": "Patients registered with GP practices; Purposes for processing and Sources of data",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-pcse-legal",
+          "identity": "DOT16-S-2a712f06e5c564f3b03b",
+          "exact_locator": "Terms/conditions identification and attribution",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Legal entity identified; award value, signed term, extension and payment unverified; data source scope includes some Wales/Isle of Man registers, not a broader NHS England geographic remit.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Named contract-role edge with data-processor label and no value.",
+        "explanatory_wording": "NHS England explicitly identifies Capita Business Services Ltd, trading as Primary Care Support England, as contracted service provider and data processor for GP registration list support. Role includes record transfers, patient-list accuracy and selected payment administration.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-30",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "functions and value flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-pcse-data",
+          "location": "Purposes for processing / Sources of data; data flows GP→register→demographics service"
+        },
+        {
+          "source_id": "D16-NHS-S-pcse",
+          "location": "PCSE Services navigation"
+        }
+      ],
+      "observation": "GP practice records feed register systems (NHAIS/PCRM), updated by PCSE, then demographics data supports care systems and authorised health providers; administrative services include GPs and ophthalmic payments and patient records. GP practices/patients are service participants, not assumed commercial customers.",
+      "reporting_period": "live 28 Dec 2026",
+      "scope": "GP registration administration / PCSE services",
+      "metrics": [],
+      "limitations": "Role flow only; no access, security architecture, payment value or complete infrastructure list. Legacy CCG terminology on page must not imply current organisation.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "High-level service flow diagram using role boxes; no operationally sensitive detail.",
+        "explanatory_wording": "GP practice records feed register systems (NHAIS/PCRM), updated by PCSE, then demographics data supports care systems and authorised health providers; administrative services include GPs and ophthalmic payments and patient records. GP practices/patients are service participants, not assumed commercial customers.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-30",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-pcse-data",
+          "identity": "DOT16-S-98aa51634388648d2518",
+          "exact_locator": "Purposes for processing / Sources of data; data flows GP→register→demographics service",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-pcse",
+          "identity": "DOT16-S-c4f56e164b05568af9c3",
+          "exact_locator": "PCSE Services navigation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Role flow only; no access, security architecture, payment value or complete infrastructure list. Legacy CCG terminology on page must not imply current organisation.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "High-level service flow diagram using role boxes; no operationally sensitive detail.",
+        "explanatory_wording": "GP practice records feed register systems (NHAIS/PCRM), updated by PCSE, then demographics data supports care systems and authorised health providers; administrative services include GPs and ophthalmic payments and patient records. GP practices/patients are service participants, not assumed commercial customers.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-31",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-procurement",
+          "location": "Supplier registration / Accounts payable / Atamis e-sourcing sections"
+        }
+      ],
+      "observation": "NHS Shared Business Services is identified as NHSE accounts-payable partner managing purchase-to-pay invoice process; NHS England identifies Atamis as e-sourcing platform. Standard invoice terms 30 days from acceptable invoice, PEPPOL-compliant invoicing required.",
+      "reporting_period": "live page 28 Dec 2026",
+      "scope": "NHS England procurement and payments",
+      "metrics": [
+        {
+          "name": "standard payment term",
+          "value": 30,
+          "unit": "days",
+          "basis": "acceptable invoice, not measured payment lag"
+        }
+      ],
+      "limitations": "Named role/platform only; no signed contract, provider legal entity allocation, value or current tender inferred.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Process flow e-sourcing → purchase → invoice → payment; no vendor value chart.",
+        "explanatory_wording": "NHS Shared Business Services is identified as NHSE accounts-payable partner managing purchase-to-pay invoice process; NHS England identifies Atamis as e-sourcing platform. Standard invoice terms 30 days from acceptable invoice, PEPPOL-compliant invoicing required.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-31",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-procurement",
+          "identity": "DOT16-S-f0ecdbfa982ad8b2b660",
+          "exact_locator": "Supplier registration / Accounts payable / Atamis e-sourcing sections",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Named role/platform only; no signed contract, provider legal entity allocation, value or current tender inferred.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Process flow e-sourcing → purchase → invoice → payment; no vendor value chart.",
+        "explanatory_wording": "NHS Shared Business Services is identified as NHSE accounts-payable partner managing purchase-to-pay invoice process; NHS England identifies Atamis as e-sourcing platform. Standard invoice terms 30 days from acceptable invoice, PEPPOL-compliant invoicing required.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-32",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p164 note 16.2 significant consolidated-group commitments"
+        }
+      ],
+      "observation": "Separate NHS B&NES, Swindon and Wiltshire ICB significant commitment relates to HCRG Care Services Ltd provision of community services; not a direct NHS England parent customer/supplier edge.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "Consolidated ICB component, not parent",
+      "metrics": [],
+      "limitations": "Contract value/period/payment unavailable here; avoid inferring contract award from group accounting boundary or double-counting supplier against parent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Cross-entity boundary, one ICB-level attributed edge with unknown value.",
+        "explanatory_wording": "Separate NHS B&NES, Swindon and Wiltshire ICB significant commitment relates to HCRG Care Services Ltd provision of community services; not a direct NHS England parent customer/supplier edge.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-32",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p164 note 16.2 significant consolidated-group commitments",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Contract value/period/payment unavailable here; avoid inferring contract award from group accounting boundary or double-counting supplier against parent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Cross-entity boundary, one ICB-level attributed edge with unknown value.",
+        "explanatory_wording": "Separate NHS B&NES, Swindon and Wiltshire ICB significant commitment relates to HCRG Care Services Ltd provision of community services; not a direct NHS England parent customer/supplier edge.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-33",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "pp167–168 note 19 related parties, 2025/26 and 2024/25 tables"
+        }
+      ],
+      "observation": "Parent discloses related-party expenditure with Imperial College Health Partners and Combat Stress, distinct from awards; no inference of current contract or improper interest.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS England parent related-party disclosure (not group)",
+      "metrics": [
+        {
+          "name": "Imperial College Health Partners related expenditure",
+          "value": {
+            "FY26": 3.808,
+            "FY25": 3.487
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        },
+        {
+          "name": "Combat Stress related expenditure",
+          "value": {
+            "FY26": 1.0,
+            "FY25": 1.0
+          },
+          "unit": "GBP million",
+          "basis": "FY26 ARA same-source comparator; GBP thousands converted to millions"
+        }
+      ],
+      "limitations": "Related-party disclosure, not contract value or conflict finding. Parent note 19 explicit; no supplier ranking.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Disclosure table only; no supplier ranking.",
+        "explanatory_wording": "Parent discloses related-party expenditure with Imperial College Health Partners and Combat Stress, distinct from awards; no inference of current contract or improper interest.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-33",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "pp167–168 note 19 related parties, 2025/26 and 2024/25 tables",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Related-party disclosure, not contract value or conflict finding. Parent note 19 explicit; no supplier ranking.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Disclosure table only; no supplier ranking.",
+        "explanatory_wording": "Parent discloses related-party expenditure with Imperial College Health Partners and Combat Stress, distinct from awards; no inference of current contract or improper interest.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-34",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "dated strategy/forces/mechanisms",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ia",
+          "location": "DHSCIA9712 PDF p12 Headcount reductions and p16 Redundancy costs"
+        }
+      ],
+      "observation": "DHSC impact assessment separates possible legislative changes from wider transformation decisions; £860m funding was brought forward for NHSE, DHSC and ICB headcount reductions, estimated £1bn annual savings by 2029. Specific redundancy attribution to abolition alone unknown.",
+      "reporting_period": "November 2025 Budget as reported in final IA 28 Aug 2026; target 2029",
+      "scope": "Wider NHSE+DHSC+ICB transformation programme",
+      "metrics": [
+        {
+          "name": "funding",
+          "value": 860,
+          "unit": "GBP million",
+          "basis": "funding covering multiple bodies, not expenditure outturn"
+        },
+        {
+          "name": "estimated annual savings by 2029",
+          "value": 1000,
+          "unit": "GBP million/year",
+          "basis": "programme estimate, not realised"
+        }
+      ],
+      "limitations": "Headcount reduction not solely effect of proposed Bill; no cash savings allocation, signed restructuring decision or score.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Funding and projected outcome separate, conditional timeline only.",
+        "explanatory_wording": "DHSC impact assessment separates possible legislative changes from wider transformation decisions; £860m funding was brought forward for NHSE, DHSC and ICB headcount reductions, estimated £1bn annual savings by 2029. Specific redundancy attribution to abolition alone unknown.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-34",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ia",
+          "identity": "DOT16-S-9fb8b9792e7fa9c2236a",
+          "exact_locator": "DHSCIA9712 PDF p12 Headcount reductions and p16 Redundancy costs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Headcount reduction not solely effect of proposed Bill; no cash savings allocation, signed restructuring decision or score.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Funding and projected outcome separate, conditional timeline only.",
+        "explanatory_wording": "DHSC impact assessment separates possible legislative changes from wider transformation decisions; £860m funding was brought forward for NHSE, DHSC and ICB headcount reductions, estimated £1bn annual savings by 2029. Specific redundancy attribution to abolition alone unknown.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-35",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "functions and value flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-commercial",
+          "location": "Supplying to the NHS; procurement landscape / NHS England commercial role"
+        },
+        {
+          "source_id": "D16-NHS-S-procurement",
+          "location": "Framework agreements, strategic supplier relationship management, market engagement"
+        }
+      ],
+      "observation": "National commercial and procurement mechanisms include framework use, sourcing and strategic supplier relationships; individual NHS contracting authorities retain responsibility. Market engagement is not award or demand.",
+      "reporting_period": "live pages retrieved 28 Dec 2026",
+      "scope": "NHS commercial ecosystem and NHSE procurement role",
+      "metrics": [],
+      "limitations": "No supplier roster/contract/buyer intention derived from category pages. NHS Supply Chain, NHS SBS, providers and ICBs distinct.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role-only commercial ecosystem and procurement stages; no value or opportunity score.",
+        "explanatory_wording": "National commercial and procurement mechanisms include framework use, sourcing and strategic supplier relationships; individual NHS contracting authorities retain responsibility. Market engagement is not award or demand.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-35",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-commercial",
+          "identity": "DOT16-S-242aa5c519fa37b86bda",
+          "exact_locator": "Supplying to the NHS; procurement landscape / NHS England commercial role",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-procurement",
+          "identity": "DOT16-S-f0ecdbfa982ad8b2b660",
+          "exact_locator": "Framework agreements, strategic supplier relationship management, market engagement",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No supplier roster/contract/buyer intention derived from category pages. NHS Supply Chain, NHS SBS, providers and ICBs distinct.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role-only commercial ecosystem and procurement stages; no value or opportunity score.",
+        "explanatory_wording": "National commercial and procurement mechanisms include framework use, sourcing and strategic supplier relationships; individual NHS contracting authorities retain responsibility. Market engagement is not award or demand.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-36",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "technology and dependencies",
+      "classification": "reported lifecycle fact",
+      "novelty": "new_candidate_lifecycle_not_uptake_claim",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-osr",
+          "location": "1 December publication correspondence: NHS England removal of FDP trust uptake/benefit webpages"
+        },
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "11 December audit, historical metrics with explicit dates"
+        }
+      ],
+      "observation": "OSR correspondence records removal of published trust-level FDP uptake/benefits data and pause pending review; annual-report and NAO historical figures should not be treated as latest official adoption evidence. External publishing lifecycle does not itself change internal CIOS Source status.",
+      "reporting_period": "1 Dec 2026 and subsequent 11 Dec NAO report",
+      "scope": "NHS England statistics governance",
+      "metrics": [],
+      "limitations": "Retained FDP numbers preserved as attributed/held; owner must resolve revision/withdrawal lineage and whether CIOS observed claims need suppression. No admission, silent removal or publication.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Publication lifecycle banner proposed only if admitted; no current metrics display.",
+        "explanatory_wording": "OSR correspondence records removal of published trust-level FDP uptake/benefits data and pause pending review; annual-report and NAO historical figures should not be treated as latest official adoption evidence. External publishing lifecycle does not itself change internal CIOS Source status.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O023",
+        "CG03-O025"
+      ],
+      "canonical_measure_key": "D16-NHS-36",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-osr",
+          "identity": "DOT16-S-aef602115096cd17e29c",
+          "exact_locator": "1 December publication correspondence: NHS England removal of FDP trust uptake/benefit webpages",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "11 December audit, historical metrics with explicit dates",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Retained FDP numbers preserved as attributed/held; owner must resolve revision/withdrawal lineage and whether CIOS observed claims need suppression. No admission, silent removal or publication.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Publication lifecycle banner proposed only if admitted; no current metrics display.",
+        "explanatory_wording": "OSR correspondence records removal of published trust-level FDP uptake/benefits data and pause pending review; annual-report and NAO historical figures should not be treated as latest official adoption evidence. External publishing lifecycle does not itself change internal CIOS Source status.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-37",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "economic and financial performance",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p40 Funding and allocations; p43 revenue financial performance"
+        },
+        {
+          "source_id": "D16-NHS-S-ara26",
+          "location": "p130 note1.6 transfer of functions"
+        }
+      ],
+      "observation": "During FY26 system allocations included £2.24bn balancing support, £750m for industrial action, £420m transferred towards redundancy liabilities and £238m reduction related to branded medicines scheme income versus opening allocation. Absorption accounting of public-body function transfers is distinct from these resource changes.",
+      "reporting_period": "FY ended 31 March 2026 / 2025 comparator",
+      "scope": "NHS England/system funding mechanisms",
+      "metrics": [
+        {
+          "name": "balance support",
+          "value": 2240,
+          "unit": "GBP million",
+          "basis": "allocated to systems"
+        },
+        {
+          "name": "industrial action allocation",
+          "value": 750,
+          "unit": "GBP million",
+          "basis": "additional resource"
+        },
+        {
+          "name": "redundancy liability transfer",
+          "value": 420,
+          "unit": "GBP million",
+          "basis": "transfer"
+        },
+        {
+          "name": "VPAG income related reduction",
+          "value": 238,
+          "unit": "GBP million",
+          "basis": "reduction from opening allocation"
+        }
+      ],
+      "limitations": "Selected funding changes not a full reconciliation, not paid supplier amounts or estimated enterprise GVA.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Selected change annotations rather than unsupported funding waterfall.",
+        "explanatory_wording": "During FY26 system allocations included £2.24bn balancing support, £750m for industrial action, £420m transferred towards redundancy liabilities and £238m reduction related to branded medicines scheme income versus opening allocation. Absorption accounting of public-body function transfers is distinct from these resource changes.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D16-NHS-37",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p40 Funding and allocations; p43 revenue financial performance",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-ara26",
+          "identity": "DOT16-S-2c147478db7dc6ae9c8c",
+          "exact_locator": "p130 note1.6 transfer of functions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Selected funding changes not a full reconciliation, not paid supplier amounts or estimated enterprise GVA.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Selected change annotations rather than unsupported funding waterfall.",
+        "explanatory_wording": "During FY26 system allocations included £2.24bn balancing support, £750m for industrial action, £420m transferred towards redundancy liabilities and £238m reduction related to branded medicines scheme income versus opening allocation. Absorption accounting of public-body function transfers is distinct from these resource changes.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D16-NHS-38",
+      "enterprise": "NHS England",
+      "existing_route": "/mundara/uk/central-government/nhs-england",
+      "field": "technology and dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave03_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D16-NHS-S-nao",
+          "location": "printed p27 paras2.8–2.9; benefits modelling/attribution methodology"
+        },
+        {
+          "source_id": "D16-NHS-S-osr",
+          "location": "December 1 correspondence, changed publication and review"
+        }
+      ],
+      "observation": "NAO identifies NHSE benefit modelling as a blend of assumed cash-releasing (33%), non-cash-releasing (43%) and societal (24%) benefits as at end Oct26; attribution assumptions capped at 50%; theatre utilisation attribution reduced from 40% to 10%. Evidence for a mechanism and limitation, not independently realised savings.",
+      "reporting_period": "October 2026 historical modelling assumptions",
+      "scope": "NHSE FDP anticipated benefits methodology",
+      "metrics": [
+        {
+          "name": "anticipated benefit classes",
+          "value": {
+            "cash_releasing": 33,
+            "non_cash_releasing": 43,
+            "wider_society": 24
+          },
+          "unit": "percent",
+          "basis": "historical estimated mix, not actual"
+        },
+        {
+          "name": "theatre attribution assumption",
+          "value": {
+            "prior": 40,
+            "revised": 10
+          },
+          "unit": "percent",
+          "basis": "model assumption"
+        }
+      ],
+      "limitations": "Historical modelling interpretation held; OSR pause and changing model prevent ROI or actual savings claim.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "No pie on current benefits; historical methodology table if authorised.",
+        "explanatory_wording": "NAO identifies NHSE benefit modelling as a blend of assumed cash-releasing (33%), non-cash-releasing (43%) and societal (24%) benefits as at end Oct26; attribution assumptions capped at 50%; theatre utilisation attribution reduced from 40% to 10%. Evidence for a mechanism and limitation, not independently realised savings.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "retained_context_ids": [
+        "CG03-O025"
+      ],
+      "canonical_measure_key": "D16-NHS-38",
+      "source_identity_refs": [
+        {
+          "alias": "D16-NHS-S-nao",
+          "identity": "DOT16-S-339e1e9e63aa21b288d3",
+          "exact_locator": "printed p27 paras2.8–2.9; benefits modelling/attribution methodology",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D16-NHS-S-osr",
+          "identity": "DOT16-S-aef602115096cd17e29c",
+          "exact_locator": "December 1 correspondence, changed publication and review",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Historical modelling interpretation held; OSR pause and changing model prevent ROI or actual savings claim.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "No pie on current benefits; historical methodology table if authorised.",
+        "explanatory_wording": "NAO identifies NHSE benefit modelling as a blend of assumed cash-releasing (33%), non-cash-releasing (43%) and societal (24%) benefits as at end Oct26; attribution assumptions capped at 50%; theatre utilisation attribution reduced from 40% to 10%. Evidence for a mechanism and limitation, not independently realised savings.",
+        "drill_down": "Observation → exact original revision + named section/table/page → period, scope, basis, limitations and Source review state",
+        "render_status": "unmodified/unknown; candidate research only; no eligibility or publication"
+      },
+      "entities": [
+        "NHS England"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    }
+  ],
+  "qa": {
+    "arithmetic_checks": [
+      "Segment FY26: 171137.703−0.043+14409.633+10816.759+5880.060−156.349=202087.763. FY25: 150894.165−0.064+24293.761+10065.028+5319.354+135.336=190707.580.",
+      "FY26 whole-system budget bridge 198095−201284+3300=111; less 36 charities=75; FY25 186838−190193+3299=−56; boundary change.",
+      "FY26 statutory general RDEL 202470−201283.646=1186.354; total 203813−202087.763=1725.237; opening 2026/27 rounded components may differ £1m.",
+      "FY27 month 6 plan vs actual 100692−100508=184; provider/ICB 88239−87955=284; no forecast.",
+      "Exact primary SHA and query-free retrieval URLs all linked; no raw document contents bundled."
+    ],
+    "semantic_dedup_notes": [
+      "CG03 NHS 3 existing anchors excluded from new counts; DHSC separately scoped and run15 Microsoft access/rollout excluded. Retained exact ARA26 reused for newly extracted candidate fields, no new Source status.",
+      "No duplicate parent/group or provider consolidated allocations; operating income not grant funding, no commercial turnover.",
+      "Accenture two OCDS awards under one record same supplier/value/time; one amount not sum, original/revised dated references retained.",
+      "Palantir historical signed value distinct from forecast contract/implementation amount, options and benefits. Source unchanged.",
+      "New audit scope (capability vs installation) not duplicate 94% anchor; historic FDP claims interpretation held pending OSR review."
+    ],
+    "held": [
+      "D16-NHS-21/22/38 FDP historical uptake, benefit and attribution observations, not current metrics; OSR removal and pause.",
+      "D16-NHS-03 Health Bill signed body unavailable, legislative status from official API only; no enactment or proposed transfer assumption.",
+      "D16-NHS-28 signed NHSmail contract/current terms, actual payments and performance not verified.",
+      "D16-NHS-29 Capita extension and notice 403; role only no terms.",
+      "FDP source award original page 403; clean government OCDS direct request succeeded. No query-bearing/signed transport.",
+      "P6.1 workbook query-bearing ONS source hold unchanged; effective live Source lifecycle/eligibility unavailable."
+    ],
+    "authority": [
+      "Main and exact head as given by parent. Current accepted architecture, factual contract and seven-domain checklist applied; unmerged P7.2/P7.3 only context. No repo writes by strand."
+    ],
+    "dedup_pending": "Parent cross-strand reconciliation, exact claim-level source owner lifecycle review, retained claim inventory reconciliation. No integration task."
+  },
+  "next_actions": [
+    "Source owner confirm eligible retained observation set exact current lifecycle and audit correction/suppression decisions, especially FDP historical rows; no automatic new admission.",
+    "Obtain current enacted legislation/commencement, legal transfer orders/asset/contract novation; final operating model and role boundaries, ICB merger successor mapping.",
+    "Reconcile FY26 segment movement with revised specialised-commissioning transfer on like-for-like basis, multi-year resource comparatives, trust/ICB expenditure eliminating provider transfers; reconcile FY27 latest revised directions.",
+    "Obtain current delegations and director mandates, accountability/decision-rights, unit/commissioning functions, clinical operational service flows and validated outcomes.",
+    "Obtain clean signed/modified FDP, NHSmail, PCSE, Cloud Service Delivery Partner contracts and extension schedules; confirm supplier legal identity, actual spend, procurement state, deliverables and payment, with no unsupported opportunities.",
+    "Verify independent primary digital architecture/service evidence, operational KPIs and definitions; distinguish EPR coverage and capability, avoid current FDP adoption/ROI pending OSR final review.",
+    "Review P6.2 candidate mappings and benchmark journey, P6.1 role/partition review only; independent appointed architecture/Source gate."
+  ],
+  "economic_handoff": {
+    "economics": "Central government administration and health commissioning/delivery must remain distinct nominal service roles; NHS England is England statutory body, DHSC sponsor, ICBs consolidated, providers separately consolidated. Public resource limits, expenses and transfers not SIC or UK GVA; no monetary mosaic share until economic crosswalk definition and eligible independent statistical evidence. Provider and commissioner flows overlap; no sums. ONS workbook hold respected.",
+    "experience": "Landscape legal/accounting boundaries, FY24–26 and interim FY27 resource basis separate; Inside scoped functions, leadership, D16 supplier contract role/state and high-level flows; Forces dated legislation, audit and forecast vs realised with OSR held FDP metrics. No runtime modifications."
+  },
+  "retained_inventory": {
+    "existing_route": "/mundara/uk/central-government/nhs-england",
+    "prior_wave03_claims": [
+      "CG03-O024 EPR implementation and NHS App headline adoption/messages/requests",
+      "CG03-O025 Palantir-led consortium contract timing and planned replacement procurement",
+      "CG03-O026 data-controller/processor and IP roles"
+    ],
+    "related_dhsc_anchors": [
+      "CG03-O022 separate NHS app period and denominator, not repeated",
+      "CG03-O023 historical 171 trusts/41 ICBs reported at March26, lifecycle interpretation held"
+    ],
+    "exact_retained_source_keys": [
+      "r4-priority-09",
+      "p59-nhs-england exact hash 9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e",
+      "Wave03 corrected DHSC annual report",
+      "Wave03 NHS FDP contract explainer exact prior revision"
+    ],
+    "other_context": [
+      "r2-kainos-nhs-uec planned UEC role only; not promoted to contract",
+      "Run15 Microsoft NHS anchor excluded from new counts"
+    ],
+    "source_status": "Retained research pointers inspected; no new retained eligible claim certified from effective live authority, no copied source bodies."
+  },
+  "prior_authority": {
+    "prior_wave": 3,
+    "historical_audit": "Current main P7.2 row 105 Detailed Operations · Suppliers and relationships · Strategy and forces, 0 topic links; not live rendered coverage. P6.2 audit sponsor/provider funding distinctions missing. P7.2/P7.3 drafts planning only.",
+    "completeness": "Accepted production schedule and lifecycle authority reviewed from exact current main by parent; not maturity promotion.",
+    "benchmark": "Lloyds/easyJet reference patterns only, no borrowed maturity or presumption."
+  }
+}
