@@ -60,9 +60,16 @@ def lead(title, thesis, copy, art, action='', *, kind='overview'):
             f'<p>{e(copy)}</p>{action}</div>{image(art)}</header>')
 
 def stages(title, values, *, family='process', note='Conceptual operating model'):
+    from .mundara_human_understanding import stage_reading
     if isinstance(values,str): values=values.split('|')
+    def step(v):
+        if isinstance(v,(list,tuple)):
+            return f'<li><strong>{e(v[0])}</strong><p>{e(v[1])}</p></li>'
+        reading = stage_reading(title, v)
+        return (f'<li><span>{e(v)}</span>'
+                + (f'<p class="p8-hu-stage">{e(reading)}</p>' if reading else '') + '</li>')
     return (f'<section class="p51-stages" data-view-family="{family}"><h2>{e(title)}</h2><p class="p51-note">{e(note)}</p>'
-            '<ol>'+''.join(f'<li><strong>{e(v[0])}</strong><p>{e(v[1])}</p></li>' if isinstance(v,(list,tuple)) else f'<li><span>{e(v)}</span></li>' for v in values)+'</ol></section>')
+            '<ol>'+''.join(step(v) for v in values)+'</ol></section>')
 
 def related(path,view,topic=None, title='Continue exploring', exclude=()):
     links=EDGES.get(p.url(path,view,topic),())
@@ -91,15 +98,17 @@ def metric_plot(entity, identifier, selections, title):
             current=Decimal(str(metrics['Headline cost per seat H1 FY26']['value']))-Decimal(str(metrics['Revenue per seat H1 FY26']['value']))
             chart+=f'<p class="p52-reading"><strong>£{abs(current):,.2f}</strong> {("cost above revenue" if current>=0 else "revenue above cost")} per seat in H1 FY26<small>£{abs(prior):,.2f} {("cost above revenue" if prior>=0 else "revenue above cost")} in H1 FY25; not like-for-like route economics.</small></p>'
         readings = {
-            'ie1-air-full-year': 'Profit before tax describes reported earnings before tax. Headline and statutory amounts differ by reporting adjustments, not by a change in the number of passengers.',
-            'easyjet-h126-units': 'Revenue and cost per seat describe the airline unit economics; a period-level comparison is not a route-specific profit measure.',
-            'ie1-air-holidays': 'Headline operating earnings from the Holidays activity use the disclosed EBIT basis, not airline-only profit.',
+            'ie1-air-full-year': 'Profit before tax (PBT) is reported earnings before income tax. Headline removes the company’s stated adjustments; statutory follows the accounting rules. Compare like with like. Neither measure is cash flow or a count of passengers.',
+            'easyjet-h126-units': 'Revenue per seat is the reported airline income per seat offered; headline cost per seat is the reported cost on the company’s adjusted basis. The gap shows the pressure on airline earnings in these half-year periods, not the profit or loss on an individual route. Flight length also differs.',
+            'ie1-air-holidays': 'Headline EBIT means the Holidays business’s reported adjusted earnings before interest and tax. It shows the operating contribution of packaged holidays, not airline-only profit, group net profit or cash flow.',
         }
         if identifier in readings:
             chart+=f'<p class="p6-metric-reading">{e(readings[identifier])}</p>'
         chart+='<ul class="bars">'
         chart+=''.join(f'<li data-tone="{("cost" if "cost" in m["label"].casefold() else "income")}"><span>{e(m["label"])}</span><meter min="0" max="{maximum}" value="{abs(Decimal(str(m["value"])))}" aria-label="{e(m["label"],quote=True)}"></meter><strong>{e(str(m["value"]))} {e(m["unit"])}</strong></li>' for m in rows)
-        return chart+'</ul>'+('<p class="p51-note">Bar lengths show absolute magnitude; values retain their signs.</p>' if any(Decimal(str(m['value']))<0 for m in rows) else '')+'</section>',a.organisation_evidence(entity,row['topic'],include_r2=True,identifiers={identifier})
+        source = a.organisation_evidence(entity,row['topic'],include_r2=True,identifiers={identifier})
+        return (chart+'</ul>'+('<p class="p51-note">Bar lengths show absolute magnitude; values retain their signs.</p>' if any(Decimal(str(m['value']))<0 for m in rows) else '')
+                + ('<p><a href="#p5-source" data-p5-open-source>Check the reported figures and source</a></p>' if source else '')+'</section>', source)
 
 def airline_charts(*, group=True):
     specs=[('ie1-air-full-year',('Headline profit before tax FY25','Headline profit before tax FY26','Statutory profit before tax FY25','Statutory profit before tax FY26'),'Group operating returns · reported PBT'),
@@ -141,15 +150,16 @@ def lloyds_chart():
         selected=[(label,lines[key]) for prefix,label in groups if (key:=f'{prefix}-underlying_profit_before_tax-2026') in lines]
         if not selected:return '', ''
         limit=max(abs(line.value.amount) for _,line in selected) or 1
-        chart='<section class="p51-chart"><h2>Where business profit is created</h2><p>H1 2026 · underlying profit before tax · absolute bar lengths, signed values</p><ul class="bars">'+''.join(f'<li><span>{e(label)}</span><meter min="0" max="{limit}" value="{abs(line.value.amount)}"></meter><strong>{e(g.economic_money(line))}</strong></li>' for label,line in selected)+'</ul></section>'
-        chart+='<p class="p6-metric-reading">Divisional underlying profit before tax shows how the reported businesses contribute to group pre-tax returns; central items may offset operating contributions.</p>'
+        chart='<section class="p51-chart"><h2>Where business profit is created</h2><p>H1 2026 (six months to 30 June) · Lloyds Banking Group · underlying profit before tax · absolute bar lengths, signed values</p><ul class="bars">'+''.join(f'<li><span>{e(label)}</span><meter min="0" max="{limit}" value="{abs(line.value.amount)}"></meter><strong>{e(g.economic_money(line))}</strong></li>' for label,line in selected)+'</ul></section>'
+        chart+='<p class="p6-metric-reading">Divisional underlying profit before tax (PBT) is the earnings before tax on the company’s adjusted reporting basis. It shows how each reported business contributes to Group earnings; central items can add to or offset those contributions. It is not cash or statutory profit.</p>'
         group=lines.get('group-underlying_profit_before_tax-2026')
         if len(selected)==4 and group:
             from .financial_intelligence.normalisation import SCALE_FACTORS
             subtotal=sum(line.value.amount*SCALE_FACTORS[line.value.scale] for _,line in selected[:3])
             central=selected[3][1]
             chart+=f'<p>Three operating businesses: £{subtotal/Decimal("1e9"):,.3f}bn; equity and central: {e(g.economic_money(central))}; group: {e(g.economic_money(group))}. All underlying PBT on the same H1 basis.</p>'
-        return chart,g.economic_source_note([line for _,line in selected]+([group] if group else []))
+        source = g.economic_source_note([line for _,line in selected]+([group] if group else []))
+        return chart+('<p><a href="#p5-source" data-p5-open-source>Check divisional reporting basis and source</a></p>' if source else ''),source
 
 def reported(body):
     return '<section class="p51-reported"><h2>Reported context</h2>'+ (body or '<p>No eligible measurement or scoped disclosure is available.</p>')+'</section>'
@@ -430,11 +440,11 @@ def forces(path,topic=None):
         return body,source
     source=''.join(f'<h3>{key.title()}</h3>{disclosures[key] or "<p>No eligible scoped disclosure.</p>"}' for key in factors)
     art=x.PLACES[path].art
-    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Follow a pressure into the operating model, its enterprise effects and the evidence that could change the conclusion.',art,kind='forces')
-    body+='<section class="p52-force-index"><h2>External forces · PESTLE</h2><p class="p51-note">'+('Reviewed external context; enterprise effects are hypotheses.' if path==U else 'Analytical pressures and watch conditions, not measured impacts or buying signals.')+'</p><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<div class="p52-force-copy"><p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=lenses[k][0])}</h3><p>{e(lenses[k][1])}</p><details><summary>What to watch</summary><p>{e(lenses[k][2])}</p></details></div></article>' for k in factors)+'</div></section>'
+    body=lead(x.PLACES[path].title+' · What’s changing',FORCE_THESIS[path],'Explore outside changes, how they could affect the way this business or industry operates, and the evidence needed to test that effect.',art,kind='forces')
+    body+='<section class="p52-force-index"><h2>External forces · PESTLE</h2><p class="p51-note">'+('Reviewed external context; enterprise effects are hypotheses.' if path==U else 'Politics, the economy, society, technology, laws and the environment (PESTLE) can change how a business operates. These are possible pressures and questions to test, not measured impacts or buying signals.')+'</p><div class="p5-forces">'+''.join(f'<article>{p.topic_art(path,k)}<div class="p52-force-copy"><p class="kicker">{e(k.title())}</p><h3>{p.link(path,"forces",k,text=lenses[k][0])}</h3><p>{e(lenses[k][1])}</p><details><summary>What to watch</summary><p>{e(lenses[k][2])}</p></details></div></article>' for k in factors)+'</div></section>'
     swot=p.ENTERPRISE_SWOT.get(path) or p41.SWOT.get(path.rsplit('/',1)[-1])
     if swot:
-        body+='<section><h2>SWOT · analytical hypotheses</h2><p class="p51-note">These are contextual questions to test against the scoped evidence, not rated findings.</p><div class="p5-swot">'+''.join(f'<article><h3>{k}</h3><p>{e(v)}</p></article>' for k,v in zip(('Strengths · internal','Weaknesses · internal','Opportunities · external','Threats · external'),swot))+'</div></section>'
+        body+='<section><h2>SWOT · analytical hypotheses</h2><p class="p51-note">Strengths and weaknesses describe possible internal factors; opportunities and threats describe possible external factors. Test them against the evidence: they are not rated findings.</p><div class="p5-swot">'+''.join(f'<article><h3>{k}</h3><p>{e(v)}</p></article>' for k,v in zip(('Strengths · internal','Weaknesses · internal','Opportunities · external','Threats · external'),swot))+'</div></section>'
     if uk is not None:
         body+=x._policy_timeline(uk.items())
     return body+related(path,'forces',exclude=tuple(p.url(path,'forces',k) for k in factors)),source
@@ -464,7 +474,7 @@ STYLE = """
 .p5-perspectives{display:grid;border-top:1px solid #d2d9ce;padding:6px 0}.p5-perspectives a{padding:8px;display:block;text-decoration:none;border-bottom:1px solid #e3e6dd}.p5-source,.p5-existing{font-size:.86rem}.p5-ask{padding:8px}
 .p51-lead,.p51-detail-title,.p51-system-preview{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:center;background:#f3f3e9;padding:clamp(14px,2vw,25px);border:1px solid #dce0d5;margin-bottom:22px}
 .p51-lead h1,.p51-detail-title h1,.p51-title h1{font-size:clamp(1.65rem,3vw,2.8rem);line-height:1.08;margin:6px 0 12px;color:#254b39}.p51-title{margin-bottom:12px}.p51-lead p,.p51-detail-title p{line-height:1.4}.p51-art{width:100%;height:auto;display:block;object-fit:contain;border-radius:3px}.p51-detail-title .p5-topic-art{margin:0}.p51-system-preview img{max-height:250px}
-.p51-stages,.p51-watch,.p51-chart,.p51-reported,.p51-register,.p51-related{margin:22px 0}.p51-stages ol{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:12px 0}.p51-stages li{flex:1 1 115px;min-width:0;padding:14px 9px;border-top:3px solid #73927b;background:#e8ede2;position:relative;text-align:center;font-weight:600;overflow-wrap:anywhere}.p51-stages[data-view-family=architecture] ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.p51-stages[data-view-family=architecture] li{border-left:3px solid #7b967d;border-top:0}.p51-stages[data-view-family=financial] li:nth-child(even){background:#eee5cf;border-color:#ad9563}
+.p51-stages,.p51-watch,.p51-chart,.p51-reported,.p51-register,.p51-related{margin:22px 0}.p51-stages ol{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:12px 0}.p51-stages li{flex:1 1 115px;min-width:0;padding:14px 9px;border-top:3px solid #73927b;background:#e8ede2;position:relative;text-align:center;font-weight:600;overflow-wrap:anywhere}.p51-stages li .p8-hu-stage{font-weight:400;text-align:left;font-size:.86rem;line-height:1.4;margin:7px 0 0}.p51-stages[data-view-family=architecture] ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.p51-stages[data-view-family=architecture] li{border-left:3px solid #7b967d;border-top:0}.p51-stages[data-view-family=financial] li:nth-child(even){background:#eee5cf;border-color:#ad9563}
 .p51-note,.p51-gap{font-size:.9rem;color:#53635a}.p51-gap{border-left:3px solid #aa946a;padding-left:10px}.p51-cards,.p51-chart-row,.p51-measures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.p51-cards article{border:1px solid #dce0d5;border-top:3px solid #829981;padding:12px;background:#fbfaf5}.p51-cards h3{margin:0 0 7px}.p51-related>div{display:flex;flex-wrap:wrap;gap:8px}.p51-related a{display:block;border:1px solid #c9d6c7;background:#eef2e8;padding:9px 12px;text-decoration:none}.p51-chart-row>section{min-width:0;background:#f8f7ef;padding:12px;border:1px solid #dce0d5}.p51-measures>div{background:#e9eee4;padding:14px}.p51-measures strong{font-size:1.5rem;color:#386149}.p51-measures p{margin:5px 0}.p51-chart meter,.p51-chart-row meter{accent-color:#789881}.p51-chart meter::-webkit-meter-optimum-value,.p51-chart-row meter::-webkit-meter-optimum-value{background:#789881}.p51-watch{background:#f4f1e7;border-left:3px solid #b5a078;padding:12px}.p51-register table,.p51-chart table{width:100%;border-collapse:collapse}.p51-chart td,.p51-chart th{padding:10px;border:1px solid #d5dbce;text-align:left}
 @media(min-width:1450px){.p5-layout{grid-template-columns:215px minmax(0,1fr)}}
 @media(max-width:1024px){.p5-layout{grid-template-columns:180px minmax(0,1fr)}}

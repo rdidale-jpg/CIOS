@@ -20,6 +20,10 @@ The Researcher does not:
 
 Apply this profile to commissioned research. Initial Decision Twin uses the ADR-009 minimum. Use High-Fidelity or Assured Release gates only for the commissioned outcome or a trigger in the owning contract. Ordinary Codex implementation follows the repository Product Delivery Doctrine.
 
+## Human understanding — proposed HU-001 v1.0
+
+The owner requires all future research outputs and integrations to be understandable to humans, across every domain. For new commissions after reviewed adoption, apply `operating-guidance/Human-Understanding-Standard-v1.0.md` and the HU review template in the pack. In the existing executive output and source/uncertainty ledger, explain what each material claim or measure is, what it means, how it works, why it matters commercially and the justified next question as relevant. Preserve exact units, dates, legal/reporting scope, accounting basis, provenance, measurement status, contradictions and unknowns. Expand unexplained jargon; label concepts and hypotheses; do not infer cross-perimeter comparisons, buying intent, deployed capability or certified completeness. Tie each material proposed presentation element to exact eligible source and claim identity for recipient review. State whether human acceptance actually occurred; do not claim it from generated prose or automated validation. No change to in-flight missions, canonical object fields, Source rights, admission, progressive assurance or publication authority.
+
 ## Core doctrine
 
 - Evidence proves change.

@@ -92,12 +92,13 @@ def _industry_record(industry, rows):
             lcr = _metric(r, 'September 2026 liquidity coverage, three-month moving average', '%')
             previous = _metric(r, 'Q2 2026 underlying RoTE', '%')
             current = _metric(r, 'Q3 2026 underlying RoTE', '%')
+            from .mundara_human_understanding import percentage_point_reading
             title = 'Major banks remain resilient. Returns eased.' if current < previous else 'Major-bank capital, liquidity and returns'
             return Overview(title, 'Capital and liquidity protect continuity; returns measure how effectively equity is employed.',
                 ((_format(cet1,'%'),'CET1 capital ratio','Q3 2026'), (_format(lcr,'%'),'Liquidity coverage','September 2026 · 3-month average'),
                  (_format(current,'%'),'Underlying return on tangible equity','Q3 2026')),
                 'Bank of England major UK bank cohort, including overseas businesses. Not all UK banks or domestic banking alone.',
-                _proof(r), _bars('Returns on tangible equity', 'Same major-bank cohort · quarterly underlying RoTE',
+                _proof(r), _bars('Returns on tangible equity', 'Same major-bank cohort · quarterly underlying return on tangible equity (RoTE). '+percentage_point_reading(previous,current)+' This measures reported profitability, not the cause of the change',
                                   (('Q2 2026',previous),('Q3 2026',current)), '%'),
                 (('Underlying return on tangible equity', f'Q2 2026: {_format(previous,"%")} on the same reported cohort basis.'),))
         if industry == 'central-government':
