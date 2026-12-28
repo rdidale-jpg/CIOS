@@ -1,0 +1,3986 @@
+{
+  "as_of": "2026-12-28",
+  "run_index": 11,
+  "wave": 7,
+  "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "expected_parent": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+  "counts": {
+    "wave06_prior_observations": 81,
+    "wave06_prior_capture_rows": 84,
+    "wave06_prior_adapter_trace_rows": 24,
+    "trace_rows": 122,
+    "unique_exact_pairs": 100,
+    "current_exact_pairs": 12,
+    "superseded_exact_pairs": 0,
+    "noncurrent_or_unlisted_pairs": 88,
+    "claim_relationship_pointers": 122,
+    "legacy_indexed_records": 527,
+    "staging_candidates_inspected": 647,
+    "all_bundled_lifecycle_rows_checked": 304,
+    "bundled_states": {
+      "current": 301,
+      "superseded": 3
+    },
+    "p70_total_reviewed": 346,
+    "p70_relevant_dispositions": 0
+  },
+  "authority_artifact_refs": [
+    {
+      "n": "contract",
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "match": true
+    },
+    {
+      "n": "standard",
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "match": true
+    },
+    {
+      "n": "doctrine",
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "match": true
+    },
+    {
+      "n": "root",
+      "path": "README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "match": true
+    },
+    {
+      "n": "AI",
+      "path": "CIOS-AI.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ce768853335c2e8edb15f1d6077e767353487486",
+      "match": true
+    },
+    {
+      "n": "authority",
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "match": true
+    },
+    {
+      "n": "schedules",
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "match": true
+    },
+    {
+      "n": "models",
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "match": true
+    },
+    {
+      "n": "tech",
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "match": true
+    },
+    {
+      "n": "factual",
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "match": true
+    },
+    {
+      "n": "experience",
+      "path": "docs/product/flora-experience/FLORA-Experience-Contract-v1.0.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "0d99bf4ff6d25b066c2b7d7eccc6e63f745c5419",
+      "match": true
+    },
+    {
+      "n": "delivery",
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "6190395335c1f5c2bdce44c6396785131a7b8dc0",
+      "match": true
+    },
+    {
+      "n": "presentation",
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "match": true
+    },
+    {
+      "n": "lloyds",
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "match": true
+    },
+    {
+      "n": "sourcepolicy",
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "match": true
+    },
+    {
+      "n": "lifecycle",
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "07bd044c49d41105fc21cc440cb21fd0f93f9e50",
+      "match": true
+    },
+    {
+      "n": "p58",
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "match": true
+    },
+    {
+      "n": "p59doc",
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "match": true
+    },
+    {
+      "n": "revisions",
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "match": true
+    },
+    {
+      "n": "p59",
+      "path": "cios/applications/flora/mundara_p59_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "efef18af3f9c3a1398a7513407d56ef81dfbd2c6",
+      "match": true
+    },
+    {
+      "n": "p62doc",
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "match": true
+    },
+    {
+      "n": "p58doc",
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "match": true
+    },
+    {
+      "n": "p6doc",
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "match": true
+    },
+    {
+      "n": "p61doc",
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "match": true
+    },
+    {
+      "n": "p62audit",
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "match": true
+    },
+    {
+      "n": "p6evidence",
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "match": true
+    },
+    {
+      "n": "p6tax",
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c15ff1ed4198472408304d59c5f6052c0362ae02",
+      "match": true
+    },
+    {
+      "n": "p61e",
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "match": true
+    },
+    {
+      "n": "p61evidence",
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "match": true
+    },
+    {
+      "n": "p6enterprise",
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "18669d9c2da9d1c4aec158f066156b7c53ce396c",
+      "match": true
+    },
+    {
+      "n": "r2",
+      "path": "cios/applications/flora/mundara_r2.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "3933b6993f68d74a4989ab97a85dbdbda224821f",
+      "match": true
+    },
+    {
+      "n": "r2economics",
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "match": true
+    },
+    {
+      "n": "r2customers",
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "match": true
+    },
+    {
+      "n": "r2services",
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "match": true
+    },
+    {
+      "n": "r2platforms",
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "match": true
+    },
+    {
+      "n": "btref",
+      "path": "docs/Architecture/BT_Factual_Digital_Twin_v0.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "e587e473e6175b317edc8eb67ac33d8fd7c994de",
+      "match": true
+    },
+    {
+      "n": "telgap",
+      "path": "docs/industry-twins/TEL-001_UK-Telecoms-Twin_Wave5-Corrected-Research-Gap-and-Enrichment-Brief.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "9fe0c8d972a8f6098581f892cd6f1430e4f6b340",
+      "match": true
+    },
+    {
+      "n": "p71",
+      "path": "docs/flora-runtime/mundara-p71/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "186a673d968f5c082d0d097b65b8053c34d2cb3c",
+      "match": true
+    },
+    {
+      "n": "teltrace",
+      "path": "docs/industry-twins/TEL-001-runtime-candidate-inventory.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c6c03f89f49b101075e57d934b5dd0a87a055db2",
+      "match": true
+    },
+    {
+      "n": "p70",
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "match": true
+    },
+    {
+      "n": "telowner",
+      "path": "docs/industry-twins/TEL-001_OWNER_ASSESSMENT_BOUNDARY.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "009fe9bc7abc7bcc995bfe2d8e3c20ef80ce1232",
+      "match": true
+    },
+    {
+      "n": "p72",
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "e2c38941dccc40f119c74cff265cfcad080f40a8",
+      "sha": "cadbc2776a4c3d1cb6914e05ee391e4ec389b15e",
+      "match": true
+    },
+    {
+      "n": "telsix",
+      "path": "docs/operations/flora/TEL-001-Six-Enterprise-Executive-Intelligence-Quality-Pass.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "d098bb76d7b7c104afe4478ad2159642986ff355",
+      "match": true
+    },
+    {
+      "n": "telcoverage",
+      "path": "docs/operations/flora/TEL-001-Enterprise-Intelligence-Coverage-and-Decision-Value-Assessment.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "a47f22f7184ee8427203bd8bbce32de78e586c2b",
+      "match": true
+    },
+    {
+      "n": "p72csv",
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "e2c38941dccc40f119c74cff265cfcad080f40a8",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "match": true
+    },
+    {
+      "n": "README.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "b7438ca7134b2a5e95518f8b6033bdd08d9b8060",
+      "match": true
+    },
+    {
+      "n": "p73",
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-economic-reconciliation.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-economic-reconciliation.json",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "213c8f9275aa3dd74ddca0538fc9c6f86b3ef9d2",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-economic-handoff.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-economic-handoff.md",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "d1e4f8576cc44feb7f24e8e855d1c14f21bfc5cc",
+      "match": true
+    },
+    {
+      "n": "wave-register.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "84ff0684e112246a27c064164a23e3f411d791d3",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-handover.md",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-handover.md",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "9d88e8399fca8b24a96715945c671b00dd5046db",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-enterprise-gaps.json",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "20e89a720620e17349ea5d510f40db51d363d5b2",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-source-manifest.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-source-manifest.json",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "30aa04c22d8f6f81ba7f8d780220ff76b3965d19",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-observations.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-observations.json",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "d97e5b1cbb46bf91eb2fdd33d75b2a28fc4b97fc",
+      "match": true
+    },
+    {
+      "n": "2026-12-27-wave-06-telecommunications-retained-inventory.json",
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-wave-06-telecommunications-retained-inventory.json",
+      "ref": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+      "sha": "5126c2befc866d2dce7d1b90841b1af60b8c82ba",
+      "match": true
+    },
+    {
+      "n": "arch",
+      "path": "ARCHITECTURE.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "match": true
+    },
+    {
+      "n": "researchguide",
+      "path": "architecture/research/Commercial-Digital-Twin-Research-Agent-Guide.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "2fe098b72fba77dd3a5c92506b7ba8165d70f633",
+      "match": true
+    },
+    {
+      "n": "breadth",
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "match": true
+    },
+    {
+      "n": "r22",
+      "path": "cios/applications/flora/mundara_r22.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "f0a2e336df64bba67815fdd43d489eb7853a15d4",
+      "match": true
+    },
+    {
+      "n": "p510",
+      "path": "cios/applications/flora/mundara_p510_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "b4747db072ccec19fc51e9f0dfb1f6171ffc15e8",
+      "match": true
+    },
+    {
+      "n": "p510doc",
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "match": true
+    },
+    {
+      "n": "public",
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "match": true
+    },
+    {
+      "n": "p71coverage",
+      "path": "cios/applications/flora/mundara_p71_coverage.py",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "486416b3bb501bbe1b58dd5f8b355160321f9345",
+      "match": true
+    },
+    {
+      "n": "p71trace",
+      "path": "docs/flora-runtime/mundara-p71/calibration-trace.json",
+      "ref": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "sha": "d846eabf49d6bce9ce85ee8f736f2eaeb0f97896",
+      "match": true
+    }
+  ],
+  "P6_P7_context": {
+    "pr808": "merged; main authoritative",
+    "pr816": "unmerged draft, planning only",
+    "pr817": "unmerged draft, planning only",
+    "P70_scope": "346 adjudication rows across waves 2–5, no wave6 automatic claim review; exact document identity is not claim equivalence",
+    "benchmarks": "Lloyds/easyJet references read; BT Group detailed six topics in P7.2 draft audit; VodafoneThree and CityFibre existing Technology-located native routes focused only; Telecom economic ecosystem crosslink, no route migration or maturity changes"
+  },
+  "source_trace_rows": [
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtown",
+      "url": "https://www.vodafonethree.com/vodafone-to-take-full-ownership-of-vodafonethree/",
+      "sha256": "aefa5e22269147742aad99cc2ea53d7b66d95df3f159f12c6ab1917fc6c51d5a",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-05-05",
+      "scope": "UK ownership proposal",
+      "retrieved_at": "2026-12-27T20:02:08.486701+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtbrief",
+      "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafonethree-investor-briefing",
+      "sha256": "02b66c655f3c4ec5c2d41b63b2b0651c3a8eb13a8fff4c8d7ce6ac038e11c954",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:08.487123+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtsec",
+      "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426008837/a0757y.htm",
+      "sha256": "e4f59d234dc25295227c4686c5acdfa6a1f92380973550af8c04950daeb239f8",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:08.487497+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vth1",
+      "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+      "sha256": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-11-10",
+      "scope": "UK segment; not UK legal subsidiary statements",
+      "retrieved_at": "2026-12-27T20:02:08.487831+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtq4",
+      "url": "https://www.vodafonethree.com/q4-financial-results/",
+      "sha256": "a498c940ac7687020a8a47e3cd5a1a6def701fd82aed4ce8addb3c07394e7ea3",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-05 (day not verified)",
+      "scope": "UK segment",
+      "retrieved_at": "2026-12-27T20:02:08.488343+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtmocn",
+      "url": "https://www.vodafonethree.com/world-first-network-upgrade-emocn/",
+      "sha256": "4d8fdfc98931447dae2305a629ce1ac7fc90ea8d44f38a89831d65621f79f824",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-05-26",
+      "scope": "combined UK network",
+      "retrieved_at": "2026-12-27T20:02:08.488561+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtcore",
+      "url": "https://www.vodafonethree.com/ericsson-rollout-begins-5g-core-network/",
+      "sha256": "deb94a1d8799682a604f16c08962dfc2be0343a4b81aba35de117c723e04a073",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-09-17",
+      "scope": "UK mobile core",
+      "retrieved_at": "2026-12-27T20:02:08.488947+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtdeal",
+      "url": "https://www.vodafonethree.com/multibillion-pound-investment-deals-signed-to-build-uk-best-network/",
+      "sha256": "e70e1d7002fd8999df1100bc3423b3d5911413c732feb2eb20b4b40a50ba0f72",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2025-09-22",
+      "scope": "two supplier contracts combined; UK network",
+      "retrieved_at": "2026-12-27T20:02:08.489132+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtnokia",
+      "url": "https://www.vodafonethree.com/nokia-trial-ai-ran-nvidia-platform/",
+      "sha256": "a594e6970001a8f03b8b755168c3b06a9ca5864fcc8d470eaff499f42e12ddb9",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-11-18",
+      "scope": "UK trial; no rollout inference",
+      "retrieved_at": "2026-12-27T20:02:08.489474+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtradio",
+      "url": "https://www.vodafonethree.com/rollout-ericsson-ai-ready-massive-mimo-radio-london/",
+      "sha256": "a8314a4697b3dcad10b238af827729a43a10c018b06c13f0868a3fa98d5d096c",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-11-04",
+      "scope": "London",
+      "retrieved_at": "2026-12-27T20:02:08.489839+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtsite",
+      "url": "https://www.vodafonethree.com/next-generation-5g-manchesters-co-op-live/",
+      "sha256": "6997a86b9770dc4211404fc764bb27ac838c153d7315ab7c22d92a692df046db",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:11.035454+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtbriefpdf",
+      "url": "https://sharestudio-20-prod-assets.world-television.com/67063c8d282eac2b89515cf1/6a567a009ae410741f61cc54/6a568eb0c150521be2b379a2/resource/resource_6ac762398adb1d266ecaa0a4_VodafoneThree%20Investor%20Briefing.pdf",
+      "sha256": "397f82d66986d5f5f3a9ce995db4cbdfd7e19f85d77ae5aa03ac40aca4bfaf69",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-08",
+      "scope": "VodafoneThree UK; management targets",
+      "retrieved_at": "2026-12-27T20:02:11.169204+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfh1",
+      "url": "https://cityfibre.com/news/cityfibre-delivering-strong-underlying-performance-as-it-moves-to-strengthen-its-capital-structure-and-prepares-for-acquisition-drive-2",
+      "sha256": "b4e44678b77661cdb2c455cf4342579c91c84a1062bbf3e13cb593c794be2690",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-06",
+      "scope": "CityFibre management update; unaudited",
+      "retrieved_at": "2026-12-27T20:02:11.822687+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cffy",
+      "url": "https://cityfibre.com/news/cityfibre-delivers-record-performance-in-2025",
+      "sha256": "e17a0fac9d7b7c5e4d086485583497ee5b489157029ec007ee66c3995c6891f4",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-01-22",
+      "scope": "issuer preliminary KPI statement",
+      "retrieved_at": "2026-12-27T20:02:11.856653+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfacc",
+      "url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-04-30",
+      "scope": "CFIH consolidated group, company 08772997",
+      "retrieved_at": "2026-12-27T20:02:11.858767+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cffund",
+      "url": "https://cityfibre.com/news/cityfibre-agrees-2-3bn-in-new-financing-round-in-major-investment-in-uk-digital-infrastructure",
+      "sha256": "b7839866bdbef7367567ed053ffe9b7586c2caca423710a9947c4db8e1f95056",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:11.876874+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfenta",
+      "url": "https://cityfibre.com/news/cityfibre-agrees-strategic-sale-of-entanet-and-new-wholesale-partnership",
+      "sha256": "9cf10ab62550e7da2edde95a4f942585dc81cd9459906504fa51cbe8b91f3694",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-07-01",
+      "scope": "CityFibre/Entanet; subject to approvals",
+      "retrieved_at": "2026-12-27T20:02:11.889790+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cflead",
+      "url": "https://cityfibre.com/about-us/management-team",
+      "sha256": "a103112bff66af98448560469cc391418443c2e3ceca9b01899bbb9d68a256db",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:11.892053+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "bt",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "sha256": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled-current original; approved retained observation scope only; new extraction candidate; live effective lifecycle unverified",
+      "date": "2026-11-05",
+      "scope": "continuing operations group and management CFUs",
+      "retrieved_at": "2026-12-27T20:02:11.895293+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "bty",
+      "url": "https://www.bt.com/about/annual-reports/2026summary/assets/files/BT-Annual-Report-2026.pdf",
+      "sha256": "2fe9c67471470d43f952b07f2fe530b72c2bab8f7a4c978bec6ce31ce8afb0bc",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:11.903282+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "btbuy",
+      "url": "https://newsroom.bt.com/bt-group-has-acquired-talktalk-and-platformx-ensuring-continuity-of-service-for-millions-of-customers/",
+      "sha256": "ee710ffedb5e83c512e1ee861f9e20d6ac38b010e1c732652f81eef07e3b2ee6",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-05",
+      "scope": "combined acquired businesses",
+      "retrieved_at": "2026-12-27T20:02:12.050512+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "btapproval",
+      "url": "https://newsroom.bt.com/bt-group-welcomes-secretary-of-states-approval-of-talktalk-and-platformx-acquisition",
+      "sha256": "ed767a24dff8b60d0d2c970bfe2caf7b6e0a6d19222aff8cdf9dc7176b774751",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-12-16",
+      "scope": "BT acquired businesses",
+      "retrieved_at": "2026-12-27T20:02:14.002360+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "orc",
+      "url": "https://www.openreach.com/about/our-company/annual-review-and-reports",
+      "sha256": "b5f0339eb8df82767a3022e05ae56cff98427f9350c66691dd61ead5aea001ed",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:14.007201+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vm",
+      "url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "sha256": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-11-03",
+      "scope": "VMO2 consolidated; adjusted Daisy comparability separately",
+      "retrieved_at": "2026-12-27T20:02:14.030193+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vmbond",
+      "url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/08/VMED-O2-Quarterly-Bond-Report-Q2-2026.pdf",
+      "sha256": "2e3fd2e571a7698aa7412734685716f858af08bd481e7ca80237ccdc88b7a92e",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-08 (day not verified)",
+      "scope": "VMED O2 group; JV arrangements",
+      "retrieved_at": "2026-12-27T20:02:14.038095+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vmq3",
+      "url": "https://news.virginmediao2.co.uk/2026-financial-results/q3/",
+      "sha256": "7b0b7ce0d97581f42c8edae3da5dac31229eda2de424421d11761f27281f8ebe",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:14.074110+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cellacc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05153745/filing-history/MzUyMDMwODM4NWFkaXF6a2N4/document",
+      "sha256": "a75d5d37ea658833987230ec8a13ff01736ce717fca705e99d7ec9815bdf5d66",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026 (approval/filing day unverified)",
+      "scope": "UK Limited and subsidiaries; company 05153745",
+      "retrieved_at": "2026-12-27T20:02:14.086249+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cell",
+      "url": "https://www.cellnex.com/gb-en/technology/tis/",
+      "sha256": "d77de5a1de322d0b8738ebead35eedaa8d80a506700d73fbec2b36cd93acd4de",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "undated; retrieved 2026-12-27",
+      "scope": "UK tower/neutral-host role",
+      "retrieved_at": "2026-12-27T20:02:14.579366+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cellrail",
+      "url": "https://www.cellnex.com/gb-en/news/o2-and-cellnex-sign-agreement-to-end-brighton-main-line-not-spots-for-300000-daily-passengers/",
+      "sha256": "4cccc55b67b60b90dda49f91c75775d8bed88f6db4b904f3073800e51b3c837e",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-06-15",
+      "scope": "Brighton corridor; users not measured",
+      "retrieved_at": "2026-12-27T20:02:14.892788+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "corner",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/08087551/filing-history/MzU0NDUxODkwNGFkaXF6a2N4/document",
+      "sha256": "bc683702e1d990632c5a78302efb14bc01bb404c6bbadd09f9492a855a985cfa",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026 (approval/filing day unverified)",
+      "scope": "legal company 08087551",
+      "retrieved_at": "2026-12-27T20:02:14.900912+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cellgroup",
+      "url": "https://www.cellnex.com/app/uploads/2026/03/Informe-Anual-Integrado-2025_EN_Optimized.pdf",
+      "sha256": "2135c6dae21147cbe6bc6b65f4d401c3b367745002b235467625049f45abfcb9",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:15.887750+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "nexproposal",
+      "url": "https://www.nexfibre.co.uk/netomnia-news/",
+      "sha256": "5d1517c25404b668dafb2b35fe40dba8c63a1de8ebea4d3a5d138c8488fda2bf",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-02-18",
+      "scope": "nexfibre/Substantial proposal, NOT completed",
+      "retrieved_at": "2026-12-27T20:02:15.943072+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "nexlead",
+      "url": "https://www.nexfibre.co.uk/nexfibre-appoints-ses-indy-as-chief-commercial-officer/",
+      "sha256": "b8cb94f6aa5d4dc9493cd19e4544dc44fcdc8d86b02ee86c9e09dc4abd86535f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-07-09",
+      "scope": "nexfibre management",
+      "retrieved_at": "2026-12-27T20:02:16.126198+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "nexnetwork",
+      "url": "https://www.nexfibre.co.uk/our-network-2/",
+      "sha256": "d3cfcfc472a998c0976961cbc53fe004f46a59eebc99482d984e0ec0535cce70",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:16.457608+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "nexq4",
+      "url": "https://www.nexfibre.co.uk/wp-content/uploads/2026/02/nexfibre-Q425-coverage-update-web.pdf",
+      "sha256": "313bc806fdcbd0dad64758e14f1ef7c11e7938229ca7f6cc51d290cf131d3ced",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-02 (day not printed/verified)",
+      "scope": "nexfibre network only",
+      "retrieved_at": "2026-12-27T20:02:16.627321+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmanex",
+      "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry",
+      "sha256": "4571cdda7638540827105a03eeb471ec5548b7185dd15a8187a5b0b386f7049a",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:16.672887+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmanexfinal",
+      "url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+      "sha256": "59ed7815e57908994bad239cbce4dcabcfed5f39d2c3f4c303c5c3bbb18b52fe",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-12-14",
+      "scope": "UK wholesale broadband merger",
+      "retrieved_at": "2026-12-27T20:02:16.881071+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmanexnews",
+      "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
+      "sha256": "d64ca9acf485a06f2a8a27a031904fb8bee6436585ad17fa5d12ffb4b8eb8988",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:17.728405+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmabt",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
+      "sha256": "f7547c5efff633aef57896fc6e2d4e6b52f1d7f125207ebe200e09526caff5ef",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:17.814568+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "pxcCEO",
+      "url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+      "sha256": "4d8b21482b6f854392a459d07ff8e7d77111079c5177917ca328cc7d5ba3baa3",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-12-16",
+      "scope": "PXC wholesale brand",
+      "retrieved_at": "2026-12-27T20:02:17.850437+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "pxcportal",
+      "url": "https://www.pxc.co.uk/insights/your-supercharged-1portal-is-here",
+      "sha256": "e10cfd9f00311dbc02926080b0ea06e6697a60a60334477e85a59e532659c986",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-04-13",
+      "scope": "PXC wholesale ordering/management",
+      "retrieved_at": "2026-12-27T20:02:18.056661+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "pxccf",
+      "url": "https://www.pxc.co.uk/news/pxc-launches-cityfibre-business-fttp-powering-the-future-of-business",
+      "sha256": "79668af01bd3855dc20ddc6177c0f1e9cca26cd1bee15827ef5a3ab698e65dbb",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2025-12-17",
+      "scope": "PXC and CityFibre business customers",
+      "retrieved_at": "2026-12-27T20:02:18.512966+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "hyp",
+      "url": "https://www.hyperoptic.com/press/2026/delivers-strong-growth-as-network-reaches-two-million-homes",
+      "sha256": "2f37896aeb9f303930ccaf9bd95f57342639f3bc515bf192606235067d8f4b4b",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-07-24",
+      "scope": "Hyperoptic network and management targets",
+      "retrieved_at": "2026-12-27T20:02:18.544747+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "hypacc",
+      "url": "https://www.hyperoptic.com/wp-content/uploads/2026/09/Hyperoptic-Limited-2025-Final-signed.pdf",
+      "sha256": "48510e09cbde2abd19247e004acf22132a7516e949891501758717daf74df41e",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-06-26 (board approval; PDF posted September)",
+      "scope": "company 07222543, company reporting basis",
+      "retrieved_at": "2026-12-27T20:02:18.561176+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "comm",
+      "url": "https://communityfibre.co.uk/press/community-fibre-publishes-financial-results-for-2025-and-trading-update-for-q1-2026",
+      "sha256": "6925141d6974d5bf155895ed2e75f7f1eb53c549e1c2e4cc01c763b7f7ed51be",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-05-21",
+      "scope": "issuer disclosure; not independently audited capture",
+      "retrieved_at": "2026-12-27T20:02:18.807184+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ofcomCN",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026",
+      "sha256": "5e07836eb71a00b4360aef139a1315a196545b72380f0ff319e7ec272713395b",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:18.943273+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ofcomN",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/nations-reports-2026",
+      "sha256": "4c85a6a4c5808f1723609e5c213392832a3c4476c8a34552532f3ff069aaa198",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:19.969387+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ofcomPDF",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/infrastructure-research/connected-nations-2026/connected-nations-uk-report-2026.pdf?v=429138",
+      "sha256": "b636e25c42c0ebbfd24e969c18dbcb92b1746cf0283a31cf2288edaf17180519",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "held; query-bearing locator; owner review; no admission",
+      "date": "2026-12-01",
+      "scope": "UK; query-bearing original locator remains held",
+      "retrieved_at": "2026-12-27T20:02:20.033777+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ofcomTMD",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/telecommunications-market-data-update",
+      "sha256": "d07642daacea09f1f87bbb415057787052b48876471f581d6b41f9d0c4be836b",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-14",
+      "scope": "UK reported telecommunications market; metric-specific coverage",
+      "retrieved_at": "2026-12-27T20:02:20.063615+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ofcomTMDpdf",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/telecoms-research/telecoms-data-updates/telecommunications-market-data/telecommunications-market-data-update-q1-2026.pdf?v=422842",
+      "sha256": "c0d5d3d2a962c6dec60c6cf6b4804021624ec7205245a1573b2e6b43645070f1",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "held; query-bearing locator; owner review; no admission",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:20.270438+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "nokiavt",
+      "url": "https://www.nokia.com/newsroom/nokia-wins-significant-5g-deal-with-vodafonethree/",
+      "sha256": "e6d940d969148d556f3e94ce1febeaa3a2c578fbe74f2f3fbe8cd5c359ae2b5f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:20.376155+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ericvt",
+      "url": "https://www.ericsson.com/en/press-releases/2025/9/ericsson-to-power-the-majority-of-vodafonethrees-next-generation-uk-network-in-sek-12-5-billion-partnership",
+      "sha256": "4e3767e10bd0909c8ce44b61d43ee5c0557503d5edcf02ddca7bbbf895c9ee96",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "attempt only; unavailable",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:20.553779+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "ericvm",
+      "url": "https://www.ericsson.com/en/press-releases/2026/3/ericsson-to-power-majority-of-virgin-media-o2s-uk-ran-network-through-major-partnership-extension",
+      "sha256": "dee2d0a35c4ebca0fedcff56a43aeff6629303eba27d4c1fcfec907148c80055",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "attempt only; unavailable",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:20.597737+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "nokiabt",
+      "url": "https://www.nokia.com/newsroom/bt-and-nokia-expand-strategic-partnership-to-boost-network-capacity-and-performance/",
+      "sha256": "ac895e228b23dd71a69ca074ee5b38b090699adf5d0dfab79dbce189a88b4d2d",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:02:20.613736+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "giffacc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history/MzQ3MjcxMjUyNmFkaXF6a2N4/document",
+      "sha256": "df3cb22f8336085941e1dd09c8bc593a401572f38a4031faffe21b06a603783f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:12.156750+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "giff",
+      "url": "https://www.giffgaff.com/about-us",
+      "sha256": "709ffca7de4a08ba10c1255a9ddbee4f8cb00e88dcd5651dea5ea9f29bba1f82",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "undated; retrieved 2026-12-27",
+      "scope": "brand/MVNO role",
+      "retrieved_at": "2026-12-27T20:03:12.157153+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "giffco",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history",
+      "sha256": "f04843c94003d3ea8dcb9ca7da889179aa2be06b73fbd4b709ae7b6362699c2d",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:12.157449+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfsky",
+      "url": "https://cityfibre.com/news/sky-and-cityfibre-sign-partnership-to-bring-sky-full-fibre-broadband-to-the-cityfibre-network",
+      "sha256": "b10395a50aac7a5d62dcebef8b907def242e5741c5f008c9cbf4e56e6df78756",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:12.157953+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfsky5",
+      "url": "https://cityfibre.com/news/sky-becomes-uks-fastest-major-broadband-provider-with-launch-of-new-5-gbps-full-fibre-speed-and-wifi-7-hub",
+      "sha256": "9d012e2b35be5a8db4e0ef229ed6584a547dbf779dc5e3ba8af4687060b8856c",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2025-07-09",
+      "scope": "Sky service on CityFibre footprint",
+      "retrieved_at": "2026-12-27T20:03:12.158352+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfconn",
+      "url": "https://cityfibre.com/news/cityfibre-acquires-connexins-full-fibre-infrastructure-in-strategic-agreement",
+      "sha256": "f26c69b82a2ffac0df60f626243a0d01a86c955aed6d42da9957e2c5475f6318",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:12.158571+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cf8",
+      "url": "https://cityfibre.com/news/cityfibre-launches-8-5gbps-across-uks-largest-wholesale-multi-gig-network",
+      "sha256": "a2a9fbe6b3d25b16a01988f9d8010a92df6cebac9a586d6a56ac4901b201f789",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-03-31",
+      "scope": "UK CityFibre network product",
+      "retrieved_at": "2026-12-27T20:03:12.159350+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmaVT",
+      "url": "https://www.gov.uk/cma-cases/vodafone-slash-ck-hutchison-jv-merger-inquiry",
+      "sha256": "836b4e25e0ac34c83feae3b7125a31c875d327e8b44ef8b4d08561ab088b78ab",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:12.159904+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmaVTvariation",
+      "url": "https://www.gov.uk/government/publications/merger-between-hutchison-3g-uk-holdings-limited-and-vodafone-limited-notice-of-final-order/acquisition-of-ck-hutchisons-49-stake-in-vodafone-three-holdings-limited-by-vodafone-group-plc-notice-of-final-order-variation",
+      "sha256": "3e25e27c4c24c5e71dd4032144294b88946c72d15f56b1ae0d11c7332704cdbe",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:12.160359+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmaVTannual",
+      "url": "https://assets.publishing.service.gov.uk/media/6abb86324b347e3c7c99e917/Annual_Progress_Report_Year_1.pdf",
+      "sha256": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-06-26",
+      "scope": "UK progress against commitments; operator submission",
+      "retrieved_at": "2026-12-27T20:03:12.160824+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cmaVTclear",
+      "url": "https://www.gov.uk/government/news/cma-clears-vodafone-three-merger-subject-to-legally-binding-commitments",
+      "sha256": "d995762a7dc4895a2885570f95cac3f76a829a6f45582d9e3131117b9142d5cc",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2024-12-05",
+      "scope": "Vodafone/Three UK merger",
+      "retrieved_at": "2026-12-27T20:03:14.408938+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "orreg",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/statement-promoting-competition-and-investment-in-fibre-networks-telecoms-access-review-2026-31",
+      "sha256": "9aae694e151b635eacda6085226f8eead1330a222d7a093a858be2c1019b4135",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-03-17 (amended 2026-05-13)",
+      "scope": "UK fixed-access wholesale regulation",
+      "retrieved_at": "2026-12-27T20:03:14.705433+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "bdcf",
+      "url": "https://www.gov.uk/guidance/project-gigabit-network-build-contract-bedfordshire-northamptonshire-and-milton-keynes",
+      "sha256": "a28a7465bad560bdc0fcc815b01cc2d36eeacc11cfd81ccc0e0a027495587857",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-23 (page update)",
+      "scope": "specific local intervention",
+      "retrieved_at": "2026-12-27T20:03:14.729149+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "bdor",
+      "url": "https://www.gov.uk/guidance/project-gigabit-framework-agreement-openreach",
+      "sha256": "121b1aeed65c2d8e15588d68874fa7a5e562655c90f477f462363484f7fa9257",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:14.782615+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "btgov",
+      "url": "https://www.gov.uk/government/news/dcms-secretary-of-state-clears-bt-talktalk-deal-to-protect-lives-and-vital-services",
+      "sha256": "1e909789d76748b3e515315e09917ff05ac3d95190902165222aa3448673f783",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-12-16",
+      "scope": "UK acquisition decision",
+      "retrieved_at": "2026-12-27T20:03:14.783713+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "btcase",
+      "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry",
+      "sha256": "735f6c1eeb6cef7dc266c904fefb193437a4f020dcbec185e694364bdb118bf4",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:14.890760+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "btletter",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2232a6151adcdc01d0c876/_REDACTED__FINAL_Decision_Letter_for_publication_Redacted.pdf",
+      "sha256": "ce70238d7110321934ffc08f8cc25d4101c4fd94a75094cd4c23e9fa9183965a",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:16.422299+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "altnets",
+      "url": "https://inca.coop/state-of-the-altnets-2026/",
+      "sha256": "783b19391155c8fb429d231d9eb8b048cb6beebc72089d80393d300aa9514a0b",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:16.443533+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "onskzz5",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/kzz5/wgdp",
+      "sha256": "92647161e077485e2e2925a9ba24a534874a9ac081fc0a3a27e9e2b572338c48",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "attempt only; unavailable",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:03:17.240790+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "giff25",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history/MzUzMjk1MjQyOWFkaXF6a2N4/document",
+      "sha256": "d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-07-23 (filing)",
+      "scope": "legal company 04196996; continuing operations",
+      "retrieved_at": "2026-12-27T20:04:15.443111+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "onskzz5_exact",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+      "sha256": "0927b54a51c468b422c429f4f7638905ec34002311d496ee07a6328996ce011f",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-15",
+      "scope": "UK SIC 61; parts per thousand total GVA weighting",
+      "retrieved_at": "2026-12-27T20:04:15.443600+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "onsl4pp",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+      "sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-10-15",
+      "scope": "UK total; parts per thousand",
+      "retrieved_at": "2026-12-27T20:04:15.444412+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfCMA",
+      "url": "https://cityfibre.com/news/cityfibres-response-to-competition-and-markets-authority-decision-to-block-nexfibre-substantial-merger",
+      "sha256": "cf17dd39dd432960be80e53eefb1de7018647311497f8d1adf49462aa1331e57",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:04:15.444989+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "oracc",
+      "url": "https://www.openreach.com/content/dam/openreach/openreach-dam-files/new-dam-(not-in-use-yet)/documents/regulatory-compliance/Openreach-Limited-annual-Accounts-2026-online.pdf",
+      "sha256": "ac16a1cb3c095e68738207440d2f57bf5932041ca4c32a2c9cf108b703dc283c",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-11-23 (board approval)",
+      "scope": "Openreach Limited legal agency entity, not Openreach CFU",
+      "retrieved_at": "2026-12-27T20:05:49.500261+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtcomplete",
+      "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-takes-full-ownership-of-vodafonethree",
+      "sha256": "b11bed487ee2e681505e71941be83536c3e89e09cba81ce2be71599828250dea",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-07-30",
+      "scope": "UK merged entity ownership",
+      "retrieved_at": "2026-12-27T20:05:49.520804+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtran",
+      "url": "https://news.virginmediao2.co.uk/virgin-media-o2-accelerates-its-mobile-transformation-plan-with-major-network-modernisation-deals/",
+      "sha256": "a60913f24092aff89c49b460b63779cfecead55e79892b70cdf1828e06601ddb",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-03-31",
+      "scope": "UK mobile network; combined agreements",
+      "retrieved_at": "2026-12-27T20:05:49.528765+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "wro",
+      "url": "https://www.vodafonethree.com/wholesale-reference-offer/",
+      "sha256": "bbffa528181b307419d05c491a5ebbcecab98a61c4fbc7517309e70edd13380c",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:05:49.544804+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cfmillion",
+      "url": "https://cityfibre.com/news/cityfibre-hits-one-million-connections-nationwide",
+      "sha256": "c4948d60958be7f74ffbd5f5e3b121675fee7eff57e2bdfe997325741cb562d3",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "2026-06-03",
+      "scope": "CityFibre connections",
+      "retrieved_at": "2026-12-27T20:05:49.549212+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "vtswitch",
+      "url": "https://www.vodafonethree.com/2g-switch-off/",
+      "sha256": "074d02407d2cddfb912187c674fb3b30c8282662e35b33f68cafde19ac5cdb26",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:05:49.549803+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 prior source manifest",
+      "id": "cflit",
+      "url": "https://cityfibre.com/news/cityfibre-completes-its-acquisition-of-lit-fibre",
+      "sha256": "8553795a27b9f9533c49030dbd98b278e23df95f58a4cbbe0234677233eef0f9",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "candidate/not admitted",
+      "date": "not verified; discovery only",
+      "scope": "discovery only",
+      "retrieved_at": "2026-12-27T20:05:49.550305+00:00",
+      "prior_locator_only": true
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_breadth.py",
+      "id": "r2-breadth-bt",
+      "url": "https://www.bt.com/about/bt/our-company/group-businesses",
+      "sha256": "cc7704e2bb4606abf850594fdfc895c480a4726915eb2d43ae2fe650b0918038",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-breadth-bt"
+      ],
+      "scope": "Undated page inspected 2026-12-14",
+      "date": ""
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_breadth.py",
+      "id": "r2-breadth-cityfibre",
+      "url": "https://cityfibre.com/about-us",
+      "sha256": "1c081d74ae8a9048752b153c47ddfdc35b914d14f3cfe466d977344e96c5212e",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-breadth-cityfibre"
+      ],
+      "scope": "Undated page inspected 2026-12-14",
+      "date": ""
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_breadth.py",
+      "id": "r2-breadth-ecosystem-cityfibre",
+      "url": "https://cityfibre.com/partners",
+      "sha256": "3466616baf922c1fb5757950dee8df2c3a8ba705d461d4f182cf5863a14de53c",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-breadth-ecosystem-cityfibre"
+      ],
+      "scope": "Original inspected 2026-12-14",
+      "date": ""
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_breadth.py",
+      "id": "r2-breadth-offer-bt",
+      "url": "https://business.bt.com/products/broadband/",
+      "sha256": "4bd21502762b6de9295641a6fb6792cea3f46c65446dd64977326d2afc7c5a14",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-breadth-offer-bt"
+      ],
+      "scope": "Original inspected 2026-12-14",
+      "date": ""
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_breadth.py",
+      "id": "r2-breadth-virgin-media-o2",
+      "url": "https://www.virginmediao2business.co.uk/about-us/",
+      "sha256": "670fbd60984dabf9b5673ffd46db9b464507cb65c460c7d0845301707a7604aa",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-breadth-virgin-media-o2"
+      ],
+      "scope": "Undated page inspected 2026-12-14",
+      "date": ""
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_breadth.py",
+      "id": "r2-breadth-vodafonethree",
+      "url": "https://www.vodafonethree.com/about/",
+      "sha256": "3db12dc49a245f14db0e401098bf8fba528d80d5c496b8198343255d3c14feb4",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-breadth-vodafonethree"
+      ],
+      "scope": "Undated page inspected 2026-12-14",
+      "date": ""
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_customers.py",
+      "id": "r2-customer-bt-servicenow",
+      "url": "https://newsroom.bt.com/bt-group-expands-strategic-relationship-with-servicenow-to-improve-customer-and-employee-experiences/",
+      "sha256": "326c27672c803ffe806beb174a60e1313dc7c2678cb80528fcd2bce2ff5f0b2b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-customer-bt-servicenow"
+      ],
+      "scope": "June 2024 customer announcement",
+      "date": "2024-06-20"
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_platforms.py",
+      "id": "r2-platform-msft-vodafone",
+      "url": "https://customers.microsoft.com/en-gb/story/1828935555184193958-vodafone-microsoft-365-copilot-telecommunications-en-united-kingdom",
+      "sha256": "3f32cf631dc99f2b03c5fbc8e7a8001275335131a1f832b8a177b83f1a3edf3c",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-platform-msft-vodafone-vodafone"
+      ],
+      "scope": "Date format on case not unambiguous; inspected case",
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_r2_platforms.py",
+      "id": "r2-platform-snow-vodafone",
+      "url": "https://www.servicenow.com/customers/vodafone.html",
+      "sha256": "e67864b527211e59232e1d4968c7c2b0ef6ac01cbc77ca64f73775064ec85ad5",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "r2-platform-snow-vodafone-case"
+      ],
+      "scope": "Undated customer case inspected",
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_p59_evidence.py",
+      "id": "p59-cellnex-uk",
+      "url": "https://www.cellnex.com/gb-en/technology/tis/",
+      "sha256": "b5cb73ce7ceafc22644bf65df32bb37fd5993a3beae2d4c6353e0de4086ac435",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "p59-cellnex-uk-host"
+      ],
+      "scope": "Undated portfolio inspected 26 December 2026",
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_p59_evidence.py",
+      "id": "p59-pxc",
+      "url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+      "sha256": "7ec416b322898d0f48d631ffb4ac9f8ed70f0f819fd62b41182e26100c99b9e9",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "p59-pxc-ownership"
+      ],
+      "scope": "December 2026 acquisition update",
+      "date": "2026-12-16"
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_p59_evidence.py",
+      "id": "p59-talktalk",
+      "url": "https://www.talktalk.co.uk/",
+      "sha256": "5fdcdbc5747f7c82dd81d9c2d8e9ba130c592b33a737887cbb9156f365fb0927",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "p59-talktalk-retail"
+      ],
+      "scope": "Undated service offer inspected 26 December 2026",
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_p510_evidence.py",
+      "id": "p510-giffgaff",
+      "url": "https://www.giffgaff.com/about-us",
+      "sha256": "c81d378c439439bc45fc45fbd9d40dca38d83a986f35ddf294f41d50d86f6aef",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "p510-giffgaff-role"
+      ],
+      "scope": "Public description inspected 2026-12-26",
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline mundara_p510_evidence.py",
+      "id": "p510-nexfibre",
+      "url": "https://www.nexfibre.co.uk/about-us/",
+      "sha256": "c2dfa885d4be3f7c9b2e76ac1c009d88e39ee53a4eba3b9dea0a225aa1ad458e",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+      "claim_ids": [
+        "p510-nexfibre-role"
+      ],
+      "scope": "Public description inspected 2026-12-26",
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-finance",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-finance"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-cash",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-cash"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-openreach",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-openreach"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-ee",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-ee"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-transformation",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-transformation"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-business",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-business"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-unit-ebitda",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-unit-ebitda"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-fy26-workforce",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-fy26-workforce"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-h127-service-revenue",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "sha256": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-h127-service-revenue"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "Wave06 retained adapter baseline P7 route/offline retained ref",
+      "id": "bt-business-ai-ops",
+      "url": "https://newsroom.bt.com/bt-business-collaborates-with-accenture-to-supercharge-ai-deployment/",
+      "sha256": "ab53a91919ca1c2436e54397750b23edd0df0a310f62bc3674730aca70cf7b4d",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "prior_status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+      "claim_ids": [
+        "bt-business-ai-ops"
+      ],
+      "scope": null,
+      "date": null
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-cityfibre",
+      "url": "https://cityfibre.com/about-us",
+      "sha256": "1c081d74ae8a9048752b153c47ddfdc35b914d14f3cfe466d977344e96c5212e",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "CityFibre",
+      "document_date": "",
+      "period": "Undated page inspected 2026-12-14",
+      "organisation_keys": [
+        "cityfibre"
+      ],
+      "claim_ids": [
+        "r2-breadth-cityfibre"
+      ]
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-vodafonethree",
+      "url": "https://www.vodafonethree.com/about/",
+      "sha256": "3db12dc49a245f14db0e401098bf8fba528d80d5c496b8198343255d3c14feb4",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "VodafoneThree",
+      "document_date": "",
+      "period": "Undated page inspected 2026-12-14",
+      "organisation_keys": [
+        "vodafonethree"
+      ],
+      "claim_ids": [
+        "r2-breadth-vodafonethree"
+      ]
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-virgin-media-o2",
+      "url": "https://www.virginmediao2business.co.uk/about-us/",
+      "sha256": "670fbd60984dabf9b5673ffd46db9b464507cb65c460c7d0845301707a7604aa",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "Virgin Media O2",
+      "document_date": "",
+      "period": "Undated page inspected 2026-12-14",
+      "organisation_keys": [
+        "virgin-media-o2"
+      ],
+      "claim_ids": [
+        "r2-breadth-virgin-media-o2"
+      ]
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-bt",
+      "url": "https://www.bt.com/about/bt/our-company/group-businesses",
+      "sha256": "cc7704e2bb4606abf850594fdfc895c480a4726915eb2d43ae2fe650b0918038",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "BT",
+      "document_date": "",
+      "period": "Undated page inspected 2026-12-14",
+      "organisation_keys": [
+        "bt"
+      ],
+      "claim_ids": [
+        "r2-breadth-bt"
+      ]
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-ecosystem-cityfibre",
+      "url": "https://cityfibre.com/partners",
+      "sha256": "3466616baf922c1fb5757950dee8df2c3a8ba705d461d4f182cf5863a14de53c",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "CityFibre",
+      "document_date": "",
+      "period": "Original inspected 2026-12-14",
+      "organisation_keys": [],
+      "claim_ids": [
+        "r2-breadth-ecosystem-cityfibre"
+      ]
+    },
+    {
+      "origin": "main adapter r2customers",
+      "id": "r2-customer-bt-servicenow",
+      "url": "https://newsroom.bt.com/bt-group-expands-strategic-relationship-with-servicenow-to-improve-customer-and-employee-experiences/",
+      "sha256": "326c27672c803ffe806beb174a60e1313dc7c2678cb80528fcd2bce2ff5f0b2b",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "BT Group",
+      "document_date": "2024-06-20",
+      "period": "June 2024 customer announcement",
+      "organisation_keys": [
+        "servicenow",
+        "bt"
+      ],
+      "claim_ids": [
+        "r2-customer-bt-servicenow"
+      ]
+    },
+    {
+      "origin": "main adapter r2platforms",
+      "id": "r2-platform-msft-vodafone",
+      "url": "https://customers.microsoft.com/en-gb/story/1828935555184193958-vodafone-microsoft-365-copilot-telecommunications-en-united-kingdom",
+      "sha256": "3f32cf631dc99f2b03c5fbc8e7a8001275335131a1f832b8a177b83f1a3edf3c",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "Microsoft",
+      "document_date": null,
+      "period": "Date format on case not unambiguous; inspected case",
+      "organisation_keys": [
+        "microsoft"
+      ],
+      "claim_ids": [
+        "r2-platform-msft-vodafone-vodafone"
+      ]
+    },
+    {
+      "origin": "main adapter p59",
+      "id": "p59-cellnex-uk",
+      "url": "https://www.cellnex.com/gb-en/technology/tis/",
+      "sha256": "b5cb73ce7ceafc22644bf65df32bb37fd5993a3beae2d4c6353e0de4086ac435",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "Cellnex UK",
+      "document_date": null,
+      "period": "Undated portfolio inspected 26 December 2026",
+      "organisation_keys": [
+        "cellnex-uk"
+      ],
+      "claim_ids": [
+        "p59-cellnex-uk-host"
+      ]
+    },
+    {
+      "origin": "main adapter p59",
+      "id": "p59-pxc",
+      "url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+      "sha256": "7ec416b322898d0f48d631ffb4ac9f8ed70f0f819fd62b41182e26100c99b9e9",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "PlatformX Communications",
+      "document_date": "2026-12-16",
+      "period": "December 2026 acquisition update",
+      "organisation_keys": [
+        "pxc"
+      ],
+      "claim_ids": [
+        "p59-pxc-ownership"
+      ]
+    },
+    {
+      "origin": "main adapter p59",
+      "id": "p59-talktalk",
+      "url": "https://www.talktalk.co.uk/",
+      "sha256": "5fdcdbc5747f7c82dd81d9c2d8e9ba130c592b33a737887cbb9156f365fb0927",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "TalkTalk",
+      "document_date": null,
+      "period": "Undated service offer inspected 26 December 2026",
+      "organisation_keys": [
+        "talktalk"
+      ],
+      "claim_ids": [
+        "p59-talktalk-retail"
+      ]
+    },
+    {
+      "origin": "main adapter p510",
+      "id": "p510-giffgaff",
+      "url": "https://www.giffgaff.com/about-us",
+      "sha256": "c81d378c439439bc45fc45fbd9d40dca38d83a986f35ddf294f41d50d86f6aef",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "giffgaff",
+      "document_date": null,
+      "period": "Public description inspected 2026-12-26",
+      "organisation_keys": [
+        "giffgaff"
+      ],
+      "claim_ids": [
+        "p510-giffgaff-role"
+      ]
+    },
+    {
+      "origin": "main adapter p510",
+      "id": "p510-nexfibre",
+      "url": "https://www.nexfibre.co.uk/about-us/",
+      "sha256": "c2dfa885d4be3f7c9b2e76ac1c009d88e39ee53a4eba3b9dea0a225aa1ad458e",
+      "bundled_exact_state": "not listed / no exact digest",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "nexfibre",
+      "document_date": null,
+      "period": "Public description inspected 2026-12-26",
+      "organisation_keys": [
+        "nexfibre"
+      ],
+      "claim_ids": [
+        "p510-nexfibre-role"
+      ]
+    },
+    {
+      "origin": "main adapter public",
+      "id": "bt-h127",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "sha256": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "BT Group plc",
+      "document_date": "2026-11-05",
+      "period": "Six months ended 30 September 2026",
+      "organisation_keys": [
+        "bt"
+      ],
+      "claim_ids": [
+        "bt-h127-service-revenue"
+      ]
+    },
+    {
+      "origin": "main adapter public",
+      "id": "bt-business-ai",
+      "url": "https://newsroom.bt.com/bt-business-collaborates-with-accenture-to-supercharge-ai-deployment/",
+      "sha256": "ab53a91919ca1c2436e54397750b23edd0df0a310f62bc3674730aca70cf7b4d",
+      "bundled_exact_state": "current",
+      "same_url_other_revisions": [],
+      "effective_Source_status": "unverified; no admission; scope-limited retained research index only",
+      "publisher": "BT Group plc",
+      "document_date": "2026-05-18",
+      "period": "Announcement dated 18 May 2026",
+      "organisation_keys": [
+        "bt"
+      ],
+      "claim_ids": [
+        "bt-business-ai-ops"
+      ]
+    }
+  ],
+  "unique_exact_pairs": [
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6abb86324b347e3c7c99e917/Annual_Progress_Report_Year_1.pdf",
+      "sha256": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+      "sha256": "59ed7815e57908994bad239cbce4dcabcfed5f39d2c3f4c303c5c3bbb18b52fe",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
+      "sha256": "f7547c5efff633aef57896fc6e2d4e6b52f1d7f125207ebe200e09526caff5ef",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b2232a6151adcdc01d0c876/_REDACTED__FINAL_Decision_Letter_for_publication_Redacted.pdf",
+      "sha256": "ce70238d7110321934ffc08f8cc25d4101c4fd94a75094cd4c23e9fa9183965a",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://business.bt.com/products/broadband/",
+      "sha256": "4bd21502762b6de9295641a6fb6792cea3f46c65446dd64977326d2afc7c5a14",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+      "sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/about-us",
+      "sha256": "1c081d74ae8a9048752b153c47ddfdc35b914d14f3cfe466d977344e96c5212e",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://cityfibre.com/about-us/management-team",
+      "sha256": "a103112bff66af98448560469cc391418443c2e3ceca9b01899bbb9d68a256db",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-acquires-connexins-full-fibre-infrastructure-in-strategic-agreement",
+      "sha256": "f26c69b82a2ffac0df60f626243a0d01a86c955aed6d42da9957e2c5475f6318",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-agrees-2-3bn-in-new-financing-round-in-major-investment-in-uk-digital-infrastructure",
+      "sha256": "b7839866bdbef7367567ed053ffe9b7586c2caca423710a9947c4db8e1f95056",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-agrees-strategic-sale-of-entanet-and-new-wholesale-partnership",
+      "sha256": "9cf10ab62550e7da2edde95a4f942585dc81cd9459906504fa51cbe8b91f3694",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-completes-its-acquisition-of-lit-fibre",
+      "sha256": "8553795a27b9f9533c49030dbd98b278e23df95f58a4cbbe0234677233eef0f9",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-delivering-strong-underlying-performance-as-it-moves-to-strengthen-its-capital-structure-and-prepares-for-acquisition-drive-2",
+      "sha256": "b4e44678b77661cdb2c455cf4342579c91c84a1062bbf3e13cb593c794be2690",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-delivers-record-performance-in-2025",
+      "sha256": "e17a0fac9d7b7c5e4d086485583497ee5b489157029ec007ee66c3995c6891f4",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-hits-one-million-connections-nationwide",
+      "sha256": "c4948d60958be7f74ffbd5f5e3b121675fee7eff57e2bdfe997325741cb562d3",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibre-launches-8-5gbps-across-uks-largest-wholesale-multi-gig-network",
+      "sha256": "a2a9fbe6b3d25b16a01988f9d8010a92df6cebac9a586d6a56ac4901b201f789",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/cityfibres-response-to-competition-and-markets-authority-decision-to-block-nexfibre-substantial-merger",
+      "sha256": "cf17dd39dd432960be80e53eefb1de7018647311497f8d1adf49462aa1331e57",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/sky-and-cityfibre-sign-partnership-to-bring-sky-full-fibre-broadband-to-the-cityfibre-network",
+      "sha256": "b10395a50aac7a5d62dcebef8b907def242e5741c5f008c9cbf4e56e6df78756",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/news/sky-becomes-uks-fastest-major-broadband-provider-with-launch-of-new-5-gbps-full-fibre-speed-and-wifi-7-hub",
+      "sha256": "9d012e2b35be5a8db4e0ef229ed6584a547dbf779dc5e3ba8af4687060b8856c",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://cityfibre.com/partners",
+      "sha256": "3466616baf922c1fb5757950dee8df2c3a8ba705d461d4f182cf5863a14de53c",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://communityfibre.co.uk/press/community-fibre-publishes-financial-results-for-2025-and-trading-update-for-q1-2026",
+      "sha256": "6925141d6974d5bf155895ed2e75f7f1eb53c549e1c2e4cc01c763b7f7ed51be",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://customers.microsoft.com/en-gb/story/1828935555184193958-vodafone-microsoft-365-copilot-telecommunications-en-united-kingdom",
+      "sha256": "3f32cf631dc99f2b03c5fbc8e7a8001275335131a1f832b8a177b83f1a3edf3c",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history",
+      "sha256": "f04843c94003d3ea8dcb9ca7da889179aa2be06b73fbd4b709ae7b6362699c2d",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history/MzQ3MjcxMjUyNmFkaXF6a2N4/document",
+      "sha256": "df3cb22f8336085941e1dd09c8bc593a401572f38a4031faffe21b06a603783f",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04196996/filing-history/MzUzMjk1MjQyOWFkaXF6a2N4/document",
+      "sha256": "d1836c56f5ae2df086c91831e4668fc1924dd384ba2a3a083bd9740d936f3d99",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05153745/filing-history/MzUyMDMwODM4NWFkaXF6a2N4/document",
+      "sha256": "a75d5d37ea658833987230ec8a13ff01736ce717fca705e99d7ec9815bdf5d66",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/08087551/filing-history/MzU0NDUxODkwNGFkaXF6a2N4/document",
+      "sha256": "bc683702e1d990632c5a78302efb14bc01bb404c6bbadd09f9492a855a985cfa",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://inca.coop/state-of-the-altnets-2026/",
+      "sha256": "783b19391155c8fb429d231d9eb8b048cb6beebc72089d80393d300aa9514a0b",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://news.virginmediao2.co.uk/2026-financial-results/q3/",
+      "sha256": "7b0b7ce0d97581f42c8edae3da5dac31229eda2de424421d11761f27281f8ebe",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://news.virginmediao2.co.uk/virgin-media-o2-accelerates-its-mobile-transformation-plan-with-major-network-modernisation-deals/",
+      "sha256": "a60913f24092aff89c49b460b63779cfecead55e79892b70cdf1828e06601ddb",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/08/VMED-O2-Quarterly-Bond-Report-Q2-2026.pdf",
+      "sha256": "2e3fd2e571a7698aa7412734685716f858af08bd481e7ca80237ccdc88b7a92e",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+      "sha256": "67953fd58175c629ad9165c51f777a2bd1f30a43572fd8a77085a53c2739907b",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://newsroom.bt.com/bt-business-collaborates-with-accenture-to-supercharge-ai-deployment/",
+      "sha256": "ab53a91919ca1c2436e54397750b23edd0df0a310f62bc3674730aca70cf7b4d",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://newsroom.bt.com/bt-group-expands-strategic-relationship-with-servicenow-to-improve-customer-and-employee-experiences/",
+      "sha256": "326c27672c803ffe806beb174a60e1313dc7c2678cb80528fcd2bce2ff5f0b2b",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://newsroom.bt.com/bt-group-has-acquired-talktalk-and-platformx-ensuring-continuity-of-service-for-millions-of-customers/",
+      "sha256": "ee710ffedb5e83c512e1ee861f9e20d6ac38b010e1c732652f81eef07e3b2ee6",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://newsroom.bt.com/bt-group-welcomes-secretary-of-states-approval-of-talktalk-and-platformx-acquisition",
+      "sha256": "ed767a24dff8b60d0d2c970bfe2caf7b6e0a6d19222aff8cdf9dc7176b774751",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://sharestudio-20-prod-assets.world-television.com/67063c8d282eac2b89515cf1/6a567a009ae410741f61cc54/6a568eb0c150521be2b379a2/resource/resource_6ac762398adb1d266ecaa0a4_VodafoneThree%20Investor%20Briefing.pdf",
+      "sha256": "397f82d66986d5f5f3a9ce995db4cbdfd7e19f85d77ae5aa03ac40aca4bfaf69",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.bt.com/about/annual-reports/2026summary/assets/files/BT-Annual-Report-2026.pdf",
+      "sha256": "2fe9c67471470d43f952b07f2fe530b72c2bab8f7a4c978bec6ce31ce8afb0bc",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.bt.com/about/bt/our-company/group-businesses",
+      "sha256": "cc7704e2bb4606abf850594fdfc895c480a4726915eb2d43ae2fe650b0918038",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+      "sha256": "3627c4c7f670b4f35dfbcef5d83dca039f48f03bc13458c8db1f0b2b822b077b",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+      "sha256": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://www.cellnex.com/app/uploads/2026/03/Informe-Anual-Integrado-2025_EN_Optimized.pdf",
+      "sha256": "2135c6dae21147cbe6bc6b65f4d401c3b367745002b235467625049f45abfcb9",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.cellnex.com/gb-en/news/o2-and-cellnex-sign-agreement-to-end-brighton-main-line-not-spots-for-300000-daily-passengers/",
+      "sha256": "4cccc55b67b60b90dda49f91c75775d8bed88f6db4b904f3073800e51b3c837e",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.cellnex.com/gb-en/technology/tis/",
+      "sha256": "b5cb73ce7ceafc22644bf65df32bb37fd5993a3beae2d4c6353e0de4086ac435",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.cellnex.com/gb-en/technology/tis/",
+      "sha256": "d77de5a1de322d0b8738ebead35eedaa8d80a506700d73fbec2b36cd93acd4de",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ericsson.com/en/press-releases/2025/9/ericsson-to-power-the-majority-of-vodafonethrees-next-generation-uk-network-in-sek-12-5-billion-partnership",
+      "sha256": "4e3767e10bd0909c8ce44b61d43ee5c0557503d5edcf02ddca7bbbf895c9ee96",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ericsson.com/en/press-releases/2026/3/ericsson-to-power-majority-of-virgin-media-o2s-uk-ran-network-through-major-partnership-extension",
+      "sha256": "dee2d0a35c4ebca0fedcff56a43aeff6629303eba27d4c1fcfec907148c80055",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.giffgaff.com/about-us",
+      "sha256": "709ffca7de4a08ba10c1255a9ddbee4f8cb00e88dcd5651dea5ea9f29bba1f82",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.giffgaff.com/about-us",
+      "sha256": "c81d378c439439bc45fc45fbd9d40dca38d83a986f35ddf294f41d50d86f6aef",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry",
+      "sha256": "735f6c1eeb6cef7dc266c904fefb193437a4f020dcbec185e694364bdb118bf4",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry",
+      "sha256": "4571cdda7638540827105a03eeb471ec5548b7185dd15a8187a5b0b386f7049a",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/cma-cases/vodafone-slash-ck-hutchison-jv-merger-inquiry",
+      "sha256": "836b4e25e0ac34c83feae3b7125a31c875d327e8b44ef8b4d08561ab088b78ab",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/cma-clears-vodafone-three-merger-subject-to-legally-binding-commitments",
+      "sha256": "d995762a7dc4895a2885570f95cac3f76a829a6f45582d9e3131117b9142d5cc",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/dcms-secretary-of-state-clears-bt-talktalk-deal-to-protect-lives-and-vital-services",
+      "sha256": "1e909789d76748b3e515315e09917ff05ac3d95190902165222aa3448673f783",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
+      "sha256": "d64ca9acf485a06f2a8a27a031904fb8bee6436585ad17fa5d12ffb4b8eb8988",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/merger-between-hutchison-3g-uk-holdings-limited-and-vodafone-limited-notice-of-final-order/acquisition-of-ck-hutchisons-49-stake-in-vodafone-three-holdings-limited-by-vodafone-group-plc-notice-of-final-order-variation",
+      "sha256": "3e25e27c4c24c5e71dd4032144294b88946c72d15f56b1ae0d11c7332704cdbe",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/guidance/project-gigabit-framework-agreement-openreach",
+      "sha256": "121b1aeed65c2d8e15588d68874fa7a5e562655c90f477f462363484f7fa9257",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.gov.uk/guidance/project-gigabit-network-build-contract-bedfordshire-northamptonshire-and-milton-keynes",
+      "sha256": "a28a7465bad560bdc0fcc815b01cc2d36eeacc11cfd81ccc0e0a027495587857",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.hyperoptic.com/press/2026/delivers-strong-growth-as-network-reaches-two-million-homes",
+      "sha256": "2f37896aeb9f303930ccaf9bd95f57342639f3bc515bf192606235067d8f4b4b",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.hyperoptic.com/wp-content/uploads/2026/09/Hyperoptic-Limited-2025-Final-signed.pdf",
+      "sha256": "48510e09cbde2abd19247e004acf22132a7516e949891501758717daf74df41e",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nexfibre.co.uk/about-us/",
+      "sha256": "c2dfa885d4be3f7c9b2e76ac1c009d88e39ee53a4eba3b9dea0a225aa1ad458e",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nexfibre.co.uk/netomnia-news/",
+      "sha256": "5d1517c25404b668dafb2b35fe40dba8c63a1de8ebea4d3a5d138c8488fda2bf",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nexfibre.co.uk/nexfibre-appoints-ses-indy-as-chief-commercial-officer/",
+      "sha256": "b8cb94f6aa5d4dc9493cd19e4544dc44fcdc8d86b02ee86c9e09dc4abd86535f",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nexfibre.co.uk/our-network-2/",
+      "sha256": "d3cfcfc472a998c0976961cbc53fe004f46a59eebc99482d984e0ec0535cce70",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nexfibre.co.uk/wp-content/uploads/2026/02/nexfibre-Q425-coverage-update-web.pdf",
+      "sha256": "313bc806fdcbd0dad64758e14f1ef7c11e7938229ca7f6cc51d290cf131d3ced",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nokia.com/newsroom/bt-and-nokia-expand-strategic-partnership-to-boost-network-capacity-and-performance/",
+      "sha256": "ac895e228b23dd71a69ca074ee5b38b090699adf5d0dfab79dbce189a88b4d2d",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.nokia.com/newsroom/nokia-wins-significant-5g-deal-with-vodafonethree/",
+      "sha256": "e6d940d969148d556f3e94ce1febeaa3a2c578fbe74f2f3fbe8cd5c359ae2b5f",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026",
+      "sha256": "5e07836eb71a00b4360aef139a1315a196545b72380f0ff319e7ec272713395b",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/nations-reports-2026",
+      "sha256": "4c85a6a4c5808f1723609e5c213392832a3c4476c8a34552532f3ff069aaa198",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/statement-promoting-competition-and-investment-in-fibre-networks-telecoms-access-review-2026-31",
+      "sha256": "9aae694e151b635eacda6085226f8eead1330a222d7a093a858be2c1019b4135",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/telecommunications-market-data-update",
+      "sha256": "d07642daacea09f1f87bbb415057787052b48876471f581d6b41f9d0c4be836b",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/infrastructure-research/connected-nations-2026/connected-nations-uk-report-2026.pdf?v=429138",
+      "sha256": "b636e25c42c0ebbfd24e969c18dbcb92b1746cf0283a31cf2288edaf17180519",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/telecoms-research/telecoms-data-updates/telecommunications-market-data/telecommunications-market-data-update-q1-2026.pdf?v=422842",
+      "sha256": "c0d5d3d2a962c6dec60c6cf6b4804021624ec7205245a1573b2e6b43645070f1",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/kzz5/wgdp",
+      "sha256": "92647161e077485e2e2925a9ba24a534874a9ac081fc0a3a27e9e2b572338c48",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+      "sha256": "0927b54a51c468b422c429f4f7638905ec34002311d496ee07a6328996ce011f",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+      "sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.openreach.com/about/our-company/annual-review-and-reports",
+      "sha256": "b5f0339eb8df82767a3022e05ae56cff98427f9350c66691dd61ead5aea001ed",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.openreach.com/content/dam/openreach/openreach-dam-files/new-dam-(not-in-use-yet)/documents/regulatory-compliance/Openreach-Limited-annual-Accounts-2026-online.pdf",
+      "sha256": "ac16a1cb3c095e68738207440d2f57bf5932041ca4c32a2c9cf108b703dc283c",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.pxc.co.uk/insights/your-supercharged-1portal-is-here",
+      "sha256": "e10cfd9f00311dbc02926080b0ea06e6697a60a60334477e85a59e532659c986",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.pxc.co.uk/news/pxc-launches-cityfibre-business-fttp-powering-the-future-of-business",
+      "sha256": "79668af01bd3855dc20ddc6177c0f1e9cca26cd1bee15827ef5a3ab698e65dbb",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+      "sha256": "4d8b21482b6f854392a459d07ff8e7d77111079c5177917ca328cc7d5ba3baa3",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+      "sha256": "7ec416b322898d0f48d631ffb4ac9f8ed70f0f819fd62b41182e26100c99b9e9",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426008837/a0757y.htm",
+      "sha256": "e4f59d234dc25295227c4686c5acdfa6a1f92380973550af8c04950daeb239f8",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+      "sha256": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.servicenow.com/customers/vodafone.html",
+      "sha256": "e67864b527211e59232e1d4968c7c2b0ef6ac01cbc77ca64f73775064ec85ad5",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://www.talktalk.co.uk/",
+      "sha256": "5fdcdbc5747f7c82dd81d9c2d8e9ba130c592b33a737887cbb9156f365fb0927",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.virginmediao2business.co.uk/about-us/",
+      "sha256": "670fbd60984dabf9b5673ffd46db9b464507cb65c460c7d0845301707a7604aa",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-takes-full-ownership-of-vodafonethree",
+      "sha256": "b11bed487ee2e681505e71941be83536c3e89e09cba81ce2be71599828250dea",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafonethree-investor-briefing",
+      "sha256": "02b66c655f3c4ec5c2d41b63b2b0651c3a8eb13a8fff4c8d7ce6ac038e11c954",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/2g-switch-off/",
+      "sha256": "074d02407d2cddfb912187c674fb3b30c8282662e35b33f68cafde19ac5cdb26",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/about/",
+      "sha256": "3db12dc49a245f14db0e401098bf8fba528d80d5c496b8198343255d3c14feb4",
+      "bundled_lifecycle_exact": "current"
+    },
+    {
+      "url": "https://www.vodafonethree.com/ericsson-rollout-begins-5g-core-network/",
+      "sha256": "deb94a1d8799682a604f16c08962dfc2be0343a4b81aba35de117c723e04a073",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/multibillion-pound-investment-deals-signed-to-build-uk-best-network/",
+      "sha256": "e70e1d7002fd8999df1100bc3423b3d5911413c732feb2eb20b4b40a50ba0f72",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/next-generation-5g-manchesters-co-op-live/",
+      "sha256": "6997a86b9770dc4211404fc764bb27ac838c153d7315ab7c22d92a692df046db",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/nokia-trial-ai-ran-nvidia-platform/",
+      "sha256": "a594e6970001a8f03b8b755168c3b06a9ca5864fcc8d470eaff499f42e12ddb9",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/q4-financial-results/",
+      "sha256": "a498c940ac7687020a8a47e3cd5a1a6def701fd82aed4ce8addb3c07394e7ea3",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/rollout-ericsson-ai-ready-massive-mimo-radio-london/",
+      "sha256": "a8314a4697b3dcad10b238af827729a43a10c018b06c13f0868a3fa98d5d096c",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/vodafone-to-take-full-ownership-of-vodafonethree/",
+      "sha256": "aefa5e22269147742aad99cc2ea53d7b66d95df3f159f12c6ab1917fc6c51d5a",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/wholesale-reference-offer/",
+      "sha256": "bbffa528181b307419d05c491a5ebbcecab98a61c4fbc7517309e70edd13380c",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    },
+    {
+      "url": "https://www.vodafonethree.com/world-first-network-upgrade-emocn/",
+      "sha256": "4d8fdfc98931447dae2305a629ce1ac7fc90ea8d44f38a89831d65621f79f824",
+      "bundled_lifecycle_exact": "not listed / no exact digest"
+    }
+  ],
+  "claim_relationship_pointers": [
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O001",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "locator": "Table 12 UK segment results, H1",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O002",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "locator": "Table 12 UK, service revenue by category",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O003",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "locator": "Table 12, quarterly service revenue",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O004",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtcomplete",
+      "locator": "Announcement body",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O005",
+      "enterprise": "VodafoneThree",
+      "source_id": "vth1",
+      "locator": "Note 18, transactions with non-controlling interests",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O006",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtbriefpdf",
+      "locator": "pp.1–2, speakers and operating model",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O007",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtbriefpdf",
+      "locator": "p.2 financial ambition and network investment",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O008",
+      "enterprise": "VodafoneThree",
+      "source_id": "cmaVTannual",
+      "locator": "p.4 annual progress; p.6 network actions",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O009",
+      "enterprise": "VodafoneThree",
+      "source_id": "cmaVTannual",
+      "locator": "pp.7–8 coverage and download tables",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O010",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtmocn",
+      "locator": "Announcement body",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O011",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtdeal",
+      "locator": "Contract announcement: Ericsson / Nokia paragraphs",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O012",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtcore",
+      "locator": "Rollout announcement, network core / slicing",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O013",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtnokia",
+      "locator": "Trial announcement body",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O014",
+      "enterprise": "VodafoneThree",
+      "source_id": "vtradio",
+      "locator": "London deployment announcement",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O015",
+      "enterprise": "VodafoneThree",
+      "source_id": "cmaVTclear",
+      "locator": "Decision announcement; commitments",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O016",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "pp.4–6 directors, ownership and organisation",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O017",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "pp.7–9 strategic report and KPI table",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O018",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "p.9 KPI table",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O019",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "p.38 consolidated income statement",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O020",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "p.39 consolidated statement of financial position",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O021",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "p.41 consolidated cash flow",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O022",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "p.32 going concern; auditor pp.34–35",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O023",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "p.8 financing paragraph",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O024",
+      "enterprise": "CityFibre",
+      "source_id": "cfacc",
+      "locator": "pp.7–9 network/strategy",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O025",
+      "enterprise": "CityFibre",
+      "source_id": "cfh1",
+      "locator": "Nine-month performance table",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O026",
+      "enterprise": "CityFibre",
+      "source_id": "cfh1",
+      "locator": "Capital structure discussion",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O027",
+      "enterprise": "CityFibre",
+      "source_id": "cffy",
+      "locator": "Preliminary 2025 release vs cfacc audited KPI",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O028",
+      "enterprise": "CityFibre",
+      "source_id": "cfenta",
+      "locator": "Transaction scope and status",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O029",
+      "enterprise": "CityFibre",
+      "source_id": "cfsky5",
+      "locator": "Service launch",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O030",
+      "enterprise": "CityFibre",
+      "source_id": "cf8",
+      "locator": "Product launch",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O031",
+      "enterprise": "CityFibre",
+      "source_id": "bdcf",
+      "locator": "Contract award and revised scope section",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O032",
+      "enterprise": "CityFibre",
+      "source_id": "cfmillion",
+      "locator": "Milestone announcement body",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O033",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "H1 results financial highlights, statutory and adjusted tables",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O034",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "Business unit results, adjusted revenue and EBITDA",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O035",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "Financial highlights / service revenue",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O036",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "Operational KPIs, Openreach / Consumer / Business",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O037",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "Consumer operational highlights",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O038",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "Transformation and outlook",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O039",
+      "enterprise": "BT Group",
+      "source_id": "bt",
+      "locator": "Business narrative and announcements",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O040",
+      "enterprise": "BT Group",
+      "source_id": "btbuy",
+      "locator": "Acquisition announcement and financial guidance",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O041",
+      "enterprise": "BT Group",
+      "source_id": "btgov",
+      "locator": "Secretary of State decision announcement",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O042",
+      "enterprise": "Openreach (CFU / Limited boundary)",
+      "source_id": "oracc",
+      "locator": "Strategic report, legal remit; p.14 turnover; staff note",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O043",
+      "enterprise": "Openreach (CFU / Limited boundary)",
+      "source_id": "orreg",
+      "locator": "Statement and amendment dates",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O044",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "locator": "pp.2–4 earnings tables Q3",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O045",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "locator": "p.3 cash generation, debt and liquidity",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O046",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "locator": "p.4 operating statistics",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O047",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "locator": "p.4 fixed operational metrics",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O048",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "locator": "p.4 mobile operational metrics",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O049",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vm",
+      "locator": "Transformation discussion and outlook",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O050",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vmbond",
+      "locator": "JV / related parties, nexfibre arrangements",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O051",
+      "enterprise": "Virgin Media O2",
+      "source_id": "vtran",
+      "locator": "Supplier agreement paragraphs",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O052",
+      "enterprise": "nexfibre",
+      "source_id": "nexq4",
+      "locator": "Q4 2025 coverage snapshot",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O053",
+      "enterprise": "nexfibre",
+      "source_id": "nexlead",
+      "locator": "Appointment announcement",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O054",
+      "enterprise": "nexfibre",
+      "source_id": "nexproposal",
+      "locator": "Agreement announcement",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O055",
+      "enterprise": "nexfibre",
+      "source_id": "cmanexfinal",
+      "locator": "Final summary pp.1–2, competitive assessment and prohibition",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O056",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellacc",
+      "locator": "Printed p.2 (PDF p.4), strategic report review",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O057",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellacc",
+      "locator": "Printed p.3 (PDF p.5), strategic report and APM reconciliation",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O058",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellacc",
+      "locator": "Printed p.2, project/partner narrative",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O059",
+      "enterprise": "Cellnex UK",
+      "source_id": "cellrail",
+      "locator": "Agreement body",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O060",
+      "enterprise": "Cellnex UK",
+      "source_id": "cell",
+      "locator": "TIS role page",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O061",
+      "enterprise": "giffgaff",
+      "source_id": "giff25",
+      "locator": "Printed p.27 / PDF p.29 income statement (visually verified)",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O062",
+      "enterprise": "giffgaff",
+      "source_id": "giff",
+      "locator": "About us, mobile and broadband proposition",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O063",
+      "enterprise": "TalkTalk",
+      "source_id": "btbuy",
+      "locator": "Acquired business description",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O064",
+      "enterprise": "TalkTalk",
+      "source_id": "btapproval",
+      "locator": "Post-clearance integration and leadership announcement",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O065",
+      "enterprise": "TalkTalk",
+      "source_id": "btgov",
+      "locator": "Public-interest decision",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O066",
+      "enterprise": "PlatformX Communications",
+      "source_id": "pxcCEO",
+      "locator": "CEO announcement",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O067",
+      "enterprise": "PlatformX Communications",
+      "source_id": "pxccf",
+      "locator": "Launch announcement",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O068",
+      "enterprise": "PlatformX Communications",
+      "source_id": "pxcportal",
+      "locator": "1Portal release: choice and automation",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O069",
+      "enterprise": "Hyperoptic",
+      "source_id": "hypacc",
+      "locator": "p.2 strategic report KPI and comparable notes",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O070",
+      "enterprise": "Hyperoptic",
+      "source_id": "hypacc",
+      "locator": "p.2 operational KPIs and strategy",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O071",
+      "enterprise": "Hyperoptic",
+      "source_id": "hyp",
+      "locator": "July commercial update",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O072",
+      "enterprise": "Community Fibre",
+      "source_id": "comm",
+      "locator": "FY2025 performance and Q1 trading paragraphs",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O073",
+      "enterprise": "Cornerstone",
+      "source_id": "corner",
+      "locator": "Printed p.4 / PDF p.5 strategic report (visually verified)",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O074",
+      "enterprise": "Substantial / Netomnia / Brsk / YouFibre perimeter",
+      "source_id": "cmanexfinal",
+      "locator": "Final report summary pp.1–2",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O075",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomTMD",
+      "locator": "Q2 2026 fixed voice and broadband bullets",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O076",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomTMD",
+      "locator": "Q2 2026 mobile revenue and subscriptions bullets",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O077",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomTMD",
+      "locator": "Q2 2026 mobile traffic bullets",
+      "prior_novelty": "new_element",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O078",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomPDF",
+      "locator": "UK report, executive summary fixed coverage, take-up and speed",
+      "prior_novelty": "held",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O079",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "ofcomPDF",
+      "locator": "UK report, executive summary mobile and migration",
+      "prior_novelty": "held",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O080",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "onskzz5_exact",
+      "locator": "Annual table row 2024; page metadata 15 Oct 2026",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "Wave06 candidate observation",
+      "id": "TEL6-O081",
+      "enterprise": "UK Telecommunications ecosystem",
+      "source_id": "onsl4pp",
+      "locator": "Annual table row 2024; page metadata 15 Oct 2026",
+      "prior_novelty": "retained_revalidation",
+      "disposition": "prior candidate retained; new field or revised scope only; no duplication"
+    },
+    {
+      "origin": "mundara_r2_breadth.py",
+      "source_id": "r2-breadth-bt",
+      "id": "r2-breadth-bt",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_breadth.py",
+      "source_id": "r2-breadth-cityfibre",
+      "id": "r2-breadth-cityfibre",
+      "scope": [
+        "cityfibre"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_breadth.py",
+      "source_id": "r2-breadth-ecosystem-cityfibre",
+      "id": "r2-breadth-ecosystem-cityfibre",
+      "scope": [
+        "cityfibre"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_breadth.py",
+      "source_id": "r2-breadth-offer-bt",
+      "id": "r2-breadth-offer-bt",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_breadth.py",
+      "source_id": "r2-breadth-virgin-media-o2",
+      "id": "r2-breadth-virgin-media-o2",
+      "scope": [
+        "virgin-media-o2"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_breadth.py",
+      "source_id": "r2-breadth-vodafonethree",
+      "id": "r2-breadth-vodafonethree",
+      "scope": [
+        "vodafonethree"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_customers.py",
+      "source_id": "r2-customer-bt-servicenow",
+      "id": "r2-customer-bt-servicenow",
+      "scope": [
+        "servicenow",
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_platforms.py",
+      "source_id": "r2-platform-msft-vodafone",
+      "id": "r2-platform-msft-vodafone-vodafone",
+      "scope": [
+        "microsoft"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_r2_platforms.py",
+      "source_id": "r2-platform-snow-vodafone",
+      "id": "r2-platform-snow-vodafone-case",
+      "scope": [
+        "servicenow"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_p59_evidence.py",
+      "source_id": "p59-cellnex-uk",
+      "id": "p59-cellnex-uk-host",
+      "scope": [
+        "cellnex-uk"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_p59_evidence.py",
+      "source_id": "p59-pxc",
+      "id": "p59-pxc-ownership",
+      "scope": [
+        "pxc"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_p59_evidence.py",
+      "source_id": "p59-talktalk",
+      "id": "p59-talktalk-retail",
+      "scope": [
+        "talktalk"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_p510_evidence.py",
+      "source_id": "p510-giffgaff",
+      "id": "p510-giffgaff-role",
+      "scope": [
+        "giffgaff"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "mundara_p510_evidence.py",
+      "source_id": "p510-nexfibre",
+      "id": "p510-nexfibre-role",
+      "scope": [
+        "nexfibre"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-finance",
+      "id": "bt-finance",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-cash",
+      "id": "bt-cash",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-openreach",
+      "id": "bt-openreach",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-ee",
+      "id": "bt-ee",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-transformation",
+      "id": "bt-transformation",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-business",
+      "id": "bt-business",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-unit-ebitda",
+      "id": "bt-unit-ebitda",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-fy26-workforce",
+      "id": "bt-fy26-workforce",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-h127-service-revenue",
+      "id": "bt-h127-service-revenue",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "P7 route/offline retained ref",
+      "source_id": "bt-business-ai-ops",
+      "id": "bt-business-ai-ops",
+      "scope": [
+        "bt"
+      ],
+      "disposition": "source-linked prior projection, exact effective ownership and claim equivalence independent"
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-cityfibre",
+      "source_id": "r2-breadth-cityfibre",
+      "topic": "operations",
+      "locator": "Official page body",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-vodafonethree",
+      "source_id": "r2-breadth-vodafonethree",
+      "topic": "strategy",
+      "locator": "Official page body",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-virgin-media-o2",
+      "source_id": "r2-breadth-virgin-media-o2",
+      "topic": "operations",
+      "locator": "Official page body",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-bt",
+      "source_id": "r2-breadth-bt",
+      "topic": "operations",
+      "locator": "Official page body",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter breadth",
+      "id": "r2-breadth-ecosystem-cityfibre",
+      "source_id": "r2-breadth-ecosystem-cityfibre",
+      "topic": "technology",
+      "locator": "Partners page, products and partner types",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter r2customers",
+      "id": "r2-customer-bt-servicenow",
+      "source_id": "r2-customer-bt-servicenow",
+      "topic": "partners",
+      "locator": "Opening announcement and Service Bridge section",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter r2customers RELATIONSHIPS",
+      "id": "bt-servicenow",
+      "bounded_reference": [
+        "bt-servicenow",
+        "servicenow",
+        "BT Group",
+        "bt"
+      ],
+      "disposition": "retained role/proposition index only, no procurement or buyer intent"
+    },
+    {
+      "origin": "main adapter r2platforms",
+      "id": "r2-platform-msft-vodafone-vodafone",
+      "source_id": "r2-platform-msft-vodafone",
+      "topic": "partners",
+      "locator": "Early access programme and expansion paragraphs",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter r2platforms RELATIONSHIPS",
+      "id": "r2-platform-microsoft-vodafone-copilot",
+      "bounded_reference": [
+        "r2-platform-microsoft-vodafone-copilot",
+        "microsoft",
+        "Vodafone",
+        ""
+      ],
+      "disposition": "retained role/proposition index only, no procurement or buyer intent"
+    },
+    {
+      "origin": "main adapter r2platforms PORTFOLIO",
+      "id": "microsoft",
+      "bounded_reference": [
+        "microsoft",
+        "data-02",
+        "Microsoft 365 Copilot colleague trial",
+        [
+          "r2-platform-msft-vodafone-vodafone"
+        ]
+      ],
+      "disposition": "retained role/proposition index only, no procurement or buyer intent"
+    },
+    {
+      "origin": "main adapter p59",
+      "id": "p59-cellnex-uk-host",
+      "source_id": "p59-cellnex-uk",
+      "topic": "operations",
+      "locator": "Telecom infrastructure services overview",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter p59",
+      "id": "p59-pxc-ownership",
+      "source_id": "p59-pxc",
+      "topic": "strategy",
+      "locator": "16 December announcement body",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter p59",
+      "id": "p59-talktalk-retail",
+      "source_id": "p59-talktalk",
+      "topic": "market",
+      "locator": "Homepage broadband services",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter p510",
+      "id": "p510-giffgaff-role",
+      "source_id": "p510-giffgaff",
+      "topic": "operations",
+      "locator": "About us; network statement",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter p510",
+      "id": "p510-nexfibre-role",
+      "source_id": "p510-nexfibre",
+      "topic": "operations",
+      "locator": "Our mission & purpose; Our investors",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter public",
+      "id": "bt-h127-service-revenue",
+      "source_id": "bt-h127",
+      "topic": "finance",
+      "locator": "Page 2, Group results table",
+      "disposition": "existing literal projection; no new assertion"
+    },
+    {
+      "origin": "main adapter public",
+      "id": "bt-business-ai-ops",
+      "source_id": "bt-business-ai",
+      "topic": "partners",
+      "locator": "18 May 2026 newsroom announcement, programme scope and named spokespeople",
+      "disposition": "existing literal projection; no new assertion"
+    }
+  ],
+  "adapter_literal_inventory": [
+    {
+      "module": "breadth",
+      "literal_DOCUMENTS_count": 73,
+      "relevant_documents": 5,
+      "keys": [
+        "r2-breadth-cityfibre",
+        "r2-breadth-vodafonethree",
+        "r2-breadth-virgin-media-o2",
+        "r2-breadth-bt",
+        "r2-breadth-ecosystem-cityfibre"
+      ],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "r2customers",
+      "literal_DOCUMENTS_count": 7,
+      "relevant_documents": 1,
+      "keys": [
+        "r2-customer-bt-servicenow"
+      ],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "r2economics",
+      "literal_DOCUMENTS_count": 0,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "r2platforms",
+      "literal_DOCUMENTS_count": 37,
+      "relevant_documents": 1,
+      "keys": [
+        "r2-platform-msft-vodafone"
+      ],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "r2services",
+      "literal_DOCUMENTS_count": 71,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "r22",
+      "literal_DOCUMENTS_count": 12,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "p59",
+      "literal_DOCUMENTS_count": 36,
+      "relevant_documents": 3,
+      "keys": [
+        "p59-cellnex-uk",
+        "p59-pxc",
+        "p59-talktalk"
+      ],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "p510",
+      "literal_DOCUMENTS_count": 18,
+      "relevant_documents": 2,
+      "keys": [
+        "p510-giffgaff",
+        "p510-nexfibre"
+      ],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "p58",
+      "literal_DOCUMENTS_count": 0,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "p6evidence",
+      "literal_DOCUMENTS_count": 0,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "public",
+      "literal_DOCUMENTS_count": 9,
+      "relevant_documents": 2,
+      "keys": [
+        "bt-h127",
+        "bt-business-ai"
+      ],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "p61evidence",
+      "literal_DOCUMENTS_count": 0,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    },
+    {
+      "module": "p71coverage",
+      "literal_DOCUMENTS_count": 0,
+      "relevant_documents": 0,
+      "keys": [],
+      "nonliteral_dynamic_material_not_executed": true
+    }
+  ],
+  "legacy_package_sha256_verified_via_prior_manifest_and_current_trace": "bd3924d85125e308e36cc3f0b02af38e3eca7d163640d0d2c95aa7a861441d07",
+  "p70_context_dispositions": [],
+  "control": "No effective Source access; no exact claim reuse/admission asserted even bundled current. All current source/lifecycle decisions preserved. Prior Wave06 package bytes were verified in Run6; this run matches digest pinned in main staging trace and carried-forward inventory rather than re-importing ZIP. Existing source references only; no held original fetched. Query-bearing Connected Nations and ONS workbook remain held. GSI legal-v-UK-operations distinction retained."
+}

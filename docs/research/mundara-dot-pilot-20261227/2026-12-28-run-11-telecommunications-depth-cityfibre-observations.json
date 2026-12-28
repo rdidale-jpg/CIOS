@@ -1,0 +1,2260 @@
+{
+  "as_of": "2026-12-28",
+  "strand": "CityFibre",
+  "group_dispositions": {
+    "new_candidate_not_admitted": 16,
+    "held_only": 4,
+    "new_partial_clean_plus_held_transport_dependency": 6
+  },
+  "observations": [
+    {
+      "id": "DOT11-CF-01",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "identity/legal reporting perimeter",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cfpsc",
+        "D11-CF-holdcopsc",
+        "D11-CF-holdingspsc",
+        "D11-CF-networkpsc",
+        "D11-CF-limitpsc",
+        "D11-CF-cfop",
+        "D11-CF-cfnet",
+        "D11-CF-cfhold",
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cfpsc",
+          "section": "Active PSC"
+        },
+        {
+          "source_id": "D11-CF-holdcopsc",
+          "section": "Active PSC"
+        },
+        {
+          "source_id": "D11-CF-holdingspsc",
+          "section": "Active PSC"
+        },
+        {
+          "source_id": "D11-CF-networkpsc",
+          "section": "Active PSC"
+        },
+        {
+          "source_id": "D11-CF-limitpsc",
+          "section": "Active PSC"
+        },
+        {
+          "source_id": "D11-CF-cfop",
+          "section": "Nature of business SIC"
+        },
+        {
+          "source_id": "D11-CF-cfnet",
+          "section": "Nature of business SIC"
+        },
+        {
+          "source_id": "D11-CF-cfhold",
+          "section": "Nature of business SIC"
+        },
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.74–75 Note24 subsidiary undertakings, p.82 Note C4 investments, pp.79–85 standalone statements"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Registry control chain: Connect Infrastructure Bidco → CityFibre Holdco 11722699 → CityFibre Infrastructure Holdings 08772997 → CityFibre Holdings 07488363 → CityFibre Networks 07193219 → CityFibre Ltd 09759465. All three checked overview pages (CFIH, Networks, CityFibre Ltd) state SIC 61900. Preserve one existing canonical CityFibre profile with explicit distinct group, parent-only and operating-company measurement layers.",
+      "number_unit_basis": "SIC 61900 registered activity (three distinct entities); PSC not precise total equity ownership",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "SIC is an administrative classification, not share of GVA; PSC ultimate ownership chain beyond Bidco and exact share register not reconstructed. No new enterprise profile.",
+      "target_screen": "Landscape / Inside",
+      "potential_graphic": "Nested legal/control chain with separately tagged measure perimeter",
+      "explanatory_wording": "Registry control chain: Connect Infrastructure Bidco → CityFibre Holdco 11722699 → CityFibre Infrastructure Holdings 08772997 → CityFibre Holdings 07488363 → CityFibre Networks 07193219 → CityFibre Ltd 09759465. All three checked overview pages (CFIH, Networks, CityFibre Ltd) state SIC 61900. Preserve one existing canonical CityFibre profile with explicit distinct group, parent-only and operating-company measurement layers.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cfpsc",
+          "identity": "DOT11-S-3a49c0e6688b284831e9"
+        },
+        {
+          "alias": "D11-CF-holdcopsc",
+          "identity": "DOT11-S-4621392e5e7096e78b9e"
+        },
+        {
+          "alias": "D11-CF-holdingspsc",
+          "identity": "DOT11-S-bbe5d7cb346a98c01af6"
+        },
+        {
+          "alias": "D11-CF-networkpsc",
+          "identity": "DOT11-S-b1c654d605314c8dd215"
+        },
+        {
+          "alias": "D11-CF-limitpsc",
+          "identity": "DOT11-S-182e65d72241b16619b5"
+        },
+        {
+          "alias": "D11-CF-cfop",
+          "identity": "DOT11-S-97cad0d948bc2c0a72ef"
+        },
+        {
+          "alias": "D11-CF-cfnet",
+          "identity": "DOT11-S-378f277d6198ce9e5b26"
+        },
+        {
+          "alias": "D11-CF-cfhold",
+          "identity": "DOT11-S-d9f2a344415f1ad4813d"
+        },
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-02",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-limit25",
+        "D11-CF-limit24",
+        "D11-CF-limit23"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "p.17 Statement of profit or loss"
+        },
+        {
+          "source_id": "D11-CF-limit24",
+          "section": "p.19 Statement of profit or loss"
+        },
+        {
+          "source_id": "D11-CF-limit23",
+          "section": "p.19 Statement of profit or loss"
+        }
+      ],
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "observation": "Standalone operating company revenue FY22–25 was −£10.798m, £49.861m, £76.956m, £113.695m; FY22 negative statutory revenue follows £49.829m non-recurring adjustment to £39.031m underlying revenue. Operating loss and PBT remain negative across periods; FY25 tax credit £51.444m yields £397.427m loss.",
+      "number_unit_basis": "GBP000, operating company only, statutory; chronological 2022,23,24,25.",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "values": [
+            -10798,
+            49861,
+            76956,
+            113695
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "FY22 via limit23 p19; FY23 via limit24 p19; FY24/25 limit25 p17",
+          "point_source_locators": [
+            {
+              "period": 2022,
+              "source_id": "D11-CF-limit23",
+              "locator": "p.19"
+            },
+            {
+              "period": 2023,
+              "source_id": "D11-CF-limit24",
+              "locator": "p.19"
+            },
+            {
+              "period": 2024,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            },
+            {
+              "period": 2025,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            }
+          ]
+        },
+        {
+          "metric": "operating profit/loss",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "values": [
+            -114807,
+            -110197,
+            -111055,
+            -130886
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "same",
+          "point_source_locators": [
+            {
+              "period": 2022,
+              "source_id": "D11-CF-limit23",
+              "locator": "p.19"
+            },
+            {
+              "period": 2023,
+              "source_id": "D11-CF-limit24",
+              "locator": "p.19"
+            },
+            {
+              "period": 2024,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            },
+            {
+              "period": 2025,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            }
+          ]
+        },
+        {
+          "metric": "pre-tax profit/loss",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "values": [
+            -219828,
+            -284790,
+            -378172,
+            -448871
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "same",
+          "point_source_locators": [
+            {
+              "period": 2022,
+              "source_id": "D11-CF-limit23",
+              "locator": "p.19"
+            },
+            {
+              "period": 2023,
+              "source_id": "D11-CF-limit24",
+              "locator": "p.19"
+            },
+            {
+              "period": 2024,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            },
+            {
+              "period": 2025,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            }
+          ]
+        },
+        {
+          "metric": "post-tax profit/loss",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "values": [
+            -219828,
+            -284790,
+            -378172,
+            -397427
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "same",
+          "point_source_locators": [
+            {
+              "period": 2022,
+              "source_id": "D11-CF-limit23",
+              "locator": "p.19"
+            },
+            {
+              "period": 2023,
+              "source_id": "D11-CF-limit24",
+              "locator": "p.19"
+            },
+            {
+              "period": 2024,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            },
+            {
+              "period": 2025,
+              "source_id": "D11-CF-limit25",
+              "locator": "p.17"
+            }
+          ]
+        }
+      ],
+      "relationships": [],
+      "limitations": "Not consolidated group; negative revenue is an accounting effect, not negative physical sales; parent or group lines must never be added.",
+      "target_screen": "Inside",
+      "potential_graphic": "Standalone legal P&L series; FY22 annotation with underlying/statutory bridge",
+      "explanatory_wording": "Standalone operating company revenue FY22–25 was −£10.798m, £49.861m, £76.956m, £113.695m; FY22 negative statutory revenue follows £49.829m non-recurring adjustment to £39.031m underlying revenue. Operating loss and PBT remain negative across periods; FY25 tax credit £51.444m yields £397.427m loss.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        },
+        {
+          "alias": "D11-CF-limit24",
+          "identity": "DOT11-S-ad637eef92c464501498"
+        },
+        {
+          "alias": "D11-CF-limit23",
+          "identity": "DOT11-S-a7bfff6ae11ec4adf0c1"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-CF-03",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-limit25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "pp.17–18 P&L and statement of financial position"
+        }
+      ],
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "observation": "Standalone 2025/24 cost of sales £50.313m/£38.411m, gross profit £63.382m/£38.545m, admin £196.136m/£149.874m, other income £1.868m/£0.274m; net assets deficit £1,339.805m/£1,025.131m. PPE £4,364.384m/£3,850.494m; liabilities £6,060.386m/£5,120.022m.",
+      "number_unit_basis": "GBP000; FY25/24 standalone statutory",
+      "metrics": [
+        {
+          "metric": "cost of sales",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            50313,
+            38411
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "gross profit",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            63382,
+            38545
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "administrative expense",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            196136,
+            149874
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "other income",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            1868,
+            274
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "assets",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            4720581,
+            4094891
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "PPE",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            4364384,
+            3850494
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "liabilities",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            6060386,
+            5120022
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        },
+        {
+          "metric": "net assets",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            -1339805,
+            -1025131
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "pp17–18"
+        }
+      ],
+      "relationships": [],
+      "limitations": "Asset stock not UK GVA or capex; group lease/PPE and company balances overlap. Do not infer financial viability solely from company negative equity.",
+      "target_screen": "Inside",
+      "potential_graphic": "Separate legal company revenue-cost-profit bridge and balance structure",
+      "explanatory_wording": "Standalone 2025/24 cost of sales £50.313m/£38.411m, gross profit £63.382m/£38.545m, admin £196.136m/£149.874m, other income £1.868m/£0.274m; net assets deficit £1,339.805m/£1,025.131m. PPE £4,364.384m/£3,850.494m; liabilities £6,060.386m/£5,120.022m.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-CF-04",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-limit25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "p.19 statement of cash flows; p.43 Note 23 group loans"
+        }
+      ],
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "observation": "Standalone company FY25/24 operations used £80.713m/£53.434m; investment used £431.524m/£383.273m; financing provided £519.630m/£418.705m, chiefly group loan proceeds £525.556m/£425.338m. Closing cash £23.496m/£16.103m. FY25 PPE acquisitions £528.584m and grant receipts £96.736m.",
+      "number_unit_basis": "GBP000; audited cash flows, year ended December; positive receipts, negative uses",
+      "metrics": [
+        {
+          "metric": "operating cash flow",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            -80713,
+            -53434
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        },
+        {
+          "metric": "investing cash flow",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            -431524,
+            -383273
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        },
+        {
+          "metric": "financing cash flow",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            519630,
+            418705
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        },
+        {
+          "metric": "intercompany loan proceeds",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            525556,
+            425338
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        },
+        {
+          "metric": "PPE cash acquisitions",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            528584,
+            414532
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        },
+        {
+          "metric": "government grant cash receipt",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            96736,
+            34874
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        },
+        {
+          "metric": "closing cash",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            23496,
+            16103
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p19"
+        }
+      ],
+      "relationships": [],
+      "limitations": "Intercompany financing is internal group flow; PPE acquisition cash and government grant receipt are not grant awards or GVA.",
+      "target_screen": "Inside",
+      "potential_graphic": "Separate signed cash-flow bridge with operating/investing/financing and ending cash",
+      "explanatory_wording": "Standalone company FY25/24 operations used £80.713m/£53.434m; investment used £431.524m/£383.273m; financing provided £519.630m/£418.705m, chiefly group loan proceeds £525.556m/£425.338m. Closing cash £23.496m/£16.103m. FY25 PPE acquisitions £528.584m and grant receipts £96.736m.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-CF-05",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "identity/economics",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-limit25",
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "pp.18,29–30,43–44 Notes 4,6,23,24"
+        },
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.54,63,79,83 Notes 4,15,C5"
+        }
+      ],
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "observation": "CityFibre Ltd reports no employees: workforce services are group recharges. Amounts owed to group undertakings (trade and loan balances) £5,675.702m (2025) and £4,841.223m (2024), with interest on related party loans £316.497m/£259.918m. CFIH parent-only intercompany receivable £6,515.844m at FY25 statement and £6,515.843m in note C5. Distinguish standalone operating liabilities from group external financing; different loan agreements and dates.",
+      "number_unit_basis": "GBP000, group charges and legal-entity assets/liabilities; FY25/24; 6% intra-group loan rates not external debt rate",
+      "metrics": [
+        {
+          "metric": "amounts owed to group undertakings (trade and loans)",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            5675702,
+            4841223
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p43 Note23"
+        },
+        {
+          "metric": "related-party loan interest",
+          "scope": "CityFibre Ltd (09759465), standalone legal company",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            316497,
+            259918
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-limit25",
+          "section": "p30 Note6"
+        }
+      ],
+      "relationships": [],
+      "limitations": "FY24 company Note23 total balance owed exceeds noncurrent related balance £4,838.608m by £2.615m; current vs non-current classification needs reconciliation. FY25 parent note/face £1k difference held. FY24 related-party services displayed total +£898.361m despite component sum −£898.361m; no unsupported correction.",
+      "target_screen": "Inside",
+      "potential_graphic": "Legal perimeter overlay with related-party arrows, no netting or sum of external debt",
+      "explanatory_wording": "CityFibre Ltd reports no employees: workforce services are group recharges. Amounts owed to group undertakings (trade and loan balances) £5,675.702m (2025) and £4,841.223m (2024), with interest on related party loans £316.497m/£259.918m. CFIH parent-only intercompany receivable £6,515.844m at FY25 statement and £6,515.843m in note C5. Distinguish standalone operating liabilities from group external financing; different loan agreements and dates.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        },
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Clean audited CFIH group accounts and/or public PSC web registry; operating-company-specific filing-dependent details held.",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-CF-06",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-cf24",
+        "D11-CF-cf23",
+        "D11-CF-cf22"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "p.38 group income statement"
+        },
+        {
+          "source_id": "D11-CF-cf24",
+          "section": "p.37 group income statement"
+        },
+        {
+          "source_id": "D11-CF-cf23",
+          "section": "p.35 group income statement"
+        },
+        {
+          "source_id": "D11-CF-cf22",
+          "section": "pp.36,48–49 consolidated statement and Notes 1–2"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Group statutory revenues: FY21 restated £53.996m; FY22 £30.973m; FY23 £99.675m; FY24 £133.871m; FY25 £169.576m (FY24–25 retained anchors, not counted separately). FY21 restatement reclassified £10.308m customer payments from administrative expense to revenue, without changing operating loss. FY22 £80.802m underlying less £49.829m non-recurring revenue reduction yields £30.973m statutory.",
+      "number_unit_basis": "GBP000; consolidated; calendar years; FY21 restated; historical underlying separately tagged.",
+      "metrics": [
+        {
+          "metric": "statutory revenue",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "values": [
+            53996,
+            30973,
+            99675,
+            133871,
+            169576
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-cf22",
+          "section": "FY21/22 p49; FY23 cf23 p35; FY24/25 cf25 p38",
+          "point_source_locators": [
+            {
+              "period": 2021,
+              "source_id": "D11-CF-cf22",
+              "locator": "pp.36,48–49"
+            },
+            {
+              "period": 2022,
+              "source_id": "D11-CF-cf22",
+              "locator": "pp.36,48–49"
+            },
+            {
+              "period": 2023,
+              "source_id": "D11-CF-cf23",
+              "locator": "p.35"
+            },
+            {
+              "period": 2024,
+              "source_id": "D11-CF-cf25",
+              "locator": "p.38"
+            },
+            {
+              "period": 2025,
+              "source_id": "D11-CF-cf25",
+              "locator": "p.38"
+            }
+          ]
+        }
+      ],
+      "relationships": [],
+      "limitations": "Do not use a naive straight-line trend or CAGR through the IFRS15 adjustment; anonymous customer not named. Current group consolidation perimeter changes with acquisitions; not organic growth alone.",
+      "target_screen": "Inside",
+      "potential_graphic": "Consolidated group line plus an explicit FY21/22 accounting bridge",
+      "explanatory_wording": "Group statutory revenues: FY21 restated £53.996m; FY22 £30.973m; FY23 £99.675m; FY24 £133.871m; FY25 £169.576m (FY24–25 retained anchors, not counted separately). FY21 restatement reclassified £10.308m customer payments from administrative expense to revenue, without changing operating loss. FY22 £80.802m underlying less £49.829m non-recurring revenue reduction yields £30.973m statutory.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-cf24",
+          "identity": "DOT11-S-0be1e5439c49adda5537"
+        },
+        {
+          "alias": "D11-CF-cf23",
+          "identity": "DOT11-S-fb46a27dbb4fc24a677c"
+        },
+        {
+          "alias": "D11-CF-cf22",
+          "identity": "DOT11-S-b88a3c9f0c79d55d918b"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-07",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics / functions",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-cf22"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.12,53 Note 2 revenue"
+        },
+        {
+          "source_id": "D11-CF-cf22",
+          "section": "p.49 Note 2 for accounting history"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "FY25 group UK revenue on own network £144.689m, off own network £24.887m versus £105.854m and £28.017m FY24. Sum matches audited total exactly. On-net represents own infrastructure services; off-net is services delivered over third-party networks. Distinguish these from consumer/business end-sector cuts.",
+      "number_unit_basis": "GBP000, statutory all UK revenue, FY25/24; on-net share 85.32%/79.07% simple derived ratios.",
+      "metrics": [
+        {
+          "metric": "on-net revenue",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            144689,
+            105854
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-cf25",
+          "section": "p53 Note2"
+        },
+        {
+          "metric": "off-net revenue",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            24887,
+            28017
+          ],
+          "unit": "GBP thousands",
+          "basis": "statutory",
+          "source_id": "D11-CF-cf25",
+          "section": "p53 Note2"
+        }
+      ],
+      "relationships": [],
+      "limitations": "Revenue != output/GVA; no SIC allocation, value added, customer-specific contribution or revenue concentration imputed. Entanet change may affect FY26 comparison; no FY26 pro forma.",
+      "target_screen": "Landscape / Inside",
+      "potential_graphic": "Two stacked bars with reconciliation to statutory group total; optional share labels",
+      "explanatory_wording": "FY25 group UK revenue on own network £144.689m, off own network £24.887m versus £105.854m and £28.017m FY24. Sum matches audited total exactly. On-net represents own infrastructure services; off-net is services delivered over third-party networks. Distinguish these from consumer/business end-sector cuts.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-cf22",
+          "identity": "DOT11-S-b88a3c9f0c79d55d918b"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-08",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.13,38,53 Note 3"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Group EBITDA bridge FY25: operating loss −207.236m + depreciation £176.937m + amortisation £28.246m + underlying impairment £3.056m = £1.003m EBITDA before £0.034m share-based payment and £28.168m non-recurring expense adjustments = £29.205m APM EBITDA. FY24 equivalent −176.687+145.347+19.631=−11.709m; +0.322+17.053=£5.666m. FY25 nonrecurring expense adjusts restructuring £3.171m, M&A/integration £9.808m and other £15.189m.",
+      "number_unit_basis": "GBP000; statutory group operating loss versus issuer APM; exact calculated bridge",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Headline £29.205m already Wave06; only bridge is delta. APM is not profit, cash flow or standard IFRS subtotal; impairment note total £9.621m includes nonrecurring £6.565m.",
+      "target_screen": "Inside",
+      "potential_graphic": "Waterfall statutory operating loss to APM, each adjustment separately labelled",
+      "explanatory_wording": "Group EBITDA bridge FY25: operating loss −207.236m + depreciation £176.937m + amortisation £28.246m + underlying impairment £3.056m = £1.003m EBITDA before £0.034m share-based payment and £28.168m non-recurring expense adjustments = £29.205m APM EBITDA. FY24 equivalent −176.687+145.347+19.631=−11.709m; +0.322+17.053=£5.666m. FY25 nonrecurring expense adjusts restructuring £3.171m, M&A/integration £9.808m and other £15.189m.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-09",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics / technology dependencies",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "p.55 Notes 5–6 and p.76 Note 26"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Group FY25 finance costs £393.437m = £288.438m underlying + £64.429m derivative fair-value loss + £40.570m debt modification loss. Finance income £55.267m includes £49.685m derivative net settlements and £5.582m deposit interest. FY24 finance costs £279.087m, finance income £95.287m. FY25 interest swap notional £2,734m; cap £79m; hedge accounting adopted in September 2025.",
+      "number_unit_basis": "GBP000 except rounded GBPm notional; audited group FY25/24; fair-value and settlement distinct",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Derivative notionals are neither cash nor assets nor debt. Do not forecast rates or covenant breach certainty. No counterparties named in these entries.",
+      "target_screen": "Inside / Forces",
+      "potential_graphic": "Reconciliation waterfall, separate timeline callout for hedge accounting",
+      "explanatory_wording": "Group FY25 finance costs £393.437m = £288.438m underlying + £64.429m derivative fair-value loss + £40.570m debt modification loss. Finance income £55.267m includes £49.685m derivative net settlements and £5.582m deposit interest. FY24 finance costs £279.087m, finance income £95.287m. FY25 interest swap notional £2,734m; cap £79m; hedge accounting adopted in September 2025.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-10",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics / strategy",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.63–65 Note15 borrowings, security and maturity"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Facility repricing SONIA margin 3.05–4.15% vs FY24 2.95–3.85%; bullet repayment 24 June 2029. FY25 borrowings carrying amount £3,808.710m reconciles from £3,780.614m opening + £7.500m draw −£38.205m transaction costs +£18.231m amortisation +£40.570m modification loss. Lending facility extended by £960m committed and £800m accordion in 2025; distinct availability, not total drawn money.",
+      "number_unit_basis": "GBP000 carrying amounts; interest margin percentage points; dates contractual at FY25 accounts.",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Group external debt, not intercompany; accordion not equivalent to committed headroom; subsequent modification/2026 recapitalisation requires lender or audited disclosure.",
+      "target_screen": "Inside / Forces",
+      "potential_graphic": "Debt carrying-amount bridge and maturity milestone (no unsupported forecast)",
+      "explanatory_wording": "Facility repricing SONIA margin 3.05–4.15% vs FY24 2.95–3.85%; bullet repayment 24 June 2029. FY25 borrowings carrying amount £3,808.710m reconciles from £3,780.614m opening + £7.500m draw −£38.205m transaction costs +£18.231m amortisation +£40.570m modification loss. Lending facility extended by £960m committed and £800m accordion in 2025; distinct availability, not total drawn money.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-11",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "supplier/customer / dependencies",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "p.64 Note15 Security and guarantees"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Cross-guarantee/security encompasses ten named obligors (CFIH, CityFibre Ltd, CityFibre Holdings, CityFibre Networks, Entanet Holdings, Entanet International, FibreNation, Bolt Pro Tem, Lit Fibre Group, Connect Infraco) at FY25. Lloyds Bank plc issues performance bonds for CityFibre Metro Networks and FibreNation in their Code operator obligations.",
+      "number_unit_basis": "Named legal roles as stated; no commercial amount or price inferred.",
+      "metrics": [],
+      "relationships": [
+        {
+          "counterparty": "Lloyds Bank plc",
+          "role": "performance bond provider",
+          "state": "FY25 stated arrangement",
+          "buyer_or_customer": "not inferred",
+          "value": null
+        }
+      ],
+      "limitations": "Historic accounting date; after Entanet transfer confirm security release/lender approvals separately. Performance bond role not bank-service volume or procurement lead.",
+      "target_screen": "Inside",
+      "potential_graphic": "Counterparty role diagram, security obligation edges dated FY25; no weight",
+      "explanatory_wording": "Cross-guarantee/security encompasses ten named obligors (CFIH, CityFibre Ltd, CityFibre Holdings, CityFibre Networks, Entanet Holdings, Entanet International, FibreNation, Bolt Pro Tem, Lit Fibre Group, Connect Infraco) at FY25. Lloyds Bank plc issues performance bonds for CityFibre Metro Networks and FibreNation in their Code operator obligations.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-12",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics / identity",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.79,83 Notes C1,C5 parent-only statements"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "CFIH standalone parent FY25/24 assets £7,001.371m/£6,028.152m, cash £107.508m/£61.789m, equity £3,185.166m/£2,242.801m, borrowings £3,808.710m/£3,780.614m. Intercompany loan asset £6,515.844m/£5,614.142m. Parent loss rounded £95m in FY25 versus profit £124m FY24, not consolidated loss.",
+      "number_unit_basis": "GBP000 statement amounts; rounded GBPm parent profit/loss; standalone holding company",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "C5 note £6,515.843m differs from face £6,515.844m by £0.001m, held pending source confirmation. Parent already included in consolidation; not a second contribution entity.",
+      "target_screen": "Inside",
+      "potential_graphic": "Parent-only reporting toggle, not another bar in consolidated economics",
+      "explanatory_wording": "CFIH standalone parent FY25/24 assets £7,001.371m/£6,028.152m, cash £107.508m/£61.789m, equity £3,185.166m/£2,242.801m, borrowings £3,808.710m/£3,780.614m. Intercompany loan asset £6,515.844m/£5,614.142m. Parent loss rounded £95m in FY25 versus profit £124m FY24, not consolidated loss.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-13",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics / strategy",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-limit25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "p.66 Note17 grant income"
+        },
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "pp.19,36 grant cash and Note17 deferred grant income"
+        }
+      ],
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "observation": "Group deferred grant income FY25 £146.670m = £45.734m opening + £102.804m additions − £1.868m amortisation. Legal operating company independently reports same closing deferred grant balance using opening £45.736m + £102.802m additions − £1.868m amortisation. Operating company grant cash FY25 £96.736m differs by £0.002m from group £96.738m. Preserve accounting, cash and contract scopes.",
+      "number_unit_basis": "GBP000; stock and movements under grant accounting; group vs standalone distinct",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Different grant additions/cash/award/recognition; no assumption every payment BDUK; not GVA or awarded contract value; no addition across perimeter.",
+      "target_screen": "Inside / Forces",
+      "potential_graphic": "Deferred grant bridge and cash receipt separate, crosslink regulator strand instead of adding totals",
+      "explanatory_wording": "Group deferred grant income FY25 £146.670m = £45.734m opening + £102.804m additions − £1.868m amortisation. Legal operating company independently reports same closing deferred grant balance using opening £45.736m + £102.802m additions − £1.868m amortisation. Operating company grant cash FY25 £96.736m differs by £0.002m from group £96.738m. Preserve accounting, cash and contract scopes.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Clean audited CFIH group accounts and/or public PSC web registry; operating-company-specific filing-dependent details held.",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-CF-14",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "economics / customer",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-limit25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.65–66 Note16 unsatisfied performance obligations"
+        },
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "p.36 Note16 expected revenue"
+        }
+      ],
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "observation": "Group unsatisfied contract performance obligations FY25/24 £62.648m/£55.201m; company alone £60.130m/£54.072m. FY25 group maturity buckets £10.962m, £8.596m, £15.176m, £27.914m; FY25 company £10.121m, £7.002m, £15.093m, £27.914m. The performance obligations table is gross; balance-sheet deferred revenue separately nets £8m accrued income.",
+      "number_unit_basis": "GBP000; accounting contractual expected revenue timing, not order book; year-end stocks",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "No contracted counterparty or assured future cash implied; not disjoint, group includes company. No revenue growth inference.",
+      "target_screen": "Inside",
+      "potential_graphic": "Maturity bars with perimeter switch and accounting obligation caveat",
+      "explanatory_wording": "Group unsatisfied contract performance obligations FY25/24 £62.648m/£55.201m; company alone £60.130m/£54.072m. FY25 group maturity buckets £10.962m, £8.596m, £15.176m, £27.914m; FY25 company £10.121m, £7.002m, £15.093m, £27.914m. The performance obligations table is gross; balance-sheet deferred revenue separately nets £8m accrued income.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Clean audited CFIH group accounts and/or public PSC web registry; operating-company-specific filing-dependent details held.",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-CF-15",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "functions / operating model",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-limit25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "p.54 Note4 staff costs"
+        },
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "p.29 Note4 nil direct employees; p.44 Note24 capitalised costs"
+        }
+      ],
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "observation": "Group average staff by functions 2025/24: Commercial 94/89; Corporate 167/157; Customer 390/321; Delivery 299/508; Technology & Design 523/519; total 1,473/1,594. Payroll £136.808m/£142.067m includes capitalised staff cost £83m/£88m. Standalone legal operating company nil employees reflects group recharge, with capitalised labour PPE £76m/£84m and intangibles £5m/nil.",
+      "number_unit_basis": "Average headcount incl directors (count), GBP000 payroll; calendar FY; legal capitalization rounded GBPm",
+      "metrics": [
+        {
+          "metric": "Commercial",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            94,
+            89
+          ],
+          "unit": "average staff count",
+          "basis": "average annual staff including directors",
+          "source_id": "D11-CF-cf25",
+          "section": "p54 Note4"
+        },
+        {
+          "metric": "Corporate",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            167,
+            157
+          ],
+          "unit": "average staff count",
+          "basis": "average annual staff including directors",
+          "source_id": "D11-CF-cf25",
+          "section": "p54 Note4"
+        },
+        {
+          "metric": "Customer",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            390,
+            321
+          ],
+          "unit": "average staff count",
+          "basis": "average annual staff including directors",
+          "source_id": "D11-CF-cf25",
+          "section": "p54 Note4"
+        },
+        {
+          "metric": "Delivery",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            299,
+            508
+          ],
+          "unit": "average staff count",
+          "basis": "average annual staff including directors",
+          "source_id": "D11-CF-cf25",
+          "section": "p54 Note4"
+        },
+        {
+          "metric": "Technology & Design",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            523,
+            519
+          ],
+          "unit": "average staff count",
+          "basis": "average annual staff including directors",
+          "source_id": "D11-CF-cf25",
+          "section": "p54 Note4"
+        },
+        {
+          "metric": "Total average staff",
+          "scope": "CityFibre Infrastructure Holdings Ltd (08772997), consolidated group",
+          "periods": [
+            2025,
+            2024
+          ],
+          "values": [
+            1473,
+            1594
+          ],
+          "unit": "average staff count",
+          "basis": "average annual staff including directors",
+          "source_id": "D11-CF-cf25",
+          "section": "p54 Note4"
+        }
+      ],
+      "relationships": [],
+      "limitations": "Functional staff counts do not indicate reporting lines or productivity; headcounts not FTE unless source says so; capitalised staff already included; not add company labour to group.",
+      "target_screen": "Inside",
+      "potential_graphic": "Paired horizontal functional staff bars, with legal entity/service recharge and capitalisation note",
+      "explanatory_wording": "Group average staff by functions 2025/24: Commercial 94/89; Corporate 167/157; Customer 390/321; Delivery 299/508; Technology & Design 523/519; total 1,473/1,594. Payroll £136.808m/£142.067m includes capitalised staff cost £83m/£88m. Standalone legal operating company nil employees reflects group recharge, with capitalised labour PPE £76m/£84m and intangibles £5m/nil.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Clean audited CFIH group accounts and/or public PSC web registry; operating-company-specific filing-dependent details held.",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-CF-16",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "functions / leadership",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-mgmt",
+        "D11-CF-ceotrans",
+        "D11-CF-add25",
+        "D11-CF-cfpeople"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-mgmt",
+          "section": "Management team: leadership bios"
+        },
+        {
+          "source_id": "D11-CF-ceotrans",
+          "section": "CEO succession announcement"
+        },
+        {
+          "source_id": "D11-CF-add25",
+          "section": "pp.1–2 Topco board composition through 30 Jun 2026"
+        },
+        {
+          "source_id": "D11-CF-cfpeople",
+          "section": "Officers: CFIH legal entity"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Functional accountability: Sarah Malin COO accountable for deployment, integration, engineering, technical operations, network performance and customer services; Rob Hamlin CSO covers strategy/product/business development/M&A and ESG; George Wareing promoted CCO 2025; Ana Higgs CPO and Polly Weitzman senior general counsel are stated group executives. Retain Simon Holden CEO/Nick Dunn CFO anchors. Topco board and CFIH registered directors are separately identified.",
+      "number_unit_basis": "Named roles and dates where publisher explicitly gives them; no numerical staffing assignment",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Dynamic management role page; no unverified direct-report hierarchy. Addendum footer company number inconsistent; use named Topco remit only. Party biographies not performance metrics.",
+      "target_screen": "Inside",
+      "potential_graphic": "Functional accountability cards, separate Topco board overlay; avoid invented org chart",
+      "explanatory_wording": "Functional accountability: Sarah Malin COO accountable for deployment, integration, engineering, technical operations, network performance and customer services; Rob Hamlin CSO covers strategy/product/business development/M&A and ESG; George Wareing promoted CCO 2025; Ana Higgs CPO and Polly Weitzman senior general counsel are stated group executives. Retain Simon Holden CEO/Nick Dunn CFO anchors. Topco board and CFIH registered directors are separately identified.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-mgmt",
+          "identity": "DOT11-S-bf077d09b589d2752a35"
+        },
+        {
+          "alias": "D11-CF-ceotrans",
+          "identity": "DOT11-S-603bbc5da58a0d2761d7"
+        },
+        {
+          "alias": "D11-CF-add25",
+          "identity": "DOT11-S-2603e61a68bc5bf1267a"
+        },
+        {
+          "alias": "D11-CF-cfpeople",
+          "identity": "DOT11-S-b4f0fedcb170a707cba9"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-17",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "technology dependencies",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-xgs22",
+        "D11-CF-mid26"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-xgs22",
+          "section": "25 July 2022 release: technology vendors and York trial"
+        },
+        {
+          "source_id": "D11-CF-mid26",
+          "section": "p.1 H1 review XGS-PON completion"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Calix named incumbent GPON partner since 2018; Nokia service aggregation supplier since 2016; selected XGS-PON suppliers Calix and Nokia. York migration trial involved Calix, LambdaNetworks and Splice Group; company later confirms nationwide XGS-PON upgrade completed enabling multi-gig wholesale services.",
+      "number_unit_basis": "Named suppliers and role/date; trial and national capability distinct",
+      "metrics": [],
+      "relationships": [
+        {
+          "counterparty": "Calix",
+          "role": "GPON and selected XGS-PON vendor",
+          "state": "2022 announcement"
+        },
+        {
+          "counterparty": "Nokia",
+          "role": "aggregation and selected XGS-PON vendor",
+          "state": "2022 announcement"
+        },
+        {
+          "counterparty": "LambdaNetworks",
+          "role": "York trial integration",
+          "state": "historical 2022 trial"
+        },
+        {
+          "counterparty": "Splice Group",
+          "role": "York trial",
+          "state": "historical 2022 trial"
+        }
+      ],
+      "limitations": "No procurement value, renewal, current shares, SLA or actual speed distribution; 8.5Gbps product launch retained Wave06, not recounted. Avoid inference every network asset uses both vendors.",
+      "target_screen": "Inside",
+      "potential_graphic": "Network layer dependencies with dates; use role edges not spend weights",
+      "explanatory_wording": "Calix named incumbent GPON partner since 2018; Nokia service aggregation supplier since 2016; selected XGS-PON suppliers Calix and Nokia. York migration trial involved Calix, LambdaNetworks and Splice Group; company later confirms nationwide XGS-PON upgrade completed enabling multi-gig wholesale services.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-xgs22",
+          "identity": "DOT11-S-78205f79b060484a402d"
+        },
+        {
+          "alias": "D11-CF-mid26",
+          "identity": "DOT11-S-00fa701fdc2e93c6acbc"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-18",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "functions / service flows",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-business26",
+        "D11-CF-productb",
+        "D11-CF-connecthelp"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-business26",
+          "section": "20 January 2026 release product/coverage and Giacom quote"
+        },
+        {
+          "source_id": "D11-CF-productb",
+          "section": "Business FTTP Local/National Access product explanations"
+        },
+        {
+          "source_id": "D11-CF-connecthelp",
+          "section": "Help guidance: service provider contract"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "CityFibre opened business FTTP across >4.5m premises on 20 Jan 2026, offered symmetrical speeds up to 2.5Gbps and repair target under eight hours; dedicated ethernet offer >260k businesses availability and issuer reports >50% YoY Ethernet sector growth 2025 without precise denominator. Local handoff at individual fibre exchanges, National at one or more points of interconnect, hybrid eligible. End-user contractual service relationship is with ISP, not network infrastructure operator.",
+      "number_unit_basis": "Premises/business availability counts vs connections; Gbps advertised capability; repair offer not realised SLA; growth issuer-defined unspecified basis",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Do not add residential coverage; 260k addressability not connected enterprises; no actual repair performance, adoption or product revenue confirmed. Growth withheld from comparative metric chart until definition.",
+      "target_screen": "Inside / Landscape",
+      "potential_graphic": "Service flow wholesale network → ISP/aggregator → customer; local and national handoff paths; separate offer vs actual",
+      "explanatory_wording": "CityFibre opened business FTTP across >4.5m premises on 20 Jan 2026, offered symmetrical speeds up to 2.5Gbps and repair target under eight hours; dedicated ethernet offer >260k businesses availability and issuer reports >50% YoY Ethernet sector growth 2025 without precise denominator. Local handoff at individual fibre exchanges, National at one or more points of interconnect, hybrid eligible. End-user contractual service relationship is with ISP, not network infrastructure operator.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-business26",
+          "identity": "DOT11-S-3ac340b6439fe56d8ba9"
+        },
+        {
+          "alias": "D11-CF-productb",
+          "identity": "DOT11-S-048706e2a96ee1b52f75"
+        },
+        {
+          "alias": "D11-CF-connecthelp",
+          "identity": "DOT11-S-f1a97bf1d9a78a6f158a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-19",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "supplier/customer",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-business26",
+        "D11-CF-zenhub",
+        "D11-CF-zeneta"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-business26",
+          "section": "20 January 2026 release Giacom Cloud Market partner"
+        },
+        {
+          "source_id": "D11-CF-zenhub",
+          "section": "Zen Fibre Hub partner channel May 2025 launch"
+        },
+        {
+          "source_id": "D11-CF-zeneta",
+          "section": "Ethernet portfolio expansion announcement"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Giacom states CityFibre covered residential and business postcodes available through Cloud Market to its community of 6,000 MSP/resellers. Zen launched Fibre Hub, integrating CityFibre and Openreach wholesale networks; its future Ethernet Flex/DIA announcement distinguishes burstable and dedicated service options. On 27 November 2025, issuer representatives reported >500 partners accessing CityFibre products via Zen Fibre Hub and Zen reported connecting 30,000 customers to the CityFibre network; partnership stated since 2019. Ethernet Flex 200 Mbps committed / up to 1 Gbps burst, DIA 1 Gbps dedicated were then still to become fully available.",
+      "number_unit_basis": "Partner community count, not CF users or MSP contracts; stated launch vs planned products. >500 partners; 30,000 connected customers, both as reported 27 Nov 2025; cannot add to Giacom or CF total; offer Mbps/Gbps not observed speeds.",
+      "metrics": [],
+      "relationships": [
+        {
+          "counterparty": "Giacom",
+          "role": "business wholesale channel / MSP platform",
+          "state": "2026 announcement"
+        },
+        {
+          "counterparty": "Zen Internet",
+          "role": "multi-network wholesale aggregation and channel",
+          "state": "May 2025 reported launch; 27 Nov 2025 issuer reported >500 accessing partners and Zen 30,000 connections; Ethernet expansion future offer"
+        }
+      ],
+      "limitations": "No platform spend, volume allocation, exclusivity, contract legal entity, fulfilment or renewal evidence. Do not count Zen as CityFibre-owned infrastructure.",
+      "target_screen": "Inside",
+      "potential_graphic": "Partner route-to-market arrows; 6,000 label only on Giacom community if eligible",
+      "explanatory_wording": "Giacom states CityFibre covered residential and business postcodes available through Cloud Market to its community of 6,000 MSP/resellers. Zen launched Fibre Hub, integrating CityFibre and Openreach wholesale networks; its future Ethernet Flex/DIA announcement distinguishes burstable and dedicated service options. On 27 November 2025, issuer representatives reported >500 partners accessing CityFibre products via Zen Fibre Hub and Zen reported connecting 30,000 customers to the CityFibre network; partnership stated since 2019. Ethernet Flex 200 Mbps committed / up to 1 Gbps burst, DIA 1 Gbps dedicated were then still to become fully available.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-business26",
+          "identity": "DOT11-S-3ac340b6439fe56d8ba9"
+        },
+        {
+          "alias": "D11-CF-zenhub",
+          "identity": "DOT11-S-70016113b875c0a184a3"
+        },
+        {
+          "alias": "D11-CF-zeneta",
+          "identity": "DOT11-S-973a173f49407df86104"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-20",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "identity / strategy",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-limit25",
+        "D11-CF-connexinpsc"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.76–78 acquisition Note27 on Connect Infraco"
+        },
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "pp.6,32 Note9,44 Note24 (changes in ownership and related non-cash transactions)"
+        },
+        {
+          "source_id": "D11-CF-connexinpsc",
+          "section": "CityFibre Ltd active corporate PSC 24 Mar 2025"
+        }
+      ],
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "observation": "Connect Infraco acquisition 24 March 2025: £82.753m consideration = £19.838m cash + £62.915m shares; fair-valued identifiable net assets £65.394m + goodwill £17.359m. Ultimate parent Topco provided consideration. Operating company later hive-up 28 Nov 2025 accounted £46m NBV and £37m goodwill, nil residual investment; not a second acquisition. PSC confirms CityFibre Ltd control notification effective 24 March.",
+      "number_unit_basis": "GBP000 acquisition table; rounded GBPm hive-up; group purchase vs company internal transfer.",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "No second investment or repeat network coverage; no unsourced acquisition attribution to UK GVA. Goodwill amount depends on group/individual entity basis; preserve distinct ledger. Hold textual inconsistency: Company strategic report p6 describes £54m goodwill relating to hived-up business, but Note24 p44 describes £37m and Note9 p32 records £36.623m addition / £69.834m closing goodwill. Do not reconcile these without company confirmation.",
+      "target_screen": "Inside / Forces",
+      "potential_graphic": "Acquisition / integration timeline with purchase bridge and separate legal transfer",
+      "explanatory_wording": "Connect Infraco acquisition 24 March 2025: £82.753m consideration = £19.838m cash + £62.915m shares; fair-valued identifiable net assets £65.394m + goodwill £17.359m. Ultimate parent Topco provided consideration. Operating company later hive-up 28 Nov 2025 accounted £46m NBV and £37m goodwill, nil residual investment; not a second acquisition. PSC confirms CityFibre Ltd control notification effective 24 March.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        },
+        {
+          "alias": "D11-CF-connexinpsc",
+          "identity": "DOT11-S-8cc3cde516e7b6d50f86"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Clean audited CFIH group accounts and/or public PSC web registry; operating-company-specific filing-dependent details held.",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-CF-21",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "supplier/customer / technology",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-vodafonethree",
+        "D11-CF-mid26"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-vodafonethree",
+          "section": "22 June 2026 main announcement and customer base paragraph"
+        },
+        {
+          "source_id": "D11-CF-mid26",
+          "section": "p.1 H1 VodafoneThree section"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "CityFibre signed new mobile network transmission contract announced 22 June 2026 and named preferred digital infrastructure supplier supporting VodafoneThree mobile site connectivity and retail broadband. >330,000 Vodafone residential broadband customers already connected to CityFibre at announcement; future network expansion >8m is a plan, not service availability. Shared reciprocal relationship with VodafoneThree research strand, count once.",
+      "number_unit_basis": ">330,000 connected Vodafone retail broadband customers as reported 22 June; mobile contract not priced; footprint 4.7m then, future >8m",
+      "metrics": [],
+      "relationships": [
+        {
+          "counterparty": "VodafoneThree",
+          "role": "customer; CityFibre preferred supplier for mobile transmission and retail broadband infrastructure",
+          "state": "contract announced 2026-06-22; residential connections reported active",
+          "shared_key": "DOT11-CF-21"
+        }
+      ],
+      "limitations": "No exclusivity beyond wording preferred, exact site count, supplier revenue, contractual spend, term or guaranteed build allocation. £11bn Vodafone network programme not CityFibre contract value. Do not add customer count to total CityFibre connections.",
+      "target_screen": "Inside / Landscape / Forces",
+      "potential_graphic": "Dual typed edge mobile transmission + wholesale residential with one shared relationship ID; timeline announcement",
+      "explanatory_wording": "CityFibre signed new mobile network transmission contract announced 22 June 2026 and named preferred digital infrastructure supplier supporting VodafoneThree mobile site connectivity and retail broadband. >330,000 Vodafone residential broadband customers already connected to CityFibre at announcement; future network expansion >8m is a plan, not service availability. Shared reciprocal relationship with VodafoneThree research strand, count once.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-vodafonethree",
+          "identity": "DOT11-S-b69bf9800d2422b5557c"
+        },
+        {
+          "alias": "D11-CF-mid26",
+          "identity": "DOT11-S-00fa701fdc2e93c6acbc"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted",
+      "corroboration_group_aliases": [
+        "R11-REG-014"
+      ]
+    },
+    {
+      "id": "DOT11-CF-22",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "supplier/customer / identity",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-entadeal",
+        "D11-CF-entapsc",
+        "D11-CF-entaPSCfile",
+        "D11-CF-entaCeased",
+        "D11-CF-entanet",
+        "D11-CF-entanetintpsc",
+        "D11-CF-entatopcopsc",
+        "D11-CF-terms"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-entadeal",
+          "section": "Strategic sale of Entanet and new wholesale partnership"
+        },
+        {
+          "source_id": "D11-CF-entapsc",
+          "section": "Enta Topco active, CFIH cessation effective 31 July 2026"
+        },
+        {
+          "source_id": "D11-CF-entaPSCfile",
+          "section": "Corporate PSC notification"
+        },
+        {
+          "source_id": "D11-CF-entaCeased",
+          "section": "Corporate PSC cessation"
+        },
+        {
+          "source_id": "D11-CF-entanet",
+          "section": "buyer ownership statement"
+        },
+        {
+          "source_id": "D11-CF-entanetintpsc",
+          "section": "Active corporate PSC"
+        },
+        {
+          "source_id": "D11-CF-entatopcopsc",
+          "section": "Topco PSC"
+        },
+        {
+          "source_id": "D11-CF-terms",
+          "section": "Terms: legacy identification of Entanet wholesale arm"
+        }
+      ],
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "observation": "Wave06 announced Entanet sale subject approvals. New Companies House registered control now shows CFIH ceased and Enta Topco Ltd 17014842 became corporate PSC of Entanet Holdings on 31 Jul 2026; buyer website confirms acquisition. Preserve distinct subsequent strategic wholesale-customer role announced, not audited realised revenue. Legacy CityFibre terms still refer to wholesale business as Entanet International Ltd; legal counterparty language needs reconciliation.",
+      "number_unit_basis": "Effective control-change date; PSC band at least 75% shares/votes and director appointment rights; not precise consideration or equity %, no contract amount",
+      "metrics": [],
+      "relationships": [
+        {
+          "counterparty": "Entanet Holdings Ltd",
+          "role": "former subsidiary; ownership control transfer",
+          "state": "CFIH PSC ceased 2026-07-31"
+        },
+        {
+          "counterparty": "Entanet",
+          "role": "announced strategic wholesale customer",
+          "state": "announced July 2026; actual volumes/terms unverified"
+        }
+      ],
+      "limitations": "Do not assert sale price, consolidated disposal gain, legal contract transfer or lender release; financial completion accounts unavailable. Buyer growth statement not actual contractual volumes.",
+      "target_screen": "Inside / Forces",
+      "potential_graphic": "Ownership edge ends 31 July; strategic customer edge distinct; clear unresolved counterparty/legal state",
+      "explanatory_wording": "Wave06 announced Entanet sale subject approvals. New Companies House registered control now shows CFIH ceased and Enta Topco Ltd 17014842 became corporate PSC of Entanet Holdings on 31 Jul 2026; buyer website confirms acquisition. Preserve distinct subsequent strategic wholesale-customer role announced, not audited realised revenue. Legacy CityFibre terms still refer to wholesale business as Entanet International Ltd; legal counterparty language needs reconciliation.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-entadeal",
+          "identity": "DOT11-S-4c88d30dd73315c0af3e"
+        },
+        {
+          "alias": "D11-CF-entapsc",
+          "identity": "DOT11-S-14dacd3342529df9b3ed"
+        },
+        {
+          "alias": "D11-CF-entaPSCfile",
+          "identity": "DOT11-S-af25d2bb2ba0b45e09a3"
+        },
+        {
+          "alias": "D11-CF-entaCeased",
+          "identity": "DOT11-S-18a387322bbdca319031"
+        },
+        {
+          "alias": "D11-CF-entanet",
+          "identity": "DOT11-S-c388f8259d8782a1a7ce"
+        },
+        {
+          "alias": "D11-CF-entanetintpsc",
+          "identity": "DOT11-S-4fdc43a3f190efe8c2f9"
+        },
+        {
+          "alias": "D11-CF-entatopcopsc",
+          "identity": "DOT11-S-31b95bc80c1f14f08868"
+        },
+        {
+          "alias": "D11-CF-terms",
+          "identity": "DOT11-S-207b544c21b56d0d5f02"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Clean audited CFIH group accounts and/or public PSC web registry; operating-company-specific filing-dependent details held.",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-CF-23",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "strategy / forces",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-cf25",
+        "D11-CF-decfund"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.31–32 Directors report: going concern"
+        },
+        {
+          "source_id": "D11-CF-decfund",
+          "section": "14 Dec 2026 CEO statement on funding"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Directors’ April 2026 downside model identifies access penetration/connection rates and SONIA financing costs as mechanisms reducing headroom at first loan leverage covenant test 30 June 2027. Base case compliant with limited headroom; committed funds and currently drawable accordion portion included, wider uncommitted capacity excluded. Mitigations described: rephase capex, cut discretionary opex, optimise working capital, further efficiency; waiver outside directors’ control. On 14 Dec 2026 issuer still describes £900m equity commitment and progressing recapitalisation.",
+      "number_unit_basis": "Historical audited scenario and date; £900m stated commitment (not proceeds); actual headroom unavailable",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "No new covenant failure, waiver, signed close, drawn capital or guaranteed future liquidity inferred. Material uncertainty retained at statement date. Independent CMA result handled separate strand. Distinguish attributed force mechanism from recommendation.",
+      "target_screen": "Forces",
+      "potential_graphic": "Mechanism/mitigation chain, first covenant milestone, separate Dec proposed finance state; no invented force score",
+      "explanatory_wording": "Directors’ April 2026 downside model identifies access penetration/connection rates and SONIA financing costs as mechanisms reducing headroom at first loan leverage covenant test 30 June 2027. Base case compliant with limited headroom; committed funds and currently drawable accordion portion included, wider uncommitted capacity excluded. Mitigations described: rephase capex, cut discretionary opex, optimise working capital, further efficiency; waiver outside directors’ control. On 14 Dec 2026 issuer still describes £900m equity commitment and progressing recapitalisation.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        },
+        {
+          "alias": "D11-CF-decfund",
+          "identity": "DOT11-S-f85bac192976ed44d810"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-24",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "functions / economics",
+      "classification": "verified source observations + explicit unresolved scope contradiction",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-limit25",
+        "D11-CF-cf25"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-limit25",
+          "section": "pp.5–6 company strategic report/KPIs"
+        },
+        {
+          "source_id": "D11-CF-cf25",
+          "section": "pp.9–12 group KPIs"
+        }
+      ],
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "observation": "Company table FY25/24 cumulative consumer live connections 719.6k/381.3k and additions 338.3k/159.2k versus group 848k/518.2k endpoints and 329.8k/181.2k additions. Legal strategic prose also mentions group 848k. Do not reconcile by subtraction because denominators/reporting and acquisition perimeter differ; footprint group 4.5m RFS and 4.7m passed not an additive legal-company footprint.",
+      "number_unit_basis": "Rounded thousands, FY-end and year additions; separate company and group table scopes.",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Cross-perimeter KPI difference unresolved. Hold blended KPI chart and derived subscriber categories until issuer definitions confirmed. Group endpoints already retained; new legal comparator and contradiction only.",
+      "target_screen": "Inside",
+      "potential_graphic": "Separate labelled table, no combined or difference chart until scope review",
+      "explanatory_wording": "Company table FY25/24 cumulative consumer live connections 719.6k/381.3k and additions 338.3k/159.2k versus group 848k/518.2k endpoints and 329.8k/181.2k additions. Legal strategic prose also mentions group 848k. Do not reconcile by subtraction because denominators/reporting and acquisition perimeter differ; footprint group 4.5m RFS and 4.7m passed not an additive legal-company footprint.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-limit25",
+          "identity": "DOT11-S-c766a80dd45c1749083a"
+        },
+        {
+          "alias": "D11-CF-cf25",
+          "identity": "DOT11-S-4870b43cfed8d50a6622"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-CF-25",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "technology / operations",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-mid26"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-mid26",
+          "section": "p.1 Key highlights critical national infrastructure"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Issuer H1 review reports almost 16,000 critical national infrastructure site connections, including schools, hospitals and GP surgeries; this supplies scope for the public-service operating flow rather than customer names.",
+      "number_unit_basis": "Approximately 16,000 connections, H1 issuer overview, site definition and date granularity not disclosed.",
+      "metrics": [],
+      "relationships": [],
+      "limitations": "Do not treat as 16,000 named clients, geographic partition or additional separate total to one million live connections; no named institution or contract inferred.",
+      "target_screen": "Inside / Landscape",
+      "potential_graphic": "Role-only public-service branch on network flow; no split or cumulative count",
+      "explanatory_wording": "Issuer H1 review reports almost 16,000 critical national infrastructure site connections, including schools, hospitals and GP surgeries; this supplies scope for the public-service operating flow rather than customer names.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-mid26",
+          "identity": "DOT11-S-00fa701fdc2e93c6acbc"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-CF-26",
+      "enterprise": "CityFibre",
+      "profile": "CityFibre",
+      "field": "supplier/customer / delivery",
+      "classification": "factual observation",
+      "novelty": "new candidate depth; prior corpus comparator, exact source eligibility unverified",
+      "source_refs": [
+        "D11-CF-kelly"
+      ],
+      "source_locators": [
+        {
+          "source_id": "D11-CF-kelly",
+          "section": "Historic Kelly Group nationwide customer connections expansion"
+        }
+      ],
+      "source_status": "candidate/not admitted",
+      "observation": "Kelly Group named preferred installation partner in historical issuer announcement, with issuer reporting 91% first-time installation success under the described partnership at that time.",
+      "number_unit_basis": "Historical reported percentage; denominator and period as described by dated issuer announcement, not current KPI.",
+      "metrics": [],
+      "relationships": [
+        {
+          "counterparty": "Kelly Group",
+          "role": "customer connection installation services",
+          "state": "historical issuer partnership; current status unverified"
+        }
+      ],
+      "limitations": "Do not infer contract still active or compare punctuality percentage with first-time installation success; no contract value or geographic allocation.",
+      "target_screen": "Inside",
+      "potential_graphic": "Dated supplier-role edge, outcome footnote only if period/definition validated; do not use trend chart",
+      "explanatory_wording": "Kelly Group named preferred installation partner in historical issuer announcement, with issuer reporting 91% first-time installation success under the described partnership at that time.",
+      "drill_down": "Open exact source revision and section; show entity, period, basis, comparator and limitations; candidate gate applies.",
+      "prior_pointer": "Wave06 TEL6-O016–O032; retained inventory reviewed, not counted again",
+      "source_identity_refs": [
+        {
+          "alias": "D11-CF-kelly",
+          "identity": "DOT11-S-ad485a701aa169120f96"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    }
+  ],
+  "qa": {
+    "source_ids_unique": true,
+    "observation_ids_unique": true,
+    "source_lifecycle_note": "All source captures candidate/not admitted. No query-bearing ONS workbook touched; no signed transport URL retained; no raw source document exported. No Source changes or runtime writes.",
+    "qa_passed": [
+      "Group on/off net sums",
+      "EBITDA bridge FY25 and FY24",
+      "Standalone cash flow and stock reconciliation FY25",
+      "Group borrowing carrying amount bridge",
+      "Group and company deferred grant bridge",
+      "Functional headcount totals",
+      "Acquisition consideration/goodwill bridge",
+      "Group finance/PBT bridge"
+    ],
+    "qa_held": [
+      "FY24 legal related-party services note sign discrepancy",
+      "FY24 total related loans vs non-current balance £2.615m difference classification",
+      "CFIH parent face/Note C5 £1k difference",
+      "Legal company versus group connection cohort definitions differ; no arithmetic subtraction",
+      "Topco governance addendum footer company number differs from CFIH",
+      "CityFibre current terms legacy Entanet wording versus registered PSC transfer",
+      "No audited FY26 post-disposal or new capital closing evidence",
+      "Company goodwill narrative p6 £54m vs Note24 p44 £37m and Note9 p32 £36.623m addition; unresolved accounting description",
+      "Trade and other receivables narrative p6 £197m vs p18 total £189.561m; definition mismatch, note source held"
+    ]
+  },
+  "prior_scope": {
+    "wave06_prior_ids": [
+      "TEL6-O016",
+      "TEL6-O017",
+      "TEL6-O018",
+      "TEL6-O019",
+      "TEL6-O020",
+      "TEL6-O021",
+      "TEL6-O022",
+      "TEL6-O023",
+      "TEL6-O024",
+      "TEL6-O025",
+      "TEL6-O026",
+      "TEL6-O027",
+      "TEL6-O028",
+      "TEL6-O029",
+      "TEL6-O030",
+      "TEL6-O031",
+      "TEL6-O032"
+    ],
+    "prior_observation_groups": 17,
+    "prior_profile_record": {
+      "name": "CityFibre",
+      "existing_route": "/mundara/uk/technology/cityfibre",
+      "role": "Wholesale alternative FTTP infrastructure, CFIH consolidated vs network/brand",
+      "maturity": "deep partial",
+      "full_standard_review_priority": true,
+      "retained_context": "ENT-CITYFIBRE; R2 breadth; TEL financing milestones",
+      "observation_ids": [
+        "TEL6-O016",
+        "TEL6-O017",
+        "TEL6-O018",
+        "TEL6-O019",
+        "TEL6-O020",
+        "TEL6-O021",
+        "TEL6-O022",
+        "TEL6-O023",
+        "TEL6-O024",
+        "TEL6-O025",
+        "TEL6-O026",
+        "TEL6-O027",
+        "TEL6-O028",
+        "TEL6-O029",
+        "TEL6-O030",
+        "TEL6-O031",
+        "TEL6-O032"
+      ],
+      "field_assessment": {
+        "identity_remit": "candidate partial; Wholesale alternative FTTP infrastructure, CFIH consolidated vs network/brand",
+        "financial_economic": "Audited FY25 income, balance sheet, cash flow and adjusted KPI plus nine-month FY26 management update",
+        "business_units_operating_model": "Wholesale RFS/pass/connection split, consumer and Business metrics, Entanet conditional separation",
+        "leadership": "Simon Holden and Nick Dunn at accounts date; owner consortium",
+        "strategy_transformations_mechanisms_dates": "Project Gigabit revised intervention, financing/covenant uncertainty, Connexin acquisition; Entanet agreement; penetration",
+        "technology": "XGS-PON capability and multi-gig offers, no measured experience",
+        "named_suppliers_customers": "Sky and Entanet customer roles; BDUK contract revised; financing counterparties named without lender-specific exposures"
+      },
+      "unresolved_gaps": [
+        "Current equity raise completion, updated funding/covenant analysis and full ownership mapping",
+        "Standalone/product geography and wholesale revenue contribution, customer concentration and named ISP contract terms",
+        "Entanet completion check, actual take-up definitions; cost structure, workforce leadership and outcomes",
+        "Audited vs preliminary reconciliation, TEL date conflict; exact Source review"
+      ],
+      "accepted_full_twin": false,
+      "source_admission": false,
+      "review_gate": "Independent researcher, architect, governed identity and Source owner; proposed v2 check used as gap lens, not authority. Actual accepted schedule/production contract and effective lifecycle required. No runtime changes."
+    },
+    "retained_source_trace_reviewed_count": 24,
+    "retained_context_reviewed": [
+      {
+        "source_key": "r2-breadth-bt",
+        "url": "https://www.bt.com/about/bt/our-company/group-businesses",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-breadth-cityfibre",
+        "url": "https://cityfibre.com/about-us",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-breadth-ecosystem-cityfibre",
+        "url": "https://cityfibre.com/partners",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-breadth-offer-bt",
+        "url": "https://business.bt.com/products/broadband/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-breadth-virgin-media-o2",
+        "url": "https://www.virginmediao2business.co.uk/about-us/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-breadth-vodafonethree",
+        "url": "https://www.vodafonethree.com/about/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-customer-bt-servicenow",
+        "url": "https://newsroom.bt.com/bt-group-expands-strategic-relationship-with-servicenow-to-improve-customer-and-employee-experiences/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-platform-msft-vodafone",
+        "url": "https://customers.microsoft.com/en-gb/story/1828935555184193958-vodafone-microsoft-365-copilot-telecommunications-en-united-kingdom",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "r2-platform-snow-vodafone",
+        "url": "https://www.servicenow.com/customers/vodafone.html",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "p59-cellnex-uk",
+        "url": "https://www.cellnex.com/gb-en/technology/tis/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "not exact bundled current"
+      },
+      {
+        "source_key": "p59-pxc",
+        "url": "https://www.pxc.co.uk/news/pxc-names-clive-selley-as-ceo-following-acquisition-by-bt-group",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "not exact bundled current"
+      },
+      {
+        "source_key": "p59-talktalk",
+        "url": "https://www.talktalk.co.uk/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "not exact bundled current"
+      },
+      {
+        "source_key": "p510-giffgaff",
+        "url": "https://www.giffgaff.com/about-us",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "not exact bundled current"
+      },
+      {
+        "source_key": "p510-nexfibre",
+        "url": "https://www.nexfibre.co.uk/about-us/",
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required",
+        "bundled_lifecycle": "not exact bundled current"
+      },
+      {
+        "source_key": "bt-finance",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-cash",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-openreach",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-ee",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-transformation",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-business",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-unit-ebitda",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-fy26-workforce",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-h127-service-revenue",
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      },
+      {
+        "source_key": "bt-business-ai-ops",
+        "url": "https://newsroom.bt.com/bt-business-collaborates-with-accenture-to-supercharge-ai-deployment/",
+        "status": "exact bundled current only within existing finding, effective live lifecycle unverified",
+        "bundled_lifecycle": "current"
+      }
+    ],
+    "exact_prior_source_recaptures": [
+      {
+        "id": "D11-CF-cf25",
+        "prior_capture_id": "cfacc",
+        "match": true
+      },
+      {
+        "id": "D11-CF-entadeal",
+        "prior_capture_id": "cfenta",
+        "match": true
+      },
+      {
+        "id": "D11-CF-mgmt",
+        "prior_capture_id": "cflead",
+        "match": true
+      },
+      {
+        "id": "D11-CF-decfund",
+        "prior_capture_id": "cfCMA",
+        "match": true
+      },
+      {
+        "id": "D11-CF-cf26q3",
+        "prior_capture_id": "cfh1",
+        "match": true
+      }
+    ],
+    "note": "Retained Wave06 group/technology/event anchors reused in depth; no duplicate claims counted. Retained trace is contextual and lifecycle-aware, not blanket current eligibility."
+  }
+}

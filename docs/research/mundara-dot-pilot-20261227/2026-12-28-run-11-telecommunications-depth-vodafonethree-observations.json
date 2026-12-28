@@ -1,0 +1,2682 @@
+{
+  "as_of": "2026-12-28",
+  "strand": "VodafoneThree",
+  "group_dispositions": {
+    "new_partial_clean_plus_held_transport_dependency": 2,
+    "held_only": 14,
+    "corroboration_or_merged_into_existing_group": 3,
+    "new_candidate_not_admitted": 11
+  },
+  "observations": [
+    {
+      "id": "DOT11-VT-01",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "identity & legal scope",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "The combined operating enterprise is not the holding company. VodafoneThree Holdings Limited (14903490; former Vodafone UK Trading Holdings Limited) is the holding/funding company; Vodafone Limited (01471587), Hutchison 3G UK Holdings Limited (03918124) and Hutchison 3G UK Limited (03885486) are separately registered companies. The holding accounts report a direct 100% holding of Vodafone Limited and Hutchison 3G UK Holdings, with the operating Three company held indirectly. The Companies House registered SIC entries are 61900, 33200+61900, 64209 and 61200 respectively. These are registry classes, not a full economic partition.",
+      "sources": [
+        {
+          "source_id": "CH-VTH",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490",
+          "sha256": "ad5646135a3df37e409688f9ff17ab74b78424d161646ab8ff3f969d15ae70f3",
+          "locator": "Overview: Previous names, Nature of business"
+        },
+        {
+          "source_id": "CH-VL",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587",
+          "sha256": "d3be423a10ca855400011a12bf6a9a5aa3e86ea3575e4594ee6b944ae62f4bf7",
+          "locator": "Overview: Nature of business"
+        },
+        {
+          "source_id": "CH-3H",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03918124",
+          "sha256": "312014569e401540ad96cfe8ef9953250826707b063239523b752e0d4af624fe",
+          "locator": "Overview: Nature of business"
+        },
+        {
+          "source_id": "CH-3L",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03885486",
+          "sha256": "2eda5fa4a39dc6f743fbfe611c0d612215239aeff956ecf90d9885e51baf4958",
+          "locator": "Overview: Nature of business"
+        },
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "Note 5, PDF p23 (printed 22), investments list"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Candidate legal entity crosswalk only; no canonical remap; all parent/child amounts overlap, do not sum. No UK GVA inference.",
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "presentation_candidate": {
+        "screen": "Landscape / Inside",
+        "graphic": "Legal perimeter tree with dated direct vs indirect shareholding and distinct legal badges; no revenue area or proportions.",
+        "wording": "The combined operating enterprise is not the holding company. VodafoneThree Holdings Limited (14903490; former Vodafone UK Trading Holdings Limited) is the holding/funding company; Vodafone Limited (01471587), Hutchison 3G UK Holdings Limited (03918124) and Hutchison 3G UK Limited (03885486) are separately registered companies. The holding accounts report a direct 100% holding of Vodafone Limited and Hutchison 3G UK Holdings, with the operating Three company held indirectly. The Companies House registered SIC entries are 61900, 33200+61900, 64209 and 61200 respectively. These are registry classes, not a full economic partition.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "CH-VTH",
+          "identity": "DOT11-S-ab7d37f191a4433eb3ab"
+        },
+        {
+          "alias": "CH-VL",
+          "identity": "DOT11-S-a7d250474f2197121b8e"
+        },
+        {
+          "alias": "CH-3H",
+          "identity": "DOT11-S-5fd2e48e4894f08f9160"
+        },
+        {
+          "alias": "CH-3L",
+          "identity": "DOT11-S-4ea6a3ab2c6513ad5ab5"
+        },
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Official clean registry identity records",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-VT-02",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "identity & legal scope",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Holding-company accounts identify other indirect 100%-owned entities including Talkmobile Limited, ID Communications Limited, UK Broadband Limited and minority / joint-held interests Mobile Broadband Network Limited (50%) and Digital Mobile Spectrum Limited (33%).",
+      "sources": [
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "Note 5, PDF p23 (printed 22)"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Ownership list at reporting-date scope; no attribution of JV total revenue or customer volumes. No exhaustive supplier map.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Perimeter tree expansion only; equity percentages not operating value share.",
+        "wording": "Holding-company accounts identify other indirect 100%-owned entities including Talkmobile Limited, ID Communications Limited, UK Broadband Limited and minority / joint-held interests Mobile Broadband Network Limited (50%) and Digital Mobile Spectrum Limited (33%).",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-03",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "identity & legal scope",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "VodafoneThree Holdings FY26 statutory accounts are single-entity FRS 101 financial statements, exempt from preparing consolidated accounts under Companies Act section 400; no employees in FY25 or FY26. The parent company performs investment and funding, not direct customer-network operation.",
+      "sources": [
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "PDF pp17,20 (printed 16,19), Notes 1.2 and 2; strategic report PDF p3 (printed 2)"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Consolidated UK group cash flow and complete unit financials are not supplied. Do not show zero employees as workforce count of the enterprise.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Text perimeter and exclusion note; do not plot holding workforce with operating workforce.",
+        "wording": "VodafoneThree Holdings FY26 statutory accounts are single-entity FRS 101 financial statements, exempt from preparing consolidated accounts under Companies Act section 400; no employees in FY25 or FY26. The parent company performs investment and funding, not direct customer-network operation.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-04",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "identity & legal scope",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "CMA confirms the 30 July share cancellation made Vodafone sole owner; the previous CK party ceased being bound by clause 2.3, while Vodafone obligations remain unchanged. The Cabinet Office variation effective 15 July also removed CK entities from the public order after transfer.",
+      "sources": [
+        {
+          "source_id": "CMA",
+          "url": "https://www.gov.uk/cma-cases/vodafone-slash-ck-hutchison-jv-merger-inquiry",
+          "sha256": "bf49bb0999725ce427ab3ddc625b8056be94776e6210f2143542f7be9c7070dc",
+          "locator": "31 July 2026 update"
+        },
+        {
+          "source_id": "NSI",
+          "url": "https://www.gov.uk/government/publications/merger-between-hutchison-3g-uk-holdings-limited-and-vodafone-limited-notice-of-final-order/acquisition-of-ck-hutchisons-49-stake-in-vodafone-three-holdings-limited-by-vodafone-group-plc-notice-of-final-order-variation",
+          "sha256": "9142c4fd880c7f34d1b4a09f756d07d486dc06b613bac8a4ae7372ba86ab4247",
+          "locator": "paras 1–6, effective 15 July 2026"
+        },
+        {
+          "source_id": "CMA-UND",
+          "url": "https://assets.publishing.service.gov.uk/media/67e6630b87cebda7c4ca4d0c/Final_undertakings.pdf",
+          "sha256": "a90a73552b2215a3be5b202573a87bbe9bad25618cd50bece2624f710af48998",
+          "locator": "para 2.3"
+        },
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "Note 14 PDF p27 (printed 26)"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Legal obligations retention is new increment beyond prior ownership completion. Public CH PSC listing still shows 50–75% nature-of-control band: held currentness discrepancy, not challenger to regulator-confirmed transaction; current beneficial-control filing reconciliation required.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Forces / Inside",
+        "graphic": "Chronology of binding/retained obligations; no legal compliance rating.",
+        "wording": "CMA confirms the 30 July share cancellation made Vodafone sole owner; the previous CK party ceased being bound by clause 2.3, while Vodafone obligations remain unchanged. The Cabinet Office variation effective 15 July also removed CK entities from the public order after transfer.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "CMA",
+          "identity": "DOT11-S-4c46c3f5b0efd76732d7"
+        },
+        {
+          "alias": "NSI",
+          "identity": "DOT11-S-f44fecbd4a654760d018"
+        },
+        {
+          "alias": "CMA-UND",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        },
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "counted_under": [
+        "R11-REG-001"
+      ],
+      "distinct_additional_locator_note": "Cabinet Office variation and stable filing supplement legal chronology; group counted once under R11-REG-001.",
+      "group_disposition": "corroboration_or_merged_into_existing_group"
+    },
+    {
+      "id": "DOT11-VT-05",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Holding-company FY26 statutory PBT £4,290.112m is investment income-driven, against FY25 loss £131.192m. Operating profit was £0.053m against £0.052m operating loss; FY26 dividends from group undertakings £4,321.519m, interest received £269.434m, interest payable £300.894m; tax expense £14.788m, PAT £4,275.324m. FY25 PAT loss £98.394m.",
+      "sources": [
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "PDF p13 income statement (printed 12), Notes 3–4 PDF p21 (printed 20)"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "operating profit",
+          "period": "FY26",
+          "value": 0.053,
+          "unit": "GBP m",
+          "measurement_basis": "single company, FRS101"
+        },
+        {
+          "metric": "operating profit",
+          "period": "FY25",
+          "value": -0.052,
+          "unit": "GBP m",
+          "measurement_basis": "single company, FRS101"
+        },
+        {
+          "metric": "dividend income",
+          "period": "FY26",
+          "value": 4321.519,
+          "unit": "GBP m",
+          "measurement_basis": "intra-group"
+        },
+        {
+          "metric": "interest receivable",
+          "period": "FY26",
+          "value": 269.434,
+          "unit": "GBP m",
+          "measurement_basis": "interest and similar income"
+        },
+        {
+          "metric": "interest payable",
+          "period": "FY26",
+          "value": -300.894,
+          "unit": "GBP m",
+          "measurement_basis": "expense"
+        },
+        {
+          "metric": "PBT",
+          "period": "FY26",
+          "value": 4290.112,
+          "unit": "GBP m",
+          "measurement_basis": "holding company"
+        },
+        {
+          "metric": "PBT",
+          "period": "FY25",
+          "value": -131.192,
+          "unit": "GBP m",
+          "measurement_basis": "holding company"
+        },
+        {
+          "metric": "tax expense",
+          "period": "FY26",
+          "value": -14.788,
+          "unit": "GBP m",
+          "measurement_basis": "sign for PBT bridge"
+        },
+        {
+          "metric": "PAT",
+          "period": "FY26",
+          "value": 4275.324,
+          "unit": "GBP m",
+          "measurement_basis": "holding company"
+        },
+        {
+          "metric": "PAT",
+          "period": "FY25",
+          "value": -98.394,
+          "unit": "GBP m",
+          "measurement_basis": "holding company"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Single holding company, £m converted from disclosed £000. Dividend is internal and cannot be shown as combined-operator revenue, profit, UK GVA, or additive segment economics. FY25 and FY26 legal structures differ.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Signed bridge of operating result, intra-group dividend, interest and tax explicitly labelled holding company.",
+        "wording": "Holding-company FY26 statutory PBT £4,290.112m is investment income-driven, against FY25 loss £131.192m. Operating profit was £0.053m against £0.052m operating loss; FY26 dividends from group undertakings £4,321.519m, interest received £269.434m, interest payable £300.894m; tax expense £14.788m, PAT £4,275.324m. FY25 PAT loss £98.394m.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-06",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Holding company net assets rose from £1,468.985m to £8,747.916m. FY26 equity bridge: £1,468.985m opening + £4,339.876m share issues – £1,336.269m dividends + £4,275.324m profit. Investments at FY26 £8,591.784m vs £6,264m; current debtors £1,519.718m vs £32.798m; long debtors £6,050m vs nil; current creditors £1,036.680m vs £4,827.813m; long creditors £6,376.906m vs nil.",
+      "sources": [
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "PDF pp14–15 (printed 13–14), statement of financial position and changes in equity"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "net assets",
+          "period": "FY26",
+          "value": 8747.916,
+          "unit": "GBP m",
+          "measurement_basis": "holding"
+        },
+        {
+          "metric": "net assets",
+          "period": "FY25",
+          "value": 1468.985,
+          "unit": "GBP m",
+          "measurement_basis": "holding"
+        },
+        {
+          "metric": "share issues",
+          "period": "FY26",
+          "value": 4339.876,
+          "unit": "GBP m",
+          "measurement_basis": "holding equity movement"
+        },
+        {
+          "metric": "dividends",
+          "period": "FY26",
+          "value": -1336.269,
+          "unit": "GBP m",
+          "measurement_basis": "holding equity movement"
+        },
+        {
+          "metric": "investments carrying amount",
+          "period": "FY26",
+          "value": 8591.784,
+          "unit": "GBP m",
+          "measurement_basis": "reported investments carrying value"
+        },
+        {
+          "metric": "investments carrying amount",
+          "period": "FY25",
+          "value": 6264,
+          "unit": "GBP m",
+          "measurement_basis": "reported investments carrying value"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "£000 converted to £m; gross amounts largely intragroup; no consolidated cash-flow claims; post-year share transaction omitted from period.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Holding entity equity bridge only; no chart of combined cash or debt.",
+        "wording": "Holding company net assets rose from £1,468.985m to £8,747.916m. FY26 equity bridge: £1,468.985m opening + £4,339.876m share issues – £1,336.269m dividends + £4,275.324m profit. Investments at FY26 £8,591.784m vs £6,264m; current debtors £1,519.718m vs £32.798m; long debtors £6,050m vs nil; current creditors £1,036.680m vs £4,827.813m; long creditors £6,376.906m vs nil.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-07",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "FY26 holding company Note 5 reports a £4,321.519m Vodafone Limited dividend received and a £40m capital contribution; debtors include £1,471.853m current and £6,010m long intra-group amounts, creditors £1,010.466m current and £6,276.579m long intra-group amounts. Subsequent equity events include £200m new JV capital (£102m + £98m) and July buyout share movements.",
+      "sources": [
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "PDF p22 Note 5, pp24–25 Notes 7–9; p27 Note 14"
+        },
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "PDF p24 changes in equity, 4,321.5m dividends"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "No external debt inference. Dividend recipient and payer align to rounding (0.019m), eliminate in group. July transaction is subsequent not FY26.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Two-way intercompany dividend/funding flow with internal label; no double count.",
+        "wording": "FY26 holding company Note 5 reports a £4,321.519m Vodafone Limited dividend received and a £40m capital contribution; debtors include £1,471.853m current and £6,010m long intra-group amounts, creditors £1,010.466m current and £6,276.579m long intra-group amounts. Subsequent equity events include £200m new JV capital (£102m + £98m) and July buyout share movements.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        },
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-08",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited FY26 standalone revenue £5,932.6m vs £5,851.8m in FY25. Adjusted EBITDAaL £1,243.3m vs £1,211.2m reconciles to £243.4m vs £124.5m operating profit after owned-asset depreciation/amortisation/disposal (£779.7m vs £816.3m) and other expenses (£220.2m vs £270.4m). Financing costs £283.4m vs £12.9m; PBT −£40m vs £111.6m; tax expense £79.2m vs £12.3m, PAT −£119.2m vs £99.3m.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "PDF p4 (printed 3) EBITDAaL bridge; p21 (printed 20) income statement; pp25–26 basis; p40 Note 2"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "revenue",
+          "period": "FY26",
+          "value": 5932.6,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; FRS101"
+        },
+        {
+          "metric": "revenue",
+          "period": "FY25",
+          "value": 5851.8,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; FRS101"
+        },
+        {
+          "metric": "adjusted EBITDAaL",
+          "period": "FY26",
+          "value": 1243.3,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; after leases APM"
+        },
+        {
+          "metric": "adjusted EBITDAaL",
+          "period": "FY25",
+          "value": 1211.2,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; after leases APM"
+        },
+        {
+          "metric": "owned-asset depreciation etc",
+          "period": "FY26",
+          "value": -779.7,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; bridge"
+        },
+        {
+          "metric": "owned-asset depreciation etc",
+          "period": "FY25",
+          "value": -816.3,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; bridge"
+        },
+        {
+          "metric": "other expenses",
+          "period": "FY26",
+          "value": -220.2,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; bridge"
+        },
+        {
+          "metric": "other expenses",
+          "period": "FY25",
+          "value": -270.4,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; bridge"
+        },
+        {
+          "metric": "operating profit",
+          "period": "FY26",
+          "value": 243.4,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; GAAP"
+        },
+        {
+          "metric": "operating profit",
+          "period": "FY25",
+          "value": 124.5,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; GAAP"
+        },
+        {
+          "metric": "financing costs",
+          "period": "FY26",
+          "value": -283.4,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; expense"
+        },
+        {
+          "metric": "financing costs",
+          "period": "FY25",
+          "value": -12.9,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; expense"
+        },
+        {
+          "metric": "PBT",
+          "period": "FY26",
+          "value": -40,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; GAAP"
+        },
+        {
+          "metric": "PBT",
+          "period": "FY25",
+          "value": 111.6,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; GAAP"
+        },
+        {
+          "metric": "tax expense",
+          "period": "FY26",
+          "value": -79.2,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; expense"
+        },
+        {
+          "metric": "tax expense",
+          "period": "FY25",
+          "value": -12.3,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; expense"
+        },
+        {
+          "metric": "PAT",
+          "period": "FY26",
+          "value": -119.2,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; GAAP"
+        },
+        {
+          "metric": "PAT",
+          "period": "FY25",
+          "value": 99.3,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited single company; GAAP"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "£m FRS101 single legal company. EBITDAaL is non-GAAP after leases; FY26 legal perimeter not combined UK Group. Predominantly UK revenue destination is not complete UK residence or value added.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Two-year signed bridge and KPI pairs with legal perimeter and APM definition.",
+        "wording": "Vodafone Limited FY26 standalone revenue £5,932.6m vs £5,851.8m in FY25. Adjusted EBITDAaL £1,243.3m vs £1,211.2m reconciles to £243.4m vs £124.5m operating profit after owned-asset depreciation/amortisation/disposal (£779.7m vs £816.3m) and other expenses (£220.2m vs £270.4m). Financing costs £283.4m vs £12.9m; PBT −£40m vs £111.6m; tax expense £79.2m vs £12.3m, PAT −£119.2m vs £99.3m.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-09",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited Note 2 differentiates service revenue £4,941.1m vs £4,860.4m, hardware £937.2m vs £932.2m and other revenue £54.3m vs £59.2m (FY26/FY25). Revenue from customer contracts was £5,878.3m vs £5,792.6m.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "Note 2 PDF p40 (printed 39), revenue breakdown"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "service",
+          "period": "FY26",
+          "value": 4941.1,
+          "unit": "GBP m",
+          "measurement_basis": "single Vodafone Limited, Note 2"
+        },
+        {
+          "metric": "hardware",
+          "period": "FY26",
+          "value": 937.2,
+          "unit": "GBP m",
+          "measurement_basis": "single Vodafone Limited, Note 2"
+        },
+        {
+          "metric": "other",
+          "period": "FY26",
+          "value": 54.3,
+          "unit": "GBP m",
+          "measurement_basis": "single Vodafone Limited, Note 2"
+        },
+        {
+          "metric": "service",
+          "period": "FY25",
+          "value": 4860.4,
+          "unit": "GBP m",
+          "measurement_basis": "single Vodafone Limited, Note 2"
+        },
+        {
+          "metric": "hardware",
+          "period": "FY25",
+          "value": 932.2,
+          "unit": "GBP m",
+          "measurement_basis": "single Vodafone Limited, Note 2"
+        },
+        {
+          "metric": "other",
+          "period": "FY25",
+          "value": 59.2,
+          "unit": "GBP m",
+          "measurement_basis": "single Vodafone Limited, Note 2"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Other includes leases/interest. Do not use the £991.5m alternative strategic-report other bucket as a different additive category; it is hardware plus other. No product geography allocation.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Two period stacked bars with exact additive revenue classes; no inferred market shares.",
+        "wording": "Vodafone Limited Note 2 differentiates service revenue £4,941.1m vs £4,860.4m, hardware £937.2m vs £932.2m and other revenue £54.3m vs £59.2m (FY26/FY25). Revenue from customer contracts was £5,878.3m vs £5,792.6m.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-10",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited net assets £1,938.5m vs £6,339.1m FY25. Equity movements FY26: comprehensive loss £101.9m, dividend £4,321.5m, £20m capital contribution, £2.8m share-based payments. Share premium reduction £9,227m transferred to retained earnings, not a cash expense. Long creditors increased £2,070.5m to £6,237.1m. Closing cash £16.4m vs £15m.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "PDF pp23–24 (printed 22–23) statements; p5 intercompany loan; pp25–26 FRS101 cash flow exemption"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "net assets",
+          "period": "FY26",
+          "value": 1938.5,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "net assets",
+          "period": "FY25",
+          "value": 6339.1,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "comprehensive result",
+          "period": "FY26",
+          "value": -101.9,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "dividend distribution",
+          "period": "FY26",
+          "value": -4321.5,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "capital contribution",
+          "period": "FY26",
+          "value": 20,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "share based payment",
+          "period": "FY26",
+          "value": 2.8,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "long creditors",
+          "period": "FY26",
+          "value": 6237.1,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "long creditors",
+          "period": "FY25",
+          "value": 2070.5,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "cash",
+          "period": "FY26",
+          "value": 16.4,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        },
+        {
+          "metric": "cash",
+          "period": "FY25",
+          "value": 15,
+          "unit": "GBP m",
+          "measurement_basis": "Vodafone Limited legal entity, balance sheet/equity"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Account omits statement of cash flows under FRS101; cash balance not cash flow. £4,326m merger-related intercompany loan, not independently established external debt. No consolidated UK free cash flow.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Equity reconciliation paired with current/long liability context; separate cash stock.",
+        "wording": "Vodafone Limited net assets £1,938.5m vs £6,339.1m FY25. Equity movements FY26: comprehensive loss £101.9m, dividend £4,321.5m, £20m capital contribution, £2.8m share-based payments. Share premium reduction £9,227m transferred to retained earnings, not a cash expense. Long creditors increased £2,070.5m to £6,237.1m. Closing cash £16.4m vs £15m.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-11",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Pre-merger Three operating company reported £3,323m revenue and £804m adjusted EBITDA in 15 months to March 2025, against £2,500m revenue/£526m adjusted EBITDA over 12 months to Dec 2023. Separate Three Holding reported £468.187m loss in 15 months vs £286.579m loss in 12 months.",
+      "sources": [
+        {
+          "source_id": "V3L25",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03885486/filing-history/MzQ5NjIxNDgzM2FkaXF6a2N4/document",
+          "sha256": "b44bb80c0c1ac15f94ef07064396ed209574064a9bf3aa2aa5dc12094ae3ce8f",
+          "locator": "strategic report PDF pp4,6 (printed 3,5)"
+        },
+        {
+          "source_id": "V3H25",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03918124/filing-history/MzQ5NjIxNDgzNmFkaXF6a2N4/document",
+          "sha256": "1f5bac7e8e17c76d90a9175a02034d3864b8ed9a7f39236cc2e7b3c71e9a6059",
+          "locator": "statement of comprehensive income PDF p14 (printed 13)"
+        },
+        {
+          "source_id": "CH-3H-F",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03918124/filing-history",
+          "sha256": "a86ec525a3f9e36bf787e7987ad448c3bbf0ee140b9a3f6ba976f1c4b5789d45",
+          "locator": "latest annual accounts filed 31 Dec 2025"
+        },
+        {
+          "source_id": "CH-3L-F",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03885486/filing-history",
+          "sha256": "5562a20ef2e05ef6702a0567e8146c29eb92f866012dd76b98e17ac3faff3467",
+          "locator": "latest annual accounts filed 31 Dec 2025"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "Three opco revenue",
+          "period": "15m to 2025-03-31",
+          "value": 3323,
+          "unit": "GBP m",
+          "measurement_basis": "standalone"
+        },
+        {
+          "metric": "Three opco revenue",
+          "period": "12m to 2023-12-31",
+          "value": 2500,
+          "unit": "GBP m",
+          "measurement_basis": "standalone"
+        },
+        {
+          "metric": "Three opco adjusted EBITDA",
+          "period": "15m to 2025-03-31",
+          "value": 804,
+          "unit": "GBP m",
+          "measurement_basis": "non-GAAP before depreciation, including right-of-use asset; not EBITDAaL"
+        },
+        {
+          "metric": "Three opco adjusted EBITDA",
+          "period": "12m to 2023-12-31",
+          "value": 526,
+          "unit": "GBP m",
+          "measurement_basis": "same basis"
+        },
+        {
+          "metric": "Three Holdco loss",
+          "period": "15m to 2025-03-31",
+          "value": -468.187,
+          "unit": "GBP m",
+          "measurement_basis": "distinct non-operating holding"
+        },
+        {
+          "metric": "Three Holdco loss",
+          "period": "12m to 2023-12-31",
+          "value": -286.579,
+          "unit": "GBP m",
+          "measurement_basis": "holding"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Periods are unequal, not YoY growth; adjusted EBITDA is not EBITDAaL. No add-up to Vodafone Limited/Group UK segment. New full-year March 2026 Three opco/holdco statements not in capture; next accounts due 31 March 2027.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Side-by-side explicitly 15- and 12-month numbers, no growth arrow or annualisation.",
+        "wording": "Pre-merger Three operating company reported £3,323m revenue and £804m adjusted EBITDA in 15 months to March 2025, against £2,500m revenue/£526m adjusted EBITDA over 12 months to Dec 2023. Separate Three Holding reported £468.187m loss in 15 months vs £286.579m loss in 12 months.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "V3L25",
+          "identity": "DOT11-S-be373a9be763ed525973"
+        },
+        {
+          "alias": "V3H25",
+          "identity": "DOT11-S-60994d403431a9f19384"
+        },
+        {
+          "alias": "CH-3H-F",
+          "identity": "DOT11-S-de852e12c4b60a145ce1"
+        },
+        {
+          "alias": "CH-3L-F",
+          "identity": "DOT11-S-c77694d845c3d0b041a9"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-12",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Group UK segment annual FY24/FY25/FY26 revenue €6,837m/€7,069m/€9,192m; service €5,631m/€5,887m/€7,597m; equipment €1,111m/€1,109m/€1,486m; other €54m/€14m/€43m; interest €41m/€59m/€66m. EBITDAaL €1,408m/€1,558m/€1,881m; cap additions €878m/€926m/€1,549m. Three consolidated from 31 May 2025; FY26 UK reporting includes acquired activity, service organic growth only +0.3%.",
+      "sources": [
+        {
+          "source_id": "20F",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000119312526235425/d143190d20f.htm",
+          "sha256": "2110ca025c08d86acd822882daf785bcabfb017f5dcc377925f6dd58056afb2f",
+          "locator": "Note 2 segment reporting pp149–150; UK performance p14"
+        },
+        {
+          "source_id": "20F-INDEX",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000119312526235425/0001193125-26-235425-index.htm",
+          "sha256": "ce0061ccad45949b8660b28859010ba7bdc6d82953298f4ae1cc02de71949359",
+          "locator": "Filing date, accession"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "revenue",
+          "period": "FY24",
+          "value": 6837,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "revenue",
+          "period": "FY25",
+          "value": 7069,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "revenue",
+          "period": "FY26",
+          "value": 9192,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "service",
+          "period": "FY24",
+          "value": 5631,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "service",
+          "period": "FY25",
+          "value": 5887,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "service",
+          "period": "FY26",
+          "value": 7597,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "equipment",
+          "period": "FY24",
+          "value": 1111,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "equipment",
+          "period": "FY25",
+          "value": 1109,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "equipment",
+          "period": "FY26",
+          "value": 1486,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "other",
+          "period": "FY24",
+          "value": 54,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "other",
+          "period": "FY25",
+          "value": 14,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "other",
+          "period": "FY26",
+          "value": 43,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "interest",
+          "period": "FY24",
+          "value": 41,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "interest",
+          "period": "FY25",
+          "value": 59,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "interest",
+          "period": "FY26",
+          "value": 66,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "adjusted EBITDAaL",
+          "period": "FY24",
+          "value": 1408,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "adjusted EBITDAaL",
+          "period": "FY25",
+          "value": 1558,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "adjusted EBITDAaL",
+          "period": "FY26",
+          "value": 1881,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "capital additions",
+          "period": "FY24",
+          "value": 878,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "capital additions",
+          "period": "FY25",
+          "value": 926,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        },
+        {
+          "metric": "capital additions",
+          "period": "FY26",
+          "value": 1549,
+          "unit": "EUR m",
+          "measurement_basis": "Vodafone Group UK segment, Note 2"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Annual group UK segment in EUR, different from standalone legal GBP or H1 reporting. Period and acquisition effect prevent attributing total reported growth to underlying activity; no FX bridge or GVA.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Annual revenue service/equipment/other/interest additive bars with merger break and separate EBITDAaL series.",
+        "wording": "Vodafone Group UK segment annual FY24/FY25/FY26 revenue €6,837m/€7,069m/€9,192m; service €5,631m/€5,887m/€7,597m; equipment €1,111m/€1,109m/€1,486m; other €54m/€14m/€43m; interest €41m/€59m/€66m. EBITDAaL €1,408m/€1,558m/€1,881m; cap additions €878m/€926m/€1,549m. Three consolidated from 31 May 2025; FY26 UK reporting includes acquired activity, service organic growth only +0.3%.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "20F",
+          "identity": "DOT11-S-46fbb77438f2f2af9f56"
+        },
+        {
+          "alias": "20F-INDEX",
+          "identity": "DOT11-S-0940d927708f56b56cf3"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-13",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "multi-period economics",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "FY26 purchase-price accounting for Three UK at acquisition: acquired intangible assets €2,555m (licences 975, software 887, customer bases 467, brands 226), PPE €3,457m, inventory 43, receivables 867, cash 27, tax asset 88, borrowing −4,160, payables −675, provisions −69; identifiable net assets €2,133m, non-controlling interest −1,045 and goodwill 1,358 produce consideration €2,446m. Post-completion acquired company contribution €2,302m revenue and €551m loss to FY26 group.",
+      "sources": [
+        {
+          "source_id": "20F",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000119312526235425/d143190d20f.htm",
+          "sha256": "2110ca025c08d86acd822882daf785bcabfb017f5dcc377925f6dd58056afb2f",
+          "locator": "Note 27 Business combinations, printed p200; purchase consideration and net assets table"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "intangibles",
+          "period": "31 May 2025 acquisition",
+          "value": 2555,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "PPE",
+          "period": "31 May 2025 acquisition",
+          "value": 3457,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "inventory",
+          "period": "31 May 2025 acquisition",
+          "value": 43,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "receivables",
+          "period": "31 May 2025 acquisition",
+          "value": 867,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "cash",
+          "period": "31 May 2025 acquisition",
+          "value": 27,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "tax",
+          "period": "31 May 2025 acquisition",
+          "value": 88,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "borrowings",
+          "period": "31 May 2025 acquisition",
+          "value": -4160,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "payables",
+          "period": "31 May 2025 acquisition",
+          "value": -675,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "provisions",
+          "period": "31 May 2025 acquisition",
+          "value": -69,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "identifiable net assets",
+          "period": "31 May 2025 acquisition",
+          "value": 2133,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "NCI",
+          "period": "31 May 2025 acquisition",
+          "value": -1045,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "goodwill",
+          "period": "31 May 2025 acquisition",
+          "value": 1358,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        },
+        {
+          "metric": "consideration",
+          "period": "31 May 2025 acquisition",
+          "value": 2446,
+          "unit": "EUR m",
+          "measurement_basis": "acquisition fair value, Note 27"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Acquisition fair values, not carrying-value capex or UK GVA. £6,010m Vodafone group loan and £1,684m Three debt settlement described separately; these are GBP funding flows not additive to EUR table. NCI/consideration basis is first 51% transaction, distinct from later £4.3bn buyout.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Waterfall of acquisition accounting only, not total operating balance sheet.",
+        "wording": "FY26 purchase-price accounting for Three UK at acquisition: acquired intangible assets €2,555m (licences 975, software 887, customer bases 467, brands 226), PPE €3,457m, inventory 43, receivables 867, cash 27, tax asset 88, borrowing −4,160, payables −675, provisions −69; identifiable net assets €2,133m, non-controlling interest −1,045 and goodwill 1,358 produce consideration €2,446m. Post-completion acquired company contribution €2,302m revenue and €551m loss to FY26 group.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "20F",
+          "identity": "DOT11-S-46fbb77438f2f2af9f56"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-14",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "functions/customer and service flows",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "UK segment FY26 and H1 FY27 customer movements show a service mix rather than a single total: contract −127k / −62k (53k / 40k low-value Business SIM disconnections); prepaid +189k / +166k; broadband +222k / +76k; FWA +56k / +54k counted in mobile. H1 quarterly movements reconcile; consumer contract churn H1 down 0.6 percentage points. Network partnerships market gigabit speeds to 26.5m households; FWA extends offer to 3.2m outside fibre footprint.",
+      "sources": [
+        {
+          "source_id": "20F",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000119312526235425/d143190d20f.htm",
+          "sha256": "2110ca025c08d86acd822882daf785bcabfb017f5dcc377925f6dd58056afb2f",
+          "locator": "UK performance p14, Customers"
+        },
+        {
+          "source_id": "SEC-H1",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+          "sha256": "59e624daf37d0fc97e4502951814eeefb34aa4a732aa7003fd56fa7282d6cd06",
+          "locator": "UK operating performance, Customers; quarterly figures and FWA basis"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "contract",
+          "period": "FY26",
+          "value": -127000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "contract",
+          "period": "H1 FY27",
+          "value": -62000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "low value business SIMs disconnected",
+          "period": "FY26",
+          "value": 53000,
+          "unit": "SIMs",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "low value business SIMs disconnected",
+          "period": "H1 FY27",
+          "value": 40000,
+          "unit": "SIMs",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "prepaid",
+          "period": "FY26",
+          "value": 189000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "prepaid",
+          "period": "H1 FY27",
+          "value": 166000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "fixed broadband",
+          "period": "FY26",
+          "value": 222000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "fixed broadband",
+          "period": "H1 FY27",
+          "value": 76000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "FWA",
+          "period": "FY26",
+          "value": 56000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "FWA",
+          "period": "H1 FY27",
+          "value": 54000,
+          "unit": "customers",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "consumer contract churn YoY change",
+          "period": "H1 FY27",
+          "value": -0.6,
+          "unit": "percentage points",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "FTTH marketable households",
+          "period": "H1 FY27",
+          "value": 26.5,
+          "unit": "million households",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        },
+        {
+          "metric": "FWA additional marketable homes",
+          "period": "H1 FY27",
+          "value": 3.2,
+          "unit": "million homes",
+          "measurement_basis": "issuer-reported net movement UK segment; FWA in mobile"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Periods 12m and 6m unequal; churn is rate change not percentage volume; marketable homes not installed fibre, customer counts or unique premises; no pooled or annualized comparison, H1 exact byte revision differs from previous Wave06.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Customer movement panels segmented by period and product with FWA overlap note; no pooled pie.",
+        "wording": "UK segment FY26 and H1 FY27 customer movements show a service mix rather than a single total: contract −127k / −62k (53k / 40k low-value Business SIM disconnections); prepaid +189k / +166k; broadband +222k / +76k; FWA +56k / +54k counted in mobile. H1 quarterly movements reconcile; consumer contract churn H1 down 0.6 percentage points. Network partnerships market gigabit speeds to 26.5m households; FWA extends offer to 3.2m outside fibre footprint.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "20F",
+          "identity": "DOT11-S-46fbb77438f2f2af9f56"
+        },
+        {
+          "alias": "SEC-H1",
+          "identity": "DOT11-S-38b058b47ee28700e419"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-15",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "functions/customer and service flows",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Three standalone pre-merger operating model distinguishes consumer contract voice (67% revenue vs 80%), business/SME (4% vs 3%) and wireless home broadband (4% both) in 15 months to March 2025 vs 12 months to Dec 2023. Three reports wholesale growth from MVNO and alternative messaging, and cost pressure including Cellnex towers, energy, wages and rent.",
+      "sources": [
+        {
+          "source_id": "V3L25",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03885486/filing-history/MzQ5NjIxNDgzM2FkaXF6a2N4/document",
+          "sha256": "b44bb80c0c1ac15f94ef07064396ed209574064a9bf3aa2aa5dc12094ae3ce8f",
+          "locator": "strategic report PDF p4 (printed 3), Business review and future developments"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [
+        {
+          "counterparty": "Cellnex Telecom SA",
+          "role": "tower arrangement dependency",
+          "state": "prior-period operating-cost exposure disclosed",
+          "date": "period ended 2025-03-31",
+          "value": "not disclosed",
+          "basis": "Three legal company"
+        }
+      ],
+      "limitations": "Shares have same period-length basis as own numerator, but not equivalent YoY baseline; omitted remainder unknown. Cellnex tower arrangement historical as-of March 2025, no successor allocation or contract value.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Historical product lens annotated; no full-stack chart as remainder unclassified.",
+        "wording": "Three standalone pre-merger operating model distinguishes consumer contract voice (67% revenue vs 80%), business/SME (4% vs 3%) and wireless home broadband (4% both) in 15 months to March 2025 vs 12 months to Dec 2023. Three reports wholesale growth from MVNO and alternative messaging, and cost pressure including Cellnex towers, energy, wages and rent.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "V3L25",
+          "identity": "DOT11-S-be373a9be763ed525973"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-16",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "functions/customer and service flows",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited accounts explain gross recognition when principal vs net when agent and distinguish exclusive local-loop access leases from service arrangements. Therefore product and connectivity revenue cannot all be added to counterparties’ gross sales.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "Note 1.23 critical accounting judgements PDF pp36–37 (printed 35–36); principal/agent and fibre line control"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Accounting recognition mechanism, not transaction-specific counterparty revenue or margin.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside / Landscape",
+        "graphic": "No standalone economic chart; drill down from a candidate service-flow diagram to gross/net basis.",
+        "wording": "Vodafone Limited accounts explain gross recognition when principal vs net when agent and distinguish exclusive local-loop access leases from service arrangements. Therefore product and connectivity revenue cannot all be added to counterparties’ gross sales.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-17",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "leadership and accountability",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "VodafoneThree publishes an operating executive roster: Darren Purkis (CFO; finance, procurement, data/analytics, wholesale), Kelly Barlow (strategy/portfolio and integration), Andrea Donà (networks/consolidation), Stephen Reidy (IT/architecture, digital, platforms and cyber), Nick Gliddon (Business/sales), Rob Winterschladen (Consumer), Jon Shaw (consumer operations/care), Katrin Jacke (HR, joined September 2025), Stephen Lerner (regulatory/government/company secretary) and Andy Yorston (legal, security, compliance/risk).",
+      "sources": [
+        {
+          "source_id": "LEAD",
+          "url": "https://www.vodafonethree.com/about/leadership/",
+          "sha256": "ef0fa6203dc6249c047270d7a4acdcea8532241b15d50bebe786a900f5aa9fc1",
+          "locator": "named biographies"
+        },
+        {
+          "source_id": "CH-VTH-O",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/officers",
+          "sha256": "bd4fba1ca2fed2b2f9a3e6e428389c8c4be9edd1adf01a53fbc36867a864550b",
+          "locator": "statutory officer listing"
+        },
+        {
+          "source_id": "VTH26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14903490/filing-history/MzU1NTUzNjM5MGFkaXF6a2N4/document",
+          "sha256": "4b976fc09cbc3a331f0957f6b5534b2b54f740e0a445c8fe7b52445eaaf770f3",
+          "locator": "directors report PDF p5"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Operating responsibilities not statutory director roster, reporting lines, personal buying intent, budget authority or authorisation to contact. Exact appointments/transition dates except specified HR unavailable. CFO signed Vodafone Limited accounts; legal officer list separate.",
+      "source_status": "candidate with clean-evidence subset and held filing-dependent subset; no admission",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Responsibility lanes by named function; no inferred organisation tree.",
+        "wording": "VodafoneThree publishes an operating executive roster: Darren Purkis (CFO; finance, procurement, data/analytics, wholesale), Kelly Barlow (strategy/portfolio and integration), Andrea Donà (networks/consolidation), Stephen Reidy (IT/architecture, digital, platforms and cyber), Nick Gliddon (Business/sales), Rob Winterschladen (Consumer), Jon Shaw (consumer operations/care), Katrin Jacke (HR, joined September 2025), Stephen Lerner (regulatory/government/company secretary) and Andy Yorston (legal, security, compliance/risk).",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "LEAD",
+          "identity": "DOT11-S-b4e8cff9660189c33ad9"
+        },
+        {
+          "alias": "CH-VTH-O",
+          "identity": "DOT11-S-4f549df729571e4dbebb"
+        },
+        {
+          "alias": "VTH26",
+          "identity": "DOT11-S-533063032567d541e02c"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Clean-source elements separate from official registry filing PDF elements with unreviewed signed transport. Never use mixed metrics as admitted.",
+      "clean_supported_increment": "Issuer executive operating-role roster and public officer register",
+      "group_disposition": "new_partial_clean_plus_held_transport_dependency"
+    },
+    {
+      "id": "DOT11-VT-18",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "tech and dependencies",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Local 5G SA network slicing commercial offer launched 16 Apr 2026: site-specific connectivity supports fixed or event use with up to 5 km² coverage and contracted performance scoped to the requirement. It depends on integrated access, spectrum and software-defined slicing; no measured customer throughput stated.",
+      "sources": [
+        {
+          "source_id": "SLICING",
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/uk-first-commercial-5gplus-network-slicing-local-slicing/",
+          "sha256": "b53f3a64d6ef21e450e54900d6aad4b1e5dd07a5e88e84dff92da3e5e4e24f36",
+          "locator": "product launch, several paragraphs on Local Slicing coverage and use cases"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Additional service mechanism beyond existing Wave06 limited-site launch; not nationwide critical slice completion, real-world performance or active revenue.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Conceptual service flow from RAN/core to isolated site use, no unsupported architecture or speed graph.",
+        "wording": "Local 5G SA network slicing commercial offer launched 16 Apr 2026: site-specific connectivity supports fixed or event use with up to 5 km² coverage and contracted performance scoped to the requirement. It depends on integrated access, spectrum and software-defined slicing; no measured customer throughput stated.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "SLICING",
+          "identity": "DOT11-S-9911ec8b4274ccc29904"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-19",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "tech and dependencies",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Swansea University Singleton and Bay campuses have operator-reported improved 5G+ connectivity; the July 2026 announcement is associated with the Swansea Bay City Deal. Vodafone reports 5G+ availability to >75% of Swansea city population, a distinct geographic denominator.",
+      "sources": [
+        {
+          "source_id": "SWAN",
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/vodafone-business-swansea-university-5g-plus/",
+          "sha256": "4fd23b7a04631b1d62d1455ead26ff504677dcdff89d7c644c450e025832e6b5",
+          "locator": "29 July 2026 article paragraphs naming campuses and Swansea coverage"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "5G+ city population availability",
+          "period": "July 2026",
+          "value": ">75",
+          "unit": "percent",
+          "measurement_basis": "operator-reported Swansea city population only"
+        }
+      ],
+      "relationship_candidates": [
+        {
+          "counterparty": "Swansea University / Swansea Bay City Deal",
+          "role": "deployment location/context participant",
+          "state": "announced operator network deployment",
+          "date": "2026-07-29",
+          "value": "not disclosed",
+          "not_a_contract": true
+        }
+      ],
+      "limitations": "Deployment evidence not named procurement contract, no unit capacity, on-campus population coverage or measured throughput, no signed customer relationship inferred.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Dated deployment milestone; text for city percentage with denominator, no coverage map.",
+        "wording": "Swansea University Singleton and Bay campuses have operator-reported improved 5G+ connectivity; the July 2026 announcement is associated with the Swansea Bay City Deal. Vodafone reports 5G+ availability to >75% of Swansea city population, a distinct geographic denominator.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "SWAN",
+          "identity": "DOT11-S-82dd84249bcccafd91fa"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-20",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "supplier/customer/contract role and state",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Signed four-year Vodafone Business–Centrica workplace/connectivity agreement announced 27 January covers UK 80 sites and 30,000 devices, via VOIS and CGI, fixed/mobile, endpoint support, Office 365, cloud, Power Apps and Centrica’s ServiceNow platform/service desk. CGI separately confirms selection to provide service desk capabilities.",
+      "sources": [
+        {
+          "source_id": "CENT",
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/vodafone-business-centrica-four-year-deal",
+          "sha256": "d37dffd90b40d91391c44412da47be1fd5f1b041f7ebdc8e6f25de29fc89c6c2",
+          "locator": "first agreement announcement and scope paragraph"
+        },
+        {
+          "source_id": "CGI",
+          "url": "https://www.cgi.com/uk/en-gb/article/communications/cgi-selected-vodafone-transform-centricas-service-desk-capabilities",
+          "sha256": "a92306a06b54a302a1bdac1966ac4218ee06fb9ef3f8d7cccec54e845d5c9463",
+          "locator": "announcement body, outcomes-led service desk and estate scope"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "sites in agreement",
+          "period": "2026-01-27",
+          "value": 80,
+          "unit": "UK sites",
+          "measurement_basis": "announced contracted scope"
+        },
+        {
+          "metric": "devices in agreement",
+          "period": "2026-01-27",
+          "value": 30000,
+          "unit": "devices",
+          "measurement_basis": "announced contracted scope"
+        },
+        {
+          "metric": "term",
+          "period": "2026-01-27",
+          "value": 4,
+          "unit": "years",
+          "measurement_basis": "announced signed term"
+        }
+      ],
+      "relationship_candidates": [
+        {
+          "counterparty": "Centrica",
+          "role": "named contracted customer",
+          "date": "2026-01-27",
+          "state": "announced signed 4-year agreement",
+          "value": "not disclosed"
+        },
+        {
+          "counterparty": "CGI",
+          "role": "named delivery partner selected by Vodafone",
+          "date": "2026-01-27",
+          "state": "announced selection independently corroborated by CGI",
+          "value": "not disclosed"
+        },
+        {
+          "counterparty": "VOIS",
+          "role": "group delivery partner",
+          "state": "named in announced contract scope",
+          "date": "2026-01-27",
+          "value": "not disclosed"
+        }
+      ],
+      "limitations": "Announced committed scope, not installed volume, contract value, revenue, completion or savings. Microsoft and ServiceNow are named customer platform dependencies only, not proof of new direct Vodafone supplier contract. VOIS intra-group delivery partner role; CGI announced delivery partner.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Customer-service flow with named parties and role/state captions; no allocated spend or live maturity.",
+        "wording": "Signed four-year Vodafone Business–Centrica workplace/connectivity agreement announced 27 January covers UK 80 sites and 30,000 devices, via VOIS and CGI, fixed/mobile, endpoint support, Office 365, cloud, Power Apps and Centrica’s ServiceNow platform/service desk. CGI separately confirms selection to provide service desk capabilities.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "CENT",
+          "identity": "DOT11-S-2321f9ef8743a0321ce0"
+        },
+        {
+          "alias": "CGI",
+          "identity": "DOT11-S-54c75ed0704b41a8d5ce"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-21",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "supplier/customer/contract role and state",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Cadent and Vodafone relationship dates to 2016; Sept 2026 issuer account says March 2026 contact-centre service scope added, call routing in/out and platform, using Content Guru Vodafone storm cloud contact centre. Cadent manages >1.1m National Gas Emergency Service calls/year and has a 30-second target to answer.",
+      "sources": [
+        {
+          "source_id": "CAD",
+          "url": "https://www.vodafone.co.uk/newscentre/features/cadent-national-gas-emergency-service/",
+          "sha256": "ea34adc16da71cdf51fb52489ad2088af5f6f308ea694e21c07486329eed2f2c",
+          "locator": "How Vodafone will help Cadent; From working anywhere to real-time transcription"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "annual emergency calls",
+          "period": "Sept 2026",
+          "value": ">1.1",
+          "unit": "million calls/year",
+          "measurement_basis": "Cadent service context, not supplier output"
+        },
+        {
+          "metric": "target answer time",
+          "period": "Sept 2026",
+          "value": 30,
+          "unit": "seconds",
+          "measurement_basis": "Cadent operational target, not actual"
+        }
+      ],
+      "relationship_candidates": [
+        {
+          "counterparty": "Cadent",
+          "role": "named enterprise customer",
+          "state": "existing relationship expanded; exact complete go-live held",
+          "date": "2026-03 / announcement 2026-09-15",
+          "value": "not disclosed"
+        },
+        {
+          "counterparty": "Content Guru",
+          "role": "named cloud communications delivery partner",
+          "state": "announced in service solution",
+          "date": "2026-09-15",
+          "value": "not disclosed"
+        }
+      ],
+      "limitations": "Source also describes go-live in future, so operational handoff for whole solution and AI transcription is held; no achievement or Vodafone-managed volume/SLA, contract value or term. 1.1m/30sec are Cadent service load/target, not Vodafone outcome.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Call flow showing disclosed roles; label implementation-state conflict; no achieved-performance graphic.",
+        "wording": "Cadent and Vodafone relationship dates to 2016; Sept 2026 issuer account says March 2026 contact-centre service scope added, call routing in/out and platform, using Content Guru Vodafone storm cloud contact centre. Cadent manages >1.1m National Gas Emergency Service calls/year and has a 30-second target to answer.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "CAD",
+          "identity": "DOT11-S-ba414745bb17a2f950d4"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-22",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "supplier/customer/contract role and state",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Three wholesale Full MVNO offer permits customer-owned core and billing with access to the radio network; Light MVNO uses more of Three infrastructure and powers Currys iD Mobile, named as example. This evidences retail–wholesale relationship mechanics.",
+      "sources": [
+        {
+          "source_id": "MVNO",
+          "url": "https://www.three.co.uk/wholesale/mvno-solutions",
+          "sha256": "449e3f5a61ba15e064f7d99754d0fe38cc03ff2cf007e57231942341baef9b5f",
+          "locator": "Full MVNO and Light MVNO subsections / named iD example"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [
+        {
+          "counterparty": "Currys iD Mobile",
+          "role": "named downstream light MVNO example",
+          "state": "operator-described service relationship",
+          "date": "retrieved 2026-12-28",
+          "value": "not disclosed"
+        }
+      ],
+      "limitations": "Live product page, no contract term/value, availability or named iD customer count. Do not add UK network capacity twice for downstream retail; full/Light offer capabilities not confirmed at all buyers.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Landscape / Inside",
+        "graphic": "Two alternative MVNO service flows with roles only.",
+        "wording": "Three wholesale Full MVNO offer permits customer-owned core and billing with access to the radio network; Light MVNO uses more of Three infrastructure and powers Currys iD Mobile, named as example. This evidences retail–wholesale relationship mechanics.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "MVNO",
+          "identity": "DOT11-S-1b9259e813267148dfc0"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-23",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "supplier/customer/contract role and state",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "VodafoneThree signed a three-year extension with Get Connected in Jan 2026, named as exclusive MNO for 46+ stores, giving retail access to Vodafone and Three brands.",
+      "sources": [
+        {
+          "source_id": "GET",
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/vodafonethree-signs-three-year-extension-get-connected/",
+          "sha256": "9b057207a866f2942b3b7a3ee6925f2308a9050d994606a57d6dea8f47c89f9d",
+          "locator": "8 Jan release, signed extension and exclusive MNO estate"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "retail estate scope",
+          "period": "2026-01-08",
+          "value": "46+",
+          "unit": "stores",
+          "measurement_basis": "partner estate referenced in announcement"
+        },
+        {
+          "metric": "term",
+          "period": "2026-01-08",
+          "value": 3,
+          "unit": "years",
+          "measurement_basis": "signed extension"
+        }
+      ],
+      "relationship_candidates": [
+        {
+          "counterparty": "Get Connected",
+          "role": "retail distribution partner",
+          "state": "announced signed extension, exclusive MNO",
+          "date": "2026-01-08",
+          "value": "not disclosed"
+        }
+      ],
+      "limitations": "Dealer partnership and announced coverage, not operator-owned sites, sales volume or investment. No contract value or actual term start/end separately verified.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Retail distribution relationship and term label, not owned-store count.",
+        "wording": "VodafoneThree signed a three-year extension with Get Connected in Jan 2026, named as exclusive MNO for 46+ stores, giving retail access to Vodafone and Three brands.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "GET",
+          "identity": "DOT11-S-0b8dd025ce6089954722"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-24",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "supplier/customer/contract role and state",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Tata Consultancy Services (13 Aug 2026) and Tech Mahindra (26 Aug 2026) named as strategic UK enterprise partners, covering connectivity/cloud/security and technology integration, engineering, AI and managed services; Vodafone Business contributes connectivity and enterprise infrastructure.",
+      "sources": [
+        {
+          "source_id": "TCS",
+          "url": "https://www.vodafone.co.uk/newscentre/business/vb-tata-consultancy-services-partnership/",
+          "sha256": "fd46ef6a6dab64ffb006fe8802e07fa9955b5c621d822a893ac3d7db138091cb",
+          "locator": "13 Aug announcement partner ecosystem, scope"
+        },
+        {
+          "source_id": "TECHM",
+          "url": "https://www.vodafone.co.uk/newscentre/press-release/vodafone-business-partners-tech-mahindra/",
+          "sha256": "0773cb4edd4563d02fcbf5c4de4bb5d0018f906bcee8e761259e676119e083dd",
+          "locator": "26 Aug announcement agreement and scope"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [
+        {
+          "counterparty": "Tata Consultancy Services",
+          "role": "strategic enterprise ecosystem partner",
+          "state": "announced partnership only",
+          "date": "2026-08-13",
+          "value": "not disclosed"
+        },
+        {
+          "counterparty": "Tech Mahindra",
+          "role": "strategic enterprise ecosystem partner",
+          "state": "announced partnership only",
+          "date": "2026-08-26",
+          "value": "not disclosed"
+        }
+      ],
+      "limitations": "Co-delivery / go-to-market roles, not proof of awarded customer contract, spending, actual project, pipeline or commercial intention.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Role-only partner rows; no procurement bar.",
+        "wording": "Tata Consultancy Services (13 Aug 2026) and Tech Mahindra (26 Aug 2026) named as strategic UK enterprise partners, covering connectivity/cloud/security and technology integration, engineering, AI and managed services; Vodafone Business contributes connectivity and enterprise infrastructure.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "TCS",
+          "identity": "DOT11-S-1b30a1db0e9eb86ec906"
+        },
+        {
+          "alias": "TECHM",
+          "identity": "DOT11-S-76a169faccf9abe7091a"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-25",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "supplier/customer/contract role and state",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited strategic report describes group-level supply-chain function and about 850 suppliers helping Vodafone UK; supplier reviews, safety forums, ESG tender criteria and audit/assessment mechanisms.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "strategic report PDF p8 (printed 7) Suppliers"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "suppliers",
+          "period": "FY26",
+          "value": "circa 850",
+          "unit": "suppliers",
+          "measurement_basis": "issuer wording for Vodafone UK, not verified combined-group denominator"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Approximate Vodafone UK not necessarily consolidated VodafoneThree supplier count; no supplier list, total spend or contractual allocation.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic": "Supplier governance mechanism sampled, no supplier-network count comparison.",
+        "wording": "Vodafone Limited strategic report describes group-level supply-chain function and about 850 suppliers helping Vodafone UK; supplier reviews, safety forums, ESG tender criteria and audit/assessment mechanisms.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-26",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "dated strategy/forces mechanisms outcomes",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "CMA legal remedy is network commitment plus time-limited retail and wholesale protections; monitoring trustee appointment approved 25 Apr 2025, public notice 3 Jun names Monitoring Trustee Partners B.V. Annex C preserves three-year WRO and eligible-request/credit process, plus qualifying rollover rights for existing MVNOs. WRO pricing remains confidential, public redacted terms only.",
+      "sources": [
+        {
+          "source_id": "CMA-UND",
+          "url": "https://assets.publishing.service.gov.uk/media/67e6630b87cebda7c4ca4d0c/Final_undertakings.pdf",
+          "sha256": "a90a73552b2215a3be5b202573a87bbe9bad25618cd50bece2624f710af48998",
+          "locator": "Background, paragraphs 3–6; Annex C paragraphs 2.3,3.1–3.4,4.1"
+        },
+        {
+          "source_id": "CMA-MON",
+          "url": "https://assets.publishing.service.gov.uk/media/683dbff272f067240eb90b9a/Vodafone_CK_Hutchison_JV_appointment_of_monitoring_trustee_.pdf",
+          "sha256": "03d09e85a870cd45672b1dd63b5bd418b5e1c9bea3fec0c41e8742a54f55b663",
+          "locator": "p1 named approved trustee and mandate"
+        },
+        {
+          "source_id": "WHOLESALE-WRO",
+          "url": "https://www.vodafonethree.com/wholesale-reference-offer/",
+          "sha256": "bbffa528181b307419d05c491a5ebbcecab98a61c4fbc7517309e70edd13380c",
+          "locator": "WRO and roll-over FAQs"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [
+        {
+          "counterparty": "Monitoring Trustee Partners B.V.",
+          "role": "independent monitoring trustee approved by CMA",
+          "state": "appointment approved (25 Apr 2025), notice 3 Jun; no current replacement reviewed",
+          "date": "2025-04-25",
+          "value": "not disclosed"
+        }
+      ],
+      "limitations": "Binding commitment and process, not evidence each customer received offer, pricing, procurement or compliance score. Prior TEL6-O015 general remedy retained; only governance mechanism and named trustee new.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Forces / Inside",
+        "graphic": "Dated obligation → monitoring → evidence mechanism; no compliance traffic-light.",
+        "wording": "CMA legal remedy is network commitment plus time-limited retail and wholesale protections; monitoring trustee appointment approved 25 Apr 2025, public notice 3 Jun names Monitoring Trustee Partners B.V. Annex C preserves three-year WRO and eligible-request/credit process, plus qualifying rollover rights for existing MVNOs. WRO pricing remains confidential, public redacted terms only.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "CMA-UND",
+          "identity": "DOT11-S-1e7a4dabee256c11f954"
+        },
+        {
+          "alias": "CMA-MON",
+          "identity": "DOT11-S-16cca2efcb97c8949410"
+        },
+        {
+          "alias": "WHOLESALE-WRO",
+          "identity": "DOT11-S-325c08d9a345837f4102"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "counted_under": [
+        "R11-REG-002",
+        "R11-REG-007",
+        "R11-REG-008"
+      ],
+      "distinct_additional_locator_note": "Issuer WRO FAQ and trustee source supplement regulator groups; no duplicate obligation or relationship.",
+      "group_disposition": "corroboration_or_merged_into_existing_group"
+    },
+    {
+      "id": "DOT11-VT-27",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "dated strategy/forces mechanisms outcomes",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited financial statements disclose issuer principal risks: cyber/data integration, IT resilience and network delivery following merger; controls include vulnerability scanning, common technology standards and resilience testing, capacity monitoring and delivery oversight. VodafoneThree board audit/risk committee and executive risk/compliance committee oversee risk.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "strategic report PDF p6 (printed 5), principal risks and uncertainties"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Disclosed risk and mitigation mechanisms, not analyst-scored PESTLE/SWOT, confirmed incidents or effectiveness proof.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "Explicit issuer risk → controls → oversight table, no score or weighted radial.",
+        "wording": "Vodafone Limited financial statements disclose issuer principal risks: cyber/data integration, IT resilience and network delivery following merger; controls include vulnerability scanning, common technology standards and resilience testing, capacity monitoring and delivery oversight. VodafoneThree board audit/risk committee and executive risk/compliance committee oversee risk.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "DOT11-VT-28",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "dated strategy/forces mechanisms outcomes",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "H1 FY27 issuer reports more than €50m cost synergies already delivered, not the £0.8bn FY30 and £1bn FY32 cost/capex targets. It reports organic mobile wholesale growth offset by ARPU pressure and Business digital growth offset by mobile renewal pressure; fixed recovered after planned managed service contract termination.",
+      "sources": [
+        {
+          "source_id": "SEC-H1",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+          "sha256": "59e624daf37d0fc97e4502951814eeefb34aa4a732aa7003fd56fa7282d6cd06",
+          "locator": "UK Growth section, Adjusted EBITDAaL and revenue drivers"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "cost synergies delivered",
+          "period": "H1 FY27",
+          "value": ">50",
+          "unit": "EUR m",
+          "measurement_basis": "management reported, UK; distinct from annual targets"
+        }
+      ],
+      "relationship_candidates": [],
+      "limitations": "Issuer-reported realized costs only, no audit or reconciliation from €50m to future GBP annual cost+capex synergy. Unnamed contracts and counterparties not inferred; do not convert into demand/opportunity scores.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Forces / Inside",
+        "graphic": "Dated realised EUR badge separate from future annual GBP targets; explanatory drivers in text.",
+        "wording": "H1 FY27 issuer reports more than €50m cost synergies already delivered, not the £0.8bn FY30 and £1bn FY32 cost/capex targets. It reports organic mobile wholesale growth offset by ARPU pressure and Business digital growth offset by mobile renewal pressure; fixed recovered after planned managed service contract termination.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "SEC-H1",
+          "identity": "DOT11-S-38b058b47ee28700e419"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "DOT11-VT-29",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "dated strategy/forces mechanisms outcomes",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Ofcom Q2 2026 residential complaints show service-specific divergence: Vodafone and Three among least complained pay-monthly mobile providers, Vodafone among most complained fixed broadband and among least landline. Ofcom rates are complaints received per 100,000 customers; differences under 1 are comparable. Mobile comparability group includes Vodafone, Three, average and others.",
+      "sources": [
+        {
+          "source_id": "OF-Q2",
+          "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/latest-telecoms-and-pay-tv-complaints-revealed-q2-26",
+          "sha256": "f848fe1982f476aae9de54033c2beb4d346f32ea0bc56b8703176b7ca0c6126f",
+          "locator": "26 October 2026 provider/service summary"
+        },
+        {
+          "source_id": "OF-DATA",
+          "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/telecoms-and-pay-tv-complaints",
+          "sha256": "7518465b6a5915e0d01200280cb5ae6f2ba4255d5a182cdae385b2ebaed58629",
+          "locator": "Overall trends, Comparability of complaints per 100,000 customers"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Regulator complaint escalation measure, not all customer complaints, NPS, network experience or company-level score. No precise unrounded rate extracted; no combined entity ranking, no ordinal ranking within comparable category.",
+      "source_status": "candidate/not admitted; no eligibility, graph or display write",
+      "presentation_candidate": {
+        "screen": "Forces / Inside",
+        "graphic": "Service-specific qualitative regulator comparison with period and denominator; no numeric chart absent table values.",
+        "wording": "Ofcom Q2 2026 residential complaints show service-specific divergence: Vodafone and Three among least complained pay-monthly mobile providers, Vodafone among most complained fixed broadband and among least landline. Ofcom rates are complaints received per 100,000 customers; differences under 1 are comparable. Mobile comparability group includes Vodafone, Three, average and others.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "OF-Q2",
+          "identity": "DOT11-S-a9d702c131a82f18e531"
+        },
+        {
+          "alias": "OF-DATA",
+          "identity": "DOT11-S-34ac954b6b725a31c8e3"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "counted_under": [
+        "R11-REG-010",
+        "R11-REG-011",
+        "R11-REG-012"
+      ],
+      "group_disposition": "corroboration_or_merged_into_existing_group"
+    },
+    {
+      "id": "DOT11-VT-30",
+      "enterprise": "VodafoneThree",
+      "canonical_binding": "existing presentation route; canonical/legal binding candidate only",
+      "field": "dated strategy/forces mechanisms outcomes",
+      "classification": "fact / sourced observation",
+      "novelty": "incremental primary evidence; checked against Wave06 selected VodafoneThree records, not against a live Source ledger",
+      "observation": "Vodafone Limited FY26 issuer reports retained net-zero targets (Scopes 1–2 2027; Scope 3 2040), merged/rebaselined emissions data across three scopes, supplier carbon reporting requirements and operational measures including electric fleet and technical-estate efficiency.",
+      "sources": [
+        {
+          "source_id": "VL26",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/filing-history/MzU1NTUzNjM5MWFkaXF6a2N4/document",
+          "sha256": "b2fd07e836c0a84948d07307629f21c730b2e69ce9e38b146841214c011824ca",
+          "locator": "strategic report PDF p10 (printed 9), climate-related disclosures"
+        }
+      ],
+      "metrics": [],
+      "relationship_candidates": [],
+      "limitations": "Company-reported target and mechanisms, not achieved or independently assessed outcome. Rebaselining blocks any unadjusted time-series; no comparative emissions claim.",
+      "source_status": "held/not admitted; original-locator/acquisition review required; recorded as bounded research candidate, no accepted use",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic": "Dated plan and action table; no emissions trajectory without aligned baseline.",
+        "wording": "Vodafone Limited FY26 issuer reports retained net-zero targets (Scopes 1–2 2027; Scope 3 2040), merged/rebaselined emissions data across three scopes, supplier carbon reporting requirements and operational measures including electric fleet and technical-estate efficiency.",
+        "drill_down": "Open exact original source revision and locator, period, unit, scope and limitations; no live presentation claim."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "VL26",
+          "identity": "DOT11-S-efbc35016a3aae5da347"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "held_only"
+    }
+  ],
+  "qa": [
+    {
+      "check": "holding PBT bridge",
+      "computed": 4290.112,
+      "reported": 4290.112,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "holding PAT",
+      "computed": 4275.324,
+      "reported": 4275.324,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "holding equity",
+      "computed": 8747.916,
+      "reported": 8747.916,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY26 EBITDAaL→op profit",
+      "computed": 243.4,
+      "reported": 243.4,
+      "unit": "GBP m",
+      "delta": -0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY25 EBITDAaL→op profit",
+      "computed": 124.5,
+      "reported": 124.5,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY26 statutory PBT",
+      "computed": -40.0,
+      "reported": -40.0,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY26 statutory PAT",
+      "computed": -119.2,
+      "reported": -119.2,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY25 statutory PAT",
+      "computed": 99.3,
+      "reported": 99.3,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY26 revenue mix",
+      "computed": 5932.6,
+      "reported": 5932.6,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY25 revenue mix",
+      "computed": 5851.8,
+      "reported": 5851.8,
+      "unit": "GBP m",
+      "delta": -0.0,
+      "pass": true
+    },
+    {
+      "check": "VL FY26 net equity bridge",
+      "computed": 1938.5,
+      "reported": 1938.5,
+      "unit": "GBP m",
+      "delta": 0.0,
+      "pass": true
+    },
+    {
+      "check": "UK FY24 segment revenue",
+      "computed": 6837,
+      "reported": 6837,
+      "unit": "EUR m",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "UK FY25 segment revenue",
+      "computed": 7069,
+      "reported": 7069,
+      "unit": "EUR m",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "UK FY26 segment revenue",
+      "computed": 9192,
+      "reported": 9192,
+      "unit": "EUR m",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "Three acquisition intangibles",
+      "computed": 2555,
+      "reported": 2555,
+      "unit": "EUR m",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "Three acquisition net assets",
+      "computed": 2133,
+      "reported": 2133,
+      "unit": "EUR m",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "Three acquisition consideration",
+      "computed": 2446,
+      "reported": 2446,
+      "unit": "EUR m",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "H1 contraction Q1+Q2",
+      "computed": -62000,
+      "reported": -62000,
+      "unit": "customers",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "H1 prepaid Q1+Q2",
+      "computed": 166000,
+      "reported": 166000,
+      "unit": "customers",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "H1 broadband Q1+Q2",
+      "computed": 76000,
+      "reported": 76000,
+      "unit": "customers",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "check": "H1 FWA Q1+Q2",
+      "computed": 54000,
+      "reported": 54000,
+      "unit": "customers",
+      "delta": 0,
+      "pass": true
+    }
+  ],
+  "held_and_blocked": [
+    {
+      "issue": "PSC currentness",
+      "source_ids": [
+        "CH-VTH-P",
+        "CMA",
+        "VTH26"
+      ],
+      "action": "separate displayed PSC band and July group transfer; retrieve subsequent control filings and confirm with CIOS source owner; no silent correction"
+    },
+    {
+      "issue": "Prior source revision mismatch",
+      "source_ids": [
+        "SEC-H1",
+        "CMA",
+        "NSI",
+        "WHOLESALE-WRO"
+      ],
+      "action": "Prior SEC-H1, CMA and NSI original locator captures have changed digests; WRO same exact digest as Wave06. Preserve each revision, confirm owner rights/lifecycle; neither same nor different digest confers eligibility."
+    },
+    {
+      "issue": "Standalone combined financials",
+      "source_ids": [
+        "VTH26",
+        "VL26",
+        "V3L25",
+        "V3H25",
+        "20F"
+      ],
+      "action": "do not sum parent/opco or GBP/EUR; next check Three FY26 registry before 31 Mar 2027 due date and request consolidated elimination/cash-flow if primary evidence available"
+    },
+    {
+      "issue": "Cadent go-live wording state",
+      "source_ids": [
+        "CAD"
+      ],
+      "action": "customer corroboration and go-live phase evidence; hold operational-completion/AI benefit claim"
+    },
+    {
+      "issue": "Registry filing delivery and OCR",
+      "source_ids": [
+        "VTH26",
+        "VL26",
+        "V3H25",
+        "V3L25"
+      ],
+      "action": "clean public original URLs only, signed redirect ephemeral; independently verify scanned image/table digits and Source owner rights/revision prior to admission"
+    },
+    {
+      "issue": "Live source lifecycle and canonical binding",
+      "source_ids": [],
+      "action": "read-only exact source-owner assessment and live lifecycle allowed only by separate authority; no new Source admission, model or route write"
+    },
+    {
+      "issue": "Workstream handoff",
+      "source_ids": [],
+      "action": "P6.1 telecom role separation (MNO, tower dependency, MVNO downstream, fixed wholesale and service integrator) not SIC/GVA; P6.2 candidate displays use existing route; no change or publication; ONS query-bearing workbook remains held"
+    }
+  ],
+  "prior_scope": {
+    "wave06_observations_reviewed": [
+      {
+        "id": "TEL6-O001",
+        "observation": "Revenue and adjusted EBITDA after leases rose on reported basis; UK segment service revenue organic growth was much smaller.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+        "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9"
+      },
+      {
+        "id": "TEL6-O002",
+        "observation": "Mobile, fixed and business service series identify the operating mix; Business is a customer lens, not a third additive product line.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+        "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9"
+      },
+      {
+        "id": "TEL6-O003",
+        "observation": "Q2 growth exceeded Q1 organically even as reported comparisons normalised.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+        "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9"
+      },
+      {
+        "id": "TEL6-O004",
+        "observation": "Vodafone completed acquisition of remaining 49% for £4.3bn; VodafoneThree is wholly Vodafone owned.",
+        "source_url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-takes-full-ownership-of-vodafonethree",
+        "original_digest": "b11bed487ee2e681505e71941be83536c3e89e09cba81ce2be71599828250dea"
+      },
+      {
+        "id": "TEL6-O005",
+        "observation": "SEC filing confirms the remaining ownership acquisition, recorded for £4.3bn / €5.019bn.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm",
+        "original_digest": "a412f3686771787f5db06a6167e4005fd452ec251d255a4e81a37c6b721898f9"
+      },
+      {
+        "id": "TEL6-O006",
+        "observation": "Max Taylor leads UK, Ahmed Essam European CEO, Margherita Della Valle group CEO; consumer multi-brand and Business (SME and public/private enterprise) lenses; security, sovereignty and AI proposition priorities.",
+        "source_url": "https://sharestudio-20-prod-assets.world-television.com/67063c8d282eac2b89515cf1/6a567a009ae410741f61cc54/6a568eb0c150521be2b379a2/resource/resource_6ac762398adb1d266ecaa0a4_VodafoneThree%20Investor%20Briefing.pdf",
+        "original_digest": "397f82d66986d5f5f3a9ce995db4cbdfd7e19f85d77ae5aa03ac40aca4bfaf69"
+      },
+      {
+        "id": "TEL6-O007",
+        "observation": "Management increased synergy ambitions from prior £0.7bn annual FY30 to £0.8bn FY30 and £1bn FY32; £11bn network investment over ten years; FY25–32 EBITDAaL mid/high single-digit CAGR and FY32 OFCF more than triple FY25, ROCE above cost of capital.",
+        "source_url": "https://sharestudio-20-prod-assets.world-television.com/67063c8d282eac2b89515cf1/6a567a009ae410741f61cc54/6a568eb0c150521be2b379a2/resource/resource_6ac762398adb1d266ecaa0a4_VodafoneThree%20Investor%20Briefing.pdf",
+        "original_digest": "397f82d66986d5f5f3a9ce995db4cbdfd7e19f85d77ae5aa03ac40aca4bfaf69"
+      },
+      {
+        "id": "TEL6-O008",
+        "observation": "Submitted progress report records 103.26% of first-year site target, nearly 15,000 Three sites with 2x20MHz 1800 MHz activated and more than 10,000 eMOCN sites completed.",
+        "source_url": "https://assets.publishing.service.gov.uk/media/6abb86324b347e3c7c99e917/Annual_Progress_Report_Year_1.pdf",
+        "original_digest": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f"
+      },
+      {
+        "id": "TEL6-O009",
+        "observation": "Operator reported Vodafone 5G population coverage 67.38% vs 63.43%, Three 75.75% vs 71.56%; geography much lower. NetCheck average maximum available download differs by network.",
+        "source_url": "https://assets.publishing.service.gov.uk/media/6abb86324b347e3c7c99e917/Annual_Progress_Report_Year_1.pdf",
+        "original_digest": "56c41b81562906bec2d6a45200bfb595afc5067a79ccc645b10ce0158255299f"
+      },
+      {
+        "id": "TEL6-O010",
+        "observation": "eMOCN integration milestone exceeded 10,000 sites, operator estimated fastest 5G accessible to 50m people (71% population), up to 28.6m customers automatically gaining integrated technology access.",
+        "source_url": "https://www.vodafonethree.com/world-first-network-upgrade-emocn/",
+        "original_digest": "4d8fdfc98931447dae2305a629ce1ac7fc90ea8d44f38a89831d65621f79f824"
+      },
+      {
+        "id": "TEL6-O011",
+        "observation": "Two named suppliers: Ericsson RAN and core for over 10,000 sites; Nokia approximately 7,000 RAN sites and part voice core; aggregate >£2bn.",
+        "source_url": "https://www.vodafonethree.com/multibillion-pound-investment-deals-signed-to-build-uk-best-network/",
+        "original_digest": "e70e1d7002fd8999df1100bc3423b3d5911413c732feb2eb20b4b40a50ba0f72"
+      },
+      {
+        "id": "TEL6-O012",
+        "observation": "New Ericsson mobile core deployment began, designed for 9 Tbps; limited-site performance slicing launched, nationwide critical slice planned 2027.",
+        "source_url": "https://www.vodafonethree.com/ericsson-rollout-begins-5g-core-network/",
+        "original_digest": "deb94a1d8799682a604f16c08962dfc2be0343a4b81aba35de117c723e04a073"
+      },
+      {
+        "id": "TEL6-O013",
+        "observation": "Nokia and VodafoneThree trialled AI-RAN on NVIDIA platform.",
+        "source_url": "https://www.vodafonethree.com/nokia-trial-ai-ran-nvidia-platform/",
+        "original_digest": "a594e6970001a8f03b8b755168c3b06a9ca5864fcc8d470eaff499f42e12ddb9"
+      },
+      {
+        "id": "TEL6-O014",
+        "observation": "Ericsson AI-ready massive MIMO radio deployment in London adds a dated modernisation stage.",
+        "source_url": "https://www.vodafonethree.com/rollout-ericsson-ai-ready-massive-mimo-radio-london/",
+        "original_digest": "a8314a4697b3dcad10b238af827729a43a10c018b06c13f0868a3fa98d5d096c"
+      },
+      {
+        "id": "TEL6-O015",
+        "observation": "Merger clearance imposed binding network investment and consumer/wholesale protection commitments.",
+        "source_url": "https://www.gov.uk/government/news/cma-clears-vodafone-three-merger-subject-to-legally-binding-commitments",
+        "original_digest": "d995762a7dc4895a2885570f95cac3f76a829a6f45582d9e3131117b9142d5cc"
+      }
+    ],
+    "legacy_candidate_index_ids_reopened": {
+      "evidence": [
+        "EV-VT-MERGER",
+        "EV-VT-OWN26",
+        "EV-VT-5GSA26",
+        "EV-VT-OWN-COMPLETE26",
+        "EV-VT-WRO25",
+        "EV-CMA-VT-CLOSE25",
+        "EV-VT-WRO26",
+        "EV-VT-OWNERSHIP-W4",
+        "EV-ERICSSON-VT-MOCN-W4",
+        "EV-W5-VODAFONE-OWNERSHIP",
+        "EV-W5-VODAFONETHREE-MOCN"
+      ],
+      "relationships": [
+        "REL-W2-005",
+        "REL-W2-006",
+        "REL-W2-025",
+        "REL-W2-026",
+        "REL-W2-027",
+        "REL-W2-028",
+        "REL-W2-029",
+        "REL-W2-030",
+        "REL-W2-049",
+        "REL-W2-050",
+        "REL-W2-055",
+        "REL-W3-012",
+        "REL-W3-013",
+        "REL-W3-014",
+        "REL-W3-015",
+        "REL-W4-057",
+        "REL-W4-058",
+        "REL-W4-059",
+        "REL-W4-060",
+        "REL-W4-061",
+        "REL-W4-062",
+        "REL-W4-063",
+        "REL-W4-064",
+        "REL-W4-065",
+        "REL-W4-066",
+        "REL-W4-067",
+        "REL-W4-068",
+        "REL-W4-069",
+        "REL-W4-070",
+        "REL-W4-071",
+        "REL-W4-072",
+        "REL-W4-073",
+        "REL-W4-074",
+        "REL-W4-075",
+        "REL-W4-076",
+        "REL-W4-077",
+        "REL-W4-078",
+        "REL-W4-162",
+        "REL-W4-163",
+        "REL-W4-164",
+        "REL-W4-165",
+        "REL-W4-166",
+        "REL-W4-167",
+        "REL-W4-168",
+        "REL-W4-169",
+        "REL-W4-170",
+        "REL-W4-171",
+        "REL-W4-172",
+        "REL-W5-EST-UNKNOWN-OPP-VT-NETWORK-AI-OPS",
+        "REL-W5-OPP-PIPELINE-OPP-VT-NETWORK-AI-OPS",
+        "REL-W5-EST-UNKNOWN-OPP-VT-ENTERPRISE-5G",
+        "REL-W5-OPP-PIPELINE-OPP-VT-ENTERPRISE-5G",
+        "REL-W5-EST-UNKNOWN-OPP-VT-WHOLESALE-REMEDY-ASSURANCE",
+        "REL-W5-OPP-PIPELINE-OPP-VT-WHOLESALE-REMEDY-ASSURANCE"
+      ],
+      "memberships": [
+        "MEM-ENT-VODAFONETHREE",
+        "MEM-PROG-VT-5G-SA",
+        "MEM-PROG-VT-INTEGRATION",
+        "MEM-OPP-VT-NETWORK-AI-OPS",
+        "MEM-OPP-VT-ENTERPRISE-5G",
+        "MEM-OPP-VT-WHOLESALE-REMEDY-ASSURANCE"
+      ],
+      "programmes": [
+        "PROG-VT-5G-SA",
+        "PROG-VT-INTEGRATION"
+      ],
+      "unknown_index": [
+        "UN-008",
+        "UN-013",
+        "UN-016",
+        "UN-W4-VT-STANDALONE-REPORTING"
+      ],
+      "contradiction_index": [
+        "CR-001"
+      ]
+    },
+    "bundled_R2_scope_limited_pins_reviewed": [
+      {
+        "module": "mundara_r2_breadth.py",
+        "source_key": "r2-breadth-vodafonethree",
+        "publisher": "VodafoneThree",
+        "url": "https://www.vodafonethree.com/about/",
+        "date": "",
+        "period": "Undated page inspected 2026-12-14",
+        "sha256": "3db12dc49a245f14db0e401098bf8fba528d80d5c496b8198343255d3c14feb4",
+        "bundled_lifecycle": "current",
+        "claim_ids": [
+          "r2-breadth-vodafonethree"
+        ],
+        "organisation_keys": [
+          "vodafonethree"
+        ],
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required"
+      },
+      {
+        "module": "mundara_r2_platforms.py",
+        "source_key": "r2-platform-msft-vodafone",
+        "publisher": "Microsoft",
+        "url": "https://customers.microsoft.com/en-gb/story/1828935555184193958-vodafone-microsoft-365-copilot-telecommunications-en-united-kingdom",
+        "date": null,
+        "period": "Date format on case not unambiguous; inspected case",
+        "sha256": "3f32cf631dc99f2b03c5fbc8e7a8001275335131a1f832b8a177b83f1a3edf3c",
+        "bundled_lifecycle": "current",
+        "claim_ids": [
+          "r2-platform-msft-vodafone-vodafone"
+        ],
+        "organisation_keys": [
+          "microsoft"
+        ],
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required"
+      },
+      {
+        "module": "mundara_r2_platforms.py",
+        "source_key": "r2-platform-snow-vodafone",
+        "publisher": "ServiceNow",
+        "url": "https://www.servicenow.com/customers/vodafone.html",
+        "date": null,
+        "period": "Undated customer case inspected",
+        "sha256": "e67864b527211e59232e1d4968c7c2b0ef6ac01cbc77ca64f73775064ec85ad5",
+        "bundled_lifecycle": "current",
+        "claim_ids": [
+          "r2-platform-snow-vodafone-case"
+        ],
+        "organisation_keys": [
+          "servicenow"
+        ],
+        "status": "scope-limited retained reference only; live lifecycle and owner assessment required"
+      }
+    ],
+    "existing_route": [
+      {
+        "route": "/mundara/uk/technology/vodafonethree",
+        "display_name": "VodafoneThree",
+        "industry_route": "/mundara/uk/technology",
+        "projection_adapter": "native provider/reference",
+        "offline_snapshot_available": true,
+        "offline_finding_refs": [
+          {
+            "id": "r2-breadth-vodafonethree",
+            "revision": "3db12dc49a245f14db0e401098bf8fba528d80d5c496b8198343255d3c14feb4",
+            "topic": "strategy"
+          }
+        ],
+        "offline_typed_financial_line_count": 0,
+        "live_availability": "unknown; requires exact running authority and access-context read",
+        "canonical_identity": "not established by presentation route",
+        "plan_measure_dependencies": [],
+        "plan_lens_dependencies": [
+          "r2-breadth-vodafonethree"
+        ],
+        "has_p6_plan": true,
+        "retained_assessment_overlay": null
+      }
+    ],
+    "reused_context_only": "R2 native .technology route and candidate dossier/relationship/programme/Unknown records reopened; no source-owner admitted observations newly re-used as eligible. Prior R2 global Microsoft and ServiceNow scope must not bind UK successor; no legacy opportunity or score promoted."
+  },
+  "cross_strand_dedup": {
+    "shared_observation": "DOT11-CF-21",
+    "status": "CityFibre agent counts once; VodafoneThree references only",
+    "source_locator": "https://cdn.cityfibre.com/reports/MidYear-Update-2026.pdf p1",
+    "sha256": "b5f83552a7c3ae2584029008db63980d043e4d45c80ccdbaa2d78623d4d3c5b1",
+    "meaning": "June 2026 extension names CityFibre preferred infrastructure supplier and mobile transmission scope; no aggregated contract value."
+  }
+}

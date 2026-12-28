@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-28",
+  "P6_1": {
+    "statistical_authority": "SIC 2007 Section J (Information and communication), division J61 Telecommunications. Existing exact P6.1 ONS KZZ5 2024 13.7/1,000; L4PP total 1,000; J 65.8/1,000; prior recaptured Wave06 not refetched this run. Analytical J61/J geometry 20.82%, no new GVA fraction, no change P6.1.",
+    "original_refs": [
+      "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzz5/wgdp",
+      "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp"
+    ],
+    "prior_signed_scope": "Wave06 economic reconciliation and current-main p6 crosswalk; workbook remains held, no workaround.",
+    "role_partition": [
+      {
+        "role": "Mobile network and retail service",
+        "evidence": [
+          "DOT11-VT-12",
+          "DOT11-VT-14",
+          "R11-REG-005",
+          "R11-REG-007"
+        ],
+        "boundary": "MNOs serve retail/wholesale; brands, EUR segment and GBP standalone overlap; no direct SIC assignment or summed turnover."
+      },
+      {
+        "role": "Fixed wholesale access & network build",
+        "evidence": [
+          "DOT11-CF-06",
+          "DOT11-CF-07",
+          "R11-REG-017",
+          "DOT11-BD-01"
+        ],
+        "boundary": "Network build/passed/ready/connect distinct; household service relationship may overlap with retail ISP; footprint not market share or additive population."
+      },
+      {
+        "role": "Retail ISP and MVNO distribution",
+        "evidence": [
+          "DOT11-CF-21",
+          "DOT11-VT-22",
+          "DOT11-VT-23",
+          "R11-REG-007"
+        ],
+        "boundary": "Customer and wholesale exposure interlock; no double counting output."
+      },
+      {
+        "role": "Network supply, software/technical support and PIA",
+        "evidence": [
+          "DOT11-CF-17",
+          "R11-REG-015",
+          "DOT11-VT-24"
+        ],
+        "boundary": "Distinct enabling activities may span C, J, M and other sections; registered entity SIC codes administrative evidence, not actual production allocation."
+      },
+      {
+        "role": "Government/regulator and funding",
+        "evidence": [
+          "DOT11-BD-02",
+          "DOT11-BD-04",
+          "DOT11-BD-05",
+          "DOT11-BD-06",
+          "R11-REG-002"
+        ],
+        "boundary": "Payer grant/expenditure and company grant liability/cash/recognition not the same measure; no GVA, revenue, margin or savings inference."
+      }
+    ],
+    "nomenclature_recommendation": "Retain official Telecommunications (J61) and separately consider editorial Telecommunications & digital connectivity ecosystem; existing Technology native routes preserved, no taxonomy edit or duplicate GVA tile."
+  },
+  "P6_2": {
+    "handoff": "Existing native Technology-located VodafoneThree and CityFibre routes, role crosslinks in telecom; field-gap matrix gives candidate Landscape/Inside/Forces screens, meaningful graphics, wording and drill-down. BT reference distinct. No actual screen implementation or runtime release.",
+    "current_rendering_audit": "#816 unmerged planning snapshot: VodafoneThree Focused strategy/forces, CityFibre Focused Operations; not proof of current owner acceptance; #817 unmerged Banking/Aviation context.",
+    "rule": "Atomise observations only after Source/identity/assurance, use existing objects, not parallel data model. Show actual/target/forecast/assumption separately."
+  },
+  "cross_scope_checks": [
+    "Never add VTH subsidiary dividend/PAT to Vodafone Limited operating results or Vodafone Group UK EUR segment. 15-month Three reporting vs 12-month period explicitly separate.",
+    "Do not add CityFibre group and operating legal accounts/loans; on-net plus off-net group basis only and reconcile; no Grant/contract cash/revenue conflation.",
+    "CMA Jan26 overlapping premises vs provider RFS and BDUK contract-level built initial scope; not additive and not a company quality ranking.",
+    "CMA competition model hypothetical/prohibited; do not treat it as completed transaction or outcome.",
+    "Shared CityFibre–VodafoneThree fixed wholesale and mobile transmission distinct service roles under one relationship group with inverse references.",
+    "Regulator rounded complaints by product/provider per 100,000 not all complaints or brand additive; chart comparability limitation."
+  ],
+  "review_decision": "GO independent research, architect and Source owner review; NO-GO Source admission, full Twin certification, publication, integration, pipeline changes or release."
+}
