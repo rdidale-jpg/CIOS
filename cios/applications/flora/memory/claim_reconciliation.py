@@ -43,7 +43,7 @@ def compare(candidate, *, enterprise_id, effective_model, observations, evidence
     canonical lineage always goes to review rather than auto-create.
     """
     from .support import observation_active
-    from ..blueprint_import.mapping import evidence_is_current
+    from ..research_intelligence.source_lifecycle import current_support as evidence_is_current
     result = {'disposition':'unresolved','matched_observations':[], 'matched_evidence':[],
               'canonical_mutation_allowed':False,'source_approval':False}
     try:

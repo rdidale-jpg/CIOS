@@ -32,7 +32,7 @@ def effective_model(model, observations, evidence, *, cutoff=None):
     from copy import deepcopy
     from decimal import Decimal, InvalidOperation
     from .service import _financial_model_value
-    from ..blueprint_import.mapping import evidence_is_current
+    from ..research_intelligence.source_lifecycle import (current_support, explicitly_inactive, revision_dependencies)
     from ..live.source_registry import canonical_enterprise_id
 
     cutoff = cutoff or date.today()
@@ -49,7 +49,7 @@ def effective_model(model, observations, evidence, *, cutoff=None):
     def accepted(ref):
         if ref not in active_evidence:
             row = ev_by_id.get(ref)
-            active_evidence[ref] = bool(row and owner_ok(row) and evidence_is_current(row))
+            active_evidence[ref] = bool(row and owner_ok(row) and current_support(row))
         return active_evidence[ref]
 
     def active(obs):
@@ -71,6 +71,21 @@ def effective_model(model, observations, evidence, *, cutoff=None):
         # Explicitly human-supplied facts have a different authority owner.
         # Do not reinterpret their provenance as Source-backed observations.
         if attr.provenance_type not in {'evidence-backed','evidence_curated'}:
+            continue
+        linked = [by_id[oid] for oid in attr.observation_ids if oid in by_id]
+        referenced = set(attr.evidence_ids)
+        for obs in linked:
+            referenced.update(obs.supporting_evidence_ids)
+        # Established legacy Canvas/model snapshots may predate an Observation
+        # ledger or revision binding. Preserve their existing display contract;
+        # this is not a new verification or admission of legacy evidence.
+        managed = any('dot_lineage' in o.human_provenance or
+                      'document_revisions' in o.human_provenance
+                      or not observation_active(o, cutoff) for o in linked)
+        managed = managed or any(revision_dependencies(ev_by_id[ref]) is not None
+                                 or explicitly_inactive(ev_by_id[ref])
+                                 for ref in referenced if ref in ev_by_id)
+        if not managed:
             continue
         current = [by_id[oid] for oid in attr.observation_ids if oid in by_id
                    and by_id[oid].affected_attribute == key

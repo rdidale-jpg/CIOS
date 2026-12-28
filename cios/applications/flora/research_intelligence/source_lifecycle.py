@@ -84,9 +84,7 @@ def revision_dependencies(row):
 def apply_source_lifecycle(rows):
     """Project owner withdrawal into Evidence reads without rewriting facts."""
     dependencies = [revision_dependencies(row) for row in rows]
-    if all(deps is None for deps in dependencies):
-        return rows
-    current = current_revisions()
+    current = current_revisions() if any(deps is not None for deps in dependencies) else set()
     by_url = {}
     for url, digest in current:
         by_url.setdefault(url, set()).add(digest)
@@ -101,6 +99,25 @@ def apply_source_lifecycle(rows):
                            and all(c in '0123456789abcdef' for c in dep['sha256'])
                            and by_url.get(dep['url']) == {dep['sha256']}
                            for dep in deps)):
-            row = {**row, 'status': 'withdrawn', 'source_lifecycle': 'unavailable'}
+            row = {**row, 'status': 'withdrawn', 'source_lifecycle': 'unavailable', 'lifecycle_state': 'retired'}
+        elif explicitly_inactive(row):
+            row = {**row, 'lifecycle_state': 'retired'}
         result.append(row)
     return result
+
+
+def explicitly_inactive(row):
+    """Recognise explicit owner negatives without reinterpreting legacy silence."""
+    negatives = {'withdrawn', 'restricted', 'unavailable', 'retired', 'superseded', 'retracted'}
+    return bool(row.get('withdrawn') is True or row.get('retired_at')
+                or any(str(row.get(key, '')).strip().casefold() in negatives
+                       for key in ('status', 'lifecycle_state', 'source_lifecycle')))
+
+
+def current_support(row):
+    """Read-only Source preflight; existing Blueprint lifecycle contract is unchanged.
+
+    A positive result is not a Source-use, identity, review or promotion grant.
+    """
+    from ..blueprint_import.mapping import evidence_is_current
+    return row is not None and evidence_is_current(apply_source_lifecycle([row])[0])

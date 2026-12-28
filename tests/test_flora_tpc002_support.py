@@ -5,10 +5,10 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from cios.applications.flora.memory.models import Observation
+from cios.applications.flora.memory.models import Observation, EnterpriseModelAttribute
 from cios.applications.flora.memory.repository import EvidenceRepository, EnterpriseModelRepository, ObservationRepository
 from cios.applications.flora.memory.service import ObservationMemoryService
-from cios.applications.flora.blueprint_import.mapping import evidence_is_current
+from cios.applications.flora.research_intelligence.source_lifecycle import current_support as evidence_is_current
 from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
 from cios.applications.flora.storage import atomic_write_json, data_root
 from cios.applications.flora.memory.factual_twin import coverage_for_model
@@ -82,5 +82,21 @@ class EffectiveSupportTests(unittest.TestCase):
         self.assertFalse(evidence_is_current({'status':'withdrawn'}))
         self.assertFalse(evidence_is_current({'withdrawn':True}))
         self.assertFalse(evidence_is_current({'status':'restricted'}))
+
+    def test_legacy_snapshot_without_revision_contract_preserves_display_until_known_withdrawal(self):
+        model = self.models.get(OWNER)
+        model.attributes[ATTR] = EnterpriseModelAttribute(
+            'financial_performance', ATTR, '10', 60, '2025-12-31',
+            'current', ('legacy-observation',), ('E-legacy',), 'evidence-backed')
+        self.models.save(model)
+        self.evidence.save({'evidence_id':'E-legacy','enterprise_id':OWNER,'source_id':'legacy'})
+        old = self.models.path_for(OWNER).read_bytes()
+        self.assertEqual(self.trust(),'trusted')
+        self.evidence.save({'evidence_id':'E-legacy','enterprise_id':OWNER,'source_id':'legacy','withdrawn':True})
+        from cios.applications.flora.blueprint_import.mapping import evidence_is_current as legacy_helper
+        self.assertTrue(legacy_helper({'lifecycle_state':'accepted','withdrawn':True}))
+        self.assertFalse(legacy_helper(self.evidence.get('E-legacy')))
+        self.assertEqual(self.trust(),'support_unavailable')
+        self.assertEqual(old,self.models.path_for(OWNER).read_bytes())
 
 if __name__=='__main__': unittest.main()

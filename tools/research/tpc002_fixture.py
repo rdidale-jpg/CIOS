@@ -271,7 +271,7 @@ def exercise(config, records, atoms, source_register, raw):
         # a real Source decision or a public permission. The before case
         # explicitly defers and never mutates canonical state.
         from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
-        from cios.applications.flora.blueprint_import.mapping import evidence_is_current
+        from cios.applications.flora.research_intelligence.source_lifecycle import current_support as evidence_is_current
         assert all(not evidence_is_current(r['payload']) for r in records if r['record_class']=='evidence')
         revision={'url':source['source_url'],'sha256':source['source_revision'],'lifecycle':'current'}
         def lifecycle(state):

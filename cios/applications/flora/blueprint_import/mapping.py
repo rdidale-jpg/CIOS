@@ -151,15 +151,7 @@ def evidence_is_current(row):
     # Import acceptance is a lifecycle check. Full citation/date/support
     # qualification remains with ClaimValidator and ADR-026 unchanged.
     lifecycle_keys={'status','lifecycle_state','acceptance_state','validation_status','truth_status','truth_class','retired_at','freshness','evidence_freshness'}
-    if row is None:
-        return False
-    from ..research_intelligence.source_lifecycle import apply_source_lifecycle
-    row = apply_source_lifecycle([row])[0]
-    if (row.get('withdrawn') or row.get('source_lifecycle') == 'unavailable'
-            or any(str(row.get(key, '')).casefold() in {'withdrawn','restricted','unavailable'}
-                   for key in ('status','lifecycle_state','truth_status','acceptance_state','validation_status'))):
-        return False
-    return _active({key:value for key,value in row.items() if key in lifecycle_keys},datetime.now(timezone.utc).date().isoformat())
+    return row is not None and _active({key:value for key,value in row.items() if key in lifecycle_keys},datetime.now(timezone.utc).date().isoformat())
 
 
 def evidence_reconciliation(candidate, package, *, canonical_id='', disposition='', scope=None):

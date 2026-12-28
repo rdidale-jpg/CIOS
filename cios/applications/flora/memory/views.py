@@ -100,7 +100,7 @@ def factual_digital_twin_workspace(enterprise_id: str, models: EnterpriseModelRe
         from datetime import date
         from .service import _financial_model_value
         from .support import observation_active
-        from ..blueprint_import.mapping import evidence_is_current
+        from ..research_intelligence.source_lifecycle import current_support as evidence_is_current
         display_value = str(attr.current_value)
         if attr.trust_state != 'trusted':
             display_value = 'Historical · '+display_value

@@ -133,8 +133,8 @@ def _date_ok(value,cutoff):
 
 
 def _active(source,cutoff):
-    if source is None or _get(source,'withdrawn') or _get(source,'source_lifecycle')=='unavailable': return False
-    if str(_get(source,'status','')).casefold() in {'rejected','quarantined','retired','expired','superseded','pending','draft','invalid','withdrawn','restricted','unavailable'}: return False
+    if source is None: return False
+    if str(_get(source,'status','')).casefold() in {'rejected','quarantined','retired','expired','superseded','pending','draft','invalid'}: return False
     for key in ('lifecycle_state','acceptance_state','validation_status','truth_status','truth_class'):
         state=str(_get(source,key,'') or '').casefold()
         if state in {'rejected','quarantined','retired','expired','superseded','candidate','staged','unresolved',

@@ -484,8 +484,9 @@ class CanonicalPromotionService:
             owner=canonical_enterprise_id(str(evidence.get('enterprise_id') or evidence.get('canonical_enterprise_id') or evidence.get('organisation') or ''))
             if owner!=observation.enterprise_id:
                 return result|{"status":"not_projected","reason":f"Supporting Evidence {ref} has unresolved or different Enterprise ownership"}
-            from .mapping import evidence_is_current
-            if not evidence_is_current(evidence):
+            status=str(evidence.get('lifecycle_state') or evidence.get('truth_status') or '').casefold()
+            freshness=str(evidence.get('freshness') or evidence.get('evidence_freshness') or '').casefold()
+            if status in {'retired','superseded','expired','rejected'} or any(word in freshness for word in ('retired','superseded','expired')):
                 return result|{"status":"not_projected","reason":f"Supporting Evidence {ref} is not current accepted support"}
         action=self.memory.apply_observation(observation)
         return result|{"status":"applied","action":action.action}
