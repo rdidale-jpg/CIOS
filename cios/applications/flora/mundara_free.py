@@ -105,11 +105,17 @@ def economics(entity):
                     'Holidays revenue and headline EBIT rose together. Check selling price, volume and direct costs before attributing the margin change to one cause.'),
     }[entity]
     change = later - first
+    if (entity == 'lloyds' and (change >= 0 or d <= b)) or (entity == 'easyjet' and change <= 0):
+        title = 'Group operating costs relative to income' if entity == 'lloyds' else 'Holidays headline operating margin'
+    if entity == 'easyjet' and not (c > a and d > b):
+        interpretation = 'Check selling price, volume and direct costs before attributing the reported margin change to one cause.'
+    from .mundara_human_understanding import currency_ratio_reading
+    meaning = currency_ratio_reading(entity, first, later)
     bars = comparison(title, [Measure('2025', first, f'{first:.1f}%'), Measure('2026', later, f'{later:.1f}%')], basis, '')
     return (
         '<article aria-label="Financial comparison">' + bars
         + f'<p><strong>Calculation.</strong> The ratio changed by {change:+.1f} percentage points.</p>'
-        + f'<p>{escape(interpretation)}</p><details><summary>Inputs, source and reporting basis</summary>'
+        + f'<p class="p8-hu-reading">{escape(meaning)}</p><p>{escape(interpretation)}</p><details><summary>Inputs, source and reporting basis</summary>'
         + '<ul>' + ''.join(f'<li>{escape(i["label"])} · £{i["value"]:,}m</li>' for i in items) + '</ul>'
         + f'<p>{escape(row["perimeter"])} · {escape(row["period"])} · {escape(row["date"])}</p>'
         + f'<a href="{escape(row["url"], quote=True)}">{escape(row["source_title"])}</a>'

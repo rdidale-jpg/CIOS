@@ -1,0 +1,823 @@
+{
+  "schema": "TC2-scoped-research-review-worklist-v0.1",
+  "as_of": "2026-12-28",
+  "authority": "Proposed non-canonical worklist; every item is unassessed and not admitted. No certification denominator, status, opportunity or Source issuance.",
+  "source_review_main": "9e94c39ce3f03b51bf96c07d7d2f899be1486ded",
+  "dot_reference": "945053d8e8af152e990a0024d0d6294241b8446b",
+  "review_comments": [
+    8165413009,
+    8165563397,
+    8165609293,
+    8165669680
+  ],
+  "rules": [
+    "Refs are proposed links to retained items, not canonical aliases or verified novelty",
+    "No exact end date inferred from a year, approximate period, term or rollout milestone",
+    "Publisher assertions retain actor and historical event date. No claim of current status without evidence",
+    "No auto-promotion into source registry, canonical model, certificate, opportunity or exact contract-expiry list",
+    "Actual actor and legal identity, exact source revision, applicability, authority and product projection require independent verification"
+  ],
+  "review_items": [
+    {
+      "id": "LBG-CAND-001",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-22"
+      ],
+      "process": "Governed internal agent development",
+      "relationship": "Platform collaboration",
+      "party": "Google Cloud / Envoy",
+      "stage": "issuer_reported_launch",
+      "source": {
+        "publisher_date": "2026-05-01",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-unveils-envoy.html",
+        "locator": "Platform, collaboration and designed controls",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "REC-R2-OBS-ENVOY-DATE"
+      ],
+      "limits": "The 28 April PDF and 1 May HTML are separate document versions of one launch. No actual fleet of live agents, controls assurance or whole-bank hosting inferred.",
+      "next_evidence": "Current named production agents and workload boundaries; accountable process owner, measured outcome and contract evidence.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-002",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-18",
+        "LBG-F-19",
+        "LBG-F-20"
+      ],
+      "process": "Database modernization",
+      "relationship": "Database and cloud services",
+      "party": "Oracle / Microsoft Azure",
+      "stage": "supplier_reported_migration_and_existing_on_premises_service",
+      "source": {
+        "publisher_date": "2025-03-20",
+        "url": "https://www.oracle.com/uk/news/announcement/lloyds-banking-group-expands-collaboration-with-oracle-to-support-tech-transformation-2025-03-20/",
+        "locator": "Database@Azure and Exadata Cloud@Customer",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "duration_unspecified",
+        "reported": "multi-year agreement",
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "cios/applications/flora/mundara_r2_platforms.py"
+      ],
+      "limits": "Oracle workload inventory and migration completion are not established; on-premises and public cloud distinct.",
+      "next_evidence": "Named databases and applications, actual cutover, hosting controls, service boundary, legal parties and contract term.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-003",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-18",
+        "LBG-F-19",
+        "LBG-F-20"
+      ],
+      "process": "Hybrid infrastructure and data-centre consolidation",
+      "relationship": "Infrastructure software and professional services",
+      "party": "Broadcom / VMware",
+      "stage": "supplier_reported_existing_mainframe_and_planned_private_cloud",
+      "source": {
+        "publisher_date": "2025-09-17",
+        "url": "https://www.globenewswire.com/news-release/2025/09/17/3151388/0/en/Lloyds-Banking-Group-Extends-Strategic-Partnership-with-Broadcom-to-Accelerate-Digital-Transformation.html",
+        "locator": "Mainframe solutions and VMware Cloud Foundation plan",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "duration_unspecified",
+        "reported": "multi-year agreement",
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "docs/flora-runtime/mundara-a1/disposition.csv",
+        "docs/flora-runtime/technology-visual-foundation/Foundation.json"
+      ],
+      "limits": "Existing mainframe scope versus announced private-cloud deployment; no completion or realised benefit implied.",
+      "next_evidence": "Current consolidation state, workload, control and support scope; supplier legal parties and term.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-004",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-13",
+        "LBG-F-14",
+        "LBG-F-16",
+        "LBG-F-18",
+        "LBG-F-19",
+        "LBG-F-20"
+      ],
+      "process": "Employee collaboration and engineering",
+      "relationship": "Software agreement",
+      "party": "Microsoft",
+      "stage": "issuer_reported_company_wide_scope_and_future_agent_deployment",
+      "source": {
+        "publisher_date": "2026-06-04",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/microsoft-365-frontier-suite.html",
+        "locator": "M365 E7, licence and engineering deployment figures",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "duration_unspecified",
+        "reported": "multi-year agreement",
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "REC-TIER-F11A",
+        "REC-TIER-F11B",
+        "REC-TIER-F22",
+        "REC-R2-OBS-MS-ADOPTION"
+      ],
+      "limits": "40,000 M365 Copilot licences, 97% active among holders, >10,000 engineers with GitHub deployment are distinct populations; future agents not proven live.",
+      "next_evidence": "Named process and actual adoption, controls, net benefit and term evidence.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-005",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-14",
+        "LBG-F-18",
+        "LBG-F-22"
+      ],
+      "process": "Merchant payments for small businesses",
+      "relationship": "Payment technology integration",
+      "party": "Stripe Connect / Lloyds Accept",
+      "stage": "issuer_reported_product_availability",
+      "source": {
+        "publisher_date": "2026-06-09",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-and-stripe.html",
+        "locator": "Lloyds Accept integrated in Lloyds and Bank of Scotland business accounts",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "docs/research/mundara-r3/package-inputs/suppliers.json"
+      ],
+      "limits": "Product integration does not establish whole payments estate outsourcing, transaction volume or current tender.",
+      "next_evidence": "Merchant settlement and onboarding handoff, issuer/acquirer legal parties, fees, throughput and term.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-006",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-16",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-22"
+      ],
+      "process": "Protection claims and underwriting",
+      "relationship": "Pilot",
+      "party": "Scottish Widows / Sprout.ai",
+      "stage": "issuer_reported_trial",
+      "source": {
+        "publisher_date": "2025-06-05",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2025/scottish-widows-2025/scottish-widows-turns-to-ai-to-speed-up-protection-insurance-cla.html",
+        "locator": "Trial and medical document handling",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "REC-TIER-F13"
+      ],
+      "limits": "Pilot intended to aid assessment, not evidence of fully automated claims decisions or production rollout.",
+      "next_evidence": "Specific current pilot state, human oversight, outcome and contract scope.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-007",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-30"
+      ],
+      "process": "AI assurance",
+      "relationship": "Regulatory test cohort",
+      "party": "Scottish Widows / FCA",
+      "stage": "regulator_reported_selection",
+      "source": {
+        "publisher_date": "2026-04-21",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-announces-second-cohort-ai-live-testing",
+        "locator": "Second cohort participant list and evaluation expected Q1 2027",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "REC-TIER-F14B"
+      ],
+      "limits": "Not a regulatory approval, not evidence of a particular Sprout.ai use case or vendor contract.",
+      "next_evidence": "Actual scoped use case, results and independent assurance evidence.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-008",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-30"
+      ],
+      "process": "AI experiment",
+      "relationship": "Regulatory sandbox",
+      "party": "Scottish Widows / FCA",
+      "stage": "regulator_reported_selection",
+      "source": {
+        "publisher_date": "2026-07-22",
+        "url": "https://www.fca.org.uk/news/press-releases/anthropic-supercharged-sandbox",
+        "locator": "Second participant group announcement",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "REC-TIER-F15"
+      ],
+      "limits": "Sandbox participation is distinct from live testing or contract; scheduled access ending 31 Dec 2026 is not supplier expiry.",
+      "next_evidence": "Specific use case, participant outcome, production authority and controls.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "LBG-CAND-009",
+      "subject": "LBG",
+      "proposed_family_refs": [
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-19",
+        "LBG-F-20",
+        "LBG-F-30",
+        "LBG-F-31"
+      ],
+      "process": "Cash management and government payment services",
+      "relationship": "Bank as supplier, not buyer",
+      "party": "Lloyds / Government Banking / Gem",
+      "stage": "issuer_reported_award_and_phased_commencement",
+      "source": {
+        "publisher_date": "2025",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2025/lloyds-banking-group-2025/banking-services-for-government-departments.html",
+        "locator": "Eight years plus up to four optional; phased commencement from 2025",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "year",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "duration_only",
+        "reported": "eight-year term plus option up to four years",
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "enterprise-knowledge/banking/enterprises/lloyds/Lloyds-Enterprise-Twin.md"
+      ],
+      "limits": "Formal award notice and start date unverified; no exact expiry or buyer-side Lloyds opportunity.",
+      "next_evidence": "Actual award notice and legal contracting parties, executed start and options, performance and phase status.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-001",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-10",
+        "EZJ-F-11",
+        "EZJ-F-12",
+        "EZJ-F-14",
+        "EZJ-F-16",
+        "EZJ-F-20",
+        "EZJ-F-22"
+      ],
+      "process": "Integrated control centre operations",
+      "relationship": "Internal operational tool",
+      "party": "easyJet Jetstream / Luton ICC",
+      "stage": "issuer_reported_2024_control_centre_launch",
+      "source": {
+        "publisher_date": "2024-05-22",
+        "url": "https://www.easyjet.com/en/news/airline/story/easyjet-opens-new-ai-equipped-operations-control-centre",
+        "locator": "Flight, crew, maintenance, customer updates; manual access",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "AV-ICC",
+        "AV-PROG-ICC"
+      ],
+      "limits": "Historical facility scale and 2024 crew expansion plan, not FY26 figures or confirmation of current adoption.",
+      "next_evidence": "Current service handoffs, roles, deployment scope, controls and observed performance.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-002",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-11",
+        "EZJ-F-14",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-20"
+      ],
+      "process": "Fleet defect analysis and maintenance planning",
+      "relationship": "Digital maintenance support",
+      "party": "Airbus S.Fleet Performance+ / Skywise",
+      "stage": "issuer_reported_2023_launch_customer",
+      "source": {
+        "publisher_date": "2023-11-03",
+        "url": "https://www.easyjet.com/en/news/airline/story/easyjet-is-all-set-to-launch-s-fleet-performance",
+        "locator": "Early adopter and launch customer; maintenance control and reliability",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "AV-MRO",
+        "AV-SUP-AIRBUS"
+      ],
+      "limits": "No current distribution or all-maintenance-ERP claim; no current workshare or expiry.",
+      "next_evidence": "Actual usage, dependencies, benefits and term evidence.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-003",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-12",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-20",
+        "EZJ-F-30"
+      ],
+      "process": "Onboard passenger connectivity",
+      "relationship": "Announced rollout",
+      "party": "SpaceX / Starlink",
+      "stage": "issuer_reported_future_rollout",
+      "source": {
+        "publisher_date": "2026-10-26",
+        "url": "https://www.easyjet.com/en/news/airline/story/easyjet-to-offer-connectivity-onboard-for-the-first-time-with-starlink-the-fastest-wi-fi-in-the-sky-with-rapid-roll-out-coming-from-2027",
+        "locator": "H1 2027 to early 2028 expected installation; A320/A320neo/A321neo",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "AV-WIFI",
+        "AV02-EJ06"
+      ],
+      "limits": "Rollout milestone is not contract expiry or confirmed in-service status.",
+      "next_evidence": "Installation evidence, actual scope and dates, aircraft approval and commercial terms.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-004",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-11",
+        "EZJ-F-12",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-21",
+        "EZJ-F-31"
+      ],
+      "process": "Liverpool ground handling",
+      "relationship": "Contract award",
+      "party": "DHL Supply Chain / easyJet",
+      "stage": "supplier_reported_2024_contract",
+      "source": {
+        "publisher_date": "2024-03-06",
+        "url": "https://www.dhl.com/gb-en/home/press/press-archive/2024/dhl-appointed-by-easyjet-to-manage-ground-handling-operations-at-liverpool-airport.html",
+        "locator": "Five-year award, baggage and aircraft ground services",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "duration_only",
+        "reported": "five-year contract",
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "ej-dhl"
+      ],
+      "limits": "Effective start and end unverified; equipment electrification target not proven achieved.",
+      "next_evidence": "Executed service scope, actual start/end and current amendment/notice.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-005",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-31"
+      ],
+      "process": "Bristol ground handling",
+      "relationship": "Contract extension",
+      "party": "DHL Supply Chain / easyJet",
+      "stage": "supplier_reported_2024_extension",
+      "source": {
+        "publisher_date": "2024-03-06",
+        "url": "https://www.dhl.com/gb-en/home/press/press-archive/2024/dhl-appointed-by-easyjet-to-manage-ground-handling-operations-at-liverpool-airport.html",
+        "locator": "Separate Bristol and Manchester extensions through 2029",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "year",
+        "reported": "through 2029",
+        "exact_end_date": null,
+        "watch_status": "research_lead_only"
+      },
+      "retained_references": [
+        "ej-dhl"
+      ],
+      "limits": "2029 precision straddles 28 December 2029 three-year window; 2018 planned start and 2024 historical description differ. Separate service scopes, no exact expiry.",
+      "next_evidence": "Formal effective/end date, amendments, legal parties and present operating scope.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-006",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-31"
+      ],
+      "process": "Manchester ground handling",
+      "relationship": "Contract extension",
+      "party": "DHL Supply Chain / easyJet",
+      "stage": "supplier_reported_2024_extension",
+      "source": {
+        "publisher_date": "2024-03-06",
+        "url": "https://www.dhl.com/gb-en/home/press/press-archive/2024/dhl-appointed-by-easyjet-to-manage-ground-handling-operations-at-liverpool-airport.html",
+        "locator": "Separate Bristol and Manchester extensions through 2029",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "year",
+        "reported": "through 2029",
+        "exact_end_date": null,
+        "watch_status": "research_lead_only"
+      },
+      "retained_references": [
+        "ej-dhl"
+      ],
+      "limits": "Separate airport service scope; no exact date; 2029 interval overlaps horizon only. Do not assume cabin cleaning has identical term.",
+      "next_evidence": "Formal dates, service scope and amendments.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-007",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-31"
+      ],
+      "process": "Gatwick ground handling",
+      "relationship": "Contract extension",
+      "party": "DHL Supply Chain / easyJet",
+      "stage": "supplier_reported_2022_extension",
+      "source": {
+        "publisher_date": "2022-03-29",
+        "url": "https://www.dhl.com/gb-en/home/press/press-archive/2022/dhl-extends-contract-with-easyjet-to-manage-ground-handling-operations-at-london-gatwick.html",
+        "locator": "Ground-handling agreement through 2027",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "year",
+        "reported": "through 2027",
+        "exact_end_date": null,
+        "watch_status": "research_lead_only"
+      },
+      "retained_references": [],
+      "limits": "Historical year precision only, present amendments unverified; not open tender. No exact match found in targeted main search; this does not establish global novelty.",
+      "next_evidence": "Confirm current status, legal parties, precise date and renewal/recompetition evidence.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-008",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-11",
+        "EZJ-F-12",
+        "EZJ-F-14",
+        "EZJ-F-18",
+        "EZJ-F-21"
+      ],
+      "process": "Airport turnaround, baggage and cabin services",
+      "relationship": "Supplier case study",
+      "party": "DHL Supply Chain / easyJet",
+      "stage": "undated_supplier_report",
+      "source": {
+        "publisher_date": "undated",
+        "url": "https://www.dhl.com/gb-en/campaign/csi/easyjet-services.html",
+        "locator": "Digital control ecosystem and supplier performance figures",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "unknown",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [],
+      "limits": "Undated reporting period, airport identities and audit denominator; performance metrics held for publication and benchmark.",
+      "next_evidence": "Establish reporting period, per-site scope, method and independent results.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-009",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-31"
+      ],
+      "process": "European airport operations",
+      "relationship": "Ground services renewal",
+      "party": "Menzies Aviation / easyJet",
+      "stage": "supplier_reported_2021_renewals",
+      "source": {
+        "publisher_date": "2021-11-25",
+        "url": "https://menziesaviation.com/news/menzies-aviation-announces-easyjet-contract-renewals-at-21-european-airports/",
+        "locator": "21 airports with service-specific scope",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [
+        "docs/flora-runtime/mundara-p70/route-reconciliation.json"
+      ],
+      "limits": "Historical service-specific relationship; no exclusive supply, exact term or current workshare.",
+      "next_evidence": "Current airport/service record, actual contract counterparties, terms and status.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-010",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-11",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-20",
+        "EZJ-F-22",
+        "EZJ-F-31"
+      ],
+      "process": "Seasonal heavy base maintenance checks in Sofia",
+      "relationship": "Contract renewal",
+      "party": "Lufthansa Technik Sofia / easyJet",
+      "stage": "supplier_reported_2025_renewal",
+      "source": {
+        "publisher_date": "2025-10-15",
+        "url": "https://newsroom.lufthansa-technik.com/easyjet-again-entrusts-long-term-base-maintenance-work-to-lufthansa-technik-sofia/",
+        "locator": "Seven-year renewal and four winter overhaul bays, A320 family under three AOCs",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "duration_only",
+        "reported": "seven years",
+        "exact_end_date": null
+      },
+      "retained_references": [],
+      "limits": "Do not compute expiry from announcement. Named 2025 roles are historical; not proof of current mandate. No exclusivity across all maintenance.",
+      "next_evidence": "Effective and expiry date, actual twelve-month workshare, current accountability and party identities.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-011",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-11",
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-20",
+        "EZJ-F-31"
+      ],
+      "process": "Light base maintenance at Milan Malpensa",
+      "relationship": "Contract extension",
+      "party": "Lufthansa Technik Milan / easyJet",
+      "stage": "supplier_reported_2024_extension",
+      "source": {
+        "publisher_date": "2024-11-12",
+        "url": "https://www.lufthansa-technik.com/en/lufthansa-technik-milan-continues-light-base-checks-for-easyjet-985e3a1269191aae",
+        "locator": "Three-year extension through mid-2027",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "approximate_period",
+        "reported": "mid-2027",
+        "exact_end_date": null,
+        "watch_status": "research_lead_only"
+      },
+      "retained_references": [
+        "ej-milan",
+        "AV02-LHT02"
+      ],
+      "limits": "Distinct from heavy Sofia checks and UK Hayes landing gear facility; no exact day or subsequent renewal decision.",
+      "next_evidence": "Resolve actual operating party and current status, precise expiry and scope.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    },
+    {
+      "id": "EZJ-CAND-012",
+      "subject": "EZJ",
+      "proposed_family_refs": [
+        "EZJ-F-18",
+        "EZJ-F-19",
+        "EZJ-F-20",
+        "EZJ-F-30",
+        "EZJ-F-31"
+      ],
+      "process": "Fleet renewal engine supply",
+      "relationship": "Allocated engine order",
+      "party": "CFM / easyJet",
+      "stage": "issuer_reported_2024_order",
+      "source": {
+        "publisher_date": "2024-01-24",
+        "url": "https://www.easyjet.com/en/news/airline/story/easyjet-places-engine-order-with-cfm",
+        "locator": "314 firm engines for 157 aircraft, 200 engines against 100 purchase rights; FY2029–FY2034 deliveries",
+        "inspection": "publisher_html_factual_review_2026-12-28",
+        "original_bytes_sha256": null,
+        "publication_precision": "day",
+        "admission": "unverified"
+      },
+      "term": {
+        "precision": "not_disclosed",
+        "reported": null,
+        "exact_end_date": null
+      },
+      "retained_references": [],
+      "limits": "Delivery interval not expiry or realised fleet. Firm and rights separate; expected fuel efficiencies not achieved benefit.",
+      "next_evidence": "Latest order and delivery schedule, actual engine obligations, service relationship and contract terms.",
+      "disposition": "candidate_review_only",
+      "canonical_acceptance": false,
+      "certification_assessed": false,
+      "opportunity_qualified": false
+    }
+  ]
+}

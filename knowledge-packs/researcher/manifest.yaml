@@ -1,7 +1,7 @@
 pack:
   id: CIOS-Researcher-Knowledge-Pack
   title: CIOS Researcher Knowledge Pack
-  version: 2.8.0
+  version: 2.9.0
   owner: CIOS / Knowledge Pack Owner
   canonical_location: knowledge-packs/researcher
   generated_artifacts: dist release artifacts
@@ -26,7 +26,7 @@ documents:
     status: current
     required: true
     inclusion_reason: Required for participant-aware Researcher Knowledge Pack v2.3 operation, authority, configuration, governed twin production, relationships, opportunity hypotheses or handover.
-    checksum: 174f7bc185792944fc98fb5e0ca4468119d4432ad14277c4027251bcc30b32c0
+    checksum: 3f6fa419c7968e9ebd174e6850d172315a91e2d3546c76b1e7d4103432f55c8c
     transform: none
   - pack_path: configuration/Researcher-GPT-Instructions.md
     source_path: knowledge-packs/researcher/configuration/Researcher-GPT-Instructions.md
@@ -37,7 +37,7 @@ documents:
     status: current
     required: true
     inclusion_reason: Required for participant-aware Researcher Knowledge Pack v2.3 operation, authority, configuration, governed twin production, relationships, opportunity hypotheses or handover.
-    checksum: 2dbb4113fb7c0298a6f0b5f1ed749469a05c6a0d427548026ed2479f65b24a7d
+    checksum: 0778dc2f366199e0b30f7a7b9c3cd1cbb059f8ad419aeb5b3ec741eff5c17ae3
     transform: none
   - pack_path: configuration/Researcher-Configuration-Guide.md
     source_path: knowledge-packs/researcher/configuration/Researcher-Configuration-Guide.md
@@ -59,7 +59,7 @@ documents:
     status: current
     required: true
     inclusion_reason: Required for participant-aware Researcher Knowledge Pack v2.3 operation, authority, configuration, governed twin production, relationships, opportunity hypotheses or handover.
-    checksum: 3b09a22f25ab5a4d2ca288597580fdd95220278b0233ca4bb5ad356dac7faf07
+    checksum: d79ff7bba902b1a6589efb2feddf591c75a59b1441c3c9b1d69360b5179927fc
     transform: none
   - pack_path: operating-guidance/RG-002-Research-Mission-Workspace-Standard.md
     source_path: knowledge-packs/researcher/operating-guidance/RG-002-Research-Mission-Workspace-Standard.md
@@ -279,7 +279,7 @@ documents:
     status: current
     required: true
     inclusion_reason: Required for bounded Industry Twin completion, maturity assessment and Executive Intelligence handover.
-    checksum: 70b6b62695097dcbf4812dfb46817b30c95cf5036a5a9c7ee0541ef735ceb3d0
+    checksum: a8f86d9f42d7ff7a62ea92c24a71d2d2c3f4e32edae099c007eb111cf5c2fc59
     transform: none
   - pack_path: missions/UK-Central-Government-Industry-Twin-Mission.md
     source_path: knowledge-packs/researcher/missions/UK-Central-Government-Industry-Twin-Mission.md
@@ -643,4 +643,26 @@ documents:
     required: true
     inclusion_reason: Promotion recommendations for UKCG-001 seeded patterns.
     checksum: eecc741fab06dc5fa593201e5805c9e10896532c3832d9dbed27671b110956c6
+    transform: none
+  - pack_path: operating-guidance/Human-Understanding-Standard-v1.0.md
+    source_path: docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md
+    document_id: HU-001
+    title: Human Understanding Standard v1.0
+    version_or_last_updated: 1.0
+    authority: proposed-owner-directed-product-and-research-guidance
+    status: proposed
+    required: true
+    inclusion_reason: Owner-directed human understanding of future research outputs and product integrations; draft for review, no canonical authority change.
+    checksum: 86c5152176ae9d87aa88c30ccb7a95ccacfb96f7cc3aba22104814f87b22417b
+    transform: none
+  - pack_path: operating-guidance/Human-Understanding-Review-Template.md
+    source_path: docs/product/flora-delivery-acceleration/Human-Understanding-Review-Template.md
+    document_id: HU-REVIEW-001
+    title: Human Understanding Review Template
+    version_or_last_updated: 1.0
+    authority: proposed-owner-directed-product-and-research-guidance
+    status: proposed
+    required: true
+    inclusion_reason: Owner-directed human understanding of future research outputs and product integrations; draft for review, no canonical authority change.
+    checksum: 124aca0836f8abb39b7fca06c44d30a935601368ba9d3f9b23359ccb476ddb32
     transform: none

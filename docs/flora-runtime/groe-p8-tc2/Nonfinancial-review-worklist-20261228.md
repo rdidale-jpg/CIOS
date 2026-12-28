@@ -1,0 +1,22 @@
+# TC2 — Non-financial process, technology and supplier review worklist
+
+**28 December 2026 · proposed research review only.** This consolidates the candidate work recorded in PR #829 comments [8165413009](https://github.com/rdidale-jpg/CIOS/pull/829#issuecomment-8165413009), [8165563397](https://github.com/rdidale-jpg/CIOS/pull/829#issuecomment-8165563397), [8165609293](https://github.com/rdidale-jpg/CIOS/pull/829#issuecomment-8165609293) and the [contract lifecycle watch backlog](https://github.com/rdidale-jpg/CIOS/issues/824#issuecomment-8165669680). The structured [review worklist](Nonfinancial-review-worklist-20261228.json) contains 21 scoped items (9 Lloyds, 12 easyJet), 17 with retained research reference pointers, and 10 with a disclosed term at varying precision, **none with a verified exact end date**. These are research items linking multiple proposed factual families, not an atomic certification inventory, an accepted source register, live intelligence, or a completion denominator. No novel-source count or completeness score is asserted.
+
+## Meaning for the executive decision
+
+Lloyds has distinguishable platform and process layers: database migration, private-cloud/mainframe estate, internal AI development, colleague productivity, merchant payments and insurance trials. Attributed historical execution status and planned work are distinct. The Government Banking contract records Lloyds as seller, not a buying opportunity at Lloyds.
+
+For easyJet, operating-process dependencies connect the flight control centre, fleet systems, maintenance, airport turnaround, cabin and passenger services. Keep actual workshare distinct from announced future plans or historical awards. Attributed easyJet internal capacity following IMT and Adria acquisitions relates to heavy base maintenance requirements, not all outsourced MRO costs or termination of Lufthansa Technik's arrangements. Retain Sofia heavy and Milan light checks as different obligations; AOC, operator and legal parties require resolution. CFM order commitments and delivery milestones are not commercial expiry dates.
+
+## Contract lifecycle precision
+
+Existing Growth exact-expiry filtering is preserved (no code change). Treat reported year/season/approximate-period terms as research watch leads only, duration-only terms as unresolved without actual effective start, and unspecified multi-year terms as unknown. The three-year window from 28 December 2026 ends 28 December 2029: reported 2027 and mid-2027 references give broad lead windows, whereas 2029 alone straddles that cutoff. All require latest amendment/renewal verification. No fake day, source or procurement intent. No Pipeline mutation.
+
+## Review sequence
+
+1. Resolve retained source and candidate identity against prior main and independent Dot, using exact Original Source version and source-use review. Publisher HTML inspected, original bytes/revision hashes not captured here; public eligibility and any apparent novelty remain unverified. Do not substitute the URL or commentary reference for a Source ID.
+2. Validate legal entity/operator, dated roles, specific process or technology dependency and actual delivery status (including contradictions). The separate leadership review in comment 8165413009 contains explicit dated title discrepancies; not a complete organisation chart.
+3. Resolve actual applicable obligations with the owning authority and independently assess each against accepted evidence. Bind factual assertions and relevant uncertainty to accepted Observations and Enterprise Model revisions through existing ingress. No bypass, new store or issuer authority.
+4. Verify actual eligible product projection, evidence access, temporal status and HU-001 reading. Keep user acceptance, test evidence, and source governance separate. No certificate unless all applicable approved atomic requirements, status proof and review/authority are satisfied.
+
+Validation: row IDs unique, all 21 contain proposed existing LBG/EZJ factual-family refs that resolve in [Calibration inventories](Calibration-inventories-v0.1.md), source locator, stage, limit and next evidence. All 21 remain candidate-review-only, no canonical acceptance, certification assessment or qualified opportunity. No exact expiry has been synthesized. The previously reviewed nine calibration files are retained unchanged and the draft integrates the #830 main with no runtime overlap. This changes only the certification review documentation, not runtime, Source, authority, entitlement or research Dot.

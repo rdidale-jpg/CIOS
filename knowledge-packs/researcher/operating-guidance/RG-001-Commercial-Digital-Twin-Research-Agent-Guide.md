@@ -31,6 +31,10 @@ For each material enterprise or programme, capture supplier relationships, live 
 
 Banking research established reusable method lessons only: separate evidence from interpretation; record contradictions instead of smoothing them; maintain enterprise-specific twins before cross-enterprise comparison; preserve supplier, contract and procurement context; and convert uncertainty into evidence demand rather than sales certainty.
 
+## Human reading and recipient review (HU-001 v1.0 draft)
+
+Apply the pack's HU-001 and review template in the existing commission, executive reading, governed claim/lineage ledger and handover. Identify the reader and applicable elements; retain exact measure meaning, denominator, scope, period, basis and source revision, including contradictions and unsupported comparisons. Explain mechanisms and material commercial relevance without fabricating links or outcomes. The integration recipient verifies the rendered destination and evidence access under existing owning controls; candidate outputs remain candidate. Record editorial, machine and independent human review separately. No additional mandatory publishing package for the ADR-009 Initial Decision Twin; use its existing minimum output set.
+
 ## Architecture handover requirements
 
 Handover must include mission scope, evidence base, Observation catalogue, Enterprise Model changes, Market Participant Twin material, Knowledge Graph relationships, Behaviour and market-position assessment, Opportunity hypotheses, Account-Participant Position Assessments, Coverage Matrix, Research Backlog, readiness decision, conditions, Unknowns, contradictions and explicit non-claims. The handover stops at Research-ready and must not declare Architecture-ready or Implementation-ready.

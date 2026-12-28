@@ -1115,3 +1115,53 @@ def test_p73_banking_aviation_role_specific_tablet_depth(engine, monkeypatch, tm
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_hu_calibrated_reading_and_evidence_tablets(engine, monkeypatch, tmp_path):
+    """Content, link/access and layout assertions; not a human comprehension test."""
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path,reading in ((p5.BANKING,'1.2 percentage points'),
+                                         (p5.AVIATION,'forecast net profit per $100 of revenue'),
+                                         (p5.LLOYDS,'not cash or statutory profit'),
+                                         (p5.EASYJET,'earnings before interest and tax')):
+                        assert page.goto(base+path,wait_until='domcontentloaded').status==200
+                        assert reading in page.locator('#content').inner_text(),(path,width)
+                        assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                        assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                        assert page.locator('#p5-context a[href*="view=opportunities"]').count()==0
+                        if path in (p5.LLOYDS,p5.EASYJET):
+                            source=page.locator('#content a[data-p5-open-source]').filter(has_text='Check').first
+                            assert source.is_visible()
+                            source.click()
+                            assert page.locator('#p5-source').get_attribute('open') is not None
+                            assert page.locator('#p5-source a[href]').count()>0
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                        page.locator('.p5-perspectives').get_by_role('link',name='Inside',exact=True).click()
+                        assert page.locator('#content .p8-hu-stage').first.is_visible()
+                        assert page.locator('#content .p8-hu-stage').first.inner_text()
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                        page.locator('.p5-perspectives').get_by_role('link',name="What's changing",exact=True).click()
+                        assert 'not measured impacts or buying signals' in page.locator('#content').inner_text()
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                        page.locator('.p5-perspectives').get_by_role('link',name='Overview',exact=True).click()
+                        assert reading in page.locator('#content').inner_text()
+                    assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
