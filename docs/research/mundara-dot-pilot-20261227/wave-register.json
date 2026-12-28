@@ -270,7 +270,65 @@
       "exact_prior_evidence_linked_pairs": 7,
       "same_locator_changed_digest_pairs": 6
     },
-    "deep_partial_candidates_after_run_11": 66
+    "deep_partial_candidates_after_run_11": 66,
+    "wave7_run12": {
+      "existing_profiles_deep_partial_strengthened": 2,
+      "revisited_initial_profiles": 2,
+      "first_dot_enrichment_existing_route": 0,
+      "new_profile_names_or_routes": 0,
+      "full_Twins_certified": 0,
+      "new_Source_admissions": 0,
+      "role_level_only_new_profiles": 0,
+      "new_candidate_observation_groups": 96,
+      "clean_candidate_only_groups": 92,
+      "new_mixed_clean_and_held_candidate_groups": 4,
+      "held_observation_groups": 3,
+      "context_or_revalidation_groups": 1,
+      "total_observation_records": 100,
+      "government_context_new_groups": 3,
+      "retained_trace_rows": 242,
+      "unique_exact_pairs": 124,
+      "unique_current_pairs": 32,
+      "unique_noncurrent_or_unlisted_pairs": 92,
+      "claim_pointer_count": 200,
+      "all_bundled_lifecycle_rows_checked": 304,
+      "prior_manifest_indexes_checked": 10,
+      "prior_manifest_source_rows_indexed": 956,
+      "field_rows": 14,
+      "cumulative_existing_profiles_enriched": 103,
+      "deep_partial_unique_research_candidates_after_run": 66,
+      "source_capture_attempts": 148,
+      "HTTP_200_responses": 130,
+      "source_alias_records": 128,
+      "unique_capture_pairs": 128,
+      "exact_duplicate_source_aliases": 0,
+      "evidence_linked_unique_pairs": 83,
+      "evidence_linked_held_pairs": 2,
+      "exact_prior_capture_pairs": 4,
+      "exact_prior_evidence_linked_pairs": 3,
+      "same_locator_changed_digest_pairs": 0,
+      "by_strand": {
+        "National Grid": {
+          "new_candidate_not_admitted": 30,
+          "held_only": 2
+        },
+        "NESO": {
+          "new_candidate_not_admitted": 29,
+          "new_partial_with_explicit_held_subset": 1
+        },
+        "Ofgem": {
+          "new_candidate_not_admitted": 21
+        },
+        "Government/statistics": {
+          "new_candidate_not_admitted": 12,
+          "context_or_retained_revalidation": 1,
+          "new_partial_with_explicit_held_subset": 3,
+          "held_only": 1
+        }
+      },
+      "blocked_attempts": 18
+    },
+    "deep_partial_candidates_after_run_12": 66
   },
   "waves": [
     {
@@ -2684,6 +2742,227 @@
               "DOT11-CF-21"
             ]
           }
+        },
+        {
+          "run_index": 12,
+          "date": "2026-12-28",
+          "wave": 7,
+          "industry": "Energy & Utilities: National Grid reference and NESO system operator; regulator and DESNZ economic/depth evidence",
+          "state": "research_delivered_review_pending",
+          "expected_parent": "47c65455f9ef900a60eeb0455aa589e34a9cfb4c",
+          "verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+          "counts": {
+            "existing_profiles_deep_partial_strengthened": 2,
+            "revisited_initial_profiles": 2,
+            "first_dot_enrichment_existing_route": 0,
+            "new_profile_names_or_routes": 0,
+            "full_Twins_certified": 0,
+            "new_Source_admissions": 0,
+            "role_level_only_new_profiles": 0,
+            "new_candidate_observation_groups": 96,
+            "clean_candidate_only_groups": 92,
+            "new_mixed_clean_and_held_candidate_groups": 4,
+            "held_observation_groups": 3,
+            "context_or_revalidation_groups": 1,
+            "total_observation_records": 100,
+            "government_context_new_groups": 3,
+            "retained_trace_rows": 242,
+            "unique_exact_pairs": 124,
+            "unique_current_pairs": 32,
+            "unique_noncurrent_or_unlisted_pairs": 92,
+            "claim_pointer_count": 200,
+            "all_bundled_lifecycle_rows_checked": 304,
+            "prior_manifest_indexes_checked": 10,
+            "prior_manifest_source_rows_indexed": 956,
+            "field_rows": 14,
+            "cumulative_existing_profiles_enriched": 103,
+            "deep_partial_unique_research_candidates_after_run": 66,
+            "source_capture_attempts": 148,
+            "HTTP_200_responses": 130,
+            "source_alias_records": 128,
+            "unique_capture_pairs": 128,
+            "exact_duplicate_source_aliases": 0,
+            "evidence_linked_unique_pairs": 83,
+            "evidence_linked_held_pairs": 2,
+            "exact_prior_capture_pairs": 4,
+            "exact_prior_evidence_linked_pairs": 3,
+            "same_locator_changed_digest_pairs": 0,
+            "by_strand": {
+              "National Grid": {
+                "new_candidate_not_admitted": 30,
+                "held_only": 2
+              },
+              "NESO": {
+                "new_candidate_not_admitted": 29,
+                "new_partial_with_explicit_held_subset": 1
+              },
+              "Ofgem": {
+                "new_candidate_not_admitted": 21
+              },
+              "Government/statistics": {
+                "new_candidate_not_admitted": 12,
+                "context_or_retained_revalidation": 1,
+                "new_partial_with_explicit_held_subset": 3,
+                "held_only": 1
+              }
+            },
+            "blocked_attempts": 18
+          },
+          "records": [
+            {
+              "name": "National Grid",
+              "existing_route_suffix": "energy/national-grid",
+              "maturity": "existing deep partial candidate strengthened; no product maturity promotion or certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "D12-GOV-NG01",
+                "D12-NG-01",
+                "D12-NG-02",
+                "D12-NG-03",
+                "D12-NG-04",
+                "D12-NG-05",
+                "D12-NG-06",
+                "D12-NG-07",
+                "D12-NG-08",
+                "D12-NG-09",
+                "D12-NG-10",
+                "D12-NG-11",
+                "D12-NG-12",
+                "D12-NG-13",
+                "D12-NG-14",
+                "D12-NG-15",
+                "D12-NG-16",
+                "D12-NG-17",
+                "D12-NG-18",
+                "D12-NG-19",
+                "D12-NG-20",
+                "D12-NG-21",
+                "D12-NG-22",
+                "D12-NG-23",
+                "D12-NG-24",
+                "D12-NG-25",
+                "D12-NG-26",
+                "D12-NG-27",
+                "D12-NG-28",
+                "D12-NG-29",
+                "D12-NG-30",
+                "D12-NG-31",
+                "D12-NG-32",
+                "D12-REG-JOINT01",
+                "D12-REG-JOINT02",
+                "D12-REG-JOINT03",
+                "D12-REG-NG01",
+                "D12-REG-NG02",
+                "D12-REG-NG03",
+                "D12-REG-NG04",
+                "D12-REG-NG05",
+                "D12-REG-NG06",
+                "D12-REG-NG07",
+                "D12-REG-NG08",
+                "D12-REG-NG09",
+                "D12-REG-NG10",
+                "D12-REG-NG11",
+                "D12-REG-NG12"
+              ],
+              "field_matrix": "2026-12-28-run-12-energy-depth-field-gap-matrix.json"
+            },
+            {
+              "name": "NESO",
+              "existing_route_suffix": "energy/neso",
+              "maturity": "existing deep partial candidate strengthened; no product maturity promotion or certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "D12-GOV-NES01",
+                "D12-GOV-NES02",
+                "D12-GOV-NES03",
+                "D12-GOV-NES04",
+                "D12-GOV-NES05",
+                "D12-GOV-NES06",
+                "D12-GOV-NES07",
+                "D12-GOV-NES08",
+                "D12-GOV-NES09",
+                "D12-GOV-NES10",
+                "D12-GOV-NES11",
+                "D12-GOV-NES12",
+                "D12-NESO-01",
+                "D12-NESO-02",
+                "D12-NESO-03",
+                "D12-NESO-04",
+                "D12-NESO-05",
+                "D12-NESO-06",
+                "D12-NESO-07",
+                "D12-NESO-08",
+                "D12-NESO-09",
+                "D12-NESO-10",
+                "D12-NESO-11",
+                "D12-NESO-12",
+                "D12-NESO-13",
+                "D12-NESO-14",
+                "D12-NESO-15",
+                "D12-NESO-16",
+                "D12-NESO-17",
+                "D12-NESO-18",
+                "D12-NESO-19",
+                "D12-NESO-20",
+                "D12-NESO-21",
+                "D12-NESO-22",
+                "D12-NESO-23",
+                "D12-NESO-24",
+                "D12-NESO-25",
+                "D12-NESO-26",
+                "D12-NESO-27",
+                "D12-NESO-28",
+                "D12-NESO-29",
+                "D12-NESO-30",
+                "D12-REG-JOINT01",
+                "D12-REG-JOINT02",
+                "D12-REG-JOINT03",
+                "D12-REG-NES01",
+                "D12-REG-NES02",
+                "D12-REG-NES03",
+                "D12-REG-NES04",
+                "D12-REG-NES05",
+                "D12-REG-NES06"
+              ],
+              "field_matrix": "2026-12-28-run-12-energy-depth-field-gap-matrix.json"
+            }
+          ],
+          "artifacts": [
+            "2026-12-28-run-12-energy-depth-authority-manifest.json",
+            "2026-12-28-run-12-energy-depth-capture-attempt-ledger.json",
+            "2026-12-28-run-12-energy-depth-deduplicated-delta.json",
+            "2026-12-28-run-12-energy-depth-economics-experience-handoff.json",
+            "2026-12-28-run-12-energy-depth-field-gap-matrix.json",
+            "2026-12-28-run-12-energy-depth-government-statistics-observations.json",
+            "2026-12-28-run-12-energy-depth-national-grid-observations.json",
+            "2026-12-28-run-12-energy-depth-neso-observations.json",
+            "2026-12-28-run-12-energy-depth-regulatory-observations.json",
+            "2026-12-28-run-12-energy-depth-retained-inventory.json",
+            "2026-12-28-run-12-energy-depth-source-manifest.json",
+            "2026-12-28-run-12-energy-depth-handover.md"
+          ],
+          "next": "Wave 7 iterative gap closure: read latest head/register, then prioritise existing SSE and Octopus Energy (segmented financial/operating economics, supply/network roles, verified technology and named dependencies), subsequently EDF Energy and water/waste/network enabling gaps, Technology/Government and Banking/Aviation highest-value residuals; retain Lloyds/easyJet benchmark recheck and GSI legal/UK-operations separation. Final independent reconciliation on 2 January after last substantive opportunity; original two-hour schedule/stop unchanged.",
+          "industry_context_only_ids": [
+            "D12-GOV-ET01",
+            "D12-GOV-ET02",
+            "D12-GOV-ET03",
+            "D12-GOV-ET04"
+          ],
+          "held_ids": [
+            "D12-NG-31",
+            "D12-NG-32",
+            "D12-GOV-NES10"
+          ],
+          "mixed_ids": [
+            "D12-NESO-28",
+            "D12-GOV-NES01",
+            "D12-GOV-NES04",
+            "D12-GOV-NG01"
+          ],
+          "revalidation_ids": [
+            "D12-GOV-ET03"
+          ],
+          "shared_edge_rule": "D12-NG-07 current NGET/NESO single current invoicing edge; D12-NESO-06/18 distinct additional mechanisms/legacy not duplicate relationship."
         }
       ]
     }
@@ -2692,9 +2971,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 11,
+  "run_index": 12,
   "latest_verified_main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
-  "branch_expected_parent": "647fe3cf528b4d7747769b7e1d455ebb2581b83b",
+  "branch_expected_parent": "47c65455f9ef900a60eeb0455aa589e34a9cfb4c",
   "run_history": [
     {
       "run_index": 1,
@@ -2823,6 +3102,18 @@
       "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
       "prior_run_status": "Run 10 exact cumulative head and register; preceding 04:00 slot completed 04:24:16 UTC, current 06:00 in progress at opening; no earlier active run exposed. Exact expected-head non-force lease and pre/post scope checks required, no rebase.",
       "capture_ledger": "2026-12-28-run-11-telecommunications-depth-source-manifest.json"
+    },
+    {
+      "run_index": 12,
+      "date": "2026-12-28",
+      "wave": 7,
+      "kind": "08:00 scheduled opportunity; Energy & Utilities depth closure; not new industry wave",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "47c65455f9ef900a60eeb0455aa589e34a9cfb4c",
+      "main_verified": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "Run 11 exact cumulative head/register; preceding 06:00 opportunity completed 06:25:12 UTC, 08:00 current in progress, no earlier in-progress exposed. Require exact expected-head non-force lease and scope checks before publishing.",
+      "capture_ledger": "2026-12-28-run-12-energy-depth-source-manifest.json"
     }
   ]
 }

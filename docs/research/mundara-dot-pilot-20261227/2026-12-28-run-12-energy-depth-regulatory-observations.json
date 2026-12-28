@@ -1,0 +1,1466 @@
+{
+  "run_index": 12,
+  "date": "2026-12-28",
+  "strand": "Ofgem",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D12-REG-NG01",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "strategy/forces/mechanisms",
+      "classification": "dated regulator determination; regulator assessment not universal enterprise failure",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-ngfd",
+          "locator": "PDF pp9–12, §§2.2–2.9, Table 6; p4 §1.1 price basis"
+        },
+        {
+          "source_id": "D12-REG-S-errata",
+          "locator": "FD Errata [trailing space], row 226; A1 republication date"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "NGET licensee only; England and Wales transmission",
+      "observation": "Ofgem found insufficient confidence in the mapping from asset data to risk scores and prioritisation in the original asset-health programme. After engineering review it accepted the majority of revised interventions through baseline, deliverables or re-openers; unlike peer transmission owners NGET receives a temporary three-type non-load Price Control Deliverables mechanism. Funding follows delivered interventions with constrained substitution; NGET remains responsible for risk-based asset health and reports annually in RRPs.",
+      "metrics": [
+        {
+          "measure": "non-load PCD baseline cost allowance",
+          "value": 1911.9,
+          "unit": "GBP million",
+          "basis": "2023/24 prices; regulator allowance, not spend"
+        },
+        {
+          "measure": "delivery due",
+          "value": "2031-03-31",
+          "unit": "date",
+          "basis": "PCD target"
+        }
+      ],
+      "limitations": "Not all interventions approved. Type 1 named assets; type 2 volume; type 3 mixed. No actual asset replacement volumes or verified programme delivery inferred. Original prior source bytes retained; claim group new, not EN04-NG01 baseline total or NG02 thresholds.",
+      "presentation": {
+        "screen": "Forces/Inside",
+        "graphic": "Conditional mechanism diagram: risk assessment → named/volume/mixed interventions → evidenced delivery → allowance adjustment",
+        "explanatory_wording": "Regulator linked non-load funding to delivery after concerns about the evidence behind planned asset-risk interventions.",
+        "drill_down": "Table 6 asset classes, conditions, correction log and annual RRP."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-ngfd",
+          "identity": "DOT12-S-e41006c117145ba0d6d1",
+          "exact_locator": "PDF pp9–12, §§2.2–2.9, Table 6; p4 §1.1 price basis",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-errata",
+          "identity": "DOT12-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata [trailing space], row 226; A1 republication date",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Non-load deliverables/asset-risk oversight increment, not EN04-NG01 £5,215m baseline or NG02 connection cost thresholds.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG02",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "multi-period economics/finance",
+      "classification": "final financing allowance parameters",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-ngfd",
+          "locator": "PDF p8 Table 5; p4 scope"
+        },
+        {
+          "source_id": "D12-REG-S-financefd",
+          "locator": "PDF p77 Table 16 and §§4.1–4.3, financing basis, 5-year average to Mar 2031"
+        }
+      ],
+      "reporting_period": "2026-04-01–2031-03-31",
+      "scope": "NGET regulated licensee, not National Grid plc/Group actual financing",
+      "observation": "Ofgem final permitted regulatory financing model parameters distinguish notional gearing and semi-nominal debt/WACC from company actual financing.",
+      "metrics": [
+        {
+          "measure": "notional gearing",
+          "value": 55,
+          "unit": "%",
+          "basis": "regulator notional capital structure"
+        },
+        {
+          "measure": "cost of equity",
+          "value": 5.7,
+          "unit": "%",
+          "basis": "real, regulator cost-of-equity parameter"
+        },
+        {
+          "measure": "cost of debt",
+          "value": 5.39,
+          "unit": "%",
+          "basis": "semi-nominal"
+        },
+        {
+          "measure": "weighted average cost of capital",
+          "value": 5.53,
+          "unit": "%",
+          "basis": "semi-nominal"
+        },
+        {
+          "measure": "WACC real",
+          "value": 4.46,
+          "unit": "%",
+          "basis": "CPIH real"
+        },
+        {
+          "measure": "WACC nominal",
+          "value": 6.65,
+          "unit": "%",
+          "basis": "nominal"
+        }
+      ],
+      "limitations": "Do not label regulatory rates as actual interest expense, actual gearing, group WACC, or realized shareholder returns. Finance annex distinguishes cash-return semi-nominal measure from inflation-indexed RAV impact; formula is 45% × real equity rate + 55% × semi-nominal debt rate. Rounded inputs do not establish exact calculation precision; later licence decisions must also be checked.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Compact financing assumptions table, not time series",
+        "explanatory_wording": "These are allowed financing assumptions for one UK network licence, not National Grid’s actual financing results.",
+        "drill_down": "Table 5 and Finance Annex; bridge to actual gearing/RFPR only on matched scope."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-ngfd",
+          "identity": "DOT12-S-e41006c117145ba0d6d1",
+          "exact_locator": "PDF p8 Table 5; p4 scope",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-financefd",
+          "identity": "DOT12-S-aee4aac84b206b867554",
+          "exact_locator": "PDF p77 Table 16 and §§4.1–4.3, financing basis, 5-year average to Mar 2031",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG03",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "economics/force/measurement revision",
+      "classification": "correction record; retained revalidation and new correction detail",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-errata",
+          "locator": "FD Errata [trailing space], A1 and rows 32,49"
+        },
+        {
+          "source_id": "D12-REG-S-etfd",
+          "locator": "PDF p87 pre-construction value NGET £300.14 (Post OE); p187 §5.118"
+        }
+      ],
+      "reporting_period": "February 2026 corrected ET3 decisions; 2026–31 control",
+      "scope": "NGET specific allowance rows; regulator prices 2023/24",
+      "observation": "February errata reduces pre-construction funding from £325.1m to £300.14m post ongoing efficiency and corrects closely-associated indirect use-it-or-lose-it allowance from £468m to £492m. These replace the earlier values, not additional allowance amounts.",
+      "metrics": [
+        {
+          "measure": "pre-construction earlier",
+          "value": 325.1,
+          "unit": "GBP million",
+          "basis": "superseded 2023/24 prices"
+        },
+        {
+          "measure": "pre-construction corrected",
+          "value": 300.14,
+          "unit": "GBP million",
+          "basis": "post ongoing efficiency; 2023/24 prices"
+        },
+        {
+          "measure": "CAI UIOLI earlier",
+          "value": 468,
+          "unit": "GBP million",
+          "basis": "superseded 2023/24 prices"
+        },
+        {
+          "measure": "CAI UIOLI corrected",
+          "value": 492,
+          "unit": "GBP million",
+          "basis": "2023/24 prices"
+        }
+      ],
+      "limitations": "Source revision anchor: final PDF remains dated 4 Dec 2025; tracker identifies 13 Feb 2026 correction republication. Keep old measures superseded, not deleted. Prior EN04-NG01 amount not changed by calculation from only these rows. No claim of group or GVA contribution.",
+      "presentation": {
+        "screen": "Landscape/Forces",
+        "graphic": "Revision comparison table (old/new), not waterfall to enterprise results",
+        "explanatory_wording": "Corrected allowance values replace the earlier published figures; different allowance components must not be added without a reconciliation.",
+        "drill_down": "Errata row/cell history and current ET annex exact clauses."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-errata",
+          "identity": "DOT12-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata [trailing space], A1 and rows 32,49",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-etfd",
+          "identity": "DOT12-S-76062eb03cfd96054474",
+          "exact_locator": "PDF p87 pre-construction value NGET £300.14 (Post OE); p187 §5.118",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG04",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "multi-period regulatory economics",
+      "classification": "regulatory RFPR actuals and forecast; derived check",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-rore",
+          "locator": "Sheet NGET D6:H7 reporting flags/year, C102:H107, J102:J107; landing definition"
+        },
+        {
+          "source_id": "D12-REG-S-rorel",
+          "locator": "Definition of RFPR and actual/forecast coverage"
+        }
+      ],
+      "reporting_period": "FY2021/22, FY2022/23, FY2023/24, FY2024/25 actual; FY2025/26 forecast at 2026-02-13 publication",
+      "scope": "NGET transmission licence only; GBP m 2018/19 price basis",
+      "observation": "Regulatory total expenditure grew across actual reporting years and allowance changed. Cumulative actual totex before enduring-value adjustments was £6,451.91m against £7,593.44m allowance; outperformance including enduring-value adjustments £914.10m. Forecast year remains separate.",
+      "metrics": [
+        {
+          "measure": "actual totex",
+          "value": [
+            1291.741336,
+            1252.597442,
+            1552.484689,
+            2355.083181
+          ],
+          "unit": "GBP million",
+          "basis": "2018/19 prices, FY2022–2025 actual"
+        },
+        {
+          "measure": "totex allowance",
+          "value": [
+            1656.59463,
+            1682.219894,
+            1870.452158,
+            2384.175831
+          ],
+          "unit": "GBP million",
+          "basis": "2018/19 prices including adjustments/uncertainty, same periods"
+        },
+        {
+          "measure": "forecast FY2026 totex",
+          "value": 3269.378334,
+          "unit": "GBP million",
+          "basis": "2018/19 prices, forecast as published 2026-02-13"
+        },
+        {
+          "measure": "forecast FY2026 allowance",
+          "value": 3170.539791,
+          "unit": "GBP million",
+          "basis": "2018/19 prices; forecast period not actual"
+        },
+        {
+          "measure": "cumulative gross difference",
+          "value": 1141.535864,
+          "unit": "GBP million",
+          "basis": "2018/19 prices, FY2022–2025, before enduring value"
+        },
+        {
+          "measure": "cumulative enduring-value adjustment",
+          "value": -227.436321,
+          "unit": "GBP million",
+          "basis": "2018/19 prices"
+        },
+        {
+          "measure": "cumulative adjusted outperformance",
+          "value": 914.099544,
+          "unit": "GBP million",
+          "basis": "2018/19 prices"
+        }
+      ],
+      "limitations": "Regulatory totex/reported allowed adjustments differ from accounting capex/opex and actual cash. Do not bridge nominal or future 2023/24-price RIIO3 allowances by subtraction; do not interpret difference as efficiency saving without adjustment scope and outcome evidence.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Grouped actual/allowed bars, separately dashed forecast, adjacent adjustments footnote",
+        "explanatory_wording": "Actual vs allowed totex is measured under the regulatory framework; adjusted outperformance is not statutory profit or GVA.",
+        "drill_down": "Workbook exact cells and methodology; inspect financial reconciliation and future FY2026 actual RFPR."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-rore",
+          "identity": "DOT12-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "Sheet NGET D6:H7 reporting flags/year, C102:H107, J102:J107; landing definition",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-rorel",
+          "identity": "DOT12-S-63d882efe446adfdd26d",
+          "exact_locator": "Definition of RFPR and actual/forecast coverage",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG05",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "operating performance/economics",
+      "classification": "regulatory RFPR outcomes measured in return consequences, not physical service volumes",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-rore",
+          "locator": "NGET D6:H7 flags, C11:H17, C31:H34, C60:H63 and C74:H75, J74:J75"
+        }
+      ],
+      "reporting_period": "FY2021/22–FY2024/25 actuals; forecast FY2025/26 not in series",
+      "scope": "NGET licence; regulatory RoRE as % of notional equity; £m in 2018/19 prices for monetary incentive",
+      "observation": "NGET operational regulated equity return at notional gearing rose from 5.44% to 6.14% between FY2022 and FY2025; including financing/tax it moved differently. Timely connection outcome incentive remained negative in each actual year; connection satisfaction incentive moved from positive to a negative result, with FY2025 £-7.369m and cumulative £-13.390m.",
+      "metrics": [
+        {
+          "measure": "operational RoRE, notional gearing",
+          "value": [
+            5.435,
+            5.241,
+            5.8461,
+            6.1405
+          ],
+          "unit": "%",
+          "basis": "actual annual FY2022–2025, rounded from source"
+        },
+        {
+          "measure": "RoRE including financing/tax, notional gearing",
+          "value": [
+            8.4506,
+            11.5546,
+            9.5526,
+            7.9336
+          ],
+          "unit": "%",
+          "basis": "actual annual FY2022–2025, rounded"
+        },
+        {
+          "measure": "FY2025 connection satisfaction incentive",
+          "value": -7.368608,
+          "unit": "GBP million",
+          "basis": "2018/19 prices, output incentive input"
+        },
+        {
+          "measure": "cumulative satisfaction incentive",
+          "value": -13.390417,
+          "unit": "GBP million",
+          "basis": "2018/19 prices, actual through FY2025"
+        }
+      ],
+      "limitations": "Not statutory ROE or direct customer satisfaction percentages, breach or number of delayed projects; returns at actual gearing differ (rows 60–63). No generic competitive score or commercial intent.",
+      "presentation": {
+        "screen": "Inside/Landscape",
+        "graphic": "Two labelled regulatory-return lines; separate monetary incentive table",
+        "explanatory_wording": "Operational and financing performance have distinct regulatory return effects; connection outcome incentive is £, not a service score.",
+        "drill_down": "Cell-level RFPR → specific licence incentive and future service volumes."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-rore",
+          "identity": "DOT12-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "NGET D6:H7 flags, C11:H17, C31:H34, C60:H63 and C74:H75, J74:J75",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG06",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "multi-period economics / distribution perimeter",
+      "classification": "RFPR comparative and reconciliation, separate four ED licences",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-rore",
+          "locator": "Sheet NGED D7:H8 reporting flags; C103:E107; J103:J108; J112:J116, J121:J125, J130:J134, J139:J143"
+        }
+      ],
+      "reporting_period": "FY2023/24, FY2024/25 actual; ED3 not included",
+      "scope": "NGED four licence aggregation: East Midlands, South Wales, South West, West Midlands; not NGET/Group; GBP m 2020/21 prices",
+      "observation": "NGED cumulative two-year actual totex £2,096.96m vs allowed £2,246.40m; £149.44m before enduring-value adjustments and £-25.97m after £-175.41m adjustments. Four licensee adjusted outcomes reconcile to the total; east Midlands positive, South Wales positive, South West and West Midlands negative on this basis.",
+      "metrics": [
+        {
+          "measure": "totex actual",
+          "value": [
+            990.539997,
+            1106.42087
+          ],
+          "unit": "GBP million",
+          "basis": "2020/21 prices, FY2024 and FY2025 actual"
+        },
+        {
+          "measure": "totex allowance",
+          "value": [
+            1120.621949,
+            1125.776694
+          ],
+          "unit": "GBP million",
+          "basis": "same periods/basis"
+        },
+        {
+          "measure": "cumulative adjusted out/(under)performance",
+          "value": -25.968914,
+          "unit": "GBP million",
+          "basis": "2020/21 prices"
+        },
+        {
+          "measure": "cumulative adjusted four licence components",
+          "value": [
+            23.50936,
+            7.408962,
+            -44.254304,
+            -12.632933
+          ],
+          "unit": "GBP million",
+          "basis": "East Midlands, South Wales, South West, West Midlands; 2020/21 prices"
+        }
+      ],
+      "limitations": "Different price control/time window and price base from NGET; no combining actuals or peer rank. Adjustment not behind-the-meter service profit; report does not establish UK GVA. No individual new profile.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Standalone distribution bars with four licence fall-through and adjustment bridge",
+        "explanatory_wording": "Distribution is a separate regulated activity; apparent unadjusted underspend becomes underperformance after regulatory adjustments.",
+        "drill_down": "Regulatory workbook four licence breakdown → separate legal licensee annual accounts."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-rore",
+          "identity": "DOT12-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "Sheet NGED D7:H8 reporting flags; C103:E107; J103:J108; J112:J116, J121:J125, J130:J134, J139:J143",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG07",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "operating model / service and outcome",
+      "classification": "RFPR distribution incentive consequences",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-rore",
+          "locator": "NGED D7:E8 reporting flags; C74:E78, J74:J78; C32:E35 notional RoRE"
+        }
+      ],
+      "reporting_period": "FY2023/24 and FY2024/25 actual",
+      "scope": "NGED aggregate four distribution licences; GBP m 2020/21 prices",
+      "observation": "Distribution system operator incentive input increased from £5.966m to £14.916m while interruption service scheme input was negative in both years and customer service measure became more negative.",
+      "metrics": [
+        {
+          "measure": "DSO ODI",
+          "value": [
+            5.966,
+            14.916
+          ],
+          "unit": "GBP million",
+          "basis": "FY2024, FY2025 actual 2020/21 prices"
+        },
+        {
+          "measure": "interruptions scheme ODI",
+          "value": [
+            -7.027604,
+            -7.271993
+          ],
+          "unit": "GBP million",
+          "basis": "same"
+        },
+        {
+          "measure": "broad customer service ODI",
+          "value": [
+            -0.075951,
+            -2.701808
+          ],
+          "unit": "GBP million",
+          "basis": "same"
+        }
+      ],
+      "limitations": "Inputs to regulated return, not reliability minutes/customers served or direct survey score. Outcomes subject to applicable licence terms and adjustments.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Separate positive/negative incentive bars with GBP basis labels",
+        "explanatory_wording": "Different distribution service activities can deliver opposite regulatory financial outcomes; actual service measures remain to be traced.",
+        "drill_down": "Workbook rows 74–78 → NGED actual performance reporting."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-rore",
+          "identity": "DOT12-S-3ca875a9fba6aeb85a8d",
+          "exact_locator": "NGED D7:E8 reporting flags; C74:E78, J74:J78; C32:E35 notional RoRE",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG08",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "technology and dependencies/physical assets",
+      "classification": "new correction to regulatory target (not installed actual)",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-errata",
+          "locator": "FD Errata [trailing space], E15:I15; A1"
+        }
+      ],
+      "reporting_period": "RIIO-ET3 to 2031, Feb 2026 revision",
+      "scope": "NGET specific output, 53 substations",
+      "observation": "The errata adds a previously omitted NGET output to install gas-density monitoring sensors or gateways at 53 substations to support remote acquisition of readings by 2031.",
+      "metrics": [
+        {
+          "measure": "target sites",
+          "value": 53,
+          "unit": "substations",
+          "basis": "corrected output target"
+        },
+        {
+          "measure": "target year",
+          "value": 2031,
+          "unit": "year",
+          "basis": "regulatory deliverable"
+        }
+      ],
+      "limitations": "The technology category and target are evidenced, not vendor, model, installed coverage or achieved leak reduction. Do not name a supplier or imply contract. Source-specific output not aggregate physical estate.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Target badge with delivery status held; no rollout chart",
+        "explanatory_wording": "Remote gas-density monitoring has a regulator-defined output for 53 substations; delivery proof remains to be obtained.",
+        "drill_down": "February errata → final output table → annual actual asset reporting."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-errata",
+          "identity": "DOT12-S-291a106c0034ddf74a38",
+          "exact_locator": "FD Errata [trailing space], E15:I15; A1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG09",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "strategy/forces, supplier and technology dependencies",
+      "classification": "actual decision at sector level with conditional allowances, not contracts",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-apmfd",
+          "locator": "PDF pp5–6 §§2.1–2.11; p7 lower-materiality funding"
+        },
+        {
+          "source_id": "D12-REG-S-apmng",
+          "locator": "PDF pp1–3 §§1.4–1.9 and redacted Appendix 1"
+        }
+      ],
+      "reporting_period": "2026-10-02 final; equipment for projects due through 2036",
+      "scope": "All three GB electricity transmission owners aggregate; NGET specific public direction but amount redacted",
+      "observation": "Ofgem reduced its proposed increase in bespoke procurement funding from about £850m to about £835m across three TOs after customer-funded assets had been wrongly included; separate overall APM cap about £4bn unchanged. Final allowance covers approximately 20% of expected contract costs for eligible equipment categories; 22 projects are involved, six expected by 2030. TO-reported HVDC lead times 6–8 years and GIS up to 36 months supported decision; allowance is not project approval or price-efficiency acceptance. Public NGET allowance and project-level register redacted.",
+      "metrics": [
+        {
+          "measure": "draft sector increase",
+          "value": 850,
+          "unit": "GBP million",
+          "basis": "2023/24 prices, proposed"
+        },
+        {
+          "measure": "final sector increase",
+          "value": 835,
+          "unit": "GBP million",
+          "basis": "2023/24 prices, approved approximate"
+        },
+        {
+          "measure": "overall sector APM cap",
+          "value": 4000,
+          "unit": "GBP million",
+          "basis": "2023/24 prices, unchanged approximate"
+        },
+        {
+          "measure": "share expected contract costs",
+          "value": 20,
+          "unit": "%",
+          "basis": "approximate"
+        },
+        {
+          "measure": "affected projects",
+          "value": 22,
+          "unit": "projects",
+          "basis": "not approval"
+        },
+        {
+          "measure": "expected delivery by 2030",
+          "value": 6,
+          "unit": "projects",
+          "basis": "expected, not actual"
+        },
+        {
+          "measure": "HVDC reported lead time",
+          "value": [
+            6,
+            8
+          ],
+          "unit": "years",
+          "basis": "TO-reported range"
+        },
+        {
+          "measure": "GIS lead time up to",
+          "value": 36,
+          "unit": "months",
+          "basis": "TO-reported"
+        }
+      ],
+      "limitations": "No allocation to NGET; never infer supplier identity, awarded contracts, value, purchase timing or sales opportunity. Eligibility excludes customer-funded connection assets; projects have separate funding pathway and cost assessment.",
+      "presentation": {
+        "screen": "Forces/Inside",
+        "graphic": "Sector-level draft/final comparison + procurement category map; no supplier graph",
+        "explanatory_wording": "Supply-chain lead times led to regulated advance procurement allowances, not automatic approval of projects or actual contract costs.",
+        "drill_down": "Ofgem decision and NGET redacted public direction; public confirmed contract only if independently sourced."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-apmfd",
+          "identity": "DOT12-S-82389718ad3f5833ae38",
+          "exact_locator": "PDF pp5–6 §§2.1–2.11; p7 lower-materiality funding",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-apmng",
+          "identity": "DOT12-S-ced28cbeecaf33496a83",
+          "exact_locator": "PDF pp1–3 §§1.4–1.9 and redacted Appendix 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG10",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "technology, procurement dependency and commercial state",
+      "classification": "NGET specific statutory direction",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-apmng",
+          "locator": "PDF p2 §§1.6–1.7, p3 §§1.8–1.9"
+        }
+      ],
+      "reporting_period": "effective 2026-10-02",
+      "scope": "NGET licence special condition 3.16; public direction",
+      "observation": "NGET is directed to treat modular 33/132/275kV substation equipment within the additional flexible procurement category and must provide a bespoke justification if procurement without contractual optionality is needed. Its cost/project application register remains confidential.",
+      "metrics": [],
+      "limitations": "Conditional procurement category is not a supplier, award, commitment, project approval or cost acceptance; do not reconstruct redacted numbers. No named customers or suppliers.",
+      "presentation": {
+        "screen": "Inside",
+        "graphic": "Conceptual category/decision path; no named-party edges",
+        "explanatory_wording": "Modular-substation procurement can use a flexible regulated allowance subject to optionality or a documented exception.",
+        "drill_down": "Direction §§1.6–1.8 and confidential register gap, no privileged retrieval."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-apmng",
+          "identity": "DOT12-S-ced28cbeecaf33496a83",
+          "exact_locator": "PDF p2 §§1.6–1.7, p3 §§1.8–1.9",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG11",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "governance, measurement and lifecycle",
+      "classification": "dated regulatory implementation decision",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-ritel",
+          "locator": "PDF pp4–7 §§1.1–1.3, 2.1–2.5; sector details pp7–10"
+        },
+        {
+          "source_id": "D12-REG-S-rig",
+          "locator": "Version 1.0 cover and p19 §2.8 data template structure"
+        },
+        {
+          "source_id": "D12-REG-S-riionotice",
+          "locator": "PDF p2 signed notice: effective 25 January 2027"
+        }
+      ],
+      "reporting_period": "2026-11-20 RIGs; 2026-11-30 licence drafting decision; RIIO-ET3",
+      "scope": "Electricity transmission licences and Ofgem; companion GT/GD changes not NGED electricity distribution",
+      "observation": "Regulator published v1.0 data-template instructions for ET3 on 20 November and on 30 November decided licence and price-control financial-instrument corrections; these are operational/technical corrections rather than changes to final policy. The ET special-condition notice takes effect on 25 January 2027, after this research date.",
+      "metrics": [
+        {
+          "measure": "ET special-condition notice effective",
+          "value": "2027-01-25",
+          "unit": "date",
+          "basis": "future after retrieval; not yet effective"
+        }
+      ],
+      "limitations": "Read changed provisions before using a specific amended mechanism; no licence compliance claim. No ED licence changes inferred. Source amendment tracking is not automatic admission.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Document version timeline, separate from financial performance",
+        "explanatory_wording": "The reporting guidance and licence implementation change over time; retain original and corrected decision vintages.",
+        "drill_down": "RIG v1.0 and November modification decision, exact notice/cell definitions."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-ritel",
+          "identity": "DOT12-S-9133838e53942486793b",
+          "exact_locator": "PDF pp4–7 §§1.1–1.3, 2.1–2.5; sector details pp7–10",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-rig",
+          "identity": "DOT12-S-d6d69f4b6f234177dcb2",
+          "exact_locator": "Version 1.0 cover and p19 §2.8 data template structure",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-riionotice",
+          "identity": "DOT12-S-7dbf72d63c0fc92cb32c",
+          "exact_locator": "PDF p2 signed notice: effective 25 January 2027",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NES01",
+      "entities": [
+        "NESO"
+      ],
+      "field": "strategy execution and measured results",
+      "classification": "regulator assessment of FY2025/26; not enterprise model score",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-nesoexec",
+          "locator": "PDF pp4–6, overall assessment and Part 1"
+        },
+        {
+          "source_id": "D12-REG-S-nesoevidence",
+          "locator": "PDF evidence chapters, supporting assessment and p21 VfM"
+        }
+      ],
+      "reporting_period": "2025-04-01–2026-03-31 (BP3); published 2 September 2026",
+      "scope": "NESO GB system operator/planning; Ofgem assessment only",
+      "observation": "Ofgem judged overall BP3 performance met expectations despite insufficient positive evidence of value for money. It assessed 3 of 8 performance objectives delivered in full, 4 sufficient but incomplete and 1 underperformed. June 2026 heat event review is explicitly outside BP3 scope but may trigger an updated assessment if relevant facts emerge.",
+      "metrics": [
+        {
+          "measure": "full objectives",
+          "value": 3,
+          "unit": "objectives",
+          "basis": "Ofgem assessment of BP3"
+        },
+        {
+          "measure": "sufficient not full",
+          "value": 4,
+          "unit": "objectives",
+          "basis": "same"
+        },
+        {
+          "measure": "underperformed",
+          "value": 1,
+          "unit": "objectives",
+          "basis": "same"
+        }
+      ],
+      "limitations": "Not CIOS quality score, no generic score or commercial inference. The Ofgem summary and independent performance panel have differing categories; do not combine. BP3 result not current BP2026/28 performance; monitor updated version.",
+      "presentation": {
+        "screen": "Forces/Landscape",
+        "graphic": "Three discrete count bars labelled Ofgem BP3 assessment; display qualification alongside",
+        "explanatory_wording": "Regulator assessed delivery overall positively but found insufficient evidence of value for money and one material underperforming area.",
+        "drill_down": "Regulator assessment by objective and evidence chapter; retain separate independent panel and later revisions."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-nesoexec",
+          "identity": "DOT12-S-df6a095b2c90a8304eba",
+          "exact_locator": "PDF pp4–6, overall assessment and Part 1",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-nesoevidence",
+          "identity": "DOT12-S-43638088c531f5ca87d0",
+          "exact_locator": "PDF evidence chapters, supporting assessment and p21 VfM",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NES02",
+      "entities": [
+        "NESO"
+      ],
+      "field": "multi-period economics; actual regulatory business spending, reconciliations",
+      "classification": "regulator reported outturn and explanation",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-nesoevidence",
+          "locator": "PDF pp20–22, Value for Money; p21 exact spend and deferrals"
+        },
+        {
+          "source_id": "D12-REG-S-nesoexec",
+          "locator": "PDF p5 VfM qualification"
+        }
+      ],
+      "reporting_period": "2025-04-01–2026-03-31 (BP3)",
+      "scope": "NESO business plan spend scope; GBP m, no additional price-base assertion if absent; not statutory income or total balancing spend",
+      "observation": "Ofgem records £686m spending against £690m planned; the ~£120m increase from the previous incentive period reflected new roles and extended scope. £4m net underspend is mostly timing; £34m spending deferred and £10m brought forward from previous period (net £24m timing), not cost efficiency. Overspend areas include digital licensing/support, separation dis-synergies and connections complexity; Ofgem found insufficient positive VfM evidence.",
+      "metrics": [
+        {
+          "measure": "outturn",
+          "value": 686,
+          "unit": "GBP million",
+          "basis": "BP3 business spend per regulator"
+        },
+        {
+          "measure": "planned",
+          "value": 690,
+          "unit": "GBP million",
+          "basis": "BP3 proposed spend"
+        },
+        {
+          "measure": "net underspend",
+          "value": 4,
+          "unit": "GBP million",
+          "basis": "planned less outturn"
+        },
+        {
+          "measure": "increase vs previous incentive period",
+          "value": 120,
+          "unit": "GBP million",
+          "basis": "approximately, changing scope"
+        },
+        {
+          "measure": "deferred spend",
+          "value": 34,
+          "unit": "GBP million",
+          "basis": "NESO attribution as assessed"
+        },
+        {
+          "measure": "brought forward spend",
+          "value": 10,
+          "unit": "GBP million",
+          "basis": "scope as described"
+        },
+        {
+          "measure": "net deferral",
+          "value": 24,
+          "unit": "GBP million",
+          "basis": "34 less 10; timing effect"
+        }
+      ],
+      "limitations": "No assertion that £24m is pure savings, or that difference from statutory FY26 income/cost is a full reconciliation. No price inflation bridge or like-for-like increase; independent accounting note bridge required.",
+      "presentation": {
+        "screen": "Landscape",
+        "graphic": "Actual/plan paired bars with separate timing note; no statutory statement waterfall",
+        "explanatory_wording": "BP3 outturn was marginally below plan but deferrals rather than efficiency explained much of the underspend.",
+        "drill_down": "Regulator expenditure assessment, notes on digital costs and future detailed cost template."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-nesoevidence",
+          "identity": "DOT12-S-43638088c531f5ca87d0",
+          "exact_locator": "PDF pp20–22, Value for Money; p21 exact spend and deferrals",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-nesoexec",
+          "identity": "DOT12-S-df6a095b2c90a8304eba",
+          "exact_locator": "PDF p5 VfM qualification",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NES03",
+      "entities": [
+        "NESO"
+      ],
+      "field": "functions/technology and measured outcomes",
+      "classification": "regulator performance assessment with qualified issuer-reported figures",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-nesoevidence",
+          "locator": "PDF pp12–13 Operating the Electricity System"
+        },
+        {
+          "source_id": "D12-REG-S-nesoexec",
+          "locator": "PDF p6 Operating the Electricity System"
+        }
+      ],
+      "reporting_period": "2025-04-01–2026-03-31; 2025 zero carbon target",
+      "scope": "NESO GB electricity system operating capability; not energy generated by source",
+      "observation": "Ofgem rated operating the system satisfactory but incomplete: it reports 97.8% zero-carbon operability and >95% for at least one settlement period in 9 of 12 months. NESO reported £514m savings from interventions including inter-trips, pathfinder schemes, frequency-risk policy and outage optimisation; Ofgem found limited supporting evidence and insufficient evidence of proactive balancing cost mitigation. Skip-rate reduction and parity across technologies were incomplete.",
+      "metrics": [
+        {
+          "measure": "ZCO reached",
+          "value": 97.8,
+          "unit": "%",
+          "basis": "operability per Ofgem evidence, not share of generation"
+        },
+        {
+          "measure": "months with at least one settlement period >95% ZCO",
+          "value": 9,
+          "unit": "of 12 months",
+          "basis": "FY2025/26"
+        },
+        {
+          "measure": "claimed savings",
+          "value": 514,
+          "unit": "GBP million",
+          "basis": "NESO reported, regulator says evidence limited"
+        }
+      ],
+      "limitations": "ZCO not a clean generation share, renewable/low-carbon mix, or 100% actual system operation. Claimed savings are qualified and must not be used as accepted quantified outcome or offset against statutory balancing costs. Mechanisms roles not specific contracts.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Target vs measured operability only with exact definition; savings narrative visibly qualified, no chart until corroborated",
+        "explanatory_wording": "Operating performance was satisfactory, but 100% zero-carbon capability and sufficient skip-rate progress were not established.",
+        "drill_down": "Evidence chapter and underlying NESO measurement methodology; distinguish source assertions and regulator judgement."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-nesoevidence",
+          "identity": "DOT12-S-43638088c531f5ca87d0",
+          "exact_locator": "PDF pp12–13 Operating the Electricity System",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-nesoexec",
+          "identity": "DOT12-S-df6a095b2c90a8304eba",
+          "exact_locator": "PDF p6 Operating the Electricity System",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Independent regulator judgment and zero-carbon operability metric; self-reported cost saving/skip-rate references not counted separately as operating achievement.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NES04",
+      "entities": [
+        "NESO"
+      ],
+      "field": "functions/customer and service flow; operating performance",
+      "classification": "independent dated regulator assessment; survey responses issuer-collected",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-nesoevidence",
+          "locator": "PDF pp13–14, Connections Reform"
+        },
+        {
+          "source_id": "D12-REG-S-nesoexec",
+          "locator": "PDF p6 assessment"
+        }
+      ],
+      "reporting_period": "2025-04-01–2026-03-31; re-baselined target through March 2027",
+      "scope": "GB Gate 2 whole queue programme, NESO/customer engagement; survey denominator unspecified here",
+      "observation": "Ofgem judged NESO did not deliver the connection reform objective. It expected 100% of programme projects to receive required offers by March 2026, but found deadlines missed, offer errors and limited customer engagement through the portal. NESO survey results cited by Ofgem showed 69% of respondents below expectations. Regulator notes the reform’s structural progress and schedule slippage; this is not a queue-capacity duplication.",
+      "metrics": [
+        {
+          "measure": "original offer success measure",
+          "value": 100,
+          "unit": "%",
+          "basis": "projects entering Gate2 whole queue, target by end March 2026"
+        },
+        {
+          "measure": "stakeholder respondents below expectations",
+          "value": 69,
+          "unit": "%",
+          "basis": "NESO survey cited by Ofgem, denominator not established"
+        }
+      ],
+      "limitations": "No survey respondent count, named customers or share of all projects affected established; queue-capacity changes already addressed in EN04-NES03. Do not equate customer dissatisfaction with breach or contractual intent.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Timeline original target vs regulator finding; survey percentage separate only with denominator qualification",
+        "explanatory_wording": "The reformed queue structure progressed, but offer timing/accuracy and customer engagement fell short of the regulator’s objective.",
+        "drill_down": "Ofgem objective evidence, source survey and current programme offer completeness."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-nesoevidence",
+          "identity": "DOT12-S-43638088c531f5ca87d0",
+          "exact_locator": "PDF pp13–14, Connections Reform",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-nesoexec",
+          "identity": "DOT12-S-df6a095b2c90a8304eba",
+          "exact_locator": "PDF p6 assessment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "Regulator assessment and deadline shortfall; EN04-NES03 queue volume anchor never repeated as new.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-JOINT01",
+      "entities": [
+        "National Grid",
+        "NESO"
+      ],
+      "field": "service flows and dependencies; dated strategy and accountability",
+      "classification": "licence timetable determination; not project connection actual",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-timelinedoc",
+          "locator": "PDF pp1–4, Ofgem response: E12.14(c), residual Gate1 and alternative timetable"
+        }
+      ],
+      "reporting_period": "Decision 2026-06-03; milestones 2026–27",
+      "scope": "GB G2TWQ process NESO E12.14(c), embedded DNO and customer offer flows",
+      "observation": "Ofgem approved phased milestones instead of a single 31 March 2027 deadline requested by NESO. Phase 1/2 NESO offer dates 30 Sep 2026/31 Jan 2027; distribution offer completion expected 30 Nov 2026/31 Mar 2027. Residual Gate1 due within six weeks after Gate2 non-acceptance. NESO is required to escalate slippage risks and report volumes/progress.",
+      "metrics": [
+        {
+          "measure": "original June phase1 deadline",
+          "value": "2026-09-30",
+          "unit": "date",
+          "basis": "superseded by Oct decision for affected Phase 1 offers"
+        },
+        {
+          "measure": "phase2 deadline",
+          "value": "2027-01-31",
+          "unit": "date",
+          "basis": "decision; subsequent change not established"
+        },
+        {
+          "measure": "phase1 DNO completion expected",
+          "value": "2026-11-30",
+          "unit": "date",
+          "basis": "expectation, not actual"
+        },
+        {
+          "measure": "phase2 DNO completion expected",
+          "value": "2027-03-31",
+          "unit": "date",
+          "basis": "expectation, not actual"
+        },
+        {
+          "measure": "Gate1 residual timeframe",
+          "value": 6,
+          "unit": "weeks",
+          "basis": "from lapsed Gate2 offer"
+        }
+      ],
+      "limitations": "Offer issuance differs from actual network physical connections; Phase1 target amended in JOINT02; dates only as-of these decisions, not evidence of achievement. Source captures specific legal obligations, not legal advice.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Swimlane timeline: NESO offer → DNO completion; original/revised dates separate",
+        "explanatory_wording": "Grid offer milestones are distinct from real connection delivery, with shared network-owner dependencies.",
+        "drill_down": "Original decision and latest Oct 2 extension, residual Gate1 tracking."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-timelinedoc",
+          "identity": "DOT12-S-7e50ac6d1ee062c82eba",
+          "exact_locator": "PDF pp1–4, Ofgem response: E12.14(c), residual Gate1 and alternative timetable",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-JOINT02",
+      "entities": [
+        "National Grid",
+        "NESO"
+      ],
+      "field": "supplier/customer role, dependencies and accountable mechanisms",
+      "classification": "regulator decision and qualified operator reports",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-extensiondoc",
+          "locator": "PDF pp1–3, 2 Oct 2026 letter; NESO request, reasons, expectations, monitoring and next steps"
+        }
+      ],
+      "reporting_period": "2026-09-25 request; 2026-10-02 decision; Phase 1 to 2026-10-31",
+      "scope": "GB Phase1 offers; delayed NGET TO Construction Offers (TOCOs) input to NESO offers, not physical connection dates",
+      "observation": "Ofgem approved second extension from 30 Sep to 31 Oct for Phase 1 only; request related to approximately 62 offers, initially due to delayed NGET TOCOs. NGET requested two weeks for small/medium embedded DNO GSP TOCOs and four for transmission-connected/large embedded offers because of engineering and redesign complexity. About 25 other offers primarily involved customer-agreed later issue. NGET advised all DNO and 98% of transmission offers provided to NESO within two weeks of original industry milestone. Ofgem required reporting under E12.19(b) and reminded TOs of cooperation under D4A(4); other deadlines unchanged.",
+      "metrics": [
+        {
+          "measure": "affected offers",
+          "value": 62,
+          "unit": "offers",
+          "basis": "approximate; extension request scope"
+        },
+        {
+          "measure": "NGET small/medium embedded request",
+          "value": 2,
+          "unit": "weeks",
+          "basis": "requested extension"
+        },
+        {
+          "measure": "NGET transmission/large embedded request",
+          "value": 4,
+          "unit": "weeks",
+          "basis": "requested extension"
+        },
+        {
+          "measure": "other offers",
+          "value": 25,
+          "unit": "offers",
+          "basis": "approximate, largely customer request; do not assume disjoint from 62"
+        },
+        {
+          "measure": "reported transmission input delivered in 2 weeks",
+          "value": 98,
+          "unit": "%",
+          "basis": "NGET advised Ofgem, not independently counted"
+        },
+        {
+          "measure": "revised Phase1 deadline",
+          "value": "2026-10-31",
+          "unit": "date",
+          "basis": "regulatory consent; not actual offer issuance"
+        }
+      ],
+      "limitations": "Operator-reported input submissions are not end-customer offers, connection dates or achieved completion. No named third-party customer or supplier agreement established. No summing approximate subsets; no breach adjudication.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Observed TOCO→NESO→customer process and two dated deadlines; no supplier spend graph",
+        "explanatory_wording": "NGET construction inputs delayed some NESO offers; Ofgem permitted a targeted revised offer timetable, not delayed delivery approval.",
+        "drill_down": "Exact regulator decision §§ reasons and expectations; obtain post-deadline actuals."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-extensiondoc",
+          "identity": "DOT12-S-c4f2dc9175cf1fbbf338",
+          "exact_locator": "PDF pp1–3, 2 Oct 2026 letter; NESO request, reasons, expectations, monitoring and next steps",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-JOINT03",
+      "entities": [
+        "National Grid",
+        "NESO"
+      ],
+      "field": "current material force/inquiry and state",
+      "classification": "regulator inquiry terms; not finding or sanction",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-inquiry",
+          "locator": "HTML published 17 Dec 2026, Purpose; Scope and approach; What the inquiry will cover; Outcomes"
+        }
+      ],
+      "reporting_period": "2026-12-17 inquiry; update anticipated March 2027",
+      "scope": "GB network projects; initially Protected Transmission and Phase 1 Transmission",
+      "observation": "Ofgem launched a connection-delay inquiry seeking causes of changed offer dates, allocation of responsibilities and possible mitigation. Initial focus includes Protected Transmission and Phase 1 Transmission projects; possible further regulatory action would depend on evidence. Public update anticipated in March 2027.",
+      "metrics": [
+        {
+          "measure": "planned update",
+          "value": "2027-03",
+          "unit": "month",
+          "basis": "inquiry plan not published finding"
+        }
+      ],
+      "limitations": "No findings or breach as-of this run, no commercial intent, no assumption customer-specific delay cause. Regulatory process is a candidate pressure indicator, not a PESTLE/SWOT force score.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Inquiry state/next dated checkpoint, no score",
+        "explanatory_wording": "Regulator is examining delays and accountability; conclusions are not yet available.",
+        "drill_down": "Terms of reference and March 2027 update follow-up."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-inquiry",
+          "identity": "DOT12-S-a331eb8412f1c3d1b01c",
+          "exact_locator": "HTML published 17 Dec 2026, Purpose; Scope and approach; What the inquiry will cover; Outcomes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NG12",
+      "entities": [
+        "National Grid"
+      ],
+      "field": "dated strategy/forces; regulated connection incentives",
+      "classification": "consultation proposal and existing incentive description; not approved project-level targets",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-connections",
+          "locator": "PDF p5 executive summary; pp6–7 §§1.3–1.4; response deadline cover"
+        }
+      ],
+      "reporting_period": "2026-12-17 consultation; closes 2027-02-03; ET3",
+      "scope": "Three GB ET TOs, proposed first cohort of 169 protected connections, not NGET-specific allocation",
+      "observation": "Consultation proposes first protected connection cohort and dates under existing connection financial incentive, normally using pre-reform protected dates unless customer requested delay; penalty if target missed >30 days, reward for earlier/on-time. Existing regulatory maximum exposure described as average 0.4% RoRE annual reward and 0.2% annual penalty over ET3, with estimated aggregate £500m/£250m across three TOs; placeholders proposed to avoid excessive per-project amounts pending subsequent cohorts.",
+      "metrics": [
+        {
+          "measure": "proposed cohort",
+          "value": 169,
+          "unit": "connection projects",
+          "basis": "protected status; not all phase1"
+        },
+        {
+          "measure": "penalty lateness threshold",
+          "value": 30,
+          "unit": "days",
+          "basis": "missed target by more than threshold"
+        },
+        {
+          "measure": "maximum potential average reward",
+          "value": 0.4,
+          "unit": "% RoRE/year",
+          "basis": "sector regulatory incentive design"
+        },
+        {
+          "measure": "maximum potential average penalty",
+          "value": 0.2,
+          "unit": "% RoRE/year",
+          "basis": "sector regulatory incentive design"
+        },
+        {
+          "measure": "aggregate estimated maximum reward",
+          "value": 500,
+          "unit": "GBP million",
+          "basis": "approx three TOs combined; not financial result"
+        },
+        {
+          "measure": "aggregate estimated maximum penalty",
+          "value": 250,
+          "unit": "GBP million",
+          "basis": "approx three TOs combined"
+        }
+      ],
+      "limitations": "Proposed project insertions, dates and unit values not final. No NGET contract, revenue or liability allocated. Do not show named protected customers because project data not reconciled with public party/role and source rights.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Consultation timeline and conditional rule graphic; no enterprise risk score",
+        "explanatory_wording": "Protected connection projects are under consultation for specific incentive dates; exposure is conditional, not incurred penalties.",
+        "drill_down": "Consultation and subsequent determination after closing; actual licence and outcomes."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-connections",
+          "identity": "DOT12-S-87631c6bf5aaff656e69",
+          "exact_locator": "PDF p5 executive summary; pp6–7 §§1.3–1.4; response deadline cover",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NES05",
+      "entities": [
+        "NESO"
+      ],
+      "field": "leadership and accountability; cost reporting control",
+      "classification": "effective licence/governance framework decision",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-neso1impl",
+          "locator": "PDF pp6–8 §§1.16–1.27; Chapters 3–7"
+        },
+        {
+          "source_id": "D12-REG-S-nesoframework",
+          "locator": "Cover date and decision scope"
+        }
+      ],
+      "reporting_period": "2026-03-31 determination, effective 2026-04-01; annual assessment within two-year cycles",
+      "scope": "NESO electricity SO and gas planning licences; statutory board vs regulator role",
+      "observation": "New conditions let Ofgem require remediation plans for material performance issues; senior performance-related pay must align with regulatory framework and be transparent, but Ofgem did not at this stage take approval/veto authority over board pay decisions. New independent challenge panel arrangements, consolidated cost template replace RIIO RRP/RIG reporting and data assurance guidelines for NESO; NESO must self-assure allowed revenue through internal governance with less Ofgem annual calculation review.",
+      "metrics": [],
+      "limitations": "No named executive responsibility or implemented control efficacy inferred. Independent panel operations target was 2026/27 mid-year feedback; verify actual establishment. Do not imply no regulatory reporting; NGET retains ET3 RRP.",
+      "presentation": {
+        "screen": "Inside/Forces",
+        "graphic": "Governance responsibility map with dated role boundaries; no person-level organisation lines",
+        "explanatory_wording": "NESO has a distinct regulatory framework from transmission owners, including self-assurance for allowed revenue and Ofgem remediation powers.",
+        "drill_down": "Licence decision and separate panel/financial handbook; map accountable executives only with current records."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-neso1impl",
+          "identity": "DOT12-S-fd6ce0143d442d79ba39",
+          "exact_locator": "PDF pp6–8 §§1.16–1.27; Chapters 3–7",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-REG-S-nesoframework",
+          "identity": "DOT12-S-96189a159549db394e91",
+          "exact_locator": "Cover date and decision scope",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-REG-NES06",
+      "entities": [
+        "NESO"
+      ],
+      "field": "strategy/measurement status",
+      "classification": "final performance outcome determination and explicitly unfinished companion measures",
+      "novelty": "new_element",
+      "source_status": "candidate/not admitted; no new Source lifecycle or maturity change",
+      "source_refs": [
+        {
+          "source_id": "D12-REG-S-neso1fd",
+          "locator": "PDF pp6–8 Performance objectives/expectations, success measures and major deliverables; pp21–22 reporting metrics"
+        }
+      ],
+      "reporting_period": "2026-04-30; NESO1 Apr 2026–Mar 2028",
+      "scope": "NESO GB regulatory framework; prospective objectives",
+      "observation": "Ofgem sets outcomes/expectations for NESO1 final determination, including an additional trusted independent customer service objective, but did not finalise all Success Measures or Major Deliverables in this paper. It planned to agree complementary metrics before first quarterly report and kept responsibility for defining major deliverables with NESO. Ofgem also retained all previous BP3 Reported Metrics for continuity, distinguishing Reported Metrics from formal Success Measures.",
+      "metrics": [],
+      "limitations": "No later quarterly performance metrics inferred or final success schedule asserted from this document. Must trace first quarterly report and explicit dated outcome-to-metric linkage before comparing target/actual.",
+      "presentation": {
+        "screen": "Forces",
+        "graphic": "Outcome→metric→milestone schema with missing evidence explicitly marked; no completion graphic",
+        "explanatory_wording": "The final outcome framework is in place, while the April determination left detailed success measures and deliverables for follow-up.",
+        "drill_down": "First quarterly report and later published assessment, with metric vintage and effective dates."
+      },
+      "source_identity_refs": [
+        {
+          "alias": "D12-REG-S-neso1fd",
+          "identity": "DOT12-S-b7ee7c6dcb7bc241d680",
+          "exact_locator": "PDF pp6–8 Performance objectives/expectations, success measures and major deliverables; pp21–22 reporting metrics",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "group_disposition": "new_candidate_not_admitted"
+    }
+  ],
+  "qa": [
+    {
+      "check": "NGET cumulative actual vs allowed",
+      "calculation": "7593.442513 - 6451.906648 = 1141.535865; +(-227.436321) = 914.099544 GBP m",
+      "result": "pass within 0.000001m rounding; source J102:J107",
+      "limit": "Regulated totex and allowance, not accounting profit, and forecast not included."
+    },
+    {
+      "check": "NGED cumulative adjustment and 4 licence reconciliation",
+      "calculation": "2246.398644 - 2096.960867 = 149.437777; -175.406691 = -25.968914; 23.509360 + 7.408962 -44.254304 -12.632933 = -25.968915 GBP m",
+      "result": "pass to source rounding (difference 0.000001m); source NGED J103:J108 and licence cells",
+      "limit": "Same ED price basis only. No comparing absolute ET numbers, no total Group."
+    },
+    {
+      "check": "NGET regulatory semi nominal WACC",
+      "calculation": "0.45×5.70% + 0.55×5.39%=5.5295%",
+      "result": "matches 5.53% rounding, Finance Annex p77",
+      "limit": "Real equity, semi-nominal debt; not nominal or market WACC; no replacement of published exact measure."
+    },
+    {
+      "check": "NESO regulator assessment objective count",
+      "calculation": "3 + 4 + 1 = 8",
+      "result": "pass",
+      "limit": "Not intelligence maturity or score; Panel interpretation distinct."
+    },
+    {
+      "check": "NESO business plan timing",
+      "calculation": "690 - 686 = 4; 34 - 10 = 24 GBP m",
+      "result": "pass",
+      "limit": "£24m deferral timing not new cost saving or a reconciliation to total underspend; offsetting other cost variation exists."
+    },
+    {
+      "check": "No double counting",
+      "calculation": "NG06/NG07 NGED separate four licences; no group sum. JOINT02 only one shared observation ID.",
+      "result": "pass in local delta; integrator cross-strand checks required",
+      "limit": "Cannot guarantee deduplication against concurrent issuer strands; compare keys at exact branch head."
+    },
+    {
+      "check": "Evidence-source and status guard",
+      "calculation": "All 34 local direct HTTP 200 clean originals; no Source approval; no held workbook or redacted value reconstructed.",
+      "result": "pass",
+      "limit": "Reading/publication not admission; all candidate/not admitted. Raw source copies excluded."
+    },
+    {
+      "check": "Prior source reuse",
+      "calculation": "Prior Wave04 NGET PDF same SHA256 and index same observed SHA256; new passage observations compared to EN04-NG01/02; NESO groups compared to EN04-NES01–06.",
+      "result": "pass; verified provenance reuse, eligibility unverified",
+      "limit": "Zero retained eligible observations newly claimed. Existing retained trace IDs context only."
+    }
+  ]
+}

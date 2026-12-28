@@ -1,0 +1,1223 @@
+{
+  "run_index": 12,
+  "date": "2026-12-28",
+  "strand": "Government/statistics",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D12-GOV-ET01",
+      "entities": [
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-et51",
+        "D12-GOV-S-energy_landing_pdf"
+      ],
+      "locators": "ET 5.1 Main Table rows 79,90–93,109–111; annual C:D, quarterly J:N; PDF section 5 pp11–12",
+      "document_dates": [
+        "17 Dec 2026 (cover sheet)",
+        "17 Dec 2026"
+      ],
+      "reporting_period": "CY2024–2025; 2025 Q3 to 2026 Q3 provisional",
+      "scope": "UK all generating companies; gross electricity generated in TWh; shares of gross generation, percent",
+      "observation": "Same-vintage quarterly series now has Q3 2026 generation 67.8787 TWh, renewable 38.2127 TWh (56.2956%); 2025 annual 293.5622 TWh and 52.1164% renewable align with Wave04 DUKES annual rounded values. New contribution is current comparable quarter sequence, not recount annual totals.",
+      "metrics": {
+        "generation_TWh": {
+          "2024": 286.0278,
+          "2025": 293.5622,
+          "2025Q3": 65.7465,
+          "2025Q4": 80.0119,
+          "2026Q1": 82.8237,
+          "2026Q2": 68.7169,
+          "2026Q3p": 67.8787
+        },
+        "renewables_TWh": {
+          "2024": 144.485,
+          "2025": 152.994,
+          "2025Q3": 36.0557,
+          "2025Q4": 43.4815,
+          "2026Q1": 44.0887,
+          "2026Q2": 38.448,
+          "2026Q3p": 38.2127
+        },
+        "fossil_TWh": {
+          "2024": 91.19,
+          "2025": 94.8891,
+          "2025Q3": 19.2697,
+          "2025Q4": 25.4874,
+          "2026Q1": 27.0549,
+          "2026Q2": 18.6557,
+          "2026Q3p": 18.0685
+        },
+        "nuclear_TWh": {
+          "2024": 40.5878,
+          "2025": 35.8508,
+          "2025Q3": 8.1465,
+          "2025Q4": 8.335,
+          "2026Q1": 8.8337,
+          "2026Q2": 8.742,
+          "2026Q3p": 8.653
+        },
+        "low_carbon_TWh": {
+          "2024": 185.0728,
+          "2025": 188.8448,
+          "2025Q3": 44.2022,
+          "2025Q4": 51.8165,
+          "2026Q1": 52.9224,
+          "2026Q2": 47.19,
+          "2026Q3p": 46.8657
+        },
+        "renewable_share_pct": {
+          "2024": 50.5143,
+          "2025": 52.1164,
+          "2025Q3": 54.8405,
+          "2025Q4": 54.3438,
+          "2026Q1": 53.232,
+          "2026Q2": 55.9513,
+          "2026Q3p": 56.2956
+        },
+        "fossil_share_pct": {
+          "2024": 31.8815,
+          "2025": 32.3233,
+          "2025Q3": 29.3091,
+          "2025Q4": 31.8545,
+          "2026Q1": 32.6657,
+          "2026Q2": 27.1486,
+          "2026Q3p": 26.6188
+        },
+        "low_carbon_share_pct": {
+          "2024": 64.7045,
+          "2025": 64.3287,
+          "2025Q3": 67.2313,
+          "2025Q4": 64.761,
+          "2026Q1": 63.8977,
+          "2026Q2": 68.6731,
+          "2026Q3p": 69.0433
+        }
+      },
+      "limitation": "Per source cover revised Q1/Q2 2026; Q3 provisional, earlier quarterly headlines differ due to revisions. Annual and quarters overlap; low-carbon includes nuclear + renewables; fossil, renewable, nuclear not exhaustive due to storage/other fuels. Not GVA or GB operator throughput.",
+      "screen": "Landscape; Forces",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "current release provisional and revised history",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-et51",
+          "identity": "DOT12-S-dde1a1afe0577c97d8d9",
+          "exact_locator": "ET 5.1 Main Table rows 79,90–93,109–111; annual C:D, quarterly J:N; PDF section 5 pp11–12",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-energy_landing_pdf",
+          "identity": "DOT12-S-e8b19bce1b398bf66ae3",
+          "exact_locator": "ET 5.1 Main Table rows 79,90–93,109–111; annual C:D, quarterly J:N; PDF section 5 pp11–12",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "New comparable quarter sequence using one precise revision; 2025 annual DUKES anchor revalidated, not new.",
+      "presentation_candidate": {
+        "screen": "Landscape; Forces",
+        "graphic_or_reason": "Grouped quarterly generation and renewable share panels; one December release, label Q3 provisional; annual separate.",
+        "wording": "Same-vintage quarterly series now has Q3 2026 generation 67.8787 TWh, renewable 38.2127 TWh (56.2956%); 2025 annual 293.5622 TWh and 52.1164% renewable align with Wave04 DUKES annual rounded values. New contribution is current comparable quarter sequence, not recount annual totals.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-ET02",
+      "entities": [
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-et52",
+        "D12-GOV-S-et56",
+        "D12-GOV-S-energy_landing_pdf"
+      ],
+      "locators": "ET 5.2 Main Table rows 6,10–28 B:C/I:M, GWh divided by 1000; ET 5.6.A Quarterly imports and exports C:E rows 117–121; PDF section 5 pp11–12",
+      "document_dates": [
+        "17 Dec 2026 (cover sheet)",
+        "17 Dec 2026 (cover sheet)",
+        "17 Dec 2026"
+      ],
+      "reporting_period": "CY2024–2025, Q3 2025–Q3 2026p",
+      "scope": "UK all sector electricity supply balance; GWh original, converted TWh; separately supply/demand/end-use",
+      "observation": "Q3 2026 supply 74.693299 TWh; statistical difference −0.110278 TWh gives demand 74.803577 TWh. End-use 64.204959 TWh, losses and industry use are distinct. Imports less exports 6.814618 TWh; report rounded generation + imports differs from demand due to statistical difference, not missing sector.",
+      "metrics": {
+        "series": {
+          "indigenous_production_TWh": {
+            "2024": 286.027517,
+            "2025": 293.561838,
+            "2025Q3": 65.74647,
+            "2025Q4": 80.011883,
+            "2026Q1": 82.823657,
+            "2026Q2": 68.716917,
+            "2026Q3p": 67.878681
+          },
+          "imports_TWh": {
+            "2024": 43.732946,
+            "2025": 43.929488,
+            "2025Q3": 11.795627,
+            "2025Q4": 10.50776,
+            "2026Q1": 10.401818,
+            "2026Q2": 11.242833,
+            "2026Q3p": 10.49714
+          },
+          "exports_TWh": {
+            "2024": 10.325126,
+            "2025": 14.199731,
+            "2025Q3": 3.696206,
+            "2025Q4": 4.092024,
+            "2026Q1": 4.218821,
+            "2026Q2": 3.627879,
+            "2026Q3p": 3.682522
+          },
+          "total_supply_TWh": {
+            "2024": 319.435337,
+            "2025": 323.291595,
+            "2025Q3": 73.845891,
+            "2025Q4": 86.427619,
+            "2026Q1": 89.006653,
+            "2026Q2": 76.331871,
+            "2026Q3p": 74.693299
+          },
+          "statistical_difference_TWh": {
+            "2024": 0.238637,
+            "2025": 0.260536,
+            "2025Q3": 0.078104,
+            "2025Q4": -0.027336,
+            "2026Q1": 0.020104,
+            "2026Q2": 0.022275,
+            "2026Q3p": -0.110278
+          },
+          "total_demand_TWh": {
+            "2024": 319.1967,
+            "2025": 323.031059,
+            "2025Q3": 73.767787,
+            "2025Q4": 86.454955,
+            "2026Q1": 88.986549,
+            "2026Q2": 76.309597,
+            "2026Q3p": 74.803577
+          },
+          "energy_industry_use_TWh": {
+            "2024": 20.121743,
+            "2025": 19.046888,
+            "2025Q3": 4.410851,
+            "2025Q4": 5.073364,
+            "2026Q1": 5.226493,
+            "2026Q2": 5.063419,
+            "2026Q3p": 5.256995
+          },
+          "losses_TWh": {
+            "2024": 28.112873,
+            "2025": 28.456617,
+            "2025Q3": 5.754173,
+            "2025Q4": 8.868399,
+            "2026Q1": 8.5823,
+            "2026Q2": 5.719953,
+            "2026Q3p": 5.341624
+          },
+          "final_consumption_TWh": {
+            "2024": 270.962084,
+            "2025": 275.527554,
+            "2025Q3": 63.602763,
+            "2025Q4": 72.513192,
+            "2026Q1": 75.177756,
+            "2026Q2": 65.526224,
+            "2026Q3p": 64.204959
+          },
+          "iron_steel_TWh": {
+            "2024": 1.784605,
+            "2025": 1.687583,
+            "2025Q3": 0.402105,
+            "2025Q4": 0.43852,
+            "2026Q1": 0.487689,
+            "2026Q2": 0.370027,
+            "2026Q3p": 0.410341
+          },
+          "other_industry_TWh": {
+            "2024": 76.488155,
+            "2025": 74.982544,
+            "2025Q3": 18.402704,
+            "2025Q4": 19.035811,
+            "2026Q1": 19.317079,
+            "2026Q2": 17.846414,
+            "2026Q3p": 18.582495
+          },
+          "transport_TWh": {
+            "2024": 12.946649,
+            "2025": 15.6266,
+            "2025Q3": 4.01277,
+            "2025Q4": 3.879817,
+            "2026Q1": 4.464034,
+            "2026Q2": 4.761652,
+            "2026Q3p": 4.800866
+          },
+          "rail_TWh": {
+            "2024": 5.080196,
+            "2025": 5.345131,
+            "2025Q3": 1.336283,
+            "2025Q4": 1.336283,
+            "2026Q1": 1.336283,
+            "2026Q2": 1.336283,
+            "2026Q3p": 1.336283
+          },
+          "road_TWh": {
+            "2024": 7.866453,
+            "2025": 10.281469,
+            "2025Q3": 2.676488,
+            "2025Q4": 2.543534,
+            "2026Q1": 3.127752,
+            "2026Q2": 3.42537,
+            "2026Q3p": 3.464583
+          },
+          "domestic_ex_EV_TWh": {
+            "2024": 93.721508,
+            "2025": 96.188839,
+            "2025Q3": 20.496546,
+            "2025Q4": 26.62809,
+            "2026Q1": 27.164896,
+            "2026Q2": 21.427317,
+            "2026Q3p": 20.0668
+          },
+          "other_final_ex_EV_TWh": {
+            "2024": 86.021168,
+            "2025": 87.041989,
+            "2025Q3": 20.288637,
+            "2025Q4": 22.530955,
+            "2026Q1": 23.744059,
+            "2026Q2": 21.120814,
+            "2026Q3p": 20.344457
+          }
+        },
+        "arithmetic_QA": {
+          "2024": {
+            "supply_less_production_net_imports_TWh": 0.0,
+            "demand_less_supply_minus_stat_difference_TWh": 0.0,
+            "demand_less_final_losses_industry_use_TWh": 0.0
+          },
+          "2025": {
+            "supply_less_production_net_imports_TWh": -0.0,
+            "demand_less_supply_minus_stat_difference_TWh": 0.0,
+            "demand_less_final_losses_industry_use_TWh": 0.0
+          },
+          "2025Q3": {
+            "supply_less_production_net_imports_TWh": -0.0,
+            "demand_less_supply_minus_stat_difference_TWh": 0.0,
+            "demand_less_final_losses_industry_use_TWh": -0.0
+          },
+          "2025Q4": {
+            "supply_less_production_net_imports_TWh": 0.0,
+            "demand_less_supply_minus_stat_difference_TWh": -0.0,
+            "demand_less_final_losses_industry_use_TWh": -0.0
+          },
+          "2026Q1": {
+            "supply_less_production_net_imports_TWh": -1e-06,
+            "demand_less_supply_minus_stat_difference_TWh": -0.0,
+            "demand_less_final_losses_industry_use_TWh": -0.0
+          },
+          "2026Q2": {
+            "supply_less_production_net_imports_TWh": 0.0,
+            "demand_less_supply_minus_stat_difference_TWh": 1e-06,
+            "demand_less_final_losses_industry_use_TWh": 1e-06
+          },
+          "2026Q3p": {
+            "supply_less_production_net_imports_TWh": -0.0,
+            "demand_less_supply_minus_stat_difference_TWh": 0.0,
+            "demand_less_final_losses_industry_use_TWh": -1e-06
+          }
+        },
+        "net_imports_Q3_2026_TWh": 6.814618
+      },
+      "limitation": "EV road consumption is modelled and excluded from domestic/other final categories; rail is separate and included in transport. Annual and quarterly overlapping; no net-energy double count, no enterprise metered allocation.",
+      "screen": "Landscape; Forces",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "current release provisional and revised history",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-et52",
+          "identity": "DOT12-S-381853afa94c2bc0ff6a",
+          "exact_locator": "ET 5.2 Main Table rows 6,10–28 B:C/I:M, GWh divided by 1000; ET 5.6.A Quarterly imports and exports C:E rows 117–121; PDF section 5 pp11–12",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-et56",
+          "identity": "DOT12-S-b1e107ca2433f2845087",
+          "exact_locator": "ET 5.2 Main Table rows 6,10–28 B:C/I:M, GWh divided by 1000; ET 5.6.A Quarterly imports and exports C:E rows 117–121; PDF section 5 pp11–12",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-energy_landing_pdf",
+          "identity": "DOT12-S-e8b19bce1b398bf66ae3",
+          "exact_locator": "ET 5.2 Main Table rows 6,10–28 B:C/I:M, GWh divided by 1000; ET 5.6.A Quarterly imports and exports C:E rows 117–121; PDF section 5 pp11–12",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "New supply/end-use and statistical-difference bridge; annual headline anchor is retained; not another generation measurement.",
+      "presentation_candidate": {
+        "screen": "Landscape; Forces",
+        "graphic_or_reason": "Paired supply/demand waterfall including statistical adjustment and end-use components; no corporate attribution.",
+        "wording": "Q3 2026 supply 74.693299 TWh; statistical difference −0.110278 TWh gives demand 74.803577 TWh. End-use 64.204959 TWh, losses and industry use are distinct. Imports less exports 6.814618 TWh; report rounded generation + imports differs from demand due to statistical difference, not missing sector.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-ET03",
+      "entities": [
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-energy_year_pdf",
+        "D12-GOV-S-energy_march_pdf",
+        "D12-GOV-S-energy_jun_pdf",
+        "D12-GOV-S-energy_sep_pdf",
+        "D12-GOV-S-et51",
+        "D12-GOV-S-et52"
+      ],
+      "locators": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+      "document_dates": [
+        "December 2025",
+        "March 2026",
+        "June 2026",
+        "September 2026",
+        "17 Dec 2026 (cover sheet)",
+        "17 Dec 2026 (cover sheet)"
+      ],
+      "reporting_period": "release vintages Dec2025, Mar/Jun/Sep/Dec2026",
+      "scope": "UK electricity data; historical publication rounded values versus December current precise table values",
+      "observation": "Publication history demonstrates revisions (2025 annual generation March estimate 290.6 vs current December 293.5622 TWh; Q3 2025 original 64.9 vs current 65.7465 TWh). Use latest single revision for trend; retain historical release not silently overwrite it.",
+      "metrics": [
+        {
+          "period": "2025Q3",
+          "generation_TWh": 64.9,
+          "demand_TWh": 73.0,
+          "renewables_TWh": 35.5,
+          "renewable_share_pct": 54.7,
+          "source": "energy_year_pdf",
+          "locator": "pp11–12"
+        },
+        {
+          "period": "2025 annual",
+          "generation_TWh": 290.6,
+          "demand_TWh": 320.2,
+          "renewables_TWh": 152.5,
+          "renewable_share_pct": 52.5,
+          "source": "energy_march_pdf",
+          "locator": "pp15–19"
+        },
+        {
+          "period": "2026Q1",
+          "generation_TWh": 82.3,
+          "demand_TWh": 88.7,
+          "renewables_TWh": 43.7,
+          "renewable_share_pct": 53.1,
+          "source": "energy_jun_pdf",
+          "locator": "pp12–13"
+        },
+        {
+          "period": "2026Q2",
+          "generation_TWh": 68.6,
+          "demand_TWh": 76.3,
+          "renewables_TWh": 38.3,
+          "renewable_share_pct": 55.8,
+          "source": "energy_sep_pdf",
+          "locator": "pp12–14"
+        }
+      ],
+      "limitation": "Differences are statistical revisions, not measured period growth. Historic values retained for review only; no duplicate observation of Wave04 annual.",
+      "screen": "Landscape drill-down provenance only",
+      "classification": "new revision reconciliation/context; not additional performance claim",
+      "measurement_or_event_state": "historically reported release values, revision comparison",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-energy_year_pdf",
+          "identity": "DOT12-S-c1b1ec5d5a98a947ef3c",
+          "exact_locator": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-energy_march_pdf",
+          "identity": "DOT12-S-999e952560426aeb42e8",
+          "exact_locator": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-energy_jun_pdf",
+          "identity": "DOT12-S-0604bf09ed5879ad6902",
+          "exact_locator": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-energy_sep_pdf",
+          "identity": "DOT12-S-49f8055cb3253c49d7b2",
+          "exact_locator": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-et51",
+          "identity": "DOT12-S-dde1a1afe0577c97d8d9",
+          "exact_locator": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-et52",
+          "identity": "DOT12-S-381853afa94c2bc0ff6a",
+          "exact_locator": "Historic PDF section 5 exact pages in records; current ET5.1 and ET5.2 cells above",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Landscape drill-down provenance only",
+        "graphic_or_reason": "Revision drill-down only; no chart combining historic vintages.",
+        "wording": "Publication history demonstrates revisions (2025 annual generation March estimate 290.6 vs current December 293.5622 TWh; Q3 2025 original 64.9 vs current 65.7465 TWh). Use latest single revision for trend; retain historical release not silently overwrite it.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D12-GOV-ET04",
+      "entities": [
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-monthly"
+      ],
+      "locators": "Energy Trends and Prices release §1, §4, ET5.4 monthly MPP scope",
+      "document_dates": [
+        [
+          "2026-12-17T11:22:21+00:00"
+        ]
+      ],
+      "reporting_period": "Aug–Oct 2026 vs Aug–Oct 2025",
+      "scope": "UK major power producers ONLY, rolling 3 months",
+      "observation": "MPP generation rose 3.4% year-on-year; renewable share 53.6%, nuclear 17.0%, gas 28.5%, low carbon 70.6%. More recent than full quarterly figures but narrower population and window.",
+      "metrics": {
+        "generation_yoy_pct": 3.4,
+        "renewable_pct": 53.6,
+        "gas_pct": 28.5,
+        "nuclear_pct": 17.0,
+        "low_carbon_pct": 70.6
+      },
+      "limitation": "Do not join as Q4 2026 or compare directly to all-generation Q3; MPP only.",
+      "screen": "Landscape with distinct labelled series; optional",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-monthly",
+          "identity": "DOT12-S-28122a65276be370fe3c",
+          "exact_locator": "Energy Trends and Prices release §1, §4, ET5.4 monthly MPP scope",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Landscape with distinct labelled series; optional",
+        "graphic_or_reason": "Separate MPP rolling-window text/series, never pretend to be Q4 or all generation.",
+        "wording": "MPP generation rose 3.4% year-on-year; renewable share 53.6%, nuclear 17.0%, gas 28.5%, low carbon 70.6%. More recent than full quarterly figures but narrower population and window.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES01",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-framework_pdf",
+        "D12-GOV-S-framework_landing",
+        "D12-GOV-S-ons_class"
+      ],
+      "locators": "Framework §§1.1–1.4, 1.11, 2.1–2.3 pp5–7; ONS utilities section historical article",
+      "document_dates": [
+        "July 2026",
+        [
+          "2026-10-19T10:54:38+01:00"
+        ],
+        "22 June 2026 (page metadata; suggested citation says 27 June 2025, inconsistent)"
+      ],
+      "reporting_period": "July 2026 framework; ONS June 2026 article",
+      "scope": "NESO England/Wales incorporation; statutory GB role, ownership and public-sector accounting boundary",
+      "observation": "The Secretary of State wholly owns NESO, a separate limited company under the designated system-operator arrangements. HMT indicative classification is public non-financial corporation pending ONS confirmation; ONS historical article indicates classification still under assessment at its publication.",
+      "metrics": {
+        "ownership_pct": 100
+      },
+      "limitation": "Do not treat government framework, DESNZ department boundary or indicative HMT treatment as formal ONS classification. ONS article date discrepancy; no later determination verified; keep sector classification held until exact ONS decision. No current operational autonomy assumption beyond disclosed governance.",
+      "screen": "Inside; Landscape",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "governance framework; ONS classification held",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-framework_pdf",
+          "identity": "DOT12-S-d33fe81f6ba6f48012c2",
+          "exact_locator": "Framework §§1.1–1.4, 1.11, 2.1–2.3 pp5–7; ONS utilities section historical article",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-framework_landing",
+          "identity": "DOT12-S-553c02e326a42f65dcdf",
+          "exact_locator": "Framework §§1.1–1.4, 1.11, 2.1–2.3 pp5–7; ONS utilities section historical article",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-ons_class",
+          "identity": "DOT12-S-a2ec9ec2cf3d67b3e376",
+          "exact_locator": "Framework §§1.1–1.4, 1.11, 2.1–2.3 pp5–7; ONS utilities section historical article",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Corporate/ownership and statutory role are clean; ONS statistical subsector classification remains held pending final ONS decision.",
+      "presentation_candidate": {
+        "screen": "Inside; Landscape",
+        "graphic_or_reason": "Scope diagram: statutory GB remit/owner vs indicative statistical classification; no confirmed ONS bucket.",
+        "wording": "The Secretary of State wholly owns NESO, a separate limited company under the designated system-operator arrangements. HMT indicative classification is public non-financial corporation pending ONS confirmation; ONS historical article indicates classification still under assessment at its publication.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D12-GOV-NES02",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-framework_pdf"
+      ],
+      "locators": "Framework §§3.1–3.5, 4.1–4.5 pp7–9; §§6–9, 13, 15 pp11–20",
+      "document_dates": [
+        "July 2026"
+      ],
+      "reporting_period": "July 2026",
+      "scope": "GB independent system operator; public owner, sponsor, regulator, board, executive responsibilities",
+      "observation": "Operational decisions rest with NESO board subject to statute, licence obligations and shareholder rights. DESNZ is policy sponsor, UKGI shareholder representative, Ofgem independent regulator; chief executive designated accounting officer; functions span electricity coordination, procurement/arrangements, electricity and gas strategic planning and minister/regulator advice.",
+      "metrics": {},
+      "limitation": "Framework nonbinding; statute and licence prevail. Separate advice and planning from asset ownership or gas network operation. Roles not named commercial buyer/supplier contracts; record accountable person from issuer record separately.",
+      "screen": "Inside",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-framework_pdf",
+          "identity": "DOT12-S-d33fe81f6ba6f48012c2",
+          "exact_locator": "Framework §§3.1–3.5, 4.1–4.5 pp7–9; §§6–9, 13, 15 pp11–20",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "New independent shareholder/board/regulator accountability and formal framework; issuer functional role overlap with NESO-09 only counted once.",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic_or_reason": "Operating/accountability roles diagram, no implied contracts or reporting line not evidenced.",
+        "wording": "Operational decisions rest with NESO board subject to statute, licence obligations and shareholder rights. DESNZ is policy sponsor, UKGI shareholder representative, Ofgem independent regulator; chief executive designated accounting officer; functions span electricity coordination, procurement/arrangements, electricity and gas strategic planning and minister/regulator advice.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES03",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-framework_pdf"
+      ],
+      "locators": "Framework §§19.1–22.2 pp27–28; approval and funding clauses",
+      "document_dates": [
+        "July 2026"
+      ],
+      "reporting_period": "July 2026",
+      "scope": "NESO regulatory funding, government finance oversight",
+      "observation": "Network charges fund operations; a separate shareholder working-capital facility supports liquidity. Board and shareholder governance governs borrowing and spending with Treasury written consent for external borrowing, dividend subject to reserves and liquidity; no dividend rate assumed.",
+      "metrics": {},
+      "limitation": "Facility not income or drawing; current balance/liquidity only accounts. Charging policy not amount billed; other public financial assistance permitted, not claimed received.",
+      "screen": "Inside; Forces",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-framework_pdf",
+          "identity": "DOT12-S-d33fe81f6ba6f48012c2",
+          "exact_locator": "Framework §§19.1–22.2 pp27–28; approval and funding clauses",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "New explicit borrowing/spend approval and dividend policy fields; regulated funding/facility anchor overlaps EN04-NES02/04 and is not counted as new.",
+      "presentation_candidate": {
+        "screen": "Inside; Forces",
+        "graphic_or_reason": "Distinct cash-route roles; no diagram displaying facility as income.",
+        "wording": "Network charges fund operations; a separate shareholder working-capital facility supports liquidity. Board and shareholder governance governs borrowing and spending with Treasury written consent for external borrowing, dividend subject to reserves and liquidity; no dividend rate assumed.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES04",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-desnz_landing_pdf",
+        "D12-GOV-S-desnz_fin"
+      ],
+      "locators": "DESNZ FY26 audited accounts p245, note on equity investments outside departmental boundary, NESO paragraph; financial statements HTML same heading",
+      "document_dates": [
+        "2025/26 accounts, revised August 2026 (exact revision captured)",
+        [
+          "2026-10-19T10:56:54+01:00"
+        ]
+      ],
+      "reporting_period": "31 Mar 2026 versus 31 Mar 2025",
+      "scope": "DESNZ core department fair-value equity investment in NESO; GBP million carrying asset, not enterprise income",
+      "observation": "Owner records £649m equity fair value vs £751m at previous year-end (NAV proxy), and a Jan 2026 capital reduction from 330,000,100 to 100,000,000 ordinary shares at 1p nominal each. NESO sits outside DESNZ consolidated departmental boundary. Separately D12-NESO-07 issuer balance sheet reports net assets £738m at FY25 and £663m at FY26, opposite differences in fair-value proxy (£751m vs £738m; £649m vs £663m). Preserve differences £13m and −£14m as unreconciled cross-publisher measurement; no adjustment.",
+      "metrics": {
+        "fair_value_GBPm_2026": 649,
+        "fair_value_GBPm_2025": 751,
+        "ordinary_shares_2026": 100000000,
+        "ordinary_shares_2025": 330000100,
+        "nominal_GBP_per_share": 0.01,
+        "issuer_net_assets_GBPm_FY25": 738,
+        "issuer_net_assets_GBPm_FY26": 663,
+        "owner_value_minus_issuer_GBPm_FY25": 13,
+        "owner_value_minus_issuer_GBPm_FY26": -14
+      },
+      "limitation": "Not acquisition price, enterprise valuation, cash injection, loan, GVA, or DESNZ consolidated turnover; reconcile NAV to NESO issuer financial statements and shareholder distribution before interpreting change. Name typographical variation in department accounts not separate entity. Owner/issuer variance held pending department valuation workings and potential other perimeter/timing differences.",
+      "screen": "Inside",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-desnz_landing_pdf",
+          "identity": "DOT12-S-37b51b818fc5feeb6b50",
+          "exact_locator": "DESNZ FY26 audited accounts p245, note on equity investments outside departmental boundary, NESO paragraph; financial statements HTML same heading",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-desnz_fin",
+          "identity": "DOT12-S-073d3a0e9c3be3116bf7",
+          "exact_locator": "DESNZ FY26 audited accounts p245, note on equity investments outside departmental boundary, NESO paragraph; financial statements HTML same heading",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual25",
+          "identity": "DOT12-S-c641b4a6491ae2e0a5c2",
+          "exact_locator": "PDF/printed p112 financial position",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-NESO-S-annual26",
+          "identity": "DOT12-S-dbd287c8a1911d7e6775",
+          "exact_locator": "PDF/printed p124 financial position",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Audited owner carrying amounts / share count supported; comparability to issuer net assets held.",
+      "cross_reference_observation": "D12-NESO-07",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic_or_reason": "Paired owner-valued equity and issuer net assets; display separately with discrepancy warning only after review.",
+        "wording": "Owner records £649m equity fair value vs £751m at previous year-end (NAV proxy), and a Jan 2026 capital reduction from 330,000,100 to 100,000,000 ordinary shares at 1p nominal each. NESO sits outside DESNZ consolidated departmental boundary. Separately D12-NESO-07 issuer balance sheet reports net assets £738m at FY25 and £663m at FY26, opposite differences in fair-value proxy (£751m vs £738m; £649m vs £663m). Preserve differences £13m and −£14m as unreconciled cross-publisher measurement; no adjustment.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D12-GOV-NES05",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-ssep_dir_pdf",
+        "D12-GOV-S-ssep_old_pdf"
+      ],
+      "locators": "20 Oct 2026 direction p1 under condition C16.10; 2 Dec 2025 DESNZ advice pp1–2",
+      "document_dates": [
+        "20 Oct 2026; published 23 Oct 2026",
+        "2 Dec 2025"
+      ],
+      "reporting_period": "2 Dec 2025 → 20 Oct 2026 → first deadline 31 Dec 2027",
+      "scope": "GB first Strategic Spatial Energy Plan submission to Secretary of State",
+      "observation": "2025 advice documented updated generation costs (including cost of capital) and demand inputs affecting modelling timetable. Minister formally directed first SSEP due 31 Dec 2027 instead of 31 Dec 2026 under licence condition C16.10; subsequent cycle changes only intended consultation in 2027.",
+      "metrics": {
+        "old_deadline": "2026-12-31",
+        "new_deadline": "2027-12-31"
+      },
+      "limitation": "Formal deadline, not delivered plan, new investment order or committed later cycle. CSNP/RESP milestones distinct; use regulator records separately. No force score.",
+      "screen": "Forces; Inside",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "formal direction / future milestone",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-ssep_dir_pdf",
+          "identity": "DOT12-S-92ee1b87eca1ef522e57",
+          "exact_locator": "20 Oct 2026 direction p1 under condition C16.10; 2 Dec 2025 DESNZ advice pp1–2",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-ssep_old_pdf",
+          "identity": "DOT12-S-41ae54a607da31dde11d",
+          "exact_locator": "20 Oct 2026 direction p1 under condition C16.10; 2 Dec 2025 DESNZ advice pp1–2",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Forces; Inside",
+        "graphic_or_reason": "Original deadline and formal direction milestone; changed date not delivery.",
+        "wording": "2025 advice documented updated generation costs (including cost of capital) and demand inputs affecting modelling timetable. Minister formally directed first SSEP due 31 Dec 2027 instead of 31 Dec 2026 under licence condition C16.10; subsequent cycle changes only intended consultation in 2027.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NG01",
+      "entities": [
+        "National Grid"
+      ],
+      "source_ids": [
+        "D12-GOV-S-sea_link",
+        "D12-GOV-S-sea_pins"
+      ],
+      "locators": "GOV.UK date of decision / project description; Planning Inspectorate EN020026 project stage & 11 Nov 2026 correction notice",
+      "document_dates": [
+        "30 Oct 2026 decision",
+        "Public project page update 11 Nov 2026"
+      ],
+      "reporting_period": "30 Oct 2026 decision; 11 Nov 2026 reissue notice",
+      "scope": "NGET applicant, GB transmission development consent project",
+      "observation": "Planning Inspectorate records development consent granted to NGET on 30 October 2026, with revision notice 11 Nov. Government describes proposed capacity up to 2 GW. Consent establishes development stage, not an asset in service.",
+      "metrics": {
+        "proposed_transfer_capacity_GW_max": 2,
+        "decision_date": "2026-10-30"
+      },
+      "limitation": "No construction progress, commercial award, exact commissioning date, actual throughput, costs or route detail asserted. Public descriptions differ on approximate route length; held from metric use; decision PDF flagged sensitive and excluded.",
+      "screen": "Forces; Inside",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "consent granted; proposal capacity not operational",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-sea_link",
+          "identity": "DOT12-S-d3757ae0d1ce62e8cca3",
+          "exact_locator": "GOV.UK date of decision / project description; Planning Inspectorate EN020026 project stage & 11 Nov 2026 correction notice",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-sea_pins",
+          "identity": "DOT12-S-2a230bd2ce78b08c0622",
+          "exact_locator": "GOV.UK date of decision / project description; Planning Inspectorate EN020026 project stage & 11 Nov 2026 correction notice",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "hold_boundary": "Public grant date and proposed capacity only; approximate route-length discrepancy and marked decision PDF excluded.",
+      "presentation_candidate": {
+        "screen": "Forces; Inside",
+        "graphic_or_reason": "Single consent milestone and proposed capacity, no operational claim; route detail suppressed.",
+        "wording": "Planning Inspectorate records development consent granted to NGET on 30 October 2026, with revision notice 11 Nov. Government describes proposed capacity up to 2 GW. Consent establishes development stage, not an asset in service.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D12-GOV-NES06",
+      "entities": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-cfds"
+      ],
+      "locators": "Annual scheme update §§26–29, 41–44, 47, 49",
+      "document_dates": [
+        [
+          "2026-12-09T16:25:02+00:00"
+        ]
+      ],
+      "reporting_period": "2026 update; statutory scheme roles",
+      "scope": "GB Capacity Market and CfD delivery functions and contract/settlement boundaries",
+      "observation": "NESO handles prequalification, auction and agreement management for the Capacity Market and auction delivery for CfD, but the CfD counterparty/ongoing contract manager is Low Carbon Contracts Company; Electricity Settlements Company handles CM payment, penalties, credit and volume reallocations. Eligible CM capacity is competitively procured with penalties for failed delivery during a stress event.",
+      "metrics": {},
+      "limitation": "Named public bodies evidenced functional counterparties only; no implied purchased IT service, contract value between the three, or payments belonging to NESO own revenue. CfD and Capacity Market agreements distinct.",
+      "screen": "Inside; Landscape",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-cfds",
+          "identity": "DOT12-S-fbd9b7e6be0eee0cf80a",
+          "exact_locator": "Annual scheme update §§26–29, 41–44, 47, 49",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Inside; Landscape",
+        "graphic_or_reason": "Three-lane contract and settlement flow; NESO not settlement counterparty.",
+        "wording": "NESO handles prequalification, auction and agreement management for the Capacity Market and auction delivery for CfD, but the CfD counterparty/ongoing contract manager is Low Carbon Contracts Company; Electricity Settlements Company handles CM payment, penalties, credit and volume reallocations. Eligible CM capacity is competitively procured with penalties for failed delivery during a stress event.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES07",
+      "entities": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-cfds",
+        "D12-GOV-S-sssr"
+      ],
+      "locators": "Annual update §§30–35, 49 (figures 1–2); statutory report Capacity Market – progress and security",
+      "document_dates": [
+        [
+          "2026-12-09T16:25:02+00:00"
+        ],
+        [
+          "2026-12-09T15:13:52+00:00"
+        ]
+      ],
+      "reporting_period": "March 2026 auction; 2026/27 and 2029/30 delivery years",
+      "scope": "GB de-rated capacity procured, GW, clearing price GBP/kW/year",
+      "observation": "March auctions awarded 7.2 GW (195 agreements) for DY2026/27 at £5/kW/year and 40.1 GW (691 agreements) for DY2029/30 at £27.10/kW/year. Security report 57.4 GW procured through relevant historic T-4 and T-1 for 2026/27. These are separately scoped delivery awards, not added supply.",
+      "metrics": {
+        "t1_2026_27_GW": 7.2,
+        "t1_price_GBP_kW_year": 5,
+        "t1_agreements": 195,
+        "t4_2029_30_GW": 40.1,
+        "t4_price_GBP_kW_year": 27.1,
+        "t4_agreements": 691,
+        "2026_27_total_procured_de_rated_GW": 57.4
+      },
+      "limitation": "No summing 7.2 with 57.4; different delivery years, not measured instantaneous generation, grid capability or NESO profit. De-rating estimates reliability contribution.",
+      "screen": "Inside; Forces",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "auction award / future availability obligation",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-cfds",
+          "identity": "DOT12-S-fbd9b7e6be0eee0cf80a",
+          "exact_locator": "Annual update §§30–35, 49 (figures 1–2); statutory report Capacity Market – progress and security",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-sssr",
+          "identity": "DOT12-S-cb49f483c1a806dbf1fb",
+          "exact_locator": "Annual update §§30–35, 49 (figures 1–2); statutory report Capacity Market – progress and security",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Inside; Forces",
+        "graphic_or_reason": "Award by separate delivery year and clearing price; no sum across vintages.",
+        "wording": "March auctions awarded 7.2 GW (195 agreements) for DY2026/27 at £5/kW/year and 40.1 GW (691 agreements) for DY2029/30 at £27.10/kW/year. Security report 57.4 GW procured through relevant historic T-4 and T-1 for 2026/27. These are separately scoped delivery awards, not added supply.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES08",
+      "entities": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-cm_letter",
+        "D12-GOV-S-sssr"
+      ],
+      "locators": "Minister letter 14 July 2026 p1 Target specifics, Table 1 referenced; statutory report The next Capacity Market auctions",
+      "document_dates": [
+        "14 July 2026",
+        [
+          "2026-12-09T15:13:52+00:00"
+        ]
+      ],
+      "reporting_period": "March 2027 planned auction; DY2027/28 T1 and DY2030/31 T4",
+      "scope": "GB de-rated capacity auction targets",
+      "observation": "Minister set 5.0 GW T-1 2027/28 and 40.9 GW T-4 2030/31 (41.4 GW total target with 0.5 GW reserved future T-1) after NESO ECR recommendation and independent panel advice.",
+      "metrics": {
+        "t1_target_GW": 5.0,
+        "t4_target_GW": 40.9,
+        "t4_total_target_GW": 41.4,
+        "future_t1_set_aside_GW": 0.5
+      },
+      "limitation": "Targets subject to demand curve updates and non-delivery risks; no auction outcomes or live procurement claims. Not generation or network transfer capacity.",
+      "screen": "Forces",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "minister target / future auction",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-cm_letter",
+          "identity": "DOT12-S-d310ffefa5c480cfd80d",
+          "exact_locator": "Minister letter 14 July 2026 p1 Target specifics, Table 1 referenced; statutory report The next Capacity Market auctions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-sssr",
+          "identity": "DOT12-S-cb49f483c1a806dbf1fb",
+          "exact_locator": "Minister letter 14 July 2026 p1 Target specifics, Table 1 referenced; statutory report The next Capacity Market auctions",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Forces",
+        "graphic_or_reason": "Dashed future target rows, not awarded capacity.",
+        "wording": "Minister set 5.0 GW T-1 2027/28 and 40.9 GW T-4 2030/31 (41.4 GW total target with 0.5 GW reserved future T-1) after NESO ECR recommendation and independent panel advice.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES09",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-cfds"
+      ],
+      "locators": "Annual update §§48–49",
+      "document_dates": [
+        [
+          "2026-12-09T16:25:02+00:00"
+        ]
+      ],
+      "reporting_period": "Since Jan 2026, as reported Dec 2026",
+      "scope": "GB NESO Electricity Market Reform Delivery Body operational customer service",
+      "observation": "CfD CRM logged 502 queries, about 93.2% resolved within five working days; CM CRM 1,932 queries, 94.9% within five working days; 3,380 active CM agreements managed, 99.6% of 2,192 submissions actioned within SLA.",
+      "metrics": {
+        "CfD_queries": 502,
+        "CfD_5day_pct": 93.2,
+        "CM_queries": 1932,
+        "CM_5day_pct": 94.9,
+        "CM_active_agreements": 3380,
+        "CM_submissions": 2192,
+        "CM_submission_SLA_pct": 99.6
+      },
+      "limitation": "Distinct cohorts/denominators; not unique customers and no weighted all-service score; no SLA terms beyond stated five-day query threshold.",
+      "screen": "Inside",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported operational outcomes",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-cfds",
+          "identity": "DOT12-S-fbd9b7e6be0eee0cf80a",
+          "exact_locator": "Annual update §§48–49",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Inside",
+        "graphic_or_reason": "Separate five-day cohort metrics with denominator and scope; no satisfaction score.",
+        "wording": "CfD CRM logged 502 queries, about 93.2% resolved within five working days; CM CRM 1,932 queries, 94.9% within five working days; 3,380 active CM agreements managed, 99.6% of 2,192 submissions actioned within SLA.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES10",
+      "entities": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-cfds",
+        "D12-GOV-S-sssr"
+      ],
+      "locators": "Annual update §46 and footnote 12; statutory report Capacity Market Explained, footnote 10",
+      "document_dates": [
+        [
+          "2026-12-09T16:25:02+00:00"
+        ],
+        [
+          "2026-12-09T15:13:52+00:00"
+        ]
+      ],
+      "reporting_period": "2025/26 Delivery Year; Dec 2026 disclosures",
+      "scope": "ESC payments, GBP billion; capacity delivery years not fiscal periods",
+      "observation": "Two government reports published 9 December give different figures/bases for DY2025/26 capacity payments: scheme update £1.74bn for 55.6 GW and last two months not yet made (footnote); statutory report £1.62bn paid out per ESC records. Scope/settlement timing must be reconciled before displaying either as definitive annual actual.",
+      "metrics": {
+        "scheme_update_GBPbn": 1.74,
+        "statutory_report_paid_GBPbn": 1.62,
+        "scheme_capacity_GW": 55.6
+      },
+      "limitation": "No invented reconciliation or average or delta as economic performance; ESC not NESO revenue. Ask for ESC settlement ledger/reporting cutoff and final delivery-year total.",
+      "screen": "Inside evidence drill-down; suppress chart",
+      "classification": "candidate contradiction/hold",
+      "measurement_or_event_state": "unresolved definition and settlement timing",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-cfds",
+          "identity": "DOT12-S-fbd9b7e6be0eee0cf80a",
+          "exact_locator": "Annual update §46 and footnote 12; statutory report Capacity Market Explained, footnote 10",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D12-GOV-S-sssr",
+          "identity": "DOT12-S-cb49f483c1a806dbf1fb",
+          "exact_locator": "Annual update §46 and footnote 12; statutory report Capacity Market Explained, footnote 10",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Inside evidence drill-down; suppress chart",
+        "graphic_or_reason": "No chart until ESC amount/basis reconciled.",
+        "wording": "Two government reports published 9 December give different figures/bases for DY2025/26 capacity payments: scheme update £1.74bn for 55.6 GW and last two months not yet made (footnote); statutory report £1.62bn paid out per ESC records. Scope/settlement timing must be reconciled before displaying either as definitive annual actual.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D12-GOV-NES11",
+      "entities": [
+        "NESO"
+      ],
+      "source_ids": [
+        "D12-GOV-S-flex_pdf"
+      ],
+      "locators": "2026 Clean Flexibility Roadmap pp5,11–12, milestone 33a/33b",
+      "document_dates": [
+        "July 2026"
+      ],
+      "reporting_period": "H1 2025 vs H1 2026; July 2026 update",
+      "scope": "GB operation of NESO balancing mechanisms; technology-specific skip rate as roadmap reported",
+      "observation": "Roadmap reports battery average skip rates 49%→38% and pumped storage 59%→49%; reports weaker change for load response. Metering eligibility relaxation and expansion of Demand Flexibility Service are dated operational mechanisms. First industrial/commercial flexibility target 170 MW reported met, separately.",
+      "metrics": {
+        "battery_skip_rate_H1_2025_pct": 49,
+        "battery_skip_rate_H1_2026_pct": 38,
+        "pumped_skip_H1_2025_pct": 59,
+        "pumped_skip_H1_2026_pct": 49,
+        "first_target_met_MW": 170
+      },
+      "limitation": "Skip-rate definition and opportunity weighting require methodology and NESO underlying data before aggregate graph; not all outages or dispatch reliability. No causal attribution of changes to specific vendor/product. 170 MW target reported met, not MW delivered each interval.",
+      "screen": "Inside; Forces",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-flex_pdf",
+          "identity": "DOT12-S-aec31c44d225a00e4697",
+          "exact_locator": "2026 Clean Flexibility Roadmap pp5,11–12, milestone 33a/33b",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "deduplication_note": "H1 2025/26 battery and pumped rates are joint Roadmap time-series, distinct from NESO-21 Jan–March and PSA-stage 5 cohort; same rounded battery changes not counted as duplicated result. Do not infer all-tech rate or compare different populations.",
+      "presentation_candidate": {
+        "screen": "Inside; Forces",
+        "graphic_or_reason": "Two sets of H1 technology skip rates and separate target note, no generic efficiency score.",
+        "wording": "Roadmap reports battery average skip rates 49%→38% and pumped storage 59%→49%; reports weaker change for load response. Metering eligibility relaxation and expansion of Demand Flexibility Service are dated operational mechanisms. First industrial/commercial flexibility target 170 MW reported met, separately.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D12-GOV-NES12",
+      "entities": [
+        "NESO",
+        "Energy & Utilities"
+      ],
+      "source_ids": [
+        "D12-GOV-S-cfds"
+      ],
+      "locators": "Annual update §§45,48",
+      "document_dates": [
+        [
+          "2026-12-09T16:25:02+00:00"
+        ]
+      ],
+      "reporting_period": "Allocation round 7 February 2026; AR8 opened July 20 and assessment Aug 10 2026",
+      "scope": "GB CfD capacity awarded under scheme; not actual generation",
+      "observation": "AR7 secured 14.7 GW across 211 CfD contracts; government reports 8.2 GW fixed-bottom offshore wind, 4.9 GW solar and 1.3 GW onshore wind (not exhaustive). AR8 opened 20 July and assessment 10 August; report says not concluded at publication.",
+      "metrics": {
+        "AR7_award_GW": 14.7,
+        "AR7_contracts": 211,
+        "offshore_fixed_GW": 8.2,
+        "solar_GW": 4.9,
+        "onshore_wind_GW": 1.3
+      },
+      "limitation": "CfD LCCC contracts not NESO contracts; project award stage not in operation; round components are incomplete, no implied residual allocation.",
+      "screen": "Forces; Inside",
+      "classification": "new primary candidate factual group",
+      "measurement_or_event_state": "reported/delivered fact",
+      "source_status": "candidate/not admitted; pending exact claim and lifecycle owner review",
+      "source_identity_refs": [
+        {
+          "alias": "D12-GOV-S-cfds",
+          "identity": "DOT12-S-fbd9b7e6be0eee0cf80a",
+          "exact_locator": "Annual update §§45,48",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "presentation_candidate": {
+        "screen": "Forces; Inside",
+        "graphic_or_reason": "Separate award milestone and future round; no capacity as generation.",
+        "wording": "AR7 secured 14.7 GW across 211 CfD contracts; government reports 8.2 GW fixed-bottom offshore wind, 4.9 GW solar and 1.3 GW onshore wind (not exhaustive). AR8 opened 20 July and assessment 10 August; report says not concluded at publication.",
+        "drill_down": "Exact publisher, document date/revision, source identity, section/table/cells, metric population, limitations and Source status. No rendering before independent review."
+      },
+      "group_disposition": "new_candidate_not_admitted"
+    }
+  ],
+  "qa": {
+    "2024": {
+      "supply_less_production_net_imports_TWh": 0.0,
+      "demand_less_supply_minus_stat_difference_TWh": 0.0,
+      "demand_less_final_losses_industry_use_TWh": 0.0
+    },
+    "2025": {
+      "supply_less_production_net_imports_TWh": -0.0,
+      "demand_less_supply_minus_stat_difference_TWh": 0.0,
+      "demand_less_final_losses_industry_use_TWh": 0.0
+    },
+    "2025Q3": {
+      "supply_less_production_net_imports_TWh": -0.0,
+      "demand_less_supply_minus_stat_difference_TWh": 0.0,
+      "demand_less_final_losses_industry_use_TWh": -0.0
+    },
+    "2025Q4": {
+      "supply_less_production_net_imports_TWh": 0.0,
+      "demand_less_supply_minus_stat_difference_TWh": -0.0,
+      "demand_less_final_losses_industry_use_TWh": -0.0
+    },
+    "2026Q1": {
+      "supply_less_production_net_imports_TWh": -1e-06,
+      "demand_less_supply_minus_stat_difference_TWh": -0.0,
+      "demand_less_final_losses_industry_use_TWh": -0.0
+    },
+    "2026Q2": {
+      "supply_less_production_net_imports_TWh": 0.0,
+      "demand_less_supply_minus_stat_difference_TWh": 1e-06,
+      "demand_less_final_losses_industry_use_TWh": 1e-06
+    },
+    "2026Q3p": {
+      "supply_less_production_net_imports_TWh": -0.0,
+      "demand_less_supply_minus_stat_difference_TWh": 0.0,
+      "demand_less_final_losses_industry_use_TWh": -1e-06
+    }
+  }
+}

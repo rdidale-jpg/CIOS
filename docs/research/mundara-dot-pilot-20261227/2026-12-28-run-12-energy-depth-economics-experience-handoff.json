@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-28",
+  "run_index": 12,
+  "main": "8b3ea34ced3470b8512db6619acb03ab3331261a",
+  "status": "Research candidate only; no product changes; preserve all earlier P6.1 and P6.2 independent authority.",
+  "retained_P61_statistical_anchors": [
+    {
+      "id": "L4OB",
+      "code": "D",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4ob/wgdp",
+      "sha256": "f0edd6c257ee037ae26cfe5ce4c39a3c9698514c110a79d32b75bb996bea923d",
+      "weight": "18.5",
+      "bytes": 59025,
+      "locator": "ONS WGDP series L4OB; Table, Period 2024, Value 18.5; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:39.674257+00:00",
+      "label": "Electricity and gas supply",
+      "source_label": "D : Electricity, gas, steam and air conditioning supply: Weights:CVM",
+      "scope": "UK SIC 2007 D · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "L4OC",
+      "code": "E",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4oc/wgdp",
+      "sha256": "9ae2b5551513c387a4b31233c23f84a9d62bf69e015bfde115167d62dc767ef5",
+      "weight": "11.6",
+      "bytes": 59190,
+      "locator": "ONS WGDP series L4OC; Table, Period 2024, Value 11.6; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:39.702164+00:00",
+      "label": "Water, sewerage and waste",
+      "source_label": "E : Water supply; sewerage, waste management and remediation activities: Weight",
+      "scope": "UK SIC 2007 E · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW4",
+      "code": "E36",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw4/wgdp",
+      "sha256": "e6f3e00abb558bf6353e6727178949333a0aa649b08acf6bf94b1010206c5d37",
+      "weight": "3.6",
+      "bytes": 58815,
+      "locator": "ONS WGDP series KZW4; Table, Period 2024, Value 3.6; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.858827+00:00",
+      "label": "Water supply",
+      "source_label": "36 : Water collection, treatment and supply: Weights:CVM",
+      "scope": "UK SIC 2007 E36 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW5",
+      "code": "E37",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw5/wgdp",
+      "sha256": "58bd68ede0528df5f7be5d418874d3133d28e4fd157363bc296bdf3d3ed442d8",
+      "weight": "3.6",
+      "bytes": 58365,
+      "locator": "ONS WGDP series KZW5; Table, Period 2024, Value 3.6; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.879062+00:00",
+      "label": "Sewerage",
+      "source_label": "37 : Sewerage: Weights:CVM",
+      "scope": "UK SIC 2007 E37 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW7",
+      "code": "E38",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw7/wgdp",
+      "sha256": "a0c9788d9985de5ed592dbcb794e34188c48931b56b417a669a5b741510e31ec",
+      "weight": "4.2",
+      "bytes": 59160,
+      "locator": "ONS WGDP series KZW7; Table, Period 2024, Value 4.2; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.886447+00:00",
+      "label": "Waste and materials recovery",
+      "source_label": "38 : Waste collection, treatment and disposal activities; materials recovery:CV",
+      "scope": "UK SIC 2007 E38 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW8",
+      "code": "E39",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw8/wgdp",
+      "sha256": "6740d68c5c4ed0f1c9bea0309479d460fa6f69d3e41bc5548b57e498721b7780",
+      "weight": "0.2",
+      "bytes": 59115,
+      "locator": "ONS WGDP series KZW8; Table, Period 2024, Value 0.2; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:01:43.830845+00:00",
+      "label": "Remediation and other waste services",
+      "source_label": "39 : Remediation activities and other waste management services: Weights:CVM",
+      "scope": "UK SIC 2007 E39 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "L4PP",
+      "code": "TOTAL",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/l4pp/wgdp",
+      "sha256": "0b9a26d08f0154fd43bf3ab0b71c285c29f0c366b04ef8d6cfdb5102575f19e0",
+      "weight": "1000.0",
+      "bytes": 58410,
+      "locator": "ONS WGDP series L4PP; Table, Period 2024, Value 1000.0; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.491086+00:00",
+      "label": "Total UK GDP output weight",
+      "source_label": "Total GDP : Weights:CVM",
+      "scope": "UK total GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW2",
+      "code": "D35.1",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw2/wgdp",
+      "sha256": "e6bdbebe39f5d0733966470b55fe6549f715ccf94f7f83138671fe3fa59598da",
+      "weight": "14.2",
+      "bytes": 59061,
+      "locator": "ONS WGDP series KZW2; Table, Period 2024, Value 14.2; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.506625+00:00",
+      "label": "Electricity generation and networks",
+      "source_label": "35.1 : Electric power generation, transmission & dist : Weights:CVM",
+      "scope": "UK SIC 2007 D35.1 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    },
+    {
+      "id": "KZW3",
+      "code": "D35.2-3",
+      "url": "https://www.ons.gov.uk/economy/grossvalueaddedgva/timeseries/kzw3/wgdp",
+      "sha256": "764493042b5026dd669a366419760db1f38757aa712cb82de2c540a1482fb3bf",
+      "weight": "4.3",
+      "bytes": 59175,
+      "locator": "ONS WGDP series KZW3; Table, Period 2024, Value 4.3; release metadata 15 October 2026",
+      "retrieved_at": "2026-12-27T09:02:48.053234+00:00",
+      "label": "Gas, steam and air conditioning",
+      "source_label": "35.2-3: Man of gas; distrib of gas fuels through mains; steam and air con supply",
+      "scope": "UK SIC 2007 D35.2-3 · GDP output-approach weights (CVM)",
+      "publication": "2026-10-15",
+      "period": "2024"
+    }
+  ],
+  "reconciliation": "D 18.5=14.2+4.3; E 11.6=3.6+3.6+4.2+0.2. 30.1/1000 derived D+E selected weight is not a published statistical parent or current price GVA. Prior separate ONS exact pins referenced, not fetched this slot; query-bearing workbook remains held and unopened.",
+  "nomenclature": "Energy & Utilities appropriate operating ecosystem; current main P6 economic host describes energy, water and waste D/E, with B and other context separate. Do not rename canonical route or imply SIC for role. Full electricity, gas, water, waste and enabling coverage still incomplete; prior Wave04 17 existing route and four non-route gap/context records retained.",
+  "role_partitions": [
+    {
+      "lane": "Statistical host D35.1",
+      "scope": "UK production/transmission/distribution/trading of electricity; 2024 GDP output CVM weights",
+      "basis": "ONS original series KZW2 14.2 / 1000; Wave04 exact candidate pin only",
+      "enterprise_evidence": "National Grid UK ET/ED role and legally registered principal operating entities; NESO service actor distinct; cannot infer individual SIC/GVA allocation from roles",
+      "candidate_refs": [
+        "D12-NG-01",
+        "D12-NG-02",
+        "D12-NG-04",
+        "D12-GOV-NES01",
+        "D12-GOV-NES02"
+      ],
+      "partition_rule": "ONS aggregate only; operational roles nonexclusive; group vs entity, UK vs GB; no enterprise weights"
+    },
+    {
+      "lane": "Statistical host D35.2–3",
+      "scope": "UK gas/mains etc and steam/air-conditioning; 2024 GDP output CVM weights",
+      "basis": "ONS KZW3 4.3 / 1000; Wave04 prior exact candidate pin",
+      "enterprise_evidence": "National Gas network not NESO asset ownership; NESO gas strategic planning/revenue from Oct 2025 named National Gas payer; no gas provision/throughput share",
+      "candidate_refs": [
+        "D12-NESO-06",
+        "D12-GOV-NES02"
+      ],
+      "partition_rule": "no additive gas-plan revenue inference; operating role separate"
+    },
+    {
+      "lane": "Statistical host E36–39",
+      "scope": "UK water, sewerage, waste and remediation; 2024 GDP output CVM weights",
+      "basis": "ONS E 11.6 / 1000, E36 3.6/E37 3.6/E38 4.2/E39 0.2",
+      "enterprise_evidence": "Prior Wave04 United Utilities and water/waste role gaps retained; no new water enterprise data in this targeted slot. Review separately.",
+      "candidate_refs": [],
+      "partition_rule": "E not subsumed into D35.1; no operated network/working capital comparable to water RCV"
+    },
+    {
+      "lane": "GB operator / settlement / public oversight",
+      "scope": "NESO licensed system operation and planning; Ofgem regulatory function; DESNZ owner; UKGI sponsorship; LCCC and ESC functional roles",
+      "basis": "GB statutory and scheme role; ONS institutional subsector indicative only, not accepted classification",
+      "enterprise_evidence": "NESO agency TNUoS billed by principal NGET, distinct BSUoS expenses/charges; CfD/CM settlements not NESO operating income.",
+      "candidate_refs": [
+        "D12-NG-07",
+        "D12-NESO-06",
+        "D12-NESO-03",
+        "D12-NESO-04",
+        "D12-GOV-NES01",
+        "D12-GOV-NES06",
+        "D12-GOV-NES10"
+      ],
+      "partition_rule": "Shared invoicing edge counted once; eliminate overlap rather than aggregate turnover. Market scheme payments and utility output physical quantities distinct."
+    },
+    {
+      "lane": "Wider enabling ecosystem B/C/J/M/N and adjacent activities",
+      "scope": "Extraction, manufacturing and plant equipment, telecoms, engineering, software/services, maintenance, construction and delivery-support roles",
+      "basis": "Role-only value chain, no automatic SIC partition or UK amounts",
+      "enterprise_evidence": "GE Vernova framework membership (not spend), Eastern Green Link JV specific award, subcontract selection; Piclo market role, Amazon Connect, Palantir interim; separate legal customer/supplier scopes.",
+      "candidate_refs": [
+        "D12-NG-22",
+        "D12-NG-25",
+        "D12-NG-27",
+        "D12-NG-28",
+        "D12-NG-29",
+        "D12-NESO-17",
+        "D12-NESO-27",
+        "D12-NESO-28"
+      ],
+      "partition_rule": "No enterprise share, additive contract amounts, bought goods cost, GVA, or market-share inference. Cross-map to technology services or supply chain only."
+    },
+    {
+      "lane": "Physical UK power statistics context",
+      "scope": "All UK generating companies versus MPP monthly and GB electricity system operator",
+      "basis": "DESNZ ET5.1,5.2,5.6 Dec 17. Exact same-vintage physical TWh/generation share and supply reconciliation. Q3 provisional; past quarters revised.",
+      "enterprise_evidence": "Demand balance and renewables share give meaningful system context; no firm-level power volume allocation or current price GVA.",
+      "candidate_refs": [
+        "D12-GOV-ET01",
+        "D12-GOV-ET02",
+        "D12-GOV-ET03",
+        "D12-GOV-ET04"
+      ],
+      "partition_rule": "Annual and quarter overlap; distinct numerator/denominator; no mixed vintage comparison; storage gross vs net, UK vs GB, statistical difference explicit."
+    },
+    {
+      "lane": "Regulatory / capital / financing layers",
+      "scope": "NGET, NGED licence regulated allowed/reported actuals, group segment and legal company, BP3 NESO1 system operator",
+      "basis": "RAV stock vs capital flow vs totex/cost allowance vs underlying/non-GAAP/IFRS; different base years and periods",
+      "enterprise_evidence": "Group UK geographic third-party revenue includes portfolio change; NGET/NGED legal accounts held; regulatory financing not actual debt; PCD and consent not delivered assets.",
+      "candidate_refs": [
+        "D12-NG-05",
+        "D12-NG-08",
+        "D12-NG-12",
+        "D12-NG-30",
+        "D12-NG-31",
+        "D12-NG-32",
+        "D12-REG-NG04",
+        "D12-REG-NG06",
+        "D12-REG-NG02",
+        "D12-REG-NG09",
+        "D12-REG-NES02",
+        "D12-GOV-NG01"
+      ],
+      "partition_rule": "No sum of price-control allowances, vendor framework ceiling and cash capex; no comparison of different prices without explicit conversion; no UK GVA."
+    }
+  ],
+  "cross_screen_candidate_handoff": [
+    {
+      "entity": "National Grid",
+      "route": "/mundara/uk/energy/national-grid",
+      "candidate_only": true,
+      "reading": "Landscape",
+      "graphic": "Scoped entity/segment/licence diagram and comparable annual third-party revenue small multiples; no pie of sector turnover/GVA",
+      "copy": "Network operator spans different reporting and regulated boundaries; compare only within a matched perimeter."
+    },
+    {
+      "entity": "National Grid",
+      "reading": "Inside",
+      "graphic": "Separate ET charge flow and ED customer flow, plus paired statutory/underlying panels and service metrics; disclose timing and legal-account holds",
+      "copy": "Regulated recovery mechanism moves accounting profit differently from underlying performance."
+    },
+    {
+      "entity": "National Grid",
+      "reading": "Forces",
+      "graphic": "Dated regulatory determination/errata, milestone/consent and delivery states; no unqualified PESTLE score",
+      "copy": "Asset deliverables, procurement conditions and connection delays create evidenced pressure/dependency questions, not inferred sales opportunity."
+    },
+    {
+      "entity": "NESO",
+      "route": "/mundara/uk/energy/neso",
+      "reading": "Landscape",
+      "graphic": "GB operating and planning roles separate public ownership, indicative classification and asset ownership; no UK market share",
+      "copy": "Independent operator coordinates electricity flow and strategic planning under regulation; not the transmission-network principal."
+    },
+    {
+      "entity": "NESO",
+      "reading": "Inside",
+      "graphic": "Gross principal vs net agent charge flows, four-year P&L labelled regime break, separate operator costs and CM/ESC/LCCC scheme lanes; no supplier network map beyond observed edges",
+      "copy": "Charge collection, own regulated expenditure and market settlement are different activities. Show actual vs timing effects and live vs planned technology."
+    },
+    {
+      "entity": "NESO",
+      "reading": "Forces",
+      "graphic": "Ofgem assessment, programme state timeline, independently supported outcomes and planned deadline; no score inflation",
+      "copy": "Regulator independently judged partial delivery; first SSEP deadline moved by formal direction. Awards and targets do not establish delivery."
+    }
+  ],
+  "regulator_scope_notes": {
+    "decision": "Candidate classification/perimeter only; no UK GVA contribution estimated or added.",
+    "notes": [
+      "NGET electricity transmission (GB territorial regulation, England/Wales physical network) and NGED as four separate electricity distribution licences are distinct economic roles; distinguish regulated assets/allowance and network services from independent NESO system operation and energy planning roles. Do not equate ecosystem roles with SIC legal classifications.",
+      "Regulated totex and RoRE, sector advance procurement allowance and NESO business-plan outturn are different concepts, not GVA and not enterprise revenue. APM aggregate across three TOs not attributable to National Grid. No intercompany eliminations or UK local-output reconciliation established.",
+      "P6.1 should retain candidate partition links only; P6.2 may assess display/role provenance after approved review. No implementation authority. Explicit ONS query workbook hold unchanged."
+    ]
+  },
+  "grid_scope_notes": {
+    "recommendation": "Use existing taxonomy Energy & Utilities roles electricity transmission, distribution, interconnectors and system operation as different economic/service roles; US or historic divested revenue does not count as UK GVA. Map registered SIC 35120/35130 only for matching legal entities; plc 70100 head office, not substitute for economic partition. Candidate revenue waterfall D12-NG-05 is destination-revenue context, not GVA. Do not sum parent and legal OpCos, NESO settlement pass-through or UK ET/ED internal sales. Preserve ONS workbook hold.",
+    "governance": "No Source admission or runtime/integration changes, no economic mosaic claim; architecture review required."
+  },
+  "review_blockers": [
+    "Source owner exact origin/revision and reuse/withdrawal permission; official classification vs legal accounting scope",
+    "No entity contribution to UK GDP/GVA inferred from revenue, balance, tariff, allowance, or electricity quantities",
+    "Existing runtime/render audit only via retained exact main and #816 draft context; no change to P6.1 or P6.2, no task created."
+  ]
+}
