@@ -29,6 +29,8 @@ def enterprise_canvas_page(enterprise_id: str, headers, selected_tile_id: str = 
         body = _styles() + _nav(canvas.enterprise_id) + _tile_detail(canvas.enterprise_id, selected, headers)
         return _page(f"Enterprise Canvas — {canvas.header.enterprise_name}", body), 200
     body = _styles() + _nav(canvas.enterprise_id) + _executive_canvas(canvas, headers)
+    from cios.applications.flora.memory.twin_inventory import receipt_panel
+    body += receipt_panel(enterprise_id, headers)
     return _page(f"Enterprise Canvas — {canvas.header.enterprise_name}", body), 200
 
 

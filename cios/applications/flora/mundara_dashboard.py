@@ -89,7 +89,20 @@ def render(headers):
           'No separate production deployment is inferred.</p><h2 id="portfolio">Research portfolio</h2>')
     if progress is None:
         body += '<p>Reviewed commissioning requires an authorised employer workspace.</p>'
-    nav = [('#owner-atlas','Owner Intelligence Atlas',False),('#atlas-schedules','Research readiness',False),('#atlas-beta-feedback','Beta feedback',False)]
+    # Existing owner session/active workspace AND exact Canvas ACL are
+    # required; the existing Canvas repeats these checks on every request.
+    from .memory.twin_inventory import targets, canvas_link
+    try:
+        canonical = targets(headers)
+    except (PermissionError, ValueError, OSError, TypeError, KeyError):
+        canonical = []
+    body += ('<h2 id="canonical-inventory">Canonical Twin inventory</h2>'
+             '<p>Private, read-only scoped model counts and typed reconciliation fingerprints; '
+             'not a full export, new permission or publication.</p>')
+    body += ('<ul>' + ''.join('<li>'+x._link(canvas_link(eid), eid+' · Read inventory')+'</li>'
+                               for eid in canonical) + '</ul>' if canonical
+             else '<p>No accessible explicit canonical Twin bindings in the selected workspace.</p>')
+    nav = [('#canonical-inventory', 'Canonical Twin inventory', False), ('#owner-atlas','Owner Intelligence Atlas',False),('#atlas-schedules','Research readiness',False),('#atlas-beta-feedback','Beta feedback',False)]
     for label, route, _ in x.INDUSTRIES:
         anchor = route.split('/')[-1]
         nav.append(('#'+anchor, label, False))

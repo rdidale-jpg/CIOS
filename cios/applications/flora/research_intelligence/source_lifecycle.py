@@ -55,22 +55,69 @@ def current_revisions(*, published=None):
     return {key for key, state in states.items() if state == 'current'}
 
 
+def revision_dependencies(row):
+    """Exact document dependencies supplied by the existing Evidence owner.
+
+    Dot lineage is a provenance pointer, not a Source-use grant. Require its
+    exact URL and revision in the owned lifecycle, without release fallback.
+    An explicit dependency set is conjunctive; do not guess alternatives.
+    """
+    if 'dot_lineage' in row:
+        lineage = row['dot_lineage']
+        if not isinstance(lineage, dict):
+            return []
+        url, digest = lineage.get('source_url'), lineage.get('source_revision')
+        if row.get('source_url') != url:
+            return []
+        deps = [{'url': url, 'sha256': digest}]
+        if 'document_revisions' in row:
+            extra = row['document_revisions']
+            if not isinstance(extra, list) or not extra:
+                return []
+            deps += extra
+        return deps
+    if 'commercial_change' in row or 'document_revisions' in row:
+        return row.get('document_revisions') or []
+    return None  # legacy Evidence with no revision contract; not a new grant
+
+
 def apply_source_lifecycle(rows):
-    """Project withdrawal into Evidence reads without rewriting accepted facts."""
-    selected = [row for row in rows if 'commercial_change' in row]
-    if not selected:
-        return rows
-    current = current_revisions()
+    """Project owner withdrawal into Evidence reads without rewriting facts."""
+    dependencies = [revision_dependencies(row) for row in rows]
+    current = current_revisions() if any(deps is not None for deps in dependencies) else set()
+    by_url = {}
+    for url, digest in current:
+        by_url.setdefault(url, set()).add(digest)
     result = []
-    for row in rows:
-        if 'commercial_change' in row:
-            dependencies = row.get('document_revisions')
-            if (not isinstance(dependencies, list) or not dependencies
-                    or not all(isinstance(dep, dict)
-                               and isinstance(dep.get('url'), str)
-                               and isinstance(dep.get('sha256'), str)
-                               and (dep['url'], dep['sha256']) in current
-                               for dep in dependencies)):
-                row = {**row, 'status': 'withdrawn', 'source_lifecycle': 'unavailable'}
+    for row, deps in zip(rows, dependencies):
+        if deps is not None and (
+                not isinstance(deps, list) or not deps
+                or not all(isinstance(dep, dict)
+                           and isinstance(dep.get('url'), str)
+                           and isinstance(dep.get('sha256'), str)
+                           and len(dep['sha256']) == 64
+                           and all(c in '0123456789abcdef' for c in dep['sha256'])
+                           and by_url.get(dep['url']) == {dep['sha256']}
+                           for dep in deps)):
+            row = {**row, 'status': 'withdrawn', 'source_lifecycle': 'unavailable', 'lifecycle_state': 'retired'}
+        elif explicitly_inactive(row):
+            row = {**row, 'lifecycle_state': 'retired'}
         result.append(row)
     return result
+
+
+def explicitly_inactive(row):
+    """Recognise explicit owner negatives without reinterpreting legacy silence."""
+    negatives = {'withdrawn', 'restricted', 'unavailable', 'retired', 'superseded', 'retracted'}
+    return bool(row.get('withdrawn') is True or row.get('retired_at')
+                or any(str(row.get(key, '')).strip().casefold() in negatives
+                       for key in ('status', 'lifecycle_state', 'source_lifecycle')))
+
+
+def current_support(row):
+    """Read-only Source preflight; existing Blueprint lifecycle contract is unchanged.
+
+    A positive result is not a Source-use, identity, review or promotion grant.
+    """
+    from ..blueprint_import.mapping import evidence_is_current
+    return row is not None and evidence_is_current(apply_source_lifecycle([row])[0])

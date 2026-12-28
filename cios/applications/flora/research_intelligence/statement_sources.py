@@ -47,6 +47,25 @@ def _document_validator(entry):
     return validate
 
 
+def _revision_available(entry, record):
+    """Dot-derived publication entries require the existing strict Source pin.
+
+    The committed catalogue and the Source owner's retained record must both
+    declare the exact independently reviewed document revision. No private
+    Memory read, no fallback, and no admission decision in a public request.
+    Legacy release entries retain their existing contract.
+    """
+    from .source_lifecycle import current_revisions
+    key = 'dot_source_revision_sha256'
+    if key not in entry and key not in record:
+        return True
+    digest = entry.get(key)
+    if (not isinstance(digest, str) or not re.fullmatch(r'[a-f0-9]{64}', digest)
+            or record.get(key) != digest or record['document_identity']['version'] != digest):
+        return False
+    return {sha for url, sha in current_revisions() if url == entry['url']} == {digest}
+
+
 def records(subject, *, catalogue=None):
     """Read trusted catalogue entries by subject supplied by an existing view owner.
 
@@ -72,6 +91,8 @@ def records(subject, *, catalogue=None):
                     or record['document_identity']['version'] != entry['version']):
                 raise ValueError('Public statement document identity mismatch')
             validate(record['url'])
+            if not _revision_available(entry, record):
+                continue
             yield record, validate
         except (OSError, ValueError, KeyError, TypeError, AttributeError):
             continue

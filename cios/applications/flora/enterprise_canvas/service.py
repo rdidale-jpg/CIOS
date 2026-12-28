@@ -48,9 +48,11 @@ class EnterpriseCanvasService:
             raise ValueError("Only the organisation lens is supported in this bounded read model")
         if not can_view_enterprise_canvas(headers, enterprise_id):
             raise EnterpriseCanvasAccessError("Actor is not authorised to view this Enterprise Canvas")
-        model = self.models.get(enterprise_id)
+        evidence_items = self.evidence.list()
+        model = self.models.get_effective(enterprise_id, observations=self.observations.list(),
+                                          evidence=evidence_items)
         attributes = {key:attr for key,attr in sorted(model.attributes.items())
-                      if attr.trust_state.casefold() not in {'retired','superseded','expired'}
+                      if attr.trust_state.casefold() not in {'retired','superseded','expired','support_unavailable'}
                       and not any(word in attr.freshness.casefold() for word in ('retired','superseded','expired'))}
         unknowns = tuple(model.unknowns.values())
         accepted_candidates = self._accepted_candidates(enterprise_id)
@@ -58,7 +60,7 @@ class EnterpriseCanvasService:
         access_record = EnterpriseCanvasAccessRepository().get(enterprise_id)
         if not access_record and not attributes and not unknowns and not projections:
             raise EnterpriseCanvasNotFoundError(f"Enterprise Canvas not found for {enterprise_id}; diagnostic reference: canvas-missing:{enterprise_id}")
-        evidence_rows = {str(e.get("evidence_id")): e for e in self.evidence.list()}
+        evidence_rows = {str(e.get("evidence_id")): e for e in evidence_items}
         header = self._header(enterprise_id, attributes, unknowns, projections, accepted_candidates)
         tiles = tuple(self._tiles(enterprise_id, attributes, unknowns, evidence_rows, projections, accepted_candidates))
         return EnterpriseCanvas(CANVAS_SCHEMA_VERSION, enterprise_id, lens, header, tiles, True)
