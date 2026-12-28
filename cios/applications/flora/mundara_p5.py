@@ -375,9 +375,11 @@ def rail(path, view, topic, main, evidence='', *, read_only=False):
                + (' · <a href="/auth/sign-in">Sign in</a>' if not x.signed_in() else '')+'</p></section>')
     from . import mundara_p8
     explain = mundara_p8.explain_link(path, view, topic)
+    from .mundara_twin_certification import subject_status
+    certification = subject_status() if place.parent and (place.enterprise or place.parent == ROOT) else ''
     layout = ' data-p5-layout="gallery"' if path == ROOT and view == 'landscape' and topic == 'industries' else ''
     return (f'<div class="p5-layout"{layout}><aside class="p5-rail" id="p5-context" aria-label="Context navigation"><nav class="p5-return"><a class="p5-back" href="{escape(parent,quote=True)}">Back a screen</a><a href="{ROOT}?topic=economy">UK home</a></nav>'
-            f'{parents}<h2>{escape(place.title)}</h2><nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{explain}{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
+            f'{parents}<h2>{escape(place.title)}</h2>{certification}<nav class="p5-perspectives" aria-label="Perspectives">{perspectives}</nav>{explain}{ask}<nav class="p5-nav" aria-label="Context topics">{sub}</nav>{source}</aside>'
             f'<main class="centre public-main p5-main" id="content" tabindex="-1">{panel}{main}</main></div>')
 
 
@@ -389,7 +391,7 @@ def navigation_status():
             '<button type="button" id="p5-navigation-cancel">Cancel</button></div></aside>')
 
 STYLE = """
-.p5-layout{display:grid;grid-template-columns:minmax(160px,22%) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start;margin:15px 0 30px}
+.twin-cert-status{font-size:.78rem;line-height:1.35;margin:5px 0;color:#52664f;overflow-wrap:anywhere}.twin-cert-status a{display:inline-block;min-height:44px;padding:6px 0}.p5-layout{display:grid;grid-template-columns:minmax(160px,22%) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start;margin:15px 0 30px}
 .p5-rail{min-width:0;padding:16px 13px;background:#f5f3e9;border:1px solid #dedfd2;border-radius:5px;position:sticky;top:80px;max-height:calc(100vh - 100px);overflow:auto}
 .p5-rail h2{font-size:1.25rem;margin:12px 0}.p5-return,.p5-nav{display:grid;gap:4px}.p5-return a,.p5-nav a,.p5-ask{display:block;min-height:38px;padding:7px 9px;text-decoration:none;border-bottom:1px solid #d8ded1}.p5-return{grid-template-columns:1fr 1fr;margin-bottom:14px}.p5-ask{background:#e4eade;border-radius:4px;margin:8px 0}.p5-ask small{display:block}.p5-source,.p5-rail .p43-evidence{margin-top:18px;overflow-wrap:anywhere}.p5-existing summary{padding:9px 0}.p5-source article{padding:4px 0;min-width:0}.p5-main{min-width:0;width:100%}.p5-kicker{font-size:.79rem;text-transform:uppercase;letter-spacing:.07em;font-weight:650;color:#5b765e}
 .p5-panorama{position:relative;overflow:hidden;border-radius:5px}.p5-panorama img{width:100%;height:auto;object-fit:contain}.p5-hotspot{position:absolute;transform:translate(-50%,-50%);background:#fffdf3f2;padding:6px 10px;border:1px solid #47765b;border-radius:5px;color:#224b33;font-size:clamp(.75rem,1vw,1rem);font-weight:650;text-decoration:none;max-width:30%;text-align:center}

@@ -164,12 +164,13 @@ def news_front(entries, stories, names, targets, industry, filter_url, context, 
 
 
 def directory_card(name,path,image,role,qualifier):
+    from .mundara_twin_certification import directory_status
     # No invented enterprise illustration or huge placeholder for a limited profile.
     picture=p51.image(image,f'{name} interpretive artwork') if image else ''
     variant='' if image else ' p56-compact-card'
     return (f'<article class="p54-enterprise-card p52-enterprise{variant}" data-enterprise="{esc(path)}">'
             f'<a class="p54-card-hit" href="{esc(path)}">{picture}<div class="p54-card-content"><h3>{esc(name)}</h3><p>{esc(role)}</p>'
-            f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div></div></a></article>')
+            f'<div class="p54-card-foot"><span>{esc(qualifier)}</span><span>Explore →</span></div>{directory_status()}</div></a></article>')
 
 
 def directory_group(group, cards, *, description=''):
