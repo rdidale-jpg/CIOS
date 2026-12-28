@@ -25,6 +25,9 @@ P55_ART = tuple(f'role-{sector}-{i}' for sector in (
     'telecommunications', 'energy') for i in range(4)) + tuple(
     f'gva-{sic}' for sic in 'CFGHIJKLMNPQ') + ('economy-panorama', 'ref-arm', 'ref-bt', 'ref-defra', 'ref-grid')
 ART_ROUTES.update({f'/mundara/art/p55-{name}': f'p55-{name}.webp' for name in P55_ART})
+# P7.4: original component scenes stored as text-encoded WebP assets.
+P74_ART = ('insurance-pensions', 'financial-auxiliaries', 'land-transport', 'water-transport', 'warehousing-support', 'postal-courier', 'water-supply', 'sewerage', 'waste-recovery', 'remediation', 'publishing', 'broadcasting', 'information-services', 'other-digital', 'residential-care', 'social-work')
+ART_ROUTES.update({f'/mundara/art/p74-{name}': f'p74-{name}.webp.b64' for name in P74_ART})
 P5_ART = ("aviation-system", "banking-system", "airport-cutaway", "bank-cutaway", "aviation-topics", "banking-topics")
 ART_ROUTES.update({f"/mundara/art/{name}": f"p5/{name}.webp.b64" for name in P5_ART})
 CATALOGUE_CARD = (

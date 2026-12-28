@@ -548,6 +548,15 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert len({b['bg'] for b in data})>4
                     for tile in data:
                         assert abs(tile['area']-tile['weight']/sum(expected_weights.values()))<1e-6
+                    accounts=page.locator('#national-accounts')
+                    assert accounts.count()==1
+                    accounts.locator('summary').click()
+                    assert accounts.locator('tbody tr').count()==20
+                    assert accounts.locator('tbody tr').evaluate_all("rows=>Object.fromEntries(rows.map(r=>[r.dataset.sic,Number(r.dataset.weight)]))")==expected_weights
+                    for sector,target in (('H',p5.AVIATION),('K',p5.BANKING),('J',p5.ROOT+'/technology')):
+                        assert accounts.locator('tr[data-sic="'+sector+'"] a[href="'+target+'"]').is_visible()
+                    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                    accounts.locator('summary').click()
                     for group in ('production','construction','agriculture','services'):
                         page.locator('.p54-group-key [data-p54-choice="'+group+'"]').click()
                         assert page.locator('.p54-detail[data-p54-panel="'+group+'"]').is_visible()
@@ -972,6 +981,12 @@ def test_p61_exact_economic_mosaics_on_ipad(engine,monkeypatch,tmp_path):
                         assert mosaic.is_visible(),(path,width)
                         tiles=mosaic.locator('.p6-component-tile[data-value][data-share]')
                         assert tiles.count()==len(members),(path,width)
+                        mosaic.scroll_into_view_if_needed()
+                        images=tiles.locator('img')
+                        assert images.count()==len(members),(path,width)
+                        assert images.evaluate_all("imgs=>Promise.all(imgs.map(i=>i.decode().then(()=>i.naturalWidth>0&&i.naturalHeight>0))).then(values=>values.every(Boolean))"),(path,width)
+                        areas=tiles.evaluate_all("nodes=>nodes.map(n=>parseFloat(n.style.width)*parseFloat(n.style.height)/10000)")
+                        assert abs(sum(areas)-1)<1e-6,(path,width,areas)
                         shares=tiles.evaluate_all('nodes=>nodes.map(n=>Number(n.dataset.share))')
                         assert min(shares)>0 and abs(sum(shares)-100)<0.01,(path,shares)
                         assert mosaic.locator('.p6-component-key li').count()==len(members)
@@ -1055,6 +1070,55 @@ def test_p62_representative_enterprise_tablet_journeys(engine, monkeypatch, tmp_
                             assert page.get_by_role('link',name='UK home',exact=True).is_visible()
                             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,view,width)
                         assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p73_banking_aviation_role_specific_tablet_depth(engine, monkeypatch, tmp_path):
+    from cios.applications.flora import mundara_p73_depth as depth
+    from tests.test_mundara_p6_enterprises import exact_pins
+    from tests.test_mundara_intelligence_delivery import owned
+    monkeypatch.setenv('FLORA_DATA_DIR', str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    owned(exact_pins())
+    with ThreadingHTTPServer(('127.0.0.1',0), FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path,journey in depth.JOURNEYS.items():
+                        for view in ('landscape','inside','forces'):
+                            assert page.goto(base+p5.url(path,view),wait_until='domcontentloaded').status==200
+                            region=page.locator('section.p73-journey')
+                            assert region.count()==1 and region.is_visible(),(path,view,width)
+                            if view=='landscape':
+                                if path in (depth.B+'/natwest', depth.B+'/nationwide'):
+                                    visual=page.locator('section.p73-financial')
+                                    assert visual.is_visible()
+                                    visual.locator('details > summary').first.click()
+                                    assert visual.locator('details').first.get_attribute('open') is not None
+                            else:
+                                stages=region.locator('article.p73-stage')
+                                assert stages.count()==len(journey.stages)
+                                proof=stages.filter(has=page.locator('details')).first
+                                proof.locator('details > summary').first.click()
+                                assert proof.locator('details').first.get_attribute('open') is not None
+                                assert region.locator('article[data-p73-status="gap"]').first.is_visible()
+                            assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                            assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,view,width)
+                    assert not errors,errors
                     page.close()
                 browser.close()
         finally:

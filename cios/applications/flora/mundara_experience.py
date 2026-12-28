@@ -378,7 +378,7 @@ def _country(view, topic=None):
     data = visual_v2.basis()
     growth = data['growth']
     districts = sorted(data['districts'], key=lambda row: row['weight_per_thousand'], reverse=True)
-    evidence = _sources(data['sources']) + '<p>' + _link('/visual-v2?market=GB', 'Full national accounts view') + '</p>'
+    evidence = _sources(data['sources']) + '<p>' + _link(ROOT+'?topic=economy#national-accounts', 'Full national accounts view') + '</p>'
     if not signed_in():
         evidence += '<p>' + _link(ROOT+'?topic=coverage', 'Explainability & Coverage') + '</p>'
         if view == 'landscape' and topic == 'economy':

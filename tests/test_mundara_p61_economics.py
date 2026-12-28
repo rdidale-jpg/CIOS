@@ -41,6 +41,14 @@ def test_p61_six_exact_partition_models_and_renderer(monkeypatch, tmp_path):
         assert abs(sum(c['share'] for c in result['components']) - Decimal(100)) < Decimal('1e-20')
         html = experience.component_mosaic(result)
         assert html.count('data-component=') == count
+        assert html.count('<img src="/mundara/art/') == count
+        from cios.applications.flora import mundara_views
+        for component in result['components']:
+            scene = experience.COMPONENT_ART[component['label']]
+            route = '/mundara/art/' + scene
+            assert route in mundara_views.ART_ROUTES and route in html
+            art = mundara_views.artwork(route)
+            assert art[:4] == b'RIFF' and art[8:12] == b'WEBP'
         assert html.count('Original locator:') == proofs
         assert html.count('Exact eligible original Source revision') == proofs
         for proof in result['sources']:
@@ -124,3 +132,14 @@ def test_p61_source_delivery_preserves_existing_controls(monkeypatch, tmp_path):
     assert p61.composition('banking') is None
     assert all(p61.composition(slug) for slug in p61.PARTITIONS if slug != 'banking')
     assert delivery._apply(path,plan) == {'state':'already_attempted'}
+
+
+def test_p74_retained_fallback_component_artwork():
+    from cios.applications.flora import mundara_views, visual_v2
+    labels = ['Programming, consultancy and related activities', 'Telecommunications',
+              'Film, TV, video, radio and music', 'Other Digital Sector subgroups']
+    labels.extend(row['label'] for row in visual_v2.basis()['districts'] if row['sic'] in 'DEOPQ')
+    for label in labels:
+        route = '/mundara/art/' + experience.COMPONENT_ART[label]
+        art = mundara_views.artwork(route)
+        assert art[:4] == b'RIFF' and art[8:12] == b'WEBP'

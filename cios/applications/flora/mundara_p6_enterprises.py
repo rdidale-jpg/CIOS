@@ -370,6 +370,8 @@ def render(path, view, profile, records, lines=()):
                  profile.art, kind='enterprise')
     body += '<p class="p51-note">Interpretive sector artwork, not a depiction of this organisation’s verified facilities.</p>'
     body += _section(path,view,plan,rows)
+    from .mundara_p73_depth import render as role_depth
+    body += role_depth(path,view,tuple(rows.values()),lines)
     # All original public disclosures remain reachable and inspectable on every
     # perspective, including records not selected for one executive lens.
     from .mundara_p5 import row_summary
