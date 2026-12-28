@@ -54,6 +54,34 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                                 assert page.get_by_role('heading',name='Explained',level=1).count()==1
                                 page.go_back()
                                 assert page.url==base+'/'
+                                page.get_by_role('link',name='Explore membership',exact=True).click()
+                                assert page.url==base+'/mundara/how-mundara-knows#membership'
+                                assert page.get_by_role('heading',name='Explore membership',level=2).is_visible()
+                                assert page.locator('main').count()==1
+                                assert not page.locator('.p8-utility').is_visible()
+                                assert not page.get_by_role('heading',name='Explained',level=1,include_hidden=True).is_visible()
+                                cards=page.locator('[data-membership-plan]')
+                                assert cards.count()==3
+                                assert cards.locator('h3').all_text_contents()==['Free','Standard','Premium']
+                                assert cards.locator('.p8-plan-price strong').all_text_contents()==['£0','£60','£120']
+                                assert page.get_by_text('Not yet available for purchase',exact=True).count()==2
+                                assert page.locator('main form').count()==0
+                                boxes=[c.bounding_box() for c in cards.all()]
+                                if width>880:
+                                    assert all(abs(b['y']-boxes[0]['y'])<2 for b in boxes)
+                                    assert boxes[0]['x']+boxes[0]['width']<=boxes[1]['x']+1
+                                else:
+                                    assert boxes[0]['y']+boxes[0]['height']<=boxes[1]['y']+1
+                                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                                if capture:
+                                    path=Path(capture);path.mkdir(parents=True,exist_ok=True)
+                                    page.screenshot(path=str(path/f'p63-{engine}-{width}x{height}-membership.png'),full_page=True)
+                                page.get_by_role('link',name='Explore free',exact=True).click()
+                                assert page.url==base+'/mundara/uk'
+                                page.go_back()
+                                assert page.url==base+'/mundara/how-mundara-knows#membership'
+                                page.go_back()
+                                assert page.url==base+'/'
                         brand=page.get_by_role('link',name='groe',exact=True)
                         assert brand.locator('.p8-mark').count()==1
                         assert brand.evaluate('(a)=>a.firstChild.textContent==="gr" && a.lastChild.textContent==="e"')

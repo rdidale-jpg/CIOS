@@ -1,6 +1,6 @@
 # Groe P8-TC — Twin certification and discovery (increment 1)
 
-Owner direction 28 December 2026: call a Twin **certified only if truly complete**. Independent draft based on exact current main `c2268dfa16a296f00630242749b4e80440c150ed`, while P8-LI #827 awaits separate release approval. No P8-LI file is changed; reconcile against actual accepted main before release. Initial product/design and negative-assurance slice, not certificate issuance or a full certification service.
+Owner direction 28 December 2026: call a Twin **certified only if truly complete**; the extent of completeness is defined by us in advance. Initial independent draft was based on main `c2268dfa16a296f00630242749b4e80440c150ed`. P8-LI #827 is now verified live at `17d9ef52f8fc32b008f2099df1c1038a3442999d`; integrate this draft against that exact main. Old candidate `e39205d661bd7aec1bf37016e04ba0b328c7c086` gate run 52371879868 blocked as main advanced (not a reusable result). No P8-LI file is changed by the P8-TC delta. Initial product/design and negative-assurance slice, not certificate issuance or a full certification service. [Proposed completeness standard v0.1](Certification-Standard-v0.1.md) defines the finite, owner-reviewed product perimeter and enterprise/industry requirement families; review before instantiating or assessing atomic schedules.
 
 ## Authority and decision
 

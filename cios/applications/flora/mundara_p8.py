@@ -2,6 +2,7 @@
 from html import escape
 
 METHOD = '/mundara/how-mundara-knows'
+MEMBERSHIP = METHOD + '#membership'
 TOPICS = (('twin',
   'The living Digital Twin',
   'A picture of a business that grows as we learn more.',
@@ -100,9 +101,10 @@ TOPICS = (('twin',
 def account(verified):
     """Display only the state already known by the native shell."""
     if verified:
-        return '<div class="p8-account" aria-label="Access state"><span>Signed in</span></div>'
+        return ('<div class="p8-account" aria-label="Access state"><span>Signed in</span>'
+                f'<a href="{MEMBERSHIP}">Explore membership</a></div>')
     return ('<div class="p8-account" aria-label="Access state"><span>Public / Free</span>'
-            f'<a href="{METHOD}#membership">Explore membership</a></div>')
+            f'<a href="{MEMBERSHIP}">Explore membership</a></div>')
 
 
 def topic_for(path, view='', topic=None):
@@ -155,14 +157,54 @@ def illustrations():
     return ''.join(sections)
 
 
+PLANS = (
+    ('free', 'Free', '£0', 'Explore', 'Understand the world around a business.',
+     ('Public Insight Atlas and dated intelligence',
+      'UK, industry and enterprise landscapes',
+      'Public operating models, forces and evidence links',
+      'Browse without an account')),
+    ('standard', 'Standard', '£60', 'Investigate', 'Turn understanding into deeper research.',
+     ('Everything in Free',
+      'Deeper enterprise and industry analysis and comparisons',
+      'Supplier, contract and transformation programme research',
+      'Personal research, saved investigations and watchlists')),
+    ('premium', 'Premium', '£120', 'Act', 'Turn insight into a commercial strategy.',
+     ('Everything in Standard',
+      'Commercial Foresight and opportunity discovery',
+      'Shape, Pursue and Close strategic opportunities',
+      'My Opportunities, Pipeline and commercial workspace tools')),
+)
+
+
 def membership():
-    return ('<section id="membership" class="p8-membership"><h2>Access and membership</h2>'
-            '<p>Public intelligence is available without an account. Sign in for authorised workspace features and private feedback. '
-            'The proposed membership model is for beta discussion; paid tiers and subscription checkout are not enabled.</p>'
-            '<div class="p8-membership-grid"><article><h3>Public / Free</h3><p>Explore public information and check its sources. No account required.</p></article>'
-            '<article><h3>Associate · proposed</h3><p>Investigate more deeply and save your research, if introduced.</p></article>'
-            '<article><h3>Professional · proposed</h3><p>Commercial investigation and pursuit tools, subject to existing workspace and record permissions.</p></article></div>'
-            '<p><a href="/auth/sign-in">Sign in to an existing account</a> · <a href="/">Continue exploring without signing in</a></p></section>')
+    """Public commercial proposition within the existing authorised Explained route."""
+    from . import mundara_experience as x
+    cards = []
+    for key, name, price, outcome, description, benefits in PLANS:
+        state = 'Available now' if key == 'free' else 'Proposed plan'
+        items = ''.join(f'<li>{escape(benefit)}</li>' for benefit in benefits)
+        action = ('<a class="p8-membership-cta" href="/mundara/uk">Explore free</a>' if key == 'free'
+                  else '<p class="p8-membership-pending">Not yet available for purchase</p>')
+        cards.append(f'<article class="p8-plan p8-plan-{key}" data-membership-plan="{key}">'
+                     f'<p class="p8-plan-state">{state}</p><h3>{escape(name)}</h3>'
+                     f'<p class="p8-plan-price"><strong>{escape(price)}</strong><span> / month</span></p>'
+                     f'<h4>{escape(outcome)}</h4><p>{escape(description)}</p>'
+                     f'<ul>{items}</ul>{action}</article>')
+    return ('<section id="membership" class="p8-membership p8-membership-page" tabindex="-1" aria-labelledby="membership-title">'
+            '<a class="p8-membership-back" href="/">← Insight Atlas</a>'
+            '<header class="p8-membership-intro"><h2 id="membership-title">Explore membership</h2>'
+            '<p>Choose how far you want to take your intelligence — from exploring the economy '
+            'to investigating businesses and pursuing opportunities.</p>'
+            '<p class="p8-membership-notice">Free is available now. Standard and Premium are proposed '
+            'monthly memberships; paid tiers and subscription checkout are not enabled. VAT treatment is to be confirmed.</p></header>'
+            '<section class="p8-membership-grid" aria-label="Compare membership plans">' + ''.join(cards) + '</section>'
+            '<section class="p8-membership-foot"><h3>One intelligence foundation</h3>'
+            '<p>Every plan is built around evidence. Public information and its sources stay accessible. '
+            'Personal and commercial features require an authorised account and the appropriate workspace permissions. '
+            'The proposed plans do not change your existing access.</p>'
+            + ('<p>You are signed in. Your current access is unchanged.</p>' if x.signed_in() else
+               '<p><a href="/auth/sign-in">Sign in to an existing account</a></p>') +
+            '<p><a href="/mundara/how-mundara-knows">How Groe builds its intelligence</a></p></section></section>')
 
 
 STYLE = """
@@ -202,9 +244,38 @@ STYLE = """
 .p8-model-note{border-left:3px solid #b39859;padding:8px 12px;background:#f6f0df;color:#465444;font-size:.95rem}
 .p8-context-link{display:inline-block;min-height:44px;padding:10px 0;font-weight:650}
 .p8-membership{margin:30px 0;scroll-margin-top:110px}
-.p8-membership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.p8-membership-grid article{padding:14px;background:#edf0e4;border-top:2px solid #78927b}
-.p8-membership-grid article h3{margin:0 0 6px}
+/* Focused membership view within the existing Explained route. Without :has,
+   the normal fragment scroll still reaches the same accessible pricing section. */
+@supports selector(:has(*)){
+  .atlas-method:has(> #membership:target)>:not(#membership){display:none}
+  .p8-utility-shell:has(.atlas-method>#membership:target){display:block}
+  .p8-utility-shell:has(.atlas-method>#membership:target)>.p8-utility{display:none}
+  .atlas-method:has(> #membership:target){max-width:none}
+}
+.p8-membership-page{max-width:1120px;margin:0 auto;padding:clamp(16px,3vw,40px)}
+.p8-membership-back{display:inline-flex;align-items:center;min-height:44px;color:#214b39;font-weight:650}
+.p8-membership-intro{max-width:76ch;margin:10px 0 28px}
+.atlas-method .p8-membership-intro h2{font:clamp(2.4rem,5vw,4rem)/1.06 Georgia,serif;color:#214b39;margin:0 0 12px}
+.p8-membership-intro>p{font-size:1.08rem;line-height:1.55}
+.p8-membership-notice{padding:10px 14px;background:#f6f0df;border-left:3px solid #b39859}
+.p8-membership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);align-items:stretch}
+.p8-membership-grid .p8-plan{min-width:0;display:flex;flex-direction:column;gap:10px;padding:clamp(16px,2.5vw,28px);background:#f8f7ef;border:1px solid #c7d0c0;border-top:4px solid #78927b;border-radius:5px;overflow-wrap:anywhere}
+.p8-membership-grid .p8-plan-standard{background:#edf0e4;border-top-color:#507858}
+.p8-membership-grid .p8-plan-premium{background:#e3eadc;border-top-color:#214b39}
+.p8-plan-state{font-size:.8rem;font-weight:650;color:#456247;margin:0}
+.atlas-method .p8-plan h3{font:1.8rem Georgia,serif;color:#214b39;margin:0}
+.p8-plan .p8-plan-price{margin:0 0 8px;line-height:1.15;color:#214b39}
+.p8-plan-price strong{font:700 clamp(2.25rem,4.5vw,3.35rem)/1 Georgia,serif;letter-spacing:-1px}
+.p8-plan-price span{font-size:.9rem;white-space:nowrap}
+.p8-plan h4{margin:0;color:#214b39;font:1.25rem Georgia,serif}
+.p8-plan>p:not(.p8-plan-price):not(.p8-plan-state){margin:0;line-height:1.45}
+.p8-plan ul{padding:0 0 0 1.2em;margin:8px 0 18px;display:grid;gap:9px;line-height:1.43}
+.p8-plan .p8-membership-cta,.p8-plan .p8-membership-pending{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:10px 12px;border-radius:4px;margin-top:auto!important;font-weight:650}
+.p8-membership-cta{background:#214b39;color:#fff;text-decoration:none}
+.p8-membership-pending{border:1px solid #78927b;color:#3b5a43;font-size:.83rem}
+.p8-membership-foot{border-top:1px solid #b9c9b5;margin:32px 0 0;padding-top:18px;max-width:85ch;line-height:1.55}
+.p8-membership-page a:focus-visible{outline:3px solid #a77b30;outline-offset:3px}
+@media(max-width:880px){.p8-membership-grid{grid-template-columns:1fr;gap:14px}.p8-plan-price strong{font-size:2.7rem}}
 .p5-main .p54-news .p8-public-atlas .p54-atlas-art,.p5-main .p54-news .p8-public-atlas figcaption{max-width:none;width:100%;margin-inline:0}
 .p8-public-atlas .atlas-overview-strip{gap:8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
 .p8-public-atlas .atlas-overview-strip strong{display:block}
