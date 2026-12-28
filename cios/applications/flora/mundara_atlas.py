@@ -265,7 +265,7 @@ def world(names, targets, *, selected=None, headers=None):
              f'<span><a href="{world_link}"><strong>{breadth}</strong> evidence-backed profiles</a></span>'
              f'<span><a href="{world_link}"><strong>{total_depth["Detailed"]}</strong> detailed profiles</a></span>'
              +'</div></section>')
-    links = ('<p class="atlas-map-links">'+personal+' · '+x._link(METHOD,'How Groe knows')+' · '
+    links = ('<p class="atlas-map-links">'+personal+' · '
              +x._link('/mundara/compare','Compare enterprises')+'</p>'
              + ('<p class="atlas-map-links">'+progress+'</p>' if progress else ''))
     desk = ('<section class="atlas-discovery-desk"><h2>Latest intelligence by ecosystem</h2>'
@@ -329,35 +329,36 @@ def owner_summary():
 def method():
     from . import mundara_experience as x
     stages = (
-        ('Source','Original publications with exact publisher, date and revision. Source decides which factual use is eligible.'),
-        ('Evidence','Inspectable proof with locator, reporting perimeter, period and limitations. Withdrawal can remove a displayed finding.'),
-        ('Observation','A dated factual or attributed statement, not an invented opportunity or a forecast.'),
-        ('Governed model','Enterprise and industry models organise supported facts, relationships, gaps and contradictions. A partial reading is not a complete Twin.'),
-        ('Insight engines','Existing operating mechanisms, economics, external forces, scoped comparison and evidence-conditioned investigation make the intelligence explorable.'),
-        ('Published intelligence','Public profiles disclose eligible material and dates. Private workspace decisions, candidates and commercial pursuits remain separately authorised.'),
+        ('Source','Start with the original report or announcement. Keep its publisher, date and revision, and check that we can use it.'),
+        ('Evidence','Keep the part of the source that supports a finding, including what was measured and when. If a source is withdrawn, the finding may be removed.'),
+        ('Observation','Record what the source says, and when. A reported claim is not a forecast or a buying decision.'),
+        ('Connected knowledge','Bring the facts together while keeping gaps and disagreements visible. A partial picture is not a complete Twin.'),
+        ('Analysis','Use the information to understand how a business works, what is changing and where further questions arise.'),
+        ('Published intelligence','Show information that can be published, with its dates and sources. Private commercial work still needs the right workspace permissions.'),
     )
     from . import mundara_p8
     cards=''.join(f'<article class="atlas-stage"><h3>{e(t)}</h3><p>{e(v)}</p></article>' for t,v in stages)
-    body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Groe · Transparency</p>'
-          '<h1>How Groe knows</h1><p>Explore the models behind the intelligence. Use your browser Back control to return to your previous reading. Follow the chain from original disclosure to a usable business reading. '
-          'A beautiful view is not evidence in itself.</p>'+mundara_p8.illustrations()+'<h2>How evidence moves</h2><div class="atlas-process">'+cards+'</div>'
-          '<h2>Explore available profiles</h2><div class="atlas-grid">'
+    body=('<main id="content" class="warm-panel atlas-method" tabindex="-1">'
+          '<h1>Explained</h1><p>How Groe helps you understand an industry or a business, from the big picture to the details that matter. '
+          'Use your browser Back button to return to the page you were reading.</p>'
+          +mundara_p8.illustrations()+'<details class="p8-more"><summary>How we check and organise research</summary>'
+          '<div class="atlas-process">'+cards+'</div></details>'
+          '<h2>Put it into practice</h2><div class="atlas-grid">'
           +''.join(f'<article class="atlas-stage"><h3>{x._link(url,label)}</h3><p>{e(note)}</p></article>' for url,label,note in (
-              (x.ROOT+'?topic=economy','UK economy','Official output and contextual partitions; boundaries and units matter.'),
-              (x.BANKING+'?view=inside','Operating models','Business mechanisms, roles and reported operating economics.'),
-              (x.ROOT+'?view=forces','PESTLE and external forces','External context is not automatically enterprise impact.'),
-              (x.BANKING+'?view=landscape&topic=enterprises','Enterprise exploration','Compare only reconciled scope, period and metric; missing values stay missing.'),
-              (x.BANKING+'/lloyds?view=forces','SWOT and enterprise interpretation','Pressure and response are analytical interpretations, not proof of outcomes.'),
-              ('/mundara/compare','Comparison','Reported measures retain their own scope, period and accounting basis.'),
-              (x.AVIATION+'?view=forces','Foresight questions','Questions and hypotheses, not established intent, predictions or recommendations.'),
-          ))+'</div><h2>Knowledge, interpretation and uncertainty</h2><p>Facts are attributed to their original source. '
-          'Interpretations and scenario assumptions are distinguished from reported results. Unknown or contradictory evidence must remain visible; '
-          'analytical questions are not established commercial opportunities. Not every view has all applicable domains connected. '
-          'See the evidence details on each reading for source revision, reporting scope and dates.</p>'
-          '<h2>Ask a question or flag a correction</h2><p>Ask Groe currently routes supported questions to the existing private research review workflow. '
-          'No live AI answers are being generated. Use the beta feedback form to send a correction to the product owner; please do not include confidential material.</p>'
+              (x.ROOT+'?topic=economy','UK economy','See official figures and the industries behind them. Check the time period and units.'),
+              (x.BANKING+'?view=inside','Operating models','Look at what a business does, who does it and how it makes money.'),
+              (x.ROOT+'?view=forces','PESTLE and external forces','See what is happening outside a business. It may not affect every organisation in the same way.'),
+              (x.BANKING+'?view=landscape&topic=enterprises','Enterprise exploration','Compare businesses using the same type of measure, period and reporting scope.'),
+              (x.BANKING+'/lloyds?view=forces','SWOT and business response','Look at strengths, weaknesses, opportunities and threats. A possible response is not a proven result.'),
+              ('/mundara/compare','Comparison','Check the time period, units and accounting basis of each figure.'),
+              (x.AVIATION+'?view=forces','Questions about the future','Explore what might happen next, without assuming it will.'),
+          ))+'</div><h2>What we know and what we don’t</h2><p>We link reported facts to their original sources and distinguish them from our interpretation. '
+          'If evidence is missing or sources disagree, we say so. A new question does not mean a commercial opportunity has been confirmed. '
+          'Some profiles are more complete than others; the source details show the reporting scope, dates and revisions.</p>'
+          '<h2>Ask a question or flag a correction</h2><p>Ask Groe sends supported questions for private research review. '
+          'No live AI answers are being generated. If something looks wrong, use beta feedback to tell us; please don’t include confidential information.</p>'
           +(x._link(PERSONAL,'My Atlas and beta feedback') if x.signed_in() else 'Sign in to send feedback.')+' · '+x._link('/','Return to Insight Atlas')+mundara_p8.membership()+'</main>')
-    return x._document('How Groe knows',body,METHOD,warm=True)
+    return x._document('Explained',body,METHOD,warm=True)
 
 
 def ask(path,view,headers):

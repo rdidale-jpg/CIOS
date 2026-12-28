@@ -18,9 +18,10 @@ from tests.test_mundara_intelligence_delivery import owned
 
 def test_public_home_and_explainability(native_server):
     status,body=native_server('/')
-    assert status==200 and b'Groe Today' in body and b'Insight Atlas' in body
+    assert status==200 and b'<h1>Insight Atlas</h1>' in body
+    assert b'Groe Today' not in body and b'aria-label="Reading navigation"' not in body
     assert b'p54-atlas-art' in body and b'Explore the intelligence world' in body
-    assert b'How Groe knows' in body and b'Compare enterprises' in body
+    assert b'>Explained</a>' in body and b'Compare enterprises' in body
     assert body.count(b'data-atlas-industry=')==6
     assert body.count(b'class="atlas-map-count"')==6
     assert b'evidence-backed profiles' in body and b'detailed profiles' in body
@@ -198,7 +199,7 @@ def test_groe_screen_brand_without_route_or_entitlement_change(native_server):
         assert b'<meta name="application-name" content="Groe">' in body, path
         assert b'<meta property="og:site_name" content="Groe">' in body, path
         assert re.search(rb'<title>[^<]+ \xc2\xb7 Groe</title>',body), path
-        assert b'<a class="brand" href="/"><span class="p8-mark" aria-hidden="true"></span>groe</a>' in body and b'Insight. Investment. Sales.' in body, path
+        assert b'<a class="brand" href="/" aria-label="groe">gr<span class="p8-mark" aria-hidden="true"></span>e</a>' in body and b'Insight. Investment. Sales.' in body, path
         assert b'Welcome to Mundara' not in body and b'Ask Mundara</' not in body, path
         assert b'href="/mundara/uk"' in body, path
     # Native fixture deliberately has no usable security store. Test the local
@@ -225,12 +226,22 @@ def test_p8_native_explainability_and_assets(native_server):
         assert status == 200 and raw[:4] == b'RIFF' and raw[8:12] == b'WEBP'
     assert b'Public / Free' in body and b'paid tiers and subscription checkout are not enabled' in body
     assert native_server('/mundara/art/p8-atlas')[1][8:12] == b'WEBP'
-    for route, key in (('/', 'twin'), ('/mundara/uk?topic=economy','economy'),
-                       ('/mundara/uk/banking?view=inside','enterprise'),
+    assert b'<h1>Explained</h1>' in body
+    assert b'Imagine being able to see how a business works' in body
+    assert b'If we don' in body and b'leave that gap visible' in body
+    for route, key in (('/', None), ('/mundara/editions?period=weekly&industry=banking', None),
+                       ('/mundara/uk?topic=economy','economy'), ('/mundara/uk/banking?view=inside','enterprise'),
                        ('/mundara/uk/aviation?view=forces','forces'),('/mundara/compare','evidence')):
         status, body = native_server(route)
         assert status == 200
-        assert ('href="'+atlas.METHOD+'#'+key+'">Explainability</a>').encode() in body
+        nav = body.split(b'<nav aria-label="Primary">',1)[1].split(b'</nav>',1)[0]
+        assert nav.index(b'>Explore</a>') < nav.index(b'>Explained</a>')
+        assert ('href="'+atlas.METHOD+'"').encode() in nav
         assert b'Public / Free' in body
+        if key:
+            assert ('href="'+atlas.METHOD+'#'+key+'">How this works</a>').encode() in body
+        else:
+            assert b'aria-label="Reading navigation"' not in body
+            assert b'<h1>Insight Atlas</h1>' in body
     assert native_server('/mundara/my-atlas')[0] == 403
     assert native_server('/mundara/art/p8-unknown')[0] == 403

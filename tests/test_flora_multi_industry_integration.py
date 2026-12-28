@@ -29,7 +29,7 @@ class DOM(HTMLParser):
 
 def test_both_sectors_and_all_supported_enterprises_share_the_canonical_catalogues(web):
     status, home = web('/')
-    assert status == 200 and 'Groe Today' in home
+    assert status == 200 and '<h1>Insight Atlas</h1>' in home
     assert '/mundara/uk' in DOM(home).links
     status, gallery = web('/mundara/uk')
     assert status == 200

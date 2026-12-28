@@ -265,9 +265,8 @@ def _public_news(edition, available, coming, *, today=False, industry=None, pers
         atlas_intro=coverage.intro, atlas_desk=coverage.desk, explored=coverage.explored,
         atlas_counts=coverage.map_counts, atlas_links=coverage.links, atlas_dates=coverage.map_dates)
     body+=coverage.cards
-    body=body.replace('<h1>Groe Today</h1>','<h1>Groe Today · Insight Atlas</h1>',1)
     body+=atlas.ask(GALLERY_TARGETS[industry][1] if industry else '/', 'landscape', headers)
-    return x._document('Groe Today · Insight Atlas','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
+    return x._document('Insight Atlas','<div class="p5-layout" data-p5-layout="news-front"><main class="p5-main" id="content" tabindex="-1">'+body+'</main></div>','/',warm=True)
 
 
 def editorial(edition='weekly', story_id=None, industry=None, headers=None):

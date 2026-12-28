@@ -33,6 +33,12 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                         if name in {'world','banking'}:
                             assert page.locator('.p54-atlas-art img').first.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)')
                             assert page.locator('[data-atlas-industry]').count()==(6 if name=='world' else 1)
+                            assert page.locator('.p8-utility-shell').count()==0
+                            assert page.get_by_role('heading',name='Insight Atlas',level=1).count()==1
+                            if width>=1050:
+                                box=page.locator('.p54-atlas-art img').bounding_box()
+                                layout=page.locator('.p64-atlas-layout').bounding_box()
+                                assert box['width']>=layout['width']*.63,(width,box,layout)
                             assert page.get_by_text('Browse the dated editions',exact=True).count()==1
                             assert page.locator('.atlas-overview-strip').get_by_text('evidence-backed profiles',exact=False).count()==1
                             assert page.locator('.atlas-overview-strip').get_by_text('detailed profiles',exact=False).count()==1
@@ -42,9 +48,23 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                             assert region.locator('.atlas-depth-list a').count()>0
                             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
                             region.get_by_text('Explore profiles and topics',exact=True).click()
-                        assert page.locator('.p8-mark').count()==1
-                        assert page.get_by_role('link',name='Explainability',exact=True).count()==1
+                            if name=='world':
+                                page.get_by_role('navigation',name='Primary',exact=True).get_by_role('link',name='Explained',exact=True).click()
+                                assert page.url.endswith('/mundara/how-mundara-knows')
+                                assert page.get_by_role('heading',name='Explained',level=1).count()==1
+                                page.go_back()
+                                assert page.url==base+'/'
+                        brand=page.get_by_role('link',name='groe',exact=True)
+                        assert brand.locator('.p8-mark').count()==1
+                        assert brand.evaluate('(a)=>a.firstChild.textContent==="gr" && a.lastChild.textContent==="e"')
+                        assert brand.evaluate('(a)=>getComputedStyle(a).color===getComputedStyle(a.closest(".mast")).color')
+                        assert page.locator('.p8-account a').evaluate('(a)=>getComputedStyle(a).color===getComputedStyle(a.closest(".mast")).color')
+                        nav=page.get_by_role('navigation',name='Primary',exact=True)
+                        assert nav.locator('a').all_text_contents()==['Insight Atlas','Explore','Explained','Sign in']
+                        assert nav.get_by_role('link',name='Explained',exact=True).count()==1
                         if name=='method':
+                            assert nav.get_by_role('link',name='Explained',exact=True).get_attribute('aria-current')=='page'
+                            assert page.get_by_role('heading',name='Explained',level=1).count()==1
                             art=page.locator('[data-p8-model] img')
                             assert art.count()==6
                             for img in art.all():
@@ -58,7 +78,7 @@ def test_living_atlas_tablets(engine,monkeypatch,tmp_path):
                             assert cells.count()==3
                             for meaning in ('Ability to absorb losses','Ability to meet short-term cash needs','Profitability for shareholders'):
                                 assert cells.get_by_text(meaning,exact=False).count()==1
-                            page.get_by_role('link',name='Explainability',exact=True).click()
+                            page.get_by_role('link',name='How this works',exact=True).click()
                             assert page.url.endswith('/mundara/how-mundara-knows#twin')
                             page.go_back()
                             assert page.url.endswith('/mundara/uk/banking')

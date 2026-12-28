@@ -389,7 +389,9 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert atlas.evaluate('i=>i.decode().then(()=>i.naturalWidth>0)')
                     coverage=page.locator('.atlas-intro')
                     assert coverage.count()==1
-                    assert page.locator('.atlas-map-links').get_by_role('link',name='How Groe knows').is_visible()
+                    assert page.get_by_role('navigation',name='Primary',exact=True).get_by_role('link',name='Explained',exact=True).is_visible()
+                    assert page.locator('.p8-utility').count()==0
+                    assert page.get_by_role('heading',name='Insight Atlas',level=1).count()==1
                     assert page.locator('.atlas-map-links').get_by_role('link',name='Compare enterprises').is_visible()
                     box=atlas.bounding_box()
                     coverage_box=coverage.bounding_box()
@@ -401,6 +403,8 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     if width>=1050:
                         desk=page.locator('.p54-desk').bounding_box()
                         assert box['width']>desk['width']>=260,(width,box,desk)
+                        layout=page.locator('.p64-atlas-layout').bounding_box()
+                        assert box['width']>=layout['width']*.63,(width,box,layout)
                         assert box['x']+box['width']<desk['x']
                     hotspots=[h.bounding_box() for h in page.locator('.p54-map-labels a').all()]
                     for i,hot in enumerate(hotspots):

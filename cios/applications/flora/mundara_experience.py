@@ -199,7 +199,7 @@ def navigation(headers):
 def _document(title, body, current, *, warm=False, growth_url=''):
     from . import mundara_editorial, mundara_p54, mundara_atlas, mundara_p8
 
-    links = (('/', 'Insight Atlas'), (ROOT, 'Explore'))
+    links = (('/', 'Insight Atlas'), (ROOT, 'Explore'), (mundara_atlas.METHOD, 'Explained'))
     if signed_in():
         links += ((mundara_atlas.PERSONAL, 'My Atlas'),)
     if growth_url or commercial_navigation():
@@ -218,7 +218,7 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="application-name" content="Groe"><meta name="description" content="Groe — Insight. Investment. Sales."><meta property="og:site_name" content="Groe"><title>{e(title)} · Groe</title>
     <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}{mundara_atlas.STYLE}{mundara_p8.STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
-    <header class="mast"><a class="brand" href="/"><span class="p8-mark" aria-hidden="true"></span>groe</a><span class="brand-strap">Insight. Investment. Sales.</span>{primary}{access}
+    <header class="mast"><a class="brand" href="/" aria-label="groe">gr<span class="p8-mark" aria-hidden="true"></span>e</a><span class="brand-strap">Insight. Investment. Sales.</span>{primary}{access}
     </header><div class="frame">{body}</div>{navigation_status}{p5_script}</body></html>"""
 
 
