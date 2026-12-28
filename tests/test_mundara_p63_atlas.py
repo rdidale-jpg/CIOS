@@ -144,3 +144,18 @@ def test_p72_full_history_comparison_still_requires_git(monkeypatch):
     monkeypatch.setattr(subprocess, 'check_output', lambda *a, **k: b'wrong predecessor')
     with pytest.raises(AssertionError):
         p72_brand_predecessor(root, path, current)
+
+def test_p8_unpositioned_industry_and_eligible_date():
+    from datetime import date
+    from cios.applications.flora import mundara_p54 as p54, mundara_p8
+    html = p54.atlas({'banking':'Banking','future':'Future sector'}, {'banking':None,'future':None}, None,
+                     lambda key: '/?industry='+key, intro='<section>Coverage</section>',
+                     counts={'banking':(3,1),'future':(2,0)},dates={'banking':date(2026,1,13)})
+    assert 'p8-atlas' in html
+    assert '13 Jan 2026 disclosure' in html
+    assert 'No dated disclosure' in html
+    assert 'Other industries' in html and 'Future sector' in html
+    assert html.count('class="p54-map-pin"') == 1
+    assert 'Public / Free' in mundara_p8.account(False)
+    assert 'Signed in' in mundara_p8.account(True)
+    assert 'Associate' not in mundara_p8.account(True)

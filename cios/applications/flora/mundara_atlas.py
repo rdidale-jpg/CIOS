@@ -193,6 +193,7 @@ class World:
     explored: frozenset
     map_counts: dict = field(default_factory=dict)
     links: str = ""
+    map_dates: dict = field(default_factory=dict)
 
 
 def world(names, targets, *, selected=None, headers=None):
@@ -212,9 +213,11 @@ def world(names, targets, *, selected=None, headers=None):
                 if state and state.enabled else '')
     cards, desk, changes = [], [], []
     map_counts = {}
+    map_dates = {}
     for key, art, route, entries, newest in parts:
         available, depths = coverage.summary(entries)
         map_counts[key] = (available, depths["Detailed"])
+        map_dates[key] = newest[0] if newest else None
         if selected and key != selected:
             continue
         marker = ('<span class="atlas-pill">Explored</span>' if route in visited else
@@ -240,8 +243,8 @@ def world(names, targets, *, selected=None, headers=None):
         breakdown = (f'{depths["Detailed"]} detailed · {depths["Focused"]} focused'
                      + (f' · {depths["Depth unassessed"]} depth unassessed' if depths['Depth unassessed'] else ''))
         directory = native_url(route, 'landscape', 'enterprises')
-        desk.append(f'<article class="atlas-desk-row"><h3>{x._link(route,names[key])}</h3>'
-                    f'<p>{short}</p></article>')
+        desk.append((newest[0] if newest else date.min, f'<article class="atlas-desk-row"><h3>{x._link(route,names[key])}</h3>'
+                    f'<p>{short}</p></article>'))
         reading_items = []
         for reading in sorted((r for r in entries if r.available), key=lambda r:r.label.casefold()):
             d = coverage.for_reading(reading)
@@ -266,13 +269,13 @@ def world(names, targets, *, selected=None, headers=None):
              +x._link('/mundara/compare','Compare enterprises')+'</p>'
              + ('<p class="atlas-map-links">'+progress+'</p>' if progress else ''))
     desk = ('<section class="atlas-discovery-desk"><h2>Latest intelligence by ecosystem</h2>'
-            '<p class="atlas-note">Dated eligible disclosures, not live news or newly generated analysis.</p>'+''.join(desk)+'</section>')
+            '<p class="atlas-note">Dated eligible disclosures, not live news or newly generated analysis.</p>'+''.join(markup for _when,markup in sorted(desk,key=lambda item:item[0],reverse=True))+'</section>')
     cards = ('<section class="atlas-world" id="intelligence-world"><h2>Explore the intelligence world</h2>'
              '<p>Profiles include enterprises and ecosystem organisations with selected evidence. Detailed means evidence across at least three topics, including economics or operations; it does not mean the profile is complete. Focused means fewer topics; unassessed means depth could not be classified.</p>'
              '<div class="atlas-grid">'+''.join(cards)+'</div><h3>Documented changes</h3>'
              + ('<ul>'+''.join(dict.fromkeys(changes))+'</ul>' if changes else '<p>No eligible explicit restatement in these selected statement histories.</p>')
              + '<p class="atlas-note">A new date is not proof of a material change. Change-event history and materiality are not yet assessed across all profiles.</p></section>')
-    return World(intro, desk, cards, explored, map_counts, links)
+    return World(intro, desk, cards, explored, map_counts, links, map_dates)
 
 
 def owner_summary():
@@ -333,11 +336,11 @@ def method():
         ('Insight engines','Existing operating mechanisms, economics, external forces, scoped comparison and evidence-conditioned investigation make the intelligence explorable.'),
         ('Published intelligence','Public profiles disclose eligible material and dates. Private workspace decisions, candidates and commercial pursuits remain separately authorised.'),
     )
-    arts=('warm-banking','aviation','warm-government','warm-technology','energy','warm-telecom')
-    cards=''.join(f'<article class="atlas-stage">'+x.mundara_p51.image(art,'Conceptual illustration')+f'<h3>{e(t)}</h3><p>{e(v)}</p></article>' for (t,v),art in zip(stages,arts))
+    from . import mundara_p8
+    cards=''.join(f'<article class="atlas-stage"><h3>{e(t)}</h3><p>{e(v)}</p></article>' for t,v in stages)
     body=('<main id="content" class="warm-panel atlas-method" tabindex="-1"><p class="kicker">Groe · Transparency</p>'
-          '<h1>How Groe knows</h1>'+x._art('home')+'<p>Follow the chain from original disclosure to a usable business reading. '
-          'A beautiful view is not evidence in itself.</p><div class="atlas-process">'+cards+'</div>'
+          '<h1>How Groe knows</h1><p>Explore the models behind the intelligence. Use your browser Back control to return to your previous reading. Follow the chain from original disclosure to a usable business reading. '
+          'A beautiful view is not evidence in itself.</p>'+mundara_p8.illustrations()+'<h2>How evidence moves</h2><div class="atlas-process">'+cards+'</div>'
           '<h2>Explore available profiles</h2><div class="atlas-grid">'
           +''.join(f'<article class="atlas-stage"><h3>{x._link(url,label)}</h3><p>{e(note)}</p></article>' for url,label,note in (
               (x.ROOT+'?topic=economy','UK economy','Official output and contextual partitions; boundaries and units matter.'),
@@ -353,7 +356,7 @@ def method():
           'See the evidence details on each reading for source revision, reporting scope and dates.</p>'
           '<h2>Ask a question or flag a correction</h2><p>Ask Groe currently routes supported questions to the existing private research review workflow. '
           'No live AI answers are being generated. Use the beta feedback form to send a correction to the product owner; please do not include confidential material.</p>'
-          +(x._link(PERSONAL,'My Atlas and beta feedback') if x.signed_in() else 'Sign in to send feedback.')+' · '+x._link('/','Return to Insight Atlas')+'</main>')
+          +(x._link(PERSONAL,'My Atlas and beta feedback') if x.signed_in() else 'Sign in to send feedback.')+' · '+x._link('/','Return to Insight Atlas')+mundara_p8.membership()+'</main>')
     return x._document('How Groe knows',body,METHOD,warm=True)
 
 

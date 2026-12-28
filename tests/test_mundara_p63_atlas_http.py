@@ -198,7 +198,7 @@ def test_groe_screen_brand_without_route_or_entitlement_change(native_server):
         assert b'<meta name="application-name" content="Groe">' in body, path
         assert b'<meta property="og:site_name" content="Groe">' in body, path
         assert re.search(rb'<title>[^<]+ \xc2\xb7 Groe</title>',body), path
-        assert b'<a class="brand" href="/">groe</a>' in body and b'Insight. Investment. Sales.' in body, path
+        assert b'<a class="brand" href="/"><span class="p8-mark" aria-hidden="true"></span>groe</a>' in body and b'Insight. Investment. Sales.' in body, path
         assert b'Welcome to Mundara' not in body and b'Ask Mundara</' not in body, path
         assert b'href="/mundara/uk"' in body, path
     # Native fixture deliberately has no usable security store. Test the local
@@ -212,3 +212,25 @@ def test_groe_screen_brand_without_route_or_entitlement_change(native_server):
     assert 'action="/auth/sign-in"' in welcome and 'name="csrf"' in welcome
     assert native_server('/mundara/my-atlas')[0]==403
     assert native_server('/mundara/workspace/growth?view=pursue')[0]==403
+
+def test_p8_native_explainability_and_assets(native_server):
+    from cios.applications.flora import mundara_p8
+    status, body = native_server(atlas.METHOD)
+    assert status == 200
+    assert body.count(b'data-p8-model=') == 6
+    for key, *_ in mundara_p8.TOPICS:
+        assert ('id="'+key+'"').encode() in body
+        assert ('href="#'+key+'"').encode() in body
+        status, raw = native_server('/mundara/art/p8-'+key)
+        assert status == 200 and raw[:4] == b'RIFF' and raw[8:12] == b'WEBP'
+    assert b'Public / Free' in body and b'paid tiers and subscription checkout are not enabled' in body
+    assert native_server('/mundara/art/p8-atlas')[1][8:12] == b'WEBP'
+    for route, key in (('/', 'twin'), ('/mundara/uk?topic=economy','economy'),
+                       ('/mundara/uk/banking?view=inside','enterprise'),
+                       ('/mundara/uk/aviation?view=forces','forces'),('/mundara/compare','evidence')):
+        status, body = native_server(route)
+        assert status == 200
+        assert ('href="'+atlas.METHOD+'#'+key+'">Explainability</a>').encode() in body
+        assert b'Public / Free' in body
+    assert native_server('/mundara/my-atlas')[0] == 403
+    assert native_server('/mundara/art/p8-unknown')[0] == 403

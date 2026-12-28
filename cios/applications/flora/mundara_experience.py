@@ -197,7 +197,7 @@ def navigation(headers):
 
 
 def _document(title, body, current, *, warm=False, growth_url=''):
-    from . import mundara_editorial, mundara_p54, mundara_atlas
+    from . import mundara_editorial, mundara_p54, mundara_atlas, mundara_p8
 
     links = (('/', 'Insight Atlas'), (ROOT, 'Explore'))
     if signed_in():
@@ -212,11 +212,13 @@ def _document(title, body, current, *, warm=False, growth_url=''):
     p5_script = mundara_p5.SCRIPT + (mundara_p54.SCRIPT if 'p54-' in body else '') if p5_style else ''
     navigation_status = mundara_p5.navigation_status() if 'id="p5-context"' in body else ''
     free = not signed_in() and not growth_url
+    body = mundara_p8.utility(body, current)
+    access = mundara_p8.account(signed_in())
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="application-name" content="Groe"><meta name="description" content="Groe — Insight. Investment. Sales."><meta property="og:site_name" content="Groe"><title>{e(title)} · Groe</title>
-    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}{mundara_atlas.STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
-    <header class="mast"><a class="brand" href="/">groe</a><span class="brand-strap">Insight. Investment. Sales.</span>{primary}
+    <style>{STYLE}{warm_style}{mundara_free.STYLE + mundara_editorial.STYLE if free else ''}{mundara_editorial.P41_STYLE}{mundara_editorial.P43_STYLE if free else ''}{p5_style}{mundara_atlas.STYLE}{mundara_p8.STYLE}</style></head><body{' class="free-surface"' if free else ''}><a class="skip" href="#content">Skip to intelligence</a>
+    <header class="mast"><a class="brand" href="/"><span class="p8-mark" aria-hidden="true"></span>groe</a><span class="brand-strap">Insight. Investment. Sales.</span>{primary}{access}
     </header><div class="frame">{body}</div>{navigation_status}{p5_script}</body></html>"""
 
 

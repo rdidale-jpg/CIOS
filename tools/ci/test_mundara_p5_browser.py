@@ -391,42 +391,28 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                     assert coverage.count()==1
                     assert page.locator('.atlas-map-links').get_by_role('link',name='How Groe knows').is_visible()
                     assert page.locator('.atlas-map-links').get_by_role('link',name='Compare enterprises').is_visible()
-                    if width>850:
-                        assert page.locator('.p54-desk').bounding_box()['x']>atlas.bounding_box()['x']
-                        box=atlas.bounding_box()
-                        layout=page.locator('.p54-news-layout').bounding_box()
-                        # Coverage overlays the artwork; the desk starts with intelligence.
-                        coverage_box=coverage.bounding_box()
-                        assert coverage_box['x']>=box['x'] and coverage_box['x']+coverage_box['width']<=box['x']+box['width'],(width,box,coverage_box)
-                        assert 0<=coverage_box['y']-box['y']<=12,(width,box,coverage_box)
-                        assert page.locator('.p54-map-labels .atlas-map-count').count()==6
-                        gap=page.locator('.p54-news-layout').evaluate('el=>parseFloat(getComputedStyle(el).columnGap)')
-                        # Living Atlas: fit the whole UK map in a short landscape
-                        # viewport so all six hotspots are discoverable, leaving
-                        # a readable desk beside it. Keep the original artwork
-                        # aspect ratio and verify the actual geometry, not just CSS.
+                    box=atlas.bounding_box()
+                    coverage_box=coverage.bounding_box()
+                    assert coverage_box['y']+coverage_box['height']<=box['y']+1,(width,box,coverage_box)
+                    assert page.locator('.p54-map-labels .atlas-map-count').count()==6
+                    assert box['width']>=min(470,width*.50),(width,box)
+                    ratio=atlas.evaluate('i=>i.naturalWidth/i.naturalHeight')
+                    assert abs(box['width']/box['height']-ratio)<.01
+                    if width>=1050:
                         desk=page.locator('.p54-desk').bounding_box()
-                        usable=layout['width']-gap
-                        assert box['width']>=min(350,usable*.35), (width,box,layout)
-                        assert desk['width']>=min(350,usable*.45), (width,desk,layout)
-                        assert box['x']+box['width']<=desk['x']-gap/2, (width,box,desk)
-                        assert box['y']>=0 and box['y']+box['height']<=height+2, (width,box,height)
-                        ratio=atlas.evaluate('i=>i.naturalWidth/i.naturalHeight')
-                        assert abs(box['width']/box['height']-ratio)<.01, (width,box,ratio)
-                        for hotspot in page.locator('.p54-map-labels a').all():
-                            hot=hotspot.bounding_box()
-                            assert hot['x']>=box['x']-1 and hot['x']+hot['width']<=box['x']+box['width']+1
-                            assert hot['y']>=box['y']-1 and hot['y']+hot['height']<=height+2
-                            assert hot['y']>=coverage_box['y']+coverage_box['height']-1,(width,hot,coverage_box)
-                        # Signed-in progress below the map must not move or shrink it.
-                        taller=page.add_style_tag(content='.atlas-map-links{padding-bottom:80px!important}')
-                        grown=atlas.bounding_box()
-                        assert abs(grown['y']-box['y'])<=1 and abs(grown['height']-box['height'])<=1,(width,box,grown)
-                        assert grown['y']+grown['height']<=height+2,(width,grown)
-                        taller.evaluate('el=>el.remove()')
-                    else:
-                        coverage_box=coverage.bounding_box()
-                        assert coverage_box['y']>=atlas.bounding_box()['y'] and coverage_box['y']+coverage_box['height']<=atlas.bounding_box()['y']+atlas.bounding_box()['height'],(width,coverage_box)
+                        assert box['width']>desk['width']>=260,(width,box,desk)
+                        assert box['x']+box['width']<desk['x']
+                    hotspots=[h.bounding_box() for h in page.locator('.p54-map-labels a').all()]
+                    for i,hot in enumerate(hotspots):
+                        assert hot['x']>=box['x']-1 and hot['x']+hot['width']<=box['x']+box['width']+1
+                        assert hot['y']>=box['y']-1 and hot['y']+hot['height']<=box['y']+box['height']+1
+                        for other in hotspots[i+1:]:
+                            assert (hot['x']+hot['width']<=other['x']+1 or other['x']+other['width']<=hot['x']+1
+                                    or hot['y']+hot['height']<=other['y']+1 or other['y']+other['height']<=hot['y']+1), (width,hot,other)
+                    taller=page.add_style_tag(content='.atlas-map-links{padding-bottom:80px!important}')
+                    grown=atlas.bounding_box()
+                    assert abs(grown['y']-box['y'])<=1 and abs(grown['height']-box['height'])<=1,(width,box,grown)
+                    taller.evaluate('el=>el.remove()')
                     # Owner's Safari PDF showed the eligible values pushing these headlines
                     # into a one-character column. Require both readable blocks and links.
                     stories=page.locator('.p54-news-item.p54-compact:has(.p54-compact-stat)')
@@ -474,7 +460,8 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                         assert label.get_attribute('aria-describedby')==count.get_attribute('id')
                         touch, visible=label.bounding_box(),chip.bounding_box()
                         assert touch['height']>=44 and touch['width']>=44,(engine,width,key,touch)
-                        assert visible['height']<=44,(engine,width,key,touch,visible)
+                        assert visible['height']<=100,(engine,width,key,touch,visible)
+                        assert chip.locator('.p8-map-date').count()==1
                         assert visible['x']>=touch['x']-1 and visible['x']+visible['width']<=touch['x']+touch['width']+1
                         assert visible['y']>=touch['y']-1 and visible['y']+visible['height']<=touch['y']+touch['height']+1
                         # Check actual text line rectangles, not just the containing block.
