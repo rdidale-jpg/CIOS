@@ -1,0 +1,3130 @@
+{
+  "run_index": 13,
+  "date": "2026-12-28",
+  "strand": "Octopus",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D13-OCT-01",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_overview",
+          "location": "Company status, accounts, nature of business (SIC)"
+        },
+        {
+          "source_id": "D13-OCT-S-group_overview",
+          "location": "Company status, accounts, nature of business (SIC)"
+        },
+        {
+          "source_id": "D13-OCT-S-kraken_overview",
+          "location": "Company status, nature of business (SIC)"
+        },
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p27, 29–30 Notes 1,2.1–2.3"
+        }
+      ],
+      "observation": "OEL is a GB energy supply legal company, registered SIC 35140 and 35230. OEGL is the global investment/operating group, registered SIC 64205; Kraken Technologies Ltd SIC 62012. OEL FY25 is individual-company FRS 101, not consolidated subsidiary-group results, exempt under Companies Act s400.",
+      "reporting_period": "register 2026-12-28; accounts as at 2025-04-30",
+      "scope": "OEL 09263424 vs OEGL 09718624; Kraken Technologies Ltd 12014731",
+      "metrics": [],
+      "limitations": "Registered SIC describes legal entity filings, not GVA, actual income composition or complete ecosystem roles. OEL and OEGL figures overlap; retain separate perimeters.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Dated holding → operating entity tree with separate statutory SIC and role tags; show no aggregate from nested rows.",
+        "explanatory_wording": "OEL is a GB energy supply legal company, registered SIC 35140 and 35230. OEGL is the global investment/operating group, registered SIC 64205; Kraken Technologies Ltd SIC 62012. OEL FY25 is individual-company FRS 101, not consolidated subsidiary-group results, exempt under Companies Act s400.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-01",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_overview",
+          "identity": "DOT13-S-bf76f5844990ec46624d",
+          "exact_locator": "Company status, accounts, nature of business (SIC)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-group_overview",
+          "identity": "DOT13-S-3eb739e23fbdd3cfdc7a",
+          "exact_locator": "Company status, accounts, nature of business (SIC)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-kraken_overview",
+          "identity": "DOT13-S-dd2fcf41e860a85d0a7a",
+          "exact_locator": "Company status, nature of business (SIC)",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p27, 29–30 Notes 1,2.1–2.3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Registered SIC describes legal entity filings, not GVA, actual income composition or complete ecosystem roles. OEL and OEGL figures overlap; retain separate perimeters.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Dated holding → operating entity tree with separate statutory SIC and role tags; show no aggregate from nested rows.",
+        "explanatory_wording": "OEL is a GB energy supply legal company, registered SIC 35140 and 35230. OEGL is the global investment/operating group, registered SIC 64205; Kraken Technologies Ltd SIC 62012. OEL FY25 is individual-company FRS 101, not consolidated subsidiary-group results, exempt under Companies Act s400.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-02",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-group_psc",
+          "location": "Active Topco and ceased Holdco entries"
+        },
+        {
+          "source_id": "D13-OCT-S-topco_psc",
+          "location": "Active Octopus Energy Holdco Ltd entry, notified 11 Jun 2026"
+        },
+        {
+          "source_id": "D13-OCT-S-retail_psc",
+          "location": "Active OEGL entry"
+        }
+      ],
+      "observation": "Octopus Energy Topco Ltd (16982052) became OEGL’s registrable controller on 12 June 2026 with ≥75% shares/votes and director appointment control. Topco itself lists Octopus Energy Holdco Ltd (09718990) at >25–50% shares/votes from 11 June 2026. OEL lists OEGL as its controller since 6 April 2016.",
+      "reporting_period": "effective 2026-06-11/12, snapshot 2026-12-28",
+      "scope": "Current disclosed formal control chain, not exact beneficial stakes",
+      "metrics": [],
+      "limitations": "PSC thresholds do not establish exact cap table, direct-vs-indirect holdings or investor economics. FY25 owner mix is historical. Do not project unchanged FY25 shares into new Topco.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Dated control relationship diagram; range labels, no ownership pie.",
+        "explanatory_wording": "Octopus Energy Topco Ltd (16982052) became OEGL’s registrable controller on 12 June 2026 with ≥75% shares/votes and director appointment control. Topco itself lists Octopus Energy Holdco Ltd (09718990) at >25–50% shares/votes from 11 June 2026. OEL lists OEGL as its controller since 6 April 2016.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-02",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-group_psc",
+          "identity": "DOT13-S-6475ec65aaee8e76e934",
+          "exact_locator": "Active Topco and ceased Holdco entries",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-topco_psc",
+          "identity": "DOT13-S-ea9a1e823b3f921c0101",
+          "exact_locator": "Active Octopus Energy Holdco Ltd entry, notified 11 Jun 2026",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-retail_psc",
+          "identity": "DOT13-S-95055e6a72c15c2bf9e2",
+          "exact_locator": "Active OEGL entry",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "PSC thresholds do not establish exact cap table, direct-vs-indirect holdings or investor economics. FY25 owner mix is historical. Do not project unchanged FY25 shares into new Topco.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Dated control relationship diagram; range labels, no ownership pie.",
+        "explanatory_wording": "Octopus Energy Topco Ltd (16982052) became OEGL’s registrable controller on 12 June 2026 with ≥75% shares/votes and director appointment control. Topco itself lists Octopus Energy Holdco Ltd (09718990) at >25–50% shares/votes from 11 June 2026. OEL lists OEGL as its controller since 6 April 2016.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-03",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-kraken_psc",
+          "location": "Current active statement; historic OEGL/Kraken Holdco/Topco entities and exact transitions"
+        },
+        {
+          "source_id": "D13-OCT-S-kraken_overview",
+          "location": "Companies House legal identity/status"
+        },
+        {
+          "source_id": "D13-OCT-S-otpp",
+          "location": "Investment activity bullet on Kraken spin-out financing"
+        }
+      ],
+      "observation": "The prior OEGL registrable PSC ceased 9 Jan 2026, Kraken Holdco Ltd then ceased 12 Jun, and the brief Topco control ended 17 Jun 2026. Current Kraken register states no registrable person/relevant legal entity; Ontario Teachers disclosed participation in financing supporting the spin-out. Restrict any current Kraken ownership edge to these registered events.",
+      "reporting_period": "2026-01-09, 2026-06-12, 2026-06-17; snapshot 2026-12-28",
+      "scope": "Kraken Technologies Ltd UK entity only; investor corroboration at 2026-06-30",
+      "metrics": [],
+      "limitations": "Clean source establishes PSC cessation, not complete asset transfer or consolidated post-demerger financial perimeter. Exact legal demerger date/cap table in held Origin annual separately. No claim that all Kraken operations ceased dependence on Octopus.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Milestone timeline Jan–June 2026, PSC transitions not ownership percentages.",
+        "explanatory_wording": "The prior OEGL registrable PSC ceased 9 Jan 2026, Kraken Holdco Ltd then ceased 12 Jun, and the brief Topco control ended 17 Jun 2026. Current Kraken register states no registrable person/relevant legal entity; Ontario Teachers disclosed participation in financing supporting the spin-out. Restrict any current Kraken ownership edge to these registered events.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT04",
+        "EN04-OCT05",
+        "p59-octopus-energy"
+      ],
+      "canonical_measure_key": "D13-OCT-03",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-kraken_psc",
+          "identity": "DOT13-S-99f41435e35f2ede6cee",
+          "exact_locator": "Current active statement; historic OEGL/Kraken Holdco/Topco entities and exact transitions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-kraken_overview",
+          "identity": "DOT13-S-dd2fcf41e860a85d0a7a",
+          "exact_locator": "Companies House legal identity/status",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-otpp",
+          "identity": "DOT13-S-7345809d7e4cebdbb2c5",
+          "exact_locator": "Investment activity bullet on Kraken spin-out financing",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Clean source establishes PSC cessation, not complete asset transfer or consolidated post-demerger financial perimeter. Exact legal demerger date/cap table in held Origin annual separately. No claim that all Kraken operations ceased dependence on Octopus.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Milestone timeline Jan–June 2026, PSC transitions not ownership percentages.",
+        "explanatory_wording": "The prior OEGL registrable PSC ceased 9 Jan 2026, Kraken Holdco Ltd then ceased 12 Jun, and the brief Topco control ended 17 Jun 2026. Current Kraken register states no registrable person/relevant legal entity; Ontario Teachers disclosed participation in financing supporting the spin-out. Restrict any current Kraken ownership edge to these registered events.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-04",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "identity and legal/reporting perimeter",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p46 Note 23; p3, p6 future developments"
+        },
+        {
+          "source_id": "D13-OCT-S-bulb_psc",
+          "location": "Former and current PSC entries"
+        },
+        {
+          "source_id": "D13-OCT-S-bulb_overview",
+          "location": "Company overview"
+        }
+      ],
+      "observation": "OEL acquired 100% of OEOL on 30 Sep 2024 for £349.5m. FY25 report planned a hive-up of Bulb retail business into OEL. CH shows OEL ceased as registrable controller on 30 Apr 2026 and OEGL then became controller.",
+      "reporting_period": "2024-09-30 acquisition; FY25; 2026-04-30 PSC change",
+      "scope": "Octopus Energy Operations Ltd (14415312), former Bulb UK Operations; OEL parent at FY25",
+      "metrics": [
+        {
+          "name": "cash consideration",
+          "value": 349.5,
+          "unit": "GBP million",
+          "basis": "historic 2024 related-entity acquisition"
+        }
+      ],
+      "limitations": "No clean completed hive-up customer-transfer date or operating status verified; control change is not proof of supply licence/customer transfer completion. Do not sum related entity sale as economic production.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Dated entity/acquisition timeline, planned hive-up flagged unresolved.",
+        "explanatory_wording": "OEL acquired 100% of OEOL on 30 Sep 2024 for £349.5m. FY25 report planned a hive-up of Bulb retail business into OEL. CH shows OEL ceased as registrable controller on 30 Apr 2026 and OEGL then became controller.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-04",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p46 Note 23; p3, p6 future developments",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-bulb_psc",
+          "identity": "DOT13-S-79c168b140a4b0f22c36",
+          "exact_locator": "Former and current PSC entries",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-bulb_overview",
+          "identity": "DOT13-S-5a885c224fef1220feda",
+          "exact_locator": "Company overview",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No clean completed hive-up customer-transfer date or operating status verified; control change is not proof of supply licence/customer transfer completion. Do not sum related entity sale as economic production.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Dated entity/acquisition timeline, planned hive-up flagged unresolved.",
+        "explanatory_wording": "OEL acquired 100% of OEOL on 30 Sep 2024 for £349.5m. FY25 report planned a hive-up of Bulb retail business into OEL. CH shows OEL ceased as registrable controller on 30 Apr 2026 and OEGL then became controller.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-05",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p25 statement of profit and loss; p29–30 accounting basis and Note 2.3"
+        }
+      ],
+      "observation": "OEL statutory turnover £9,722.0m/£7,972.7m; cost of sales £8,905.4m/£7,291.3m; gross profit £816.6m/£681.4m; administration £593.3m/£497.8m; operating profit £223.3m/£183.6m; profit after tax £171.8m/£156.1m.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "turnover",
+          "value": [
+            9722.0,
+            7972.7
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "cost of sales non-negative expense magnitude",
+          "value": [
+            8905.4,
+            7291.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "gross profit",
+          "value": [
+            816.6,
+            681.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "admin cost magnitude",
+          "value": [
+            593.3,
+            497.8
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "operating profit",
+          "value": [
+            223.3,
+            183.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "net profit",
+          "value": [
+            171.8,
+            156.1
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        }
+      ],
+      "limitations": "FY24 restated FRS101. FY25 turnover less cost of sales exactly 816.6; gross profit less administration 223.3. UK OEL only, not Group or consolidated Ofgem CSS supply perimeter. No UK GVA.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Two-period separate income waterfall per legal entity, no double count with CSS or Group.",
+        "explanatory_wording": "OEL statutory turnover £9,722.0m/£7,972.7m; cost of sales £8,905.4m/£7,291.3m; gross profit £816.6m/£681.4m; administration £593.3m/£497.8m; operating profit £223.3m/£183.6m; profit after tax £171.8m/£156.1m.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-05",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p25 statement of profit and loss; p29–30 accounting basis and Note 2.3",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "FY24 restated FRS101. FY25 turnover less cost of sales exactly 816.6; gross profit less administration 223.3. UK OEL only, not Group or consolidated Ofgem CSS supply perimeter. No UK GVA.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Two-period separate income waterfall per legal entity, no double count with CSS or Group.",
+        "explanatory_wording": "OEL statutory turnover £9,722.0m/£7,972.7m; cost of sales £8,905.4m/£7,291.3m; gross profit £816.6m/£681.4m; administration £593.3m/£497.8m; operating profit £223.3m/£183.6m; profit after tax £171.8m/£156.1m.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "deduplication_note": "Standalone OEL FRS101 statutory statement includes new cost, gross, administration, PAT and comparative restatement; FY25 revenue/EBIT also in CSS as separate regulatory basis, count standalone bridge not duplicated legal anchors. FY24 standalone EBIT 183.6 vs CSS OEL 186.7 unreconciled.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-06",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p35 Note 4 revenue"
+        }
+      ],
+      "observation": "Revenue mix FY25/FY24: household electricity £5,674.7m/£4,643.4m, household gas £3,764.1m/£3,066.0m, commercial electricity £215.6m/£237.0m, commercial gas £15.3m/£12.9m, other £52.3m/£13.4m. Other FY25 revenue includes £45.4m metering-installation commission.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "domestic electricity",
+          "value": [
+            5674.7,
+            4643.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "domestic gas",
+          "value": [
+            3764.1,
+            3066
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "commercial electricity",
+          "value": [
+            215.6,
+            237
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "commercial gas",
+          "value": [
+            15.3,
+            12.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "other revenue",
+          "value": [
+            52.3,
+            13.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "meter installation commission",
+          "value": 45.4,
+          "unit": "GBP million",
+          "basis": "FY25 subset of other revenue"
+        }
+      ],
+      "limitations": "Five categories sum exactly to statutory turnover at source precision both periods. The CSS agent scope includes OEL+OEOL and may reallocate joint items. No addition of commission twice.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Revenue composition stacked bars of mutually exclusive statutory categories; tooltip commission subset.",
+        "explanatory_wording": "Revenue mix FY25/FY24: household electricity £5,674.7m/£4,643.4m, household gas £3,764.1m/£3,066.0m, commercial electricity £215.6m/£237.0m, commercial gas £15.3m/£12.9m, other £52.3m/£13.4m. Other FY25 revenue includes £45.4m metering-installation commission.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-06",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p35 Note 4 revenue",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Five categories sum exactly to statutory turnover at source precision both periods. The CSS agent scope includes OEL+OEOL and may reallocate joint items. No addition of commission twice.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Revenue composition stacked bars of mutually exclusive statutory categories; tooltip commission subset.",
+        "explanatory_wording": "Revenue mix FY25/FY24: household electricity £5,674.7m/£4,643.4m, household gas £3,764.1m/£3,066.0m, commercial electricity £215.6m/£237.0m, commercial gas £15.3m/£12.9m, other £52.3m/£13.4m. Other FY25 revenue includes £45.4m metering-installation commission.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-07",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p36 Note 5 operating expenses by function"
+        }
+      ],
+      "observation": "Three cost-of-sales categories: direct energy £4,249.4m/£4,160.9m, network transmission £2,338.5m/£1,540.9m, other direct £2,317.5m/£1,589.5m. FY25 marketing £107.6m, doubtful debt £237.3m, staff/consultancy £115.5m, amortisation £42.7m, depreciation £8m, general admin £48.7m, legal/professional £33.8m.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "direct energy",
+          "value": [
+            4249.4,
+            4160.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "network transmission",
+          "value": [
+            2338.5,
+            1540.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "other direct",
+          "value": [
+            2317.5,
+            1589.5
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "marketing",
+          "value": [
+            107.6,
+            56.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "doubtful debt charge",
+          "value": [
+            237.3,
+            234.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "staff and consultancy",
+          "value": [
+            115.5,
+            85.8
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "amortisation",
+          "value": [
+            42.7,
+            54.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "depreciation",
+          "value": [
+            8,
+            6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "general admin",
+          "value": [
+            48.7,
+            42.8
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "legal and professional",
+          "value": [
+            33.8,
+            18.1
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        }
+      ],
+      "limitations": "Statutory function of expense; network transmission cost is procurement/input expense, not network operator UK production or GVA. FY25 first three exactly £8,905.4m; remaining categories sum £593.6m vs £593.3m admin disclosed; published expense table total £9,499.0m vs p25 cost+admin £9,498.7m, £0.3m difference retained as unexplained rounding/classification. FY24 cost categories total £7,291.3m; expense table total £7,789.0m vs £7,789.1m statement.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Separate grouped expense categories; no closed waterfall until reconciliation of £0.3m difference.",
+        "explanatory_wording": "Three cost-of-sales categories: direct energy £4,249.4m/£4,160.9m, network transmission £2,338.5m/£1,540.9m, other direct £2,317.5m/£1,589.5m. FY25 marketing £107.6m, doubtful debt £237.3m, staff/consultancy £115.5m, amortisation £42.7m, depreciation £8m, general admin £48.7m, legal/professional £33.8m.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-07",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p36 Note 5 operating expenses by function",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Statutory function of expense; network transmission cost is procurement/input expense, not network operator UK production or GVA. FY25 first three exactly £8,905.4m; remaining categories sum £593.6m vs £593.3m admin disclosed; published expense table total £9,499.0m vs p25 cost+admin £9,498.7m, £0.3m difference retained as unexplained rounding/classification. FY24 cost categories total £7,291.3m; expense table total £7,789.0m vs £7,789.1m statement.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Separate grouped expense categories; no closed waterfall until reconciliation of £0.3m difference.",
+        "explanatory_wording": "Three cost-of-sales categories: direct energy £4,249.4m/£4,160.9m, network transmission £2,338.5m/£1,540.9m, other direct £2,317.5m/£1,589.5m. FY25 marketing £107.6m, doubtful debt £237.3m, staff/consultancy £115.5m, amortisation £42.7m, depreciation £8m, general admin £48.7m, legal/professional £33.8m.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-08",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p26 Balance sheet; p44 Note 18; p48 FRS transition table"
+        }
+      ],
+      "observation": "OEL reported ending cash £580.0m vs £328.1m; net assets £681.3m vs net liabilities £1.6m; current assets £3,171.2m vs £1,967.5m; current liabilities £3,480.2m vs £2,575.6m. Parent subscribed £500m in one ordinary share during FY25.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "cash stock",
+          "value": [
+            580,
+            328.1
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "net assets stock",
+          "value": [
+            681.3,
+            -1.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "current assets stock",
+          "value": [
+            3171.2,
+            1967.5
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "current liabilities magnitude",
+          "value": [
+            3480.2,
+            2575.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "parent share subscription",
+          "value": 500,
+          "unit": "GBP million",
+          "basis": "FY25 equity issue"
+        }
+      ],
+      "limitations": "P5 prose cites £321m net assets while p6, p26 and p48 agree £681.3m; record unresolved contradiction; use statutory p26 value as candidate with explicit warning. P5 states no outstanding intercompany loans while p45 Note 22 records £500m loan receivable; do not imply no balance or classify without reconciliation. Cash flow exemption p29 prevents standalone cash waterfall.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Statutory balance sheet stocks, separate contradiction badge and direct source drill-down; no ratio score.",
+        "explanatory_wording": "OEL reported ending cash £580.0m vs £328.1m; net assets £681.3m vs net liabilities £1.6m; current assets £3,171.2m vs £1,967.5m; current liabilities £3,480.2m vs £2,575.6m. Parent subscribed £500m in one ordinary share during FY25.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-08",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p26 Balance sheet; p44 Note 18; p48 FRS transition table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "P5 prose cites £321m net assets while p6, p26 and p48 agree £681.3m; record unresolved contradiction; use statutory p26 value as candidate with explicit warning. P5 states no outstanding intercompany loans while p45 Note 22 records £500m loan receivable; do not imply no balance or classify without reconciliation. Cash flow exemption p29 prevents standalone cash waterfall.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Statutory balance sheet stocks, separate contradiction badge and direct source drill-down; no ratio score.",
+        "explanatory_wording": "OEL reported ending cash £580.0m vs £328.1m; net assets £681.3m vs net liabilities £1.6m; current assets £3,171.2m vs £1,967.5m; current liabilities £3,480.2m vs £2,575.6m. Parent subscribed £500m in one ordinary share during FY25.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-09",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p47–48 Note 25 FRS 101 transition; p35 Note 3.2"
+        }
+      ],
+      "observation": "FRS102→FRS101 transition: FY24 equity £99.4m less £101.0m = −£1.6m. FY25 counterfactual FRS102 profit £198.0m reduced by £26.2m to reported £171.8m; FY25 equity £554.2m + £127.1m = £681.3m. IFRS16/IFRS9 lease/ECL effects are described; customer acquisition useful life increased three to five years, stated FY25 impact £17m.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "FY24 old equity",
+          "value": 99.4,
+          "unit": "GBP million",
+          "basis": "FRS102 previous basis"
+        },
+        {
+          "name": "FY24 equity transition adjustment",
+          "value": -101.0,
+          "unit": "GBP million",
+          "basis": "FRS101 transition"
+        },
+        {
+          "name": "FY25 counterfactual FRS102 profit",
+          "value": 198,
+          "unit": "GBP million",
+          "basis": "Note 25 comparison"
+        },
+        {
+          "name": "FY25 profit adjustment",
+          "value": -26.2,
+          "unit": "GBP million",
+          "basis": "FRS101 transition"
+        },
+        {
+          "name": "FY25 equity adjustment",
+          "value": 127.1,
+          "unit": "GBP million",
+          "basis": "FRS101 transition"
+        },
+        {
+          "name": "acquisition amortisation impact",
+          "value": 17,
+          "unit": "GBP million",
+          "basis": "reported amount; direction not assumed from prose"
+        }
+      ],
+      "limitations": "Do not compare unadjusted FY24 filings to FY25 without restatement; customer life accounting estimate updated prospectively, not realised retention improvement or cost saving.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Accounting bridge separately from operating trend; explicit comparative restatement.",
+        "explanatory_wording": "FRS102→FRS101 transition: FY24 equity £99.4m less £101.0m = −£1.6m. FY25 counterfactual FRS102 profit £198.0m reduced by £26.2m to reported £171.8m; FY25 equity £554.2m + £127.1m = £681.3m. IFRS16/IFRS9 lease/ECL effects are described; customer acquisition useful life increased three to five years, stated FY25 impact £17m.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-09",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p47–48 Note 25 FRS 101 transition; p35 Note 3.2",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not compare unadjusted FY24 filings to FY25 without restatement; customer life accounting estimate updated prospectively, not realised retention improvement or cost saving.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Accounting bridge separately from operating trend; explicit comparative restatement.",
+        "explanatory_wording": "FRS102→FRS101 transition: FY24 equity £99.4m less £101.0m = −£1.6m. FY25 counterfactual FRS102 profit £198.0m reduced by £26.2m to reported £171.8m; FY25 equity £554.2m + £127.1m = £681.3m. IFRS16/IFRS9 lease/ECL effects are described; customer acquisition useful life increased three to five years, stated FY25 impact £17m.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-10",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p41–42 Note 14 trade and other debtors; p5 financial review"
+        }
+      ],
+      "observation": "Trade debtors £1,846.6m/£1,596.9m; billed doubtful-debt provision £787.8m/£696.6m; unbilled provision £119.5m/£80.3m. FY25 overdue gross £931.4m, overdue provision £642.2m, overdue net £289.2m; FY25 bad debt charge reported 2.5% revenue vs 2.9%.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "trade debtors stock",
+          "value": [
+            1846.6,
+            1596.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "billed provision magnitude",
+          "value": [
+            787.8,
+            696.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "unbilled provision magnitude",
+          "value": [
+            119.5,
+            80.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "overdue gross",
+          "value": 931.4,
+          "unit": "GBP million",
+          "basis": "2025-04-30 ageing table"
+        },
+        {
+          "name": "overdue provision",
+          "value": 642.2,
+          "unit": "GBP million",
+          "basis": "2025-04-30 ageing table"
+        },
+        {
+          "name": "overdue net",
+          "value": 289.2,
+          "unit": "GBP million",
+          "basis": "2025-04-30 ageing table"
+        },
+        {
+          "name": "bad debt charge percent",
+          "value": [
+            2.5,
+            2.9
+          ],
+          "unit": "% of revenue",
+          "basis": "issuer reported rounded"
+        }
+      ],
+      "limitations": "Aged overdue is a subset, explicitly not a total IFRS9 ECL reconciliation. 931.4−642.2=289.2. Seasonally debit balance not overdue; charge flow vs allowance stock. Provisions include acquired Shell and Avro balances.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Credit-risk cohort chart limited to disclosed ageing table; separate ECL totals, not sum.",
+        "explanatory_wording": "Trade debtors £1,846.6m/£1,596.9m; billed doubtful-debt provision £787.8m/£696.6m; unbilled provision £119.5m/£80.3m. FY25 overdue gross £931.4m, overdue provision £642.2m, overdue net £289.2m; FY25 bad debt charge reported 2.5% revenue vs 2.9%.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-10",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p41–42 Note 14 trade and other debtors; p5 financial review",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Aged overdue is a subset, explicitly not a total IFRS9 ECL reconciliation. 931.4−642.2=289.2. Seasonally debit balance not overdue; charge flow vs allowance stock. Provisions include acquired Shell and Avro balances.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Credit-risk cohort chart limited to disclosed ageing table; separate ECL totals, not sum.",
+        "explanatory_wording": "Trade debtors £1,846.6m/£1,596.9m; billed doubtful-debt provision £787.8m/£696.6m; unbilled provision £119.5m/£80.3m. FY25 overdue gross £931.4m, overdue provision £642.2m, overdue net £289.2m; FY25 bad debt charge reported 2.5% revenue vs 2.9%.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-11",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "pp39,58 Note 4 revenue categories"
+        }
+      ],
+      "observation": "Consolidated revenue by flow: electricity £8,368.6m/£7,722.7m; gas £4,658.1m/£4,384.2m; licensing £101.9m/£81.0m; meter services £164.2m/£83.0m; leasing £133.5m/£59.4m; other services £222.1m/£71.6m; generation £34.4m/£31.0m. FY25 total £13,682.8m and FY24 £12,432.9m; exact notes permit revenue-type bridge.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Group Limited (09718624), consolidated IFRS global perimeter incl historical Kraken",
+      "metrics": [
+        {
+          "name": "electricity",
+          "value": [
+            8368.6,
+            7722.7
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "gas",
+          "value": [
+            4658.1,
+            4384.2
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "licensing",
+          "value": [
+            101.9,
+            81
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "metering",
+          "value": [
+            164.2,
+            83
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "leasing",
+          "value": [
+            133.5,
+            59.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "other services",
+          "value": [
+            222.1,
+            71.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "generation",
+          "value": [
+            34.4,
+            31
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        }
+      ],
+      "limitations": "New increment is exact revenue-source disaggregation, leasing and reconciliation. Prior EN04-OCT01/03 headline, metering and other services not counted separately. Global historic consolidated; seven categories sum 13,682.8 and 12,432.9. Do not add OEL or Kraken standalone.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Historic consolidated revenue composition (100% of each year), not UK GVA.",
+        "explanatory_wording": "Consolidated revenue by flow: electricity £8,368.6m/£7,722.7m; gas £4,658.1m/£4,384.2m; licensing £101.9m/£81.0m; meter services £164.2m/£83.0m; leasing £133.5m/£59.4m; other services £222.1m/£71.6m; generation £34.4m/£31.0m. FY25 total £13,682.8m and FY24 £12,432.9m; exact notes permit revenue-type bridge.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT01",
+        "EN04-OCT03",
+        "EN04-OCT04"
+      ],
+      "canonical_measure_key": "D13-OCT-11",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "pp39,58 Note 4 revenue categories",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "New increment is exact revenue-source disaggregation, leasing and reconciliation. Prior EN04-OCT01/03 headline, metering and other services not counted separately. Global historic consolidated; seven categories sum 13,682.8 and 12,432.9. Do not add OEL or Kraken standalone.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Historic consolidated revenue composition (100% of each year), not UK GVA.",
+        "explanatory_wording": "Consolidated revenue by flow: electricity £8,368.6m/£7,722.7m; gas £4,658.1m/£4,384.2m; licensing £101.9m/£81.0m; meter services £164.2m/£83.0m; leasing £133.5m/£59.4m; other services £222.1m/£71.6m; generation £34.4m/£31.0m. FY25 total £13,682.8m and FY24 £12,432.9m; exact notes permit revenue-type bridge.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "deduplication_note": "Exact original retained source family, new disaggregated revenue bridge; previously captured headline totals excluded from new count.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-12",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p83 adjusted performance measures / p39 IFRS P&L"
+        }
+      ],
+      "observation": "FY25 operating loss £352.1m + depreciation £115.9m + amortisation £143.2m = −£93.0m EBITDA. Adding WAMA £73.9m, EPG £70.3m, noncash changes £27.8m, other one-offs £11.0m gives £90.0m underlying. FY24 EBITDA £136.2m + WAMA £81.6m + other one-offs £72.5m = £290.3m underlying.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Group Limited (09718624), consolidated IFRS global perimeter incl historical Kraken",
+      "metrics": [
+        {
+          "name": "FY25 operating loss",
+          "value": -352.1,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY25 depreciation",
+          "value": 115.9,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY25 amortisation",
+          "value": 143.2,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY25 WAMA adjustment",
+          "value": 73.9,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY25 EPG adjustment",
+          "value": 70.3,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY25 accounting changes",
+          "value": 27.8,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY25 other adjustments",
+          "value": 11.0,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY24 WAMA adjustment",
+          "value": 81.6,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "FY24 other adjustment",
+          "value": 72.5,
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        }
+      ],
+      "limitations": "New exact bridge closes EN04-OCT01 incomplete adjustments; aggregate EBITDA endpoints retained, not counted as new separately. Management alternative performance measures, not statutory equivalents or cross-firm comparable without definition.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Two-period EBITDA bridge, show adjusted and unadjusted endpoints with sign.",
+        "explanatory_wording": "FY25 operating loss £352.1m + depreciation £115.9m + amortisation £143.2m = −£93.0m EBITDA. Adding WAMA £73.9m, EPG £70.3m, noncash changes £27.8m, other one-offs £11.0m gives £90.0m underlying. FY24 EBITDA £136.2m + WAMA £81.6m + other one-offs £72.5m = £290.3m underlying.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT01"
+      ],
+      "canonical_measure_key": "D13-OCT-12",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p83 adjusted performance measures / p39 IFRS P&L",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "New exact bridge closes EN04-OCT01 incomplete adjustments; aggregate EBITDA endpoints retained, not counted as new separately. Management alternative performance measures, not statutory equivalents or cross-firm comparable without definition.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Two-period EBITDA bridge, show adjusted and unadjusted endpoints with sign.",
+        "explanatory_wording": "FY25 operating loss £352.1m + depreciation £115.9m + amortisation £143.2m = −£93.0m EBITDA. Adding WAMA £73.9m, EPG £70.3m, noncash changes £27.8m, other one-offs £11.0m gives £90.0m underlying. FY24 EBITDA £136.2m + WAMA £81.6m + other one-offs £72.5m = £290.3m underlying.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "deduplication_note": "New APM adjustments and comparative bridge only; previously retained endpoints excluded.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-13",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and reconciliations",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p43 consolidated cash flow; p9 management commentary"
+        }
+      ],
+      "observation": "FY25 operating cash flow −£1,955.3m vs £227.6m includes £2,837.9m WAMA settlement. Investing −£834.2m vs −£337.9m; financing +£99.7m vs £625.7m. Total closing £1,512.4m comprises £1,434.8m unrestricted bank cash and £77.6m restricted, compared with £1,281.4m and £2,920.7m in FY24.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Group Limited (09718624), consolidated IFRS global perimeter incl historical Kraken",
+      "metrics": [
+        {
+          "name": "operating cash flow",
+          "value": [
+            -1955.3,
+            227.6
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "WAMA settlement",
+          "value": -2837.9,
+          "unit": "GBP million",
+          "basis": "FY25 cash payment included in operating flow"
+        },
+        {
+          "name": "investing cash flow",
+          "value": [
+            -834.2,
+            -337.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "financing cash flow",
+          "value": [
+            99.7,
+            625.7
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "bank cash",
+          "value": [
+            1434.8,
+            1281.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "restricted cash",
+          "value": [
+            77.6,
+            2920.7
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        }
+      ],
+      "limitations": "Cash stocks ≠ revenue. Net flow −2689.8 vs −2689.7 published change, £0.1m rounding. Restricted cash reduction −2843.1m not all operating liquidity loss. OEL no standalone cashflow statement.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Historic cash bridge with restricted/unrestricted labels and explicit rounding.",
+        "explanatory_wording": "FY25 operating cash flow −£1,955.3m vs £227.6m includes £2,837.9m WAMA settlement. Investing −£834.2m vs −£337.9m; financing +£99.7m vs £625.7m. Total closing £1,512.4m comprises £1,434.8m unrestricted bank cash and £77.6m restricted, compared with £1,281.4m and £2,920.7m in FY24.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT01"
+      ],
+      "canonical_measure_key": "D13-OCT-13",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p43 consolidated cash flow; p9 management commentary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Cash stocks ≠ revenue. Net flow −2689.8 vs −2689.7 published change, £0.1m rounding. Restricted cash reduction −2843.1m not all operating liquidity loss. OEL no standalone cashflow statement.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Historic cash bridge with restricted/unrestricted labels and explicit rounding.",
+        "explanatory_wording": "FY25 operating cash flow −£1,955.3m vs £227.6m includes £2,837.9m WAMA settlement. Investing −£834.2m vs −£337.9m; financing +£99.7m vs £625.7m. Total closing £1,512.4m comprises £1,434.8m unrestricted bank cash and £77.6m restricted, compared with £1,281.4m and £2,920.7m in FY24.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-14",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp3–6 strategic report and KPI footnote 3"
+        },
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p6 domestic UK paragraph"
+        },
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p46 acquisition note"
+        }
+      ],
+      "observation": "OEL customers 6.1m at FY25 vs 5.3m FY24; report excludes 1.3m Bulb customers in OEOL at FY25. Separate OEGL UK measure 7.6m retained EN04-OCT02; rounded sum 7.4m leaves 0.2m unreconciled; possible geographic/definition differences not assumed.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "OEL standalone GB retail customer count vs OEOL and OEGL UK disclosure",
+      "metrics": [
+        {
+          "name": "OEL customers",
+          "value": [
+            6.1,
+            5.3
+          ],
+          "unit": "million customers",
+          "basis": "OEL standalone FY25/FY24 as-at"
+        },
+        {
+          "name": "OEOL customers",
+          "value": 1.3,
+          "unit": "million customers",
+          "basis": "issuer OEL report p3 at FY25"
+        },
+        {
+          "name": "unreconciled rounded difference",
+          "value": 0.2,
+          "unit": "million customers",
+          "basis": "derived 7.6 minus (6.1+1.3); not a reported population"
+        }
+      ],
+      "limitations": "Do not substitute meter points or CSS market shares. 7.4 not a certified UK group total. Obtain entity-level current supply/customer bridge and definition after hive-up.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Side by side legal counts and group measure with unallocated gap; no merged account total.",
+        "explanatory_wording": "OEL customers 6.1m at FY25 vs 5.3m FY24; report excludes 1.3m Bulb customers in OEOL at FY25. Separate OEGL UK measure 7.6m retained EN04-OCT02; rounded sum 7.4m leaves 0.2m unreconciled; possible geographic/definition differences not assumed.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT02"
+      ],
+      "canonical_measure_key": "D13-OCT-14",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp3–6 strategic report and KPI footnote 3",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p6 domestic UK paragraph",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p46 acquisition note",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not substitute meter points or CSS market shares. 7.4 not a certified UK group total. Obtain entity-level current supply/customer bridge and definition after hive-up.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Side by side legal counts and group measure with unallocated gap; no merged account total.",
+        "explanatory_wording": "OEL customers 6.1m at FY25 vs 5.3m FY24; report excludes 1.3m Bulb customers in OEOL at FY25. Separate OEGL UK measure 7.6m retained EN04-OCT02; rounded sum 7.4m leaves 0.2m unreconciled; possible geographic/definition differences not assumed.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "deduplication_note": "Legal-scope OEL and OEOL customer bridge new; prior OEGL 7.6m headline only retained; gap 0.2m unresolved.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-15",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p46 Note 23"
+        },
+        {
+          "source_id": "D13-OCT-S-shell_migration",
+          "location": "28 March 2024 launch/completion statement"
+        }
+      ],
+      "observation": "OEL note says post-acquisition Shell retail hive-up moved all 1.2m customers into OEL licence by 30 Apr 2024; transferred net assets −£27.3m on predecessor accounting. Separate 28 Mar issuer announcement reports migration of 1.3m Shell customers in two months. Preserve 1.2m/1.3m variation without conflating.",
+      "reporting_period": "2023-11-30 to 2024-04-30",
+      "scope": "Former Shell Energy Retail Ltd (OEO2L) GB supply licence transfer into OEL",
+      "metrics": [
+        {
+          "name": "OEL legal-note migrated customers",
+          "value": 1.2,
+          "unit": "million customers",
+          "basis": "FY24 within-group licence transfer"
+        },
+        {
+          "name": "reported Shell migration customers",
+          "value": 1.3,
+          "unit": "million customers",
+          "basis": "issuer 2024-03-28 announcement"
+        },
+        {
+          "name": "transferred net assets",
+          "value": -27.3,
+          "unit": "GBP million",
+          "basis": "predecessor accounting, FY24 internal hive-up"
+        }
+      ],
+      "limitations": "Migration of accounts vs legal transfer populations/dates not fully reconciled, both historic; no claim that 1.3m new unique UK customers in FY25. Internal combination not acquisition-generated UK GVA.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Migration milestones and two scope-labeled populations, not exact shared number.",
+        "explanatory_wording": "OEL note says post-acquisition Shell retail hive-up moved all 1.2m customers into OEL licence by 30 Apr 2024; transferred net assets −£27.3m on predecessor accounting. Separate 28 Mar issuer announcement reports migration of 1.3m Shell customers in two months. Preserve 1.2m/1.3m variation without conflating.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-15",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p46 Note 23",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-shell_migration",
+          "identity": "DOT13-S-f3648b2e70484741f802",
+          "exact_locator": "28 March 2024 launch/completion statement",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Migration of accounts vs legal transfer populations/dates not fully reconciled, both historic; no claim that 1.3m new unique UK customers in FY25. Internal combination not acquisition-generated UK GVA.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Migration milestones and two scope-labeled populations, not exact shared number.",
+        "explanatory_wording": "OEL note says post-acquisition Shell retail hive-up moved all 1.2m customers into OEL licence by 30 Apr 2024; transferred net assets −£27.3m on predecessor accounting. Separate 28 Mar issuer announcement reports migration of 1.3m Shell customers in two months. Preserve 1.2m/1.3m variation without conflating.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-16",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp3–4 operating review; p8 stakeholder discussion"
+        }
+      ],
+      "observation": "Energy specialists provide consumer support; board tracks complaints, customer switching, CHI and NPS. Report says call waits under 1 minute and 300k+ new Trustpilot reviews during FY25. More than 90k financially struggling customers supported by Octo Assist in FY25.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "OEL service model; certain smart-flex measures combine OEL and OEOL",
+      "metrics": [
+        {
+          "name": "call wait",
+          "value": "<1",
+          "unit": "minute",
+          "basis": "issuer FY25 text; no distribution"
+        },
+        {
+          "name": "new Trustpilot reviews",
+          "value": ">300000",
+          "unit": "reviews",
+          "basis": "FY25 issuer statement"
+        },
+        {
+          "name": "customers supported",
+          "value": ">90000",
+          "unit": "customers",
+          "basis": "OEL FY25 hardship programme"
+        }
+      ],
+      "limitations": "Self-reported metrics; unknown full customer outcomes/denominators, no independent actual NPS supplied. Do not infer support quality score or count with later cumulative support.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Service process with evidence labels, discrete actuals; no customer satisfaction score.",
+        "explanatory_wording": "Energy specialists provide consumer support; board tracks complaints, customer switching, CHI and NPS. Report says call waits under 1 minute and 300k+ new Trustpilot reviews during FY25. More than 90k financially struggling customers supported by Octo Assist in FY25.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-16",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp3–4 operating review; p8 stakeholder discussion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Self-reported metrics; unknown full customer outcomes/denominators, no independent actual NPS supplied. Do not infer support quality score or count with later cumulative support.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Service process with evidence labels, discrete actuals; no customer satisfaction score.",
+        "explanatory_wording": "Energy specialists provide consumer support; board tracks complaints, customer switching, CHI and NPS. Report says call waits under 1 minute and 300k+ new Trustpilot reviews during FY25. More than 90k financially struggling customers supported by Octo Assist in FY25.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-17",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p4 smart tariff adoption bullets"
+        }
+      ],
+      "observation": "Intelligent Octopus Go had 278,000 EVs at FY25 vs 156,000 FY24; >100,000 customers using Agile and Tracker tariffs. Smart tariffs schedule device demand or daily price response. Prior 1.7GW managed capacity anchor already EN04-OCT02.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "OEL and OEOL, predominantly OEL",
+      "metrics": [
+        {
+          "name": "EVs on Intelligent Octopus Go",
+          "value": [
+            278000,
+            156000
+          ],
+          "unit": "vehicles",
+          "basis": "OEL+OEOL, end of year"
+        },
+        {
+          "name": "Agile/Tracker users",
+          "value": ">100000",
+          "unit": "customers",
+          "basis": "FY25 issuer statement"
+        }
+      ],
+      "limitations": "Vehicles not customers or meters; tariff adoption not realised energy/price savings, managed GW not generation. Exact no duplicate 1.7GW count.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two-period EV tariff adoption bars plus separately labeled Agile/Tracker users.",
+        "explanatory_wording": "Intelligent Octopus Go had 278,000 EVs at FY25 vs 156,000 FY24; >100,000 customers using Agile and Tracker tariffs. Smart tariffs schedule device demand or daily price response. Prior 1.7GW managed capacity anchor already EN04-OCT02.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT02"
+      ],
+      "canonical_measure_key": "D13-OCT-17",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p4 smart tariff adoption bullets",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Vehicles not customers or meters; tariff adoption not realised energy/price savings, managed GW not generation. Exact no duplicate 1.7GW count.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two-period EV tariff adoption bars plus separately labeled Agile/Tracker users.",
+        "explanatory_wording": "Intelligent Octopus Go had 278,000 EVs at FY25 vs 156,000 FY24; >100,000 customers using Agile and Tracker tariffs. Smart tariffs schedule device demand or daily price response. Prior 1.7GW managed capacity anchor already EN04-OCT02.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-18",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "functions/customer and service flows",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-business_hh",
+          "location": "Version 2.2, definitions, supply, meter and invoicing sections, termination clauses 11; data protection clause 13"
+        }
+      ],
+      "observation": "Published standard terms distinguish energy supply contract and network connection. Meter operator/data collector/aggregator are defined agents; invoicing, closing read and transfer to new supplier described. Data clauses set controller roles for both contractual parties and point to privacy policy.",
+      "reporting_period": "2026-03 standard terms",
+      "scope": "OEL business half-hourly supply contract template",
+      "metrics": [],
+      "limitations": "Role-only system/service flow, not proof of signed individual customer contract, operational performance, agent brand or negotiated terms. No actual meter volumes.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Contractual process diagram supply start → metering/agent → invoice → closing read/transfer; label normative not observed actual.",
+        "explanatory_wording": "Published standard terms distinguish energy supply contract and network connection. Meter operator/data collector/aggregator are defined agents; invoicing, closing read and transfer to new supplier described. Data clauses set controller roles for both contractual parties and point to privacy policy.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-18",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-business_hh",
+          "identity": "DOT13-S-97db52949c4d1b2375cb",
+          "exact_locator": "Version 2.2, definitions, supply, meter and invoicing sections, termination clauses 11; data protection clause 13",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Role-only system/service flow, not proof of signed individual customer contract, operational performance, agent brand or negotiated terms. No actual meter volumes.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Contractual process diagram supply start → metering/agent → invoice → closing read/transfer; label normative not observed actual.",
+        "explanatory_wording": "Published standard terms distinguish energy supply contract and network connection. Meter operator/data collector/aggregator are defined agents; invoicing, closing read and transfer to new supplier described. Data clauses set controller roles for both contractual parties and point to privacy policy.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-19",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "leadership and accountability",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "pp26–28 Wates principles; pp3–4 founder roles"
+        },
+        {
+          "source_id": "D13-OCT-S-group_officers",
+          "location": "active Directors Eddison, G Jackson, S Jackson, Rogerson, Hanafin"
+        },
+        {
+          "source_id": "D13-OCT-S-retail_officers",
+          "location": "active director appointments including Eddison and both Jacksons"
+        },
+        {
+          "source_id": "D13-OCT-S-leadership",
+          "location": "Greg, Stuart, James, Joe Richardson and Rachel Fletcher role biographies"
+        }
+      ],
+      "observation": "FY25 Group board had nine members chaired by Simon Rogerson, three founder CEO/CTO/CFO roles Greg Jackson, James Eddison, Stuart Jackson. CH snapshot lists founders as active directors of both Group and OEL (Group appointments 2015/16, OEL 11 Jan 2016); Group board also lists Vincent Hanafin appointed 13 May 2026. Published biography assigns Stuart finance/procurement/market risk/customer acquisition/data science, Joe Richardson GB operations and Rachel Fletcher regulation/economics.",
+      "reporting_period": "FY25 governance and CH snapshot 2026-12-28",
+      "scope": "Group governance vs OEL statutory board; issuer management biographies undated",
+      "metrics": [],
+      "limitations": "Undated management biographies not proof of role effective date/current reporting lines. Board legal directorship distinct from day-to-day management. FY25 board composition historical; present independent committee memberships not confirmed.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role/accountability map with distinct historical and register timestamps; no invented reports-to arrows.",
+        "explanatory_wording": "FY25 Group board had nine members chaired by Simon Rogerson, three founder CEO/CTO/CFO roles Greg Jackson, James Eddison, Stuart Jackson. CH snapshot lists founders as active directors of both Group and OEL (Group appointments 2015/16, OEL 11 Jan 2016); Group board also lists Vincent Hanafin appointed 13 May 2026. Published biography assigns Stuart finance/procurement/market risk/customer acquisition/data science, Joe Richardson GB operations and Rachel Fletcher regulation/economics.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-19",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "pp26–28 Wates principles; pp3–4 founder roles",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-group_officers",
+          "identity": "DOT13-S-2f9a71c54a9aa81aab2f",
+          "exact_locator": "active Directors Eddison, G Jackson, S Jackson, Rogerson, Hanafin",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-retail_officers",
+          "identity": "DOT13-S-2354e5b25c3925726f04",
+          "exact_locator": "active director appointments including Eddison and both Jacksons",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-leadership",
+          "identity": "DOT13-S-95767e56665040dea945",
+          "exact_locator": "Greg, Stuart, James, Joe Richardson and Rachel Fletcher role biographies",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Undated management biographies not proof of role effective date/current reporting lines. Board legal directorship distinct from day-to-day management. FY25 board composition historical; present independent committee memberships not confirmed.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role/accountability map with distinct historical and register timestamps; no invented reports-to arrows.",
+        "explanatory_wording": "FY25 Group board had nine members chaired by Simon Rogerson, three founder CEO/CTO/CFO roles Greg Jackson, James Eddison, Stuart Jackson. CH snapshot lists founders as active directors of both Group and OEL (Group appointments 2015/16, OEL 11 Jan 2016); Group board also lists Vincent Hanafin appointed 13 May 2026. Published biography assigns Stuart finance/procurement/market risk/customer acquisition/data science, Joe Richardson GB operations and Rachel Fletcher regulation/economics.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-20",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "leadership and accountability",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp7–9 stakeholder engagement; pp14–16 Wates principles; p10 risk oversight"
+        }
+      ],
+      "observation": "OEL board reviews risk via monthly management reporting/quarterly board meetings; management reviews detailed operational reporting weekly. Audit, Risk and Compliance Oversight Committee monitors statements, controls, risk and external audit. Customer metrics enter board updates; two-tier liquidity forecasts reviewed weekly and longer-range.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [],
+      "limitations": "Historical stated governance cadence; committee memberships, decision rights by current business unit and actual meeting records missing.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Accountability and review-cadence swimlanes without unverified personnel links.",
+        "explanatory_wording": "OEL board reviews risk via monthly management reporting/quarterly board meetings; management reviews detailed operational reporting weekly. Audit, Risk and Compliance Oversight Committee monitors statements, controls, risk and external audit. Customer metrics enter board updates; two-tier liquidity forecasts reviewed weekly and longer-range.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-20",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp7–9 stakeholder engagement; pp14–16 Wates principles; p10 risk oversight",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Historical stated governance cadence; committee memberships, decision rights by current business unit and actual meeting records missing.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Accountability and review-cadence swimlanes without unverified personnel links.",
+        "explanatory_wording": "OEL board reviews risk via monthly management reporting/quarterly board meetings; management reviews detailed operational reporting weekly. Audit, Risk and Compliance Oversight Committee monitors statements, controls, risk and external audit. Customer metrics enter board updates; two-tier liquidity forecasts reviewed weekly and longer-range.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-21",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "leadership/workforce and operating accountability",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p36 Note 6 Staff costs"
+        },
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p59 employee costs and capitalised salaries"
+        }
+      ],
+      "observation": "OEL average administration/sales employees 2,445/1,713 including directors; employee remuneration £95.4m/£69.3m. OEGL global average monthly employees 10,030/6,438; wage/social/pension/share-based total £492.3m/£291.9m plus capitalised salary costs £69.9m/£24.4m excluded.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "OEL legal employees vs historic OEGL global consolidated workforce",
+      "metrics": [
+        {
+          "name": "OEL avg employees",
+          "value": [
+            2445,
+            1713
+          ],
+          "unit": "employees",
+          "basis": "reported annual average incl directors"
+        },
+        {
+          "name": "OEL employee cost",
+          "value": [
+            95.4,
+            69.3
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "Group avg monthly employees",
+          "value": [
+            10030,
+            6438
+          ],
+          "unit": "employees",
+          "basis": "consolidated group historical annual average"
+        },
+        {
+          "name": "Group employee cost",
+          "value": [
+            492.3,
+            291.9
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        },
+        {
+          "name": "Group capitalised salaries",
+          "value": [
+            69.9,
+            24.4
+          ],
+          "unit": "GBP million",
+          "basis": "reported actual FY25/FY24 comparative"
+        }
+      ],
+      "limitations": "Headcount average not FTE, Group global includes OEL and historical Kraken, no addition; workforce skills and contractor denominator missing.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two separate legal/group workforce time series; label averages, no global-to-UK extrapolation.",
+        "explanatory_wording": "OEL average administration/sales employees 2,445/1,713 including directors; employee remuneration £95.4m/£69.3m. OEGL global average monthly employees 10,030/6,438; wage/social/pension/share-based total £492.3m/£291.9m plus capitalised salary costs £69.9m/£24.4m excluded.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-21",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p36 Note 6 Staff costs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p59 employee costs and capitalised salaries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Headcount average not FTE, Group global includes OEL and historical Kraken, no addition; workforce skills and contractor denominator missing.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two separate legal/group workforce time series; label averages, no global-to-UK extrapolation.",
+        "explanatory_wording": "OEL average administration/sales employees 2,445/1,713 including directors; employee remuneration £95.4m/£69.3m. OEGL global average monthly employees 10,030/6,438; wage/social/pension/share-based total £492.3m/£291.9m plus capitalised salary costs £69.9m/£24.4m excluded.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-22",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "technology and dependencies",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp10–12 principal risks and technology controls"
+        },
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p21 Board decision on operational separation"
+        }
+      ],
+      "observation": "Kraken supplies customer/debt/data operations with cloud platform and frequent software deployments (>150 small changes/day across all client instances). FY25 report describes automated tests, rollback, identity/zero-trust, supplier reviews, customer data retention/access audit and Kraken security team/CISO. Group Board stated operational separation already included separate IT/resources, IP segregation and intercompany service agreements.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Historic OEL Kraken dependency; historical group operational separation",
+      "metrics": [
+        {
+          "name": "platform changes daily",
+          "value": ">150",
+          "unit": "changes/day",
+          "basis": "historical all Kraken client instances not OEL deployment count"
+        }
+      ],
+      "limitations": "Historical issuer description, not independently validated control performance, current vendor contract, cloud brand, post-demerger SLA, cybersecurity maturity or breach absence. No operational promotion.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Customer/forecasting→platform→operations dependency map with historical timestamps and held current licence/service boundary.",
+        "explanatory_wording": "Kraken supplies customer/debt/data operations with cloud platform and frequent software deployments (>150 small changes/day across all client instances). FY25 report describes automated tests, rollback, identity/zero-trust, supplier reviews, customer data retention/access audit and Kraken security team/CISO. Group Board stated operational separation already included separate IT/resources, IP segregation and intercompany service agreements.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-22",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp10–12 principal risks and technology controls",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p21 Board decision on operational separation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Historical issuer description, not independently validated control performance, current vendor contract, cloud brand, post-demerger SLA, cybersecurity maturity or breach absence. No operational promotion.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Customer/forecasting→platform→operations dependency map with historical timestamps and held current licence/service boundary.",
+        "explanatory_wording": "Kraken supplies customer/debt/data operations with cloud platform and frequent software deployments (>150 small changes/day across all client instances). FY25 report describes automated tests, rollback, identity/zero-trust, supplier reviews, customer data retention/access audit and Kraken security team/CISO. Group Board stated operational separation already included separate IT/resources, IP segregation and intercompany service agreements.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "deduplication_note": "Historic operational and separation-control scopes, not a duplicate post-separation claim. Prior Kraken platform context retained.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-23",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "technology and dependencies",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp10–11 liquidity/commercial risk; pp11–12 tech/data controls"
+        },
+        {
+          "source_id": "D13-OCT-S-privacy",
+          "location": "v14 sections 1–3 entity and collected information, data handling"
+        }
+      ],
+      "observation": "OEL describes direct-debit consumption/payment monitoring, attrition forecasts, weather forecasts up to two weeks for position adjustments, human-led debt intervention and Kraken automation. Privacy notice explicitly applies to OEGL, OEL, OES, OEOL and provides entity-specific DPO roles; it describes information sharing/processing, not an architecture proof.",
+      "reporting_period": "FY25 report and notice v14 2026-10-29",
+      "scope": "OEL customer and risk data; named Group subsidiaries",
+      "metrics": [],
+      "limitations": "No identified actual external cloud service/vendor, data lineage, system ownership RACI, retention by specific platform, model accuracy or current actual processing contract. No personal data extracted.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Conceptual data-use process showing specific disclosed stages; no invented data flows.",
+        "explanatory_wording": "OEL describes direct-debit consumption/payment monitoring, attrition forecasts, weather forecasts up to two weeks for position adjustments, human-led debt intervention and Kraken automation. Privacy notice explicitly applies to OEGL, OEL, OES, OEOL and provides entity-specific DPO roles; it describes information sharing/processing, not an architecture proof.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-23",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp10–11 liquidity/commercial risk; pp11–12 tech/data controls",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-privacy",
+          "identity": "DOT13-S-af1bed6a94eae4f8ea23",
+          "exact_locator": "v14 sections 1–3 entity and collected information, data handling",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No identified actual external cloud service/vendor, data lineage, system ownership RACI, retention by specific platform, model accuracy or current actual processing contract. No personal data extracted.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Conceptual data-use process showing specific disclosed stages; no invented data flows.",
+        "explanatory_wording": "OEL describes direct-debit consumption/payment monitoring, attrition forecasts, weather forecasts up to two weeks for position adjustments, human-led debt intervention and Kraken automation. Privacy notice explicitly applies to OEGL, OEL, OES, OEOL and provides entity-specific DPO roles; it describes information sharing/processing, not an architecture proof.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-24",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp10–11 trading partner, supplier concentration and PPA diversification"
+        },
+        {
+          "source_id": "D13-OCT-S-retail_charges",
+          "location": "charge 0926 3424 0010 dated 10 Apr 2026, name and outstanding state; earlier charges 0006–0009"
+        },
+        {
+          "source_id": "D13-OCT-S-nao_bulb",
+          "location": "printed p39 para 3.13 and footnote 20; p40 Figure 10 notes"
+        }
+      ],
+      "observation": "OEL FY25 says bulk gas/power purchasing depends on one investment-grade partner, agreement reduces collateral-call liquidity risk, and PPA diversification is underway. NAO names Shell as Octopus’s historic wholesale provider in Bulb sale context. CH clean register shows Shell Energy Europe Ltd as person entitled under outstanding OEL charge 0010 created 10 Apr 2026 and prior charges; 0010 part property released.",
+      "reporting_period": "historical 2022–23; FY25; 2026-04-10 charge, snapshot 2026-12-28",
+      "scope": "OEL wholesale hedging/trading dependency; Shell Energy Europe legal creditor role",
+      "metrics": [],
+      "limitations": "Current Shell charge is an evidenced creditor/security relation, not independently clean confirmation it is the unnamed sole FY25 supplier. Agreement terms, volume, concentration/current allocation and collateral basis unconfirmed. Historic Bulb letter non-binding. Separate held debenture if owner review.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Counterparty role map separate confirmed charge and historical wholesale role; no inferred contract value or sole supplier edge.",
+        "explanatory_wording": "OEL FY25 says bulk gas/power purchasing depends on one investment-grade partner, agreement reduces collateral-call liquidity risk, and PPA diversification is underway. NAO names Shell as Octopus’s historic wholesale provider in Bulb sale context. CH clean register shows Shell Energy Europe Ltd as person entitled under outstanding OEL charge 0010 created 10 Apr 2026 and prior charges; 0010 part property released.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-24",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp10–11 trading partner, supplier concentration and PPA diversification",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-retail_charges",
+          "identity": "DOT13-S-76334f224d655445e77b",
+          "exact_locator": "charge 0926 3424 0010 dated 10 Apr 2026, name and outstanding state; earlier charges 0006–0009",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-nao_bulb",
+          "identity": "DOT13-S-9760516741a7a00d9d07",
+          "exact_locator": "printed p39 para 3.13 and footnote 20; p40 Figure 10 notes",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Current Shell charge is an evidenced creditor/security relation, not independently clean confirmation it is the unnamed sole FY25 supplier. Agreement terms, volume, concentration/current allocation and collateral basis unconfirmed. Historic Bulb letter non-binding. Separate held debenture if owner review.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Counterparty role map separate confirmed charge and historical wholesale role; no inferred contract value or sole supplier edge.",
+        "explanatory_wording": "OEL FY25 says bulk gas/power purchasing depends on one investment-grade partner, agreement reduces collateral-call liquidity risk, and PPA diversification is underway. NAO names Shell as Octopus’s historic wholesale provider in Bulb sale context. CH clean register shows Shell Energy Europe Ltd as person entitled under outstanding OEL charge 0010 created 10 Apr 2026 and prior charges; 0010 part property released.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-25",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-dogger_ppa",
+          "location": "15 Dec 2022 release lead and supply paragraphs"
+        }
+      ],
+      "observation": "Octopus announced signed long-term PPA with Shell Energy Europe Ltd for up to 2.4 TWh/year of energy from Dogger Bank once fully operational. Shell is off-taker/intermediary, not direct SSE→Octopus contract; 2022 publication states Dogger Bank project JV at that date.",
+      "reporting_period": "2022-12-15 signed announcement; future supply once operational",
+      "scope": "Shell Energy Europe ↔ Octopus offtake from Dogger Bank",
+      "metrics": [
+        {
+          "name": "maximum contracted energy when fully operational",
+          "value": 2.4,
+          "unit": "TWh/year",
+          "basis": "announced ceiling/condition, not actual energy supplied"
+        }
+      ],
+      "limitations": "No exact Octopus signatory, current deliveries, PPA price or expiry. PPA is offtake not eligible UK GVA and not generation capacity.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two-hop purchase flow: Dogger Bank output→Shell Energy Europe offtake→Octopus; conditional ceiling only.",
+        "explanatory_wording": "Octopus announced signed long-term PPA with Shell Energy Europe Ltd for up to 2.4 TWh/year of energy from Dogger Bank once fully operational. Shell is off-taker/intermediary, not direct SSE→Octopus contract; 2022 publication states Dogger Bank project JV at that date.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-25",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-dogger_ppa",
+          "identity": "DOT13-S-7d8a27cf9d4a26bc9bfb",
+          "exact_locator": "15 Dec 2022 release lead and supply paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No exact Octopus signatory, current deliveries, PPA price or expiry. PPA is offtake not eligible UK GVA and not generation capacity.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two-hop purchase flow: Dogger Bank output→Shell Energy Europe offtake→Octopus; conditional ceiling only.",
+        "explanatory_wording": "Octopus announced signed long-term PPA with Shell Energy Europe Ltd for up to 2.4 TWh/year of energy from Dogger Bank once fully operational. Shell is off-taker/intermediary, not direct SSE→Octopus contract; 2022 publication states Dogger Bank project JV at that date.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-26",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-peak_performance",
+          "location": "12 Nov launch paragraphs, eligibility and notes"
+        },
+        {
+          "source_id": "D13-OCT-S-voltus_uk",
+          "location": "page date and launch paragraphs"
+        }
+      ],
+      "observation": "Octopus announced initial Peak Performance demand-turn-down service powered by Voltus. Businesses spending >£20k/month on electricity can participate without switching supplier. Voltus’s role is flexibility technology/platform partner; compensation linked to shifted load. Alex Schoch named flexibility/electrification lead.",
+      "reporting_period": "2026-11-12 release, Voltus dateline 9 Nov",
+      "scope": "UK C&I aggregator offering, not necessarily OEL retail supply",
+      "metrics": [
+        {
+          "name": "launch eligibility energy spend",
+          "value": ">20000",
+          "unit": "GBP/month",
+          "basis": "programme threshold not contract amount"
+        }
+      ],
+      "limitations": "Both publish initial launch, not UK business actual enrolment, dispatch, earnings, volume, contract term or Octopus retail dependency. Modelled example 1MW×365h×£120/MWh not actual. Voltus 8.5GW North America not UK Octopus. Dateline variation 9/12 Nov unresolved; one relationship candidate.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "C&I end-user load→Octopus aggregator→Voltus platform→market, role boundaries and launch-only status.",
+        "explanatory_wording": "Octopus announced initial Peak Performance demand-turn-down service powered by Voltus. Businesses spending >£20k/month on electricity can participate without switching supplier. Voltus’s role is flexibility technology/platform partner; compensation linked to shifted load. Alex Schoch named flexibility/electrification lead.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-26",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-peak_performance",
+          "identity": "DOT13-S-084663bd064b08cc75a8",
+          "exact_locator": "12 Nov launch paragraphs, eligibility and notes",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-voltus_uk",
+          "identity": "DOT13-S-e2884aeeae7ccc6bf344",
+          "exact_locator": "page date and launch paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Both publish initial launch, not UK business actual enrolment, dispatch, earnings, volume, contract term or Octopus retail dependency. Modelled example 1MW×365h×£120/MWh not actual. Voltus 8.5GW North America not UK Octopus. Dateline variation 9/12 Nov unresolved; one relationship candidate.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "C&I end-user load→Octopus aggregator→Voltus platform→market, role boundaries and launch-only status.",
+        "explanatory_wording": "Octopus announced initial Peak Performance demand-turn-down service powered by Voltus. Businesses spending >£20k/month on electricity can participate without switching supplier. Voltus’s role is flexibility technology/platform partner; compensation linked to shifted load. Alex Schoch named flexibility/electrification lead.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-27",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-tenant_power",
+          "location": "2 Dec announcement and endnotes *)–***)"
+        }
+      ],
+      "observation": "L&Q partnered with Octopus to make Tenant Power tariff available to >1,100 homes fitted with solar/battery. Tenant consumes power at discounted unit rates; landlord receives fixed 12-month return tied to generation, battery size and functioning; excess exported in peak hours under smart control. First installations underway, activation expected by year end.",
+      "reporting_period": "2026-12-02 pilot announcement; first-live expected end-2026",
+      "scope": "L&Q housing association landlord/customer relationship; social tenants; UK programme",
+      "metrics": [
+        {
+          "name": "homes pilot reach",
+          "value": ">1100",
+          "unit": "homes",
+          "basis": "announced addressable homes"
+        },
+        {
+          "name": "unit rate discount",
+          "value": 30,
+          "unit": "%",
+          "basis": "modelled against Jan–Mar 2027 London DD cap"
+        },
+        {
+          "name": "estimated annual saving solar+battery",
+          "value": 248,
+          "unit": "GBP/year",
+          "basis": "illustrative assumption 2,500 kWh/year; not achieved"
+        },
+        {
+          "name": "landlord return duration",
+          "value": 12,
+          "unit": "months",
+          "basis": "issuer programme mechanism"
+        }
+      ],
+      "limitations": "Named pilot, not signed terms/actual tariff activations or savings. £248 hypothetical (plus £515 model if heat pump; different denominator 5192kWh); do not display savings as actual. Exact contracting entity and contract value unknown.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two-recipient flow landlord assets→battery control/export; tenant tariff. Show pilot stage and illustrative savings only.",
+        "explanatory_wording": "L&Q partnered with Octopus to make Tenant Power tariff available to >1,100 homes fitted with solar/battery. Tenant consumes power at discounted unit rates; landlord receives fixed 12-month return tied to generation, battery size and functioning; excess exported in peak hours under smart control. First installations underway, activation expected by year end.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-27",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-tenant_power",
+          "identity": "DOT13-S-0542efcf4a9bba63889b",
+          "exact_locator": "2 Dec announcement and endnotes *)–***)",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Named pilot, not signed terms/actual tariff activations or savings. £248 hypothetical (plus £515 model if heat pump; different denominator 5192kWh); do not display savings as actual. Exact contracting entity and contract value unknown.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Two-recipient flow landlord assets→battery control/export; tenant tariff. Show pilot stage and illustrative savings only.",
+        "explanatory_wording": "L&Q partnered with Octopus to make Tenant Power tariff available to >1,100 homes fitted with solar/battery. Tenant consumes power at discounted unit rates; landlord receives fixed 12-month return tied to generation, battery size and functioning; excess exported in peak hours under smart control. First installations underway, activation expected by year end.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-28",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-battery_mou",
+          "location": "3 Nov release lead, cooperation and partnership paragraphs"
+        }
+      ],
+      "observation": "Octopus and Ampace (with CATL expertise) signed MoU to explore next-generation home storage combining battery hardware/chemistry with Octopus software, smart tariffs and VPP control; potential European markets.",
+      "reporting_period": "2026-11-03",
+      "scope": "Cooperation exploration, Europe",
+      "metrics": [],
+      "limitations": "MoU exploration; no awarded supply contract, purchased device, procurement amount, delivery, exclusive supplier, buyer intention or UK rollout. Do not label CATL as existing supplier.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "MoU milestone text, potential hardware/software relationship dashed; no deployment chart.",
+        "explanatory_wording": "Octopus and Ampace (with CATL expertise) signed MoU to explore next-generation home storage combining battery hardware/chemistry with Octopus software, smart tariffs and VPP control; potential European markets.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-28",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-battery_mou",
+          "identity": "DOT13-S-61bb23b674808f06f748",
+          "exact_locator": "3 Nov release lead, cooperation and partnership paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "MoU exploration; no awarded supply contract, purchased device, procurement amount, delivery, exclusive supplier, buyer intention or UK rollout. Do not label CATL as existing supplier.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "MoU milestone text, potential hardware/software relationship dashed; no deployment chart.",
+        "explanatory_wording": "Octopus and Ampace (with CATL expertise) signed MoU to explore next-generation home storage combining battery hardware/chemistry with Octopus software, smart tariffs and VPP control; potential European markets.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-29",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-fleet",
+          "location": "7 Oct 2026 release lead and participating charge point networks"
+        }
+      ],
+      "observation": "Octopus Fleet launched FleetBoost discounted public charging; MFG EV Power, IONITY and Be.EV announced signed-up partners, with additional charge point operators intended. Businesses/drivers access participating networks through the platform.",
+      "reporting_period": "2026-10-07",
+      "scope": "UK commercial fleet charging platform offering",
+      "metrics": [],
+      "limitations": "Announced participating network roles only; no legal counterpart identifier/contract term, actual usage, discount realised or exclusive supply; promotional savings not actual.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Fleet driver → platform → named participating chargers; graphic only after evidence approval.",
+        "explanatory_wording": "Octopus Fleet launched FleetBoost discounted public charging; MFG EV Power, IONITY and Be.EV announced signed-up partners, with additional charge point operators intended. Businesses/drivers access participating networks through the platform.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-29",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-fleet",
+          "identity": "DOT13-S-119b9d1292c5e103fc46",
+          "exact_locator": "7 Oct 2026 release lead and participating charge point networks",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Announced participating network roles only; no legal counterpart identifier/contract term, actual usage, discount realised or exclusive supply; promotional savings not actual.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Fleet driver → platform → named participating chargers; graphic only after evidence approval.",
+        "explanatory_wording": "Octopus Fleet launched FleetBoost discounted public charging; MFG EV Power, IONITY and Be.EV announced signed-up partners, with additional charge point operators intended. Businesses/drivers access participating networks through the platform.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-30",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "dated strategy/forces/mechanisms and measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp4–5 operating/financial review"
+        },
+        {
+          "source_id": "D13-OCT-S-payg",
+          "location": "1 Dec 2026 statement, eligibility process and assistance fund"
+        }
+      ],
+      "observation": "OEL reported £45m FY25 cost of reduced standing charges, with fixed tariff share becoming a majority. In December 2026 brand announced 12/18-month smart PAYG fixed tariffs; >1,750 requests and >1,550 rates locked by announcement. Existing fixed customers may switch to new Octopus fixed plan before 1 Jan without exit fee; Octo Assist had paid £60m cumulative support by release.",
+      "reporting_period": "FY25 actual; 2026-12-01 launch",
+      "scope": "OEL and brand support mechanism; December release UK smart prepayment scope",
+      "metrics": [
+        {
+          "name": "OEL FY25 below-cap cost",
+          "value": 45,
+          "unit": "GBP million",
+          "basis": "annual company support cost"
+        },
+        {
+          "name": "PAYG fix term",
+          "value": [
+            12,
+            18
+          ],
+          "unit": "months",
+          "basis": "offered terms"
+        },
+        {
+          "name": "PAYG requests",
+          "value": ">1750",
+          "unit": "requests",
+          "basis": "release-day issuer lower bound"
+        },
+        {
+          "name": "PAYG locked",
+          "value": ">1550",
+          "unit": "customers",
+          "basis": "release-day issuer lower bound"
+        },
+        {
+          "name": "Octo Assist cumulative",
+          "value": 60,
+          "unit": "GBP million",
+          "basis": "issuer cumulative, exact start date not specified"
+        }
+      ],
+      "limitations": "Different FY/launch/cumulative measures; no exact conversion rate from lower bounds. December price cap rise is issuer context only, regulator strand authoritative candidate separately. Future extra-profit pledge not payment. Smart-meter compatibility required.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "FY25 historical support cost separate from 2026 launch milestone, request/locked counts as lower bounds; no invented conversion.",
+        "explanatory_wording": "OEL reported £45m FY25 cost of reduced standing charges, with fixed tariff share becoming a majority. In December 2026 brand announced 12/18-month smart PAYG fixed tariffs; >1,750 requests and >1,550 rates locked by announcement. Existing fixed customers may switch to new Octopus fixed plan before 1 Jan without exit fee; Octo Assist had paid £60m cumulative support by release.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-30",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp4–5 operating/financial review",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-payg",
+          "identity": "DOT13-S-a68ab93c4f7eed062a08",
+          "exact_locator": "1 Dec 2026 statement, eligibility process and assistance fund",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Different FY/launch/cumulative measures; no exact conversion rate from lower bounds. December price cap rise is issuer context only, regulator strand authoritative candidate separately. Future extra-profit pledge not payment. Smart-meter compatibility required.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "FY25 historical support cost separate from 2026 launch milestone, request/locked counts as lower bounds; no invented conversion.",
+        "explanatory_wording": "OEL reported £45m FY25 cost of reduced standing charges, with fixed tariff share becoming a majority. In December 2026 brand announced 12/18-month smart PAYG fixed tariffs; >1,750 requests and >1,550 rates locked by announcement. Existing fixed customers may switch to new Octopus fixed plan before 1 Jan without exit fee; Octo Assist had paid £60m cumulative support by release.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-31",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "dated strategy/forces/mechanisms and measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p8 management weather and non-recurring cost effects; p83 EBITDA bridge"
+        },
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "p35 Note 4"
+        }
+      ],
+      "observation": "Group management estimated warm spring reduced FY25 EBITDA by ~£103m, about 90% UK; UK customer gas consumption March/April 11%/25% below seasonal norm, electricity 1%/7% below. OEL note recognises £44.4m EPG reduction vs £273m in FY24. Group EBITDA adjustment excluded £103m weather effect.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Global group weather impact (mostly UK) and OEL statutory EPG revenue",
+      "metrics": [
+        {
+          "name": "weather EBITDA estimated impact",
+          "value": -103,
+          "unit": "GBP million",
+          "basis": "group management counterfactual estimate"
+        },
+        {
+          "name": "UK share of impact approx",
+          "value": 90,
+          "unit": "%",
+          "basis": "management attribution"
+        },
+        {
+          "name": "gas consumption March/April vs seasonal norm",
+          "value": [
+            -11,
+            -25
+          ],
+          "unit": "%",
+          "basis": "issuer operational comparison"
+        },
+        {
+          "name": "electricity consumption March/April vs seasonal norm",
+          "value": [
+            -1,
+            -7
+          ],
+          "unit": "%",
+          "basis": "issuer operational comparison"
+        },
+        {
+          "name": "OEL EPG reduction",
+          "value": -44.4,
+          "unit": "GBP million",
+          "basis": "FY25 reported revenue adjustment"
+        }
+      ],
+      "limitations": "Not causal climate scenario model/external GVA or forward sensitivity; weather counterfactual management estimate separate from statutory EPG revenue. Group EPG figure already in bridge (D13-OCT-12) not counted again. EPG end-date wording differs Group p58 June 2023 vs OEL p35 Mar 2025 reconciliation; no policy inference.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Documented exposure and consumption comparisons, show management estimate separately; no SWOT score.",
+        "explanatory_wording": "Group management estimated warm spring reduced FY25 EBITDA by ~£103m, about 90% UK; UK customer gas consumption March/April 11%/25% below seasonal norm, electricity 1%/7% below. OEL note recognises £44.4m EPG reduction vs £273m in FY24. Group EBITDA adjustment excluded £103m weather effect.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-31",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p8 management weather and non-recurring cost effects; p83 EBITDA bridge",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "p35 Note 4",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not causal climate scenario model/external GVA or forward sensitivity; weather counterfactual management estimate separate from statutory EPG revenue. Group EPG figure already in bridge (D13-OCT-12) not counted again. EPG end-date wording differs Group p58 June 2023 vs OEL p35 Mar 2025 reconciliation; no policy inference.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Documented exposure and consumption comparisons, show management estimate separately; no SWOT score.",
+        "explanatory_wording": "Group management estimated warm spring reduced FY25 EBITDA by ~£103m, about 90% UK; UK customer gas consumption March/April 11%/25% below seasonal norm, electricity 1%/7% below. OEL note recognises £44.4m EPG reduction vs £273m in FY24. Group EBITDA adjustment excluded £103m weather effect.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-32",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "dated strategy/forces/mechanisms and measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp10–11 principal risks and cash flow mitigation"
+        }
+      ],
+      "observation": "Fixed acquisition/renewal matched with forward power/gas commitments; SVT hedged using Ofgem quarterly cap cycle; daily adjustments for demand/weather/renewables against forecasts. Liquidity management uses 13-week daily and 3-year monthly financial models and stress-tests weather, wholesale prices and payment distress.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "Octopus Energy Limited (09263424), standalone GB energy supply, FRS 101; excludes OEOL standalone results",
+      "metrics": [
+        {
+          "name": "short forecast",
+          "value": 13,
+          "unit": "weeks",
+          "basis": "daily cash forecast horizon"
+        },
+        {
+          "name": "long forecast",
+          "value": 3,
+          "unit": "years",
+          "basis": "monthly rolling forecast horizon"
+        }
+      ],
+      "limitations": "Stated internal process, not independently verified hedge effectiveness, actual derivative portfolio or current pricing outcome. No speculative impact. Distinguish cap regulation vs tariff choice.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Hedge policy and risk-control process, not forecasted financial benefit.",
+        "explanatory_wording": "Fixed acquisition/renewal matched with forward power/gas commitments; SVT hedged using Ofgem quarterly cap cycle; daily adjustments for demand/weather/renewables against forecasts. Liquidity management uses 13-week daily and 3-year monthly financial models and stress-tests weather, wholesale prices and payment distress.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-32",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp10–11 principal risks and cash flow mitigation",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Stated internal process, not independently verified hedge effectiveness, actual derivative portfolio or current pricing outcome. No speculative impact. Distinguish cap regulation vs tariff choice.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Hedge policy and risk-control process, not forecasted financial benefit.",
+        "explanatory_wording": "Fixed acquisition/renewal matched with forward power/gas commitments; SVT hedged using Ofgem quarterly cap cycle; daily adjustments for demand/weather/renewables against forecasts. Liquidity management uses 13-week daily and 3-year monthly financial models and stress-tests weather, wholesale prices and payment distress.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-33",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "dated strategy/forces/mechanisms and measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_fy25",
+          "location": "pp5,11 debt prevention and resolution; p36 Note 5"
+        },
+        {
+          "source_id": "D13-OCT-S-group_fy25",
+          "location": "p23 commercial risk"
+        }
+      ],
+      "observation": "Octopus moved collections operations in-house in FY25, reported reduced dependency on third parties and seven-figure savings; strategy spans acquisition/credit checks where lawful, payment monitoring and human-led interventions supported by Kraken. OEL bad-debt charge declined 2.9%→2.5% revenue (D13-OCT-10); distinct operating mechanism, do not double-count ratio.",
+      "reporting_period": "FY ended 30 April 2025; comparative FY ended 30 April 2024",
+      "scope": "OEL/Group overlapping debt collection programme; standalone OEL cost line",
+      "metrics": [],
+      "limitations": "Savings only qualitative magnitude: no precise number, external collection agency name, comparator or causality claim. Group and OEL repeat same initiative. No commercial inference.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Debt prevention→arrears→human-led collections, report qualitative saving only.",
+        "explanatory_wording": "Octopus moved collections operations in-house in FY25, reported reduced dependency on third parties and seven-figure savings; strategy spans acquisition/credit checks where lawful, payment monitoring and human-led interventions supported by Kraken. OEL bad-debt charge declined 2.9%→2.5% revenue (D13-OCT-10); distinct operating mechanism, do not double-count ratio.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-33",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_fy25",
+          "identity": "DOT13-S-635e28bdfb6c3d49dc4c",
+          "exact_locator": "pp5,11 debt prevention and resolution; p36 Note 5",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-group_fy25",
+          "identity": "DOT13-S-6ced9a4bda09175fde52",
+          "exact_locator": "p23 commercial risk",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Savings only qualitative magnitude: no precise number, external collection agency name, comparator or causality claim. Group and OEL repeat same initiative. No commercial inference.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Debt prevention→arrears→human-led collections, report qualitative saving only.",
+        "explanatory_wording": "Octopus moved collections operations in-house in FY25, reported reduced dependency on third parties and seven-figure savings; strategy spans acquisition/credit checks where lawful, payment monitoring and human-led interventions supported by Kraken. OEL bad-debt charge declined 2.9%→2.5% revenue (D13-OCT-10); distinct operating mechanism, do not double-count ratio.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-34",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "dated strategy/forces/mechanisms and measured outcomes",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-flock",
+          "location": "10 Dec 2026 acquisition lead and planned VPP paragraphs"
+        }
+      ],
+      "observation": "Octopus announced securing a majority interest in Flock Energy for consumer-led demand flexibility in India. Intended future virtual power plant offered to homes, businesses and distribution companies; Indian opportunity distinct from UK supply/generation.",
+      "reporting_period": "2026-12-10 announced",
+      "scope": "Octopus international India investment",
+      "metrics": [],
+      "limitations": "Issuer announcement; exact legal entity/percentage consideration and future actual deployment/capacity unknown. No UK GVA attribution or early buyer signal.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Geography and dated transaction milestone only.",
+        "explanatory_wording": "Octopus announced securing a majority interest in Flock Energy for consumer-led demand flexibility in India. Intended future virtual power plant offered to homes, businesses and distribution companies; Indian opportunity distinct from UK supply/generation.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-34",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-flock",
+          "identity": "DOT13-S-a18c83695f358f97186e",
+          "exact_locator": "10 Dec 2026 acquisition lead and planned VPP paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Issuer announcement; exact legal entity/percentage consideration and future actual deployment/capacity unknown. No UK GVA attribution or early buyer signal.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Geography and dated transaction milestone only.",
+        "explanatory_wording": "Octopus announced securing a majority interest in Flock Energy for consumer-led demand flexibility in India. Intended future virtual power plant offered to homes, businesses and distribution companies; Indian opportunity distinct from UK supply/generation.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-35",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "technology/dependency and historical Kraken economics",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-kraken_fy25",
+          "location": "pp7–8 KPIs; p24 statement; p33 Note 2.5–2.6; p27 approval"
+        }
+      ],
+      "observation": "Historical Kraken report: 62.7m contracted/41.3m live accounts Jan 2025 vs 50.5/32.8m Apr 2024; revenue £163.803m vs £143.355m (unequal periods), operating profit £0.609m vs £31.346m; licensing recurring revenue £152.5m vs £95.8m. Contracted ARR £334.1m vs £212.1m. 6.1m accounts migrated, mainly EQL completion plus Tokyo Gas and Severn Trent continuing migrations.",
+      "reporting_period": "9 months to 2025-01-31 vs 12 months to 2024-04-30, unaudited comparative",
+      "scope": "Historical standalone consolidated Kraken Technologies Ltd; different from OEGL FY25",
+      "metrics": [
+        {
+          "name": "contracted accounts",
+          "value": [
+            62.7,
+            50.5
+          ],
+          "unit": "million accounts",
+          "basis": "as at Jan 2025/Apr 2024"
+        },
+        {
+          "name": "live accounts",
+          "value": [
+            41.3,
+            32.8
+          ],
+          "unit": "million meterpoints",
+          "basis": "as at Jan 2025/Apr 2024"
+        },
+        {
+          "name": "revenue",
+          "value": [
+            163.803,
+            143.355
+          ],
+          "unit": "GBP million",
+          "basis": "9 months vs 12 months, prior unaudited"
+        },
+        {
+          "name": "operating profit",
+          "value": [
+            0.609,
+            31.346
+          ],
+          "unit": "GBP million",
+          "basis": "9 months vs 12 months, prior unaudited"
+        },
+        {
+          "name": "recurring licensing revenue",
+          "value": [
+            152.5,
+            95.8
+          ],
+          "unit": "GBP million",
+          "basis": "9 months vs 12 months"
+        },
+        {
+          "name": "contracted ARR",
+          "value": [
+            334.1,
+            212.1
+          ],
+          "unit": "GBP million",
+          "basis": "contracted annual run rate, not realised"
+        },
+        {
+          "name": "migrated accounts",
+          "value": 6.1,
+          "unit": "million accounts",
+          "basis": "9-month flow"
+        }
+      ],
+      "limitations": "Historical dependency, not new profile. Never combine with OEGL global consolidated licensing revenue net of internal transactions or UK retail customer counts. 9 vs 12 months and prior unaudited: no annualised growth. No current contract terms. Prior EN04-OCT04 April period distinct; named EQL completion retained, Tokyo Gas/Severn Trent migration state increment.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Separate contracted/live point-in-time and 9/12-month financial panels; no mixed trend.",
+        "explanatory_wording": "Historical Kraken report: 62.7m contracted/41.3m live accounts Jan 2025 vs 50.5/32.8m Apr 2024; revenue £163.803m vs £143.355m (unequal periods), operating profit £0.609m vs £31.346m; licensing recurring revenue £152.5m vs £95.8m. Contracted ARR £334.1m vs £212.1m. 6.1m accounts migrated, mainly EQL completion plus Tokyo Gas and Severn Trent continuing migrations.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT04"
+      ],
+      "canonical_measure_key": "D13-OCT-35",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-kraken_fy25",
+          "identity": "DOT13-S-a7498ffe5d649e083bd3",
+          "exact_locator": "pp7–8 KPIs; p24 statement; p33 Note 2.5–2.6; p27 approval",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Historical dependency, not new profile. Never combine with OEGL global consolidated licensing revenue net of internal transactions or UK retail customer counts. 9 vs 12 months and prior unaudited: no annualised growth. No current contract terms. Prior EN04-OCT04 April period distinct; named EQL completion retained, Tokyo Gas/Severn Trent migration state increment.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Separate contracted/live point-in-time and 9/12-month financial panels; no mixed trend.",
+        "explanatory_wording": "Historical Kraken report: 62.7m contracted/41.3m live accounts Jan 2025 vs 50.5/32.8m Apr 2024; revenue £163.803m vs £143.355m (unequal periods), operating profit £0.609m vs £31.346m; licensing recurring revenue £152.5m vs £95.8m. Contracted ARR £334.1m vs £212.1m. 6.1m accounts migrated, mainly EQL completion plus Tokyo Gas and Severn Trent continuing migrations.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "deduplication_note": "New earlier 9-month historical operating/ARR basis and migrations, not counted twice with prior FY25 annual platform anchor. No annualisation.",
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D13-OCT-36",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "identity and legal/reporting perimeter – held detail",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "held/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-origin_sgx_annual",
+          "location": "PDF p53 printed p51 section 5.3.3; PDF p97 printed p95 Notes Overview; p113 B.5"
+        }
+      ],
+      "observation": "Origin annual states formal legal demerger occurred 17 Jun 2026 and $1bn USD Kraken raise completed 9 Jul 2026. Origin 22.7% equity interest in Octopus and direct Kraken stake 18.2% at 30 Jun, 19.6% post-raise plus 3.1% indirect. This would close prior planned-separation gap if held source is independently cleared.",
+      "reporting_period": "2026-06-17 demerger; 2026-07-09 equity raise",
+      "scope": "Origin Energy investor disclosure, Octopus and Jersey Kraken holdings",
+      "metrics": [
+        {
+          "name": "direct Origin interest Octopus",
+          "value": 22.7,
+          "unit": "%",
+          "basis": "Origin basic equity interest"
+        },
+        {
+          "name": "direct Kraken stake at 30 June",
+          "value": 18.2,
+          "unit": "%",
+          "basis": "pre-July transactions"
+        },
+        {
+          "name": "direct Kraken stake post July",
+          "value": 19.6,
+          "unit": "%",
+          "basis": "basic direct equity interest"
+        },
+        {
+          "name": "indirect Kraken stake post July",
+          "value": 3.1,
+          "unit": "%",
+          "basis": "through Octopus"
+        },
+        {
+          "name": "fundraising",
+          "value": 1,
+          "unit": "USD billion",
+          "basis": "stated total transaction suite"
+        }
+      ],
+      "limitations": "HELD query-bearing official exchange original. Clean CH confirms register PSC cessation only; exact legal completion and stakes from SGX not admitted. Do not display, use in current ownership or automatically infer group financial perimeter.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "No graphic until Source gate; exact chronology and stake perimeter preserved.",
+        "explanatory_wording": "Origin annual states formal legal demerger occurred 17 Jun 2026 and $1bn USD Kraken raise completed 9 Jul 2026. Origin 22.7% equity interest in Octopus and direct Kraken stake 18.2% at 30 Jun, 19.6% post-raise plus 3.1% indirect. This would close prior planned-separation gap if held source is independently cleared.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [
+        "EN04-OCT05"
+      ],
+      "canonical_measure_key": "D13-OCT-36",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-origin_sgx_annual",
+          "identity": "DOT13-S-c39fbbf2c3936a2736f7",
+          "exact_locator": "PDF p53 printed p51 section 5.3.3; PDF p97 printed p95 Notes Overview; p113 B.5",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "HELD query-bearing official exchange original. Clean CH confirms register PSC cessation only; exact legal completion and stakes from SGX not admitted. Do not display, use in current ownership or automatically infer group financial perimeter.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "No graphic until Source gate; exact chronology and stake perimeter preserved.",
+        "explanatory_wording": "Origin annual states formal legal demerger occurred 17 Jun 2026 and $1bn USD Kraken raise completed 9 Jul 2026. Origin 22.7% equity interest in Octopus and direct Kraken stake 18.2% at 30 Jun, 19.6% post-raise plus 3.1% indirect. This would close prior planned-separation gap if held source is independently cleared.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "hold_boundary": "Query-bearing official exchange original; no claim of demerger completion or stake in clean delta. Companies House PSC cessation only.",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D13-OCT-37",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "multi-period economics and measured outcomes – held detail",
+      "classification": "reported_fact",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "held/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-origin_sgx_annual",
+          "location": "PDF pp50–53 printed pp48–51 Operating and Financial Review §5.3; PDF p111 B.3.1"
+        },
+        {
+          "source_id": "D13-OCT-S-origin_sgx_presentation",
+          "location": "PDF p43 printed p42 segment EBITDA and accounts"
+        }
+      ],
+      "observation": "Origin reported share of underlying EBITDA Octopus/Kraken −A$8m/−A$88m, comprising UK retail +134/+34, non-UK retail −96/−41, Energy Services −43/−109 and Kraken −4/+27 (A$m). UK accounts 14.842m/14.030m, non-UK 4.135m/2.714m; Kraken contracted 95m/74m. Distinct June vintage and customer-account basis. Underlying result excludes demerger gain.",
+      "reporting_period": "Origin FY ended 30 June 2026 vs 2025",
+      "scope": "AUD Origin equity share vs 100% enterprise look-through; not OEGL April FY",
+      "metrics": [
+        {
+          "name": "Origin share UK retail EBITDA",
+          "value": [
+            134,
+            34
+          ],
+          "unit": "AUD million",
+          "basis": "equity-share underlying EBITDA"
+        },
+        {
+          "name": "Origin share non-UK retail EBITDA",
+          "value": [
+            -96,
+            -41
+          ],
+          "unit": "AUD million",
+          "basis": "equity-share underlying EBITDA"
+        },
+        {
+          "name": "Origin share services EBITDA",
+          "value": [
+            -43,
+            -109
+          ],
+          "unit": "AUD million",
+          "basis": "equity-share underlying EBITDA"
+        },
+        {
+          "name": "Origin share Kraken EBITDA",
+          "value": [
+            -4,
+            27
+          ],
+          "unit": "AUD million",
+          "basis": "equity-share underlying EBITDA"
+        },
+        {
+          "name": "Origin total share EBITDA",
+          "value": [
+            -8,
+            -88
+          ],
+          "unit": "AUD million",
+          "basis": "issuer total, component rounding"
+        },
+        {
+          "name": "UK accounts",
+          "value": [
+            14.842,
+            14.03
+          ],
+          "unit": "million accounts",
+          "basis": "100% Octopus UK accounts at June dates"
+        },
+        {
+          "name": "nonUK accounts",
+          "value": [
+            4.135,
+            2.714
+          ],
+          "unit": "million accounts",
+          "basis": "100% Octopus non-UK"
+        },
+        {
+          "name": "Kraken contracted",
+          "value": [
+            95,
+            74
+          ],
+          "unit": "million contracted accounts",
+          "basis": "100% Kraken global, not live users"
+        }
+      ],
+      "limitations": "HELD SGX query-bearing originals. Components FY26 sum −9 vs reported −8 rounding; FY25 sum −89 vs −88. Never gross-up Origin share or treat AUD as GBP. Accounts vs customers/meter and June vs April are distinct. Do not convert/share/compare as UK GVA.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "None until clean independent original accepted; then separate investor-share and account measures.",
+        "explanatory_wording": "Origin reported share of underlying EBITDA Octopus/Kraken −A$8m/−A$88m, comprising UK retail +134/+34, non-UK retail −96/−41, Energy Services −43/−109 and Kraken −4/+27 (A$m). UK accounts 14.842m/14.030m, non-UK 4.135m/2.714m; Kraken contracted 95m/74m. Distinct June vintage and customer-account basis. Underlying result excludes demerger gain.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-37",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-origin_sgx_annual",
+          "identity": "DOT13-S-c39fbbf2c3936a2736f7",
+          "exact_locator": "PDF pp50–53 printed pp48–51 Operating and Financial Review §5.3; PDF p111 B.3.1",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D13-OCT-S-origin_sgx_presentation",
+          "identity": "DOT13-S-827cfd8878cf9a02f7b4",
+          "exact_locator": "PDF p43 printed p42 segment EBITDA and accounts",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "HELD SGX query-bearing originals. Components FY26 sum −9 vs reported −8 rounding; FY25 sum −89 vs −88. Never gross-up Origin share or treat AUD as GBP. Accounts vs customers/meter and June vs April are distinct. Do not convert/share/compare as UK GVA.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "None until clean independent original accepted; then separate investor-share and account measures.",
+        "explanatory_wording": "Origin reported share of underlying EBITDA Octopus/Kraken −A$8m/−A$88m, comprising UK retail +134/+34, non-UK retail −96/−41, Energy Services −43/−109 and Kraken −4/+27 (A$m). UK accounts 14.842m/14.030m, non-UK 4.135m/2.714m; Kraken contracted 95m/74m. Distinct June vintage and customer-account basis. Underlying result excludes demerger gain.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "hold_boundary": "Query-bearing exchange original, investor share AUD basis; no FY26 financial or scope admission.",
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D13-OCT-38",
+      "enterprise": "Octopus Energy Group",
+      "existing_route": "energy/octopus-energy",
+      "field": "supplier/customer/contract role and state – held detail",
+      "classification": "source_locator_and_question_only",
+      "novelty": "new_candidate_vs_prior_wave04_and_retained_inventory",
+      "source_status": "held/not admitted",
+      "source_refs": [
+        {
+          "source_id": "D13-OCT-S-retail_debenture_held",
+          "location": "Stable CH filing ID MzUxNzA3MzI3MmFkaXF6a2N4, PDF page 88 deed recital A (search index used for locator; original bytes captured but scanned text not extracted)"
+        }
+      ],
+      "observation": "Document locator identifies a candidate Global Agreement and security deed between OEL and Shell Energy Europe (agent STASCO); review exact instrument to determine continuing procurement/credit support and separate release arrangements.",
+      "reporting_period": "2026-04-10 deed, filed 2026-04-20",
+      "scope": "OEL charge 0010; Shell Energy Europe; Shell International Trading and Shipping agent",
+      "metrics": [],
+      "limitations": "HELD signed transport; scanned source text not independently extracted in this run, search excerpt only as locator. No contractual facts counted; clean CH register charge entity/date/status in D13-OCT-24. Obtain source-owner approved clean/canonical contract before claimed terms.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No new contract diagram/terms while held.",
+        "explanatory_wording": "Document locator identifies a candidate Global Agreement and security deed between OEL and Shell Energy Europe (agent STASCO); review exact instrument to determine continuing procurement/credit support and separate release arrangements.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D13-OCT-38",
+      "source_identity_refs": [
+        {
+          "alias": "D13-OCT-S-retail_debenture_held",
+          "identity": "DOT13-S-ea3093a08abee8b743ad",
+          "exact_locator": "Stable CH filing ID MzUxNzA3MzI3MmFkaXF6a2N4, PDF page 88 deed recital A (search index used for locator; original bytes captured but scanned text not extracted)",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "HELD signed transport; scanned source text not independently extracted in this run, search excerpt only as locator. No contractual facts counted; clean CH register charge entity/date/status in D13-OCT-24. Obtain source-owner approved clean/canonical contract before claimed terms.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No new contract diagram/terms while held.",
+        "explanatory_wording": "Document locator identifies a candidate Global Agreement and security deed between OEL and Shell Energy Europe (agent STASCO); review exact instrument to determine continuing procurement/credit support and separate release arrangements.",
+        "drill_down": "Exact document/revision, period, legal entity, source section, metric basis and limitations; source owner decision before any display.",
+        "render_status": "not published; only after Source and independent architecture review"
+      },
+      "entities": [
+        "Octopus Energy Group"
+      ],
+      "hold_boundary": "Signed transport not fetched, discovery only. No agreement terms asserted.",
+      "group_disposition": "held_only"
+    }
+  ],
+  "qa": {
+    "passed": [
+      "Unique observation IDs and exact source IDs linked; direct capture dates/status/hashes recorded.",
+      "OEL standalone revenue category sum/FRS P&L, global Group revenue categories and cash/APM bridges checked; legal and consolidation scopes deliberately nested not additive.",
+      "External commercial statements are announcements, templates, MoUs or historical facts with precise state; no claims of live contract value, buyer intent, actual forecast savings, new procurement or score.",
+      "Grouped observations deduplicated against prior Wave04 and inventory; new fields extracted from identical Group FY25 source, no duplicate source admission/count.",
+      "No protected source text/raw documents, query-bearing signed URLs or personal contact data persisted."
+    ],
+    "remaining": [
+      "FY26 Origin investor copies held because query-bearing, primary issuer URLs failed; no clean FY26 issuer Group or UK retail accounts located as at retrieval.",
+      "FY25 OEL p5 net assets conflicts with p26 statutory financials and intercompany loans narrative with distinct Note22. Rounded and inconsistent figures flagged; exact correction not presumed.",
+      "Standalone legal OEL vs Group FY25 UK customers not reconciled; CSS perimeter different and regulator strand handles exact reconciliation.",
+      "No admitted Source lifecycle or rendered-screen coverage independently certified. Exact review and route identity validation required before acceptance."
+    ]
+  }
+}
