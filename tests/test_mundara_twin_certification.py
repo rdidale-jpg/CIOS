@@ -15,7 +15,8 @@ class TestTwinCertification(unittest.TestCase):
     def test_complete_inventory_is_reviewable_not_certified(self):
         self.assertEqual(c.completion_blockers(('identity', 'economics'),
                          (complete('identity'), complete('economics'))), ())
-        self.assertIn('unassessed', c.subject_status())
+        self.assertEqual('', c.subject_status())
+        self.assertEqual('', c.directory_status())
         self.assertNotIn('data-twin-certification="certified"', c.subject_status())
 
     def test_every_required_item_must_be_present_exactly_once(self):
@@ -52,10 +53,14 @@ class TestTwinCertification(unittest.TestCase):
         self.assertTrue(c.completion_blockers(('shareholder_return',), (n,)))
 
     def test_public_projection_does_not_claim_count_or_certificate(self):
-        self.assertIn('Certification not assessed', c.directory_status())
-        self.assertIn('Certification not assessed', c.subject_status())
-        self.assertIn(c.METHOD, c.subject_status())
-        self.assertIn('not yet available', c.discovery())
+        self.assertEqual('', c.directory_status())
+        self.assertEqual('', c.subject_status())
+        self.assertIn(c.METHOD, c.discovery())
+        self.assertIn('No certificates published yet', c.discovery())
+        self.assertIn('data-twin-certification-legend="true"', c.discovery())
+        self.assertIn('aria-hidden="true"', c.mark_key())
+        self.assertNotIn('data-twin-certification="certified"', c.discovery())
+        self.assertNotIn('Certification not assessed', c.explained())
         self.assertIn('id="twin-certification"', c.discovery())
         self.assertIn('id="twin-certification"', c.explained())
         self.assertIn('Every applicable', c.explained())
