@@ -1124,3 +1124,47 @@ def test_p73_banking_aviation_role_specific_tablet_depth(engine, monkeypatch, tm
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_p75_role_journeys_tablet(engine,monkeypatch,tmp_path):
+    from cios.applications.flora import mundara_p75_depth as depth
+    from tests.test_mundara_p6_enterprises import p75_pins
+    from tests.test_mundara_intelligence_delivery import owned
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    owned(p75_pins())
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True);thread.start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    page=browser.new_page(viewport={'width':width,'height':height},has_touch=True)
+                    page.set_default_timeout(20000)
+                    errors=[]
+                    page.on('pageerror',lambda error:errors.append(str(error)))
+                    for path in depth.JOURNEYS:
+                        assert page.goto(base+p5.url(path,'inside'),wait_until='domcontentloaded').status==200
+                        region=page.locator('section[data-p75-journey]')
+                        assert region.count()==1 and region.is_visible(),(path,width)
+                        proof=region.locator('article[data-p75-status="connected"] details').first
+                        proof.locator('summary').click()
+                        assert proof.get_attribute('open') is not None
+                        assert region.locator('article[data-p75-status="gap"]').first.is_visible()
+                        assert page.get_by_role('link',name='Back a screen',exact=True).is_visible()
+                        assert page.get_by_role('link',name='UK home',exact=True).is_visible()
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(path,width)
+                    bt='/mundara/uk/telecommunications/bt'
+                    assert page.goto(base+bt,wait_until='domcontentloaded').status==200
+                    chart=page.locator('[data-p75-chart="bt-service-revenue"]')
+                    assert chart.is_visible()
+                    chart.locator('summary').click()
+                    assert chart.locator('details').get_attribute('open') is not None
+                    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                    assert not errors,errors
+                    page.close()
+                browser.close()
+        finally:
+            server.shutdown();thread.join()

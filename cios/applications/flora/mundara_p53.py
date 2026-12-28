@@ -183,6 +183,7 @@ def render(path, view):
     detailed = detailed_profile(path, view, profile, records, lines)
     if detailed is not None:
         return detailed
+    from .mundara_p75_depth import render as dot_depth
     if path in mundara_p58.NEW_PROFILES or path in mundara_p59.NEW_PROFILES or path in mundara_p510.NEW_PROFILES:
         return mundara_p58.scoped_profile(path, view, profile, records)
     parent = profile.parent
@@ -235,6 +236,7 @@ def render(path, view):
                     financial_line(line,fact) for line,fact in selected.values())+'</div></section>'
         body += '<h2>Reviewed disclosures</h2>'
     from .mundara_p71_coverage import panel
+    body += dot_depth(path,view,records)
     body += panel(records,lines,path=path,view=view)
     body += '<div id="p71-reviewed-evidence"></div>'
     if records:

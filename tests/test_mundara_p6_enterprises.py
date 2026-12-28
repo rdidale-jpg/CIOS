@@ -171,3 +171,79 @@ def test_p73_exact_source_withdrawal_and_conflicts_remove_role_evidence(native_s
     owned([dict(row,lifecycle='withdrawn') if row['sha256']==doc[6] else row for row in pins])
     assert b'class="p73-journey"' not in native_server(p5.url(path,'inside'))[1]
     owned(pins)
+
+
+def p75_pins():
+    """Only pre-existing exact reviewed originals, never Dot candidate captures."""
+    from cios.applications.flora import mundara_banking_research as banking
+    from cios.applications.flora import mundara_p510_evidence as p510
+    from cios.applications.flora import mundara_p75_depth as depth
+    pins = exact_pins()
+    for batch in (banking, p510):
+        pins += [{'url':doc[1], 'sha256':doc[6], 'lifecycle':'current'}
+                 for doc in batch.DOCUMENTS.values() if doc[6] in depth.REVISIONS.values()]
+    return list({(pin['url'],pin['sha256']):pin for pin in pins}.values())
+
+
+def test_p75_existing_owner_native_depth_and_exact_gate(native_server):
+    from cios.applications.flora import mundara_p75_depth as depth
+    pins=p75_pins()
+    owned(pins)
+    assert len(depth.JOURNEYS)==12 and len(depth.EXACT_DOT_REUSE)==2
+    for path,(_,stages) in depth.JOURNEYS.items():
+        for view in ('landscape','inside','forces'):
+            status,body=native_server(p5.url(path,view))
+            assert status==200, (path,view,status)
+            assert body.count(f'data-p75-journey="{path}"'.encode())==1, (path,view)
+            assert b'Back a screen' in body and b'UK home' in body
+            if view!='landscape':
+                assert body.count(b'data-p75-status=')==len(stages)
+                assert b'data-p75-status="connected"' in body and b'data-p75-status="gap"' in body
+                for _,_,ids in stages:
+                    for identifier in ids:
+                        assert f'data-p75-claim="{identifier}"'.encode() in body,(path,identifier)
+            assert all(experience.visitor_link(href) for href in Links(body).hrefs),path
+        assert native_server(path+'?view=opportunities')[0]==403
+    hsbc,identifier,revision=depth.EXACT_DOT_REUSE['DOT09-HCTX']
+    records,_=p53.evidence(p53.PROFILES[hsbc])
+    row=next(r for r in records if r['id']==identifier)
+    assert depth.selected(hsbc,[row])
+    assert not depth.selected(hsbc,[dict(row,perimeter='different legal perimeter')])
+    assert not depth.selected(hsbc,[dict(row,revision='a'*64)])
+    assert not depth.selected(hsbc,[row,dict(row,summary='conflict')])
+    assert not depth.selected('/mundara/uk/banking/lloyds',[row])
+    owned([dict(pin,lifecycle='withdrawn') if pin['sha256']==revision else pin for pin in pins])
+    assert b'data-p75-journey' not in native_server(p5.url(hsbc,'inside'))[1]
+    owned(pins)
+    bt,identifier,revision=depth.EXACT_DOT_REUSE['TEL6-O035']
+    status,body=native_server(bt)
+    assert status==200 and b'data-p75-chart="bt-service-revenue"' in body
+    assert '£7,685m'.encode() in body and '£7,726m'.encode() in body
+    assert b'different definitions' in body
+    owned([dict(pin,lifecycle='withdrawn') if pin['sha256']==revision else pin for pin in pins])
+    assert b'data-p75-chart' not in native_server(bt)[1]
+    assert f'data-p75-claim="{identifier}"'.encode() not in native_server(p5.url(bt,'inside'))[1]
+    owned(pins)
+
+
+def test_p75_review_cursor_is_not_a_publication():
+    import runpy
+    tool=runpy.run_path(str(Path(__file__).parents[1]/'tools/ci/dot_integration_review.py'))
+    delta=tool['delta']
+    current=[{'id':'A','decision':'review_required'}]
+    assert delta(current,current,False)['status']=='no_op'
+    assert delta(current,current,True)['changed_or_recheck']==['A']
+    assert delta([],current,False)['absent_review']==['A']
+    assert delta(current,[],False)['added']==['A']
+    assert delta([dict(current[0],decision='hold')],current,False)['changed_or_recheck']==['A']
+    artifact=Path(__file__).parents[1]/'docs/flora-runtime/groe-p75'
+    receipt=json.loads((artifact/'receipt.json').read_text())
+    assert receipt['index_blob']==tool['blob'](artifact/'candidate-index.jsonl')
+    assert receipt['source_index_blob']==tool['blob'](artifact/'source-index.json')
+    assert receipt['group_records']==852 and receipt['source_identities']==685
+    assert receipt['new_source_admissions']==receipt['new_claim_publications']==0
+    index=[json.loads(line) for line in (artifact/'candidate-index.jsonl').read_text().splitlines()]
+    exact=[row for row in index if row['decision']=='exact_retained_reuse_runtime_gate_required']
+    assert {row['id'] for row in exact}=={'DOT09-HCTX','TEL6-O035'}
+    assert all(row['publication']=='not a new admission or publication' for row in index)
+    assert json.loads((artifact/'replay-receipt.json').read_text())['delta_counts']['status']=='no_op'

@@ -372,6 +372,8 @@ def render(path, view, profile, records, lines=()):
     body += _section(path,view,plan,rows)
     from .mundara_p73_depth import render as role_depth
     body += role_depth(path,view,tuple(rows.values()),lines)
+    from .mundara_p75_depth import render as dot_depth
+    body += dot_depth(path,view,tuple(rows.values()))
     # All original public disclosures remain reachable and inspectable on every
     # perspective, including records not selected for one executive lens.
     from .mundara_p5 import row_summary
@@ -404,6 +406,7 @@ def provider_context(path, view):
     if not rows or not any(lens.identifier in rows for lens in plan.lenses):
         return ''
     headline = plan.headline if all(key in rows for key in plan.headline_requires) else 'Currently eligible provider disclosures'
+    from .mundara_p75_depth import render as dot_depth
     return (f'<section data-p6-enterprise="{e(path,quote=True)}" class="p54-section" style="--brand-accent:#648574"><p class="kicker">Evidence-backed executive reading</p>'
             f'<h2>{e(headline)}</h2><p>Deepened scoped reading; not a completed enterprise twin.</p>'
-            +_section(path,view,plan,rows)+'</section>')
+            +_section(path,view,plan,rows)+dot_depth(path,view,tuple(rows.values()))+'</section>')
