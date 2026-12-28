@@ -7,7 +7,6 @@ The review helper is deliberately not an authorization or publication gate.
 from dataclasses import dataclass
 
 METHOD = '/mundara/how-mundara-knows#twin-certification'
-UNASSESSED = 'Certification not assessed'
 
 
 @dataclass(frozen=True)
@@ -66,25 +65,31 @@ def completion_blockers(requirement_ids, results):
 
 
 def directory_status():
-    """Neutral status only. No private data, maturity inference or green seal."""
-    return '<p class="twin-cert-status" data-twin-certification="unassessed">Certification not assessed</p>'
+    """Blank until a current public certificate is available from its owner.
+
+    No assessment label or example mark on an uncertified profile. The future
+    positive badge must be fed by the owning authority, never a caller flag.
+    """
+    return ''
 
 
 def subject_status():
-    return ('<p class="twin-cert-status" data-twin-certification="unassessed">'
-            f'<a href="{METHOD}">{UNASSESSED}</a></p>')
+    """Same fail-closed, positive-only policy for enterprise/industry titles."""
+    return ''
 
 
-def home_link():
-    return '<a href="#twin-certification">Certified Twins</a>'
+def mark_key():
+    """Decorative legend example, not a certificate or per-subject status."""
+    return '<span class="twin-cert-mark twin-cert-mark-key" data-twin-certification-legend="true" aria-hidden="true"></span>'
 
 
 def discovery():
-    return ('<section id="twin-certification" class="atlas-certification" aria-labelledby="twin-certification-heading">'
-            '<h3 id="twin-certification-heading">Certified Twins</h3>'
-            '<p>Certification assessments are not yet available in this view. '
-            'Detailed or focused profiles are not certified Twins.</p>'
-            f'<p><a href="{METHOD}">What Twin certification means</a></p></section>')
+    """Compact Atlas status by the coverage strip, not an invented count."""
+    return ('<div id="twin-certification" class="atlas-certification">'
+            f'<a href="{METHOD}">{mark_key()}'
+            '<span class="atlas-certification-label">Certified Twins</span>'
+            '<span class="atlas-certification-state">No certificates published yet</span>'
+            '</a></div>')
 
 
 def explained():
@@ -95,11 +100,12 @@ def explained():
             'available in the relevant journey and independently reviewed. An incomplete area, missing evidence '
             'or unresolved material contradiction prevents certification. A genuine non-applicable requirement must be '
             'explicitly justified and reviewed.</p>'
-            '<dl><dt>Certified Twin</dt><dd>Complete and independently reviewed. Certification is Groe’s own assurance, '
+            f'<dl><dt>{mark_key()} Certified Twin</dt><dd>Complete and independently reviewed. Certification is Groe’s own assurance, '
             'not external accreditation or endorsement by the organisation.</dd>'
             '<dt>Detailed Profile</dt><dd>Selected evidence across several relevant topics; not proof of completeness.</dd>'
             '<dt>Focused Profile</dt><dd>Selected evidence about a smaller set of topics.</dd>'
-            '<dt>Ecosystem Reference</dt><dd>A verified identity and ecosystem role; not a complete profile.</dd>'
-            '<dt>Certification not assessed</dt><dd>No accepted certification assessment is available in this view.</dd></dl>'
+            '<dt>Ecosystem Reference</dt><dd>A verified identity and ecosystem role; not a complete profile.</dd></dl>'
+            '<p>The trust mark beside a profile means a current accepted certification has been published. '
+            'No mark simply means no current certificate is published for that profile.</p>'
             '<p>Industry and enterprise certification are separate. A material change or withdrawal requires review. '
             'New certifications will be announced only after an accepted decision; more research alone is not certification.</p></section>')

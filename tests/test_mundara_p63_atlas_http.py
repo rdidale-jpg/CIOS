@@ -269,3 +269,28 @@ def test_p8_native_explainability_and_assets(native_server):
             assert b'<h1>Insight Atlas</h1>' in body
     assert native_server('/mundara/my-atlas')[0] == 403
     assert native_server('/mundara/art/p8-unknown')[0] == 403
+
+def test_certification_mark_is_positive_only_and_atlas_legend_is_compact(native_server):
+    # Owner UX feedback: no repeated negative status on any uncertified profile.
+    status, body = native_server('/')
+    assert status == 200
+    intro = body.split(b'class="atlas-intro"',1)[1].split(b'</section>',1)[0]
+    assert intro.count(b'id="twin-certification"') == 1
+    assert b'data-twin-certification-legend="true"' in intro
+    assert b'No certificates published yet' in intro
+    assert b'href="/mundara/how-mundara-knows#twin-certification"' in intro
+    assert b'Certification not assessed' not in body
+    assert b'data-twin-certification="certified"' not in body
+    for route in ('/mundara/uk/banking/lloyds?view=inside',
+                  '/mundara/uk/aviation/easyjet?view=inside',
+                  '/mundara/uk/banking?view=landscape&topic=enterprises',
+                  '/mundara/uk/aviation?view=landscape&topic=enterprises'):
+        status, body = native_server(route)
+        assert status == 200, route
+        assert b'Certification not assessed' not in body, route
+        assert b'data-twin-certification="certified"' not in body, route
+        assert b'data-twin-certification-legend="true"' not in body, route
+    status, body = native_server(atlas.METHOD)
+    assert status == 200
+    assert b'The trust mark beside a profile means a current accepted certification has been published' in body
+    assert b'data-twin-certification-legend="true"' in body
