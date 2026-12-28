@@ -1,0 +1,3199 @@
+{
+  "run_index": 15,
+  "date": "2026-12-28",
+  "strand": "Amazon Web Services",
+  "disposition": "research-only, no eligible or rendered claim",
+  "observations": [
+    {
+      "id": "D15-AWS-01",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-chparent",
+          "location": "Overview: company type, overseas company info, registration number"
+        },
+        {
+          "source_id": "D15-AWS-S-chbranch",
+          "location": "Overview: UK establishment number, opening date, business activities"
+        },
+        {
+          "source_id": "D15-AWS-S-chest",
+          "location": "UK establishments list"
+        }
+      ],
+      "observation": "AWS EMEA SARL FC034225 is an active Luxembourg company (registration B186284) with UK establishment BR019315 opened 7 April 2017, whose activity description covers cloud infrastructure consultancy and training. This is a foreign company branch, not a UK incorporated subsidiary.",
+      "reporting_period": "Registry snapshot 2026-12-28; branch opened 2017-04-07",
+      "scope": "Legal company and branch registry",
+      "metrics": [],
+      "limitations": "Registry registration is not consolidation or a UK financial perimeter; cannot identify the invoicing counterparty for each customer contract.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Entity/branch relation graph, no implied consolidation.",
+        "explanatory_wording": "AWS EMEA SARL FC034225 is an active Luxembourg company (registration B186284) with UK establishment BR019315 opened 7 April 2017, whose activity description covers cloud infrastructure consultancy and training. This is a foreign company branch, not a UK incorporated subsidiary.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "TC5-AWS01"
+      ],
+      "canonical_measure_key": "D15-AWS-01",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-chparent",
+          "identity": "DOT15-S-37423b991fe77248fd1a",
+          "exact_locator": "Overview: company type, overseas company info, registration number",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-chbranch",
+          "identity": "DOT15-S-6750674584695a17dcdf",
+          "exact_locator": "Overview: UK establishment number, opening date, business activities",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-chest",
+          "identity": "DOT15-S-fd898226542d56292e98",
+          "exact_locator": "UK establishments list",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Registry registration is not consolidation or a UK financial perimeter; cannot identify the invoicing counterparty for each customer contract.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Entity/branch relation graph, no implied consolidation.",
+        "explanatory_wording": "AWS EMEA SARL FC034225 is an active Luxembourg company (registration B186284) with UK establishment BR019315 opened 7 April 2017, whose activity description covers cloud infrastructure consultancy and training. This is a foreign company branch, not a UK incorporated subsidiary.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-02",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ads",
+          "location": "Overview: registration/status/type/incorporation/SIC"
+        },
+        {
+          "source_id": "D15-AWS-S-chkuiper",
+          "location": "Overview: previous company names and nature of business"
+        },
+        {
+          "source_id": "D15-AWS-S-eapermit",
+          "location": "Permit issue summary"
+        }
+      ],
+      "observation": "Amazon Data Services UK Ltd 09959151 was incorporated 19 January 2016, registered nature 82990; it is also named as operator in a regulatory permit. A distinct legal entity 08650665, formerly Amazon Web Services UK Limited from Aug 2013 to Sep 2022, is now Amazon Kuiper UK Ltd with satellite telecommunications registered nature 61300. Do not join the old AWS name to the cloud perimeter.",
+      "reporting_period": "Current legal register snapshot; name change 2022",
+      "scope": "Separate UK legal identities; no consolidated AWS UK attribution",
+      "metrics": [],
+      "limitations": "Registry classifications are not official economic ecosystem partitions; permit does not disclose complete group scope, ownership or operating scale.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Entity timeline and name warning.",
+        "explanatory_wording": "Amazon Data Services UK Ltd 09959151 was incorporated 19 January 2016, registered nature 82990; it is also named as operator in a regulatory permit. A distinct legal entity 08650665, formerly Amazon Web Services UK Limited from Aug 2013 to Sep 2022, is now Amazon Kuiper UK Ltd with satellite telecommunications registered nature 61300. Do not join the old AWS name to the cloud perimeter.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-02",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ads",
+          "identity": "DOT15-S-b74db0965dba706f2fa8",
+          "exact_locator": "Overview: registration/status/type/incorporation/SIC",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-chkuiper",
+          "identity": "DOT15-S-e2936a3a62df21a7a71b",
+          "exact_locator": "Overview: previous company names and nature of business",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-eapermit",
+          "identity": "DOT15-S-70ac722ae4f79ff066c4",
+          "exact_locator": "Permit issue summary",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Registry classifications are not official economic ecosystem partitions; permit does not disclose complete group scope, ownership or operating scale.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Entity timeline and name warning.",
+        "explanatory_wording": "Amazon Data Services UK Ltd 09959151 was incorporated 19 January 2016, registered nature 82990; it is also named as operator in a regulatory permit. A distinct legal entity 08650665, formerly Amazon Web Services UK Limited from Aug 2013 to Sep 2022, is now Amazon Kuiper UK Ltd with satellite telecommunications registered nature 61300. Do not join the old AWS name to the cloud perimeter.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-03",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-chhist",
+          "location": "Filing history: accounts filing 29 June 2026 and previous annual filings"
+        },
+        {
+          "source_id": "D15-AWS-S-adshist",
+          "location": "Filing history: 4 June 2026 FY25 accounts; 9 September 2025 FY24"
+        },
+        {
+          "source_id": "D15-AWS-S-ch25",
+          "location": "Exact 2025 accounts locator; signed redirect blocked"
+        },
+        {
+          "source_id": "D15-AWS-S-ads25",
+          "location": "Exact 2025 accounts locator; signed redirect blocked"
+        },
+        {
+          "source_id": "D15-AWS-S-ads24",
+          "location": "Exact FY24 accounts locator; signed redirect blocked"
+        }
+      ],
+      "observation": "Official registration records show filed EMEA SARL and Data Services accounts. Actual account content is held because official document links redirect to signed query-bearing transport; legal-entity UK turnover, employee count and assets remain unresolved.",
+      "reporting_period": "FY25 and FY24 filings",
+      "scope": "EMEA legal company and separate UK data services entity",
+      "metrics": [],
+      "limitations": "No extraction, no synthetic accounts, no UK revenue; filing metadata only. Source status held for accounts content.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "No financial graphic; show verified filing dates and status separately.",
+        "explanatory_wording": "Official registration records show filed EMEA SARL and Data Services accounts. Actual account content is held because official document links redirect to signed query-bearing transport; legal-entity UK turnover, employee count and assets remain unresolved.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-03",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-chhist",
+          "identity": "DOT15-S-14955f4153ba262bb73d",
+          "exact_locator": "Filing history: accounts filing 29 June 2026 and previous annual filings",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-adshist",
+          "identity": "DOT15-S-cf92f82d636d3d1ed247",
+          "exact_locator": "Filing history: 4 June 2026 FY25 accounts; 9 September 2025 FY24",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ch25",
+          "identity": "DOT15-S-db57c02392b9fae84dd2",
+          "exact_locator": "Exact 2025 accounts locator; signed redirect blocked",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ads25",
+          "identity": "DOT15-S-105248a57dc32c1f2cbf",
+          "exact_locator": "Exact 2025 accounts locator; signed redirect blocked",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ads24",
+          "identity": "DOT15-S-d4a2447297f8d617e659",
+          "exact_locator": "Exact FY24 accounts locator; signed redirect blocked",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No extraction, no synthetic accounts, no UK revenue; filing metadata only. Source status held for accounts content.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "No financial graphic; show verified filing dates and status separately.",
+        "explanatory_wording": "Official registration records show filed EMEA SARL and Data Services accounts. Actual account content is held because official document links redirect to signed query-bearing transport; legal-entity UK turnover, employee count and assets remain unresolved.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D15-AWS-04",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p68 Note10 Segment Information: Segment table"
+        },
+        {
+          "source_id": "D15-AWS-S-sec25",
+          "location": "Note10 Segment Information: Segment table"
+        }
+      ],
+      "observation": "Worldwide AWS annual revenue, operating expenses and operating income are a reporting segment, distinct from North America and International stores. 2025 sales increased while operating margin eased versus 2024; figures reconcile within each year.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Amazon.com Inc. global AWS reportable segment, US GAAP USD; NOT UK operations",
+      "metrics": [
+        {
+          "name": "net sales FY2023",
+          "value": 90757,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net sales FY2024",
+          "value": 107556,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net sales FY2025",
+          "value": 128725,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses FY2023",
+          "value": 66126,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses FY2024",
+          "value": 67722,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses FY2025",
+          "value": 83119,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income FY2023",
+          "value": 24631,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income FY2024",
+          "value": 39834,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income FY2025",
+          "value": 45606,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating margin FY2023",
+          "value": 27.14,
+          "unit": "%",
+          "basis": "derived operating income/net sales ×100"
+        },
+        {
+          "name": "operating margin FY2024",
+          "value": 37.04,
+          "unit": "%",
+          "basis": "derived operating income/net sales ×100"
+        },
+        {
+          "name": "operating margin FY2025",
+          "value": 35.43,
+          "unit": "%",
+          "basis": "derived operating income/net sales ×100"
+        }
+      ],
+      "limitations": "Historical annual values new against Wave05/Q3 retained; margin derived. No AWS UK revenue, GVA or profitability inferred.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Three-year USDm paired sales and expenses, separate operating margin line.",
+        "explanatory_wording": "Worldwide AWS annual revenue, operating expenses and operating income are a reporting segment, distinct from North America and International stores. 2025 sales increased while operating margin eased versus 2024; figures reconcile within each year.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-04",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p68 Note10 Segment Information: Segment table",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-sec25",
+          "identity": "DOT15-S-57e3af67b677bc4f1431",
+          "exact_locator": "Note10 Segment Information: Segment table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Historical annual values new against Wave05/Q3 retained; margin derived. No AWS UK revenue, GVA or profitability inferred.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Three-year USDm paired sales and expenses, separate operating margin line.",
+        "explanatory_wording": "Worldwide AWS annual revenue, operating expenses and operating income are a reporting segment, distinct from North America and International stores. 2025 sales increased while operating margin eased versus 2024; figures reconcile within each year.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-05",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact and reconciliation",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed pp68–69 Note10: segment reconciliation and product/service table"
+        }
+      ],
+      "observation": "AWS segment sales and operating income are already included in consolidated Amazon results. North America and International other segments are separate; no stacking AWS above consolidated revenue.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Amazon consolidated total; AWS amount already included",
+      "metrics": [
+        {
+          "name": "consolidated net sales FY2023",
+          "value": 574785,
+          "unit": "USDm",
+          "basis": "Amazon group US GAAP"
+        },
+        {
+          "name": "consolidated net sales FY2024",
+          "value": 637959,
+          "unit": "USDm",
+          "basis": "Amazon group US GAAP"
+        },
+        {
+          "name": "consolidated net sales FY2025",
+          "value": 716924,
+          "unit": "USDm",
+          "basis": "Amazon group US GAAP"
+        },
+        {
+          "name": "consolidated operating income FY2023",
+          "value": 36852,
+          "unit": "USDm",
+          "basis": "Amazon group US GAAP"
+        },
+        {
+          "name": "consolidated operating income FY2024",
+          "value": 68593,
+          "unit": "USDm",
+          "basis": "Amazon group US GAAP"
+        },
+        {
+          "name": "consolidated operating income FY2025",
+          "value": 79975,
+          "unit": "USDm",
+          "basis": "Amazon group US GAAP"
+        }
+      ],
+      "limitations": "No double-counting when Amazon group and AWS appear across sectors.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Reconciled group-to-segment columns, non-additive parent/child.",
+        "explanatory_wording": "AWS segment sales and operating income are already included in consolidated Amazon results. North America and International other segments are separate; no stacking AWS above consolidated revenue.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-05",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed pp68–69 Note10: segment reconciliation and product/service table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No double-counting when Amazon group and AWS appear across sectors.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Reconciled group-to-segment columns, non-additive parent/child.",
+        "explanatory_wording": "AWS segment sales and operating income are already included in consolidated Amazon results. North America and International other segments are separate; no stacking AWS above consolidated revenue.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-06",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p69 Note10: Net sales attributed to countries"
+        }
+      ],
+      "observation": "Amazon group net sales attributed to the UK increased from FY23 to FY25. The attribution includes stores and AWS by selling entity, not AWS-alone UK revenue or location-of-production output.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Amazon consolidated attributed UK country sales",
+      "metrics": [
+        {
+          "name": "UK attributed net sales FY2023",
+          "value": 33591,
+          "unit": "USDm",
+          "basis": "country-focused stores or for AWS selling entity; Amazon group"
+        },
+        {
+          "name": "UK attributed net sales FY2024",
+          "value": 37855,
+          "unit": "USDm",
+          "basis": "country-focused stores or for AWS selling entity; Amazon group"
+        },
+        {
+          "name": "UK attributed net sales FY2025",
+          "value": 43212,
+          "unit": "USDm",
+          "basis": "country-focused stores or for AWS selling entity; Amazon group"
+        }
+      ],
+      "limitations": "No conversion into UK GVA or AWS local sales. Currency USD. Legal-entity and customer geography not reconciled.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Standalone country sales context, not on AWS UK performance chart.",
+        "explanatory_wording": "Amazon group net sales attributed to the UK increased from FY23 to FY25. The attribution includes stores and AWS by selling entity, not AWS-alone UK revenue or location-of-production output.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-06",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p69 Note10: Net sales attributed to countries",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No conversion into UK GVA or AWS local sales. Currency USD. Legal-entity and customer geography not reconciled.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Standalone country sales context, not on AWS UK performance chart.",
+        "explanatory_wording": "Amazon group net sales attributed to the UK increased from FY23 to FY25. The attribution includes stores and AWS by selling entity, not AWS-alone UK revenue or location-of-production output.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-07",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p70 Note10: segment assets, PPE, net additions table"
+        }
+      ],
+      "observation": "Global AWS allocated balance sheet asset and PPE values expanded between FY23 and FY25. Technology infrastructure assets are allocated among segments based on usage; consolidated assets include corporate items not in segment totals.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Amazon.com Inc. global AWS reportable segment, US GAAP USD; NOT UK operations",
+      "metrics": [
+        {
+          "name": "segment assets at year-end FY2023",
+          "value": 108533,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "segment assets at year-end FY2024",
+          "value": 155953,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "segment assets at year-end FY2025",
+          "value": 252588,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net property/equipment at year-end FY2023",
+          "value": 72701,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net property/equipment at year-end FY2024",
+          "value": 110683,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net property/equipment at year-end FY2025",
+          "value": 190055,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net PPE additions FY2023",
+          "value": 24843,
+          "unit": "USDm",
+          "basis": "includes non-cash items, not cash capex"
+        },
+        {
+          "name": "net PPE additions FY2024",
+          "value": 53267,
+          "unit": "USDm",
+          "basis": "includes non-cash items, not cash capex"
+        },
+        {
+          "name": "net PPE additions FY2025",
+          "value": 96496,
+          "unit": "USDm",
+          "basis": "includes non-cash items, not cash capex"
+        }
+      ],
+      "limitations": "Shared infrastructure usage allocation can change. Do not present net additions as cash capex or compare directly with UK investment commitment.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Annual stock/snapshot vs additions in separate panels.",
+        "explanatory_wording": "Global AWS allocated balance sheet asset and PPE values expanded between FY23 and FY25. Technology infrastructure assets are allocated among segments based on usage; consolidated assets include corporate items not in segment totals.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-07",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p70 Note10: segment assets, PPE, net additions table",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Shared infrastructure usage allocation can change. Do not present net additions as cash capex or compare directly with UK investment commitment.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Annual stock/snapshot vs additions in separate panels.",
+        "explanatory_wording": "Global AWS allocated balance sheet asset and PPE values expanded between FY23 and FY25. Technology infrastructure assets are allocated among segments based on usage; consolidated assets include corporate items not in segment totals.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-08",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed pp70–71 Note10: additions footnote and D&A tables"
+        }
+      ],
+      "observation": "Global AWS capital-intensity evidence includes depreciation/amortisation and finance-lease/build-to-suit additions within PPE additions. This distinguishes investment asset flow from depreciation expense and cash outlay.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Amazon.com Inc. global AWS reportable segment, US GAAP USD; NOT UK operations",
+      "metrics": [
+        {
+          "name": "D&A FY2023",
+          "value": 12531,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "D&A FY2024",
+          "value": 13320,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "D&A FY2025",
+          "value": 21450,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "finance lease additions included in PPE additions FY2023",
+          "value": 117,
+          "unit": "USDm",
+          "basis": "included in additions; 2025 issuer $1.9bn"
+        },
+        {
+          "name": "finance lease additions included in PPE additions FY2024",
+          "value": 238,
+          "unit": "USDm",
+          "basis": "included in additions; 2025 issuer $1.9bn"
+        },
+        {
+          "name": "finance lease additions included in PPE additions FY2025",
+          "value": 1900,
+          "unit": "USDm",
+          "basis": "included in additions; 2025 issuer $1.9bn"
+        },
+        {
+          "name": "build to suit additions included in PPE FY2023",
+          "value": 1,
+          "unit": "USDm",
+          "basis": "included in additions"
+        },
+        {
+          "name": "build to suit additions included in PPE FY2024",
+          "value": 8,
+          "unit": "USDm",
+          "basis": "included in additions"
+        },
+        {
+          "name": "build to suit additions included in PPE FY2025",
+          "value": 421,
+          "unit": "USDm",
+          "basis": "included in additions"
+        }
+      ],
+      "limitations": "Do not add lease subsets to net additions. Allocation basis not geographically identified; no cash flow attribution.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Separate D&A and net additions; footnote included leases.",
+        "explanatory_wording": "Global AWS capital-intensity evidence includes depreciation/amortisation and finance-lease/build-to-suit additions within PPE additions. This distinguishes investment asset flow from depreciation expense and cash outlay.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-08",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed pp70–71 Note10: additions footnote and D&A tables",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not add lease subsets to net additions. Allocation basis not geographically identified; no cash flow attribution.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Separate D&A and net additions; footnote included leases.",
+        "explanatory_wording": "Global AWS capital-intensity evidence includes depreciation/amortisation and finance-lease/build-to-suit additions within PPE additions. This distinguishes investment asset flow from depreciation expense and cash outlay.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-09",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-secq3",
+          "location": "Note8 Segment Information printed pp23–26: segment performance table"
+        },
+        {
+          "source_id": "D15-AWS-S-q3ir",
+          "location": "Financial tables for Q3 and nine months"
+        }
+      ],
+      "observation": "Exact global AWS quarterly and nine-month net sales, operating expenses and operating income support comparable period reconciliation. Rounded quarterly sales and op profit already retained; new nine-month series, exact margins and expense bridge are candidate delta.",
+      "reporting_period": "Q3 and 9m ended 30 September 2025/2026",
+      "scope": "Amazon.com Inc. global AWS reportable segment, US GAAP USD; NOT UK operations",
+      "metrics": [
+        {
+          "name": "net sales Q3 2025",
+          "value": 33006,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net sales Q3 2026",
+          "value": 45984,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses Q3 2025",
+          "value": 21572,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses Q3 2026",
+          "value": 28211,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income Q3 2025",
+          "value": 11434,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income Q3 2026",
+          "value": 17773,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net sales 9m 2025",
+          "value": 93146,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net sales 9m 2026",
+          "value": 125803,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses 9m 2025",
+          "value": 60005,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating expenses 9m 2026",
+          "value": 77248,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income 9m 2025",
+          "value": 33141,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating income 9m 2026",
+          "value": 48555,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "operating margin Q3 2025",
+          "value": 34.64,
+          "unit": "%",
+          "basis": "derived"
+        },
+        {
+          "name": "operating margin Q3 2026",
+          "value": 38.65,
+          "unit": "%",
+          "basis": "derived"
+        },
+        {
+          "name": "operating margin 9m 2025",
+          "value": 35.58,
+          "unit": "%",
+          "basis": "derived"
+        },
+        {
+          "name": "operating margin 9m 2026",
+          "value": 38.6,
+          "unit": "%",
+          "basis": "derived"
+        }
+      ],
+      "limitations": "Q3 rounded anchor not recounted; avoid quarter and nine-month addition; US GAAP interim unaudited, no UK split.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Separate Q3/YTD comparable bars; mark exact vs retained rounded anchors.",
+        "explanatory_wording": "Exact global AWS quarterly and nine-month net sales, operating expenses and operating income support comparable period reconciliation. Rounded quarterly sales and op profit already retained; new nine-month series, exact margins and expense bridge are candidate delta.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "r2-platform-aws-amzn-q3-finance"
+      ],
+      "canonical_measure_key": "D15-AWS-09",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-secq3",
+          "identity": "DOT15-S-216cba8924cb6d55f8c0",
+          "exact_locator": "Note8 Segment Information printed pp23–26: segment performance table",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-q3ir",
+          "identity": "DOT15-S-b0e8954bf82344f42fb0",
+          "exact_locator": "Financial tables for Q3 and nine months",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Q3 rounded anchor not recounted; avoid quarter and nine-month addition; US GAAP interim unaudited, no UK split.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Separate Q3/YTD comparable bars; mark exact vs retained rounded anchors.",
+        "explanatory_wording": "Exact global AWS quarterly and nine-month net sales, operating expenses and operating income support comparable period reconciliation. Rounded quarterly sales and op profit already retained; new nine-month series, exact margins and expense bridge are candidate delta.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-10",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-secq3",
+          "location": "Note8 Segment Information: PPE, assets, net additions and D&A tables, printed pp25–26"
+        }
+      ],
+      "observation": "YTD global AWS allocated PPE and total assets expanded markedly. Net PPE additions and depreciation grew in comparable nine-month periods. Net additions include noncash activity and shared usage-allocation effects.",
+      "reporting_period": "Q3 and 9m ended 30 September 2025/2026",
+      "scope": "Amazon.com Inc. global AWS reportable segment, US GAAP USD; NOT UK operations",
+      "metrics": [
+        {
+          "name": "segment assets 31 Dec 2025",
+          "value": 252588,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "segment assets 30 Sep 2026",
+          "value": 419594,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net PPE 31 Dec 2025",
+          "value": 190055,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net PPE 30 Sep 2026",
+          "value": 313009,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net additions 9m 2025",
+          "value": 64808,
+          "unit": "USDm",
+          "basis": "includes noncash"
+        },
+        {
+          "name": "net additions 9m 2026",
+          "value": 147236,
+          "unit": "USDm",
+          "basis": "includes noncash"
+        },
+        {
+          "name": "D&A 9m 2025",
+          "value": 14882,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "D&A 9m 2026",
+          "value": 24583,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "net additions Q3 2025",
+          "value": 28301,
+          "unit": "USDm",
+          "basis": "includes noncash"
+        },
+        {
+          "name": "net additions Q3 2026",
+          "value": 57116,
+          "unit": "USDm",
+          "basis": "includes noncash"
+        },
+        {
+          "name": "D&A Q3 2025",
+          "value": 5648,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        },
+        {
+          "name": "D&A Q3 2026",
+          "value": 9230,
+          "unit": "USDm",
+          "basis": "issuer reported US GAAP global AWS segment"
+        }
+      ],
+      "limitations": "Stocks at unlike interval vs flows in comparable periods; no UK asset allocation and no cash capex.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Stock timeline and separate 9m flow chart, no stacking quarter subset.",
+        "explanatory_wording": "YTD global AWS allocated PPE and total assets expanded markedly. Net PPE additions and depreciation grew in comparable nine-month periods. Net additions include noncash activity and shared usage-allocation effects.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-10",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-secq3",
+          "identity": "DOT15-S-216cba8924cb6d55f8c0",
+          "exact_locator": "Note8 Segment Information: PPE, assets, net additions and D&A tables, printed pp25–26",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Stocks at unlike interval vs flows in comparable periods; no UK asset allocation and no cash capex.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Stock timeline and separate 9m flow chart, no stacking quarter subset.",
+        "explanatory_wording": "YTD global AWS allocated PPE and total assets expanded markedly. Net PPE additions and depreciation grew in comparable nine-month periods. Net additions include noncash activity and shared usage-allocation effects.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-11",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed pp43–44 Note1 revenue: AWS and long-duration contract commissions"
+        },
+        {
+          "source_id": "D15-AWS-S-sec25",
+          "location": "Note1 Revenue: AWS"
+        }
+      ],
+      "observation": "AWS sells compute, storage, database and related services to startups, enterprises, government and academia. Most usage-based revenue is recognised as consumption occurs; fixed-term services may be recognised ratably. Certain sales commissions for long-term contracts are capitalised and amortised as services transfer.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Global AWS operating model and group accounting policies",
+      "metrics": [],
+      "limitations": "Service category definitions are not business-unit financial partitions and do not identify individual users or terms.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Conceptual path customer demand → service consumption → billing/revenue over time; no implied amounts.",
+        "explanatory_wording": "AWS sells compute, storage, database and related services to startups, enterprises, government and academia. Most usage-based revenue is recognised as consumption occurs; fixed-term services may be recognised ratably. Certain sales commissions for long-term contracts are capitalised and amortised as services transfer.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-11",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed pp43–44 Note1 revenue: AWS and long-duration contract commissions",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-sec25",
+          "identity": "DOT15-S-57e3af67b677bc4f1431",
+          "exact_locator": "Note1 Revenue: AWS",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Service category definitions are not business-unit financial partitions and do not identify individual users or terms.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Conceptual path customer demand → service consumption → billing/revenue over time; no implied amounts.",
+        "explanatory_wording": "AWS sells compute, storage, database and related services to startups, enterprises, government and academia. Most usage-based revenue is recognised as consumption occurs; fixed-term services may be recognised ratably. Certain sales commissions for long-term contracts are capitalised and amortised as services transfer.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-12",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p51 Note1 Unearned Revenue / remaining performance obligations"
+        },
+        {
+          "source_id": "D15-AWS-S-secq3",
+          "location": "Printed pp9–10 Note1 uneared revenue/remaining performance obligations"
+        }
+      ],
+      "observation": "As of year-end FY25 remaining performance obligations (primarily AWS contracts with original duration over one year) were $244bn with weighted average remaining life 4.1 years; at 30 Sep 2026 approximately $578bn, 6.1 years. Contracted future obligations are not earned revenue.",
+      "reporting_period": "31 Dec 2025 and 30 Sep 2026",
+      "scope": "Amazon group disclosed contract balances, primarily AWS >1-year original terms",
+      "metrics": [
+        {
+          "name": "RPO FY25",
+          "value": 244,
+          "unit": "USDbn",
+          "basis": "primarily AWS contracts over one year; original duration"
+        },
+        {
+          "name": "RPO Sep26",
+          "value": 578,
+          "unit": "USDbn",
+          "basis": "primarily AWS contracts over one year; original duration"
+        },
+        {
+          "name": "weighted average remaining life FY25",
+          "value": 4.1,
+          "unit": "years",
+          "basis": "issuer weighted remaining term"
+        },
+        {
+          "name": "weighted average remaining life Sep26",
+          "value": 6.1,
+          "unit": "years",
+          "basis": "issuer weighted remaining term"
+        }
+      ],
+      "limitations": "Not AWS-only backlog, no geography, cancellation/usage caveats; do not sum named contract announcements with aggregate RPO or imply realised revenue.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Discrete RPO snapshot and remaining life; not revenue pipeline forecast.",
+        "explanatory_wording": "As of year-end FY25 remaining performance obligations (primarily AWS contracts with original duration over one year) were $244bn with weighted average remaining life 4.1 years; at 30 Sep 2026 approximately $578bn, 6.1 years. Contracted future obligations are not earned revenue.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-12",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p51 Note1 Unearned Revenue / remaining performance obligations",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-secq3",
+          "identity": "DOT15-S-216cba8924cb6d55f8c0",
+          "exact_locator": "Printed pp9–10 Note1 uneared revenue/remaining performance obligations",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not AWS-only backlog, no geography, cancellation/usage caveats; do not sum named contract announcements with aggregate RPO or imply realised revenue.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Discrete RPO snapshot and remaining life; not revenue pipeline forecast.",
+        "explanatory_wording": "As of year-end FY25 remaining performance obligations (primarily AWS contracts with original duration over one year) were $244bn with weighted average remaining life 4.1 years; at 30 Sep 2026 approximately $578bn, 6.1 years. Contracted future obligations are not earned revenue.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-13",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p51 Note1 Unearned Revenue"
+        },
+        {
+          "source_id": "D15-AWS-S-secq3",
+          "location": "Printed pp9–10 Note1 Unearned revenue"
+        }
+      ],
+      "observation": "Amazon group unearned revenue is separate from remaining performance obligations. FY24 and FY25 total balances $24.6bn and $25.0bn; $17.4bn recognised in FY25 from beginning balance and $18.1bn in first nine months of 2026 from FY25 beginning balance; long-term unearned balance rose from $4.4bn to $6.5bn by Sep 2026.",
+      "reporting_period": "FY24/FY25 and 9m2026",
+      "scope": "Group unearned revenue; not AWS-only",
+      "metrics": [
+        {
+          "name": "unearned revenue FY24",
+          "value": 24.6,
+          "unit": "USDbn",
+          "basis": "reported consolidated contract liabilities or recognition from opening balance"
+        },
+        {
+          "name": "unearned revenue FY25",
+          "value": 25,
+          "unit": "USDbn",
+          "basis": "reported consolidated contract liabilities or recognition from opening balance"
+        },
+        {
+          "name": "FY25 recognised from starting balance",
+          "value": 17.4,
+          "unit": "USDbn",
+          "basis": "reported consolidated contract liabilities or recognition from opening balance"
+        },
+        {
+          "name": "9m26 recognised from starting balance",
+          "value": 18.1,
+          "unit": "USDbn",
+          "basis": "reported consolidated contract liabilities or recognition from opening balance"
+        },
+        {
+          "name": "long-term FY25",
+          "value": 4.4,
+          "unit": "USDbn",
+          "basis": "reported consolidated contract liabilities or recognition from opening balance"
+        },
+        {
+          "name": "long-term Sep26",
+          "value": 6.5,
+          "unit": "USDbn",
+          "basis": "reported consolidated contract liabilities or recognition from opening balance"
+        }
+      ],
+      "limitations": "Different periods; no RPO addition, no AWS standalone attribution.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Table only, limited scope label; not graph of AWS cash receipts.",
+        "explanatory_wording": "Amazon group unearned revenue is separate from remaining performance obligations. FY24 and FY25 total balances $24.6bn and $25.0bn; $17.4bn recognised in FY25 from beginning balance and $18.1bn in first nine months of 2026 from FY25 beginning balance; long-term unearned balance rose from $4.4bn to $6.5bn by Sep 2026.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-13",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p51 Note1 Unearned Revenue",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-secq3",
+          "identity": "DOT15-S-216cba8924cb6d55f8c0",
+          "exact_locator": "Printed pp9–10 Note1 Unearned revenue",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Different periods; no RPO addition, no AWS standalone attribution.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Table only, limited scope label; not graph of AWS cash receipts.",
+        "explanatory_wording": "Amazon group unearned revenue is separate from remaining performance obligations. FY24 and FY25 total balances $24.6bn and $25.0bn; $17.4bn recognised in FY25 from beginning balance and $18.1bn in first nine months of 2026 from FY25 beginning balance; long-term unearned balance rose from $4.4bn to $6.5bn by Sep 2026.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-14",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed pp25–27 MD&A Technology and infrastructure, Operating Income"
+        },
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p70 Note10: allocation basis"
+        }
+      ],
+      "observation": "Issuer cost model includes servers and network equipment, data-centre depreciation, rent, utilities and staff for technology/infrastructure. Usage-based allocation means AWS shares infrastructure assets with retail segments; fulfillment includes payment-processing expenses.",
+      "reporting_period": "CY2023–2025 ended 31 December",
+      "scope": "Amazon group costs and global AWS shared asset allocation",
+      "metrics": [],
+      "limitations": "No spend split or suppliers by service/location; no inference about UK unit economics.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Technology dependency role tree, no quantitative allocation.",
+        "explanatory_wording": "Issuer cost model includes servers and network equipment, data-centre depreciation, rent, utilities and staff for technology/infrastructure. Usage-based allocation means AWS shares infrastructure assets with retail segments; fulfillment includes payment-processing expenses.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-14",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed pp25–27 MD&A Technology and infrastructure, Operating Income",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p70 Note10: allocation basis",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No spend split or suppliers by service/location; no inference about UK unit economics.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Technology dependency role tree, no quantitative allocation.",
+        "explanatory_wording": "Issuer cost model includes servers and network equipment, data-centre depreciation, rent, utilities and staff for technology/infrastructure. Usage-based allocation means AWS shares infrastructure assets with retail segments; fulfillment includes payment-processing expenses.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-15",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "management observation",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed pp25–27 MD&A Net Sales and Operating Income: AWS"
+        },
+        {
+          "source_id": "D15-AWS-S-secq3",
+          "location": "Printed pp30–34 MD&A Results of Operations Net Sales/Operating Income: AWS"
+        }
+      ],
+      "observation": "Management attributes AWS sales growth to greater usage, partially offset by customer pricing from long-term contracts, with additional infrastructure investment offsetting operating-income growth. Currency movement reduced FY25 AWS operating income by $341m, 9m26 by $330m; Q3 operating-income effect not significant.",
+      "reporting_period": "FY2025 and 9m2026",
+      "scope": "Global AWS management explanation, reported FX operating-income effect",
+      "metrics": [
+        {
+          "name": "FX impact FY25",
+          "value": -341,
+          "unit": "USDm",
+          "basis": "management estimated effect on operating income"
+        },
+        {
+          "name": "FX impact 9m26",
+          "value": -330,
+          "unit": "USDm",
+          "basis": "management estimated effect on operating income"
+        }
+      ],
+      "limitations": "Management attribution, not quantified causal decomposition or scored PESTLE/SWOT. Distinguish response and observed outcomes.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Dated reported demand/cost/FX mechanism cards; no causal waterfall.",
+        "explanatory_wording": "Management attributes AWS sales growth to greater usage, partially offset by customer pricing from long-term contracts, with additional infrastructure investment offsetting operating-income growth. Currency movement reduced FY25 AWS operating income by $341m, 9m26 by $330m; Q3 operating-income effect not significant.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-15",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed pp25–27 MD&A Net Sales and Operating Income: AWS",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-secq3",
+          "identity": "DOT15-S-216cba8924cb6d55f8c0",
+          "exact_locator": "Printed pp30–34 MD&A Results of Operations Net Sales/Operating Income: AWS",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Management attribution, not quantified causal decomposition or scored PESTLE/SWOT. Distinguish response and observed outcomes.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Dated reported demand/cost/FX mechanism cards; no causal waterfall.",
+        "explanatory_wording": "Management attributes AWS sales growth to greater usage, partially offset by customer pricing from long-term contracts, with additional infrastructure investment offsetting operating-income growth. Currency movement reduced FY25 AWS operating income by $341m, 9m26 by $330m; Q3 operating-income effect not significant.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-16",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "identity/legal perimeter",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "Opening paragraphs and revision footer"
+        }
+      ],
+      "observation": "Issuer UK operations narrative reports four availability zones, two wavelength zones, two edge locations and one regional edge cache, versus retained fact sheet three availability zones and 38 points of presence. New vintage verified but terminology and change dates not reconciled; no claim that UK region expanded exactly one zone during pilot.",
+      "reporting_period": "2026-06-01 article revised 2026-10-13",
+      "scope": "AWS UK regional infrastructure categories",
+      "metrics": [
+        {
+          "name": "availability zones",
+          "value": 4,
+          "unit": "count",
+          "basis": "issuer UK narrative snapshot"
+        },
+        {
+          "name": "wavelength zones",
+          "value": 2,
+          "unit": "count",
+          "basis": "issuer UK narrative snapshot"
+        },
+        {
+          "name": "edge locations",
+          "value": 2,
+          "unit": "count",
+          "basis": "issuer UK narrative snapshot"
+        },
+        {
+          "name": "regional edge cache",
+          "value": 1,
+          "unit": "count",
+          "basis": "issuer UK narrative snapshot"
+        }
+      ],
+      "limitations": "Different infrastructure definitions and source vintage; prior TC5-AWS01 3 AZ and 38 PoPs cannot be overwritten or compared directly.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Date-labelled categorical counts; no locations/security-sensitive physical detail; no trend until aligned.",
+        "explanatory_wording": "Issuer UK operations narrative reports four availability zones, two wavelength zones, two edge locations and one regional edge cache, versus retained fact sheet three availability zones and 38 points of presence. New vintage verified but terminology and change dates not reconciled; no claim that UK region expanded exactly one zone during pilot.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "TC5-AWS01"
+      ],
+      "canonical_measure_key": "D15-AWS-16",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "Opening paragraphs and revision footer",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Different infrastructure definitions and source vintage; prior TC5-AWS01 3 AZ and 38 PoPs cannot be overwritten or compared directly.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Date-labelled categorical counts; no locations/security-sensitive physical detail; no trend until aligned.",
+        "explanatory_wording": "Issuer UK operations narrative reports four availability zones, two wavelength zones, two edge locations and one regional edge cache, versus retained fact sheet three availability zones and 38 points of presence. New vintage verified but terminology and change dates not reconciled; no claim that UK region expanded exactly one zone during pilot.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D15-AWS-17",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "economics/reconciliation",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ukaf",
+          "location": "Sections 1–2: How much tax and summary of investments"
+        },
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p69 Note10 country attribution"
+        }
+      ],
+      "observation": "Amazon UK issuer narrative reports FY25 UK activities revenue above £30bn, UK infrastructure investment above £2bn and total taxes over £6.5bn including directly incurred above £1.3bn. FY24 directly incurred >£1bn and total £5.8bn. These are Amazon group UK activities; $43.212bn country-attributed SEC group sales uses another basis and currency.",
+      "reporting_period": "FY2024/2025",
+      "scope": "Amazon group UK activities (issuer narrative), not AWS",
+      "metrics": [
+        {
+          "name": "FY25 UK revenue lower bound",
+          "value": 30,
+          "unit": "GBPbn",
+          "basis": "issuer disclosures; greater than except stated 5.8"
+        },
+        {
+          "name": "FY25 infrastructure investment lower bound",
+          "value": 2,
+          "unit": "GBPbn",
+          "basis": "issuer disclosures; greater than except stated 5.8"
+        },
+        {
+          "name": "FY25 directly incurred tax lower bound",
+          "value": 1.3,
+          "unit": "GBPbn",
+          "basis": "issuer disclosures; greater than except stated 5.8"
+        },
+        {
+          "name": "FY25 total tax lower bound",
+          "value": 6.5,
+          "unit": "GBPbn",
+          "basis": "issuer disclosures; greater than except stated 5.8"
+        },
+        {
+          "name": "FY24 directly incurred tax lower bound",
+          "value": 1,
+          "unit": "GBPbn",
+          "basis": "issuer disclosures; greater than except stated 5.8"
+        },
+        {
+          "name": "FY24 total tax",
+          "value": 5.8,
+          "unit": "GBPbn",
+          "basis": "issuer disclosures; greater than except stated 5.8"
+        }
+      ],
+      "limitations": "Tax collected for others is not own tax expense or GVA. Do not convert/force-reconcile unlike reporting definitions; no AWS subset.",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "Group context table only, excluded from AWS UK economics.",
+        "explanatory_wording": "Amazon UK issuer narrative reports FY25 UK activities revenue above £30bn, UK infrastructure investment above £2bn and total taxes over £6.5bn including directly incurred above £1.3bn. FY24 directly incurred >£1bn and total £5.8bn. These are Amazon group UK activities; $43.212bn country-attributed SEC group sales uses another basis and currency.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-17",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ukaf",
+          "identity": "DOT15-S-9ded9bd4ff7b6a3ac073",
+          "exact_locator": "Sections 1–2: How much tax and summary of investments",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p69 Note10 country attribution",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Tax collected for others is not own tax expense or GVA. Do not convert/force-reconcile unlike reporting definitions; no AWS subset.",
+      "presentation_candidate": {
+        "target_screen": "Landscape",
+        "graphic": "Group context table only, excluded from AWS UK economics.",
+        "explanatory_wording": "Amazon UK issuer narrative reports FY25 UK activities revenue above £30bn, UK infrastructure investment above £2bn and total taxes over £6.5bn including directly incurred above £1.3bn. FY24 directly incurred >£1bn and total £5.8bn. These are Amazon group UK activities; $43.212bn country-attributed SEC group sales uses another basis and currency.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-18",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported estimate and plan",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "Opening investment paragraphs and Amazon continued UK commitment"
+        },
+        {
+          "source_id": "D15-AWS-S-ukaf",
+          "location": "Section 2 investment"
+        }
+      ],
+      "observation": "Retained AWS £8bn 2024–28 investment plan remains a planned data-centre commitment. Issuer adds estimated through-2028 GDP contribution £14bn and annual average >14,000 FTE at local firms supporting the supply chain. Group 2025–27 £40bn investment plan and >£15bn reported one-year delivery span many Amazon activities.",
+      "reporting_period": "Plans as stated 2024–28; 2025–27 group and 2026 progress",
+      "scope": "UK AWS planned activity/economic estimates vs Amazon group",
+      "metrics": [
+        {
+          "name": "AWS estimated GDP contribution",
+          "value": 14,
+          "unit": "GBPbn",
+          "basis": "issuer estimated through 2028"
+        },
+        {
+          "name": "annual average estimated supported FTE lower bound",
+          "value": 14000,
+          "unit": "FTE",
+          "basis": "annual average estimated supply chain jobs exceeding figure"
+        },
+        {
+          "name": "group plan",
+          "value": 40,
+          "unit": "GBPbn",
+          "basis": "Amazon group announced 2025–27"
+        },
+        {
+          "name": "group progress lower bound",
+          "value": 15,
+          "unit": "GBPbn",
+          "basis": "issuer reported one-year investment exceeding figure"
+        }
+      ],
+      "limitations": "Issuer estimate, not realised output, direct AWS jobs or official UK GVA. £8bn anchor reused only. No aggregation of overlapping group/subset investments.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Planned vs estimated impact in qualitative separate tiles; no chart of realised results.",
+        "explanatory_wording": "Retained AWS £8bn 2024–28 investment plan remains a planned data-centre commitment. Issuer adds estimated through-2028 GDP contribution £14bn and annual average >14,000 FTE at local firms supporting the supply chain. Group 2025–27 £40bn investment plan and >£15bn reported one-year delivery span many Amazon activities.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "r2-platform-aws-uk-investment"
+      ],
+      "canonical_measure_key": "D15-AWS-18",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "Opening investment paragraphs and Amazon continued UK commitment",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ukaf",
+          "identity": "DOT15-S-9ded9bd4ff7b6a3ac073",
+          "exact_locator": "Section 2 investment",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Issuer estimate, not realised output, direct AWS jobs or official UK GVA. £8bn anchor reused only. No aggregation of overlapping group/subset investments.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Planned vs estimated impact in qualitative separate tiles; no chart of realised results.",
+        "explanatory_wording": "Retained AWS £8bn 2024–28 investment plan remains a planned data-centre commitment. Issuer adds estimated through-2028 GDP contribution £14bn and annual average >14,000 FTE at local firms supporting the supply chain. Group 2025–27 £40bn investment plan and >£15bn reported one-year delivery span many Amazon activities.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-19",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ar25",
+          "location": "Printed p5 Information About Our Executive Officers; p67 Note10 Chief Operating Decision Maker"
+        },
+        {
+          "source_id": "D15-AWS-S-steams",
+          "location": "S-team members list"
+        }
+      ],
+      "observation": "Matt Garman has led AWS as CEO since June 2024; Andy Jassy is Amazon President/CEO and identified as chief operating decision maker in segment disclosure. The issuer lists John Felton as AWS CFO, Colleen Aubrey as SVP AWS Applied AI Solutions and Prasad Kalyanaraman as VP AWS Infrastructure Services.",
+      "reporting_period": "2026 snapshot; CEO start June 2024",
+      "scope": "Global disclosed executive functions",
+      "metrics": [],
+      "limitations": "No complete organisation chart, subordinate reporting paths, delegated UK legal accountability or headcounts.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role accountability list, no inferred reporting lines.",
+        "explanatory_wording": "Matt Garman has led AWS as CEO since June 2024; Andy Jassy is Amazon President/CEO and identified as chief operating decision maker in segment disclosure. The issuer lists John Felton as AWS CFO, Colleen Aubrey as SVP AWS Applied AI Solutions and Prasad Kalyanaraman as VP AWS Infrastructure Services.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-19",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ar25",
+          "identity": "DOT15-S-54a2f05ef486d129a16a",
+          "exact_locator": "Printed p5 Information About Our Executive Officers; p67 Note10 Chief Operating Decision Maker",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-steams",
+          "identity": "DOT15-S-b5b2c1ebd5d2a50d0ad7",
+          "exact_locator": "S-team members list",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No complete organisation chart, subordinate reporting paths, delegated UK legal accountability or headcounts.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role accountability list, no inferred reporting lines.",
+        "explanatory_wording": "Matt Garman has led AWS as CEO since June 2024; Andy Jassy is Amazon President/CEO and identified as chief operating decision maker in segment disclosure. The issuer lists John Felton as AWS CFO, Colleen Aubrey as SVP AWS Applied AI Solutions and Prasad Kalyanaraman as VP AWS Infrastructure Services.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-20",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-treadwell",
+          "location": "Handover announcement effective date and Compute/ML Services remit"
+        },
+        {
+          "source_id": "D15-AWS-S-desantis",
+          "location": "Change announcement; foundation models, custom silicon and quantum remit"
+        },
+        {
+          "source_id": "D15-AWS-S-steams",
+          "location": "Current leadership list"
+        },
+        {
+          "source_id": "D15-AWS-S-awskay",
+          "location": "Alison Kay VP/MD AWS UK&I title in announcement"
+        }
+      ],
+      "observation": "Dave Treadwell took responsibility for AWS Compute & ML Services effective 1 Aug 2026, replacing Dave Brown. The issuer separately identifies Peter DeSantis leading Foundational AI Models, Custom Silicon and Quantum Computing, Swami Sivasubramanian for Agentic AI, and Alison Kay VP and managing director AWS UK & Ireland.",
+      "reporting_period": "Dec 2025; Aug 2026; Dec 2026",
+      "scope": "Reported executive roles global/UK&I",
+      "metrics": [],
+      "limitations": "Role descriptions not all AWS legal officer roles; no inferred hierarchy, UK geography or legal signatures.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated role assignments and transition, no guessed reporting.",
+        "explanatory_wording": "Dave Treadwell took responsibility for AWS Compute & ML Services effective 1 Aug 2026, replacing Dave Brown. The issuer separately identifies Peter DeSantis leading Foundational AI Models, Custom Silicon and Quantum Computing, Swami Sivasubramanian for Agentic AI, and Alison Kay VP and managing director AWS UK & Ireland.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-20",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-treadwell",
+          "identity": "DOT15-S-6467722b76846ed8fd49",
+          "exact_locator": "Handover announcement effective date and Compute/ML Services remit",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-desantis",
+          "identity": "DOT15-S-55d1533bbb58069d520f",
+          "exact_locator": "Change announcement; foundation models, custom silicon and quantum remit",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-steams",
+          "identity": "DOT15-S-b5b2c1ebd5d2a50d0ad7",
+          "exact_locator": "Current leadership list",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-awskay",
+          "identity": "DOT15-S-743bfacce1dd85e36b51",
+          "exact_locator": "Alison Kay VP/MD AWS UK&I title in announcement",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Role descriptions not all AWS legal officer roles; no inferred hierarchy, UK geography or legal signatures.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Dated role assignments and transition, no guessed reporting.",
+        "explanatory_wording": "Dave Treadwell took responsibility for AWS Compute & ML Services effective 1 Aug 2026, replacing Dave Brown. The issuer separately identifies Peter DeSantis leading Foundational AI Models, Custom Silicon and Quantum Computing, Swami Sivasubramanian for Agentic AI, and Alison Kay VP and managing director AWS UK & Ireland.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-21",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "leadership/accountability",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-chhist",
+          "location": "15 April 2026 director termination entry; 19 Sept 2025 director appointment entries"
+        },
+        {
+          "source_id": "D15-AWS-S-chpeople",
+          "location": "Current officer register"
+        },
+        {
+          "source_id": "D15-AWS-S-adshist",
+          "location": "Directors filing history: 7 Dec 2026, 20 Oct 2025 and 1 Sep 2025"
+        },
+        {
+          "source_id": "D15-AWS-S-adspeople",
+          "location": "Current officer register"
+        }
+      ],
+      "observation": "Companies House filings distinguish executive brand roles from filed legal company directorships. EMEA SARL filing records Afaf Chekkar cessation dated 31 March 2026 and Giuliano Serventi appointment dated 25 June 2025. Data Services UK Ltd recorded Lynne Riddiough Boylan appointment 17 October 2025 and Iain William Gavin appointment 1 September 2025; 7 Dec 2026 filings report Benjamin James Christopher Watson appointed 20 November 2026 and Alexander Robin Gordon Lucas ceased 24 November 2026.",
+      "reporting_period": "FY25–26 filing events, status checked 2026-12-28",
+      "scope": "Legal company officers; not all UK business leadership",
+      "metrics": [],
+      "limitations": "Registry records filing not full delegated accountability; no personal data, no inferred customer or technical responsibility.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role/legal officer table with event dates, not organisation chart.",
+        "explanatory_wording": "Companies House filings distinguish executive brand roles from filed legal company directorships. EMEA SARL filing records Afaf Chekkar cessation dated 31 March 2026 and Giuliano Serventi appointment dated 25 June 2025. Data Services UK Ltd recorded Lynne Riddiough Boylan appointment 17 October 2025 and Iain William Gavin appointment 1 September 2025; 7 Dec 2026 filings report Benjamin James Christopher Watson appointed 20 November 2026 and Alexander Robin Gordon Lucas ceased 24 November 2026.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-21",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-chhist",
+          "identity": "DOT15-S-14955f4153ba262bb73d",
+          "exact_locator": "15 April 2026 director termination entry; 19 Sept 2025 director appointment entries",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-chpeople",
+          "identity": "DOT15-S-cedee1751aa88c494f5d",
+          "exact_locator": "Current officer register",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-adshist",
+          "identity": "DOT15-S-cf92f82d636d3d1ed247",
+          "exact_locator": "Directors filing history: 7 Dec 2026, 20 Oct 2025 and 1 Sep 2025",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-adspeople",
+          "identity": "DOT15-S-00a401bf1cb399004506",
+          "exact_locator": "Current officer register",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Registry records filing not full delegated accountability; no personal data, no inferred customer or technical responsibility.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role/legal officer table with event dates, not organisation chart.",
+        "explanatory_wording": "Companies House filings distinguish executive brand roles from filed legal company directorships. EMEA SARL filing records Afaf Chekkar cessation dated 31 March 2026 and Giuliano Serventi appointment dated 25 June 2025. Data Services UK Ltd recorded Lynne Riddiough Boylan appointment 17 October 2025 and Iain William Gavin appointment 1 September 2025; 7 Dec 2026 filings report Benjamin James Christopher Watson appointed 20 November 2026 and Alexander Robin Gordon Lucas ceased 24 November 2026.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-22",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-secq3",
+          "location": "Printed pp9–10 Note1 Remaining performance obligations: joint commitment expansion"
+        }
+      ],
+      "observation": "Issuer states in Q1 2026 AWS and OpenAI Group PBC announced expansion of an existing $38bn multi-year arrangement by $100bn over eight years; in Q2 AWS and Anthropic announced expansion of an existing multi-year collaboration by more than $100bn over ten years. Both include contractual obligations linked to AWS-chip performance.",
+      "reporting_period": "Q1/Q2 2026 announcements; FY26 Q3 disclosure",
+      "scope": "Global AWS commitments with named counterparts",
+      "metrics": [
+        {
+          "name": "OpenAI prior commitment",
+          "value": 38,
+          "unit": "USDbn",
+          "basis": "announced multi-year arrangement; Anthropic exceeds figure"
+        },
+        {
+          "name": "OpenAI incremental announced commitment",
+          "value": 100,
+          "unit": "USDbn",
+          "basis": "announced multi-year arrangement; Anthropic exceeds figure"
+        },
+        {
+          "name": "Anthropic incremental announced commitment lower bound",
+          "value": 100,
+          "unit": "USDbn",
+          "basis": "announced multi-year arrangement; Anthropic exceeds figure"
+        },
+        {
+          "name": "OpenAI expansion term",
+          "value": 8,
+          "unit": "years",
+          "basis": "announced term"
+        },
+        {
+          "name": "Anthropic expansion term",
+          "value": 10,
+          "unit": "years",
+          "basis": "announced term"
+        }
+      ],
+      "limitations": "Reported announced commercial arrangements; not verified executed documents, dates of cash receipts, UK allocation, guaranteed revenue or additive RPO. Distinguish equity investment from customer relationship.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Counterparty relationship rows and term; no forecast or summed contract value.",
+        "explanatory_wording": "Issuer states in Q1 2026 AWS and OpenAI Group PBC announced expansion of an existing $38bn multi-year arrangement by $100bn over eight years; in Q2 AWS and Anthropic announced expansion of an existing multi-year collaboration by more than $100bn over ten years. Both include contractual obligations linked to AWS-chip performance.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-22",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-secq3",
+          "identity": "DOT15-S-216cba8924cb6d55f8c0",
+          "exact_locator": "Printed pp9–10 Note1 Remaining performance obligations: joint commitment expansion",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Reported announced commercial arrangements; not verified executed documents, dates of cash receipts, UK allocation, guaranteed revenue or additive RPO. Distinguish equity investment from customer relationship.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Counterparty relationship rows and term; no forecast or summed contract value.",
+        "explanatory_wording": "Issuer states in Q1 2026 AWS and OpenAI Group PBC announced expansion of an existing $38bn multi-year arrangement by $100bn over eight years; in Q2 AWS and Anthropic announced expansion of an existing multi-year collaboration by more than $100bn over ten years. Both include contractual obligations linked to AWS-chip performance.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-23",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-q3ir",
+          "location": "Additional announcements: AWS bullet 1"
+        }
+      ],
+      "observation": "Amazon reports new AWS agreements in Q3 2026 with Meta, NVIDIA, Salesforce, Oracle, Qualcomm, Verizon, ADP, Stripe and others. These are named agreements as reported by the issuer; buyer/supplier direction and delivery role are not identified for individual agreements.",
+      "reporting_period": "Q3 and 9m ended 30 September 2025/2026",
+      "scope": "Global AWS issuer agreement announcements",
+      "metrics": [],
+      "limitations": "Do not classify all counterparties as purchasers/suppliers or claim contract terms. Avoid duplicating Nvidia or other shared entity relationships; reuse this single observation by reference only.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Relationship register, no arrow direction or amounts unless independently confirmed.",
+        "explanatory_wording": "Amazon reports new AWS agreements in Q3 2026 with Meta, NVIDIA, Salesforce, Oracle, Qualcomm, Verizon, ADP, Stripe and others. These are named agreements as reported by the issuer; buyer/supplier direction and delivery role are not identified for individual agreements.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-23",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-q3ir",
+          "identity": "DOT15-S-b0e8954bf82344f42fb0",
+          "exact_locator": "Additional announcements: AWS bullet 1",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not classify all counterparties as purchasers/suppliers or claim contract terms. Avoid duplicating Nvidia or other shared entity relationships; reuse this single observation by reference only.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Relationship register, no arrow direction or amounts unless independently confirmed.",
+        "explanatory_wording": "Amazon reports new AWS agreements in Q3 2026 with Meta, NVIDIA, Salesforce, Oracle, Qualcomm, Verizon, ADP, Stripe and others. These are named agreements as reported by the issuer; buyer/supplier direction and delivery role are not identified for individual agreements.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-24",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-q3ir",
+          "location": "Additional announcements: AWS Bedrock, Managed Agents and AgentCore bullets"
+        }
+      ],
+      "observation": "Bedrock is a managed inference service spanning multiple external and Amazon model families. Amazon reported public preview of a managed agent service powered by OpenAI and AgentCore as a managed platform for agent deployment using multiple models and frameworks. Distinguish publicly previewed service from generally available and production outcomes.",
+      "reporting_period": "Q3 and 9m ended 30 September 2025/2026",
+      "scope": "Global AWS services and external model dependencies",
+      "metrics": [],
+      "limitations": "Bedrock retained service anchor not counted as new; new managed-agent/AgentCore state and supplier dependency only. Model providers not proven hosting supplier terms or UK availability.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Conceptual customer → managed service → selected model dependency path; preview tag.",
+        "explanatory_wording": "Bedrock is a managed inference service spanning multiple external and Amazon model families. Amazon reported public preview of a managed agent service powered by OpenAI and AgentCore as a managed platform for agent deployment using multiple models and frameworks. Distinguish publicly previewed service from generally available and production outcomes.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "r2-platform-aws-bedrock-offer"
+      ],
+      "canonical_measure_key": "D15-AWS-24",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-q3ir",
+          "identity": "DOT15-S-b0e8954bf82344f42fb0",
+          "exact_locator": "Additional announcements: AWS Bedrock, Managed Agents and AgentCore bullets",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Bedrock retained service anchor not counted as new; new managed-agent/AgentCore state and supplier dependency only. Model providers not proven hosting supplier terms or UK availability.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Conceptual customer → managed service → selected model dependency path; preview tag.",
+        "explanatory_wording": "Bedrock is a managed inference service spanning multiple external and Amazon model families. Amazon reported public preview of a managed agent service powered by OpenAI and AgentCore as a managed platform for agent deployment using multiple models and frameworks. Distinguish publicly previewed service from generally available and production outcomes.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-25",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "management-reported observation",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-q3ir",
+          "location": "Additional announcements: Bedrock spend/token volume, AgentCore adoption bullets"
+        }
+      ],
+      "observation": "Issuer reports Fortune 500 Bedrock spend nearly sevenfold year-on-year and overall Bedrock token volume nearly seventeenfold; AgentCore customer count described as tens of thousands, and Q3 deployed agents twice prior three quarters combined. Metrics describe service adoption from issuer, not customer outcomes or UK cohort.",
+      "reporting_period": "Q3 and 9m ended 30 September 2025/2026",
+      "scope": "Global product adoption; Fortune 500 spending subset vs total Bedrock token activity",
+      "metrics": [
+        {
+          "name": "Fortune 500 Bedrock spend relative YoY",
+          "value": 7,
+          "unit": "x",
+          "basis": "issuer approximations, first two nearly values; different denominators"
+        },
+        {
+          "name": "Bedrock token volume relative YoY",
+          "value": 17,
+          "unit": "x",
+          "basis": "issuer approximations, first two nearly values; different denominators"
+        },
+        {
+          "name": "AgentCore Q3 deployments relative prior three quarters combined",
+          "value": 2,
+          "unit": "x",
+          "basis": "issuer approximations, first two nearly values; different denominators"
+        }
+      ],
+      "limitations": "Not absolute spend, user counts or UK adoption; no comparative ROI or trend across unequal baselines.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "No combined growth chart; explanatory distinct-baseline cards.",
+        "explanatory_wording": "Issuer reports Fortune 500 Bedrock spend nearly sevenfold year-on-year and overall Bedrock token volume nearly seventeenfold; AgentCore customer count described as tens of thousands, and Q3 deployed agents twice prior three quarters combined. Metrics describe service adoption from issuer, not customer outcomes or UK cohort.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-25",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-q3ir",
+          "identity": "DOT15-S-b0e8954bf82344f42fb0",
+          "exact_locator": "Additional announcements: Bedrock spend/token volume, AgentCore adoption bullets",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Not absolute spend, user counts or UK adoption; no comparative ROI or trend across unequal baselines.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "No combined growth chart; explanatory distinct-baseline cards.",
+        "explanatory_wording": "Issuer reports Fortune 500 Bedrock spend nearly sevenfold year-on-year and overall Bedrock token volume nearly seventeenfold; AgentCore customer count described as tens of thousands, and Q3 deployed agents twice prior three quarters combined. Metrics describe service adoption from issuer, not customer outcomes or UK cohort.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-26",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "functions/customer/service flows",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-q3ir",
+          "location": "Additional announcements: Lambda run-rate bullet"
+        }
+      ],
+      "observation": "AWS reports Lambda, its serverless compute service, exceeded a $1bn annualised revenue run rate, naming Samsung, Volkswagen, United Airlines, Mercedes-Benz and Booking.com among users.",
+      "reporting_period": "Q3 and 9m ended 30 September 2025/2026",
+      "scope": "Global AWS Lambda product, not disclosed standalone annual financial segment",
+      "metrics": [
+        {
+          "name": "annualised revenue run rate lower bound",
+          "value": 1,
+          "unit": "USDbn",
+          "basis": "issuer run rate; exceeds amount"
+        }
+      ],
+      "limitations": "Run rate not recognised FY revenue, no contract terms or workload details by customer, no UK assignment.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Service-to-user role card and separately labelled run-rate, not annual sales chart.",
+        "explanatory_wording": "AWS reports Lambda, its serverless compute service, exceeded a $1bn annualised revenue run rate, naming Samsung, Volkswagen, United Airlines, Mercedes-Benz and Booking.com among users.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-26",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-q3ir",
+          "identity": "DOT15-S-b0e8954bf82344f42fb0",
+          "exact_locator": "Additional announcements: Lambda run-rate bullet",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Run rate not recognised FY revenue, no contract terms or workload details by customer, no UK assignment.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Service-to-user role card and separately labelled run-rate, not annual sales chart.",
+        "explanatory_wording": "AWS reports Lambda, its serverless compute service, exceeded a $1bn annualised revenue run rate, naming Samsung, Volkswagen, United Airlines, Mercedes-Benz and Booking.com among users.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-27",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-fleming",
+          "location": "Announcement opening and cloud-intelligence platform paragraphs"
+        },
+        {
+          "source_id": "D15-AWS-S-flemingpartners",
+          "location": "Partnership list"
+        },
+        {
+          "source_id": "D15-AWS-S-publicsector",
+          "location": "Fleming Initiative public sector announcement"
+        }
+      ],
+      "observation": "The Fleming Initiative, Imperial College London/Imperial College Healthcare NHS Trust partnership, reports receiving AWS cloud/AI technology and technical help worth up to several million pounds for a global antimicrobial resistance intelligence platform. Planned mechanism is connecting fragmented surveillance and research data with Bedrock and cloud services. Platform is under development; results not yet reported.",
+      "reporting_period": "2026-06-30 announcement",
+      "scope": "UK research/health programme with global data scope; technology support",
+      "metrics": [],
+      "limitations": "Non-specific value cap in technology/support, not cash procurement or AWS contract revenue. No clinical outcomes, no assumption of production state.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role flow research institutions → data platform (in build) → AWS cloud/AI support; no outcome visual.",
+        "explanatory_wording": "The Fleming Initiative, Imperial College London/Imperial College Healthcare NHS Trust partnership, reports receiving AWS cloud/AI technology and technical help worth up to several million pounds for a global antimicrobial resistance intelligence platform. Planned mechanism is connecting fragmented surveillance and research data with Bedrock and cloud services. Platform is under development; results not yet reported.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-27",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-fleming",
+          "identity": "DOT15-S-889e519a6b985df44635",
+          "exact_locator": "Announcement opening and cloud-intelligence platform paragraphs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-flemingpartners",
+          "identity": "DOT15-S-a155786a40461d39b003",
+          "exact_locator": "Partnership list",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-publicsector",
+          "identity": "DOT15-S-ee75ce65b4b93bfaa010",
+          "exact_locator": "Fleming Initiative public sector announcement",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Non-specific value cap in technology/support, not cash procurement or AWS contract revenue. No clinical outcomes, no assumption of production state.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role flow research institutions → data platform (in build) → AWS cloud/AI support; no outcome visual.",
+        "explanatory_wording": "The Fleming Initiative, Imperial College London/Imperial College Healthcare NHS Trust partnership, reports receiving AWS cloud/AI technology and technical help worth up to several million pounds for a global antimicrobial resistance intelligence platform. Planned mechanism is connecting fragmented surveillance and research data with Bedrock and cloud services. Platform is under development; results not yet reported.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-28",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported role observation",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-nhscases",
+          "location": "Last edited 9 June 2026; Royal Orthopaedic, Liverpool Women’s, Genomics England and Gloucestershire shared records sections"
+        }
+      ],
+      "observation": "NHS England Digital’s case-study index names roles: GE Healthcare Edison True PACS cloud deployment at Royal Orthopaedic Hospital; Fortrus medical-record digitisation for Liverpool Women’s; Lifebit research environment for Genomics England on AWS; Kainos shared-care record platform supported by AWS. Distinguish software/service integrators from hosting layer.",
+      "reporting_period": "Index last edited 2026-06-09; cases have disparate historical dates",
+      "scope": "UK health case study routes; mixed primary index and supplier case links",
+      "metrics": [],
+      "limitations": "Index names roles and service context but not contract holder, award value, service level, dates, measured or independent outcomes; drill to original buyer docs before full relationship claim. No Ireland case counted as UK.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role-only ecosystem relationships, no quantified outcomes.",
+        "explanatory_wording": "NHS England Digital’s case-study index names roles: GE Healthcare Edison True PACS cloud deployment at Royal Orthopaedic Hospital; Fortrus medical-record digitisation for Liverpool Women’s; Lifebit research environment for Genomics England on AWS; Kainos shared-care record platform supported by AWS. Distinguish software/service integrators from hosting layer.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-28",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-nhscases",
+          "identity": "DOT15-S-4c4610b295edd48d9f29",
+          "exact_locator": "Last edited 9 June 2026; Royal Orthopaedic, Liverpool Women’s, Genomics England and Gloucestershire shared records sections",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Index names roles and service context but not contract holder, award value, service level, dates, measured or independent outcomes; drill to original buyer docs before full relationship claim. No Ireland case counted as UK.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role-only ecosystem relationships, no quantified outcomes.",
+        "explanatory_wording": "NHS England Digital’s case-study index names roles: GE Healthcare Edison True PACS cloud deployment at Royal Orthopaedic Hospital; Fortrus medical-record digitisation for Liverpool Women’s; Lifebit research environment for Genomics England on AWS; Kainos shared-care record platform supported by AWS. Distinguish software/service integrators from hosting layer.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-29",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-eggp",
+          "location": "Signed PPA announcement; project status and turbine supplier paragraphs"
+        },
+        {
+          "source_id": "D15-AWS-S-energyportfolio",
+          "location": "Scottish renewable investment section; revised 30 Sep 2026"
+        }
+      ],
+      "observation": "egg Power (Liberty Global) announced signed UK Chirmorie wind offtake with Amazon for 90 MW; project rights acquired and construction moving forward. Vestas turbines are described as supplied to the project, not directly contracted to AWS. Counterparty and project state established, not delivered energy.",
+      "reporting_period": "2026-06-25 announcements",
+      "scope": "Amazon group UK power offtake; project developer and upstream supplier",
+      "metrics": [
+        {
+          "name": "PPA capacity",
+          "value": 90,
+          "unit": "MW",
+          "basis": "planned wind capacity covered by signed agreement"
+        }
+      ],
+      "limitations": "AWS-only share, price, duration, executed instrument, generation and physical delivery remain unknown. Not additive to total portfolio or AWS financial contribution.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Role graph: developer → Amazon group offtaker; Vestas upstream developer; planned status.",
+        "explanatory_wording": "egg Power (Liberty Global) announced signed UK Chirmorie wind offtake with Amazon for 90 MW; project rights acquired and construction moving forward. Vestas turbines are described as supplied to the project, not directly contracted to AWS. Counterparty and project state established, not delivered energy.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-29",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-eggp",
+          "identity": "DOT15-S-6f5c78d432c206665a69",
+          "exact_locator": "Signed PPA announcement; project status and turbine supplier paragraphs",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-energyportfolio",
+          "identity": "DOT15-S-457ae37d1dafc75bb356",
+          "exact_locator": "Scottish renewable investment section; revised 30 Sep 2026",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "AWS-only share, price, duration, executed instrument, generation and physical delivery remain unknown. Not additive to total portfolio or AWS financial contribution.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Role graph: developer → Amazon group offtaker; Vestas upstream developer; planned status.",
+        "explanatory_wording": "egg Power (Liberty Global) announced signed UK Chirmorie wind offtake with Amazon for 90 MW; project rights acquired and construction moving forward. Vestas turbines are described as supplied to the project, not directly contracted to AWS. Counterparty and project state established, not delivered energy.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-30",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-energyportfolio",
+          "location": "Mossy Hill wind PPA, project status and 30 Sept revision"
+        },
+        {
+          "source_id": "D15-AWS-S-statkraft",
+          "location": "FAQ: generation capacity and PPA; consented vs redesign"
+        }
+      ],
+      "observation": "Amazon states signed PPA for 36 MW from Statkraft’s Mossy Hill wind project, expected operating Nov 2030. Statkraft independently names the Amazon offtake and describes consented 48.8 MW design versus proposed 36 MW redesign. Planned project supply is not current operational generation.",
+      "reporting_period": "2026-09-30 issuer revision; Statkraft FAQ snapshot",
+      "scope": "Amazon group UK off-take; Statkraft project",
+      "metrics": [
+        {
+          "name": "Amazon PPA planned capacity",
+          "value": 36,
+          "unit": "MW",
+          "basis": "distinct agreement/project design basis"
+        },
+        {
+          "name": "consented original design maximum",
+          "value": 48.8,
+          "unit": "MW",
+          "basis": "distinct agreement/project design basis"
+        },
+        {
+          "name": "proposed redesign maximum",
+          "value": 36,
+          "unit": "MW",
+          "basis": "distinct agreement/project design basis"
+        }
+      ],
+      "limitations": "No add-up between old/proposed design or PPA; forecast date not delivered. No AWS-specific contract terms or allocation.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Development timeline/status with capacity basis, no live power output.",
+        "explanatory_wording": "Amazon states signed PPA for 36 MW from Statkraft’s Mossy Hill wind project, expected operating Nov 2030. Statkraft independently names the Amazon offtake and describes consented 48.8 MW design versus proposed 36 MW redesign. Planned project supply is not current operational generation.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-30",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-energyportfolio",
+          "identity": "DOT15-S-457ae37d1dafc75bb356",
+          "exact_locator": "Mossy Hill wind PPA, project status and 30 Sept revision",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-statkraft",
+          "identity": "DOT15-S-9484dc5b4b49494bc87c",
+          "exact_locator": "FAQ: generation capacity and PPA; consented vs redesign",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No add-up between old/proposed design or PPA; forecast date not delivered. No AWS-specific contract terms or allocation.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Development timeline/status with capacity basis, no live power output.",
+        "explanatory_wording": "Amazon states signed PPA for 36 MW from Statkraft’s Mossy Hill wind project, expected operating Nov 2030. Statkraft independently names the Amazon offtake and describes consented 48.8 MW design versus proposed 36 MW redesign. Planned project supply is not current operational generation.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-31",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_with_held_interpretation",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-energyportfolio",
+          "location": "Portfolio intro and September 2026 revision; Frontier Economics commentary"
+        },
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "Commitment to sustainability section"
+        },
+        {
+          "source_id": "D15-AWS-S-engie",
+          "location": "2024 Moray West PPA announcement"
+        }
+      ],
+      "observation": "Updated Amazon group portfolio narrative describes over 50 UK carbon-free projects and over 1 GW when fully operational, compared to earlier retained >40 projects/964 MW. Separate 2024 ENGIE announcement gives 473 MW Moray West PPA. Revised total, scope and project states must not be stacked or treated as AWS-alone delivery.",
+      "reporting_period": "2024 PPA announcement, 2026 revised portfolio snapshot",
+      "scope": "Amazon group UK renewable procurement, not AWS specific",
+      "metrics": [
+        {
+          "name": "portfolio lower bound",
+          "value": 50,
+          "unit": "projects",
+          "basis": "issuer >50 group UK carbon-free portfolio"
+        },
+        {
+          "name": "planned capacity lower bound",
+          "value": 1,
+          "unit": "GW",
+          "basis": "issuer >1 GW when fully operational"
+        },
+        {
+          "name": "historical Moray West PPA",
+          "value": 473,
+          "unit": "MW",
+          "basis": "2024 ENGIE announcement; scope historical"
+        }
+      ],
+      "limitations": "Earlier TC5-AWS02 and current issuer descriptions differ in scope/vintage; no net change computed. ENGIE PPA is historical contextual role, no proof of current delivered output.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Date-labelled scope/status table, no aggregate trend or generation claim.",
+        "explanatory_wording": "Updated Amazon group portfolio narrative describes over 50 UK carbon-free projects and over 1 GW when fully operational, compared to earlier retained >40 projects/964 MW. Separate 2024 ENGIE announcement gives 473 MW Moray West PPA. Revised total, scope and project states must not be stacked or treated as AWS-alone delivery.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "TC5-AWS02"
+      ],
+      "canonical_measure_key": "D15-AWS-31",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-energyportfolio",
+          "identity": "DOT15-S-457ae37d1dafc75bb356",
+          "exact_locator": "Portfolio intro and September 2026 revision; Frontier Economics commentary",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "Commitment to sustainability section",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-engie",
+          "identity": "DOT15-S-23231b41ee389a0c3e51",
+          "exact_locator": "2024 Moray West PPA announcement",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Earlier TC5-AWS02 and current issuer descriptions differ in scope/vintage; no net change computed. ENGIE PPA is historical contextual role, no proof of current delivered output.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Date-labelled scope/status table, no aggregate trend or generation claim.",
+        "explanatory_wording": "Updated Amazon group portfolio narrative describes over 50 UK carbon-free projects and over 1 GW when fully operational, compared to earlier retained >40 projects/964 MW. Separate 2024 ENGIE announcement gives 473 MW Moray West PPA. Revised total, scope and project states must not be stacked or treated as AWS-alone delivery.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D15-AWS-32",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported targets/management observation",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "Commitment to sustainability section, revised 13 Oct 2026"
+        }
+      ],
+      "observation": "Amazon reports new AWS data-centre design projected mechanical consumption reduction up to 46%, embodied concrete carbon reduction 35% and projected PUE 1.08; company states progress toward AWS 2030 water-positive goal at 75% in 2025. Design projections and company-reported goal progress are not measured UK operating-system outcomes.",
+      "reporting_period": "FY2025 goal progress, 2026 design disclosure",
+      "scope": "AWS cross-geographic design/progress, not UK regional operating measures",
+      "metrics": [
+        {
+          "name": "projected mechanical energy reduction upper bound",
+          "value": 46,
+          "unit": "%",
+          "basis": "issuer projected design vs issuer goal progress; different baselines"
+        },
+        {
+          "name": "projected embodied concrete carbon reduction",
+          "value": 35,
+          "unit": "%",
+          "basis": "issuer projected design vs issuer goal progress; different baselines"
+        },
+        {
+          "name": "water-positive goal progress",
+          "value": 75,
+          "unit": "%",
+          "basis": "issuer projected design vs issuer goal progress; different baselines"
+        },
+        {
+          "name": "projected PUE",
+          "value": 1.08,
+          "unit": "ratio",
+          "basis": "projected design, not operating fleet"
+        }
+      ],
+      "limitations": "Do not compare projected PUE to retained actual global PUE as realised improvement; no independently assured UK operational metric. Methodology and quantity denominator need review.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "No juxtaposed actual and projected PUE trend; separate target and actual provenance fields.",
+        "explanatory_wording": "Amazon reports new AWS data-centre design projected mechanical consumption reduction up to 46%, embodied concrete carbon reduction 35% and projected PUE 1.08; company states progress toward AWS 2030 water-positive goal at 75% in 2025. Design projections and company-reported goal progress are not measured UK operating-system outcomes.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "TC5-AWS02"
+      ],
+      "canonical_measure_key": "D15-AWS-32",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "Commitment to sustainability section, revised 13 Oct 2026",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Do not compare projected PUE to retained actual global PUE as realised improvement; no independently assured UK operational metric. Methodology and quantity denominator need review.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "No juxtaposed actual and projected PUE trend; separate target and actual provenance fields.",
+        "explanatory_wording": "Amazon reports new AWS data-centre design projected mechanical consumption reduction up to 46%, embodied concrete carbon reduction 35% and projected PUE 1.08; company states progress toward AWS 2030 water-positive goal at 75% in 2025. Design projections and company-reported goal progress are not measured UK operating-system outcomes.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-33",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "Supporting UK communities: ALET UTC programme and Skills to Jobs Tech Alliance"
+        }
+      ],
+      "observation": "AWS describes a UK digital-skills partnership with Activate Learning Education Trust for UTC students and UK skills alliance with an ambition to train 100,000 people in AI skills by 2030. Separate government AI Skills Boost aspiration of ten million workers is a national target, not AWS output.",
+      "reporting_period": "Programme current at 2026-10-13; target 2030",
+      "scope": "UK workforce programme, distinct participants and targets",
+      "metrics": [
+        {
+          "name": "AWS Skills to Jobs Tech Alliance target",
+          "value": 100000,
+          "unit": "people",
+          "basis": "programme aspiration by 2030"
+        }
+      ],
+      "limitations": "No count of participants completing training, employment conversion or measured UK output. Do not assign government target as AWS outcome.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Target card only; no progress graphic absent verified denominator.",
+        "explanatory_wording": "AWS describes a UK digital-skills partnership with Activate Learning Education Trust for UTC students and UK skills alliance with an ambition to train 100,000 people in AI skills by 2030. Separate government AI Skills Boost aspiration of ten million workers is a national target, not AWS output.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-33",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "Supporting UK communities: ALET UTC programme and Skills to Jobs Tech Alliance",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "No count of participants completing training, employment conversion or measured UK output. Do not assign government target as AWS outcome.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Target card only; no progress graphic absent verified denominator.",
+        "explanatory_wording": "AWS describes a UK digital-skills partnership with Activate Learning Education Trust for UTC students and UK skills alliance with an ambition to train 100,000 people in AI skills by 2030. Separate government AI Skills Boost aspiration of ten million workers is a national target, not AWS output.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-34",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "strategy/forces/mechanisms/outcomes",
+      "classification": "reported plan",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-awskay",
+          "location": "Accelerator opening, cloud credits/service remit, eligibility and Q1 2027 application paragraphs"
+        }
+      ],
+      "observation": "UK semiconductor accelerator detail extends the prior £25m cloud-credit anchor: planned Q1 2027 applications from UK-headquartered semiconductor/AI hardware firms, with STFC Hartree Centre supporting selection. Cloud capacity and specialist support are intended to run chip design/testing and allow workload scaling; credit is in-kind, not investment cash or contracted revenue.",
+      "reporting_period": "December 2026 announcement; intended Q1 2027 opening",
+      "scope": "AWS UK technology support initiative",
+      "metrics": [],
+      "limitations": "£25m retained not recounted; no recipients, credit utilisation, delivered designs or measured outcomes; no vendor sales opportunities inferred.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Programme milestone timeline: announced → intended applications → unknown delivery.",
+        "explanatory_wording": "UK semiconductor accelerator detail extends the prior £25m cloud-credit anchor: planned Q1 2027 applications from UK-headquartered semiconductor/AI hardware firms, with STFC Hartree Centre supporting selection. Cloud capacity and specialist support are intended to run chip design/testing and allow workload scaling; credit is in-kind, not investment cash or contracted revenue.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "TC5-AWS04"
+      ],
+      "canonical_measure_key": "D15-AWS-34",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-awskay",
+          "identity": "DOT15-S-743bfacce1dd85e36b51",
+          "exact_locator": "Accelerator opening, cloud credits/service remit, eligibility and Q1 2027 application paragraphs",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "£25m retained not recounted; no recipients, credit utilisation, delivered designs or measured outcomes; no vendor sales opportunities inferred.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Programme milestone timeline: announced → intended applications → unknown delivery.",
+        "explanatory_wording": "UK semiconductor accelerator detail extends the prior £25m cloud-credit anchor: planned Q1 2027 applications from UK-headquartered semiconductor/AI hardware firms, with STFC Hartree Centre supporting selection. Cloud capacity and specialist support are intended to run chip design/testing and allow workload scaling; credit is in-kind, not investment cash or contracted revenue.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_candidate_not_admitted"
+    },
+    {
+      "id": "D15-AWS-35",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "new_candidate_vs_prior_wave05_and_retained_inventory",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-eapermit",
+          "location": "Permit issue and updated status"
+        },
+        {
+          "source_id": "D15-AWS-S-eapermitdecision",
+          "location": "Decision document p1 scope/outcome, dated 27 July 2026"
+        },
+        {
+          "source_id": "D15-AWS-S-eaapp",
+          "location": "Advertisement: application scope/date"
+        },
+        {
+          "source_id": "D15-AWS-S-eawithdrawn",
+          "location": "Notice explicitly marked withdrawn"
+        }
+      ],
+      "observation": "Environment Agency official documentation names Amazon Data Services UK Ltd in a permit decision issued 27 July 2026, separately an August 2026 application advertisement and an earlier withdrawn advertisement. This supports regulated infrastructure dependency and issuer accountability, not operational capacity or approval of the other applications.",
+      "reporting_period": "July–Dec 2026 recorded decisions/status",
+      "scope": "Named UK operator and regulatory document states",
+      "metrics": [],
+      "limitations": "Keep respective permit, application and withdrawn publication only; no exact site or infrastructure-sensitive operating details reproduced. Do not treat withdrawal of advertisement as permit cancellation.",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Lifecycle state list only: issued / advertised / withdrawn publication; no site map.",
+        "explanatory_wording": "Environment Agency official documentation names Amazon Data Services UK Ltd in a permit decision issued 27 July 2026, separately an August 2026 application advertisement and an earlier withdrawn advertisement. This supports regulated infrastructure dependency and issuer accountability, not operational capacity or approval of the other applications.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-35",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-eapermit",
+          "identity": "DOT15-S-70ac722ae4f79ff066c4",
+          "exact_locator": "Permit issue and updated status",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-eapermitdecision",
+          "identity": "DOT15-S-3912853ba0da0112f354",
+          "exact_locator": "Decision document p1 scope/outcome, dated 27 July 2026",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-eaapp",
+          "identity": "DOT15-S-18b2a977666cb6dd14cf",
+          "exact_locator": "Advertisement: application scope/date",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-eawithdrawn",
+          "identity": "DOT15-S-0f574b261d2285f4984e",
+          "exact_locator": "Notice explicitly marked withdrawn",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Keep respective permit, application and withdrawn publication only; no exact site or infrastructure-sensitive operating details reproduced. Do not treat withdrawal of advertisement as permit cancellation.",
+      "presentation_candidate": {
+        "target_screen": "Forces",
+        "graphic": "Lifecycle state list only: issued / advertised / withdrawn publication; no site map.",
+        "explanatory_wording": "Environment Agency official documentation names Amazon Data Services UK Ltd in a permit decision issued 27 July 2026, separately an August 2026 application advertisement and an earlier withdrawn advertisement. This supports regulated infrastructure dependency and issuer accountability, not operational capacity or approval of the other applications.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "new_partial_with_explicit_held_subset"
+    },
+    {
+      "id": "D15-AWS-36",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "context_only",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-nationwide",
+          "location": "26 Jan 2026 agreement and Amazon Connect/Call Checker sections"
+        },
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "Customers paragraph"
+        }
+      ],
+      "observation": "Cross-industry continuity: issuer announced January 2026 agreement with Nationwide for workloads, Amazon Connect contact centre and Call Checker. Treat as reused/corroborating prior Banking strand rather than new customer claim. 17% figure is share of reported scams in 2024–25, not measured fraud reduction.",
+      "reporting_period": "Jan 2026 announcement; 2024–25 scam mix",
+      "scope": "Nationwide/AWS reported agreement; retained cross-industry context",
+      "metrics": [],
+      "limitations": "Run07 candidate overlap requires claim-level dedup; no new claim counted. Role and agreement reported, no customer legal entity terms, spend, no causal fraud reduction.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Use existing Banking shared link only, not duplicate relationship.",
+        "explanatory_wording": "Cross-industry continuity: issuer announced January 2026 agreement with Nationwide for workloads, Amazon Connect contact centre and Call Checker. Treat as reused/corroborating prior Banking strand rather than new customer claim. 17% figure is share of reported scams in 2024–25, not measured fraud reduction.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-36",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-nationwide",
+          "identity": "DOT15-S-c5da228dba0a472c7280",
+          "exact_locator": "26 Jan 2026 agreement and Amazon Connect/Call Checker sections",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "Customers paragraph",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Run07 candidate overlap requires claim-level dedup; no new claim counted. Role and agreement reported, no customer legal entity terms, spend, no causal fraud reduction.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "Use existing Banking shared link only, not duplicate relationship.",
+        "explanatory_wording": "Cross-industry continuity: issuer announced January 2026 agreement with Nationwide for workloads, Amazon Connect contact centre and Call Checker. Treat as reused/corroborating prior Banking strand rather than new customer claim. 17% figure is share of reported scams in 2024–25, not measured fraud reduction.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "context_or_retained_revalidation"
+    },
+    {
+      "id": "D15-AWS-37",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "held_only",
+      "source_status": "held_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-hmrctds",
+          "location": "Digital Outcomes opportunity details: technical delivery capabilities"
+        },
+        {
+          "source_id": "D15-AWS-S-hmrcaward",
+          "location": "Original award notice locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-hmrctender",
+          "location": "Tender locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-metcorrect",
+          "location": "Contracts Finder award locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-dwpcorrect",
+          "location": "Contracts Finder locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-nhcorrect",
+          "location": "Contracts Finder locator 403"
+        }
+      ],
+      "observation": "Procurement discovery only. HMRC capability description references AWS and/or Azure; inaccessible original Find a Tender/Contracts Finder records prevent verification of awards, pricing, contractual counterparty, dates or call-offs. No procurement opportunity or contract state asserted.",
+      "reporting_period": "Retrieved 2026-12-28",
+      "scope": "UK public procurement evidence discovery; not awarded AWS contracts",
+      "metrics": [],
+      "limitations": "Original notice retrieval failed 403; do not copy search snippets, capability requirements do not establish supplier or buyer intent.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No contract graphic; record held locators and precise missing fields.",
+        "explanatory_wording": "Procurement discovery only. HMRC capability description references AWS and/or Azure; inaccessible original Find a Tender/Contracts Finder records prevent verification of awards, pricing, contractual counterparty, dates or call-offs. No procurement opportunity or contract state asserted.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-37",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-hmrctds",
+          "identity": "DOT15-S-cd6ff37bec7d60001773",
+          "exact_locator": "Digital Outcomes opportunity details: technical delivery capabilities",
+          "source_disposition": "candidate/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-hmrcaward",
+          "identity": "DOT15-S-f5747675f2cfbf86fca1",
+          "exact_locator": "Original award notice locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-hmrctender",
+          "identity": "DOT15-S-a1f6f06ba5bc51dda6e6",
+          "exact_locator": "Tender locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-metcorrect",
+          "identity": "DOT15-S-de60fcb6833481d68aee",
+          "exact_locator": "Contracts Finder award locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-dwpcorrect",
+          "identity": "DOT15-S-ce6b737b54769810d47d",
+          "exact_locator": "Contracts Finder locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-nhcorrect",
+          "identity": "DOT15-S-552d8dafae6119d902e8",
+          "exact_locator": "Contracts Finder locator 403",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Original notice retrieval failed 403; do not copy search snippets, capability requirements do not establish supplier or buyer intent.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No contract graphic; record held locators and precise missing fields.",
+        "explanatory_wording": "Procurement discovery only. HMRC capability description references AWS and/or Azure; inaccessible original Find a Tender/Contracts Finder records prevent verification of awards, pricing, contractual counterparty, dates or call-offs. No procurement opportunity or contract state asserted.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D15-AWS-38",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "technology/dependencies",
+      "classification": "reported fact",
+      "novelty": "held_only",
+      "source_status": "held_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-taxuk",
+          "location": "AWS UK tax / seller scope page 403"
+        },
+        {
+          "source_id": "D15-AWS-S-customeragreement",
+          "location": "AWS Customer Agreement locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-sharedresp",
+          "location": "AWS Shared Responsibility model locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-awseurope",
+          "location": "EMEA legal contract terms locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-ukdataloc",
+          "location": "AWS region infrastructure locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-awsm9g",
+          "location": "London M9g service launch locator 403"
+        }
+      ],
+      "observation": "Current UK contracting, shared responsibility, data-residency categories and retained London M9g service announcement not independently resolved. Primary AWS pages returned HTTP403; source text and exact terms unavailable. No new capability or legal customer scope claim.",
+      "reporting_period": "Retrieved 2026-12-28",
+      "scope": "AWS global/UK website attempted; no content retrieved",
+      "metrics": [],
+      "limitations": "Held locators only; prior TC5-AWS03 remains held and not re-counted as research completion.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No graphic; preserve unresolved source terms and exact records.",
+        "explanatory_wording": "Current UK contracting, shared responsibility, data-residency categories and retained London M9g service announcement not independently resolved. Primary AWS pages returned HTTP403; source text and exact terms unavailable. No new capability or legal customer scope claim.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [
+        "TC5-AWS03"
+      ],
+      "canonical_measure_key": "D15-AWS-38",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-taxuk",
+          "identity": "DOT15-S-ce575064dabbaf131bb9",
+          "exact_locator": "AWS UK tax / seller scope page 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-customeragreement",
+          "identity": "DOT15-S-7e9050fdbe96670eadde",
+          "exact_locator": "AWS Customer Agreement locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-sharedresp",
+          "identity": "DOT15-S-2c4c353bd129512cc184",
+          "exact_locator": "AWS Shared Responsibility model locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-awseurope",
+          "identity": "DOT15-S-3ed9d84d2f57acc46ff9",
+          "exact_locator": "EMEA legal contract terms locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ukdataloc",
+          "identity": "DOT15-S-612cab0e87e23d0dd97d",
+          "exact_locator": "AWS region infrastructure locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-awsm9g",
+          "identity": "DOT15-S-d24aa0ea1b5ca02b91c9",
+          "exact_locator": "London M9g service launch locator 403",
+          "source_disposition": "held/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Held locators only; prior TC5-AWS03 remains held and not re-counted as research completion.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No graphic; preserve unresolved source terms and exact records.",
+        "explanatory_wording": "Current UK contracting, shared responsibility, data-residency categories and retained London M9g service announcement not independently resolved. Primary AWS pages returned HTTP403; source text and exact terms unavailable. No new capability or legal customer scope claim.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "held_only"
+    },
+    {
+      "id": "D15-AWS-39",
+      "enterprise": "Amazon Web Services (AWS)",
+      "existing_route": "/mundara/uk/technology/aws",
+      "field": "supplier/customer/contract",
+      "classification": "reported fact",
+      "novelty": "held_only",
+      "source_status": "held_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D15-AWS-S-biobank",
+          "location": "UK Biobank announcement primary locator 403"
+        },
+        {
+          "source_id": "D15-AWS-S-natwest",
+          "location": "NatWest technology/data/AI page title observed, body unavailable"
+        },
+        {
+          "source_id": "D15-AWS-S-ukplan",
+          "location": "AWS UK customers list as context"
+        }
+      ],
+      "observation": "UK customer role discovery preserved; UK Biobank and NatWest sources did not provide adequate extractable primary text for specific new substantiation. AWS UK issuer lists named customers, including prior NatWest and Nationwide links, but list does not prove contract terms or measurable outcomes.",
+      "reporting_period": "Source retrieval 2026-12-28",
+      "scope": "UK named customer routes, no contract-specific evidence",
+      "metrics": [],
+      "limitations": "Neither customer relationship counted as fresh verified delta. Keep buyer originals for review and dedup against Banking/health records.",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "No new customer graphic; cite prior accepted/retained relationship only if source owner confirms.",
+        "explanatory_wording": "UK customer role discovery preserved; UK Biobank and NatWest sources did not provide adequate extractable primary text for specific new substantiation. AWS UK issuer lists named customers, including prior NatWest and Nationwide links, but list does not prove contract terms or measurable outcomes.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "retained_context_ids": [],
+      "canonical_measure_key": "D15-AWS-39",
+      "source_identity_refs": [
+        {
+          "alias": "D15-AWS-S-biobank",
+          "identity": "DOT15-S-a08b45204fd2af3589a4",
+          "exact_locator": "UK Biobank announcement primary locator 403",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-natwest",
+          "identity": "DOT15-S-dff076bf157b256d8059",
+          "exact_locator": "NatWest technology/data/AI page title observed, body unavailable",
+          "source_disposition": "held/not admitted"
+        },
+        {
+          "alias": "D15-AWS-S-ukplan",
+          "identity": "DOT15-S-fc9e1ec4fdb976c543b0",
+          "exact_locator": "AWS UK customers list as context",
+          "source_disposition": "candidate/not admitted"
+        }
+      ],
+      "publication_state": "not admitted; not rendered; no product or canonical mutation",
+      "limitation": "Neither customer relationship counted as fresh verified delta. Keep buyer originals for review and dedup against Banking/health records.",
+      "presentation_candidate": {
+        "target_screen": "Inside",
+        "graphic": "No new customer graphic; cite prior accepted/retained relationship only if source owner confirms.",
+        "explanatory_wording": "UK customer role discovery preserved; UK Biobank and NatWest sources did not provide adequate extractable primary text for specific new substantiation. AWS UK issuer lists named customers, including prior NatWest and Nationwide links, but list does not prove contract terms or measurable outcomes.",
+        "drill_down": "Observation → exact source manifest and revision → stated section/page/table → original basis and limitations; preserve scope/status",
+        "render_status": "not published; pending independent source and architecture review"
+      },
+      "entities": [
+        "Amazon Web Services"
+      ],
+      "group_disposition": "held_only"
+    }
+  ],
+  "qa": {
+    "source_status": "Clean query-free primary disclosures hashed and candidate/not admitted. Held originals not reconstructed. No signed URL retained or consulted after redirect; ONS workbook hold untouched. Registry and issuer content separate from independent audit. Withdrawal preserved.",
+    "arithmetic": [
+      "FY23 AWS 90757−66126=24631; FY24 107556−67722=39834; FY25 128725−83119=45606",
+      "Q3 2025 33006−21572=11434, Q3 2026 45984−28211=17773",
+      "9m 2025 93146−60005=33141, 9m 2026 125803−77248=48555",
+      "FY25 AWS income 45606/128725=35.43% vs FY24 37.03% (derived), FY23 27.14%",
+      "Group UK country sales and issuer UK activities disclosures not forced reconciled; currency/selling entity/activities scope differ",
+      "PPE additions include lease/noncash; unlike cash capex/UK plan",
+      "RPO primarily AWS and group unearned not additive with named commitments or recognised revenue",
+      "UK AZ counts and portfolio scope held pending reconciliation; earlier points-of-presence not equal edge locations",
+      "EGG PPA/Statkraft named developer vs Amazon group no AWS direct attribution",
+      "National skills target not own AWS target; accelerator credit not paid investment",
+      "Data Services regulatory issued vs advertisement/withdrawal statuses distinct; no sensitive physical infrastructure detail"
+    ]
+  },
+  "next_actions": [
+    "Obtain source-owner-approved clean EMEA SARL and Data Services UK Ltd statutory original accounts, resolve UK operations perimeter, invoicing/selling entity and employee/asset/expense data; retain exact filing and revision identity.",
+    "Compare current region counts with retained fact sheet definitions; recheck official AWS contractual/seller and shared-responsibility pages and M9g service discovery only through eligible clean source.",
+    "Confirm named AWS customer and supplier roles through original buyer and contract disclosures, precise term/value and delivery state; public procurement held original locators, no quote/snippet substitute.",
+    "Reconcile UK electricity portfolio boundary and each PPA state, supplier/parent allocation and actual delivered renewable volumes; obtain UK operational PUE/water outcomes.",
+    "Resolve group-vs-UK economic attribution and any P6.1 role bridge; use accepted benchmark/standards for eligibility/provenance independently and preserve retained lifecycle. International totals not UK GVA.",
+    "Review actual adoption/skills outcomes, realised programme delivery, financial and operational scope; maintain candidate separation and do not infer score, maturity or opportunity."
+  ],
+  "economic_handoff": {
+    "role_lanes": "Global cloud platform compute/storage/databases, managed AI, cloud service integrations, UK data centre operations, construction/utilities, semiconductor toolchain/skills support; roles not official SIC. Distinct UK branch, data services entity and satellite legal entity.",
+    "specific_candidates": "Global reconciled segment economics in Inside contextual lane only. UK group disclosures are not AWS UK local production, GVA or market denominator. No allocation without clean local financials and official activity bridge.",
+    "cross_industry": "Banking anchors reused; public-health platform/integrator role; group renewable energy offtake distinct; no customer intent or prospect."
+  },
+  "retained_inventory": {
+    "selected_prior_group_count": 7,
+    "retained_claim_anchors": 6,
+    "all_reference_groups_not_recounted": true,
+    "raw_primary_originals_not_in_deliverable": true,
+    "cross_industry": "Nationwide/NatWest references corroboration/context only; no new relationship count; local Run11 prior index examined but no claim-level full Run07 content available. CMA dedicated root strand excluded. Arm and Microsoft relationships not repeated.",
+    "lifecycle": "No Source owner approval established for new observations; prior retained references not silently eligible."
+  },
+  "prior_authority": {
+    "wave05": [
+      "TC5-AWS01",
+      "TC5-AWS02",
+      "TC5-AWS03",
+      "TC5-AWS04",
+      "TC5-AWS05",
+      "TC5-UK01",
+      "TP5-SN02"
+    ],
+    "retained_anchors": [
+      "r2-platform-aws-uk-investment",
+      "r2-platform-aws-amzn-q3-finance",
+      "Bedrock offering",
+      "AstraZeneca assistant/data",
+      "Dojo frontend",
+      "Arm/AWS preview"
+    ],
+    "audit": "P7.2 historical AWS provider route Detailed; no native Gold or complete linked-topic eligibility claimed. #816/#817 gap context only.",
+    "contract": "Accepted v1 #713/current main; v2 proposal checklist only. Prior eligible Source controls retained; new claims candidate only."
+  }
+}
