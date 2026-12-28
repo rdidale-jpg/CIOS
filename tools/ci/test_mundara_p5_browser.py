@@ -473,9 +473,33 @@ def test_p54_compositions_and_connected_controls(engine, monkeypatch, tmp_path):
                         assert count.inner_text()==f'{counts[key][0]} profiles · {counts[key][1]} detailed'
                         assert label.get_attribute('aria-describedby')==count.get_attribute('id')
                         touch, visible=label.bounding_box(),chip.bounding_box()
-                        assert touch['height']>=44 and touch['width']>=44
-                        assert visible['height']<=44
+                        assert touch['height']>=44 and touch['width']>=44,(engine,width,key,touch)
+                        assert visible['height']<=44,(engine,width,key,touch,visible)
                         assert visible['x']>=touch['x']-1 and visible['x']+visible['width']<=touch['x']+touch['width']+1
+                        assert visible['y']>=touch['y']-1 and visible['y']+visible['height']<=touch['y']+touch['height']+1
+                        # Check actual text line rectangles, not just the containing block.
+                        # A compact chip must not cut off either label or count.
+                        text_bounds=chip.evaluate("""el=>{
+                            const outer=el.getBoundingClientRect();
+                            const walker=document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+                            const rects=[];
+                            while(walker.nextNode()){
+                                if(!walker.currentNode.textContent.trim()) continue;
+                                const range=document.createRange();
+                                range.selectNodeContents(walker.currentNode);
+                                for(const r of range.getClientRects()){
+                                    if(r.width && r.height) rects.push({
+                                        left:r.left-outer.left,top:r.top-outer.top,
+                                        right:r.right-outer.right,bottom:r.bottom-outer.bottom
+                                    });
+                                }
+                            }
+                            return rects;
+                        }""")
+                        assert text_bounds and all(
+                            r['left']>=-1 and r['top']>=-1 and
+                            r['right']<=1 and r['bottom']<=1 for r in text_bounds
+                        ),(engine,width,key,visible,text_bounds)
                     for key,(_,industry,_,enterprise,_) in warm.GALLERY_TARGETS.items():
                         route='/mundara/editions?period=weekly&industry='+key
                         anchor=page.locator('.p54-map-labels a[href="'+route+'"]')

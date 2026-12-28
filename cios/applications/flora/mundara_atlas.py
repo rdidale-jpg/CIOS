@@ -54,7 +54,10 @@ STYLE = """
 .p54-atlas-art>.atlas-intro .atlas-overview-strip strong{font-size:clamp(1.15rem,2vw,1.55rem);display:block;line-height:1.05}
 .p64-atlas-layout .p54-atlas figcaption{display:block}
 .p54-atlas .atlas-map-links{font-size:.8rem;margin:5px 0;color:var(--muted)}
-.p54-map-labels .p55-map-chip .atlas-map-count{display:block;font-size:.64rem;line-height:1.1;margin-top:2px;letter-spacing:0;white-space:normal}
+/* Count-bearing chips may wrap the count onto two lines: compact only the
+   visible label, not the separate 44px link target. Keep both text sizes. */
+.p54-map-labels .p55-map-chip:has(>.atlas-map-count){padding:2px 4px;line-height:1.05}
+.p54-map-labels .p55-map-chip .atlas-map-count{display:block;font-size:.64rem;line-height:1.05;margin-top:1px;letter-spacing:0;white-space:normal}
 .p54-map-labels a[aria-current] .atlas-map-count,.p54-map-labels a.atlas-explored .atlas-map-count{color:#fffdf5}
 @media screen and (min-width:851px){
 .p5-main .p54-news .p64-atlas-layout{grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-rows:auto;column-gap:24px;row-gap:12px}
