@@ -1,0 +1,168 @@
+{
+  "current": {
+    "activation_ready": false,
+    "blockers": [
+      "review_base_stale",
+      "research_checkpoint_stale",
+      "owner_scoped_tpc_receipts_and_live_lifecycle_not_verified",
+      "independent_claim_review_and_native_publication_not_verified",
+      "second_actual_integration_cycle_not_verified"
+    ],
+    "group_records": 852,
+    "mode": "shadow_review_only",
+    "new_claim_publications": 0,
+    "new_source_admissions": 0,
+    "next_action": "Refresh stale review inputs, where applicable; reconcile in existing Source, Blueprint and TPC owner procedures.",
+    "receipt_blob": "2d81f61580c67b3a93bb431eb78aa77bf4253aba",
+    "requested_dot_sha": "6469d9ae428750233bd956c4bfd161b74af45263",
+    "requested_main_sha": "c2268dfa16a296f00630242749b4e80440c150ed",
+    "review_base_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_delta": {
+      "absent_review": 0,
+      "added": 100,
+      "changed_or_recheck": 0,
+      "status": "review_required",
+      "unchanged": 752
+    },
+    "review_dispositions": {
+      "alias_or_corroboration": 4,
+      "changed_revision_review": 10,
+      "context_review_only": 41,
+      "exact_retained_reuse_runtime_gate_required": 2,
+      "existing_source_new_claim_review": 59,
+      "held": 49,
+      "held_scope": 24,
+      "hold_capture": 3,
+      "new_or_mixed_source_claim_review": 632,
+      "partial_hold": 12,
+      "review_unresolved_source_trace": 16
+    },
+    "review_dot_sha": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+    "runtime_live_verified": false,
+    "source_pair_identities": 685,
+    "status": "stale_checkpoint"
+  },
+  "replay": {
+    "activation_ready": false,
+    "blockers": [
+      "owner_scoped_tpc_receipts_and_live_lifecycle_not_verified",
+      "independent_claim_review_and_native_publication_not_verified",
+      "second_actual_integration_cycle_not_verified"
+    ],
+    "group_records": 852,
+    "mode": "shadow_review_only",
+    "new_claim_publications": 0,
+    "new_source_admissions": 0,
+    "next_action": "Refresh stale review inputs, where applicable; reconcile in existing Source, Blueprint and TPC owner procedures.",
+    "receipt_blob": "c1820523b68e7e29e6477de619d0debcd6c42cc3",
+    "requested_dot_sha": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+    "requested_main_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_base_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_delta": {
+      "absent_review": 0,
+      "added": 0,
+      "changed_or_recheck": 0,
+      "status": "no_op",
+      "unchanged": 852
+    },
+    "review_dispositions": {
+      "alias_or_corroboration": 4,
+      "changed_revision_review": 10,
+      "context_review_only": 41,
+      "exact_retained_reuse_runtime_gate_required": 2,
+      "existing_source_new_claim_review": 59,
+      "held": 49,
+      "held_scope": 24,
+      "hold_capture": 3,
+      "new_or_mixed_source_claim_review": 632,
+      "partial_hold": 12,
+      "review_unresolved_source_trace": 16
+    },
+    "review_dot_sha": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+    "runtime_live_verified": false,
+    "source_pair_identities": 685,
+    "status": "no_new_review_delta"
+  },
+  "run11": {
+    "activation_ready": false,
+    "blockers": [
+      "owner_scoped_tpc_receipts_and_live_lifecycle_not_verified",
+      "independent_claim_review_and_native_publication_not_verified",
+      "second_actual_integration_cycle_not_verified"
+    ],
+    "group_records": 752,
+    "mode": "shadow_review_only",
+    "new_claim_publications": 0,
+    "new_source_admissions": 0,
+    "next_action": "Refresh stale review inputs, where applicable; reconcile in existing Source, Blueprint and TPC owner procedures.",
+    "receipt_blob": "781a9f6d34051616c439879566a47b64a2451722",
+    "requested_dot_sha": "47c65455f9ef900a60eeb0455aa589e34a9cfb4c",
+    "requested_main_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_base_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_delta": {
+      "absent_review": 0,
+      "added": 752,
+      "changed_or_recheck": 0,
+      "status": "review_required",
+      "unchanged": 0
+    },
+    "review_dispositions": {
+      "alias_or_corroboration": 4,
+      "changed_revision_review": 10,
+      "context_review_only": 40,
+      "exact_retained_reuse_runtime_gate_required": 2,
+      "existing_source_new_claim_review": 59,
+      "held": 46,
+      "held_scope": 24,
+      "hold_capture": 3,
+      "new_or_mixed_source_claim_review": 540,
+      "partial_hold": 8,
+      "review_unresolved_source_trace": 16
+    },
+    "review_dot_sha": "47c65455f9ef900a60eeb0455aa589e34a9cfb4c",
+    "runtime_live_verified": false,
+    "source_pair_identities": 605,
+    "status": "pending_review"
+  },
+  "run12": {
+    "activation_ready": false,
+    "blockers": [
+      "owner_scoped_tpc_receipts_and_live_lifecycle_not_verified",
+      "independent_claim_review_and_native_publication_not_verified",
+      "second_actual_integration_cycle_not_verified"
+    ],
+    "group_records": 852,
+    "mode": "shadow_review_only",
+    "new_claim_publications": 0,
+    "new_source_admissions": 0,
+    "next_action": "Refresh stale review inputs, where applicable; reconcile in existing Source, Blueprint and TPC owner procedures.",
+    "receipt_blob": "2d81f61580c67b3a93bb431eb78aa77bf4253aba",
+    "requested_dot_sha": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+    "requested_main_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_base_sha": "00fc830375dddd464a96946c6c344573afe9323d",
+    "review_delta": {
+      "absent_review": 0,
+      "added": 100,
+      "changed_or_recheck": 0,
+      "status": "review_required",
+      "unchanged": 752
+    },
+    "review_dispositions": {
+      "alias_or_corroboration": 4,
+      "changed_revision_review": 10,
+      "context_review_only": 41,
+      "exact_retained_reuse_runtime_gate_required": 2,
+      "existing_source_new_claim_review": 59,
+      "held": 49,
+      "held_scope": 24,
+      "hold_capture": 3,
+      "new_or_mixed_source_claim_review": 632,
+      "partial_hold": 12,
+      "review_unresolved_source_trace": 16
+    },
+    "review_dot_sha": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+    "runtime_live_verified": false,
+    "source_pair_identities": 685,
+    "status": "pending_review"
+  }
+}
