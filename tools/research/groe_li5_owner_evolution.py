@@ -1,8 +1,8 @@
 """Exact owner-approved LI-5 successor; never a release or Source permission.
 
 The historical byte manifests and inherited-failure comparators stay intact.
-Only the reviewed existing Blueprint promotion owner and exact companions
-from PR #837 head 1472a2d4 are recognised. Unknown bytes are rejected.
+The original LI-5 proof and exact LI-6 adapter successor are recognised.
+Unknown bytes and mixed successors are rejected.
 """
 import ast
 from hashlib import sha256
@@ -67,8 +67,17 @@ def verify_proposal(before,after):
 def assert_promotion_owner_evolution(root,path,expected):
     assert path==PATH,'Unknown LI-5 protected owner'
     verify_proposal(expected,(root/path).read_bytes())
-    for dependency,expected_sha in COMPANIONS.items():
-        assert sha256((root/dependency).read_bytes()).hexdigest()==expected_sha,'Unreviewed LI-5 companion: '+dependency
+    current=sha256((root/AUTOMATIC).read_bytes()).hexdigest()
+    if current==COMPANIONS[AUTOMATIC]:
+        accepted=COMPANIONS
+        # Historical handoff must not be combined with the new adapter.
+        accepted={**accepted,HANDOFF:DIRECTORY_AFTER[HANDOFF]}
+    else:
+        accepted={**CURRENT_COMPANIONS,**LI6_DELIVERY_COMPANIONS}
+    for dependency,expected_sha in accepted.items():
+        target=root/dependency
+        assert target.is_file() and not target.is_symlink() and not target.stat().st_mode&0o111,'Unreviewed LI-5 companion: '+dependency
+        assert sha256(target.read_bytes()).hexdigest()==expected_sha,'Unreviewed LI-5 companion: '+dependency
 
 
 # These are the three existing Economics directory-level contracts, not new
@@ -88,6 +97,19 @@ DIRECTORY_AFTER={
     PATH:AFTER,**COMPANIONS,
     HANDOFF:'7e8f74e49b0bf749170bfae3049b7469a85b0a6627745f6a6a8d4c57d90258f5',
 }
+
+# Exact, owner-approved LI-6 transport-only evolution. The original LI-5 and
+# all historical base hashes above are immutable. No change to promotion.py,
+# planning.py or lifecycle.py is authorised here.
+AUTOMATIC=BLUEPRINT+'/automatic_promotion.py'
+DELIVERY='cios/applications/flora/integration_delivery.py'
+CURRENT_COMPANIONS={**COMPANIONS,AUTOMATIC:'89b2137572f7c184fab9fbea911e5d41e9dbc4ee90519253e86de8d89cfbea96'}
+LI6_DELIVERY_COMPANIONS={
+    HANDOFF:'14bdccd4d65097d4198de603edf1a7655aa1e2a0a6b389c0e8cb3f338cf7f885',
+    DELIVERY:'d9128a812fdf6cc568cef3f5af459166861ea2f794d13f2527793a4ad81a950f',
+}
+CURRENT_DIRECTORY_AFTER={**DIRECTORY_AFTER,**CURRENT_COMPANIONS,HANDOFF:LI6_DELIVERY_COMPANIONS[HANDOFF]}
+
 _COMMON_PROTECTED=frozenset((
     'architecture/decisions',BLUEPRINT,'tools/ci/flora-baseline-v1.json','tools/ci/flora_ci.py',
 ))
@@ -121,7 +143,9 @@ def _verify_directory_successor(root,changes,read_before):
     assert changes==DIRECTORY_CHANGES,'Unexpected protected directory change set: '+repr(changes)
     for path,expected_sha in DIRECTORY_BEFORE.items():
         assert sha256(read_before(path)).hexdigest()==expected_sha,'Unreviewed historical directory owner: '+path
-    for path,expected_sha in DIRECTORY_AFTER.items():
+    current=sha256((root/AUTOMATIC).read_bytes()).hexdigest()
+    expected=DIRECTORY_AFTER if current==COMPANIONS[AUTOMATIC] else CURRENT_DIRECTORY_AFTER
+    for path,expected_sha in expected.items():
         target=root/path
         assert target.is_file() and not target.is_symlink() and not target.stat().st_mode&0o111, 'Unreviewed LI-5 file type/mode: '+path
         assert sha256(target.read_bytes()).hexdigest()==expected_sha,'Unreviewed LI-5 directory successor: '+path

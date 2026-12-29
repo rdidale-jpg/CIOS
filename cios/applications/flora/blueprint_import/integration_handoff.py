@@ -2,7 +2,7 @@
 
 An external Dot submits public candidate research; the trusted server must
 resolve the immutable reviewed group and independently permitted staging use.
-The adapter is deliberately unavailable until that existing transport and
+The signed delivery adapter fails closed until the existing transport and
 Source-owner decision are operational. Never accept a caller-supplied ZIP,
 claims, source decision or owner identity.
 """
@@ -45,17 +45,21 @@ class ReviewedCandidateArchive:
     purpose: str
     complete_group: bool
     expires_at: datetime
+    policy_id: str
+    review_revision: str
 
 
 def _resolve_existing_reviewed_handoff(checkpoint,group_id,record):
-    """HOLD: no established authenticated server transport/Source adapter."""
-    return None
+    """Resolve the private independently signed reviewed archive, or HOLD."""
+    from ..integration_delivery import reviewed_archive
+    return reviewed_archive(checkpoint,group_id,record)
 
 
-def _resolve(checkpoint,group_id,record):
+def _resolve(checkpoint,group_id,record,policy_id):
     batch=_resolve_existing_reviewed_handoff(checkpoint,group_id,record)
     if (not isinstance(batch,ReviewedCandidateArchive) or batch.checkpoint!=checkpoint or batch.group_id!=group_id
         or (batch.owner_id,batch.workspace_id,batch.enterprise_id)!=(record.owner_account,record.workspace_id,record.enterprise_id)
+        or batch.policy_id!=policy_id or not auto.HEX.fullmatch(batch.review_revision)
         or batch.purpose!=STAGING_PURPOSE or batch.complete_group is not True
         or not auto.HEX.fullmatch(batch.group_sha256) or not auto.HEX.fullmatch(batch.source_decision_revision)
         or not isinstance(batch.content,bytes) or not 0<len(batch.content)<=auto.MAX_PACKET_BYTES
@@ -107,7 +111,7 @@ def stage_reviewed_group(credential,checkpoint,group_id):
     try:
         with store.transaction() as db:
             g,record,axes=auto._authority(db,credential)
-            batch=_resolve(checkpoint,group_id,record)
+            batch=_resolve(checkpoint,group_id,record,g['policy_id'])
             ref='bpi-pkg-'+batch.archive_sha256[:16]
             existing=registry.get(ref)
             if existing:
@@ -119,7 +123,7 @@ def stage_reviewed_group(credential,checkpoint,group_id):
                 rows=staging.list_candidates(existing.import_run_id)
                 if rows:
                     _verified_packet(batch,record,axes,g['max_atoms'],existing,rows)
-                    return {'status':'staged_repeat_no_change','import_run_id':existing.import_run_id}
+                    return {'status':'staged_repeat_no_change','import_run_id':existing.import_run_id,'policy_id':g['policy_id']}
             ProtectedJournal(store).begin(db)
             pkg=existing or registry.receive(batch.content,'integration-candidate.zip',g['actor_id'],record.workspace_id)
             if pkg.package_sha256!=batch.archive_sha256 or pkg.workspace_id!=record.workspace_id or pkg.identity.enterprise_id!=record.enterprise_id:
@@ -132,13 +136,13 @@ def stage_reviewed_group(credential,checkpoint,group_id):
             rows=staging.list_candidates(pkg.import_run_id)
             _verified_packet(batch,record,axes,g['max_atoms'],pkg,rows)
             g2,r2,_=auto._authority(db,credential)
-            if dict(g2)!=dict(g) or r2!=record or _resolve(checkpoint,group_id,r2)!=batch:
+            if dict(g2)!=dict(g) or r2!=record or _resolve(checkpoint,group_id,r2,g2['policy_id'])!=batch:
                 raise auto.AdmissionHold('hold_handoff_authority_changed')
             store.audit(db,'integration_candidate_staged',policy_id=g['policy_id'],actor_id=g['actor_id'],
                 checkpoint=checkpoint,group_id=group_id,group_sha256=batch.group_sha256,
                 archive_sha256=batch.archive_sha256,source_decision_revision=batch.source_decision_revision,
                 import_run_id=pkg.import_run_id,workspace_id=record.workspace_id,enterprise_id=record.enterprise_id)
-            return {'status':'staged','import_run_id':pkg.import_run_id}
+            return {'status':'staged','import_run_id':pkg.import_run_id,'policy_id':g['policy_id']}
     except auto.AdmissionHold as exc:
         return {'status':str(exc),'canonical_mutations':0}
     except (PermissionError,PackageReceiptError,OSError,ValueError,TypeError,KeyError,AttributeError,ArithmeticError,sqlite3.Error,zipfile.BadZipFile):
@@ -152,4 +156,6 @@ def run_reviewed_group(credential,checkpoint,group_id):
         return stage
     # Separate protected transaction: a Source/novelty HOLD retains the
     # validated candidate, not a partially promoted canonical record.
-    return auto.run_standing_admission(credential,stage['import_run_id'])
+    from ..integration_delivery import scoped_delivery
+    with scoped_delivery(checkpoint,group_id,stage['import_run_id'],stage['policy_id']):
+        return auto.run_standing_admission(credential,stage['import_run_id'])

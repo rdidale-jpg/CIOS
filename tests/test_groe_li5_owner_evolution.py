@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess
 import pytest
 from tests.flora_f2_owner_contract import assert_owner_compatible
-from tools.research.groe_li5_owner_evolution import PATH,BEFORE,AFTER,COMPANIONS
+from tools.research.groe_li5_owner_evolution import PATH,BEFORE,AFTER,COMPANIONS,CURRENT_COMPANIONS,LI6_DELIVERY_COMPANIONS
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE='63edd9e9efbd774aec7d80e8d0930b3ee3d41e89'
@@ -11,7 +11,7 @@ BASE='63edd9e9efbd774aec7d80e8d0930b3ee3d41e89'
 def test_exact_only_owner_evolution(tmp_path):
     previous=subprocess.check_output(['git','show',BASE+':'+PATH],cwd=ROOT)
     assert sha256(previous).hexdigest()==BEFORE
-    for path,expected in {PATH:AFTER,**COMPANIONS}.items():
+    for path,expected in {PATH:AFTER,**CURRENT_COMPANIONS,**LI6_DELIVERY_COMPANIONS}.items():
         content=(ROOT/path).read_bytes()
         assert sha256(content).hexdigest()==expected
         target=tmp_path/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(content)
@@ -22,7 +22,7 @@ def test_exact_only_owner_evolution(tmp_path):
     with pytest.raises(AssertionError,match='Blueprint promotion successor'):
         assert_owner_compatible(tmp_path,PATH,previous)
     target.write_bytes(original)
-    for path in COMPANIONS:
+    for path in {**CURRENT_COMPANIONS,**LI6_DELIVERY_COMPANIONS}:
         target=tmp_path/path;prior=target.read_bytes();target.write_bytes(prior+b'\n# unreviewed')
         with pytest.raises(AssertionError,match='Unreviewed LI-5 companion'):
             assert_owner_compatible(tmp_path,PATH,previous)
@@ -38,7 +38,7 @@ from tools.research.groe_li5_owner_evolution import (
 @pytest.fixture
 def directory_proof(tmp_path):
     previous={path:subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT) for path in DIRECTORY_BEFORE}
-    for path in DIRECTORY_AFTER:
+    for path in {*DIRECTORY_AFTER,*LI6_DELIVERY_COMPANIONS}:
         target=tmp_path/path
         target.parent.mkdir(parents=True,exist_ok=True)
         target.write_bytes((ROOT/path).read_bytes())
@@ -112,3 +112,34 @@ def test_directory_raw_records_preserve_mode_and_status():
     assert _protected_changes(b'')=={}
     with pytest.raises(AssertionError,match='Duplicate'):
         _protected_changes(raw+raw)
+
+
+def test_unchanged_historical_li5_and_mixed_rejected(directory_proof):
+    from tools.research.groe_li5_owner_evolution import AUTOMATIC, DELIVERY
+    root,previous=directory_proof
+    before='28984894914c89dbdaa54def3035f57546093b80'
+    for path in (AUTOMATIC,HANDOFF):
+        (root/path).write_bytes(subprocess.check_output(['git','show',before+':'+path],cwd=ROOT))
+        assert sha256((root/path).read_bytes()).hexdigest()==DIRECTORY_AFTER[path]
+    _verify_directory_successor(root,DIRECTORY_CHANGES,previous.__getitem__)
+    (root/HANDOFF).write_bytes((ROOT/HANDOFF).read_bytes())
+    with pytest.raises(AssertionError,match='Unreviewed LI-5 directory successor'):
+        _verify_directory_successor(root,DIRECTORY_CHANGES,previous.__getitem__)
+    (root/AUTOMATIC).write_bytes((ROOT/AUTOMATIC).read_bytes())
+    (root/DELIVERY).write_bytes(b'changed')
+    with pytest.raises(AssertionError,match='Unreviewed LI-5 companion'):
+        _verify_directory_successor(root,DIRECTORY_CHANGES,previous.__getitem__)
+
+
+def test_li6_changes_only_approved_adapter_functions():
+    import ast
+    from tools.research.groe_li5_owner_evolution import AUTOMATIC, DELIVERY
+    previous='28984894914c89dbdaa54def3035f57546093b80'
+    permitted={AUTOMATIC:{'_resolve_existing_source_admission'},HANDOFF:{
+        'ReviewedCandidateArchive','_resolve_existing_reviewed_handoff','_resolve','stage_reviewed_group','run_reviewed_group'}}
+    for path,names in permitted.items():
+        a=ast.parse(subprocess.check_output(['git','show',previous+':'+path],cwd=ROOT))
+        b=ast.parse((ROOT/path).read_bytes())
+        filtered=lambda tree:[ast.dump(n,include_attributes=False) for n in tree.body
+                              if not (isinstance(n,ast.Expr) and isinstance(n.value,ast.Constant) and isinstance(n.value.value,str)) and getattr(n,'name',None) not in names]
+        assert filtered(a)==filtered(b)
