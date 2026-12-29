@@ -1,0 +1,102 @@
+# LI-2 — governed integration, review candidate (not released)
+
+Status: PRE-CI OWNER REVIEW / HOLD. The public-only LI-1 proof on #833
+(main f4785d02e8fc2ae8e4cd70df4c0c6cb0841b3176) is a separate result.
+It does not demonstrate owner-scoped canonical promotion. #832 remains
+a failed protected-owner candidate; #809 remains research-only.
+
+## Controlled financial successor
+
+The exact original F2 memory/service.py predecessor SHA-256 is
+`f13fad1f762162e564e98c1a0fc799ba2588498b94e0885857f5ef0a1bc3bb88`.
+The proposed successor SHA-256 is
+`a8286aa7872c5b95d02f6bc8e45203871781466829ffee629a7d40adc53988f0`.
+All AST nodes outside one import and the existing _apply_observation
+method body (including signature, decorators and position) stay identical.
+The companion verifier is **not** connected to the historical guard.
+No manifest, historical cut, baseline or workflow is changed. Separate
+explicit acceptance of the exact protected-owner succession is required
+before connecting a fail-closed verifier to the historical F2 guard.
+The approved predecessor bytes and all historical tests must remain intact.
+
+The proposed implementation consumes accepted typed Evidence, checking
+entity, scope, identity, accounting basis, period, measurement state,
+currency, exact decimal and reporting scale, source revision and locator.
+It rejects unresolved typed axes rather than treating prose as money.
+Incompatible competing axes cannot be overwritten. An exact current,
+single, trusted, uncontradicted textual representation can be repaired
+once (historical representation retained); stale/superseded/withdrawn
+support cannot revive a claim. Existing isolated LI-1 receipt documents
+remain snapshots of that earlier exercise, not receipts for this candidate.
+No owner-specific production records were read or written here.
+
+## Review priorities and separate states
+
+A bounded offline replay pins the six research waves 22–27 to
+a88af119947797f337d4c4461993329fdf8e1d63 and verifies exact Git blob
+identity for all twelve delta/field files. It emits only metadata,
+exact pointers and row hashes, not the underlying claim text or amounts.
+Every group appears once. Digest/strand/classification mismatch rejects
+the batch, not just the offending row. The queue is a frozen snapshot:
+not live, complete, accepted, certified or evidence of novelty.
+
+1. Explicit held, revised, reconciliation, supersession or contradiction
+   groups are routed intact to exception review; none of their subsets are
+   automatically treated as safe. Other conflicts can still emerge later.
+2. Lloyds/easyJet normal reference-twin groups, rotating industries.
+3. Other enterprise groups, rotating across six industries. Prioritize
+   actual applicable certification atoms after owner schedule reconciliation,
+   not count or percentage of raw research groups.
+4. Industry groups, rotating industries.
+5. Pure revalidation groups. Exceptions outrank ordinary maintenance.
+   Absence from a later checkpoint never implies retirement or deletion.
+
+The existing owner-only Atlas shows the aggregate snapshot with explicit
+limitations and per-industry cohort counts. It does not display pointers,
+underlying claims, private inventory or certification labels. Candidate
+gaps are not eligible or rendered gaps, and 84 field tracks are not 84
+certification atoms. Existing public pages and trust marks are untouched.
+
+## Next integration stage, not enabled
+
+Use the existing owner-authorised inventory and exact scoped Blueprint
+inspection and governed disposition routes. Start with a separately
+authorised read-only receipt for the two reference enterprise bindings,
+rather than inferring identity from public routes. Compare each candidate
+against actual current Evidence, Observation, model and source revision:
+classify exact replay/no-op, corroboration, conflicting value, distinct
+axis or unresolved. No scoped match is not novelty. Source owner must
+resolve exact source revision lifecycle and allowed operation; deny if
+missing, held, withdrawn or not granted. Independently verify identity,
+scope, date, contradiction, rights and Financial decision where material.
+Record dispositions with immutable checkpoint and scoped target IDs.
+
+Only a separately approved, exact owner operation through existing
+Blueprint and memory transactions may add or revise canonical records.
+Require atomic rollback, idempotent repeat, history preserved and scoped
+effective readback; no bypass for missing source/identity authority.
+Currentness deterioration, disputed identity and possible disclosure are
+urgent exceptions; route to existing owners, never silently mutate.
+Public rendering remains a separate Source-owned selection with its
+existing lifecycle gate and anonymous native journey tests. Certification
+uses the accepted applicable atom schedule and independent decision,
+never candidate-group counts or public readability. Owner can then
+prioritize outstanding material atoms; industry certification follows
+its own applicable schedule.
+
+No integration schedule/automation, certification decision, actual
+canonical admission, Source lifecycle or rights changes, Financial run,
+Pipeline update, deployment or research branch merge is commissioned.
+Hourly research remains independent and unchanged.
+
+## Validation
+
+Run existing G1 via the additive test imports; no workflow changes.
+Locally reproduce the queue with
+`python tools/research/groe_li2_review.py` from the pinned research commit
+available as a Git object. Standard CI validates the checked-in snapshot
+without accessing the research branch. Run the financial fixture,
+typed-projection, existing scoped inventory, Atlas owner/public HTTP and
+native journey checks. The F2 historical gate intentionally remains
+unresolved until explicitly accepted; don't start hosted release CI knowing
+the protected owner will fail, and don't mark ready, merge or deploy.

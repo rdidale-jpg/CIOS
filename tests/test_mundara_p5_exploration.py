@@ -820,3 +820,14 @@ def test_li1_anonymous_http_public_projection(native_server):
     rows.append({**rows[1], 'sha256': 'a' * 64})
     write()
     assert all(targets[1][1] not in body for body in pages(targets[1][0]))
+
+
+# LI-2 uses the existing G1 validation path; no workflow or baseline changes.
+from tests.test_groe_li1_calibration import GroeLI1CalibrationTests
+from tests.test_groe_li1_typed_projection import TypedFinancialProjectionTests
+from tests.test_groe_li2_review import (
+    test_snapshot_is_bounded_and_conservative,
+    test_hold_beats_reference_and_industry_priority,
+    test_wrong_pinned_blob_rejected,
+    test_exact_proposed_memory_owner_digest,
+)

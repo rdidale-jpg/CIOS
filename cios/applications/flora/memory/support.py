@@ -32,6 +32,7 @@ def effective_model(model, observations, evidence, *, cutoff=None):
     from copy import deepcopy
     from decimal import Decimal, InvalidOperation
     from .service import _financial_model_value
+    from .financial_projection import typed_dot_projection
     from ..research_intelligence.source_lifecycle import (current_support, explicitly_inactive, revision_dependencies)
     from ..live.source_registry import canonical_enterprise_id
 
@@ -39,6 +40,7 @@ def effective_model(model, observations, evidence, *, cutoff=None):
     result = deepcopy(model)
     rows = [o for o in observations if o.enterprise_id == model.enterprise_id]
     by_id = {o.observation_id: o for o in rows}
+    evidence = list(evidence)
     ev_by_id = {str(r.get('evidence_id')): r for r in evidence}
     def owner_ok(row):
         return canonical_enterprise_id(str(row.get('enterprise_id') or row.get('canonical_enterprise_id') or row.get('organisation') or '')) == model.enterprise_id
@@ -58,10 +60,11 @@ def effective_model(model, observations, evidence, *, cutoff=None):
 
     def same_value(obs, attr):
         if obs.observation_type == 'financial_metric_reported':
-            raw = _financial_model_value(obs.atomic_statement)
             try:
+                typed = typed_dot_projection(obs, [row for row in evidence if row.get('evidence_id') in obs.supporting_evidence_ids])
+                raw = typed.amount if typed is not None else _financial_model_value(obs.atomic_statement)
                 return Decimal(str(raw)) == Decimal(str(attr.current_value))
-            except InvalidOperation:
+            except (InvalidOperation, ValueError):
                 return False
         return str(attr.current_value) == obs.atomic_statement
 
