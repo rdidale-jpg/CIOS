@@ -117,3 +117,30 @@ def test_protected_owners_forms_and_proposed_adr_unchanged():
 @pytest.mark.parametrize('target',['/docs/flora-runtime/bie2/Enterprise-Dossiers.json','/docs/flora-runtime/bie2/News-Candidates.json','/visual-streams/assets/BIE2-FCA-Peers-Candidate','/industries/banking?workspace=foreign&agenda=service-landscape','/enterprises/lloyds?agenda=service-landscape','/?agenda=service-landscape'])
 def test_research_artifacts_and_foreign_contexts_not_public_routes(target,actor,web):
     assert web(target,authenticated=False)[0]in {403,404}
+
+
+def test_li2_financial_owner_succession_rejects_any_unreviewed_dependency_or_digest(tmp_path):
+    from tests.flora_f2_owner_contract import assert_owner_compatible
+    from tools.research.groe_li2_owner_evolution import PATH, PROJECTION, BEFORE, AFTER, PROJECTION_SHA256
+
+    previous=subprocess.check_output(['git','show',BASE+':'+PATH],cwd=ROOT)
+    assert hashlib.sha256(previous).hexdigest()==BEFORE
+    successor=(ROOT/PATH).read_bytes()
+    projection=(ROOT/PROJECTION).read_bytes()
+    assert hashlib.sha256(successor).hexdigest()==AFTER
+    assert hashlib.sha256(projection).hexdigest()==PROJECTION_SHA256
+
+    target=tmp_path/PATH; target.parent.mkdir(parents=True)
+    dependency=tmp_path/PROJECTION
+    target.write_bytes(successor); dependency.write_bytes(projection)
+    assert_owner_compatible(tmp_path,PATH,previous)
+
+    with pytest.raises(AssertionError,match='historical memory owner'):
+        assert_owner_compatible(tmp_path,PATH,previous+b'\n# unreviewed predecessor')
+    target.write_bytes(successor+b'\n# unreviewed successor')
+    with pytest.raises(AssertionError,match='memory successor'):
+        assert_owner_compatible(tmp_path,PATH,previous)
+    target.write_bytes(successor)
+    dependency.write_bytes(projection+b'\n# unreviewed dependency')
+    with pytest.raises(AssertionError,match='typed projection dependency'):
+        assert_owner_compatible(tmp_path,PATH,previous)

@@ -1,6 +1,6 @@
 # LI-2 — governed integration, review candidate (not released)
 
-Status: PRE-CI OWNER REVIEW / HOLD. The public-only LI-1 proof on #833
+Status: OWNER-APPROVED EXACT MEMORY SUCCESSION / HOSTED VALIDATION PENDING / RELEASE HOLD. The public-only LI-1 proof on #833
 (main f4785d02e8fc2ae8e4cd70df4c0c6cb0841b3176) is a separate result.
 It does not demonstrate owner-scoped canonical promotion. #832 remains
 a failed protected-owner candidate; #809 remains research-only.
@@ -13,11 +13,18 @@ The proposed successor SHA-256 is
 `a8286aa7872c5b95d02f6bc8e45203871781466829ffee629a7d40adc53988f0`.
 All AST nodes outside one import and the existing _apply_observation
 method body (including signature, decorators and position) stay identical.
-The companion verifier is **not** connected to the historical guard.
-No manifest, historical cut, baseline or workflow is changed. Separate
-explicit acceptance of the exact protected-owner succession is required
-before connecting a fail-closed verifier to the historical F2 guard.
-The approved predecessor bytes and all historical tests must remain intact.
+Rob explicitly approved the exact architecture succession in chat on
+29 December 2026, after the 19-file review candidate
+`0f8c29ccf7dc1e9f0ddb15bccf8ccaff20ee185d` was presented. This is approval
+for validation, not merge/deployment or an independently authenticated
+GitHub owner event. The F2 compatibility dispatcher calls the verifier only
+for this exact protected path. The imported financial_projection.py is
+also pinned by SHA-256
+`8aa98542c3d6b15d1046a009c2119c7081ac862017a45df7ace44ecd8e3dd431`.
+No manifest, historical cut, baseline or workflow is changed. Every existing
+historical assertion stays intact; additive BIE-2 tests prove that changed
+predecessor, successor or dependency fails. No wildcard, generic exception
+or approval for future owner changes.
 
 The proposed implementation consumes accepted typed Evidence, checking
 entity, scope, identity, accounting basis, period, measurement state,
@@ -97,6 +104,11 @@ Locally reproduce the queue with
 available as a Git object. Standard CI validates the checked-in snapshot
 without accessing the research branch. Run the financial fixture,
 typed-projection, existing scoped inventory, Atlas owner/public HTTP and
-native journey checks. The F2 historical gate intentionally remains
-unresolved until explicitly accepted; don't start hosted release CI knowing
-the protected owner will fail, and don't mark ready, merge or deploy.
+native journey checks. Local approval-cut validation: 24 passed, 26 subtests passed; all five
+historical manifest bytes and their exact Git predecessor memory-owner bytes
+were independently verified. Tampered predecessor, successor and projection
+dependency were rejected. No hosted result is claimed.
+The exact successor check is now registered after owner approval;
+all required hosted workflows and the R1 receipt must pass for this exact
+candidate. Record terminal results; don't mark ready, merge or deploy
+without the separate exact-candidate release decision and established gates.
