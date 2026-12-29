@@ -335,3 +335,12 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 48 group records: 48 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing National Grid and SSE deep partial revisited, no distinct-profile increment or promotion. 23 exact URL/digest pairs; 524 retained pairs and 553 earlier groups reconciled.
 - Industry: water resources and wastewater asset roles, comparable demand and incident series, bulk NAV population, oversight and intervention boundaries. No UK GVA from physical water flows, investments, allowance, group or overseas results. Exact main `c923c66a189fbdb10fa7086c517afc3c17339210`, expected parent `94c7b23520924834997fd42d5d3a9761290f25c5`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
 - 00–14 scheduler completed; 15 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 16:00 Technology; Energy returns 21:00.
+
+
+### Run 36 · 29 December 2026 · 16:00 Europe/London · Technology
+
+[Executive handover](2026-12-29-run-36-technology-certification-handover.md) · [Source manifest](2026-12-29-run-36-technology-certification-source-manifest.json) · [Candidate delta](2026-12-29-run-36-technology-certification-deduplicated-delta.json) · [Requirements and field gap matrix](2026-12-29-run-36-technology-certification-requirements-and-field-gap-matrix.json) · [Retained inventory](2026-12-29-run-36-technology-certification-retained-inventory.json) · [P6.1/P6.2 research handoff](2026-12-29-run-36-technology-certification-economic-experience-handoff.json)
+
+- 46 group records: 46 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing Arm and Microsoft deep partial revisited, no distinct-profile increment or promotion. 45 exact URL/digest pairs; 674 retained pairs and 411 earlier groups reconciled.
+- Industry: cross-border service products and IP rights, digital trade measurement and intermediary roles, prospective cyber resilience policy. No UK GVA or SIC assignment from trade, funding, group or overseas results. Exact main `c923c66a189fbdb10fa7086c517afc3c17339210`, expected parent `f66d6e9d4d3c91e4a965e8983015ee7e0ab0655a`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
+- 00–15 scheduler completed; 16 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 17:00 Telecommunications; Technology returns 22:00.
