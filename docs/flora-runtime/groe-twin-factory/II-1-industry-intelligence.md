@@ -1,0 +1,36 @@
+# II-1 — Industry Intelligence refresh and cross-Twin learning
+
+**Proposal for owner/architecture review.** [IT-001](../../../architecture/specifications/industry-twins/IT-001-Industry-Twin-Specification.md) (Review) defines a durable comparative intelligence layer; [lifecycle](../../../architecture/specifications/industry-twins/Industry-Twin-Lifecycle-Specification-v1.0.md) (Draft Normative) preserves prior states and treats automated refresh as outside Phase 1. This commission proposes an isolated proof, not automatic adoption of either authority or new production execution rights.
+
+## Decision and inputs
+
+Improve industry Landscape/Inside/Forces and relevant cross-Twin questions when *eligible accepted* information changes. Prioritise material changes in enterprise economics, operating model/service flows, regulatory/strategic pressures, common dependencies and genuinely observed outcomes. Also research official independent industry population, value chain, national accounts, geography, policy, definitions and scope; a set of enterprise results is not an industry. Use current source lifecycle, explicit operation and audience, original revision, unit, period, measurement basis and canonical enterprise/industry identities. Read only under the existing owning authority; signed research bundles still awaiting canonical admission cannot feed live analysis.
+
+### Bounded offline proof: two industries, cross-industry safeguards
+
+Banking (proposed Lloyds and NatWest reference roles) and Aviation (easyJet and British Airways): construct **compatible scoped comparisons where data supports them**, label cohort rather than market totals, plus one independent sector aggregate/role-census reconciliation per industry. Demonstrate a named relationship where actual predicate, roles and period are verified, not speculative procurement. Use synthetic isolated stores for private operations. Additional government, energy, tech and telecom schedules must identify role-based measures, appropriate population/perimeter, authoritative external data and non-additivity before implementation. Prefer public approved facts for prototypes and held reason if evidence is insufficient. No new production Financial runs.
+
+## Candidate derivation contract
+
+A change in an admitted record or Source lifecycle can nominate affected analysis for recomputation, not write new facts or change eligibility. Before proposing a new interface, examine actual accepted event/owner mechanisms; reuse current receipts/revisions or read-only checkpoints if applicable rather than introducing an event bus or new registry prematurely. Idempotent, coalesced work item binds exact old/new input revisions, industry owner, population/perimeter, recipe/version, audience, dependency and relevant Source operation. Reject unknown scope or missing/restricted/conflicting material input; retain existing prior output as historical where permitted, mark current output held/stale, never publish an inference as fact.
+
+A candidate result contains method, applicable constraints, exact inputs and source lineage, cohort and reporting scopes, measurement class (reported fact, derived/calculated quantity, inference, hypothesis, issuer plan or actual outcome), result and uncertainty, alternatives/falsifier, applicable dates, change reason and supersession relationship. Record reviewer/authority and output validity. Use existing Industry/Financial/Enterprise owners to review and admit derived outputs only under their explicit approved operations. No shadow Source, graph, certification or approval engine. Never expose private workspace data to other audiences, not even through aggregates, counts, graph edges, embeddings or cache. Avoid re-ingesting generated analyses as independent primary evidence (circularity).
+
+### Prioritisation and invalidation
+
+1. Loss of eligibility, contradiction, stale or wrong-scope input: suppress or recalculate affected dependent published output through existing owning path; unaffected output remains.
+2. Resolve certification-critical gaps and changed material economic/operating/relationship facts for in-scope Twins; compare only compatible cohorts.
+3. Industry role/population and economic depth, macro/industry changes, then maintenance and new topics. Prioritise substance and balanced sectors, not volume.
+
+For each candidate snapshot record changed dependent model/view IDs, prior/current input revisions and disposition, affected audience, exact exception/owner action and repeat no-change result. Reverse industry/macro insight may generate a research question or hypothesis for an enterprise, never create an unobserved enterprise fact or a sales opportunity. Industry patterns cannot confer certificate, regulatory applicability, individual buyer intention, demand, timing or commercial qualification. The same observed relationship can inform multiple permitted views without multiplying evidence counts.
+
+## Isolated acceptance tests
+
+- Eligible compatible inputs produce a reproducible bounded comparison; same revision replay results in no additional records/events. New period, restatement or scope break changes/inhibits correct model only.
+- Source withdrawal, expiry, revised decision or changed audience causes dependent current output to suppress/recompute, preserves authorised history, and cannot leak across tenants; unrelated results unchanged. Unauthorized submission and unknown/colliding identity fail closed.
+- Distinguish UK sector national accounts/market population from consolidated global enterprise revenue; reject overlap/double count, incompatible geography/units/mixed periods and industry role confusion. A partial cohort denominator and missing companies are visible; no unsupported extrapolation or ranking. Government spending vs tax collected, telecom premises passed vs connected, energy JV/regulatory allowances, technology reseller gross invoicing vs revenue all have negative controls.
+- A new eligible enterprise supplier/customer/contract relationship is counted once, links exact allowed scopes and separates offer, partnership, deployed service, trial, agreement and planned/actual effect. Opposite role and cross-industry propagation preserve permission; no Pipeline insertion.
+- Material change yields candidate industry insight only; verify current native projected view/visual and human-readable date, measurement scope, uncertainty and evidence, plus owner exception preview. Industry theme leads back to research prioritisation only.
+- Verify capacity/latency and idempotent bounded processing, avoiding full population scanning for every atomic observation. Measure storage byte/inode growth and track derived-output sizes; no new service deployment, schedule or deletion policies without owner gates.
+
+Deliver actual isolated proof scripts/tests and evidence, scoped comparison and derived-output examples, dependencies and negative/withdrawal receipts, explicit held results, native proposed experience, architecture decision request and no-live-write proof. After II-1 review, separately approve existing owner scopes, output rights and cadence, confirm LI-6 operational replay and exact industry model authority, and validate all R1 required workflows and full native journeys before any production implementation release.
