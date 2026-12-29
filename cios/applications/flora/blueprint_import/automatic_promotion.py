@@ -1,7 +1,7 @@
 """LI-5 standing factual admission into the existing Blueprint engine.
 
 Private server operation, not a public API, scheduler or alternate importer.
-An unprovisioned authority store and the as-yet unresolved Source canonical-use
+An unprovisioned authority store and unconfigured Source canonical-use
 adapter both fail closed. The test schema is not an online migration.
 """
 from contextvars import ContextVar
@@ -90,14 +90,9 @@ REQUIRED_USES=frozenset({'processing','numerical_reuse','canonical_factual_reten
 
 
 def _resolve_existing_source_admission(batch_sha,dependencies,claim_fingerprints,record):
-    """HOLD until existing Source owner has an effective canonical-use adapter.
-
-    The actual ordinary factual-use method permits attributed analytical
-    working views, not private canonical retention. Neither that method nor
-    a manifest, URL lifecycle, public financial view or LI-4 proposed use
-    contract can resolve this operation. Do not build a new rights registry.
-    """
-    return None
+    """Resolve a separately effective signed Source operation; absent means HOLD."""
+    from ..integration_delivery import source_admission
+    return source_admission(batch_sha,dependencies,claim_fingerprints,record)
 
 
 def _source_decision(batch_sha,deps,claims,record):

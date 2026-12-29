@@ -29,7 +29,7 @@ def reviewed_handoff(isolated,monkeypatch):
     packet=handoff.ReviewedCandidateArchive(lineage['dot_checkpoint'],lineage['dot_group_id'],
         lineage['dot_group_sha256'],sha256(content).hexdigest(),content,OWNER,WORKSPACE,ENTERPRISE,
         frozenset({(e['source_url'],lineage['source_revision'])}),frozenset({auto._hash(e)}),'c'*64,
-        handoff.STAGING_PURPOSE,True,datetime.now(timezone.utc)+timedelta(minutes=5))
+        handoff.STAGING_PURPOSE,True,datetime.now(timezone.utc)+timedelta(minutes=5),'isolated-policy','d'*64)
     monkeypatch.setattr(handoff,'_resolve_existing_reviewed_handoff',lambda *a:packet)
     assert not BlueprintPackageRegistry().get('bpi-pkg-'+packet.archive_sha256[:16])
     return packet
