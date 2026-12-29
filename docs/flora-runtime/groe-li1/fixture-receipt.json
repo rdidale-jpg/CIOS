@@ -1,0 +1,60 @@
+{
+  "activation_ready": false,
+  "authority": "isolated existing service test fixture only",
+  "base": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+  "dot_checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+  "held_projection_probe": {
+    "amount_gbp_million": "11084",
+    "disposition": "hold: typed financial projection requires separate correction",
+    "durable_value_type": "statement_text",
+    "effective_trust": "support_unavailable",
+    "metric": "group_underlying_nii",
+    "production_mutations": 0,
+    "reconciliation": "unresolved"
+  },
+  "live_integration_proven": false,
+  "new_public_claims": 0,
+  "new_source_admissions": 0,
+  "results": [
+    {
+      "actual_owner_scope_verified": false,
+      "conditional_candidate_objects": 2,
+      "fixture": true,
+      "model_attributes_after": 2,
+      "model_attributes_before": 1,
+      "native_public_new_claim_verified": false,
+      "new_candidate_preclearance_mutations": 0,
+      "new_package_replay_mutations": 0,
+      "production_mutations": 0,
+      "retained_exact_reuse": true,
+      "retained_fixture_objects": 2,
+      "rollback_preserved_prior": true,
+      "same_approval_replay": "repeat_no_change",
+      "scope_and_conflict_held": true,
+      "source_withdrawal_hides_current_support_preserves_retained_history": true,
+      "subject": "Lloyds Banking Group plc",
+      "workspace_lineage_rendered": true,
+      "wrong_scope_denied": true
+    },
+    {
+      "actual_owner_scope_verified": false,
+      "conditional_candidate_objects": 2,
+      "fixture": true,
+      "model_attributes_after": 2,
+      "model_attributes_before": 1,
+      "native_public_new_claim_verified": false,
+      "new_candidate_preclearance_mutations": 0,
+      "new_package_replay_mutations": 0,
+      "production_mutations": 0,
+      "retained_exact_reuse": true,
+      "retained_fixture_objects": 2,
+      "rollback_preserved_prior": true,
+      "same_approval_replay": "repeat_no_change",
+      "scope_and_conflict_held": true,
+      "source_withdrawal_hides_current_support_preserves_retained_history": true,
+      "subject": "easyJet plc",
+      "workspace_lineage_rendered": true,
+      "wrong_scope_denied": true
+    }
+  ]
+}
