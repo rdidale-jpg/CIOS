@@ -1,0 +1,3316 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 50,
+    "evidence_linked_pairs": 41,
+    "prior_banking_exact_pairs": 0,
+    "not_in_reconciled_banking_pair_index": 50,
+    "same_literal_url_changed_digest_pairs": 0,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 21,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_only_exact_retained_pairs": 0,
+    "failed_capture_attempts": 4,
+    "held_before_request_count": 1,
+    "excluded_held_discovery_response_count": 2
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R38-SRC-0c2f7c760ecacef20f7b",
+      "exact_original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "sha256": "aad047c197719e45043bfafe70ceb03c75c6f926b0b23c21fc2c5295f64053a6",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-01",
+        "R38-LBG-02",
+        "R38-LBG-03",
+        "R38-LBG-04",
+        "R38-LBG-05",
+        "R38-LBG-06",
+        "R38-LBG-07",
+        "R38-LBG-08",
+        "R38-LBG-09",
+        "R38-LBG-10",
+        "R38-LBG-11",
+        "R38-LBG-12",
+        "R38-LBG-13",
+        "R38-LBG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Widows Group Limited",
+      "title": "Scottish Widows Group Solvency and Financial Condition Report 2025",
+      "document_date": "2026-03-19",
+      "reporting_period": "31 December 2025; FY2025 where flows; significant events after period separately dated",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR25",
+          "retrieved_at": "2026-12-29T18:02:49.787563+00:00",
+          "bytes": 4804562,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Special-purpose prudential; group consolidated regulatory including SWE; solo insurance company separate; SCR-derived metrics and narrative outside audit opinion."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-6209376ccbc11f671c65",
+      "exact_original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2024.pdf",
+      "sha256": "35b616a9fec73e9924fb147a449826730b1934d6c818e2bbf866eba8637ba0a3",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-02",
+        "R38-LBG-03",
+        "R38-LBG-04",
+        "R38-LBG-05",
+        "R38-LBG-06",
+        "R38-LBG-09",
+        "R38-LBG-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Widows Group Limited",
+      "title": "Scottish Widows Group Solvency and Financial Condition Report 2024",
+      "document_date": "2025-03-26",
+      "reporting_period": "31 December 2024; FY2024 where flows",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR24",
+          "retrieved_at": "2026-12-29T18:02:49.791091+00:00",
+          "bytes": 1586843,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Special-purpose prudential; UK regulatory regime changes; separately read addendum; SCR-derived figures and selected narrative outside audit opinion."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-8c295686cd8594ce058a",
+      "exact_original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2023.pdf",
+      "sha256": "9424f44637f48b3538712bfc602bc71b576fb7576c5c12c3217dab4d52dcdd1d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-02",
+        "R38-LBG-03",
+        "R38-LBG-04",
+        "R38-LBG-05",
+        "R38-LBG-06",
+        "R38-LBG-09",
+        "R38-LBG-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Widows Group Limited",
+      "title": "Scottish Widows Group Solvency and Financial Condition Report 2023",
+      "document_date": "2024-03-28",
+      "reporting_period": "31 December 2023; FY2023 where flows",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR23",
+          "retrieved_at": "2026-12-29T18:02:49.794785+00:00",
+          "bytes": 2512958,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "PRA-prescribed regulatory report; group consolidated regulatory vs solo insurance company; selected sections audited, SCR-derived figures and business/governance narrative not audit assured."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-9696c5397fd815e105d2",
+      "exact_original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "sha256": "f8001272b24add09d0b7b4fab51a85f651e9e0634a9b54a0765dada7088911f9",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR24ADD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Widows Group Limited",
+      "title": "Addendum to 2024 Scottish Widows Group Solvency and Financial Condition Report",
+      "document_date": "undated addendum to FY2024 report",
+      "reporting_period": "FY ended 31 December 2024",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SFCR24ADD",
+          "retrieved_at": "2026-12-29T18:02:49.800468+00:00",
+          "bytes": 66155,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Corrections submitted to PRA; use this as revision context, not stand-alone new annual result."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-bc4e08524e6288c8d9a1",
+      "exact_original_url": "https://www.noecpc.nhs.uk/contracts/cpc-drive-provision-of-vehicle-leasing-and-salary-sacrifice-scheme/",
+      "sha256": "53f7109e15aa7dad02e818940e87b2fa948e16eb70fc72f61cffd3de1668632d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CPCDRIVE"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NHS North of England Commercial Procurement Collaborative (NOE CPC)",
+      "title": "CPC Drive — Vehicle Leasing and Salary Sacrifice Scheme NOE.0524",
+      "document_date": "undated living framework page",
+      "reporting_period": "As retrieved 29 December 2026; original tender history since 2010",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CPCDRIVE",
+          "retrieved_at": "2026-12-29T18:05:06.005983+00:00",
+          "bytes": 134225,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Buyer-side framework description with named supplier; exact call-offs, executed terms and date basis missing."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-0a501201116b3aeb0f89",
+      "exact_original_url": "https://www.noecpc.nhs.uk/case-studies/cpc-drive-and-york-teaching-hospitals-nhs-ft/",
+      "sha256": "bfcf1d6ed1bcb641f7ec031596f83dd43d40e3ed0970f39b5375f1e68d7ecd75",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CPCYORK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "NHS NOE CPC",
+      "title": "CPC Drive and York Teaching Hospitals NHS FT",
+      "document_date": "undated case study",
+      "reporting_period": "September 2020 scheme launch",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CPCYORK",
+          "retrieved_at": "2026-12-29T18:05:06.008222+00:00",
+          "bytes": 96029,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Historical buyer-side account; current contract term/amount and independently measured outcome not established."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-b711c525f8df8cb4d0b0",
+      "exact_original_url": "https://www.kch.nhs.uk/careers/what-we-offer/benefits-of-joining-kings/salary-sacrifice-schemes/",
+      "sha256": "de9242e88fb2d60bd66998a9fa3f5e33efebd90ca42635eb702d9194acca342a",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-KINGS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "King's College Hospital NHS Foundation Trust",
+      "title": "Salary sacrifice schemes",
+      "document_date": "undated living employer page",
+      "reporting_period": "As retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-KINGS",
+          "retrieved_at": "2026-12-29T18:05:06.009087+00:00",
+          "bytes": 40737,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Buyer/employer service description; no executed contract, dates or amounts."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-c135a6dd47c70a1f6c39",
+      "exact_original_url": "https://www.scottishwidows.co.uk/about-us/financial-information/annual-accounts.html",
+      "sha256": "2d4f9a14b0969fa043f1046b88ce5a2dd77c0e22327721901b3ad3fbde1065d6",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SWLIDX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Widows",
+      "title": "Annual accounts",
+      "document_date": "undated living index",
+      "reporting_period": "as retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SWLIDX",
+          "retrieved_at": "2026-12-29T18:01:39.132729+00:00",
+          "bytes": 165131,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Discovery index; not permission to access or reinterpret held 2025 statutory accounting source."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-d701e1ba2cb340aff282",
+      "exact_original_url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "sha256": "1e125ee385a4ab18422e3823276833109166944d8cf3a70f09643d856c71af28",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SOLVIDX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Widows",
+      "title": "Solvency II returns",
+      "document_date": "undated living index",
+      "reporting_period": "as retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-SOLVIDX",
+          "retrieved_at": "2026-12-29T18:01:39.135112+00:00",
+          "bytes": 165312,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Discovery index; FY25 is latest listed, no 2026 interim SFCR listed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-137c43a10e8168bcbb65",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-launches-lloyds-auto.html",
+      "sha256": "f0b83cb04c3a6a079575955613280c54f537e3a5abf675391f17b86206afd0b0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-AUTO"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-15",
+        "R38-LBG-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group",
+      "title": "Lloyds Banking Group launches Lloyds Auto",
+      "document_date": "2026-10-16",
+      "reporting_period": "Announcement 16 October 2026; gradual future introduction",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-AUTO",
+          "retrieved_at": "2026-12-29T18:01:39.138730+00:00",
+          "bytes": 310781,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Management announcement not completion or legal merger; no measured benefit."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-202cebd06e452719973d",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-lakshmi-moorthy-lloyds-auto.html",
+      "sha256": "5aa9a20e90dc9bd1c141071dd4a43cc3069f91e28dd75a8a0a68f4f95d33fc90",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-AUTOHEAD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group",
+      "title": "Lloyds appoints Lakshmi Moorthy as Managing Director of Lloyds Auto",
+      "document_date": "2026-12-01",
+      "reporting_period": "Announcement 1 December 2026; effective start date not specified",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-AUTOHEAD",
+          "retrieved_at": "2026-12-29T18:01:39.141303+00:00",
+          "bytes": 315358,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Incoming appointment not verified assumption of office, employment or regulatory responsibility."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-65c7608aedb726ec2e84",
+      "exact_original_url": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme",
+      "sha256": "68a121ac9aa29193d2190e630927abc2092cdb77dafb99acad2e27184efce45a",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCARED"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "PS26/3 Motor finance consumer redress scheme",
+      "document_date": "2026-12-15 latest revision, initial 2026-03-29",
+      "reporting_period": "Scheme chronology March–December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCARED",
+          "retrieved_at": "2026-12-29T18:01:39.144141+00:00",
+          "bytes": 173717,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Living regulatory history; historic projections superseded by litigation uncertainty; no firm-specific outcome or liability."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-aa78b2d860d2ffc46b22",
+      "exact_original_url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints",
+      "sha256": "b9b85fc8a1fc8293b231aee627efcd62e79d171e089542cfece385cc68b35cc3",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCAINFO"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "Information for firms on motor finance complaints",
+      "document_date": "2026-12-24 latest revision",
+      "reporting_period": "As at 24 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCAINFO",
+          "retrieved_at": "2026-12-29T18:01:39.146310+00:00",
+          "bytes": 181258,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Legal stage conditional; guidance industry-wide, not Lloyds individual case or direction."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-69a68a860f769eb97e05",
+      "exact_original_url": "https://www.fca.org.uk/consumers/car-finance-complaints",
+      "sha256": "f74ac17446dfd4025eccc7cd1a7f26466f9ad6396d8302b924c0cbb2a4fafebe",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCACUST"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "Car finance complaints",
+      "document_date": "2026-12-24 latest revision",
+      "reporting_period": "As retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCACUST",
+          "retrieved_at": "2026-12-29T18:01:39.154244+00:00",
+          "bytes": 195657,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Living consumer information; no individual claim adjudication."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-6ab4f29f5073d010ca06",
+      "exact_original_url": "https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027",
+      "sha256": "a14618adf9d9b9d12882cb7e669f0f6ba5a282b4b8c4e5d859537a6e040ebb37",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCALEGAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "Motor finance legal challenge to be heard in February 2027",
+      "document_date": "2026-12-15 latest revision, initial 2026-10-13",
+      "reporting_period": "Legal timetable announced 13 October, revised 26 October and 15 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-FCALEGAL",
+          "retrieved_at": "2026-12-29T18:01:39.166587+00:00",
+          "bytes": 159405,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Older parts of page retain stated defense and future hearings; latest dated update controls candidate chronology."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-d1605c2d36a3b43f0bea",
+      "exact_original_url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/list-2025-results-report",
+      "sha256": "9995607d917db86c74b7ca9191a542ee8fddf6748d48a866cce7e718110b7360",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-BOEINDEX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England/PRA",
+      "title": "Life insurance stress test: 2025 results",
+      "document_date": "2025-11-24",
+      "reporting_period": "31 December 2024 start; 2025 stress exercise",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-BOEINDEX",
+          "retrieved_at": "2026-12-29T18:04:17.542743+00:00",
+          "bytes": 468762,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Sector report, not insurer-specific original; no SWL numbers claimed from this source."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-d3f043d3ead18faf4bd2",
+      "exact_original_url": "https://www.chesnara.co.uk/about/who-we-are",
+      "sha256": "d3186c34f66b34a8294fbebc21da15ae781bf22d48d8afca05b722268d27d430",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CHESNOW"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Chesnara plc",
+      "title": "Who we are",
+      "document_date": "undated living page (contains 30 June 2026 figures)",
+      "reporting_period": "As retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CHESNOW",
+          "retrieved_at": "2026-12-29T18:04:17.546246+00:00",
+          "bytes": 178917,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Buyer status still described as prospective; page currentness or completion cannot be independently asserted."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-9dcc413dfa1e24ae0d3a",
+      "exact_original_url": "https://www.chesnara.co.uk/about/our-history",
+      "sha256": "b968ca64e34d62fdf380334a48bbeef6fda176c44eea218dfb9da80f4ca2c631",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CHESHIST"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-LBG-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Chesnara plc",
+      "title": "Our history",
+      "document_date": "undated living page",
+      "reporting_period": "2026 history as retrieved 29 December 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D38-LBG-S-CHESHIST",
+          "retrieved_at": "2026-12-29T18:04:17.548007+00:00",
+          "bytes": 139512,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact direct clean public original captured, byte-hash checked; paraphrase candidate only, no owner eligibility, purpose, audience, lifecycle or canonical binding established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Buyer-published transaction step, not legal completion notice."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-daf3d649a3ff7ef23f1b",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2024",
+      "sha256": "248ddfcb558acb574dcb6b406516373a2c8466dd491ed5a0c0e742174873afbe",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-mrel24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "External MRELs 2024",
+      "document_date": "2024-03-28",
+      "reporting_period": "2024 requirement disclosure; balance sheet 31 Dec 2023, capital requirements 13 Mar 2024",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-mrel24",
+          "retrieved_at": "2026-12-29T18:03:09.318233+00:00",
+          "bytes": 95823,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Resolution authority requirements, not realised ratios or Group financial statements; 2024 basis RWA."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-2de6be231535def270a0",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2025",
+      "sha256": "45fc5b0081b2e73fef9e2b4b6f8b41797b7fd15c0e7513eeffe32892e1a8ecb0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-mrel25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "External MRELs 2025",
+      "document_date": "2025-04-24",
+      "reporting_period": "2025 requirement disclosure; balance sheet 31 Dec 2024, MCR 8 Apr 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-mrel25",
+          "retrieved_at": "2026-12-29T18:03:09.318960+00:00",
+          "bytes": 906756,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Resolution authority requirements; 2025 basis RWA; not actual resources."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-4b6e712ad5b35307f014",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2026",
+      "sha256": "797e2f3e2190e0ae5b2cf7c4f4cac0b490810c37dc06d0ec6b6d3eabe43fdcaf",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-mrel26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "External MRELs 2026",
+      "document_date": "2026-04-16",
+      "reporting_period": "2026 requirement disclosure; balance sheet 31 Dec 2025, MCR 27 Mar 2026",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-mrel26",
+          "retrieved_at": "2026-12-29T18:03:09.321544+00:00",
+          "bytes": 96088,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Resolution authority requirements; 2026 binding leverage exposure basis; later changes not reflected."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-67cc2f812369bfa6c8a6",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025",
+      "sha256": "61cbaae75b2c70570cf4a851eb0c6598b87d26508a4bce3b9d1363623e99514b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-stress25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-04",
+        "R38-NWG-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Financial Stability Report – December 2025",
+      "document_date": "2025-12-02",
+      "reporting_period": "2025 Bank Capital Stress Test, base 31 Dec 2024, adverse hypothetical five-year scenario, supervisory result published Dec 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-stress25",
+          "retrieved_at": "2026-12-29T18:03:09.323130+00:00",
+          "bytes": 4829866,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Supervisory scenario-specific projections, not realised losses, earnings or capital; separate regulated test population; not a proxy for restricted issuer financial filings."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-47cc18d8b457710b3eea",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework/resovability-assessment-of-major-uk-banks-2024",
+      "sha256": "3376808aa592005b75f8f53a79939676f190caa5f9e42091d7b0fd11730f0d8a",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-raf24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-02"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Resolvability assessment of major UK banks: 2024",
+      "document_date": "2024-08-06",
+      "reporting_period": "Second RAF assessment; structure as of January 2024",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-raf24",
+          "retrieved_at": "2026-12-29T18:04:12.798654+00:00",
+          "bytes": 929559,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulator original assessment; point-in-time resolution preparedness, explicitly not assessment of compliance with statutory/prudential/ring-fence requirements."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-9c2235a274398773bbf2",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+      "sha256": "d20b1e94ef7f02df4f83684116eb4b390b9d689234ffd144be840d32bbe2b8dd",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-raf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Resolvability Assessment Framework",
+      "document_date": "2026-03-25 (page updated; separately dated update 26 Mar 2026)",
+      "reporting_period": "Update effective 1 Apr 2026; third assessment expected 2026–27",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-raf",
+          "retrieved_at": "2026-12-29T18:03:09.329713+00:00",
+          "bytes": 86782,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulator policy context, not firm-specific findings. Page update stamp precedes latest body update date; retain both, not inferred chronology."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-30aebb64e294ea3977fb",
+      "exact_original_url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-and-disclosures",
+      "sha256": "48d387606b702c437d9e71ddf192d9b3641e99055aa4a57096fc274573f12837",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-rafdis"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Resolvability assessment and disclosures",
+      "document_date": "2026-06-04 (page updated)",
+      "reporting_period": "Latest displayed policy scope 4 Jun 2026",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-rafdis",
+          "retrieved_at": "2026-12-29T18:03:09.336624+00:00",
+          "bytes": 76691,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Policy framework; does not establish current pass for individual firm."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-e7dd7523613295ce7db6",
+      "exact_original_url": "https://www.capco.com/Perspectives/Capco-perspectives/2024/12/natwest-and-capco-partner-on-the-future-of-payments",
+      "sha256": "2871deceee607c2beafd9752cbdcec4c64072e63b3b3ce230431b4dc15e4e8a6",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-capco"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-06",
+        "R38-NWG-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Capco with NatWest",
+      "title": "NatWest and Capco Partner to Navigate the Future of Payments",
+      "document_date": "2024-12-13",
+      "reporting_period": "Reported disclosure 13 Dec 2024; no precise client cohort as-of date",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-capco",
+          "retrieved_at": "2026-12-29T18:03:09.339257+00:00",
+          "bytes": 57279,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Consulting counterparty joint operational disclosure, marketing claims; no contract document, hosting vendor, rollout completion or realised performance; no issuer-financial data."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-5acf3bffb1f18747eb60",
+      "exact_original_url": "https://www.pollinate.global/case-study-natwest",
+      "sha256": "a837881f2b947897ea3c3c7dfc362d64fcdb6c07fcb9f344c622538ec90049c2",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-pollinate"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Pollinate",
+      "title": "Tyl by NatWest – Case Study",
+      "document_date": "Undated page; retrieval 29 Dec 2026",
+      "reporting_period": "Historical Tyl implementation; no explicit launch or measurement dates",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-pollinate",
+          "retrieved_at": "2026-12-29T18:03:09.345364+00:00",
+          "bytes": 11739,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Supplier first-party retrospective; no independently verified performance, contract value, dates or processor identity; no use of marketing rank/rating."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-b5ef1c2c48d9a4981517",
+      "exact_original_url": "https://newsroom.saga.co.uk/news/saga-money-launches-competitive-easy-access-savings-account-in-partnership-with-natwest-boxed",
+      "sha256": "9da15587f0ccfe815412d270414a6d819b992f6009d3eea7d5ef1c2922493386",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-saga"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-09",
+        "R38-NWG-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Saga Money",
+      "title": "Saga Money launches easy access savings account with NatWest Boxed",
+      "document_date": "2026-01-14",
+      "reporting_period": "Public product launch 14 Jan 2026",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-saga",
+          "retrieved_at": "2026-12-29T18:03:14.115994+00:00",
+          "bytes": 34132,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Customer-facing partner original announcement; savings rate terms historical launch not current; partner population not NatWest deposits."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-cf2277d779d80096aa96",
+      "exact_original_url": "https://www.corporate.saga.co.uk/reports/2026.html",
+      "sha256": "35d544328e79e43e42777feff9a20f2bb68d78e1a5ef6931996abf7a6b753ec6",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-sagaar"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-09",
+        "R38-NWG-10",
+        "R38-NWG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Saga plc",
+      "title": "Saga plc Annual Report and Accounts 2026 (interactive original)",
+      "document_date": "2026-04-20 (report statements signed)",
+      "reporting_period": "Year ended 31 Jan 2026",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-sagaar",
+          "retrieved_at": "2026-12-29T18:03:14.130770+00:00",
+          "bytes": 26130734,
+          "http_status": "200",
+          "content_type": "text/html",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Counterparty consolidated report; only Saga-owned governance and identified contractual facts, not blocked bank filings or NatWest Group accounts."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-ef8953a396040a8cd69d",
+      "exact_original_url": "https://www.theaa.com/savings-accounts",
+      "sha256": "64ac0872742345ea418485fc62bbd1904862049024886ee4b36efe735c55537b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-aa"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The AA",
+      "title": "AA savings accounts",
+      "document_date": "Undated live product page; retrieval 29 Dec 2026",
+      "reporting_period": "Displayed terms at retrieval; no effective date shown",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-aa",
+          "retrieved_at": "2026-12-29T18:03:14.327767+00:00",
+          "bytes": 197645,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "First-party distribution partner disclosures; legal identifiers partner-reported not register certification; product terms dynamic; no rate/current volume inferred."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-da2f9bdd15334d1a2ba7",
+      "exact_original_url": "https://www.theaa.com/finance/",
+      "sha256": "2fe6b2eed5354e914e42e9aa07803eefb4d44c657de43f02dc2f5e2f7ebd833e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-aaf"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-NWG-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "The AA",
+      "title": "AA financial services",
+      "document_date": "Undated live product page; retrieval 29 Dec 2026",
+      "reporting_period": "Displayed product scope at retrieval; no effective date shown",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R38-NWG-S-aaf",
+          "retrieved_at": "2026-12-29T18:03:14.420281+00:00",
+          "bytes": 175248,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct exact clean primary regulator or named independent counterparty original; research-only factual paraphrase. Not Financial input, Source use approval or blocked issuer proxy; owner operation/purpose/audience/lifecycle/admission remain unknown.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Buyer/customer intermediary self-description; no commercial contract term or amount, no underwriting or actual loan uptake inferred."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-8540ef2e8b97f5b2f118",
+      "exact_original_url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2025",
+      "sha256": "a367e18300841e1573503de4e1b15804c2292479209f6bcd67f41d9c4fbee121",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-01",
+        "R38-UKB-02",
+        "R38-UKB-03",
+        "R38-UKB-04",
+        "R38-UKB-05",
+        "R38-UKB-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "General insurance value measures data 2025",
+      "document_date": "2026-07-21 initial; page mentions 11 Sep 2026 update",
+      "reporting_period": "CY2025 and revised 2024 comparative",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI25",
+          "retrieved_at": "2026-12-29T18:01:22.646740+00:00",
+          "bytes": 177134,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-6eaebc43437983de95b1",
+      "exact_original_url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2024",
+      "sha256": "ef1b128cab049f3bb82f5729ab9f00f7b20b3a248c9b7471035f13fd9990356f",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI24"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "General insurance value measures data 2024",
+      "document_date": "2025-10-17",
+      "reporting_period": "CY2024 and 2023 comparative",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI24",
+          "retrieved_at": "2026-12-29T18:01:22.647745+00:00",
+          "bytes": 172102,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-8a2d016723fd72cef01f",
+      "exact_original_url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2023",
+      "sha256": "7405f9a578a99d843a44b802106f61b1a2238ea99109186a31740f453570c282",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "General insurance value measures data 2023",
+      "document_date": "2024-08-21",
+      "reporting_period": "CY2023 and 2022 comparative",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI23",
+          "retrieved_at": "2026-12-29T18:01:22.649541+00:00",
+          "bytes": 179926,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-6706ed935e4ff14cd729",
+      "exact_original_url": "https://www.fca.org.uk/firms/general-insurance-value-measures",
+      "sha256": "1295a6aa5ea5fd39f738fc7323bb1540eb9bc0d1b022bb8f3e37be76943de4d0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GIREPORT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-01"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "General insurance value measures reporting",
+      "document_date": "2021-11-10 initial; rolling page retrieved",
+      "reporting_period": "reporting regime from 2021",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GIREPORT",
+          "retrieved_at": "2026-12-29T18:01:22.654975+00:00",
+          "bytes": 169582,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-0bf187e5716f292612dd",
+      "exact_original_url": "https://www.fca.org.uk/consultation-papers/cp26-33-minor-general-insurance-value-measures-changes-post-implementation-review-value-measures-rules",
+      "sha256": "c19bd66cffdf216e63ae7e5484e64ecd4700ef8aaacafc2954138c33ff7856d4",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GICONS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-01",
+        "R38-UKB-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "CP26/33 consultation landing",
+      "document_date": "2026-09-11",
+      "reporting_period": "consultation closed 9 Oct 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GICONS",
+          "retrieved_at": "2026-12-29T18:01:22.660882+00:00",
+          "bytes": 160482,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-e5721095fbaeb25269f1",
+      "exact_original_url": "https://www.fscs.org.uk/media/press/fscs-confirms-levy-for-2026-27/",
+      "sha256": "174c18b7a5abfdc92fc4bdf6a47693d0e0875072a48de02b9adf3b5ffa89c669",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSNOV"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FSCS",
+      "title": "November 2026 levy update landing",
+      "document_date": "November 2026",
+      "reporting_period": "FY2026/27 forecast",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSNOV",
+          "retrieved_at": "2026-12-29T18:01:27.276368+00:00",
+          "bytes": 142664,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-a78411931b31abf2e882",
+      "exact_original_url": "https://www.fscs.org.uk/media/press/2026/may/fscs-spring-forecast-sets-levy-at-247m-for-202627/",
+      "sha256": "fc63445727c6cd08a4d577ca969f60bf9bef24bfe7fcd99c29d3a2583c22ea68",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSMAY"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FSCS",
+      "title": "May 2026 levy forecast landing",
+      "document_date": "May 2026",
+      "reporting_period": "FY2026/27 forecast",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSMAY",
+          "retrieved_at": "2026-12-29T18:01:28.425034+00:00",
+          "bytes": 142330,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-d8ce8956743488578b4e",
+      "exact_original_url": "https://www.fscs.org.uk/globalassets/industry-resources/publications/outlook/nov-2026/fscs-outlook-nov-2026.pdf",
+      "sha256": "c5d1058c1b06377878c8f0332e4f2a9b10bb8aa75ac9e0709f40303593f43b20",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSOUTLOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-13",
+        "R38-UKB-14",
+        "R38-UKB-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FSCS",
+      "title": "FSCS Outlook November 2026",
+      "document_date": "November 2026",
+      "reporting_period": "2026/27 update; initial 2027/28 forecast",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSOUTLOOK",
+          "retrieved_at": "2026-12-29T18:01:28.467887+00:00",
+          "bytes": 1451568,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-de8f6dba0c7915578118",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/insurance-aggregate-data-report",
+      "sha256": "f0780b149f0d880805ffa93622b1bed9cf5b1ad8085816402f562dbf2ced415e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEINS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-09",
+        "R38-UKB-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England/PRA",
+      "title": "Insurance aggregate quarterly data report",
+      "document_date": "Q2 2026 version; day not established",
+      "reporting_period": "Q2 2026 and historical observations",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEINS",
+          "retrieved_at": "2026-12-29T18:01:28.560738+00:00",
+          "bytes": 124295,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-ba581b5bdca50208efe4",
+      "exact_original_url": "https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx",
+      "sha256": "2ef775e9c6ee999ffa3e9da19180982bc222bac23c3c3db5dc3e51739622bdc2",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI25XLSX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-02",
+        "R38-UKB-03",
+        "R38-UKB-04",
+        "R38-UKB-05",
+        "R38-UKB-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "GI value measures data 2025 workbook",
+      "document_date": "2026-07-21 release; exact bytes captured",
+      "reporting_period": "CY2024–25",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI25XLSX",
+          "retrieved_at": "2026-12-29T18:01:54.919802+00:00",
+          "bytes": 147512,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-aaf18add14e445edf5f3",
+      "exact_original_url": "https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx",
+      "sha256": "6bb32e976a0c2a40d2fd52614b941ce5712ba1cb728223b12dd5639c2ae1df6f",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI24XLSX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-02",
+        "R38-UKB-03",
+        "R38-UKB-04",
+        "R38-UKB-05",
+        "R38-UKB-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "GI value measures data 2024 workbook",
+      "document_date": "2025-10-17 release; exact bytes captured",
+      "reporting_period": "CY2023–24",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI24XLSX",
+          "retrieved_at": "2026-12-29T18:01:54.920763+00:00",
+          "bytes": 117815,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-54ab6fc5df2005fad6cb",
+      "exact_original_url": "https://www.fca.org.uk/publication/data/gi-value-measures-data-2023.xlsx",
+      "sha256": "40ca4bdd1372d2cfcfe10127be71c5c12f55df539ad18e4487282c4d9aa15a09",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI23XLSX"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-02",
+        "R38-UKB-05",
+        "R38-UKB-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "GI value measures data 2023 workbook",
+      "document_date": "2024-08-21 release; exact bytes captured",
+      "reporting_period": "CY2022–23",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI23XLSX",
+          "retrieved_at": "2026-12-29T18:01:54.928176+00:00",
+          "bytes": 116421,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-c2bc2de8082db8e6f453",
+      "exact_original_url": "https://www.fca.org.uk/publications/data/general-insurance-value-measures-data-2022",
+      "sha256": "82fbf7489c0baf71af66ae17d12d7f886c611493f22b95c8f69e14acfefdd080",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI22PAGE"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "General insurance value measures data 2022",
+      "document_date": "2023-09-20",
+      "reporting_period": "CY2022",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GI22PAGE",
+          "retrieved_at": "2026-12-29T18:01:54.948298+00:00",
+          "bytes": 483914,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-70672f2d09017c2d2a2a",
+      "exact_original_url": "https://www.fca.org.uk/publication/consultation/cp26-33.pdf",
+      "sha256": "77aea8614a39bdf88f8c7bc32d6e1dc46caeb9a00877c1b7b9a37b5f56f465cb",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GICP"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "CP26/33 Consultation and post-implementation review of value measures rules",
+      "document_date": "September 2026",
+      "reporting_period": "CP26/33 consultation and review",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GICP",
+          "retrieved_at": "2026-12-29T18:01:54.953888+00:00",
+          "bytes": 1291088,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-a3e99839d96778251f0f",
+      "exact_original_url": "https://www.fca.org.uk/publication/regulatory-priorities/insurance-report.pdf",
+      "sha256": "2f30e6b0e43ecda96d18ef058d34782151af5e9a5da4520bf99ff2cb4f46e4dd",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GIPRIORITY"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FCA",
+      "title": "Regulatory Priorities: Insurance",
+      "document_date": "date not independently extracted; original PDF retrieved",
+      "reporting_period": "retained as discovery only",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-GIPRIORITY",
+          "retrieved_at": "2026-12-29T18:01:54.956530+00:00",
+          "bytes": 3927348,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-41174e2f41858244284c",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/insurance-aggregate/2026/insurance-aggregate-data-file-2026-q2.csv",
+      "sha256": "f53ba8d548975e831237cd596f3bde52f36ad379aede3fd9bd36816e3d7438a3",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEQ2CSV"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-09",
+        "R38-UKB-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England/PRA",
+      "title": "Insurance aggregate data file 2026 Q2",
+      "document_date": "Q2 2026 release; day not established",
+      "reporting_period": "2017Q1–2026Q2",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEQ2CSV",
+          "retrieved_at": "2026-12-29T18:01:58.885414+00:00",
+          "bytes": 853212,
+          "http_status": "200",
+          "content_type": "text/csv",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-d2302ac9d8f75bd4997a",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/insurance-aggregate-annual-data-report",
+      "sha256": "cb478297bc9eaaa5eb4f777449aadafcbf298ce2b5e47b0066dad337b749416f",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEANNUAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-08",
+        "R38-UKB-11",
+        "R38-UKB-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England/PRA",
+      "title": "Insurance aggregate annual data report",
+      "document_date": "2025YE version; day not established",
+      "reporting_period": "2025YE and earlier annual observations",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEANNUAL",
+          "retrieved_at": "2026-12-29T18:01:58.903263+00:00",
+          "bytes": 113100,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-c47e18579ce673818eeb",
+      "exact_original_url": "https://www.fscs.org.uk/media/press/2026/july/fscs-2026-annual-report-and-accounts/",
+      "sha256": "7994e8f7a8f6201c602106b0ac430c2b6dcc826741fb3120246ee05aba1e2fc9",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSACTUAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "FSCS",
+      "title": "FSCS Annual Report and Accounts 2025/26 press release",
+      "document_date": "2026-07-02 issuer press release",
+      "reporting_period": "FY2025/26 actuals",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-FSCSACTUAL",
+          "retrieved_at": "2026-12-29T18:01:59.426513+00:00",
+          "bytes": 154162,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R38-SRC-59ecbd290ccc192be2fa",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/insurance-aggregate/annual-publication-data-file.csv",
+      "sha256": "9a815e89d49da5db2cea8131499618a8bf1bee25ffaa3cc7563aafd59bfa7c35",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEYECSV"
+        }
+      ],
+      "used_by_group_ids": [
+        "R38-UKB-08",
+        "R38-UKB-11",
+        "R38-UKB-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England/PRA",
+      "title": "Insurance aggregate annual publication data file",
+      "document_date": "2025YE release; day not established",
+      "reporting_period": "2018–2025YE",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R38-UKB-BOEYECSV",
+          "retrieved_at": "2026-12-29T18:04:06.295477+00:00",
+          "bytes": 71336,
+          "http_status": "200",
+          "content_type": "text/csv",
+          "operation": "Exact clean public-original read and hash, selected paraphrased observations only; source-owner permission, retention, purpose/audience, lifecycle and canonical scope require independent approval. Raw source not retained in delivery.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-TUSKSUSSEX",
+      "url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "retrieved_at": "2026-12-29T18:04:17.550618+00:00",
+      "http_status": 403,
+      "status": "held/not admitted",
+      "reason": "Exact original denied or unavailable; no third-party fact reuse and no access circumvention.",
+      "research_disposition": "held until independent exact original available"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-TUSKINC",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "retrieved_at": "2026-12-29T18:04:17.554883+00:00",
+      "http_status": 403,
+      "status": "held/not admitted",
+      "reason": "Exact original denied or unavailable; no third-party fact reuse and no access circumvention.",
+      "research_disposition": "held until independent exact original available"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SFCR25",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "status": "held conflicting completion state",
+      "reason": "SFCR p19/31 describes sold in February; pp24–25 describe SPA, conditional approval and later completion; Chesnara current-facing page still prospective.",
+      "research_disposition": "Retain agreement and prospective conditions only; do not infer sale completed/ownership changed, independent closing evidence needed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SFCR24ADD",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "status": "revised specific QRT rows",
+      "reason": "FY24 p183 R0630 addendum correction; do not silently substitute full group R0690. Income/expenditure corrected rows not used.",
+      "research_disposition": "Exact addendum paired, independent version review needed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "R26-LBG-S-SWL25",
+      "status": "existing specific accounting-source hold",
+      "reason": "Rothesay transfer-date component discrepancies; not reused/reopened, SFCR distinct regulatory dimensions and no held component values claimed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SOLVIDX",
+      "url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "status": "latest interim missing",
+      "reason": "Issuer regulatory index lists FY25 latest; no H1 2026 matching publication located, not N/A or group proxy.",
+      "research_disposition": "Owner seek exact standalone interim/prudential return or report inaccessible."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "BOE-LIST-2025-INSURER-ANNEX",
+      "status": "not captured",
+      "reason": "Insurer annex search yielded page-fragment locator only; no original clean direct link found in verified BOE index. No values from annex asserted.",
+      "research_disposition": "Find explicit clean published original; do not derive a fragment-free substitute."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-CLOUD-SCOPE-TENSION",
+      "status": "unchanged prior hold",
+      "reason": "Cloud/data centre scope and AI net benefit unestablished."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-nwm23",
+      "url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/16022024/nwm-annual-report.pdf",
+      "retrieved_at": "2026-12-29T05:58:24.593729+00:00",
+      "http_status": 404,
+      "status": "held/not admitted",
+      "reason": "Initial guessed annual report path 404; FY2023 comparative from audited FY2024 report used instead. Locate exact original FY23 source via 2024 archive and verify comparative/restatement."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-fca25h2",
+      "url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2025-h2.xlsx",
+      "retrieved_at": "2026-12-29T05:58:57.553902+00:00",
+      "http_status": 200,
+      "status": "candidate, revision collision held",
+      "reason": "Same literal URL, prior R07 HTTP503 digest 9deff96f... is failure bytes, not valid prior workbook revision; RBS aggregates/percentage definitions conflict with BK-ENT-002. Verify original source used by main and current exact workbook, identity/currentness/lifecycle; no automatic correction."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-complaintsbank",
+      "url": "https://www.natwestgroup.com/who-we-are/contact-us/feedback-and-complaints/national-westminster-bank-plc.html",
+      "retrieved_at": "2026-12-29T05:58:11.795540+00:00",
+      "http_status": 200,
+      "status": "candidate, scope/period held",
+      "reason": "Issuer H1 26 heading but literal reporting period starts 1 Jan 2025; FCA period explicit and candidate separate. Exact entity inclusion and denominator definitions must be resolved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-fca26h1",
+      "url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+      "retrieved_at": "2026-12-29T05:58:57.553319+00:00",
+      "http_status": 200,
+      "status": "exact prior revision retained for candidate revalidation only",
+      "reason": "Latest FCA main return NWB metrics overlap R07; RBS legal name changed between periods. Source eligibility, legal ID and audience pending; no promotion."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-nwbh126",
+      "url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/31072026/nwb-h1-2026-results.pdf",
+      "retrieved_at": "2026-12-29T05:58:03.951997+00:00",
+      "http_status": 200,
+      "status": "candidate partial, provisional accounting",
+      "reason": "Acquisition-date PPA is preliminary; no invented cause of £40m perimeter difference, no additive Group economics."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-archive26",
+      "url": "https://investors.natwestgroup.com/reports-archive/2026",
+      "retrieved_at": "2026-12-29T05:58:03.955408+00:00",
+      "http_status": 200,
+      "status": "candidate index only",
+      "reason": "NWH latest located prudential Q3 prior R20, not independently established latest IFRS interim; no absent disclosure equated to not applicable."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-psr24",
+      "url": "https://www.psr.org.uk/media/b50p3mlm/psr-2024-app-scam-performance-data-february-2026.pdf",
+      "status": "held prior R26 unresolved capture; no fetch",
+      "reason": "Exact locator on R32 held list; no request made. Resolve source-owner review and prior nonclaim capture status independently."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-psr23",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "status": "discovery captured; excluded, no reliance",
+      "reason": "R26 2023 PSR PDF exact locator had unresolved/held status, as determined during retained reconciliation; public HTML equivalent not used to substitute. PSR index similarly excluded; no PSR findings or metrics claimed."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-sagaar",
+      "url": "https://www.corporate.saga.co.uk/reports/2026.html",
+      "status": "candidate date conflict, no rewrite",
+      "reason": "Customer annual report says partnership went live Dec 2025, new savings product publicly launched Jan 2026; two separate reported milestones pending scope and legal effective date resolution. No contract expiry calculated."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-raf",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+      "status": "page update stamp conflict; candidate policy context",
+      "reason": "25 March 2026 page update stamp and 26 March 2026 policy update body both preserved; June 4 RAF disclosures page supports threshold and scope. No inferred revised RAF firm-specific assessment."
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI22",
+      "original_url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2022",
+      "response_status": "404",
+      "response_hash": null,
+      "disposition": "held failed original retrieval; no fact inferred; no retry or circumvention"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-ABI",
+      "original_url": "https://www.abi.org.uk/media-hub/news-post/protection-insurers-pay-out-7-84-billion-to-help-customers-safeguard-their-finances",
+      "response_status": "403",
+      "response_hash": null,
+      "disposition": "held failed original retrieval; no fact inferred; no retry or circumvention"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://www.fscs.org.uk/industry-resources/other-publications/outlook-november-2026/?utm_source=press+release&utm_medium=Social&utm_campaign=Outlook+press+release",
+      "discovery_page": "fscsnov.links.json",
+      "disposition": "held exact query-bearing link, not retrieved or rewritten; no permission inference"
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-SFCR25",
+      "source_id": "D38-LBG-S-SFCR25",
+      "key": "SFCR25",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "retrieved_at": "2026-12-29T18:02:49.787563+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 4804562,
+      "sha256": "aad047c197719e45043bfafe70ceb03c75c6f926b0b23c21fc2c5295f64053a6",
+      "original_bytes_sha256": "aad047c197719e45043bfafe70ceb03c75c6f926b0b23c21fc2c5295f64053a6",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-SFCR24",
+      "source_id": "D38-LBG-S-SFCR24",
+      "key": "SFCR24",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2024.pdf",
+      "original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2024.pdf",
+      "retrieved_at": "2026-12-29T18:02:49.791091+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1586843,
+      "sha256": "35b616a9fec73e9924fb147a449826730b1934d6c818e2bbf866eba8637ba0a3",
+      "original_bytes_sha256": "35b616a9fec73e9924fb147a449826730b1934d6c818e2bbf866eba8637ba0a3",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2024.pdf",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-SFCR23",
+      "source_id": "D38-LBG-S-SFCR23",
+      "key": "SFCR23",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2023.pdf",
+      "original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2023.pdf",
+      "retrieved_at": "2026-12-29T18:02:49.794785+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2023.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 2512958,
+      "sha256": "9424f44637f48b3538712bfc602bc71b576fb7576c5c12c3217dab4d52dcdd1d",
+      "original_bytes_sha256": "9424f44637f48b3538712bfc602bc71b576fb7576c5c12c3217dab4d52dcdd1d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2023.pdf",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-SFCR24ADD",
+      "source_id": "D38-LBG-S-SFCR24ADD",
+      "key": "SFCR24ADD",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "original_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "retrieved_at": "2026-12-29T18:02:49.800468+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 66155,
+      "sha256": "f8001272b24add09d0b7b4fab51a85f651e9e0634a9b54a0765dada7088911f9",
+      "original_bytes_sha256": "f8001272b24add09d0b7b4fab51a85f651e9e0634a9b54a0765dada7088911f9",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-CPCDRIVE",
+      "source_id": "D38-LBG-S-CPCDRIVE",
+      "key": "CPCDRIVE",
+      "url": "https://www.noecpc.nhs.uk/contracts/cpc-drive-provision-of-vehicle-leasing-and-salary-sacrifice-scheme/",
+      "original_url": "https://www.noecpc.nhs.uk/contracts/cpc-drive-provision-of-vehicle-leasing-and-salary-sacrifice-scheme/",
+      "retrieved_at": "2026-12-29T18:05:06.005983+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.noecpc.nhs.uk/contracts/cpc-drive-provision-of-vehicle-leasing-and-salary-sacrifice-scheme/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 134225,
+      "sha256": "53f7109e15aa7dad02e818940e87b2fa948e16eb70fc72f61cffd3de1668632d",
+      "original_bytes_sha256": "53f7109e15aa7dad02e818940e87b2fa948e16eb70fc72f61cffd3de1668632d",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.noecpc.nhs.uk/contracts/cpc-drive-provision-of-vehicle-leasing-and-salary-sacrifice-scheme/",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-CPCYORK",
+      "source_id": "D38-LBG-S-CPCYORK",
+      "key": "CPCYORK",
+      "url": "https://www.noecpc.nhs.uk/case-studies/cpc-drive-and-york-teaching-hospitals-nhs-ft/",
+      "original_url": "https://www.noecpc.nhs.uk/case-studies/cpc-drive-and-york-teaching-hospitals-nhs-ft/",
+      "retrieved_at": "2026-12-29T18:05:06.008222+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.noecpc.nhs.uk/case-studies/cpc-drive-and-york-teaching-hospitals-nhs-ft/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 96029,
+      "sha256": "bfcf1d6ed1bcb641f7ec031596f83dd43d40e3ed0970f39b5375f1e68d7ecd75",
+      "original_bytes_sha256": "bfcf1d6ed1bcb641f7ec031596f83dd43d40e3ed0970f39b5375f1e68d7ecd75",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.noecpc.nhs.uk/case-studies/cpc-drive-and-york-teaching-hospitals-nhs-ft/",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-KINGS",
+      "source_id": "D38-LBG-S-KINGS",
+      "key": "KINGS",
+      "url": "https://www.kch.nhs.uk/careers/what-we-offer/benefits-of-joining-kings/salary-sacrifice-schemes/",
+      "original_url": "https://www.kch.nhs.uk/careers/what-we-offer/benefits-of-joining-kings/salary-sacrifice-schemes/",
+      "retrieved_at": "2026-12-29T18:05:06.009087+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.kch.nhs.uk/careers/what-we-offer/benefits-of-joining-kings/salary-sacrifice-schemes/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 40737,
+      "sha256": "de9242e88fb2d60bd66998a9fa3f5e33efebd90ca42635eb702d9194acca342a",
+      "original_bytes_sha256": "de9242e88fb2d60bd66998a9fa3f5e33efebd90ca42635eb702d9194acca342a",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.kch.nhs.uk/careers/what-we-offer/benefits-of-joining-kings/salary-sacrifice-schemes/",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-TUSKER",
+      "source_id": "D38-LBG-S-TUSKER",
+      "key": "TUSKER",
+      "url": "https://tuskercars.com/salary-sacrifice/employers/",
+      "original_url": "https://tuskercars.com/salary-sacrifice/employers/",
+      "retrieved_at": "2026-12-29T18:05:06.013965+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://tuskercars.com/salary-sacrifice/employers/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 152077,
+      "sha256": "1311b00ee96eea65d27c3ba88d160bd28c3862b9f97c3462c83abfc39263d16b",
+      "original_bytes_sha256": "1311b00ee96eea65d27c3ba88d160bd28c3862b9f97c3462c83abfc39263d16b",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://tuskercars.com/salary-sacrifice/employers/",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-SWLIDX",
+      "source_id": "D38-LBG-S-SWLIDX",
+      "key": "SWLIDX",
+      "url": "https://www.scottishwidows.co.uk/about-us/financial-information/annual-accounts.html",
+      "original_url": "https://www.scottishwidows.co.uk/about-us/financial-information/annual-accounts.html",
+      "retrieved_at": "2026-12-29T18:01:39.132729+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.scottishwidows.co.uk/about-us/financial-information/annual-accounts.html",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 165131,
+      "sha256": "2d4f9a14b0969fa043f1046b88ce5a2dd77c0e22327721901b3ad3fbde1065d6",
+      "original_bytes_sha256": "2d4f9a14b0969fa043f1046b88ce5a2dd77c0e22327721901b3ad3fbde1065d6",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.scottishwidows.co.uk/about-us/financial-information/annual-accounts.html",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-SOLVIDX",
+      "source_id": "D38-LBG-S-SOLVIDX",
+      "key": "SOLVIDX",
+      "url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "original_url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "retrieved_at": "2026-12-29T18:01:39.135112+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 165312,
+      "sha256": "1e125ee385a4ab18422e3823276833109166944d8cf3a70f09643d856c71af28",
+      "original_bytes_sha256": "1e125ee385a4ab18422e3823276833109166944d8cf3a70f09643d856c71af28",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-AUTO",
+      "source_id": "D38-LBG-S-AUTO",
+      "key": "AUTO",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-launches-lloyds-auto.html",
+      "original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-launches-lloyds-auto.html",
+      "retrieved_at": "2026-12-29T18:01:39.138730+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-launches-lloyds-auto.html",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 310781,
+      "sha256": "f0b83cb04c3a6a079575955613280c54f537e3a5abf675391f17b86206afd0b0",
+      "original_bytes_sha256": "f0b83cb04c3a6a079575955613280c54f537e3a5abf675391f17b86206afd0b0",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-launches-lloyds-auto.html",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-AUTOHEAD",
+      "source_id": "D38-LBG-S-AUTOHEAD",
+      "key": "AUTOHEAD",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-lakshmi-moorthy-lloyds-auto.html",
+      "original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-lakshmi-moorthy-lloyds-auto.html",
+      "retrieved_at": "2026-12-29T18:01:39.141303+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-lakshmi-moorthy-lloyds-auto.html",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 315358,
+      "sha256": "5aa9a20e90dc9bd1c141071dd4a43cc3069f91e28dd75a8a0a68f4f95d33fc90",
+      "original_bytes_sha256": "5aa9a20e90dc9bd1c141071dd4a43cc3069f91e28dd75a8a0a68f4f95d33fc90",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-lakshmi-moorthy-lloyds-auto.html",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-FCARED",
+      "source_id": "D38-LBG-S-FCARED",
+      "key": "FCARED",
+      "url": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme",
+      "original_url": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme",
+      "retrieved_at": "2026-12-29T18:01:39.144141+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 173717,
+      "sha256": "68a121ac9aa29193d2190e630927abc2092cdb77dafb99acad2e27184efce45a",
+      "original_bytes_sha256": "68a121ac9aa29193d2190e630927abc2092cdb77dafb99acad2e27184efce45a",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-FCAINFO",
+      "source_id": "D38-LBG-S-FCAINFO",
+      "key": "FCAINFO",
+      "url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints",
+      "original_url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints",
+      "retrieved_at": "2026-12-29T18:01:39.146310+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 181258,
+      "sha256": "b9b85fc8a1fc8293b231aee627efcd62e79d171e089542cfece385cc68b35cc3",
+      "original_bytes_sha256": "b9b85fc8a1fc8293b231aee627efcd62e79d171e089542cfece385cc68b35cc3",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-FCACUST",
+      "source_id": "D38-LBG-S-FCACUST",
+      "key": "FCACUST",
+      "url": "https://www.fca.org.uk/consumers/car-finance-complaints",
+      "original_url": "https://www.fca.org.uk/consumers/car-finance-complaints",
+      "retrieved_at": "2026-12-29T18:01:39.154244+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.fca.org.uk/consumers/car-finance-complaints",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 195657,
+      "sha256": "f74ac17446dfd4025eccc7cd1a7f26466f9ad6396d8302b924c0cbb2a4fafebe",
+      "original_bytes_sha256": "f74ac17446dfd4025eccc7cd1a7f26466f9ad6396d8302b924c0cbb2a4fafebe",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/consumers/car-finance-complaints",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-FCALEGAL",
+      "source_id": "D38-LBG-S-FCALEGAL",
+      "key": "FCALEGAL",
+      "url": "https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027",
+      "original_url": "https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027",
+      "retrieved_at": "2026-12-29T18:01:39.166587+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 159405,
+      "sha256": "a14618adf9d9b9d12882cb7e669f0f6ba5a282b4b8c4e5d859537a6e040ebb37",
+      "original_bytes_sha256": "a14618adf9d9b9d12882cb7e669f0f6ba5a282b4b8c4e5d859537a6e040ebb37",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-BOEINDEX",
+      "source_id": "D38-LBG-S-BOEINDEX",
+      "key": "BOEINDEX",
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/list-2025-results-report",
+      "original_url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/list-2025-results-report",
+      "retrieved_at": "2026-12-29T18:04:17.542743+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/list-2025-results-report",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 468762,
+      "sha256": "9995607d917db86c74b7ca9191a542ee8fddf6748d48a866cce7e718110b7360",
+      "original_bytes_sha256": "9995607d917db86c74b7ca9191a542ee8fddf6748d48a866cce7e718110b7360",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/list-2025-results-report",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-CHESNOW",
+      "source_id": "D38-LBG-S-CHESNOW",
+      "key": "CHESNOW",
+      "url": "https://www.chesnara.co.uk/about/who-we-are",
+      "original_url": "https://www.chesnara.co.uk/about/who-we-are",
+      "retrieved_at": "2026-12-29T18:04:17.546246+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.chesnara.co.uk/about/who-we-are",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 178917,
+      "sha256": "d3186c34f66b34a8294fbebc21da15ae781bf22d48d8afca05b722268d27d430",
+      "original_bytes_sha256": "d3186c34f66b34a8294fbebc21da15ae781bf22d48d8afca05b722268d27d430",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.chesnara.co.uk/about/who-we-are",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-CHESHIST",
+      "source_id": "D38-LBG-S-CHESHIST",
+      "key": "CHESHIST",
+      "url": "https://www.chesnara.co.uk/about/our-history",
+      "original_url": "https://www.chesnara.co.uk/about/our-history",
+      "retrieved_at": "2026-12-29T18:04:17.548007+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.chesnara.co.uk/about/our-history",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 139512,
+      "sha256": "b968ca64e34d62fdf380334a48bbeef6fda176c44eea218dfb9da80f4ca2c631",
+      "original_bytes_sha256": "b968ca64e34d62fdf380334a48bbeef6fda176c44eea218dfb9da80f4ca2c631",
+      "source_status": "candidate_not_admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.chesnara.co.uk/about/our-history",
+          "status": 200
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": []
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-TUSKSUSSEX",
+      "source_id": "D38-LBG-S-TUSKSUSSEX",
+      "key": "TUSKSUSSEX",
+      "url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "original_url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "retrieved_at": "2026-12-29T18:04:17.550618+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 0,
+      "sha256": null,
+      "original_bytes_sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+          "status": 403
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": [],
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-TUSKINC",
+      "source_id": "D38-LBG-S-TUSKINC",
+      "key": "TUSKINC",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "original_url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "retrieved_at": "2026-12-29T18:04:17.554883+00:00",
+      "retrieval_date": "2026-12-29",
+      "final_url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 0,
+      "sha256": null,
+      "original_bytes_sha256": null,
+      "source_status": "held/not admitted",
+      "redirect_chain": [
+        {
+          "url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+          "status": 403
+        }
+      ],
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "prior_held_matches": [],
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-mrel24",
+      "key": "mrel24",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2024",
+      "retrieved_at": "2026-12-29T18:03:09.318233+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2024",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2024",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 95823,
+      "sha256": "248ddfcb558acb574dcb6b406516373a2c8466dd491ed5a0c0e742174873afbe",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-mrel25",
+      "key": "mrel25",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2025",
+      "retrieved_at": "2026-12-29T18:03:09.318960+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2025",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 906756,
+      "sha256": "45fc5b0081b2e73fef9e2b4b6f8b41797b7fd15c0e7513eeffe32892e1a8ecb0",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-mrel26",
+      "key": "mrel26",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2026",
+      "retrieved_at": "2026-12-29T18:03:09.321544+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2026",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 96088,
+      "sha256": "797e2f3e2190e0ae5b2cf7c4f4cac0b490810c37dc06d0ec6b6d3eabe43fdcaf",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-stress25",
+      "key": "stress25",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025",
+      "retrieved_at": "2026-12-29T18:03:09.323130+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4829866,
+      "sha256": "61cbaae75b2c70570cf4a851eb0c6598b87d26508a4bce3b9d1363623e99514b",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-raf",
+      "key": "raf",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+      "retrieved_at": "2026-12-29T18:03:09.329713+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 86782,
+      "sha256": "d20b1e94ef7f02df4f83684116eb4b390b9d689234ffd144be840d32bbe2b8dd",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-rafdis",
+      "key": "rafdis",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-and-disclosures",
+      "retrieved_at": "2026-12-29T18:03:09.336624+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-and-disclosures",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-and-disclosures",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 76691,
+      "sha256": "48d387606b702c437d9e71ddf192d9b3641e99055aa4a57096fc274573f12837",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-capco",
+      "key": "capco",
+      "url": "https://www.capco.com/Perspectives/Capco-perspectives/2024/12/natwest-and-capco-partner-on-the-future-of-payments",
+      "retrieved_at": "2026-12-29T18:03:09.339257+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.capco.com/Perspectives/Capco-perspectives/2024/12/natwest-and-capco-partner-on-the-future-of-payments",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.capco.com/Perspectives/Capco-perspectives/2024/12/natwest-and-capco-partner-on-the-future-of-payments",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 57279,
+      "sha256": "2871deceee607c2beafd9752cbdcec4c64072e63b3b3ce230431b4dc15e4e8a6",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-pollinate",
+      "key": "pollinate",
+      "url": "https://www.pollinate.global/case-study-natwest",
+      "retrieved_at": "2026-12-29T18:03:09.345364+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.pollinate.global/case-study-natwest",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.pollinate.global/case-study-natwest",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 11739,
+      "sha256": "a837881f2b947897ea3c3c7dfc362d64fcdb6c07fcb9f344c622538ec90049c2",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-saga",
+      "key": "saga",
+      "url": "https://newsroom.saga.co.uk/news/saga-money-launches-competitive-easy-access-savings-account-in-partnership-with-natwest-boxed",
+      "retrieved_at": "2026-12-29T18:03:14.115994+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://newsroom.saga.co.uk/news/saga-money-launches-competitive-easy-access-savings-account-in-partnership-with-natwest-boxed",
+          "status": 200
+        }
+      ],
+      "final_url": "https://newsroom.saga.co.uk/news/saga-money-launches-competitive-easy-access-savings-account-in-partnership-with-natwest-boxed",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34132,
+      "sha256": "9da15587f0ccfe815412d270414a6d819b992f6009d3eea7d5ef1c2922493386",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-sagaar",
+      "key": "sagaar",
+      "url": "https://www.corporate.saga.co.uk/reports/2026.html",
+      "retrieved_at": "2026-12-29T18:03:14.130770+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.corporate.saga.co.uk/reports/2026.html",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.corporate.saga.co.uk/reports/2026.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 26130734,
+      "sha256": "35d544328e79e43e42777feff9a20f2bb68d78e1a5ef6931996abf7a6b753ec6",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-aa",
+      "key": "aa",
+      "url": "https://www.theaa.com/savings-accounts",
+      "retrieved_at": "2026-12-29T18:03:14.327767+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.theaa.com/savings-accounts",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.theaa.com/savings-accounts",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 197645,
+      "sha256": "64ac0872742345ea418485fc62bbd1904862049024886ee4b36efe735c55537b",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-aaf",
+      "key": "aaf",
+      "url": "https://www.theaa.com/finance/",
+      "retrieved_at": "2026-12-29T18:03:14.420281+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.theaa.com/finance/",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.theaa.com/finance/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 175248,
+      "sha256": "2fe6b2eed5354e914e42e9aa07803eefb4d44c657de43f02dc2f5e2f7ebd833e",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-raf24",
+      "key": "raf24",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework/resovability-assessment-of-major-uk-banks-2024",
+      "retrieved_at": "2026-12-29T18:04:12.798654+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework/resovability-assessment-of-major-uk-banks-2024",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework/resovability-assessment-of-major-uk-banks-2024",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 929559,
+      "sha256": "3376808aa592005b75f8f53a79939676f190caa5f9e42091d7b0fd11730f0d8a",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-psrindex",
+      "key": "psrindex",
+      "url": "https://www.psr.org.uk/app-fraud-data/",
+      "retrieved_at": "2026-12-29T18:04:12.799388+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.psr.org.uk/app-fraud-data/",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.psr.org.uk/app-fraud-data/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 123386,
+      "sha256": "6ae12571cc54a8d024f8140d25fcc79bb6b244eb84bc0537f80306491315a766",
+      "source_status": "held_discovery_no_reliance",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "error": "Independent public HTML discovery captured; retained R26 unresolved PSR report locators discovered on reconciliation, including same-report 2023 PDF; do not use HTML as substitute or reconstruct held observations.",
+      "research_disposition": "held_discovery_response; captured without claim reliance; not an admitted or eligible original"
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-psr23",
+      "key": "psr23",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "retrieved_at": "2026-12-29T18:04:12.803038+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1568293,
+      "sha256": "77d4240e65e8230082fb8b59364334552cf373eee2a19568270427a8ffce348b",
+      "source_status": "held_discovery_no_reliance",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "error": "Independent public HTML discovery captured; retained R26 unresolved PSR report locators discovered on reconciliation, including same-report 2023 PDF; do not use HTML as substitute or reconstruct held observations.",
+      "research_disposition": "held_discovery_response; captured without claim reliance; not an admitted or eligible original"
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-psr24",
+      "key": "psr24",
+      "url": "https://www.psr.org.uk/media/b50p3mlm/psr-2024-app-scam-performance-data-february-2026.pdf",
+      "retrieved_at": "2026-12-29T18:04:46.768990+00:00",
+      "redirect_chain": [],
+      "source_status": "held",
+      "error": "redirect or locator held: no fetch",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI25",
+      "url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2025",
+      "retrieved_at": "2026-12-29T18:01:22.646740+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 177134,
+      "sha256": "a367e18300841e1573503de4e1b15804c2292479209f6bcd67f41d9c4fbee121"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI24",
+      "url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2024",
+      "retrieved_at": "2026-12-29T18:01:22.647745+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 172102,
+      "sha256": "ef1b128cab049f3bb82f5729ab9f00f7b20b3a248c9b7471035f13fd9990356f"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI23",
+      "url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2023",
+      "retrieved_at": "2026-12-29T18:01:22.649541+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 179926,
+      "sha256": "7405f9a578a99d843a44b802106f61b1a2238ea99109186a31740f453570c282"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI22",
+      "url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2022",
+      "retrieved_at": "2026-12-29T18:01:22.652401+00:00",
+      "status": "404",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GIREPORT",
+      "url": "https://www.fca.org.uk/firms/general-insurance-value-measures",
+      "retrieved_at": "2026-12-29T18:01:22.654975+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 169582,
+      "sha256": "1295a6aa5ea5fd39f738fc7323bb1540eb9bc0d1b022bb8f3e37be76943de4d0"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GICONS",
+      "url": "https://www.fca.org.uk/consultation-papers/cp26-33-minor-general-insurance-value-measures-changes-post-implementation-review-value-measures-rules",
+      "retrieved_at": "2026-12-29T18:01:22.660882+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 160482,
+      "sha256": "c19bd66cffdf216e63ae7e5484e64ecd4700ef8aaacafc2954138c33ff7856d4"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-FSCSNOV",
+      "url": "https://www.fscs.org.uk/media/press/fscs-confirms-levy-for-2026-27/",
+      "retrieved_at": "2026-12-29T18:01:27.276368+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 142664,
+      "sha256": "174c18b7a5abfdc92fc4bdf6a47693d0e0875072a48de02b9adf3b5ffa89c669"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-FSCSMAY",
+      "url": "https://www.fscs.org.uk/media/press/2026/may/fscs-spring-forecast-sets-levy-at-247m-for-202627/",
+      "retrieved_at": "2026-12-29T18:01:28.425034+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 142330,
+      "sha256": "fc63445727c6cd08a4d577ca969f60bf9bef24bfe7fcd99c29d3a2583c22ea68"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-FSCSOUTLOOK",
+      "url": "https://www.fscs.org.uk/globalassets/industry-resources/publications/outlook/nov-2026/fscs-outlook-nov-2026.pdf",
+      "retrieved_at": "2026-12-29T18:01:28.467887+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1451568,
+      "sha256": "c5d1058c1b06377878c8f0332e4f2a9b10bb8aa75ac9e0709f40303593f43b20"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-BOEINS",
+      "url": "https://www.bankofengland.co.uk/statistics/insurance-aggregate-data-report",
+      "retrieved_at": "2026-12-29T18:01:28.560738+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 124295,
+      "sha256": "f0780b149f0d880805ffa93622b1bed9cf5b1ad8085816402f562dbf2ced415e"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-ABI",
+      "url": "https://www.abi.org.uk/media-hub/news-post/protection-insurers-pay-out-7-84-billion-to-help-customers-safeguard-their-finances",
+      "retrieved_at": "2026-12-29T18:01:28.562790+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI25XLSX",
+      "url": "https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx",
+      "retrieved_at": "2026-12-29T18:01:54.919802+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 147512,
+      "sha256": "2ef775e9c6ee999ffa3e9da19180982bc222bac23c3c3db5dc3e51739622bdc2"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI24XLSX",
+      "url": "https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx",
+      "retrieved_at": "2026-12-29T18:01:54.920763+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 117815,
+      "sha256": "6bb32e976a0c2a40d2fd52614b941ce5712ba1cb728223b12dd5639c2ae1df6f"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI23XLSX",
+      "url": "https://www.fca.org.uk/publication/data/gi-value-measures-data-2023.xlsx",
+      "retrieved_at": "2026-12-29T18:01:54.928176+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 116421,
+      "sha256": "40ca4bdd1372d2cfcfe10127be71c5c12f55df539ad18e4487282c4d9aa15a09"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI22PAGE",
+      "url": "https://www.fca.org.uk/publications/data/general-insurance-value-measures-data-2022",
+      "retrieved_at": "2026-12-29T18:01:54.948298+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 483914,
+      "sha256": "82fbf7489c0baf71af66ae17d12d7f886c611493f22b95c8f69e14acfefdd080"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GICP",
+      "url": "https://www.fca.org.uk/publication/consultation/cp26-33.pdf",
+      "retrieved_at": "2026-12-29T18:01:54.953888+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1291088,
+      "sha256": "77aea8614a39bdf88f8c7bc32d6e1dc46caeb9a00877c1b7b9a37b5f56f465cb"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GIPRIORITY",
+      "url": "https://www.fca.org.uk/publication/regulatory-priorities/insurance-report.pdf",
+      "retrieved_at": "2026-12-29T18:01:54.956530+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 3927348,
+      "sha256": "2f30e6b0e43ecda96d18ef058d34782151af5e9a5da4520bf99ff2cb4f46e4dd"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-BOEQ2CSV",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/insurance-aggregate/2026/insurance-aggregate-data-file-2026-q2.csv",
+      "retrieved_at": "2026-12-29T18:01:58.885414+00:00",
+      "status": "200",
+      "content_type": "text/csv",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 853212,
+      "sha256": "f53ba8d548975e831237cd596f3bde52f36ad379aede3fd9bd36816e3d7438a3"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-BOEANNUAL",
+      "url": "https://www.bankofengland.co.uk/statistics/insurance-aggregate-annual-data-report",
+      "retrieved_at": "2026-12-29T18:01:58.903263+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 113100,
+      "sha256": "cb478297bc9eaaa5eb4f777449aadafcbf298ce2b5e47b0066dad337b749416f"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-FSCSACTUAL",
+      "url": "https://www.fscs.org.uk/media/press/2026/july/fscs-2026-annual-report-and-accounts/",
+      "retrieved_at": "2026-12-29T18:01:59.426513+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 154162,
+      "sha256": "7994e8f7a8f6201c602106b0ac430c2b6dcc826741fb3120246ee05aba1e2fc9"
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-BOEYECSV",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/insurance-aggregate/annual-publication-data-file.csv",
+      "retrieved_at": "2026-12-29T18:04:06.295477+00:00",
+      "status": "200",
+      "content_type": "text/csv",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 71336,
+      "sha256": "9a815e89d49da5db2cea8131499618a8bf1bee25ffaa3cc7563aafd59bfa7c35"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-TUSKSUSSEX",
+      "url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "LBG",
+      "id": "D38-LBG-S-TUSKINC",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-GI22",
+      "url": "https://www.fca.org.uk/data/general-insurance-value-measures-data-2022",
+      "http_status": "404",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "UKB",
+      "id": "R38-UKB-ABI",
+      "url": "https://www.abi.org.uk/media-hub/news-post/protection-insurers-pay-out-7-84-billion-to-help-customers-safeguard-their-finances",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "held_before_request": [
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-psr24",
+      "url": "https://www.psr.org.uk/media/b50p3mlm/psr-2024-app-scam-performance-data-february-2026.pdf",
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    }
+  ],
+  "excluded_held_discovery_responses": [
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-psrindex",
+      "url": "https://www.psr.org.uk/app-fraud-data/",
+      "http_status": "200",
+      "action": "Maintain source/semantic hold; no claims rely on captured response."
+    },
+    {
+      "strand": "NWG",
+      "id": "R38-NWG-S-psr23",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "http_status": "200",
+      "action": "Maintain source/semantic hold; no claims rely on captured response."
+    }
+  ],
+  "retained_capture_matches": [],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}
