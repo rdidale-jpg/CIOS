@@ -831,3 +831,9 @@ from tests.test_groe_li2_review import (
     test_wrong_pinned_blob_rejected,
     test_exact_proposed_memory_owner_digest,
 )
+
+# LI-3 uses the existing G1 validation path; no workflow changes.
+from tests.test_groe_li3_review import (
+    test_li3_frozen_intake, test_li3_replay_and_crosswalk_fail_closed,
+    test_li3_real_owner_preflight, authority, provider,
+)
