@@ -1,0 +1,3368 @@
+{
+  "authority": "review_only_no_admission_or_certification",
+  "checkpoint": "a88af119947797f337d4c4461993329fdf8e1d63",
+  "cohorts": [
+    {
+      "field_tracks": 14,
+      "groups": 69,
+      "industry": "government",
+      "lanes": {
+        "enterprise_review": 46,
+        "exception_review": 8,
+        "industry_review": 15
+      },
+      "profiles": [
+        "Department for Environment, Food and Rural Affairs",
+        "HMRC"
+      ],
+      "run": 22
+    },
+    {
+      "field_tracks": 14,
+      "groups": 60,
+      "industry": "energy",
+      "lanes": {
+        "enterprise_review": 40,
+        "exception_review": 12,
+        "industry_review": 7,
+        "maintenance_review": 1
+      },
+      "profiles": [
+        "National Grid",
+        "SSE"
+      ],
+      "run": 23
+    },
+    {
+      "field_tracks": 14,
+      "groups": 60,
+      "industry": "technology",
+      "lanes": {
+        "enterprise_review": 44,
+        "exception_review": 4,
+        "industry_review": 12
+      },
+      "profiles": [
+        "Arm Holdings",
+        "Microsoft"
+      ],
+      "run": 24
+    },
+    {
+      "field_tracks": 14,
+      "groups": 62,
+      "industry": "telecommunications",
+      "lanes": {
+        "enterprise_review": 45,
+        "exception_review": 1,
+        "industry_review": 14,
+        "maintenance_review": 2
+      },
+      "profiles": [
+        "BT Group",
+        "VodafoneThree"
+      ],
+      "run": 25
+    },
+    {
+      "field_tracks": 14,
+      "groups": 59,
+      "industry": "banking",
+      "lanes": {
+        "enterprise_review": 21,
+        "exception_review": 1,
+        "industry_review": 14,
+        "maintenance_review": 1,
+        "reference_twin_review": 22
+      },
+      "profiles": [
+        "Lloyds Banking Group",
+        "NatWest"
+      ],
+      "run": 26
+    },
+    {
+      "field_tracks": 14,
+      "groups": 46,
+      "industry": "aviation",
+      "lanes": {
+        "enterprise_review": 14,
+        "exception_review": 1,
+        "industry_review": 16,
+        "maintenance_review": 1,
+        "reference_twin_review": 14
+      },
+      "profiles": [
+        "easyJet",
+        "British Airways"
+      ],
+      "run": 27
+    }
+  ],
+  "counts": {
+    "field_tracks": 84,
+    "groups": 356,
+    "industries": 6,
+    "lanes": {
+      "enterprise_review": 210,
+      "exception_review": 27,
+      "industry_review": 78,
+      "maintenance_review": 5,
+      "reference_twin_review": 36
+    },
+    "profiles": 12
+  },
+  "inputs": [
+    {
+      "delta": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-22-government-certification-deduplicated-delta.json",
+      "delta_blob": "625ec16b2e6d0957a53e332aa93c8b1dbdc94b5f",
+      "matrix": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-22-government-certification-field-gap-matrix.json",
+      "matrix_blob": "be03f7c9b92a71257a38aecb73324b770a1306e0",
+      "run": 22
+    },
+    {
+      "delta": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-23-energy-certification-deduplicated-delta.json",
+      "delta_blob": "607dd245b9ece15b2d8c45522afd1a1a629f50a7",
+      "matrix": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-23-energy-certification-field-gap-matrix.json",
+      "matrix_blob": "804f139b41112d19f6b86e44073924a5459a9e28",
+      "run": 23
+    },
+    {
+      "delta": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-deduplicated-delta.json",
+      "delta_blob": "73fccd706d0cb5011d7f707abcf435b34bec410a",
+      "matrix": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-field-gap-matrix.json",
+      "matrix_blob": "c5a8a8e0e956bccbd7c87416a5cbdc2e5bbf9e48",
+      "run": 24
+    },
+    {
+      "delta": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-25-telecommunications-certification-deduplicated-delta.json",
+      "delta_blob": "499a39e85d5bfb5c4b066d7d0cbf99b9c7977279",
+      "matrix": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-25-telecommunications-certification-requirements-and-field-gap-matrix.json",
+      "matrix_blob": "b1f9cda586fc9d27d6874d5f062f4b2b2e68e009",
+      "run": 25
+    },
+    {
+      "delta": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-26-banking-certification-deduplicated-delta.json",
+      "delta_blob": "97b19aabefe3d1f2a90117f9d1f848d50a634d50",
+      "matrix": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-26-banking-certification-requirements-and-field-gap-matrix.json",
+      "matrix_blob": "8a5b0d40d5207702b5cdbd0c090265af59cd186f",
+      "run": 26
+    },
+    {
+      "delta": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-27-aviation-certification-deduplicated-delta.json",
+      "delta_blob": "d95d3c7856733a7a06ab0b90659a3cafd0f081bc",
+      "matrix": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-27-aviation-certification-requirements-and-field-gap-matrix.json",
+      "matrix_blob": "b936338108c6b1e6dbe131edbb6f05c8bde73171",
+      "run": 27
+    }
+  ],
+  "queue": [
+    {
+      "group_id": "R26-UKB-15",
+      "industry": "banking",
+      "lane": "exception_review",
+      "pointer": "$.groups[58]",
+      "research_disposition": "held_only",
+      "row_sha256": "3330ae8ba7c43af68477a351deff833b7a1a39a6f6b423a47b140e3cb54e555f",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-17",
+      "industry": "aviation",
+      "lane": "exception_review",
+      "pointer": "$.groups[45]",
+      "research_disposition": "held_only",
+      "row_sha256": "666ae99d853286eaab4b9e8e14217ff174960cc4f592e74f4a0d4dbb5a68cbb0",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "D22-HMRC-03",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[27]",
+      "research_disposition": "mixed_incremental_restated_FY24_original_comparison",
+      "row_sha256": "34633f63c080a2f2eae3faeb9f39cbb9a37f2b152a5f39f4c882ed494512ff35",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-02",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[1]",
+      "research_disposition": "mixed_new_and_revised_candidate",
+      "row_sha256": "50d577a57b26c08b4719510182c435cfe70fc12aaa05fcb2f5bc9751762dd578",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "industry": "technology",
+      "lane": "exception_review",
+      "pointer": "$.records[20]",
+      "research_disposition": "held_indexed_primary_byte_capture_blocked",
+      "row_sha256": "35e6d6fcc78a1a44ad7c634ebc5968027400e3965a306a10e275bdc96a5764e1",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-UKTEL-16",
+      "industry": "telecommunications",
+      "lane": "exception_review",
+      "pointer": "$.groups[61]",
+      "research_disposition": "held_only",
+      "row_sha256": "b678a6e9f4936395b29e589f07baf0c0f9e70855b437f199cd9f1efef6a59926",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "D22-HMRC-12",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[36]",
+      "research_disposition": "new_candidate_with_held_perimeter_interpretation",
+      "row_sha256": "54e736d7ff349ad10096601e67ce7f6d8b2e097950aac39cec5208b9c8b20ad6",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-08",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[7]",
+      "research_disposition": "mixed_new_and_revised_candidate",
+      "row_sha256": "e958fcd35707a2ca014109e77709e5ab90f6846b971d3b17b3cbf861dd686224",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "industry": "technology",
+      "lane": "exception_review",
+      "pointer": "$.records[21]",
+      "research_disposition": "held_indexed_primary_byte_capture_blocked",
+      "row_sha256": "3653bf317a8925ea248a6b70d16ff876d2c1e1f9867ffebf974f187ccae4cbf9",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "D22-HMRC-17",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[41]",
+      "research_disposition": "new_candidate_with_held_commercial_validation",
+      "row_sha256": "5223cb4e26d7a7ba357c7778578f72b8cd44083b9b49a9d5c1b287554af08f61",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-09",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[8]",
+      "research_disposition": "mixed_new_and_revised_candidate",
+      "row_sha256": "9c31bd7b3fe89b288016e4299ace6ec1027a76cb39b9925558a86382cdb34171",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "industry": "technology",
+      "lane": "exception_review",
+      "pointer": "$.records[22]",
+      "research_disposition": "held_indexed_primary_byte_capture_blocked",
+      "row_sha256": "548c356460990564a235f65dc1d5316335cd64f63b2a2e27b8788163eaf64ca9",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "D22-HMRC-18",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[42]",
+      "research_disposition": "new_candidate_with_held_commercial_validation",
+      "row_sha256": "9eba42324dea2b9d3b285faff8a8fe2b8d508b717bb450737ac54720ff4eeb6c",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-08",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[27]",
+      "research_disposition": "revised_candidate_with_held_predecessor",
+      "row_sha256": "8ab3ed545de65fd26eee8b1a919cc500184feb6c0b0fc7cced602c58544261a9",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-UKT-13",
+      "industry": "technology",
+      "lane": "exception_review",
+      "pointer": "$.records[59]",
+      "research_disposition": "held_only",
+      "row_sha256": "b1f3fc3139a324d16df23a113305b705bb9042d86ce51837ffdc2383e217f279",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "D22-HMRC-19",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[43]",
+      "research_disposition": "mixed_incremental_amount_basis_hold",
+      "row_sha256": "28a3e819da446417c6ea842c562052b528159f26767b04d73c5b27eae01fe484",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-09",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[28]",
+      "research_disposition": "new_candidate_with_held_variant",
+      "row_sha256": "1bd19d002404c3fd8140b996ea72ce0c4f0a3d4b186714ce91524d2c182d343f",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R22-DEFRA-01",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[0]",
+      "research_disposition": "revised_candidate_with_held_predecessor",
+      "row_sha256": "ae576797fe5c4015a68570b74daea5ec607bb252419d1aa2c90b22990da07f06",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-13",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[32]",
+      "research_disposition": "new_candidate_with_material_contradiction_hold",
+      "row_sha256": "aaf0875a0c53c31a651d5e55ca3661ae924b6340b721f8d578c23784de58c4f1",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R22-DEFRA-13",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[12]",
+      "research_disposition": "new_partial_with_explicit_held_subset",
+      "row_sha256": "815532acb563653173635a69791df2f0ca18a19020b0c646aa6d5e4c75fa9a82",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-14",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[33]",
+      "research_disposition": "new_candidate_with_prior_revalidation_and_superseded_predecessor",
+      "row_sha256": "ccc96a8d248d270e037b6a81bddf7d9d1f93f30b202da40202cae0e6b509a44f",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R22-UKG-05",
+      "industry": "government",
+      "lane": "exception_review",
+      "pointer": "$.records[57]",
+      "research_disposition": "new_revision_reconciliation",
+      "row_sha256": "37d097296ebfebff5dc493fb7ff2bd7ccf9dc4fe2422d94b63133949c2c3f3c2",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-03",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[50]",
+      "research_disposition": "held_reconciliation",
+      "row_sha256": "f446a0bc01aec25a392530b063bb3f6661531e88231afe742d36d06d6611b29e",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R23-UKE-04",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[51]",
+      "research_disposition": "held_reconciliation",
+      "row_sha256": "bdb056761eaa69f27b1cae3d627a8913a49c7d8daf9544c52f48aab7389eb06b",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R23-UKE-06",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[53]",
+      "research_disposition": "mixed_new_and_held",
+      "row_sha256": "a9dd27c00cfcb6d5777807e3b64cc712f23c648fd885f928e16533167aac7b62",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R23-UKE-10",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[57]",
+      "research_disposition": "revised_candidate",
+      "row_sha256": "4794dd6b337629d811edde5fec4a96a31c6da119fed1dcb1acaafbb9df32a196",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R23-UKE-12",
+      "industry": "energy",
+      "lane": "exception_review",
+      "pointer": "$.records[59]",
+      "research_disposition": "held_currentness",
+      "row_sha256": "fa8e923817b6f5c2bb72f6d59e3587759ee8b4552cafa13467ffa984764d9d77",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R26-LBG-01",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[0]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "b0fc7e4811e90a5f51fd351122f5b036f69ad3179f81372245bd9891e9309eda",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-01",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[0]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "534c6d38e13678d1c7ef81334e366b140e3a6836ff0d479d74726506bb1b47a3",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-02",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[1]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "782350ef5bab88cac98d75ea243229e7db8c7168ad48633626a838283ccefda6",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-02",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[1]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "b72f04021dc32da12493a31ccdb4f934c694f856f89420d0c09007ec3072b441",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-03",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[2]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "697d7b0043b59a8f20deb698bace2ff388cc239ac7b4c8a11905b90c3cbec669",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-03",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[2]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "06da4cf720d2ff80e9deca545aff08fce8dc84e178e377382bb605c56277c3fc",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-04",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[3]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d6b441e308a74549676ddd9d2334a2bbfd29659e1e6a73d6aeb7248842cd64f5",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-04",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[3]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "6dc452b2129fdd04d05b6f6c40d7979311200fb1fc42052fec3106345c63145d",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-05",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[4]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "aa5ce283ae79b7ffa555a45039d0cf08be93941018db8ec92178e8cb6a5ad169",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-05",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[4]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d45fc92453f9f1d7caf70d8b23bbe2b701217071caf1caec0e252855c72a00c4",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-06",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[5]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "0d9690322e91e3d5e013aa5e52737ca9735260982382975866d92f0b98544953",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-06",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[5]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c7889b6f5224c38380bd51961a6fcce93bf9fd02163ddb7432170b324c5ade1e",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-07",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[6]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d6563a78d9fa4ce515856177833ac29293ff120c18a27a7a35cf3d56ef6972bb",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-07",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[6]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f0ff052009853fd5f9c35ce66cad869cd71d96b10ca56cd50bd7c2a9f28b070f",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-08",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[7]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "e34b461f64e74ad05a776a122809e8e07a19aaed7bc800f0b83c5377ded7f285",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-08",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[7]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ad9692e65d80f0e9b2f61e98d403ecbe552d5fa6f90ac3b683a369341162b0cc",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-09",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[8]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "9abfb01694f5daed23fb36bb7b89086bc30ccff3760226c1d347ec936a01040c",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-09",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[8]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "76de9b2ff5c1ec29b27ec909837bf533f4695aa40732ed1f4dfe6f786873917d",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-10",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[9]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "cdff05fbe3f3a54a68696224e47dc81f7c53352bbcfe79c0f8e00fc7b01266e1",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-10",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[9]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "09944dec049cf3adeaf0984286cbdfe461c4f5dc99336209faf9dccb62470d3a",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-11",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[10]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c400e85ca5ed1cb5ddf76d0bc8827252c1295d0074cc1219da82a72ec79c5b6a",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-11",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[10]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "fe0fb7b40c9f891045fac78607608d32dc1a4248ac1b5babb0a426a1bfca083b",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-12",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[11]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "fef58dcad66d45280d30410638585df85a0bba87ad3a19f9b097ec6fc90eec3d",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-12",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[11]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "e9e4d0338c2e38da4193baf8b7c417ef5d4ed5b5f3f0c2f4f7ae0cdef8ae8349",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-13",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[12]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "92abfd0b1317c99d229a52edbc3ec520a764dcc411b9254de12c2dcba4fed692",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-13",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[12]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "242ac06dda48b3fd4873086d8e44e9ec5517bcbfb17ae4c05dfd234c7e4cc835",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-14",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[13]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "526bc68490ba1474766cdb0750494eb3c7559586a1f19f677653c04e16448341",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R27-EZJ-15",
+      "industry": "aviation",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[14]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "7fd827ce4e97bbd00992215ad413bb667a59375b66c80211170919ba5b500164",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R26-LBG-15",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[14]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "e0075a2192d114be177f8e16ea89701516b6ee879fc00a2b76ae820a9eccf041",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-16",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[15]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c33e34dbe946f5f9aec239929be0b7ff6f4d77985b652c2a952860c70bd33f12",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-17",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[16]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3d0c872878259b0cd38e93fc855025437dbe5ad2e57ddd3825d7ba70501b8b30",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-18",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[17]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "21b5d5217d24da032e8b56fe39f8a4437fa40f29a7aee8ff7186e7b3763a8dcd",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-19",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[18]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3f258d35942fd3f730a768cf96fa2a4ebba850d6387b9c854e081720bb4e5ac2",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-20",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[19]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "207bef7537480c573bbeb7fa98edf90d877b807b758ca64464cc5484ba4fc80a",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-21",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[20]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "5d0deb7f3ea3eada307dc74f8596df2cf02d874a8b3ac76fecb78c92019091bb",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-LBG-22",
+      "industry": "banking",
+      "lane": "reference_twin_review",
+      "pointer": "$.groups[21]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "2791f7efad1ec8243d19c305d168b8016c5aa03d06063680e85cfd7658962863",
+      "strand": "LBG"
+    },
+    {
+      "group_id": "R26-NWG-01",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[22]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "0a284310734f245be000d12b4df84f761c9d61dee11b5439ae93ed50b26f2f99",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-01",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[15]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "774821793baa68f24abc33739eba036ae6daad49289ed5d1f187a0c738591170",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-01",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[25]",
+      "research_disposition": "mixed_incremental_FY24_axis_extension",
+      "row_sha256": "2c76147261d32cbe747badf0e00ed122435b1ed616b16f1f079716fdde0cc893",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-01",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[0]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "30eddb9a6325cd9afe7c0ff78b2c781af38b7fabea7094b758ee440dfb70459f",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-01",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[0]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "5c3273d2ce6a18954adba1569bc3fd43347fa8dcb0cf58ab9c68ac26e014bb28",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-01",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[0]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "f03ea1d45d223f7aac7578c577c5c9677308d48fb67a3f0236a8dbc967a6d1e0",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-02",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[23]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "aea0d175e91e78b2b7eb8d6a0e5336d799cdfc88ce2bd9f012fb6ca948847aa7",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-02",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[16]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ed6ba1ceef2391543818b775a5cd0d46c2e97e72a25bac3e67c2af7dfd985f23",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-02",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[26]",
+      "research_disposition": "mixed_incremental_FY24_and_reclassification",
+      "row_sha256": "ec81eee97f2111c61cb411b185834612edbe52063dbd2a56299a1a3336d9ca42",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-03",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[2]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "05fb9c68356c220887dcff58ffa4690afe4deb3816a2ec1bf985e093caf8571a",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-02",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[1]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "98220b35e1f168fc2de3e98c43d365af82a16eba79f4030eb827a63a60fc03d8",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-02",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[1]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "4809fca7ad952b5ead41ba6877d35ff346bfdb90e09d6af612659426ad23e5c9",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-03",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[24]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "67466a7d933a36e78bc8c41b78316f05d4503c6fd6f8e0025d8c2a0f8798923c",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-03",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[17]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "0314dfc5301d5b9575193d9636b561fc3a4853a5740a8a9bab4361899be2bb79",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-04",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[28]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "950ab2301a940380181b8d6b80e41d67f4d469616b2a0eccb86ecaaa7114a828",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-04",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[3]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ac1f8640f9becdc55033e506da7fc899e5490f24243566f441ebb06df0efd15c",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-03",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[2]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c1ba7e9ed25f9bfcbae70b6f0f414aea4cfafb5c2837673402edab2716042048",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-03",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[2]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "1204b488ac04d16e1057fa02b9cacaec699c0fab5740041e1b2e4a570ab0115a",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-04",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[25]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "0844cc430990564bf816f48e84d356592af0317258b0516c14a88c71297af5c9",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-04",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[18]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "8ea29a94a922457e317a7b87583f8edd559b6e3c9e202e068121905d6faab240",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-05",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[29]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "4b506497ded20c65f5c2b680fa9c4d75c72af5913210550c656f0147b54adb1c",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-05",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[4]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "90ac044e481577a3c4bb334e9d4ffd41a714f29b65355e09e5c2fce2a0389812",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-04",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[3]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3d5fd16922c2ea858ca16421d278d0a74bdb6ae83a62834376f0c4babd6ac2ef",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-04",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[3]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "4262d5cbf1c65a02cb393c8214a65497845e5d8b8255af55b8e9a01fcfa0154b",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-05",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[26]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "9f7eedfbf76b1cf4e858d5c635f96acedd761e7eaddc38d31bb97590af0ff5a2",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-05",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[19]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "b8cbb2d688677e17251d57c04f31b24486938f69e5b0363dd50d78407ebe2d2d",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-06",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[30]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "2fee7a333c0e491c98b67f46bd6e2aa109d79f5595c40ef77d630f078b5ec9ab",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-06",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[5]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c4794515c80390b41f2cb0bd166dcc1d928606c937fe95f1e9b8f0a9fcdf004b",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-05",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[4]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "64345c8c6532f7aa0220c699360e8e702c3984f2aa04ec85b6d616cee1e5df54",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-05",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[4]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "5fc844caff657c67e3300bfe5862637bddd8e7abdca63620cbffe326b505fab8",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-06",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[27]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "8b784e35a826c1fc192c23186da19ebb8886f4d62abb9afa4d49061cc21e22b8",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-06",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[20]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f1ec9b75c3420018819130eac266afe510233ef8b0a58ae4dc08256caf9de89b",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-07",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[31]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "f53a02bfaa2a06bf0d4035bbc15f0a1c8d9a6c4fc748ae3be3c498e996b7023a",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-07",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[6]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "ffdc532cd71d97b615cd13b2de0c662810119e0b1787cb30ca33beff0067a5f0",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-06",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[5]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "74bcf58e5ad803630f0e1c9411eeadedea3553dadcafa5ac05cb06a83abc9db3",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-06",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[5]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "b2c7dd34588aaf668dc26bbc995e63c47a5a9060037c0e399382acdb912113aa",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-07",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[28]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "1c3d5af7f644093e916248fc564bb552474dce6afc27747a9774304e163e2613",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-07",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[21]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c8b51084182796c1becccf4182fd2a643b0f2bf3010c06e59c72ccb74bba05db",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-08",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[32]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "faed89e818d98fa8030b728f5ac0707398ad05d6e2e49f798adf83ae574e0ed0",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-10",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[9]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "ed57bde82e2e0dc3f3ff999660107d3e90ce910f7beae246b268b37a21b8dfa4",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-07",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[6]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "fa8ee5d989f1d38ee18a2fd23447e5599078184339d830c1496fa29f55cb627e",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-07",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[6]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "1360d5cbb79f65d6b5bcad4fef88e6a32894b8176db41133c1e0706c9680cb37",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-08",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[29]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f8b12ba27cc4699fef02d9f9397ef07d7801d590c5ff08a338bf350c0630c047",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-08",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[22]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f20030a976ba90f54be985b534254c6fb2126ac0ede8a7ec8e12d0c87cf0cedb",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-09",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[33]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "53f9e0492478d30f1b5df614b07f594c1fda70c3324155d1d55ec0d1cd021e6b",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-11",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[10]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "b493db654703d9e0521f79fa09bf45ee36d5dc69b7b03270a8c37b454d9f127d",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-08",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[7]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "b3360f335d9149da407f23768772a5824e4c70d3b7b0b49c7c85130525f5d628",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-08",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[7]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "6296446e1db1e4c7d7f406ea6c02435ce0cfe0087fb048f9f4e53888d31ec4ce",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-09",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[30]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c1c777183f28e251698e0004e9381393990fdb8ca7aac9980431ef2c601b987d",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-09",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[23]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "0d4e09d8b05c1a0cf8e8576a60cb0589883b981b46d1157957835e2599a3ce0e",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-10",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[34]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "77ae2a0415cb9b952dd48eb0c5b72c2dd80f0377e4bbb34ea56ac55b059ea9a5",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-12",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[11]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f3c67114740512d84cfa832aaf4f8b4ef2b7051188cca389d64ce4fb40d3c492",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-09",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[8]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "1c794367386373363168d05a4a96f1754c7eb83600e347ffd1c27d03d4b3bbe0",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-09",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[8]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "dea5e526e5164eaa4a7d0bb1c23a1333c9373e517399bad8ea20ada082921e0c",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-10",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[31]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "4fa78e7703a16271cc0944522e76f4ca72cf0498ed7205d8f6487727bc70c035",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-10",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[24]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "5acb0d8d48e41f08275a0fe8cfaf73cd8c10a342e7dbe76f6848c1039190ce0f",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-11",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[35]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "55fb80b8d3d740f1e53fc49182b361938179d7d8e621763281a7006535bf8329",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-13",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[12]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c8eaa80a4b96da1674d6eba578301c51c97ef09d164afb661bb951ec750b10c7",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-10",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[9]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f9369d85a90547c292ab24a15a8ddf34b09cd8daf65912fcf960cc0ead27bbf4",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-10",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[9]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "bde1eb343192a10d236f93daf0aca2768d4c6a1d271c1bae5f935641d4c9f321",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-11",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[32]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "83d65e2282c42989ed74522f6622b73a5c80a7a7b9dcdc7f9a5cca632d59dc3e",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-11",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[25]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "b0c5fd65af28f74abddd282792425bda62f40eb3231aa7001995fb68d7a00eca",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-13",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[37]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "78d5838fd76b156597f8fa65f07f035ae54bebe997014199326de910b6afa6cc",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-14",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[13]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f517493c5bac3869c3aefc750addde22284d169afd9dafce810c7f82f8654f86",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-11",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[10]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "829144dba06c55ecf1c57a4899f724d58c4af7e64ac35dfba9ce86a7f83936c3",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-11",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[10]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "e32b4d6675cf702bbf830a65e3f006c13d656e16bb49eaad1f090b3e710fd10b",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-12",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[33]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "e25f23ab40bfa1b5fe6ba8ee6a8f060131505e8a7464f167da200aec5a7fd0fc",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-12",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[26]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c56df2529ade80b27afe813148c16ed8e680056629ed2ad724e411b41a001e88",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-14",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[38]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "32e1d1c2bc937fc82681080c423dc600bb2048ae9a3e27be32518d888f17cf80",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-15",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[14]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "6008a2b45dfd681b347c8f9d810a4c5b51d52dcae6bdc9ff1accd6bd0049016a",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-12",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[11]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d456796d94bbb9d5920e72de2c655bdc82f044fd243dc6d6063c9cb9b419d167",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-12",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[11]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "69fbe44807312118d65dae66c128d0c03fda0ff8460c5022b7f6f0f49b70b6c0",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-13",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[34]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f87ecad7005905fdda33ea4f7c4b477c77ff07de042ee7184ad48ce6f293c8af",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-13",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[27]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "31f3cb7b2e91c9aab0298d0d9e41c8a3a41e4314b65a564adf607dd0f6d1db3e",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-15",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[39]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "f466ebb5a4d88732bf6dbcca4f6d40cb740eea956da7985749bc4f9f1a05e2ca",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-16",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[15]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "7aa1088837e950969d0e8a32074dc8d65f16191e051c5cb41dadf4c385565d02",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-13",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[12]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "cf272010095eb41dc0d88aeca7e50b20b647a1a2690206105e6518cf2cbaec47",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-13",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[12]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3e862664b70aa75a173f8ce84ff5d500ae44e5009dcf1f50bf8ba65457272158",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-14",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[35]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "148bf940e654840a327027c77006c1b20f98315a97898b06b31aeb8dba9b9acf",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-BA-14",
+      "industry": "aviation",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[28]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "17988f18c7a439fa4611c0d870a060d67966d07002cfe9b3445946473f5ad2c7",
+      "strand": "BA"
+    },
+    {
+      "group_id": "D22-HMRC-16",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[40]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "a53553024a9b9c5b370b79501d4b67e9a6cc7fd9b9330359421dfe9361d9e047",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-17",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[16]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "b84680d0c8fccb025b34a81dd966da6f9109f115401d9ca05a282628d2a6b277",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-14",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[13]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "203422f01eb92af1b64026e1469fa4ff3be848a1fabc9b326836c93aef0aaad4",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-14",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[13]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "df20f5aa34f5654d92ec49192c7356c9b7a35932e24e50a2d575949d0753dcda",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-15",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[36]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "30b76c968b053dc22d62b486b1619fc6141758af24df5bee26dcbef235d97f47",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-20",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[44]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "26cdb02c81823575aee2552741283779377156ac272f0908992f485848340641",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-18",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[17]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "cab644cf7aaf8bf1a89be791496046e8090bf5b764dca5ef8dc229915cd92176",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-15",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[14]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d63af7376fb70c481bd1330fa06a91f744afd3499b143cf98becf882f03dfd61",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-15",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[14]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "5b5f74a0a9f51a1fe1d0b001a0a34ec19788c5841b0ceb5f6c64516e4d434015",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-16",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[37]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "e10879d200f4a98a5214d910d65b1d4e2337f839f8d88919f8e28d963db32af4",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-21",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[45]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "f568eafbb1263d26072839e9cc4457c33ac776a11d40b42b3047fbc1a707debe",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-NG-19",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[18]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "dde08c1b84235ce9f108f071532b035987e95408bd5cd434f6e932c1ae62ba5b",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R24-ARM-16",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[15]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "246d91a788a52c6ae51e53052772d95a13ca003e034c0d9b0b60c6dc15cb6a4d",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-16",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[15]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "a332f02b47ac4bb2f17af1166e849feb3fef1bf67f0d1dee81d57b5f9be684ce",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-18",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[39]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "53f5f75f5dedff711501d0aa889dc3536115262bb75a49501c68c1e02ba84a54",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-22",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[46]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "17f4787cd20d4a0c84cc79419141065d34a966ff3fde996101be1f0fa66f195b",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-01",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[20]",
+      "research_disposition": "new_candidate_with_prior_revalidation",
+      "row_sha256": "9c9969f29127f7f9508c3575b131539826a09881b4b87861a82703108143dbc3",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-ARM-17",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[16]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "c747b4302ec2fb099fb6d2083cafa27a2cf0371f9b0b977ad58210bfb9ab1191",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-17",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[16]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "1e03294115db7c13c44871a3a547dca400ddf284c7a8d77e25390a85a90010ea",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-19",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[40]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "1a066c5cf1845a8cdc518f7f3ee68391938d644e3aa8eaa641e88f213c0b6643",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-23",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[47]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "0ec56232f185d348600b3f8972443d58d8486262b8cb06c3fbbcb0b9f95c4eb0",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-02",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[21]",
+      "research_disposition": "new_candidate_with_prior_revalidation",
+      "row_sha256": "5563394330cf5483854ae55b5fee1f6eee373d536e523fcadef19f84531c422c",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-ARM-18",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[17]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "16bc2d9be85eced9a4e2219edc3f08c753f47c5f855c36ff71738d78c7d9970b",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-18",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[17]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "4ad0b3b27a5526463f395ff4c9c9ba8d8d9005d64f040e7fad5a701b8ad6be81",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-20",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[41]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "c6504e346d03197b5763515c9a96fd59ead4a77b73d72172381ab95ebf920a31",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-24",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[48]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "d5b7e92917426a9b3acfab6630882622746386264b9f3560e732a7419042a302",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-03",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[22]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "3d3b1267783bd50070d058126a17aa5860e5023c12e4e130ef421f81426c9bdf",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-ARM-19",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[18]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ccfe4d43805e4c9c1573a76ffdeb7528fe6aeb3d6a2c08b71223023871f02efa",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-19",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[18]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "242576a2e6d26e970f0f409655b2e31a729f41b6fa203396e4c0733f52dd5658",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-21",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[42]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "44460f4001cdf61ef84b34f446d3791ed65531f3f87d97489a4d3059d2f7af6e",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-25",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[49]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "f2ecadfb647489bbe1c0c4a5e26efd5d3311c894123eb3d02c910c0cc320b439",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-04",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[23]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "272e8194f0648c32602febc651cf8f4583d8d13b35b3858e73924379a6539611",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-ARM-20",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[19]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "1dad8e00ac8fde65d2ccd8e649d73ce2b1e1293351beee2a70ef39f0b96c9b0a",
+      "strand": "ARM"
+    },
+    {
+      "group_id": "R25-BT-20",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[19]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "6582291aa4071563d6bbc657501970a817feb24a749143ccd9ce31f5a0395334",
+      "strand": "BT"
+    },
+    {
+      "group_id": "R26-NWG-22",
+      "industry": "banking",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[43]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "8c4031cd75aa270b38e9b2a643a86e82849b52c5ec7b1d9e7182b7fb252494c0",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "D22-HMRC-26",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[50]",
+      "research_disposition": "mixed_incremental_prior_R4_FY26_snapshot_reuse_with_new_historical_or_attributed_programme_narrative",
+      "row_sha256": "ebaa7f3af93700ad85ffae27e502154205d7bdd3c6012571337899d23c890f2d",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-05",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[24]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "b700abae661a3f7f08be73a300a477b886a71084a7bc6bdfdff329fe527e079d",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-01",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[23]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "9d626139f8121b3c55ae94d0168426b0c9a4a3cc0c877b724e54cd4283405762",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-01",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[20]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "8c1e316606a96b0a7775d1e7cbaa69aeb98fe6e6c3313e6c564e059830817a55",
+      "strand": "V3"
+    },
+    {
+      "group_id": "D22-HMRC-27",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[51]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "88b399cae0df9fda3d685ec1fa2d425c9a0e7bc564ad9cae69e9025e81887416",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-06",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[25]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "9e146349634d4bc6b1e5bc172e329f76b7c58d5605298d2aa4cec858c14b9ff3",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-02",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[24]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "05d5a8f471331a2d9b55b98141be6d3344abab1e8c9d6aaddf080d51db4936e8",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-02",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[21]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "37ebccd22d74f70b9891a281a1dc54cf123497296ad9e1ccda4382fa6a457110",
+      "strand": "V3"
+    },
+    {
+      "group_id": "D22-HMRC-28",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[52]",
+      "research_disposition": "new_candidate_vs_Run16_and_Wave03",
+      "row_sha256": "fb72ecbb280f22d9bc06d85a4d112580d91d995f124304879f123acd44f6392b",
+      "strand": "HMRC"
+    },
+    {
+      "group_id": "R23-SSE-07",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[26]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "c57ab0b58d0b29de115db3d536f8dc51bc62052cf10ac9c5fe4ff8eb9b66ef46",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-03",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[25]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f4e15482e2a763a7d9c7592827ae27a306a0c7f4c3285b69a7ff950f0d3cc45c",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-04",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[23]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "aeaa2d6577c94eef17e6934d369f3b501031df1d8e7bb5cac8c3cb57bdab54f1",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-02",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[1]",
+      "research_disposition": "new_candidate_with_retained_comparators",
+      "row_sha256": "4cc6273071002094173855b8f5344dd3aa4c7c8829c7756be9d37ad0098626c6",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-10",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[29]",
+      "research_disposition": "new_derived_candidate",
+      "row_sha256": "4d996d00acbefc93da0bc6f3136f819da7d63039ea80ef1cf12f6371c4923177",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-04",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[26]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "06f6ba66f840b19ec0c2b80aa0c0cd1eec3e64288347e2d7146a83dcba43e6e8",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-05",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[24]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "2593c799737709c88771c4939450a5df3a02afe358e9d1bd09a57aa26bbdaa5e",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-03",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[2]",
+      "research_disposition": "new_candidate_with_retained_comparators",
+      "row_sha256": "8267badbef2392da367b4bc4908165d035b1ac4f9a4b3ab1132e2f4f274f1aef",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-11",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[30]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "104063fb586d62bcad5fdf73687efa58c4d5e9ad54e35cbf80aa5108ed6939e6",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-05",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[27]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "f0f4346ecd60e9c6ca705e8246aed642c849f8ec43a102071990c8f8c8a656fa",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-06",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[25]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ec2de50f1b29ffd5f6a1b7f298b44f5f14e6bd88d4379331eb1062bf0bc5b649",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-04",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[3]",
+      "research_disposition": "new_candidate_with_retained_comparators",
+      "row_sha256": "efed6c2fc310f9eea356afa3a0ff38c8ee92d2d9a7132cf1a929eedf17b3dcb5",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-12",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[31]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "ff96736a7d04b929f674c8723dda57444e82ca363353899a290e9998af4592ce",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-06",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[28]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3f4349b56e35d8c9f8fe00d54484863ad8e9e0c48e7d359906e0a240a8e0197c",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-07",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[26]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "7d44c7b656150af05d4489e6e81428c790fce49a0ad8c97ff276d812e455f7b6",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-05",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[4]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "cd424a418de4e8c95476b67d8a86aeb01c912daf855925dbff99a13b5d61da65",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-15",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[34]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "df0a93b39fe2bf6b197af5c37c65489830d9a2384d2cd1f4b00be362253f93e9",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-07",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[29]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "df7c45647b46cf3bc444ca7a69fc7c5dc1ac375b22be33412b7040adb4c8e98b",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-08",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[27]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "9f972def56d499299cc2d7f2c8f74e3cc612f6b0183ba8a9d6322319a4eba84e",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-06",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[5]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "9dc570b45e033bdb9099e7a3f52318f410e418c9136a269cc3af7836fd9b0374",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-16",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[35]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "b601e8620ffe7a37ba46ea073fae481478ca9bef5c8cd598ddda7f174ae3f285",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-08",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[30]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "be139b6ad1feee591d6741cde8ad80d4d9b1fdb8b29e154db57b0677a9c2905d",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-09",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[28]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "99c961ecffe97e4ec46eb8cba82a339937215c70bb980e82f53e99bd5df73b42",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-07",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[6]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "7a84730cda9aa854c13e8db8ae1db11b49af62cb3a38d0898d56f7461fd4883e",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-17",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[36]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "0a8cfc8bbf32513b757c3e867ff7a949cfecbea6d961d148b70fcbc14ebb4290",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-09",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[31]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "6e5be63ec190c85f67493290d65bddd30044b3b0180b169cbd82ee8077ee3652",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-10",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[29]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "bd1baea4c2fa0a2eb5f71d0da9582e7d039f8b8cdc507db9690f92c9a5cc6faa",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-08",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[7]",
+      "research_disposition": "new_candidate_with_retained_context",
+      "row_sha256": "22cea963eaba5391e7777e59df5fb9238fb046612d0c626f2f86123ca3ed99f4",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-18",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[37]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "c98ce2823a4a6807fcbe6371ef907631a9de0dc580646b502532acc3898d2ed2",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-10",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[32]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "e72b5d8a6d25c72c995056a5a6ca35d7f6481c39058283d7602c5ff663c206ee",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-11",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[30]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "4b355d20ac3b5a025c33dca88eee9d6b6a20ed48131d38c6e5aa9d847b066421",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-09",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[8]",
+      "research_disposition": "new_candidate_with_context",
+      "row_sha256": "64c064b565efaf0eca04a732b43c045257b96f408aba8c7d0528f09c03c19bd9",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-19",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[38]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "23faf95e0d09be51ff8d527c50b35a913ef2b427a3c1e284d352493dfe996b55",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-11",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[33]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "2a9dc082ca3cebaf60a00edf8c0fa78e17be2b8a8735aac36d0a6d8b97d7b7c8",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-12",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[31]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "acd4dc4609c6d62e683b0b676408cb5be5d6e4f41284ce9172db452b43166b53",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-10",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[9]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "09ea60891a66bd09527512e79c2fce2981d1a78d1ae170767d137fc84303a21e",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-20",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[39]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "fe3dab83194c0a12ff8a3477369db00e9efd5bf1fcbb96da137d7dbdc61abb81",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-12",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[34]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f85aee41905553899a761e9267bb04d9e2fdc5e053710828c5a1f52ec632e4b5",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-13",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[32]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "bdccc6a88696f0bb9d0ac4209702feacd518953075e127becf688ab2338fec9c",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-11",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[10]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "f3f96f8253ea4d161cbf503eda88e6c54aa96a55010f8fcfd69b3d4de3b3e59d",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-21",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[40]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "0fdfecb6b94a8d6b777d12a401038c2882abe4adaf35117909f7d413534e4195",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-13",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[35]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3d8f0d5035562dd69a30f3c3ac41e0b605d3798eb2498109fced586fa32ce687",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-14",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[33]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "4bb073a672a0d4f482dc20f829643ddc8283bcbb8ff242dd78c399c5b8002741",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-12",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[11]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "b659acc95832ca8964dcd2c4382b66390954c6b700b166e10493f8fad5251e2d",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-22",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[41]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "4481e827f7241c1f8acb7550b66ed2b11f17f1f02d9c29fd6a05c239180afbaf",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-14",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[36]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "74db41130cbc95be32fafdcbecdf21a998727b57eed7041324bb000d4fe3c6f3",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-15",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[34]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d8436680a001468d6b0ce3e1424ab5877daf3fb1464d5815d99043ae50a5934b",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-14",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[13]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "07ced9ecd80bd96a47bca7ec5f337a22815091bca9e2340e7848a6b4ef005965",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-23",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[42]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "3316eb57ab54e48e6df6e151103902f2a6ad99761c131ee84af2976b4750f51d",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-15",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[37]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "75bebf453bc8e917b0fde6159cbf112163203ce109c6162a7bcc77b10dd0fe23",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-16",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[35]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "73adf537135d7c4fa87419f5367acda1b346e59c3f5d15f42d49b10372a4ec99",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-15",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[14]",
+      "research_disposition": "new_candidate_with_retained_context",
+      "row_sha256": "3d8bada7dd0305abef7e7f8aa3b07e58a03528fe3642ac0db06bb22e61d9aa20",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-24",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[43]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "35aafa6f95c433efba8e9e6a1bf2a62b2d34beb8176269e22527443521780b2a",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-16",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[38]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "80cc2514e7677646d64da7a9a56058505c0db837ce4a5caaf93b8979ea35990b",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-17",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[36]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "55b4830100571c7153f57d198df6c004b442f6b5f510568022d8e36fc6efa6ea",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-16",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[15]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "7996313d72dc755d16fe9071ab27da651c58023442ef338f91367f8d2951f198",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-25",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[44]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "017b0b965986dde3b3b1a32bc8f85875bf443584f460232c474591546dc2817a",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-17",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[39]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "f1530f06474e75e6b8a274ef1e928d6fcaded5980e9a1b12577566514c411486",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-18",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[37]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "e1c787e9f00a91ea81dadde8a9cb26014996127c3f1b8face745560d0bfe2375",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-17",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[16]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "985a64a95f59ad7075284ffa269018fde9dd798ee3b6bb2ae9b30e1aacc44697",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-26",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[45]",
+      "research_disposition": "new_candidate_with_prior_revalidation",
+      "row_sha256": "b57c8a73576e668d8f6a9d3d351dd2483e5ad9a67fa3e8ba38637af90b8e8233",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-18",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[40]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "df8694f830bd19ac1f2ce51edaf4d082246fb07cc65fa95e75dcfd871c349b62",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-19",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[38]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "3768560a2ac377df66d53064b59b8f76b52275f87629f67c3517197c9b95896d",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-18",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[17]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "a7fdbf1ae601c321b7498b5afcdb8b4614b61f268e9f28167908644e0e41d1fa",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-27",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[46]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "44ed087bcbd024d6d5a1d24e4e76487cf8c4575fdb2bebd3b527c2f58618d474",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-19",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[41]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ac2dfd9f13fbf2cd2d6d1f68bd937f02610690dbdfd9d663c2f7223799c1fa53",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-20",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[39]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "4fe14142442850d52d35731cf6c2fa4ce1a4e747086a07e84a6d3b3a4560c59f",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-19",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[18]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "af9d78117489e2852bde9467b291364b5d56913a64db67e55da4e9096a24c5ae",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R23-SSE-28",
+      "industry": "energy",
+      "lane": "enterprise_review",
+      "pointer": "$.records[47]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "bcd1d4a227ae0b622826bee47cde698528e46aff3c4300c72537f1c94e1241b1",
+      "strand": "SSE"
+    },
+    {
+      "group_id": "R24-MS-20",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[42]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "172144b90dd8b6d6d0a538fd7f6e213ec05816efb0bdc5a5d6b5fb6990c93bb1",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-21",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[40]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "1fb422453418cbf9c0fb3bde18d9e4f99ebb72b9e017ceb07412f99c4b926c45",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-20",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[19]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "f565b0fbd13fba4d9eedde37d111cbd6a59485e367de69e115fd039996c50cbf",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R24-MS-21",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[43]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "d93c2351a667aa63439a081069493ce405a1f3678d52caaec0914d672bc46c78",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-22",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[41]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "ea79b61f636d63404a4c669a1134800191e7954cd45376ddca84c727f5298413",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-21",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[20]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "630ff89dcd23646710181a1e909d5895187eaa5db8d54afc8c0e7765bd25ee4d",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R24-MS-22",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[44]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "6e38dc3134480aad5941c26cb31e292638679e3e3eb5fc263580de024ad2eda4",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-23",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[42]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "6f53d45ad143d6be25dc323628bfd2d9a0e42190558a50240e00a9a76af6ee53",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-22",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[21]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "ce1a79ad1c4174bd3ee02ac0dd7be6ee000187dd6cc9d44a266c76147482dfd8",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R24-MS-23",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[45]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "091b3af34aaad07bb22d8cd77ccd720cedbfdc49b4963310465ff6984d23fb11",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-24",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[43]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "8b7e9a644e2b56a4e8b1155059027fee427f24d9db68e476635b57676775e8a4",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-23",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[22]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "aa00897aa9f0b6f03c97296e074bcdc6ed682e2b42b62a11557d10327ee80ae4",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R24-MS-24",
+      "industry": "technology",
+      "lane": "enterprise_review",
+      "pointer": "$.records[46]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "87cd734c7e33eea59cac7d485363ff9ead02cc46e9f8f74125f31671f72d1b96",
+      "strand": "MS"
+    },
+    {
+      "group_id": "R25-V3-25",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[44]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "70994d81a7b03cea18184fe9d33fa80d990544730c9114eb6a8fe1327a652db5",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-24",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[23]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "0a0da84c66b5f21615f2e9e7c678c5149f53d0105dadd2c6f8ff6fe4db2a6ea9",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R25-V3-26",
+      "industry": "telecommunications",
+      "lane": "enterprise_review",
+      "pointer": "$.groups[45]",
+      "research_disposition": "new_candidate_vs_retained_inventory",
+      "row_sha256": "828de4ef9c51ed0efec7aa53ceedd342197dd07a8638f464e80b87b041660ec9",
+      "strand": "V3"
+    },
+    {
+      "group_id": "R22-DEFRA-25",
+      "industry": "government",
+      "lane": "enterprise_review",
+      "pointer": "$.records[24]",
+      "research_disposition": "new_candidate_not_admitted",
+      "row_sha256": "110965939f980f86cf3ea3476493ae758fd2b671cc386bd9dcffdf872dbd766e",
+      "strand": "DEFRA"
+    },
+    {
+      "group_id": "R26-UKB-01",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[44]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "e94b2ad8c1b7124e085db4d968107eeb2a9bd58b717ff4294ffe9c60006abe25",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-01",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[29]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "c8795bdf4d8f731d9269074edaae888386465caf260a48630eaeac06b8a24205",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-01",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[53]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "19f3902e8f3f8a5ca1b56c7732b5e6d0357cdb86367efaf38ab0dce3e66df44d",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-01",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[48]",
+      "research_disposition": "mixed_new_and_revalidation",
+      "row_sha256": "93d1647cc2ae8d2d5ef74537c6177e576be7787cd229c91e4d29225f5d7d0eb8",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-01",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[47]",
+      "research_disposition": "mixed_new_history_and_revalidation",
+      "row_sha256": "f4a070e3995e60370aa8c38fcd18cec848a87946483bf0feaa24ab96f73b9572",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-01",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[46]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "c6979fb785c7880346e2a793de6e1244af56a81705bcdf0d4056cce1830163e3",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-02",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[45]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "71841eed96b40253bdf59cd6eaafa25fac76b3ab1b2e421c6a8dde702cca4050",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-02",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[30]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "9f695ea0d009a51b784e9079ec448d778eda3a0e37a10dcac02ed2d0793f4027",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-02",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[54]",
+      "research_disposition": "mixed_revalidation_and_extended_population",
+      "row_sha256": "d8e5c3b371e2b7e583c771df1e0057312cf245c8887600a6e437f84e7b311536",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-02",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[49]",
+      "research_disposition": "mixed_new_and_revalidation",
+      "row_sha256": "e53eb9b0988d0aba3ef9b032555f0134d84321dc1843e8ef163d7fa3c820090e",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-02",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[48]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "bf84d92de765a20d9c214a0320b70395421ab4acbde8f7463309cfa7cd22ca91",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-02",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[47]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "23393f51b66285a0f60211fc0595c8471df94fb5cc4572b03ce041946a8e56c5",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-03",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[46]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "8ecd3217d787dee6601154f966fb411d58666a8bafad7bbb1821b2216776ea0c",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-03",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[31]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "4222bc2111ea44101ca7b83bfa478e7953a7e918739f0628160698d4253fc630",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-03",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[55]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "791c1c994310516acab45e6a89535542b0314016a4aab38228f037a1a565b4d2",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-05",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[52]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "2806674ad55edb14370d4fa2b3a64ec6f2b8b2aa30424ac0b00abd0f1e05fefb",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-03",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[49]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "999de5554674eb34650ceb565ec51de4c0ab45f1035703ec928140f6ea7b5185",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-03",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[48]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "2543189a6184491e942d76482c5d8650a9a4e5933e8391a0c75c507f936bb1de",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-04",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[47]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "e881513a7105aa5759f55efe73d62b8c53426d456ca0798a3234b1134b3c8b6a",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-04",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[32]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "82e6d68cefaf88930565c472bbec422db50b8906d431c1246f2aa67b3e10f017",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-04",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[56]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "6e555c111b55574307bd85f285ada251bdea0fcea14e1ca0584ffe04c58f09c0",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-07",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[54]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "4f8ebeb260e51da3cbc67fa49dda162698ba9bddbfd5e5813209d91585049d55",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-04",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[50]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "25f67965612e97eb0e073fbf9711372e3f662dcef8a8cc662002beb820dbc5d4",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-04",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[49]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "16690a4ef41f45c7029310cdb302d05e94dfcb6aa3ada2b2ea3535fc2b509d94",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-05",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[48]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "e92c66b40fa05cb94cbdca6ca277636f9101ac997351f2f21f97b19522a07c0a",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-05",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[33]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "d301c3f7bbfa6d8e8f3f16b59a526d38966e9a7ce2df572d8515dbf37f08226c",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-06",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[58]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "7cee08b7022b2ae26fb625fd90f6ef127cef7eaf95a895e0a744b39aca875cf8",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-08",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[55]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "60722a8ce55c8edc389aa8874d7513e7c621c7e0a02ec1e883bf9dd0f4f6e340",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-05",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[51]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "589c90b66dce1d440a41d71f5be1f6552a38ddd8b96cce29ec9a50aab44b46c3",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-05",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[50]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "a1abda3356b0b5ba457f2def90ee9cf8dccb0ab8d6f9243afb97f4180d9aa4cf",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-06",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[49]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "816cc6806b344beb89ca423717ba2856370d963423622867c50afa31e34f913d",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-06",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[34]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "db988f2dd0317be1ebb96015a9d0b7b96f80023380a92a41f1f05f543c9f2af3",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-07",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[59]",
+      "research_disposition": "mixed_new_role_series_and_revalidation",
+      "row_sha256": "c05a2e72795606d44f92f4a9b0a4621687172a64cebe55efe44283f9ab244dd2",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-09",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[56]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "a9e2013b0b911d6fa3d15db830b1f101409d72fc4923ac87ecd733946feee7da",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-06",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[52]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "1978f6af9a7314d98007683540887c9c156882127972bd126c7eb87e3050cd0d",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-06",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[51]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "f2e0275129e2e8acb68108de1ab78549c165659153a7bd4589f7d2be6d7141c9",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-07",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[50]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "4170b1c3455329ebfbf21e87cec847b983067729ab9551ab9d9b5b64a546a1b4",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-07",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[35]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "4d489c29e31531291db34953810dae7e311a194b4d9917b8647c0dc4e9c2a0ca",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-08",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[60]",
+      "research_disposition": "new_shared_industry_enterprise_context",
+      "row_sha256": "86e0246019c34d8bf0207c58be349b6666785e450c0dc314b9aa8f309348e41d",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R23-UKE-11",
+      "industry": "energy",
+      "lane": "industry_review",
+      "pointer": "$.records[58]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "d5a51c829f9c6f3795414edaef776ab54e7f8c98e7fc474a2054b0400250cf37",
+      "strand": "UKE"
+    },
+    {
+      "group_id": "R24-UKT-07",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[53]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "04655d6436102a74bb8d2087fa67e0daed2d58d81f38f005081fc0ba0055c619",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-07",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[52]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "3d2bc506b48ebd9608be6a17e6665e127c12bf4419c1b1bf342f192c05f36a3a",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-08",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[51]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "5728d2efb27150f31a48c512a4e5ada73ab3ce07b22c3d681c51fff7388e4340",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-08",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[36]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "7c065eeae4b9ded4913872f5c54580470e40e159104c236818fc55e3bb2e9e96",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-09",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[61]",
+      "research_disposition": "new_shared_industry_enterprise_context",
+      "row_sha256": "89b9e93482e9f28adf44d0fc36d9c2a7342f1a897fd2a4b0a62d172bc07c978c",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R24-UKT-08",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[54]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "17614bf34cd2ace803efa48abfc46ba049369b4e8ee462f5c9945573bab05329",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-08",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[53]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "a77d84402b32a6f7ddc68a7ffaea74de1eb78a8449b66735d59b5ffd3939e9c3",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-09",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[52]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "36dd492425ac1c81a29c52400d94a68d8420bb1f43975e1f76da31d0982f4492",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-09",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[37]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "389a858520834e95fec2d8bc6c67f22409c7db4d8ee6880ba0064814ebe574fc",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-10",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[62]",
+      "research_disposition": "mixed_new_function_axes_and_retained_totals",
+      "row_sha256": "d3d101ea270ec97e7eb419195eba1dd0d4799232faa9f8d58ab40bb685be8bb0",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R24-UKT-09",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[55]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "a51be37837956904d756252b4e42673f655dd39efabef46bf471ebc1214d287b",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-09",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[54]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "979a022a63dcc19aab3afa8da8e790865abed2d4cbf4157b1511696b6da9a93f",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-10",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[53]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "df7b8307320beef66b0db34029749449e9c294d2b8ca146c2b17808b22d34157",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-10",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[38]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "e17d965fabff8d628e8c493be88ae79b777052dfd71e4d33330ddf185bd7f8c9",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-11",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[63]",
+      "research_disposition": "new_historical_vintage_detail",
+      "row_sha256": "ed031901c85b3e5eeb17598c97a88a5339ffa6c0ea090652bf2636e55925601f",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R24-UKT-10",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[56]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "0a182a1a76b504b7a8f7fa9fb3870517a8dec7b70f015561d349a40bda282fa2",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-10",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[55]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "9d582dea77568b71a6bd8b03a88adb728209f180c643714a9ff4870ff6c8acb3",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-11",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[54]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "d398fd31dff013fec6d91b7b8949853a537331a6999fba0a7c6de4fbc0cf2e02",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-11",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[39]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "2f8510d9efdf8da10d22c970826471c6d1937a3e0ec88277672242d09b2afb4e",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-12",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[64]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "04ca0181b6faeede57801f25bcab6ad5ac87c6dfa621366ffc12ee6a6763163e",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R24-UKT-11",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[57]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "50e6ca4db68feb4da76adb47990cedc30a308ced497acb4ce8685f735f8b7848",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-11",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[56]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "b10ffe617a8307621cc4a32a5073e59ec65d23aac61543becc6772dea6df37c8",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-12",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[55]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "8e54fc79b4f877331dfa779ff1eacc4690e69614f8c2d505cae9c5cadff05728",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-12",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[40]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "fa8a697671639c7961f49c9234cd52ce2a3f2f4570d67c4dbbf8f9f2359ff32b",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-13",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[65]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "e7f07eb298f85ae298b75a391edf00b58a3433921c38d3e16efce20be943c5ab",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R24-UKT-12",
+      "industry": "technology",
+      "lane": "industry_review",
+      "pointer": "$.records[58]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "fc8bfd30d3209f6f0f3ee35842e0a8bf9608dae0c544a929247da6d3cbc73524",
+      "strand": "UKT"
+    },
+    {
+      "group_id": "R25-UKTEL-12",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[57]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "18fb91f305afd01858ba2971475973c013a7b3b553d427ac504d52b7895e706a",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-13",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[56]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "30b9653a2a329e71637f318369908095e1a141861f99ef3185de449b705a843c",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-13",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[41]",
+      "research_disposition": "mixed_new_and_revalidation_candidate",
+      "row_sha256": "e68cfdf77aa845953e7c9e0b70990cf35c94a42f1d6d63e867a3b5545d7b87e3",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-14",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[66]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "084f2bb7c4970718f8b1bdaca04038b054e66a591e2cfd221cedb4e1c4b75385",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R25-UKTEL-13",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[58]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "5f7566fe0af839255b524d88f34c46de2b5961a2b0dd313f36f87519bcb6ade1",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R26-UKB-14",
+      "industry": "banking",
+      "lane": "industry_review",
+      "pointer": "$.groups[57]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "bb7c1769a5bd070bfbdd4e3fd0ea0421d81254690899f94a7cc794dfbe7312a5",
+      "strand": "UKB"
+    },
+    {
+      "group_id": "R27-UKA-14",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[42]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "034facef259d420de416461fa3428e77d31cb21a1a3c4d306279ce2e90e3b1ef",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-15",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[67]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "8bfa9a33f78270dec753d3e9fd0581ad4bc7160cf1640e18baf026a20756bc1f",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R25-UKTEL-14",
+      "industry": "telecommunications",
+      "lane": "industry_review",
+      "pointer": "$.groups[59]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "dc56d3a8d135d15c73d0a72f1f8e8eadf74bf709c883fe7c97cb7c380840652d",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R27-UKA-15",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[43]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "a67c273eb760c4c4944771f984f9d46de56809f02cc3e5032d100e61b52c2f0e",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R22-UKG-16",
+      "industry": "government",
+      "lane": "industry_review",
+      "pointer": "$.records[68]",
+      "research_disposition": "new_materially_extended",
+      "row_sha256": "623779f7cba23d5ae4b1484a528543aa3b0122feed1b610307f5fb9e1cfc7399",
+      "strand": "UKG"
+    },
+    {
+      "group_id": "R27-UKA-16",
+      "industry": "aviation",
+      "lane": "industry_review",
+      "pointer": "$.groups[44]",
+      "research_disposition": "new_candidate",
+      "row_sha256": "12459d7072464c242d9aaafb916b87bd1e1bd592518a8733881fa83f1faffffc",
+      "strand": "UKA"
+    },
+    {
+      "group_id": "R26-NWG-17",
+      "industry": "banking",
+      "lane": "maintenance_review",
+      "pointer": "$.groups[38]",
+      "research_disposition": "revalidation_only",
+      "row_sha256": "bd521b15bbad353c464261092365296149cbc9b840d8e00c43c05a9b15e655c1",
+      "strand": "NWG"
+    },
+    {
+      "group_id": "R27-EZJ-14",
+      "industry": "aviation",
+      "lane": "maintenance_review",
+      "pointer": "$.groups[13]",
+      "research_disposition": "revalidation_only",
+      "row_sha256": "5a517587b05151d9f60a8c370eda060c85348940aa2c0f0386c0048260f50506",
+      "strand": "EZJ"
+    },
+    {
+      "group_id": "R23-NG-20",
+      "industry": "energy",
+      "lane": "maintenance_review",
+      "pointer": "$.records[19]",
+      "research_disposition": "revalidation_only_candidate",
+      "row_sha256": "c8185ea79841049d5ab4954cd001c1c62014683fdde877a48c125c9758f71c0a",
+      "strand": "NG"
+    },
+    {
+      "group_id": "R25-UKTEL-15",
+      "industry": "telecommunications",
+      "lane": "maintenance_review",
+      "pointer": "$.groups[60]",
+      "research_disposition": "retained_candidate_revalidation_only",
+      "row_sha256": "7ff3b5a4534da88f2783d3d45d38208a801323fa1338867b26b18f2e9af6c508",
+      "strand": "UKTEL"
+    },
+    {
+      "group_id": "R25-V3-03",
+      "industry": "telecommunications",
+      "lane": "maintenance_review",
+      "pointer": "$.groups[22]",
+      "research_disposition": "revalidation_only",
+      "row_sha256": "9c7f96ded3f6f50a2d174d14cc76287d1619bcba49c19bc1026a29f86a93680b",
+      "strand": "V3"
+    }
+  ],
+  "schema": "groe-li2-review-v1",
+  "scope": "Six recent research waves only (22–27); not the full retained inventory",
+  "snapshot_date": "2026-12-29"
+}

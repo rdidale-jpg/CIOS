@@ -294,3 +294,16 @@ def test_certification_mark_is_positive_only_and_atlas_legend_is_compact(native_
     assert status == 200
     assert b'The trust mark beside a profile means a current accepted certification has been published' in body
     assert b'data-twin-certification-legend="true"' in body
+
+
+@pytest.mark.real_security_boundary
+def test_li2_review_queue_is_owner_only(web, actor):
+    status, html, _ = web('/mundara/twins')
+    assert status == 200
+    for label in ('Integration review queue','356 candidate groups','12 enterprise profiles',
+                  '84 field-gap tracks','Lloyds and easyJet reference twins','Review only.'):
+        assert label in html
+    assert 'row_sha256' not in html and 'R26-LBG-01' not in html
+    assert web('/mundara/twins',authenticated=False)[0] == 403
+    status, public, _ = web('/mundara/uk',authenticated=False)
+    assert status == 200 and 'li2-integration-review' not in public

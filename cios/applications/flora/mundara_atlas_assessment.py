@@ -6,6 +6,9 @@ connection. No package is restaged, assessed, admitted or imported here.
 from collections import Counter
 from datetime import date
 from html import escape as e
+from hashlib import sha256
+import json
+from pathlib import Path
 
 
 def _package_summary(headers):
@@ -53,6 +56,37 @@ def _package_summary(headers):
     return f'<p>{len(allowed)} inspectable candidate packages; showing up to 20 most recent.</p>'+''.join(cards)
 
 
+def _integration_review():
+    # Immutable repository metadata only; no private inventory lookup. This is
+    # intentionally not a live feed or an assessment of any owner's records.
+    path = Path(__file__).resolve().parents[3] / 'docs/flora-runtime/groe-li2/review-snapshot.json'
+    try:
+        raw = path.read_bytes()
+        if sha256(raw).hexdigest() != '498297d04f3c012c1f2f4a54529de1e526551be036217f04033c7d2f5ce19d23':
+            raise ValueError('Unreviewed snapshot')
+        data = json.loads(raw)
+        counts = data['counts']
+        lanes = counts['lanes']
+        rows = ''.join(
+            f'<li><strong>{e(c["industry"].title())}</strong> · '
+            f'{e(", ".join(c["profiles"]))} · {c["groups"]} candidate groups; {c["field_tracks"]} field tracks.</li>'
+            for c in data['cohorts'])
+        return ('<section id="li2-integration-review"><h3>Integration review queue</h3>'
+                f'<p>Frozen research slice · {e(data["snapshot_date"])} · waves 22–27. '
+                f'{counts["groups"]} candidate groups across {counts["profiles"]} enterprise profiles and '
+                f'{counts["industries"]} industries; {counts["field_tracks"]} field-gap tracks.</p>'
+                '<p>Review only. This is not the full inventory, admission, certification or live coverage.</p>'
+                '<ol>'
+                f'<li>Explicit exception review · {lanes["exception_review"]}</li>'
+                f'<li>Lloyds and easyJet reference twins · {lanes["reference_twin_review"]}</li>'
+                f'<li>Other enterprise twins · {lanes["enterprise_review"]}</li>'
+                f'<li>Industry review · {lanes["industry_review"]}</li>'
+                f'<li>Revalidation-only maintenance · {lanes["maintenance_review"]}</li></ol>'
+                '<details><summary>Six industry cohorts</summary><ul>'+rows+'</ul></details></section>')
+    except (OSError, ValueError, KeyError, TypeError):
+        return '<section id="li2-integration-review"><h3>Integration review queue</h3><p>Reviewed snapshot unavailable. No readiness inferred.</p></section>'
+
+
 def schedule_summary(headers):
     from .mundara_users import owner
     from .research_intelligence import registry, model, understanding, cycle
@@ -94,5 +128,5 @@ def schedule_summary(headers):
     return ('<section class="atlas-assessments" id="atlas-schedules"><h2>Research readiness and applicable schedules</h2>'
             '<p>IT-001 / EI-001 / EIF-001 v1 owner results, where supplied. Candidate packages and retained assessment overlays '
             'are separate from the selected public reading projection. Absence of an owner result means unassessed.</p>'
-            '<h3>Retained assessment overlays</h3>'+''.join(sections)
+            +_integration_review()+'<h3>Retained assessment overlays</h3>'+''.join(sections)
             +'<h3>Authorised Blueprint candidate packages</h3>'+packages+'</section>')

@@ -95,6 +95,12 @@ def assert_owner_compatible(root,path,expected):
         r1 = 'f09dffbfb1c01b95779c1745f8b9cf08e3da3731e758d60230363f69bf285fa5'
         assert actual in {approved, extended, added, diagnostic, ie1} or sha256(actual).hexdigest() in {r1, '8c841295bbe764bf0bfd69dd29ac9c540e5302c4d554c0a318266b8a407ec0b0', '4615ac7a764e2870c63314e7161473583ea372ef5b08a61e472c2c17835b11af'}, 'Unreviewed validation workflow change'
         return
+    if path=='cios/applications/flora/memory/service.py':
+        # LI-2: owner-approved exact successor; historical bytes and all
+        # other owner paths remain protected. No wildcard compatibility.
+        from tools.research.groe_li2_owner_evolution import assert_memory_owner_evolution
+        assert_memory_owner_evolution(root, path, expected)
+        return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution
         assert_store_evolution(root,path,expected)
