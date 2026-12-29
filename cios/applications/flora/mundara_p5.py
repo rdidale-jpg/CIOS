@@ -180,9 +180,9 @@ def read_evidence(path, topic, key):
         exact = {
             (EASYJET,'holidays'): {'ie1-air-holidays'},
             (EASYJET,'turnaround'): {'ie1-air-network','ie1-air-recovery'},
-            (EASYJET,'economics'): {'easyjet-h126-units','easyjet-h126-liquidity','ie1-air-holidays','ie1-air-full-year'},
+            (EASYJET,'economics'): {'easyjet-h126-units','easyjet-h126-liquidity','ie1-air-holidays','ie1-air-full-year','li1-ezj-airline-revenue-mix'},
             (LLOYDS,'ai-value'): {'ie1-bank-cost','ie1-bank-investment','r2-customer-lloyds-platforms'},
-            (LLOYDS,'economics'): {'ie1-bank-cost','lloyds-q326-income'},
+            (LLOYDS,'economics'): {'ie1-bank-cost','lloyds-q326-income','li1-lbg-interest-income'},
         }.get((path,topic))
         rows = [row for row in published_evidence(entity,include_r2=True) if (row['id'] in exact if exact else row['topic']==key)] if entity else []
         facts = [item for item in analysis.statements(entity,sector,key) if presentation.eligible(item)] if exact is None else []
