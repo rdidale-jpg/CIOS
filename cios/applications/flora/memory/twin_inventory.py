@@ -79,7 +79,15 @@ def fingerprints(row):
 
 
 def _slice(enterprise_id, headers):
-    record = _record(enterprise_id, headers)
+    return _slice_for_authorized_record(_record(enterprise_id, headers))
+
+
+def _slice_for_authorized_record(record):
+    """Internal trusted-server data helper; not an authority resolver.
+
+    Callers must first verify an exact persisted resource under an existing
+    authority transaction. Not an HTTP or external tool operation.
+    """
     # Canonical model path comes from the persisted ACL, never a route slug.
     repo = EnterpriseModelRepository()
     path = repo.path_for(record.enterprise_id)
@@ -192,7 +200,13 @@ def inventory(enterprise_id, headers):
 @verified_service_read('package.inspect')
 def reconcile(enterprise_id, candidates, headers):
     """Internal owner read service, not an unauthenticated API or import."""
-    record, model, obs, evidence = _slice(enterprise_id, headers)
+    return _compare_scoped(_slice(enterprise_id, headers), candidates)
+
+
+def _compare_scoped(scoped, candidates):
+    # The caller MUST acquire the authorised slice and hold its authority
+    # transaction before calling this pure comparison helper.
+    record, model, obs, evidence = scoped
     if model is None or not obs or not evidence:
         return [{'disposition':'hold_missing_scoped_inventory','canonical_mutation_allowed':False,
                  'source_approval':False} for _ in candidates]
