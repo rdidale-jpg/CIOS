@@ -326,3 +326,12 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 51 group records: 50 materially new/revised/extended candidate groups; 0 revalidation-only; 1 held-only. Existing Defra and HMRC deep partial revisited, no distinct-profile increment or promotion. 39 exact URL/digest pairs; 749 retained pairs and 453 earlier groups reconciled.
 - Industry: government estate reporting scope, three-period costs and condition, asset/receipt/savings distinctions, correction and backlog controls, accountability and delivery roles. No UK GVA from asset values, costs, receipts, projected savings or overseas scope. Exact main `c923c66a189fbdb10fa7086c517afc3c17339210`, expected parent `60df31fb8b36657e20a1d8a93d355c450b136e46`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
 - 00–13 scheduler completed; 14 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 15:00 Energy & Utilities; Government returns 20:00.
+
+
+### Run 35 · 29 December 2026 · 15:00 Europe/London · Energy & Utilities
+
+[Executive handover](2026-12-29-run-35-energy-certification-handover.md) · [Source manifest](2026-12-29-run-35-energy-certification-source-manifest.json) · [Candidate delta](2026-12-29-run-35-energy-certification-deduplicated-delta.json) · [Requirements and field gap matrix](2026-12-29-run-35-energy-certification-requirements-and-field-gap-matrix.json) · [Retained inventory](2026-12-29-run-35-energy-certification-retained-inventory.json) · [P6.1/P6.2 research handoff](2026-12-29-run-35-energy-certification-economic-experience-handoff.json)
+
+- 48 group records: 48 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing National Grid and SSE deep partial revisited, no distinct-profile increment or promotion. 23 exact URL/digest pairs; 524 retained pairs and 553 earlier groups reconciled.
+- Industry: water resources and wastewater asset roles, comparable demand and incident series, bulk NAV population, oversight and intervention boundaries. No UK GVA from physical water flows, investments, allowance, group or overseas results. Exact main `c923c66a189fbdb10fa7086c517afc3c17339210`, expected parent `94c7b23520924834997fd42d5d3a9761290f25c5`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
+- 00–14 scheduler completed; 15 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 16:00 Technology; Energy returns 21:00.
