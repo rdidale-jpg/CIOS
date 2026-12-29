@@ -380,3 +380,12 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 45 group records: 45 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing Defra and HMRC deep partial revisited, no distinct profile increment or promotion. 35 nonheld exact URL/digest pairs; 784 retained candidate pairs and 504 earlier groups reconciled.
 - Industry: NISTA major project delivery/assurance portfolio and grants administration, historical snapshot and scope breaks, candidate-only grant/award/COFOG partition. No GVA or supplier contract inference. Exact main `28984894914c89dbdaa54def3035f57546093b80`, expected parent `29f6df408474efc9ad08328e86d86a42c3dfd9f6`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
 - 00–19 scheduler completed; 20 candidate delivery only upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 21:00 Energy & Utilities; Government returns 02:00 on 30 December.
+
+
+### Run 41 · 29 December 2026 · 21:00 Europe/London · Energy & Utilities
+
+[Executive handover](2026-12-29-run-41-energy-certification-handover.md) · [Source manifest](2026-12-29-run-41-energy-certification-source-manifest.json) · [Candidate delta](2026-12-29-run-41-energy-certification-deduplicated-delta.json) · [Requirements and field gap matrix](2026-12-29-run-41-energy-certification-requirements-and-field-gap-matrix.json) · [Retained inventory](2026-12-29-run-41-energy-certification-retained-inventory.json) · [P6.1/P6.2 research handoff](2026-12-29-run-41-energy-certification-economic-experience-handoff.json)
+
+- 48 group records: 48 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing National Grid and SSE deep partial revisited, no distinct profile increment or promotion. 50 nonheld exact URL/digest pairs; 542 retained candidate pairs and 601 earlier groups reconciled.
+- Industry: civil nuclear legacy service, waste and independent regulation, annual fiscal vs statutory accrual measures, restated liability and supplier role boundaries. No GVA or supplier contract inference. Exact main `28984894914c89dbdaa54def3035f57546093b80`, expected parent `470c6e4703ede67eb62cbce66555e01192e802e0`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
+- 00–20 scheduler completed; 21 candidate delivery only upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 22:00 Technology; Energy returns 03:00 on 30 December.
