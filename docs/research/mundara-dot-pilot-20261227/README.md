@@ -389,3 +389,14 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 48 group records: 48 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing National Grid and SSE deep partial revisited, no distinct profile increment or promotion. 50 nonheld exact URL/digest pairs; 542 retained candidate pairs and 601 earlier groups reconciled.
 - Industry: civil nuclear legacy service, waste and independent regulation, annual fiscal vs statutory accrual measures, restated liability and supplier role boundaries. No GVA or supplier contract inference. Exact main `28984894914c89dbdaa54def3035f57546093b80`, expected parent `470c6e4703ede67eb62cbce66555e01192e802e0`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
 - 00–20 scheduler completed; 21 candidate delivery only upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 22:00 Technology; Energy returns 03:00 on 30 December.
+
+ 
+### Run 42 · 29 December 2026 · 22:00 Europe/London · Technology
+
+[Executive handover](2026-12-29-run-42-technology-certification-handover.md) · [Source manifest](2026-12-29-run-42-technology-certification-source-manifest.json) · [Candidate delta](2026-12-29-run-42-technology-certification-deduplicated-delta.json) · [Requirements and field gap matrix](2026-12-29-run-42-technology-certification-requirements-and-field-gap-matrix.json) · [Retained inventory](2026-12-29-run-42-technology-certification-retained-inventory.json) · [P6.1/P6.2 research handoff](2026-12-29-run-42-technology-certification-economic-experience-handoff.json)
+
+- 50 group records: 49 materially new/revised/extended candidate groups; 1 revalidation-only; 0 held-only. Existing Arm and Microsoft deep partial revisited, no distinct profile increment or promotion. 45 nonheld exact URL/digest pairs; 711 retained candidate pairs and 457 earlier groups reconciled.
+- Industry: semiconductor role-census revisions, study perimeters and internal table conflicts held; technical workforce vs scenario model; named research ecosystem roles and separate funding/commitment states. No UK GVA or additive group/contract inference. Exact main `28984894914c89dbdaa54def3035f57546093b80`, expected parent `a7c3a9c3b8997c7264a1c4b56fe8919274d55f54`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
+- 00–21 scheduler completed; 22 candidate delivery only upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 23:00 Telecommunications; Technology returns 04:00 on 30 December.
+
+- Prepublication main independently refreshed at `ba539318f4cc78c6973e9697f80811382483714a` (new LI-6 engineering; no accepted research-authority changes, existing Source controls unchanged, production activation HOLD). Existing branch parent and scope unchanged; see exact authority manifest. No integration operation performed.
