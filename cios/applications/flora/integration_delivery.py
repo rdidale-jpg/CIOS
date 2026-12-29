@@ -47,6 +47,7 @@ CANONICAL_PURPOSE = 'owner_scoped_canonical_factual_admission'
 RETAINED_FORM = 'minimal_measurements_and_provenance'
 AUDIENCE = 'owner_private_twin'
 _SCOPE = ContextVar('li6_internal_handoff_scope', default=None)
+_NATIVE_INBOX = ContextVar('li6_native_signed_inbox', default=None)
 
 
 class DeliveryHold(ValueError):
@@ -107,7 +108,8 @@ def _validity(payload):
 
 
 def _directory(env):
-    raw = os.environ.get(env)
+    override = _NATIVE_INBOX.get() if env == INBOX_ENV else None
+    raw = str(override) if override is not None else os.environ.get(env)
     _require(bool(raw))
     path = Path(raw)
     _require(path.is_absolute() and path.resolve(strict=True) == path)
@@ -120,6 +122,21 @@ def _directory(env):
     checkout = Path(__file__).resolve().parents[3]
     _require(not path.is_relative_to(checkout) and not checkout.is_relative_to(path))
     return path
+
+
+@contextmanager
+def native_inbox(path):
+    """Request-local private transport; never an environment-variable mutation.
+
+    Its caller still must provide the exact independent pinned signatures.
+    No Source decision, resource identifier, or credential is conferred here.
+    """
+    token = _NATIVE_INBOX.set(path)
+    try:
+        _directory(INBOX_ENV)
+        yield
+    finally:
+        _NATIVE_INBOX.reset(token)
 
 
 def _read(directory, name, limit):

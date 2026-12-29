@@ -1,0 +1,471 @@
+"""LI-6 native activation and narrow signed machine delivery.
+
+Existing human owner authority approves a finite exact plan. An independently
+signed complete research group is not permission to create a machine grant.
+The machine channel accepts one whole reviewed financial group per request,
+returns only dispositions/counts, and never exports a policy credential.
+Source receipts remain independently effective, not decisions created here.
+"""
+from __future__ import annotations
+
+import base64
+from contextlib import contextmanager
+from datetime import datetime, timezone
+from hashlib import sha256
+from html import escape
+import json
+import os
+from pathlib import Path
+import secrets
+import sqlite3
+from tempfile import TemporaryDirectory
+import threading
+import time
+import zipfile
+
+from cryptography.exceptions import InvalidSignature
+from . import integration_delivery as delivery
+from . import integration_policy_operator as operator
+from .blueprint_import import automatic_promotion as auto, integration_handoff as handoff
+from .access import require_resource_scope, CANONICAL_OWNER_ROLES
+from .enterprise_canvas.access import EnterpriseCanvasAccessRepository
+from .mundara_users import owner
+from .security_store import SecurityStore, canonical, digest, cookie_token
+from .security_web import CSRF_COOKIE, form, page
+from .research_intelligence.source_lifecycle import current_revisions
+
+PATH = '/mundara/integration-control'
+SUBMIT = '/operations/integration/deliver'
+ACTIONS = {PATH+'/'+a for a in ('activate','recurring','pause','resume','revoke')}
+PREFIX = 'groe:li6:control:'
+# One entire group, capped by LI-5/6 limits; no request supplies a generic command.
+MAX_BODY = 900 * 1024
+CADENCES = (1, 4, 24)
+_LOCK = threading.Lock()
+DENIED = 'Integration delivery unavailable'
+OFFER_FIELDS = delivery._BASE_FIELDS | {
+    'policy_id','scope','allowed_axes','max_atoms','valid_until','complete_group_sha256',
+    'archive_sha256','review_reference','repository','repository_id','research_pr',
+}
+
+
+def _require(ok):
+    if not ok:
+        raise PermissionError(DENIED)
+
+
+def _pins():
+    p = (os.getenv(delivery.REVIEW_PIN_ENV),os.getenv(delivery.SOURCE_PIN_ENV))
+    _require(all(delivery._hex(v) for v in p) and p[0] != p[1])
+    return list(p)
+
+
+def _scope_for_record(scope):
+    """Exact persisted scope; no private model read or public-route mapping."""
+    delivery._keys(scope,('owner_id','workspace_id','enterprise_id'))
+    _require(all(delivery._id(v) for v in scope.values()))
+    records = [r for r in EnterpriseCanvasAccessRepository().list()
+               if r.enterprise_id == scope['enterprise_id']]
+    _require(len(records)==1)
+    r=records[0]
+    _require(delivery._scope(r)==scope)
+    a=[x for x in r.acl if x.get('principal_id')==scope['owner_id']]
+    _require(len(a)==1 and a[0].get('role')=='owner' and bool(a[0].get('grant_source')))
+    return r
+
+
+def _owner_scope(scope, headers):
+    actor=owner(headers)
+    _require(actor.user_id==scope['owner_id'] and actor.workspace==scope['workspace_id'])
+    r=_scope_for_record(scope)
+    require_resource_scope(headers,'candidate.promote',r.enterprise_id,r.workspace_id)
+    return actor,r
+
+
+def _get(db, policy_id):
+    _require(delivery._id(policy_id))
+    found=db.execute('SELECT value FROM meta WHERE key=?',(PREFIX+policy_id,)).fetchone()
+    return json.loads(found[0]) if found else None
+
+
+def _save(db, record):
+    db.execute('INSERT OR REPLACE INTO meta(key,value) VALUES (?,?)',
+               (PREFIX+record['policy_id'],canonical(record)))
+
+
+def _policy(db, policy_id):
+    _require(operator._tables(db)=='current')
+    result=db.execute('SELECT * FROM integration_promotion_policies WHERE policy_id=?',(policy_id,)).fetchone()
+    _require(result is not None)
+    return result
+
+
+def _offer_axes(axes):
+    _require(isinstance(axes,list) and 1<=len(axes)<=100)
+    _require(all(isinstance(a,list) and len(a)==5 and all(isinstance(v,str) and 0<len(v)<=300 and '*' not in v for v in a)
+                 and a[3]=='actual' and a[4] in ('GBP','USD','EUR') for a in axes))
+    _require(len({tuple(a) for a in axes})==len(axes))
+    return axes
+
+
+def _privfile(directory,name,raw):
+    fd=os.open(directory/name,os.O_WRONLY|os.O_CREAT|os.O_EXCL|os.O_NOFOLLOW,0o600)
+    with os.fdopen(fd,'wb') as out:
+        out.write(raw)
+
+
+def _decode(value, maximum):
+    _require(isinstance(value,str) and len(value)<=4*((maximum+2)//3))
+    raw=base64.b64decode(value,validate=True)
+    _require(0<len(raw)<=maximum)
+    return raw
+
+
+def _category_binding(directory,name,review,deps):
+    """Both independent signed decisions are required before pending review."""
+    stage,stage_until=delivery._source(directory,review,name,delivery.STAGE_PURPOSE,delivery.STAGE_USES,deps)
+    canon,canon_until=delivery._source(directory,review,name,delivery.CANONICAL_PURPOSE,delivery.CANONICAL_USES,deps)
+    categories={}
+    for label in ('staging','canonical'):
+        p,_=delivery._signed(directory,'source-'+label+'-'+name+'.json','source')
+        categories[label]=[list(v) for v in sorted({(d['category_id'],d['category_decision_revision']) for d in p['decisions']})]
+    return categories,min(stage_until,canon_until),[stage,canon]
+
+
+@contextmanager
+def _verified_bundle(raw):
+    """Temporary owner-only files; all signatures use independently pinned keys.
+
+    No machine-supplied path, secret, identity assertion, or raw decision is
+    trusted. No repository/network/data-root access is performed during decode.
+    """
+    _require(isinstance(raw,bytes) and 0<len(raw)<=MAX_BODY)
+    packet=delivery._json(raw)
+    delivery._keys(packet,('review_pub','source_pub','queue','review','staging','canonical','archive','offer'))
+    pins=_pins()
+    keys=[_decode(packet[role+'_pub'],32) for role in ('review','source')]
+    _require([sha256(k).hexdigest() for k in keys]==pins and all(len(k)==32 for k in keys))
+    envelope=packet['review']
+    delivery._keys(envelope,('payload','signature'))
+    p=envelope['payload']
+    _require(isinstance(p,dict))
+    scope=p['scope']
+    delivery._keys(scope,('owner_id','workspace_id','enterprise_id'))
+    _require(all(delivery._id(v) for v in scope.values()) and delivery._hex(p['archive_sha256']))
+    name=delivery._bindings(p['checkpoint'],p['group_id'],scope)
+    archive=_decode(packet['archive'],delivery.MAX_ARCHIVE_BYTES)
+    _require(sha256(archive).hexdigest()==p['archive_sha256'])
+    with TemporaryDirectory(prefix='groe-li6-delivery-') as tmp:
+        directory=Path(tmp).resolve()
+        # _directory verifies mode, owner and separation from canonical/checkout.
+        with delivery.native_inbox(directory):
+            for role,key in zip(('review','source'),keys):
+                _privfile(directory,role+'.pub',key)
+            for key, filename in [('queue','queue.json'),('review','review-'+name+'.json'),
+                ('staging','source-staging-'+name+'.json'),('canonical','source-canonical-'+name+'.json')]:
+                data=delivery.canonical_bytes(packet[key])
+                _require(len(data)<=delivery.MAX_RECEIPT_BYTES)
+                _privfile(directory,filename,data)
+            reviewed,until,deps,claims,_=delivery._review(directory,p['checkpoint'],p['group_id'],scope)
+            queue,queue_until=delivery._signed(directory,'queue.json','review')
+            delivery._keys(queue,delivery._BASE_FIELDS|{'groups'})
+            _require(queue['kind']=='bounded_cycle' and isinstance(queue['groups'],list) and len(queue['groups'])==1)
+            item=queue['groups'][0]
+            delivery._keys(item,('checkpoint','group_id','scope','policy_id','priority'))
+            _require(all(item[k]==reviewed[k] for k in ('checkpoint','group_id','scope','policy_id')) and
+                     type(item['priority']) is int and 1<=item['priority']<=3)
+            categories,source_until,source_digests=_category_binding(directory,name,reviewed,deps)
+            _privfile(directory,'archive-'+p['archive_sha256']+'.zip',archive)
+            # No unowned/ambiguous/superseded source can reach even a proposal.
+            revisions=current_revisions()
+            _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in deps))
+            offer=None
+            if packet['offer'] is not None:
+                data=delivery.canonical_bytes(packet['offer'])
+                _require(len(data)<=delivery.MAX_RECEIPT_BYTES)
+                _privfile(directory,'offer.json',data)
+                offer,offer_until=delivery._signed(directory,'offer.json','review')
+                delivery._keys(offer,OFFER_FIELDS)
+                _require(offer['kind']=='standing_policy_offer' and offer['scope']==scope and
+                         offer['policy_id']==reviewed['policy_id'] and
+                         offer['complete_group_sha256']==reviewed['group_sha256'] and
+                         offer['archive_sha256']==reviewed['archive_sha256'] and
+                         offer['review_reference']==reviewed['review_reference'] and
+                         offer['repository']==delivery.REPO and offer['repository_id']==delivery.REPO_ID and
+                         offer['research_pr']==delivery.RESEARCH_PR and type(offer['max_atoms']) is int and
+                         len(claims)<=offer['max_atoms']<=auto.MAX_ATOMS)
+                _offer_axes(offer['allowed_axes'])
+                now=datetime.now(timezone.utc)
+                end=delivery._time(offer['valid_until'])
+                _require(now<end and (end-now).total_seconds()<=auto.MAX_SECONDS)
+                offer_until=min(offer_until,until,source_until,queue_until,end)
+            else:
+                offer_until=None
+            yield dict(review=reviewed,queue=item,offer=offer,offer_until=offer_until,
+                       categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests)
+
+
+def _group(b):
+    p=b['review']
+    return digest(canonical([p[k] for k in ('checkpoint','group_id','group_sha256','archive_sha256','scope','dependencies','claim_fingerprints')]))
+
+
+def _proposal(b):
+    o=b['offer']; p=b['review']
+    _require(o is not None)
+    record=dict(policy_id=p['policy_id'],scope=p['scope'],axes=o['allowed_axes'],max_atoms=o['max_atoms'],
+        expires=delivery._time(o['valid_until']).timestamp(),offer_expires=b['offer_until'].timestamp(),
+        pins=b['pins'],categories=b['categories'],dependencies=[list(x) for x in b['deps']],group=_group(b),
+        review_reference=o['review_reference'],offer_digest=delivery._digest(o),
+        review_digest=delivery._digest(p),source_digests=b['source_digests'],priority=b['queue']['priority'])
+    return record | {'plan_digest':digest(canonical(record))}
+
+
+def _record_offer(store,b,existing):
+    candidate=_proposal(b)
+    record_scope=_scope_for_record(candidate['scope'])
+    handoff._resolve(b['review']['checkpoint'],b['review']['group_id'],record_scope,candidate['policy_id'])
+    _require(existing is None or (existing['state']=='pending' and existing['proposal']==candidate))
+    if existing is None:
+        record={'policy_id':candidate['policy_id'],'scope':candidate['scope'],'proposal':candidate,
+                'state':'pending','promoted':0,'held':0,'replayed':0,'mutations':0,'last_outcome':'awaiting_owner'}
+        with store.transaction() as db:
+            _require(_get(db,record['policy_id']) is None)
+            # A pending proposal is not identity/rights/admission. One live
+            # pending proposal per exact twin and bounded owner queue.
+            for row in db.execute('SELECT value FROM meta WHERE key LIKE ?',(PREFIX+'%',)):
+                other=json.loads(row[0])
+                _require(other['scope']!=record['scope'] or other['state'] in ('revoked','expired') or
+                         (other['state']=='pending' and other['proposal']['offer_expires']<=time.time()))
+            _save(db,record)
+            store.audit(db,'integration_control_proposed',policy_id=record['policy_id'],plan_digest=candidate['plan_digest'])
+    return {'status':'awaiting_owner_activation','promoted_groups':0,'canonical_mutations':0}
+
+
+def _manifest(rec,actor):
+    p=rec['proposal']; now=time.time()
+    return dict(policy_id=p['policy_id'],actor_id='groe-native-'+secrets.token_hex(16),
+        owner_id=actor.user_id,workspace_id=actor.workspace,enterprise_id=p['scope']['enterprise_id'],
+        operation=auto.OPERATION,policy_version=auto.POLICY,not_before=now,expires=p['expires'],
+        max_atoms=p['max_atoms'],allowed_axes=p['axes'],approval_reference='groe-control-'+p['plan_digest'],
+        operator=actor.user_id,approved=True)
+
+
+def _assert_plan(rec,db):
+    p=rec['proposal']
+    _require(p['pins']==_pins() and p['offer_expires']>time.time() and p['expires']>time.time() and
+             p['expires']-time.time()<=auto.MAX_SECONDS and
+             p['plan_digest']==digest(canonical({k:v for k,v in p.items() if k!='plan_digest'})))
+    revisions=current_revisions()
+    _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in p['dependencies']))
+
+
+def _provide(db,store,rec,actor):
+    """Explicit recent human mutation only; same owner and schema as LI-5.
+
+    Unlike the offline operator a native grant never exports a token. A
+    disposable random hash is stored; only validated signed requests can
+    rotate an in-memory credential for one invocation.
+    """
+    _assert_plan(rec,db)
+    m=_manifest(rec,actor)
+    schema=operator._tables(db)
+    scope=operator._scope(db,m)
+    if schema=='current':
+        _require(not db.execute('SELECT 1 FROM integration_promotion_policies WHERE policy_id=? OR (owner_id=? AND workspace_id=? AND enterprise_id=? AND active=1)',
+            (m['policy_id'],m['owner_id'],m['workspace_id'],m['enterprise_id'])).fetchone())
+    else:
+        db.execute(operator.POLICIES); db.execute(operator.RECEIPTS)
+        db.execute('INSERT INTO meta(key,value) VALUES (?,?)',(operator.SCHEMA_KEY,operator.SCHEMA_VERSION))
+    fields={k:m[k] for k in ('policy_id','actor_id','owner_id','workspace_id','enterprise_id','operation','policy_version','not_before','expires','max_atoms')}
+    fields.update(scope,credential_hash=digest(secrets.token_urlsafe(32)),active=1,allowed_axes=canonical(m['allowed_axes']))
+    db.execute('INSERT INTO integration_promotion_policies ('+','.join(fields)+') VALUES ('+','.join('?' for _ in fields)+')',tuple(fields.values()))
+    rec.update(state='proof',cadence_hours=None,policy_actor=m['actor_id'],last_outcome='first_proof_pending')
+    _save(db,rec)
+    store.audit(db,'integration_control_activated',policy_id=rec['policy_id'],
+                owner_id=actor.user_id,workspace_id=actor.workspace,enterprise_id=rec['scope']['enterprise_id'],
+                plan_digest=rec['proposal']['plan_digest'],expires=m['expires'])
+    db.execute("UPDATE meta SET value=CAST(value AS INTEGER)+1 WHERE key='generation'")
+
+
+def owner_action(headers,csrf,action,policy_id,plan_digest,cadence=None):
+    """Recent verified human, actual owner/ACL, CSRF and transactional exact plan."""
+    store=SecurityStore()
+    with store.mutation(headers,csrf,recent=True) as actor:
+        with store.transaction() as db:
+            rec=_get(db,policy_id)
+            _require(rec is not None and rec['proposal']['plan_digest']==plan_digest)
+            actor2,_=_owner_scope(rec['scope'],headers)
+            _require(actor.user_id==actor2.user_id and actor.workspace==actor2.workspace)
+            p=rec['proposal']
+            if action=='activate':
+                _require(rec['state']=='pending')
+                _provide(db,store,rec,actor)
+                return
+            row=_policy(db,policy_id)
+            _require(row['actor_id']==rec.get('policy_actor') and row['owner_id']==actor.user_id and
+                     row['workspace_id']==actor.workspace and row['enterprise_id']==rec['scope']['enterprise_id'])
+            if action=='revoke':
+                _require(rec['state']!='revoked')
+                db.execute('UPDATE integration_promotion_policies SET active=0,credential_hash=? WHERE policy_id=?',
+                           (digest(secrets.token_urlsafe(32)),policy_id))
+                rec['state']='revoked'
+            elif action=='pause':
+                _require(rec['state'] in ('proof','proved','recurring') and row['active']==1)
+                rec['resume_state']=rec['state']; rec['state']='paused'
+                db.execute('UPDATE integration_promotion_policies SET active=0,credential_hash=? WHERE policy_id=?',
+                           (digest(secrets.token_urlsafe(32)),policy_id))
+            elif action=='resume':
+                _require(rec['state']=='paused' and row['active']==0 and rec['resume_state'] in ('proof','proved','recurring')
+                         and p['pins']==_pins() and row['expires']>time.time())
+                m=dict(policy_id=policy_id,actor_id=row['actor_id'],owner_id=row['owner_id'],
+                       workspace_id=row['workspace_id'],enterprise_id=row['enterprise_id'],operation=row['operation'],
+                       policy_version=row['policy_version'],not_before=row['not_before'],expires=row['expires'],
+                       max_atoms=row['max_atoms'],allowed_axes=json.loads(row['allowed_axes']),
+                       approval_reference='groe-resume-'+plan_digest,operator=actor.user_id,approved=True)
+                binding=operator._scope(db,m)
+                _require(all(row[k]==v for k,v in binding.items()))
+                db.execute('UPDATE integration_promotion_policies SET active=1,credential_hash=? WHERE policy_id=?',
+                           (digest(secrets.token_urlsafe(32)),policy_id))
+                rec['state']=rec.pop('resume_state')
+            elif action=='recurring':
+                _require(rec['state']=='proved' and row['active']==1 and p['pins']==_pins() and
+                         row['expires']>time.time() and type(cadence) is int and cadence in CADENCES)
+                rec['state']='recurring'; rec['cadence_hours']=cadence
+            else:
+                raise PermissionError(DENIED)
+            _save(db,rec)
+            store.audit(db,'integration_control_'+action,policy_id=policy_id,owner_id=actor.user_id,
+                        plan_digest=plan_digest)
+            db.execute("UPDATE meta SET value=CAST(value AS INTEGER)+1 WHERE key='generation'")
+
+
+def _start(store,rec,b):
+    """Mint one in-memory credential only for an already activated exact policy."""
+    scope=b['review']['scope']; p=rec['proposal']; policy_id=rec['policy_id']; group=_group(b)
+    _require(rec['scope']==scope and p['pins']==b['pins'] and
+             all(set(map(tuple,b['categories'][k]))<=set(map(tuple,p['categories'][k])) for k in ('staging','canonical')))
+    _require(rec['state'] in ('proof','recurring') and (rec['state']!='proof' or group==p['group']))
+    if rec['state']=='recurring':
+        _require(rec.get('last_cycle',0)+rec['cadence_hours']*3600<=time.time())
+    record_scope=_scope_for_record(scope)
+    handoff._resolve(b['review']['checkpoint'],b['review']['group_id'],record_scope,policy_id)
+    token=secrets.token_urlsafe(32)
+    with store.transaction() as db:
+        _require(_get(db,policy_id)==rec)
+        row=_policy(db,policy_id)
+        _require(row['actor_id']==rec['policy_actor'] and row['active']==1 and row['expires']>time.time())
+        db.execute('UPDATE integration_promotion_policies SET credential_hash=? WHERE policy_id=?',(digest(token),policy_id))
+        # Same actual existing machine authority resolver, not a shadow policy.
+        grant,r,_=auto._authority(db,token)
+        _require(grant['policy_id']==policy_id and delivery._scope(r)==scope)
+    return token
+
+
+def _finish(store,policy_id,token,result):
+    with store.transaction() as db:
+        rec=_get(db,policy_id); row=_policy(db,policy_id)
+        # Pause/revocation can invalidate the token while a batch was settling.
+        if row['credential_hash']==digest(token):
+            db.execute('UPDATE integration_promotion_policies SET credential_hash=? WHERE policy_id=?',
+                       (digest(secrets.token_urlsafe(32)),policy_id))
+        status=result.get('status','hold_or_denied')
+        rec['last_cycle']=time.time(); rec['last_outcome']=status
+        mutations=result.get('canonical_mutations',0)
+        if status=='promoted_factual_increment':
+            rec['promoted']+=1; rec['mutations']+=mutations
+        elif status=='repeat_no_change':
+            rec['replayed']+=1
+            if rec['state']=='proof':
+                # Existing engine returns repeat only for its exact committed
+                # policy/import/batch receipt, including recovery after a lost
+                # response between canonical commit and aggregate bookkeeping.
+                rec['state']='proved'
+        else:
+            rec['held']+=1
+        _save(db,rec)
+        store.audit(db,'integration_control_cycle',policy_id=policy_id,status=status,
+                    canonical_mutations=mutations if status=='promoted_factual_increment' else 0)
+        # Do not return source decisions, private identifiers, credentials or raw evaluator messages.
+        return {'status':('promoted' if status=='promoted_factual_increment' else
+                          'replayed' if status=='repeat_no_change' else 'held'),
+                'promoted_groups':int(status=='promoted_factual_increment'),
+                'canonical_mutations':mutations if status=='promoted_factual_increment' else 0}
+
+
+def submit(raw):
+    """One signed complete group, no ambient browser authority; fail closed."""
+    empty={'status':'hold_or_denied','promoted_groups':0,'canonical_mutations':0}
+    if not _LOCK.acquire(blocking=False):
+        return empty
+    try:
+        with _verified_bundle(raw) as b:
+            p=b['review'];store=SecurityStore()
+            with store.transaction() as db:
+                rec=_get(db,p['policy_id'])
+            if rec is None or rec['state']=='pending':
+                return _record_offer(store,b,rec)
+            token=_start(store,rec,b)
+            result={'status':'hold_or_denied','canonical_mutations':0}
+            try:
+                result=handoff.run_reviewed_group(token,p['checkpoint'],p['group_id'])
+            except (PermissionError,ValueError,OSError,sqlite3.Error):
+                pass
+            return _finish(store,p['policy_id'],token,result)
+    except (delivery.DeliveryHold,InvalidSignature,PermissionError,OSError,ValueError,TypeError,
+            KeyError,AttributeError,ArithmeticError,sqlite3.Error,auto.AdmissionHold,zipfile.BadZipFile):
+        return empty
+    finally:
+        _LOCK.release()
+
+
+def render(headers):
+    actor=owner(headers)
+    csrf=cookie_token(headers,CSRF_COOKIE)
+    chunks=[]
+    try:
+        ready=bool(_pins())
+    except PermissionError:
+        ready=False
+    with SecurityStore().transaction() as db:
+        for row in db.execute('SELECT value FROM meta WHERE key LIKE ? ORDER BY key',(PREFIX+'%',)):
+            rec=json.loads(row[0])
+            if rec['scope']['owner_id']!=actor.user_id or rec['scope']['workspace_id']!=actor.workspace:
+                continue
+            try:
+                _owner_scope(rec['scope'],headers)
+            except PermissionError:
+                continue
+            p=rec['proposal']; state=rec['state']; title=escape(rec['scope']['enterprise_id'])
+            expiry=datetime.fromtimestamp(p['expires'],timezone.utc).date().isoformat()
+            fields=f'<input type="hidden" name="policy" value="{escape(rec["policy_id"],quote=True)}"><input type="hidden" name="plan" value="{escape(p["plan_digest"],quote=True)}">'
+            axes=''.join('<li>'+escape(' · '.join(a))+'</li>' for a in p['axes'])
+            cats=''.join('<li>'+escape(label+' · '+cat+' · '+rev[:12])+'</li>'
+                         for label,values in p['categories'].items() for cat,rev in values)
+            controls=''
+            if state=='pending' and p['offer_expires']>time.time() and ready and p['pins']==_pins():
+                controls=form(PATH+'/activate',csrf,fields,'Approve this exact policy and enable first proof')
+            if state=='proved':
+                controls+=form(PATH+'/recurring',csrf,fields+'<label>Minimum interval between groups<select name="cadence"><option value="1">Hourly</option><option value="4">Every four hours</option><option value="24">Daily</option></select></label>','Enable recurring promotion')
+            if state in ('proof','proved','recurring'):
+                controls+=form(PATH+'/pause',csrf,fields,'Pause integration')
+            if state=='paused':
+                controls+=form(PATH+'/resume',csrf,fields,'Resume integration')
+            if state not in ('pending','revoked'):
+                controls+=form(PATH+'/revoke',csrf,fields,'Revoke standing authority')
+            outcome={'awaiting_owner':'Awaiting owner approval','first_proof_pending':'Awaiting first proof',
+                     'promoted_factual_increment':'New facts admitted','repeat_no_change':'Replay: no change'}.get(rec['last_outcome'],'Held for review')
+            interval=rec.get('cadence_hours')
+            cadence_label=f'Minimum interval: {interval} hours' if interval else 'Single proof mode'
+            chunks.append(f'<section><h2>{title}</h2><p>Status: <strong>{escape(state)}</strong> · valid until {expiry} · group cap {p["max_atoms"]} facts</p>'
+                          f'<p>Last outcome: {escape(outcome)} · {escape(cadence_label)}</p>'
+                          f'<p>Promoted: {rec["promoted"]} · Held: {rec["held"]} · Replayed: {rec["replayed"]} · Canonical increments: {rec["mutations"]}</p>'
+                          f'<details><summary>Approved measurement axes</summary><ul>{axes}</ul></details>'
+                          f'<details><summary>Independent Source decisions (revision prefixes)</summary><ul>{cats}</ul></details>{controls}</section>')
+    return page('Intelligence Integration Control Centre',
+        '<p>One finite standing policy per exact owned twin. Only complete, independently reviewed new financial facts may be appended. '
+        'Source permissions, current revisions and conflict checks apply on every delivery.</p>'
+        +('<p>Independent issuer trust pins configured.</p>' if ready else '<p><strong>HOLD:</strong> independent reviewer and Source trust anchors are not configured. No native promotion can run.</p>')
+        +('<p>First proof and replay are required before recurring promotion. Priorities: certification gaps, industry breadth, freshness.</p>')
+        +(''.join(chunks) if chunks else '<p>No reviewed activation proposals for your authorised twins yet.</p>')
+        +'<p><a href="/mundara/uk">Back to Groe</a></p>')

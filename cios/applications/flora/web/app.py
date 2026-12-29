@@ -184,7 +184,7 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         private_mundara = parsed.path in {'/mundara/workspace/growth', '/mundara/workspace/research'} or re.fullmatch(
             r'/mundara/pursuits/opp-[a-f0-9]{32}/storyboard(?:/export)?', parsed.path)
         try:
-            if parsed.path in {'/mundara/manage-users', '/mundara/twins'}:
+            if parsed.path in {'/mundara/manage-users', '/mundara/twins', '/mundara/integration-control'}:
                 from cios.applications.flora.mundara_users import owner
                 allowed = clean_target(self) and not parsed.query and bool(owner(self.headers))
             elif parsed.path == '/mundara/my-atlas':
@@ -227,6 +227,9 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 self._html(page(self.headers))
             elif parsed.path == '/mundara/twins':
                 from cios.applications.flora.mundara_dashboard import render
+                self._html(render(self.headers))
+            elif parsed.path == '/mundara/integration-control':
+                from cios.applications.flora.integration_control import render
                 self._html(render(self.headers))
             elif parsed.path == '/mundara/manage-users':
                 from cios.applications.flora.mundara_users import render
@@ -881,6 +884,31 @@ class FloraWebHandler(BaseHTTPRequestHandler):
         import sqlite3
         from cios.applications.flora.sales_pipeline import SalesValidationError
         try:
+            # One exact machine operation, with independently pinned signed
+            # envelopes instead of ambient cookies/CSRF or a human session.
+            # All other POST paths continue through the original browser gate.
+            if self.path == '/operations/integration/deliver':
+                from cios.applications.flora.integration_control import submit, MAX_BODY
+                lengths=self.headers.get_all('Content-Length') or []
+                valid=(clean_target(self) and self.headers.get('Content-Type','').lower()=='application/json'
+                    and not self.headers.get('Cookie') and not self.headers.get('Origin')
+                    and not self.headers.get('Authorization') and not self.headers.get('Transfer-Encoding')
+                    and len(lengths)==1 and re.fullmatch(r'[0-9]{1,7}',lengths[0]) and
+                    0<int(lengths[0])<=MAX_BODY and self.storage_status.get('ready') and not pilot_import_mode().conflict)
+                if not valid:
+                    self.close_connection=True
+                    self._json({'status':'hold_or_denied','promoted_groups':0,'canonical_mutations':0},status=403)
+                    return
+                self.close_connection=True
+                self.connection.settimeout(10)
+                try:
+                    raw=self.rfile.read(int(lengths[0]))
+                except OSError:
+                    self._json({'status':'hold_or_denied','promoted_groups':0,'canonical_mutations':0},status=403)
+                    return
+                result=submit(raw) if len(raw)==int(lengths[0]) else {'status':'hold_or_denied','promoted_groups':0,'canonical_mutations':0}
+                self._json(result,status=403 if result['status']=='hold_or_denied' else 200)
+                return
             if not clean_target(self) or "?" in self.path or not origin_valid(self.headers):
                 raise PermissionError("Request verification failed")
             if self.path in AUTH_PATHS:
@@ -893,6 +921,22 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             if self.path == '/mundara/profile/save':
                 from cios.applications.flora.mundara_profile import save_request
                 save_request(self)
+                return
+            if self.path in {'/mundara/integration-control/'+a for a in ('activate','recurring','pause','resume','revoke')}:
+                from cios.applications.flora import integration_control
+                from cios.applications.flora.mundara_users import owner
+                owner(self.headers)  # Reject unauthenticated requests before consuming form.
+                _, values = read_form(self, 16384)
+                action=self.path.rsplit('/',1)[1]
+                allowed={'csrf','policy','plan'} | ({'cadence'} if action=='recurring' else set())
+                if set(values)!=allowed or any(len(v)!=1 for v in values.values()):
+                    raise PermissionError("Request verification failed")
+                interval=one(values,'cadence') if action=='recurring' else None
+                if interval is not None and interval not in {'1','4','24'}:
+                    raise PermissionError("Request verification failed")
+                integration_control.owner_action(self.headers,one(values,'csrf'),action,one(values,'policy'),
+                    one(values,'plan'),int(interval) if interval is not None else None)
+                self._redirect(integration_control.PATH)
                 return
             if self.path in {'/mundara/manage-users/invite', '/mundara/manage-users/revoke'}:
                 from cios.applications.flora import mundara_users
