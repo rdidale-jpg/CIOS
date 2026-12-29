@@ -62,11 +62,16 @@ def test_p64_exact_compatibility_guards_are_not_wildcards():
     import hashlib
     from pathlib import Path
     from tools.research.ux_unify_compatibility import ATLAS_CUTS, atlas_predecessor, reverse_p72_brand
+    from tools.research.groe_li6_control_evolution import predecessor as li6_native_predecessor
     root=Path(__file__).resolve().parents[1]
     for path,cut in ATLAS_CUTS.items():
         shipping=(root/path).read_bytes()
-        current=reverse_p72_brand(path,shipping)
+        # Reverse only the exact reviewed LI-6 native route/profile cut, then
+        # exercise the unchanged historical Atlas and brand digests below.
+        # Arbitrary shipping changes must still be left visible, not stripped.
+        current=reverse_p72_brand(path,li6_native_predecessor(path,shipping))
         mutation=shipping+b'\n# unrelated shipping change\n'
+        assert li6_native_predecessor(path,mutation)==mutation
         assert reverse_p72_brand(path,mutation)==mutation
         assert atlas_predecessor(root,path,mutation)==mutation
         # The historical bytes themselves are verified in the legacy suites
@@ -110,10 +115,18 @@ def test_p72_brand_cut_reverses_only_exact_screen_labels():
     from tools.research.ux_unify_compatibility import (
         P72_BRAND_CUTS, reverse_p72_brand, p72_brand_predecessor,
     )
+    from tools.research.groe_li6_control_evolution import predecessor as li6_native_predecessor
     root = Path(__file__).resolve().parents[1]
     assert len(P72_BRAND_CUTS) == 9
     for path, (new_digest, old_digest, _) in P72_BRAND_CUTS.items():
-        current = (root / path).read_bytes()
+        shipping = (root / path).read_bytes()
+        # LI-6 exact successor checks are additive, never new P7.2 pins.
+        current = li6_native_predecessor(path, shipping)
+        for mutation in (shipping + b'\n# unreviewed shipping edit\n',
+                         shipping.replace(b'Groe', b'Other', 1),
+                         shipping.replace(b'groe', b'other', 1)):
+            if mutation != shipping:
+                assert li6_native_predecessor(path, mutation) == mutation
         assert sha256(current).hexdigest() == new_digest
         prior = reverse_p72_brand(path, current)
         assert current != prior and sha256(prior).hexdigest() == old_digest
