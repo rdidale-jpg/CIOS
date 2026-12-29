@@ -317,3 +317,12 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 52 group records: 51 materially new/revised/extended candidate groups; 0 revalidation-only; 1 held-only. Existing Heathrow and NATS deep partial revisited, no distinct-profile increment or promotion. 59 exact URL/digest pairs; 433 retained pairs and 319 earlier groups reconciled.
 - Industry: airspace modernisation progress, design support fund rules, named role and trial outputs, revision and funding reconciliation holds. No UK GVA from transfers, regulatory allowances, projected benefits or global results. Exact main `c923c66a189fbdb10fa7086c517afc3c17339210`, expected parent `78d819ac24423f5f12a8a9d3938acc21226c634c`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
 - 00–12 scheduler completed; 13 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 14:00 Central Government; Aviation returns 19:00.
+
+
+### Run 34 · 29 December 2026 · 14:00 Europe/London · Central Government
+
+[Executive handover](2026-12-29-run-34-government-certification-handover.md) · [Source manifest](2026-12-29-run-34-government-certification-source-manifest.json) · [Candidate delta](2026-12-29-run-34-government-certification-deduplicated-delta.json) · [Requirements and field gap matrix](2026-12-29-run-34-government-certification-requirements-and-field-gap-matrix.json) · [Retained inventory](2026-12-29-run-34-government-certification-retained-inventory.json) · [P6.1/P6.2 research handoff](2026-12-29-run-34-government-certification-economic-experience-handoff.json)
+
+- 51 group records: 50 materially new/revised/extended candidate groups; 0 revalidation-only; 1 held-only. Existing Defra and HMRC deep partial revisited, no distinct-profile increment or promotion. 39 exact URL/digest pairs; 749 retained pairs and 453 earlier groups reconciled.
+- Industry: government estate reporting scope, three-period costs and condition, asset/receipt/savings distinctions, correction and backlog controls, accountability and delivery roles. No UK GVA from asset values, costs, receipts, projected savings or overseas scope. Exact main `c923c66a189fbdb10fa7086c517afc3c17339210`, expected parent `60df31fb8b36657e20a1d8a93d355c450b136e46`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
+- 00–13 scheduler completed; 14 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 15:00 Energy & Utilities; Government returns 20:00.
