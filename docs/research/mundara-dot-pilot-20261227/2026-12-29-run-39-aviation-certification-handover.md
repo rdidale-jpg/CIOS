@@ -10,7 +10,7 @@ Exact main `28984894914c89dbdaa54def3035f57546093b80` · expected parent `536b99
 
 - 60 distinct nonheld exact original URL/digest pairs, 59 evidence-linked, 3 prior exact pair matches; 57 not in reconciled prior index—not necessarily wholly new claims. 0 held claim aliases, 37 explicit holds, 5 failed capture attempts, 0 prior-held locators blocked before request and 10 held discovery responses excluded, 1 redirect-only and 8 discovery-only captures. No Source eligibility inferred.
 
-- Reverified 307 exact path/ref/blob checks incl all 71 prior Aviation artifacts and R33 member assembly; 484 nonheld historical candidate pairs (1609 traces), 371 historical groups, 187 held locators, 6 previous failed-response traces and 143 incomplete provenance; 21 current bundled matches not proof of purpose/audience eligibility. Four earlier held pairs quarantined; 239 intervening groups and 211 pairs screened, four relevant context groups and eight source rows separately.
+- Reverified 307 exact path/ref/blob checks incl all 71 prior Aviation artifacts and R33 member assembly; 484 nonheld historical candidate pairs (1609 traces), 371 historical groups, 187 held locators, 6 previous failed-response traces and 143 incomplete provenance; 21 current bundled matches not proof of purpose/audience eligibility. Four earlier held pairs quarantined; 237 intervening groups and 219 pair traces screened, four relevant context groups and eight source rows separately.
 
 - 149 distinct typed metric pointers: 148 for candidate review, 0 reference/revalidation, 1 held/incomplete. Independent semantic reconciliation with prior/admitted claims remains unresolved.
 
