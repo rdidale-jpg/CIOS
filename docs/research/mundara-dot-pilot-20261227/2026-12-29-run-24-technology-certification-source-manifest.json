@@ -1,0 +1,3168 @@
+{
+  "scope": "Literal clean original revisions and captured metadata; source owner rights/currentness not established. Retained reported pairs versus failed response digest history distinguished; no source admissions.",
+  "counts": {
+    "exact_revision_pairs": 81,
+    "evidence_linked_pairs": 77,
+    "previously_reported_exact_pairs": 1,
+    "new_exact_pairs_not_in_prior_reported_index": 80,
+    "current_bundled_exact_pairs": 1,
+    "same_literal_url_changed_digest_pairs": 5,
+    "within_slot_same_digest_different_url_pairs": 0,
+    "unresolved_aliases": 3,
+    "candidate_only": true
+  },
+  "alias_to_exact_revision": {
+    "D24-ARM-S-sec24": "R24-SRC-843abdbe8ec5970d119a",
+    "sec24": "R24-SRC-843abdbe8ec5970d119a",
+    "D24-ARM-S-sec25": "R24-SRC-9f7328d4f48ef3be8352",
+    "sec25": "R24-SRC-9f7328d4f48ef3be8352",
+    "D24-ARM-S-sec26": "R24-SRC-e5efb6fcb266511a67a9",
+    "sec26": "R24-SRC-e5efb6fcb266511a67a9",
+    "D24-ARM-S-h127": "R24-SRC-35fb443f2c60764f8d4a",
+    "h127": "R24-SRC-35fb443f2c60764f8d4a",
+    "D24-ARM-S-uk26": "R24-SRC-e2206940f9cdcd63bd33",
+    "uk26": "R24-SRC-e2206940f9cdcd63bd33",
+    "D24-ARM-S-pay23": "R24-SRC-8d27c3728608afa4c5cf",
+    "pay23": "R24-SRC-8d27c3728608afa4c5cf",
+    "D24-ARM-S-pay24": "R24-SRC-e2a33f050ede3437719b",
+    "pay24": "R24-SRC-e2a33f050ede3437719b",
+    "D24-ARM-S-pay25": "R24-SRC-111805ddb03f50c4bc84",
+    "pay25": "R24-SRC-111805ddb03f50c4bc84",
+    "D24-ARM-S-slavery": "R24-SRC-ee69903b419ff0278981",
+    "slavery": "R24-SRC-ee69903b419ff0278981",
+    "D24-ARM-S-mhsarm": "R24-SRC-1b4b34ffb8d27090b0e7",
+    "mhsarm": "R24-SRC-1b4b34ffb8d27090b0e7",
+    "D24-ARM-S-mhsanthropic": "R24-SRC-c43e9d1f12f386ea218a",
+    "mhsanthropic": "R24-SRC-c43e9d1f12f386ea218a",
+    "D24-ARM-S-css2": "R24-SRC-5ff1b7a7e0be1829537d",
+    "css2": "R24-SRC-5ff1b7a7e0be1829537d",
+    "D24-ARM-S-mediatek": "R24-SRC-cc88ca0b10581376ece0",
+    "mediatek": "R24-SRC-cc88ca0b10581376ece0",
+    "D24-ARM-S-vivo": "R24-SRC-871dbbcaf6e98a9398b4",
+    "vivo": "R24-SRC-871dbbcaf6e98a9398b4",
+    "D24-ARM-S-totaldesign": "R24-SRC-f120377853242cb5f39a",
+    "totaldesign": "R24-SRC-f120377853242cb5f39a",
+    "D24-ARM-S-physicaldesign": "R24-SRC-74e29c4e0b7fc7939257",
+    "physicaldesign": "R24-SRC-74e29c4e0b7fc7939257",
+    "D24-ARM-S-synopsys20": "R24-SRC-4055a51fa1830eb00669",
+    "synopsys20": "R24-SRC-4055a51fa1830eb00669",
+    "D24-ARM-S-synopsys23": "R24-SRC-75124e388eb36b8a1a8d",
+    "synopsys23": "R24-SRC-75124e388eb36b8a1a8d",
+    "D24-ARM-S-synopsys26": "R24-SRC-a60f6528bd15726c85aa",
+    "synopsys26": "R24-SRC-a60f6528bd15726c85aa",
+    "D24-ARM-S-cadence": "R24-SRC-fd2368c61a9caab92dd3",
+    "cadence": "R24-SRC-fd2368c61a9caab92dd3",
+    "D24-ARM-S-agm": "R24-SRC-c239da469fcfabd31e70",
+    "agm": "R24-SRC-c239da469fcfabd31e70",
+    "D24-ARM-S-agmnotice": "R24-SRC-9b11fe11b6e1db9cc9fe",
+    "agmnotice": "R24-SRC-9b11fe11b6e1db9cc9fe",
+    "D24-MS-S-chmcio": "R24-SRC-c92dd679df9052f55f56",
+    "chmcio": "R24-SRC-c92dd679df9052f55f56",
+    "D24-MS-S-chresearch": "R24-SRC-6e1128e9bd94bebf172a",
+    "chresearch": "R24-SRC-6e1128e9bd94bebf172a",
+    "D24-MS-S-chlinkedin": "R24-SRC-e20ea7684ea11963232f",
+    "chlinkedin": "R24-SRC-e20ea7684ea11963232f",
+    "D24-MS-S-chgithub": "R24-SRC-2aa6d40478e202354d39",
+    "chgithub": "R24-SRC-2aa6d40478e202354d39",
+    "D24-MS-S-humanrights": "R24-SRC-08215fae2527355adda9",
+    "humanrights": "R24-SRC-08215fae2527355adda9",
+    "D24-MS-S-chmcio-psc": "R24-SRC-57e846fcbb66ad975b05",
+    "chmcio-psc": "R24-SRC-57e846fcbb66ad975b05",
+    "D24-MS-S-chresearch-psc": "R24-SRC-65e9e66662ee525606a4",
+    "chresearch-psc": "R24-SRC-65e9e66662ee525606a4",
+    "D24-MS-S-chlinkedin-psc": "R24-SRC-1ea9c785b6c21ac24a64",
+    "chlinkedin-psc": "R24-SRC-1ea9c785b6c21ac24a64",
+    "D24-MS-S-chgithub-psc": "R24-SRC-b760578483520c1d1b2b",
+    "chgithub-psc": "R24-SRC-b760578483520c1d1b2b",
+    "D24-MS-S-chmetaswitch": "R24-SRC-94fec606c6a2f7ab48cd",
+    "chmetaswitch": "R24-SRC-94fec606c6a2f7ab48cd",
+    "D24-MS-S-alianza": "R24-SRC-89d6e5787f066a9d1cfe",
+    "alianza": "R24-SRC-89d6e5787f066a9d1cfe",
+    "D24-MS-S-services": "R24-SRC-52f868d9efcccee7567f",
+    "services": "R24-SRC-52f868d9efcccee7567f",
+    "D24-MS-S-ar24": "R24-SRC-581571913e272a06ea50",
+    "ar24": "R24-SRC-581571913e272a06ea50",
+    "D24-MS-S-ar26canonical": "R24-SRC-4857f9bd60fd3bd22371",
+    "ar26canonical": "R24-SRC-4857f9bd60fd3bd22371",
+    "D24-MS-S-10q27q1": "R24-SRC-fb48d8197ed3c834a2f5",
+    "10q27q1": "R24-SRC-fb48d8197ed3c834a2f5",
+    "D24-MS-S-ukimpact": "R24-SRC-10d84e1f93dd00121ae6",
+    "ukimpact": "R24-SRC-10d84e1f93dd00121ae6",
+    "D24-MS-S-ukimpactnotice": "R24-SRC-404423b67101e65e0868",
+    "ukimpactnotice": "R24-SRC-404423b67101e65e0868",
+    "D24-MS-S-cdo": "R24-SRC-06c6a71ee49a3cf15ad1",
+    "cdo": "R24-SRC-06c6a71ee49a3cf15ad1",
+    "D24-MS-S-consumer": "R24-SRC-c6d3af30073e09089eb8",
+    "consumer": "R24-SRC-c6d3af30073e09089eb8",
+    "D24-MS-S-ireland": "R24-SRC-5257cf92adba0082b3ee",
+    "ireland": "R24-SRC-5257cf92adba0082b3ee",
+    "D24-MS-S-agm": "R24-SRC-36f07a47cfbc97b92864",
+    "D24-MS-S-proxy26": "R24-SRC-de01ab0ef142cb6babcd",
+    "proxy26": "R24-SRC-de01ab0ef142cb6babcd",
+    "D24-MS-S-alhtoff": "R24-SRC-594ee982f5297a9c22c1",
+    "alhtoff": "R24-SRC-594ee982f5297a9c22c1",
+    "D24-MS-S-hood": "R24-SRC-6afcd3e15c2e59ceea5d",
+    "hood": "R24-SRC-6afcd3e15c2e59ceea5d",
+    "D24-MS-S-mcioroles": "R24-SRC-fb32c0e17648e11c6ffb",
+    "mcioroles": "R24-SRC-fb32c0e17648e11c6ffb",
+    "D24-MS-S-express": "R24-SRC-8b2207478b6eb72f4813",
+    "express": "R24-SRC-8b2207478b6eb72f4813",
+    "D24-MS-S-expresslocations": "R24-SRC-8d49203ab43a2096df43",
+    "expresslocations": "R24-SRC-8d49203ab43a2096df43",
+    "D24-MS-S-expressproviders": "R24-SRC-e758802e89d0b2893e65",
+    "expressproviders": "R24-SRC-e758802e89d0b2893e65",
+    "D24-MS-S-ofgem": "R24-SRC-8964a1cbcf7995f24cc7",
+    "ofgem": "R24-SRC-8964a1cbcf7995f24cc7",
+    "D24-MS-S-ofgemmod": "R24-SRC-aed6077a34503ef34711",
+    "ofgemmod": "R24-SRC-aed6077a34503ef34711",
+    "D24-MS-S-payment": "R24-SRC-786f6feedc66423fc5c7",
+    "payment": "R24-SRC-786f6feedc66423fc5c7",
+    "D24-MS-S-lsegcontract": "R24-SRC-f053a0c659cdadcfcfd9",
+    "lsegcontract": "R24-SRC-f053a0c659cdadcfcfd9",
+    "D24-MS-S-lsegannual": "R24-SRC-cd58e67f279dfbb1a387",
+    "lsegannual": "R24-SRC-cd58e67f279dfbb1a387",
+    "D24-MS-S-lseg": "R24-SRC-bda4c5c3153d95e2d938",
+    "lseg": "R24-SRC-bda4c5c3153d95e2d938",
+    "D24-MS-S-lsegteams": "R24-SRC-954316510d3ccbfd01c1",
+    "lsegteams": "R24-SRC-954316510d3ccbfd01c1",
+    "D24-MS-S-fact26": "R24-SRC-b7ebf4bca3cc5284e5d4",
+    "fact26": "R24-SRC-b7ebf4bca3cc5284e5d4",
+    "D24-MS-S-fact25": "R24-SRC-c59e41fa5ed6639b9195",
+    "fact25": "R24-SRC-c59e41fa5ed6639b9195",
+    "D24-MS-S-esr26": "R24-SRC-585b909a414f5e37c54f",
+    "esr26": "R24-SRC-585b909a414f5e37c54f",
+    "D24-MS-S-sse": "R24-SRC-fbe2324a177e2bc128df",
+    "sse": "R24-SRC-fbe2324a177e2bc128df",
+    "D24-MS-S-spirax": "R24-SRC-8f92c7eb8e3960f29951",
+    "spirax": "R24-SRC-8f92c7eb8e3960f29951",
+    "R24-UKT-EMP_RELEASE": "R24-SRC-67927e20e74e1dc66844",
+    "R24-UKT-EMP_REPORT": "R24-SRC-bd00af0cf7f3740cef65",
+    "R24-UKT-EMP_METHOD": "R24-SRC-8cfc5c730ac4c6084d95",
+    "R24-UKT-EMP_DATA": "R24-SRC-1a353faabed980d31675",
+    "R24-UKT-EMP24_RELEASE": "R24-SRC-d3f0d234ab8387dd4a8e",
+    "R24-UKT-EMP24_REPORT": "R24-SRC-b5c246584a56b2d1c5f3",
+    "R24-UKT-EMP24_DATA": "R24-SRC-3d07be2fb9578f4caae3",
+    "R24-UKT-EMP23_RELEASE": "R24-SRC-3dfabb2ab5145362b041",
+    "R24-UKT-EMP23_DATA": "R24-SRC-f96f07f212e92bd48ef5",
+    "R24-UKT-DEM_RELEASE": "R24-SRC-0187fb625277488ef27d",
+    "R24-UKT-DEM_REPORT": "R24-SRC-39b2034dce3fe79b3b42",
+    "R24-UKT-DEM_METHOD": "R24-SRC-d7dbcce2a66d4c9f7aaf",
+    "R24-UKT-DEM_DATA": "R24-SRC-ddf536d01fadb917cd55",
+    "R24-UKT-DEFINITIONS": "R24-SRC-3b2aa65b676619df6c76",
+    "R24-UKT-BERD25": "R24-SRC-2088e25a9a00e40b5ea8",
+    "R24-UKT-BERD_DATA_RELEASE": "R24-SRC-45dc22e89b36b139eb1f",
+    "R24-UKT-BIRTH25": "R24-SRC-7f2fc30898ae9f0e475a",
+    "R24-UKT-BIRTH26Q3": "R24-SRC-b19d6f84d37b2c607a35",
+    "R24-UKT-BIRTH_Q_DATA_RELEASE": "R24-SRC-ec52464f851ece82adad"
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R24-SRC-843abdbe8ec5970d119a",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323924000012/arm-20240331.htm",
+      "sha256": "0a3e6454730dd9761505473082ce20b6b0d83029b052343c28bc6ffc3c186dbc",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-sec24"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "Annual Report Form 20-F FY24",
+      "document_date": "2024-05-29",
+      "reporting_period": "FY ended 31 March 2024 and comparative periods",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-sec24",
+          "retrieved_at": "2026-12-29T04:02:41.594497+00:00",
+          "bytes": 3102405,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Global consolidated US GAAP, USD; no UK-resident economic measure. SEC same-locator different byte hashes from prior, where present, remain revision candidates."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-01",
+        "R24-ARM-03",
+        "R24-ARM-04"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-9f7328d4f48ef3be8352",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323925000016/arm-20250331.htm",
+      "sha256": "c5ebb4d478b705af1c92950ac1e935780bda117173e36861e88aec6bb94763de",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-sec25"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "Annual Report Form 20-F FY25",
+      "document_date": "2025-05-28",
+      "reporting_period": "FY ended 31 March 2025 and comparative periods",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-sec25",
+          "retrieved_at": "2026-12-29T04:02:41.598766+00:00",
+          "bytes": 3080844,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Global consolidated US GAAP, USD; no UK-resident economic measure. SEC same-locator different byte hashes from prior, where present, remain revision candidates."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-01",
+        "R24-ARM-02",
+        "R24-ARM-03",
+        "R24-ARM-04"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-e5efb6fcb266511a67a9",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+      "sha256": "3117bfabb1c03b2ff132a59831400ebecc499a3e72eae2acf3935f6d8159db45",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [
+        "9abc20dd068a1ba97b94ae8b7f3dd083a2954dc9a1a29f41f659351c0b228e36",
+        "a0cb93cb13135e3e305ea1bb8ff281fc78f8886cd3f691719b661616ad2684f0"
+      ],
+      "other_bundled_revisions_same_url": [
+        {
+          "sha256": "a0cb93cb13135e3e305ea1bb8ff281fc78f8886cd3f691719b661616ad2684f0",
+          "lifecycle": "current"
+        }
+      ],
+      "aliases": [
+        "D24-ARM-S-sec26"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "Annual Report Form 20-F FY26",
+      "document_date": "2026-05-26",
+      "reporting_period": "FY ended 31 March 2026 and comparative periods",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-sec26",
+          "retrieved_at": "2026-12-29T04:02:41.608395+00:00",
+          "bytes": 3137012,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Global consolidated US GAAP, USD; no UK-resident economic measure. SEC same-locator different byte hashes from prior, where present, remain revision candidates."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-01",
+        "R24-ARM-02",
+        "R24-ARM-03",
+        "R24-ARM-04",
+        "R24-ARM-06",
+        "R24-ARM-07",
+        "R24-ARM-08",
+        "R24-ARM-09",
+        "R24-ARM-10",
+        "R24-ARM-11"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-35fb443f2c60764f8d4a",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm",
+      "sha256": "274f8c2fc8ffdc5c115320998fb4fc534dd958d30c46a6a7af31fc8e178d12c9",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [
+        "8e9c72ed09f61d1963697c0e40cc92d01058c3c6fe953b3272647f1762970be7"
+      ],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-h127"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "Condensed consolidated financial statements, Form 6-K",
+      "document_date": "2026-11-04",
+      "reporting_period": "Six months ended 2026-09-30; comparable 2025",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-h127",
+          "retrieved_at": "2026-12-29T04:03:27.779440+00:00",
+          "bytes": 1397077,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Worldwide group, unaudited US GAAP. Interim separate from full year; exact prior SEC byte difference preserved."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-02",
+        "R24-ARM-04",
+        "R24-ARM-05",
+        "R24-ARM-06",
+        "R24-ARM-07",
+        "R24-ARM-08"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-e2206940f9cdcd63bd33",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000135/armukconsolidatedannualr.htm",
+      "sha256": "24933cc9a8b0189b27543c893ef8eefd1e19640fe36441b57de6e8eb501d7c6a",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [
+        "65e3e1e66a819389e88fbc38d97c4e3e3eb08b0eb4cb097c902a8a9a27aadb7c"
+      ],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-uk26"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "Annual Report and Consolidated Financial Statements FY26, UK statutory group accounts",
+      "document_date": "2026-09-18 (SEC furnishing; FY26 statements)",
+      "reporting_period": "FY ended 31 March 2026 and FY25",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-uk26",
+          "retrieved_at": "2026-12-29T04:03:27.780120+00:00",
+          "bytes": 796999,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Worldwide UK IFRS group and separate parent-only accounts; not Arm Limited entity or UK-resident value added. Same locator different digest than D15; do not claim exact reuse."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-01",
+        "R24-ARM-12"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-8d27c3728608afa4c5cf",
+      "exact_original_url": "https://gender-pay-gap.service.gov.uk/employers/1414/reporting-year-2023/gender-pay-gap-report",
+      "sha256": "7b70bc33ad6d7a53d3c00060bbfb99c3a3dc040adae470582f9d19aa2b3a0b2c",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-pay23"
+      ],
+      "publisher": "Arm Limited statutory employer report via UK Government Gender Pay Gap Service",
+      "title": "ARM LIMITED gender pay gap report 2023–2024",
+      "document_date": "Undated submission date on report; snapshot 5 April 2023",
+      "reporting_period": "Statutory reporting year 2023–2024; 5 April 2023 snapshot",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-pay23",
+          "retrieved_at": "2026-12-29T04:04:11.319404+00:00",
+          "bytes": 133110,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Employer submitted metrics, not independent pay-equal audit. Legal employer not worldwide group. Report scope and method subject to Source review."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-e2a33f050ede3437719b",
+      "exact_original_url": "https://gender-pay-gap.service.gov.uk/employers/1414/reporting-year-2024/gender-pay-gap-report",
+      "sha256": "af9aba68faf3824775de7966919e7f9a74d63d141661d19724fb8d9aef56f293",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-pay24"
+      ],
+      "publisher": "Arm Limited statutory employer report via UK Government Gender Pay Gap Service",
+      "title": "ARM LIMITED gender pay gap report 2024–2025",
+      "document_date": "Undated submission date on report; snapshot 5 April 2024",
+      "reporting_period": "Statutory reporting year 2024–2025; 5 April 2024 snapshot",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-pay24",
+          "retrieved_at": "2026-12-29T04:04:11.320181+00:00",
+          "bytes": 133829,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Employer submitted metrics, not independent pay-equal audit. Legal employer not worldwide group. Report scope and method subject to Source review."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-111805ddb03f50c4bc84",
+      "exact_original_url": "https://gender-pay-gap.service.gov.uk/employers/1414/reporting-year-2025/gender-pay-gap-report",
+      "sha256": "2fb8248e03b11c147db4bf907a4ef91ab974f5357679105d07ebce6d791cbee2",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-pay25"
+      ],
+      "publisher": "Arm Limited statutory employer report via UK Government Gender Pay Gap Service",
+      "title": "ARM LIMITED gender pay gap report 2025–2026",
+      "document_date": "Undated submission date on report; snapshot 5 April 2025",
+      "reporting_period": "Statutory reporting year 2025–2026; 5 April 2025 snapshot",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-pay25",
+          "retrieved_at": "2026-12-29T04:04:11.320754+00:00",
+          "bytes": 133814,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Employer submitted metrics, not independent pay-equal audit. Legal employer not worldwide group. Report scope and method subject to Source review."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-ee69903b419ff0278981",
+      "exact_original_url": "https://www.arm.com/company/sustainability/modern-slavery-act-transparency-statement",
+      "sha256": "e255a09737397d629b14d4cc5ae043320983432bafbd9d17b18eb3b7e0529d12",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-slavery"
+      ],
+      "publisher": "Arm Holdings plc",
+      "title": "Modern Slavery Statement, board approved 30 July 2026",
+      "document_date": "2026-07-30",
+      "reporting_period": "Header FY ending 31 March 2025; body explicitly FY26 and March 2026 product entry",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-slavery",
+          "retrieved_at": "2026-12-29T04:02:46.870397+00:00",
+          "bytes": 407635,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Source dating conflict remains visible. Policy/control description, not measured conformance nor contractual supplier performance. Do not infer period-specific zero incidents; ask issuer resolve header."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-14"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-1b4b34ffb8d27090b0e7",
+      "exact_original_url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "sha256": "4f6c4c2e9e2a875e85d60362515ac6da539326e39191e40a3fdf1118209df1fb",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-mhsarm"
+      ],
+      "publisher": "Arm",
+      "title": "Arm and Anthropic advance Model Hardware Standard",
+      "document_date": "2026-12-16",
+      "reporting_period": "Co-development and research preview status at announcement",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-mhsarm",
+          "retrieved_at": "2026-12-29T04:02:41.630015+00:00",
+          "bytes": 662475,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Issuer statement; intended partner actions separately from prototype and commercial deployment. No contract or measured productivity assumed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-15",
+        "R24-ARM-16"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-c43e9d1f12f386ea218a",
+      "exact_original_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "sha256": "10ab049d369adeff7617d7dc558ada5973272734b25fa02d0dac2c2222235056",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-mhsanthropic"
+      ],
+      "publisher": "Anthropic",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "document_date": "2026-12-16",
+      "reporting_period": "Co-development and research preview at announcement",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-mhsanthropic",
+          "retrieved_at": "2026-12-29T04:02:46.081695+00:00",
+          "bytes": 148168,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Co-developer primary counterpart; role evidence corroborates announcement, not independent efficacy test. Not additional claims for same relationship."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-15",
+        "R24-ARM-16"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-5ff1b7a7e0be1829537d",
+      "exact_original_url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
+      "sha256": "fc9d1ae178eff49791f0f401a51ed7f10e445c06efcc7b2d9e51d6e2e0a22553",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-css2"
+      ],
+      "publisher": "Arm",
+      "title": "CSS for Mobile 2 ecosystem adoption update",
+      "document_date": "2026-12-18",
+      "reporting_period": "September 2026 launch and product/engine stages at Dec update",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-css2",
+          "retrieved_at": "2026-12-29T04:02:46.865848+00:00",
+          "bytes": 652056,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Issuer-reported named product and ecosystem state; engineering benchmarks excluded, no royalties, UK volumes, adoption counts, causal outcomes or contract terms inferred."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-17",
+        "R24-ARM-18"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-cc88ca0b10581376ece0",
+      "exact_original_url": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro",
+      "sha256": "1432701cd78f91346b578369c6f26f8332afdc94e680f6c4736409a1f193e3a4",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-mediatek"
+      ],
+      "publisher": "MediaTek",
+      "title": "Dimensity 9600 Pro product specification",
+      "document_date": "Undated; observed 2026-12-29",
+      "reporting_period": "Current advertised product specification",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-mediatek",
+          "retrieved_at": "2026-12-29T04:04:30.262912+00:00",
+          "bytes": 146481,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Manufacturer primary specification, not executed licence or shipment volumes; no performance benchmark claim."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-17"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-871dbbcaf6e98a9398b4",
+      "exact_original_url": "https://www.vivo.com/eu/products/param/x500-pro",
+      "sha256": "597feb3d201ad81eb07da368a2d38e4188894ee944e295db4f2652d4f4b96484",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-vivo"
+      ],
+      "publisher": "vivo Europe",
+      "title": "X500 Pro product parameters",
+      "document_date": "Undated; observed 2026-12-29",
+      "reporting_period": "Current advertised EU product specification",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-vivo",
+          "retrieved_at": "2026-12-29T04:04:30.281683+00:00",
+          "bytes": 117987,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "OEM specification confirms component choice, not shipment, availability by country, Arm direct customer status or royalty recognition."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-17"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-f120377853242cb5f39a",
+      "exact_original_url": "https://www.arm.com/markets/cloud-ai/arm-total-design",
+      "sha256": "25e441ca0350615ed0f917b3a6aac558fb39e4bd9e5762b23cad984106044a30",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-totaldesign"
+      ],
+      "publisher": "Arm",
+      "title": "Arm Total Design for Neoverse CSS",
+      "document_date": "Undated; observed 2026-12-29",
+      "reporting_period": "Programme role taxonomy at retrieval",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-totaldesign",
+          "retrieved_at": "2026-12-29T04:05:03.274146+00:00",
+          "bytes": 455300,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Issuer programme role descriptions; partner membership does not establish actual direct procurement, AGI manufacturing fab allocation or workshare."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-20"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-74e29c4e0b7fc7939257",
+      "exact_original_url": "https://www.arm.com/markets/physical-ai/arm-total-design",
+      "sha256": "3c9e28096a72b4595eda374223ef826ff9d860132891abe5ffea5deed21e86ec",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-physicaldesign"
+      ],
+      "publisher": "Arm",
+      "title": "Arm Total Design for Physical AI",
+      "document_date": "Undated; observed 2026-12-29",
+      "reporting_period": "Partner programme at retrieval",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-physicaldesign",
+          "retrieved_at": "2026-12-29T04:05:03.276705+00:00",
+          "bytes": 454475,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Programme disclosure only; do not count unverified listed partners as customers or suppliers."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-20"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-4055a51fa1830eb00669",
+      "exact_original_url": "https://news.synopsys.com/2020-06-29-Synopsys-and-Arm-Extend-Strategic-Partnership-to-Deliver-Superior-Full-Flow-Quality-of-Results-and-Time-to-Results",
+      "sha256": "d52f53f62ab1f82674e689763a339f4572d5a25f52459516fd80418247455ba1",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-synopsys20"
+      ],
+      "publisher": "Synopsys",
+      "title": "Synopsys and Arm extend strategic partnership for SoC design verification",
+      "document_date": "2020-06-29",
+      "reporting_period": "Announcement as dated",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-synopsys20",
+          "retrieved_at": "2026-12-29T04:05:03.295038+00:00",
+          "bytes": 216220,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Primary counterparty technical disclosure; agreement/renewal date and specific use distinct from undisclosed price, contract end, volume, direct installed enterprise estate and independent outcomes."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-19"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-75124e388eb36b8a1a8d",
+      "exact_original_url": "https://investor.synopsys.com/news/news-details/2023/Arm-and-Synopsys-Strengthen-Partnership-to-Accelerate-Custom-Silicon-on-Advanced-Nodes/default.aspx",
+      "sha256": "dac6bf6972284a4c30ef0967db4e4d79f2e7028d2e8aa7577d5460a099e7490d",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-synopsys23"
+      ],
+      "publisher": "Synopsys",
+      "title": "Arm and Synopsys strengthen partnership to accelerate custom silicon on advanced nodes",
+      "document_date": "2023-10-17",
+      "reporting_period": "Announcement as dated",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-synopsys23",
+          "retrieved_at": "2026-12-29T04:05:03.282295+00:00",
+          "bytes": 90123,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Primary counterparty technical disclosure; agreement/renewal date and specific use distinct from undisclosed price, contract end, volume, direct installed enterprise estate and independent outcomes."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-19"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-a60f6528bd15726c85aa",
+      "exact_original_url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Supports-New-Arm-AGI-CPU-with-Full-Stack-Design-Solutions/default.aspx",
+      "sha256": "f5e8c67dbae888b17346b9de6c4af895656bd12cbf6d732bdbb2794143ca4823",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-synopsys26"
+      ],
+      "publisher": "Synopsys",
+      "title": "Synopsys supports new Arm AGI CPU with full-stack design solutions",
+      "document_date": "2026-03-24",
+      "reporting_period": "Announcement as dated",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-synopsys26",
+          "retrieved_at": "2026-12-29T04:05:03.281322+00:00",
+          "bytes": 89883,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Primary counterparty technical disclosure; agreement/renewal date and specific use distinct from undisclosed price, contract end, volume, direct installed enterprise estate and independent outcomes."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-19"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-fd2368c61a9caab92dd3",
+      "exact_original_url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr/2026/cadence-launches-partner-ecosystem-to-accelerate-chiplet-time-to.html",
+      "sha256": "5e5523bcd0cb23f5c5d38627fe0a888e3b9c15d9c061da1c29352c694f248da5",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-cadence"
+      ],
+      "publisher": "Cadence",
+      "title": "Cadence launches partner ecosystem to accelerate chiplet time to market",
+      "document_date": "2026-01-06 (page modified 2026-01-14)",
+      "reporting_period": "Announcement as dated",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-cadence",
+          "retrieved_at": "2026-12-29T04:05:03.307185+00:00",
+          "bytes": 185714,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "Counterparty primary; planned/prevalidated chiplet platform participation, no actual mass-production volume, direct procurement or Arm AGI fabrication allocation."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-20"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-c239da469fcfabd31e70",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000128/a991armholdings2026results.htm",
+      "sha256": "617894f58c065e9974fd0ec9af6f160bc181e5d7eb37a000a57120a9d50912a5",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-agm"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "2026 Annual General Meeting Results, Form 6-K Exhibit 99.1",
+      "document_date": "2026-09-10",
+      "reporting_period": "AGM 2026-09-09",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-agm",
+          "retrieved_at": "2026-12-29T04:06:36.233068+00:00",
+          "bytes": 27687,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Shareholder vote results, vote withheld separately; later proposed 2027 policy not effective by this announcement."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-09"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-9b11fe11b6e1db9cc9fe",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000117/a991arm2026agm-noticetos.htm",
+      "sha256": "b942f714fa457102b60356ca6ba4e232a7f3b5d28920e047552d925571788a75",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-ARM-S-agmnotice"
+      ],
+      "publisher": "Arm Holdings plc via SEC EDGAR",
+      "title": "Notice to shareholders 2026 AGM, Exhibit 99.1",
+      "document_date": "2026-08-06",
+      "reporting_period": "AGM proposed 2026-09-09",
+      "retrievals": [
+        {
+          "strand": "ARM",
+          "source_alias": "D24-ARM-S-agmnotice",
+          "retrieved_at": "2026-12-29T04:06:36.234416+00:00",
+          "bytes": 41906,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Notice sets proposal basis; voting result is separate source; not automatically current later director appointments."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-ARM-09"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-c92dd679df9052f55f56",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/09616816",
+      "sha256": "1bbba2087441d43c931a23d3a1d62d870ae71035b1e5e0105c2e03c923f61136",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chmcio"
+      ],
+      "publisher": "Companies House",
+      "title": "MSFT MCIO LIMITED legal register overview",
+      "document_date": "current register; no fixed issue date",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chmcio",
+          "retrieved_at": "2026-12-29T04:04:17.881582+00:00",
+          "bytes": 35566,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Registration facts only; accounting filings not read."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-6e1128e9bd94bebf172a",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/03369488",
+      "sha256": "981777a52164ecdfa6060c4163632ccf98434d796562db39eddb5a1b243cb533",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chresearch"
+      ],
+      "publisher": "Companies House",
+      "title": "MICROSOFT RESEARCH LIMITED legal register overview",
+      "document_date": "current register; no fixed issue date",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chresearch",
+          "retrieved_at": "2026-12-29T04:04:20.700753+00:00",
+          "bytes": 35605,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Registration facts only; accounting filings not read."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-e20ea7684ea11963232f",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/06441873",
+      "sha256": "5898ce013bf1152e3d7f38fb9cbd77e115935d038377412d0fab4eb330fc35b0",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chlinkedin"
+      ],
+      "publisher": "Companies House",
+      "title": "LINKEDIN TECHNOLOGY UK LIMITED legal register overview",
+      "document_date": "current register; no fixed issue date",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chlinkedin",
+          "retrieved_at": "2026-12-29T04:04:20.997630+00:00",
+          "bytes": 36648,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Registration facts only."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-2aa6d40478e202354d39",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/06037169",
+      "sha256": "2832d00a908b74f09c88ea3fcd41841bf717215e8f185dd6c4a97696f84187d5",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chgithub"
+      ],
+      "publisher": "Companies House",
+      "title": "GITHUB SOFTWARE UK LTD. legal register overview",
+      "document_date": "current register; no fixed issue date",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chgithub",
+          "retrieved_at": "2026-12-29T04:04:21.082904+00:00",
+          "bytes": 36265,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Registration facts only."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-08215fae2527355adda9",
+      "exact_original_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Human-Rights-Transparency-Report-2025.pdf",
+      "sha256": "5e795619b6d78ea476d7aad13e28f1b440d42d6f9097edc5d77881eebd6ff87f",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-humanrights"
+      ],
+      "publisher": "Microsoft Corporation",
+      "title": "Human Rights Transparency Report 2025",
+      "document_date": "2025-12-02 Board approval",
+      "reporting_period": "FY25; report approved Dec 2025",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-humanrights",
+          "retrieved_at": "2026-12-29T04:04:17.873476+00:00",
+          "bytes": 33436727,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Global statement covers listed statutory reporting subsidiaries; not a current worldwide legal-entity census."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01",
+        "R24-MS-02",
+        "R24-MS-20"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-57e846fcbb66ad975b05",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/09616816/persons-with-significant-control",
+      "sha256": "5dee569021712438e88a86f3ad33f306c361e22097d1f6d00d7c8b6828f10875",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chmcio-psc"
+      ],
+      "publisher": "Companies House",
+      "title": "MSFT MCIO LIMITED PSC statement",
+      "document_date": "notified 2017-06-01; current register",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chmcio-psc",
+          "retrieved_at": "2026-12-29T04:04:21.272912+00:00",
+          "bytes": 37133,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "No-registrable-person statement is not absence of group control; historic dates not reconstructed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-65e9e66662ee525606a4",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/03369488/persons-with-significant-control",
+      "sha256": "bc09128fae8e23f11f055fe28632f1cb167dfde27612f3d8a8b57b8760be0cc0",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chresearch-psc"
+      ],
+      "publisher": "Companies House",
+      "title": "MICROSOFT RESEARCH LIMITED PSC statement",
+      "document_date": "notified 2017-06-23; current register",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chresearch-psc",
+          "retrieved_at": "2026-12-29T04:04:21.449718+00:00",
+          "bytes": 37198,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "No-registrable-person statement is not absence of group control."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-1ea9c785b6c21ac24a64",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/06441873/persons-with-significant-control",
+      "sha256": "4cfeda376e47993099aa6b61a15a7e43c9f6c7436d59881c5bc032da1f449ebe",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chlinkedin-psc"
+      ],
+      "publisher": "Companies House",
+      "title": "LINKEDIN TECHNOLOGY UK LIMITED PSC",
+      "document_date": "notified 2016-12-08; current register",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chlinkedin-psc",
+          "retrieved_at": "2026-12-29T04:04:21.493593+00:00",
+          "bytes": 41545,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Active controlling entity and control band, not exact shareholding."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-b760578483520c1d1b2b",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/06037169/persons-with-significant-control",
+      "sha256": "fad5193f52b9e9d8ea32057e675877b82109ed9e3b1db9e2e3e9066b52b53dbb",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chgithub-psc"
+      ],
+      "publisher": "Companies House",
+      "title": "GITHUB SOFTWARE UK LTD. PSC",
+      "document_date": "notified 2018-10-28; current register",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chgithub-psc",
+          "retrieved_at": "2026-12-29T04:04:21.871147+00:00",
+          "bytes": 41518,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Active controlling entity and control band, not exact shareholding."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-94fec606c6a2f7ab48cd",
+      "exact_original_url": "https://find-and-update.company-information.service.gov.uk/company/01578918/persons-with-significant-control",
+      "sha256": "7b1ed5bee7b90dde934ca56093c0ce7a88967d10ee75340bdafc5d78d6f74e31",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-chmetaswitch"
+      ],
+      "publisher": "Companies House",
+      "title": "METASWITCH NETWORKS LTD PSC",
+      "document_date": "2025-03-03 change; current register",
+      "reporting_period": "latest register observed 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-chmetaswitch",
+          "retrieved_at": "2026-12-29T04:04:21.945347+00:00",
+          "bytes": 43947,
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "limitation": "Current controller and ceased previous controller; exact legal event distinct from later release."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-02"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-89d6e5787f066a9d1cfe",
+      "exact_original_url": "https://www.alianza.com/whats-new/alianza-completes-acquisition-of-metaswitch-from-microsoft/",
+      "sha256": "cd40f5c0b2e1ff9e972881d324cc0db5ae39f6f929c137f41ebbd3e411e44645",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-alianza"
+      ],
+      "publisher": "Alianza, Inc.",
+      "title": "Acquisition of Metaswitch from Microsoft completed",
+      "document_date": "2025-03-04",
+      "reporting_period": "transaction closure announced 2025-03-04",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-alianza",
+          "retrieved_at": "2026-12-29T04:04:21.991217+00:00",
+          "bytes": 375424,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Buyer primary announcement; no transaction economics or inferred legal sale consideration."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-02"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-52f868d9efcccee7567f",
+      "exact_original_url": "https://www.microsoft.com/en-GB/servicesagreement",
+      "sha256": "f70f384d5ac1d9b91b7956cb7ae338842c0b2b1212717d5b83cc0bea8e91432d",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-services"
+      ],
+      "publisher": "Microsoft",
+      "title": "Microsoft Services Agreement UK edition",
+      "document_date": "2026-07-30 publication; 2026-09-30 effective",
+      "reporting_period": "terms effective Sep 30 2026",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-services",
+          "retrieved_at": "2026-12-29T04:04:22.038862+00:00",
+          "bytes": 302196,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Consumer online products and related support only; not universal enterprise or Azure terms."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-03"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-581571913e272a06ea50",
+      "exact_original_url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+      "sha256": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ar24"
+      ],
+      "publisher": "Microsoft Corporation",
+      "title": "Annual Report FY2024",
+      "document_date": "2024 (annual report; exact issuer web publication date not stated)",
+      "reporting_period": "FY23–FY24 balance sheets",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ar24",
+          "retrieved_at": "2026-12-29T04:03:26.447829+00:00",
+          "bytes": 486883,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Global consolidated US GAAP issued historical statement; do not mix segment reporting vintages."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-04"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-4857f9bd60fd3bd22371",
+      "exact_original_url": "https://www.microsoft.com/investor/reports/ar26/",
+      "sha256": "513b5a3161adde8c8b2e7d0edc6723d34e9c652cc47d4ab43e6eeb84a84370d0",
+      "bundled_lifecycle_at_main": "current",
+      "prior_reported_revision_pair_match": true,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ar26canonical"
+      ],
+      "publisher": "Microsoft Corporation",
+      "title": "Annual Report FY2026",
+      "document_date": "2026-07-29 (Form 10-K filing date per Q1 Note 1; issuer HTML publication date not stated)",
+      "reporting_period": "FY24–FY26; comparative closing dates",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ar26canonical",
+          "retrieved_at": "2026-12-29T04:04:17.864272+00:00",
+          "bytes": 460968,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Global consolidated US GAAP audited financial statements; no UK carve-out. Prior exact R2 revision is retained context only."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-04",
+        "R24-MS-05",
+        "R24-MS-07",
+        "R24-MS-08"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-fb48d8197ed3c834a2f5",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "sha256": "c670d37dccd53f0275325777c2af61cd53bd05c0b90f24a92372a049919615e3",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [
+        "f63ad5a646fd3cb66e8b566f94deb908c05484dc11008b3dce3ce9537a011051"
+      ],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-10q27q1"
+      ],
+      "publisher": "Microsoft Corporation via SEC",
+      "title": "Form 10-Q, quarter ended 30 Sep 2026",
+      "document_date": "2026-10-28",
+      "reporting_period": "Q1 FY27 and Q1 FY26; June/September 2026 stocks",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-10q27q1",
+          "retrieved_at": "2026-12-29T04:03:26.448623+00:00",
+          "bytes": 5482969,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Unaudited consolidated, USD millions; revised capture byte identity differs from Wave05; reconcile same-locator prior digest, not a silent replacement."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-04",
+        "R24-MS-05",
+        "R24-MS-06",
+        "R24-MS-07",
+        "R24-MS-08"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-10d84e1f93dd00121ae6",
+      "exact_original_url": "https://ukstories.microsoft.com/wp-content/uploads/2024/07/UK-Impact-Report-FINAL.pdf",
+      "sha256": "96acf4232851d25da2fed06f532e72551f2d5a25419b95f831a844f8d0ccdc61",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ukimpact"
+      ],
+      "publisher": "Microsoft UK",
+      "title": "The 2023 Impact Summary / UK Impact Report",
+      "document_date": "2024-07-25 (announced in companion release)",
+      "reporting_period": "FY23, Jul 2022–Jun 2023 for environment table",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ukimpact",
+          "retrieved_at": "2026-12-29T04:03:26.455830+00:00",
+          "bytes": 8862316,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Historical UK issuer-scope environmental accounting, revenue denominator is not defined as UK legal entity statutory accounts."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-09"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-404423b67101e65e0868",
+      "exact_original_url": "https://ukstories.microsoft.com/features/microsofts-uk-impact-report-driving-innovation-earning-trust/",
+      "sha256": "a7279178eaaa635464ee3799bf10e0d2f6ae9da06ee86b8d785af6bcbaba3df8",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ukimpactnotice"
+      ],
+      "publisher": "Microsoft UK",
+      "title": "Microsoft’s UK Impact report: Driving innovation, earning trust",
+      "document_date": "2024-07-25",
+      "reporting_period": "Release of FY23 historical report",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ukimpactnotice",
+          "retrieved_at": "2026-12-29T04:07:18.029310+00:00",
+          "bytes": 223640,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Publication-date and scope corroboration; partner economic footprint not own revenue/GVA."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-09"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-06c6a71ee49a3cf15ad1",
+      "exact_original_url": "https://ukstories.microsoft.com/features/meet-the-chief-digital-officer-on-a-mission-to-help-organisations-thrive/",
+      "sha256": "74bce94da1ab7424d405d665ee5087d9eda7d95b893dc57bf801c91cd0eb17f2",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-cdo"
+      ],
+      "publisher": "Microsoft UK",
+      "title": "Meet the Chief Digital Officer on a mission to help organisations thrive",
+      "document_date": "2025-12-11",
+      "reporting_period": "dated interview",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-cdo",
+          "retrieved_at": "2026-12-29T04:03:30.311050+00:00",
+          "bytes": 205030,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Customer-facing CDO role, not Microsoft UK internal IT controller."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-10",
+        "R24-MS-24"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-c6d3af30073e09089eb8",
+      "exact_original_url": "https://ukstories.microsoft.com/features/giving-connects-us-to-the-communities-we-serve-mike-grogan-on-microsoft-give-month/",
+      "sha256": "9839f6226c31b9dd877b2ee4d7a239f2a3dd796aae27fdfe74436c0f56f277ff",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-consumer"
+      ],
+      "publisher": "Microsoft UK",
+      "title": "Mike Grogan on Microsoft Give Month",
+      "document_date": "2026-10-28",
+      "reporting_period": "dated role mention",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-consumer",
+          "retrieved_at": "2026-12-29T04:03:30.659664+00:00",
+          "bytes": 225389,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Contemporaneous consumer industries managing director mention; no legal/line-management scope."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-10"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-5257cf92adba0082b3ee",
+      "exact_original_url": "https://www.microsoft.com/en-ie/aboutireland/managementteam",
+      "sha256": "164cfe5db5f405de46cb7777a0c516d7d21943a068b0a3877a5ca91fe4e2bf4d",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ireland"
+      ],
+      "publisher": "Microsoft Ireland",
+      "title": "Leadership team",
+      "document_date": "undated directory; observed 2026-12-29",
+      "reporting_period": "as retrieved; appointment dates not universally disclosed",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ireland",
+          "retrieved_at": "2026-12-29T04:03:26.457801+00:00",
+          "bytes": 118561,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Island/Ireland, UK engineering HR and global service centre roles explicitly differentiated; not a legal entity organogram."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-11"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-36f07a47cfbc97b92864",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+      "sha256": "5fec7fb2c59a1f03af83754063ef6c461a6960b772fb9cbd78522dec26dd66fc",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-agm"
+      ],
+      "publisher": "Microsoft Corporation via SEC",
+      "title": "Form 8-K Item 5.07 2026 Annual Shareholders Meeting",
+      "document_date": "2026-12-09 filed/signed",
+      "reporting_period": "AGM 2026-12-08",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-agm",
+          "retrieved_at": "2026-12-29T04:04:55.392476+00:00",
+          "bytes": 74556,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Election results primary; nominee discrepancy vs prior proxy retained."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-12"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-de01ab0ef142cb6babcd",
+      "exact_original_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+      "sha256": "31a0859716b5d0d70411f5dafaf86b2c838c21099d7abaa424bd90659213858c",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-proxy26"
+      ],
+      "publisher": "Microsoft Corporation via SEC",
+      "title": "2026 Proxy Statement DEF 14A",
+      "document_date": "2026-10-21",
+      "reporting_period": "pre-AGM 2026 disclosure, FY26 governance",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-proxy26",
+          "retrieved_at": "2026-12-29T04:03:26.455248+00:00",
+          "bytes": 2025035,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Board committee and nomination state at proxy date; not current board composition after AGM."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-12",
+        "R24-MS-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-594ee982f5297a9c22c1",
+      "exact_original_url": "https://news.microsoft.com/source/exec/judson-althoff/",
+      "sha256": "c93aa6c08a9b0c811f1053d6a5230e36c227ebd98fbc456e14a1aef4435fb20a",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-alhtoff"
+      ],
+      "publisher": "Microsoft",
+      "title": "Judson Althoff executive profile",
+      "document_date": "undated profile; observed 2026-12-29",
+      "reporting_period": "as retrieved",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-alhtoff",
+          "retrieved_at": "2026-12-29T04:04:55.393824+00:00",
+          "bytes": 151510,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Global commercial remit; does not imply UK legal role or specific delegated authority."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-6afcd3e15c2e59ceea5d",
+      "exact_original_url": "https://news.microsoft.com/source/exec/amy-hood/",
+      "sha256": "94b3070fe7e21f4e68b42ee78ab4718f502d331c29eafbbb51b0bcbc1d4f422f",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-hood"
+      ],
+      "publisher": "Microsoft",
+      "title": "Amy Hood executive profile",
+      "document_date": "undated profile; observed 2026-12-29",
+      "reporting_period": "as retrieved",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-hood",
+          "retrieved_at": "2026-12-29T04:04:55.398199+00:00",
+          "bytes": 148292,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "Global finance remit; UK functional reporting lines still unverified."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-fb32c0e17648e11c6ffb",
+      "exact_original_url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/infrastructure-components",
+      "sha256": "0310349c21deb2876b92913a652ff66ae136113473b01d5e9911ac86db3d2105",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-mcioroles"
+      ],
+      "publisher": "Microsoft Learn",
+      "title": "Azure information system components and boundaries",
+      "document_date": "2026-07-21 last updated",
+      "reporting_period": "documented Azure operation model at revision",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-mcioroles",
+          "retrieved_at": "2026-12-29T04:04:17.872848+00:00",
+          "bytes": 59775,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Public service architecture; no internal site-specific implementation, workload or resilience outcomes assumed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-14"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-8b2207478b6eb72f4813",
+      "exact_original_url": "https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction",
+      "sha256": "aa00d8a182fb0ec2a41ee2cbb39d62a5716c8c785ee9d42adf1dcfe9aad4cb93",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-express"
+      ],
+      "publisher": "Microsoft Learn",
+      "title": "Azure ExpressRoute overview",
+      "document_date": "2026-08-27 last updated",
+      "reporting_period": "product service description at revision",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-express",
+          "retrieved_at": "2026-12-29T04:04:17.870141+00:00",
+          "bytes": 61430,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Product delivery model, not observed named customer connection or service guarantee."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-15"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-8d49203ab43a2096df43",
+      "exact_original_url": "https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations",
+      "sha256": "31adbb31ecf8c1c2d6a8be6dd101f0d74e58db7536733f0bc0d2502c928605fb",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-expresslocations"
+      ],
+      "publisher": "Microsoft Learn",
+      "title": "Connectivity providers and locations for Azure ExpressRoute",
+      "document_date": "2026-12-01 last updated",
+      "reporting_period": "published geopolitical service coverage",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-expresslocations",
+          "retrieved_at": "2026-12-29T04:04:17.872342+00:00",
+          "bytes": 130053,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Azure regions distinct from peering points; no workload volumes."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-15"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-e758802e89d0b2893e65",
+      "exact_original_url": "https://learn.microsoft.com/en-gb/azure/expressroute/expressroute-locations-providers",
+      "sha256": "ee396cba59d76b94fcd541fc23d64b2096ca19bdeab2cc748c9cf00a1a61048c",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-expressproviders"
+      ],
+      "publisher": "Microsoft Learn",
+      "title": "Locations and connectivity providers for Azure ExpressRoute",
+      "document_date": "2026-12-01 last updated",
+      "reporting_period": "published availability directory",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-expressproviders",
+          "retrieved_at": "2026-12-29T04:04:17.870721+00:00",
+          "bytes": 129427,
+          "status": 200,
+          "content_type": "text/html",
+          "limitation": "Provider role and availability only; no direct contracting party, workload or supplier costs."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-15"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-8964a1cbcf7995f24cc7",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2024-12/RIIO-2_Re-opener_Applications_2024_FDs_Annex_ET.pdf",
+      "sha256": "6f850ff104cd5225fad31c6bbbd8828fb6848517b0dd224d0bc16d0e522d0cc2",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ofgem"
+      ],
+      "publisher": "Ofgem",
+      "title": "RIIO-2 Re-opener Applications 2024 Final Determinations – ET Annex",
+      "document_date": "2024-12-09",
+      "reporting_period": "RIIO-ET2 approved price control funding",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ofgem",
+          "retrieved_at": "2026-12-29T04:04:17.866123+00:00",
+          "bytes": 345193,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Regulatory allowance for NGET demand connection, not Microsoft capex, invoice or market price."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-16"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-aed6077a34503ef34711",
+      "exact_original_url": "https://www.ofgem.gov.uk/sites/default/files/2025-02/RIIO-2-Reopener-Applications-2024-decision-ET-licence-mod.pdf",
+      "sha256": "08f1521f742783a7ddd8f82b34122ba597b20a0fa39b9032722f4735e273e2f3",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-ofgemmod"
+      ],
+      "publisher": "GEMA / Ofgem",
+      "title": "Decision to modify Electricity Transmission licence special conditions",
+      "document_date": "2025-02-12; effective 2025-04-09",
+      "reporting_period": "RIIO-ET2 modification and delivery obligations",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-ofgemmod",
+          "retrieved_at": "2026-12-29T04:05:13.912608+00:00",
+          "bytes": 293423,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Final Schedule 1 output and allowances; licensed party NGET, no contract or realised delivery evidence."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-16"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-786f6feedc66423fc5c7",
+      "exact_original_url": "https://payments-transparency-register.supplier-information.find-tender.service.gov.uk/Home/Details/bad5d6da-45f2-4768-abc8-f0ef881c8aae",
+      "sha256": "0b0256bbc7c3913980c85674705a071be968ece336f8072458775339f7d593c5",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-payment"
+      ],
+      "publisher": "UK public payments transparency register; Anchor Hanover Group",
+      "title": "Microsoft Unified Support Service, payment details (OCID ocds-h6vhtk-06b583)",
+      "document_date": "2026-10-23 published",
+      "reporting_period": "payment 2026-07-24",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-payment",
+          "retrieved_at": "2026-12-29T04:03:31.803833+00:00",
+          "bytes": 19067,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Recorded VAT-exclusive payment, contract value absent; no total contract term/payment completeness."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-17"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-f053a0c659cdadcfcfd9",
+      "exact_original_url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/press-releases/lseg-and-microsoft-launch-strategic-partnership-12dec2022.pdf",
+      "sha256": "7a58a061255b8c269255ac968eb2ce122fe3d1fa2bd787ac31fdeca2baa563e1",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-lsegcontract"
+      ],
+      "publisher": "LSEG",
+      "title": "LSEG and Microsoft 10-year Strategic Partnership announcement",
+      "document_date": "2022-12-12",
+      "reporting_period": "announced contractual commitments",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-lsegcontract",
+          "retrieved_at": "2026-12-29T04:06:41.974192+00:00",
+          "bytes": 251910,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Minimum committed spend not actual receipts; separate equity stake and prospective costs."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-18"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-cd58e67f279dfbb1a387",
+      "exact_original_url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/annual-reports/lseg-annual-report-2025.pdf",
+      "sha256": "550ff11f0f647ad0ebb02f7a5a176228e6e0eeff37af247963acef0c1f420029",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-lsegannual"
+      ],
+      "publisher": "LSEG plc",
+      "title": "Annual Report 2025",
+      "document_date": "2026 (FY25 annual report, exact day not stated on document cover)",
+      "reporting_period": "year ended 2025-12-31",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-lsegannual",
+          "retrieved_at": "2026-12-29T04:06:41.975280+00:00",
+          "bytes": 7232102,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Customer-side Note 21 and change-of-control disclosure; no inference contracting endpoint for every activity; nonfinancial and financial statement disclosure."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-18"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-bda4c5c3153d95e2d938",
+      "exact_original_url": "https://www.lseg.com/en/about-us/new-at-lseg/how-lseg-and-microsoft-are-transforming-financial-services-with-trusted-data-and-ai",
+      "sha256": "cf118958c344629a9a41cf0d5c0d4b80dba2213dbfdaf5228231e0bf90ff35a9",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-lseg"
+      ],
+      "publisher": "LSEG",
+      "title": "How LSEG and Microsoft are transforming financial services with trusted data and AI",
+      "document_date": "2026-03-26",
+      "reporting_period": "dated product and integration status",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-lseg",
+          "retrieved_at": "2026-12-29T04:03:30.814368+00:00",
+          "bytes": 111139,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "Counterparty reported licensing/permissions and joint delivery; not actual adoption/quantified customer outcome."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-19"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-954316510d3ccbfd01c1",
+      "exact_original_url": "https://www.lseg.com/en/data-analytics/products/workspace/updates/lseg-workspace-for-microsoft-teams",
+      "sha256": "8326e1c0a04d2f1e008f4f97be17c159df3d71302deb2f6f3e54da7fd6aeb933",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-lsegteams"
+      ],
+      "publisher": "LSEG",
+      "title": "LSEG Workspace for Microsoft Teams is now available",
+      "document_date": "September 2026",
+      "reporting_period": "product release",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-lsegteams",
+          "retrieved_at": "2026-12-29T04:03:31.058458+00:00",
+          "bytes": 151878,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "Named availability and claimed Microsoft 365 certification; not Groe Twin certificate or independent security assurance."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-19"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-b7ebf4bca3cc5284e5d4",
+      "exact_original_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf",
+      "sha256": "0fd180837df00b3427c3eae484a492224b8f18c381e82a2aed98b04553a197f6",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-fact26"
+      ],
+      "publisher": "Microsoft Corporation",
+      "title": "2026 Environmental Data Fact Sheet",
+      "document_date": "2026-07-09 report publication",
+      "reporting_period": "FY20–FY25; FY25 metrics as at June 30 2025",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-fact26",
+          "retrieved_at": "2026-12-29T04:07:18.025462+00:00",
+          "bytes": 3912081,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Data tables include explicit GHG protocol vs management criteria; selected FY25 Section 1 data review by Deloitte, Table 15 excludes some locations; no broad assurance claims."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-21",
+        "R24-MS-22"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-c59e41fa5ed6639b9195",
+      "exact_original_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf",
+      "sha256": "9283b1e85005a050fb7732c2eb25da6918bf46cafe5e6903d81063c81f466174",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-fact25"
+      ],
+      "publisher": "Microsoft Corporation",
+      "title": "2025 Environmental Data Fact Sheet",
+      "document_date": "2025-05-29 report publication",
+      "reporting_period": "FY20–FY24",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-fact25",
+          "retrieved_at": "2026-12-29T04:07:18.026140+00:00",
+          "bytes": 1235797,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Earlier revision; FY24 GHG basis separately captured; restated historical measurements in later fact sheet, not interchangeable."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-21"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-585b909a414f5e37c54f",
+      "exact_original_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+      "sha256": "20918e9fc4a02241f55d12f1f5b6228a832b706499f9963a1a3f91e3d3e693ba",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-esr26"
+      ],
+      "publisher": "Microsoft Corporation",
+      "title": "2026 Environmental Sustainability Report",
+      "document_date": "2026-07-09",
+      "reporting_period": "FY25 progress, historical comparisons and forward goals",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-esr26",
+          "retrieved_at": "2026-12-29T04:04:55.403268+00:00",
+          "bytes": 14225069,
+          "status": 200,
+          "content_type": "application/pdf",
+          "limitation": "Global issuer report; observed outcomes vs targets; management criteria on page 30; no inference UK same values."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-21"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-fbe2324a177e2bc128df",
+      "exact_original_url": "https://www.sserenewables.com/news-and-views/2024/05/power-purchase-deal-inked-with-microsoft-for-lenalea-wind-farm/",
+      "sha256": "fe75495fabae42c771cbc9f787fafce8c3ba9c4092fb74bf53abeb412f8bfe29",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-sse"
+      ],
+      "publisher": "SSE Renewables and FuturEnergy Ireland",
+      "title": "Lenalea wind farm long-term Corporate PPA with Microsoft",
+      "document_date": "2024-05-02",
+      "reporting_period": "signed PPA and operation at announcement",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-sse",
+          "retrieved_at": "2026-12-29T04:03:26.456878+00:00",
+          "bytes": 36946,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Republic of Ireland generation and contract, not UK energy, no disclosed contract expiry/tariff."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-23"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-8f92c7eb8e3960f29951",
+      "exact_original_url": "https://www.spiraxgroup.com/en/news-and-media/news/spirax-group-strengthens-collaboration-with-microsoft-ai-innovation",
+      "sha256": "727854fa5ffa0e5dc000be15374489a6d410e3faae664b140c09480ee5b9b639",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "D24-MS-S-spirax"
+      ],
+      "publisher": "Spirax Group",
+      "title": "Microsoft collaboration to drive AI innovation",
+      "document_date": "2024-10-28",
+      "reporting_period": "historical MVP underway stage",
+      "retrievals": [
+        {
+          "strand": "MS",
+          "source_alias": "D24-MS-S-spirax",
+          "retrieved_at": "2026-12-29T04:06:41.979389+00:00",
+          "bytes": 84393,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "Buyer disclosure; 2,200 engineers are target population, not deployments."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-MS-24"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-67927e20e74e1dc66844",
+      "exact_original_url": "https://www.gov.uk/government/statistics/economic-estimates-employment-in-the-digital-sector-january-2025-to-december-2025",
+      "sha256": "521d2567003c1bb4f3390b694ddb0d7d0040779dd701a9e145a83f18675df1b1",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP_RELEASE"
+      ],
+      "publisher": "DSIT / DCMS",
+      "title": "Digital Sector employment 2025 release",
+      "document_date": "2026-10-01",
+      "reporting_period": "CY2025",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP_RELEASE",
+          "retrieved_at": "2026-12-29T04:04:04.649342+00:00",
+          "bytes": 90405,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-bd00af0cf7f3740cef65",
+      "exact_original_url": "https://www.gov.uk/government/statistics/economic-estimates-employment-in-the-digital-sector-january-2025-to-december-2025/economic-estimates-employment-in-the-digital-sector-january-2025-to-december-2025",
+      "sha256": "550df7549d3d42fe075eb2f70694b94fd0caee5104455c9c92eee707a250a698",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [
+        "c3f949a37335b7e649a339b125bf05139a86cd093f2f7d77b525f57a6aaab23a",
+        "ce8d6239bff42de0d3cc18d9425fa27050d699e087326d0713020f98564cf018"
+      ],
+      "other_bundled_revisions_same_url": [
+        {
+          "sha256": "c3f949a37335b7e649a339b125bf05139a86cd093f2f7d77b525f57a6aaab23a",
+          "lifecycle": "current"
+        }
+      ],
+      "aliases": [
+        "R24-UKT-EMP_REPORT"
+      ],
+      "publisher": "DSIT / DCMS",
+      "title": "Digital Sector employment 2025 main report",
+      "document_date": "2026-10-01",
+      "reporting_period": "CY2025 incl historical comparisons",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP_REPORT",
+          "retrieved_at": "2026-12-29T04:04:04.650948+00:00",
+          "bytes": 138910,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-01",
+        "R24-UKT-02",
+        "R24-UKT-03",
+        "R24-UKT-04",
+        "R24-UKT-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-8cfc5c730ac4c6084d95",
+      "exact_original_url": "https://www.gov.uk/government/statistics/economic-estimates-employment-in-the-digital-sector-january-2025-to-december-2025/economic-estimates-employment-in-the-digital-sector-january-2025-to-december-2025-technical-and-quality-assurance-report",
+      "sha256": "b2f51e1223483a205c95feac92dc849d43f326750c86b47cebc13879340132cb",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP_METHOD"
+      ],
+      "publisher": "DSIT / DCMS",
+      "title": "Digital Sector employment 2025 technical and quality report",
+      "document_date": "2026-10-01",
+      "reporting_period": "CY2025 incl historical method",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP_METHOD",
+          "retrieved_at": "2026-12-29T04:04:17.711916+00:00",
+          "bytes": 150603,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-1a353faabed980d31675",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6abcb92b7f89d9ff24aff288/Digital_Sector_Employment_JD25.ods",
+      "sha256": "6a21dd6c78f7aef3e3ac9d3b7746118b48e84b8d659a18fda184655e48c77219",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP_DATA"
+      ],
+      "publisher": "DSIT / DCMS",
+      "title": "Digital Sector employment JD25 data tables ODS",
+      "document_date": "2026-10-01",
+      "reporting_period": "CY2025",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP_DATA",
+          "retrieved_at": "2026-12-29T04:04:17.710690+00:00",
+          "bytes": 32964,
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-01",
+        "R24-UKT-02",
+        "R24-UKT-03",
+        "R24-UKT-04",
+        "R24-UKT-05"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-d3f0d234ab8387dd4a8e",
+      "exact_original_url": "https://www.gov.uk/government/statistics/economic-estimates-employment-in-the-digital-sector-january-2024-to-december-2024",
+      "sha256": "eb8b5e3ab3fee540d7496f573b9b11fdae0259513cca23b5c118006a0be1db38",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP24_RELEASE"
+      ],
+      "publisher": "DSIT",
+      "title": "Digital Sector employment 2024 release, revision note 1 October 2026",
+      "document_date": "2026-10-01",
+      "reporting_period": "CY2024; originally 2025-07-10",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP24_RELEASE",
+          "retrieved_at": "2026-12-29T04:05:03.429473+00:00",
+          "bytes": 92598,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-01"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-b5c246584a56b2d1c5f3",
+      "exact_original_url": "https://www.gov.uk/government/statistics/economic-estimates-employment-in-the-digital-sector-january-2024-to-december-2024/economic-estimates-employment-in-the-digital-sector-january-2024-to-december-2024",
+      "sha256": "f04165111a0b42eb49e00cdb8fcca69c7477947bdf8249481495ca7af8877b7d",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP24_REPORT"
+      ],
+      "publisher": "DSIT",
+      "title": "Digital Sector employment 2024 main report",
+      "document_date": "2025-07-10",
+      "reporting_period": "CY2024",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP24_REPORT",
+          "retrieved_at": "2026-12-29T04:05:03.433643+00:00",
+          "bytes": 140754,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-3d07be2fb9578f4caae3",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6abcfa1726660e5f62a7f143/Digital_Sector_Employment_JD24_.ods",
+      "sha256": "e9ab598771e42cbaaaa8148c8b73e09c72f9d3176a562fec7b482ad6973db8ff",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP24_DATA"
+      ],
+      "publisher": "DSIT",
+      "title": "Digital Sector employment JD24 tables corrected row 100 of 3c",
+      "document_date": "2026-10-01",
+      "reporting_period": "CY2024; originally 2025-07-10",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP24_DATA",
+          "retrieved_at": "2026-12-29T04:05:32.149697+00:00",
+          "bytes": 41471,
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-01",
+        "R24-UKT-02"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-3dfabb2ab5145362b041",
+      "exact_original_url": "https://www.gov.uk/government/statistics/economic-estimates-employment-and-earnings-in-the-digital-sector-january-2023-to-december-2023",
+      "sha256": "b4cfb7e352c5f5563ab1f6936a3dc3e675b227f7248ee9729c2b9d01a3b2cf06",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP23_RELEASE"
+      ],
+      "publisher": "DSIT",
+      "title": "Digital Sector employment and earnings 2023 release",
+      "document_date": "2024-12-06",
+      "reporting_period": "CY2022/23, originally 2024-07-11",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP23_RELEASE",
+          "retrieved_at": "2026-12-29T04:05:32.151023+00:00",
+          "bytes": 101915,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-f96f07f212e92bd48ef5",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/67530ccf21057d0ed56a040b/Digital_Sector_Employment_JD22_23.ods",
+      "sha256": "613fe71f92dd17ab091faf1367ad3b283436762dc6635eeb955a668298a2413f",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-EMP23_DATA"
+      ],
+      "publisher": "DSIT",
+      "title": "Digital Sector employment JD22/23 tables, corrected 6 December 2024",
+      "document_date": "2024-12-06",
+      "reporting_period": "CY2022 and CY2023; originally 2024-07-11",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-EMP23_DATA",
+          "retrieved_at": "2026-12-29T04:05:48.507838+00:00",
+          "bytes": 147116,
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-01",
+        "R24-UKT-02"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-0187fb625277488ef27d",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-economic-estimates-business-demographics-2026",
+      "sha256": "30a37fe925b37daf65e1a8469e68a0a6ea41ce0e300d64cfe3b57b199312b065",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-DEM_RELEASE"
+      ],
+      "publisher": "DCMS",
+      "title": "DCMS economic estimates business demographics 2026 release",
+      "document_date": "2026-12-03",
+      "reporting_period": "March 2019–2026 snapshots",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-DEM_RELEASE",
+          "retrieved_at": "2026-12-29T04:04:04.655369+00:00",
+          "bytes": 92072,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-39b2034dce3fe79b3b42",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-economic-estimates-business-demographics-2026/dcms-economic-estimates-business-demographics-2026-main-report",
+      "sha256": "844ed3e9ff859aac145468eb2367652849fbf8ec5a15302635fcc625d3762a72",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-DEM_REPORT"
+      ],
+      "publisher": "DCMS",
+      "title": "DCMS business demographics 2026 main report",
+      "document_date": "2026-12-03",
+      "reporting_period": "March 2019–2026 snapshots",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-DEM_REPORT",
+          "retrieved_at": "2026-12-29T04:04:04.656946+00:00",
+          "bytes": 145375,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-06",
+        "R24-UKT-07",
+        "R24-UKT-08",
+        "R24-UKT-09",
+        "R24-UKT-10"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-d7dbcce2a66d4c9f7aaf",
+      "exact_original_url": "https://www.gov.uk/government/statistics/dcms-economic-estimates-business-demographics-2026/dcms-sectors-economic-estimates-business-demographics-2026-technical-and-quality-assurance-report",
+      "sha256": "6b390fd96180deee20046e002a9b8adfe6189a335f1b18337ee22eb4cade9b5a",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-DEM_METHOD"
+      ],
+      "publisher": "DCMS",
+      "title": "DCMS business demographics 2026 technical and quality report",
+      "document_date": "2026-12-03",
+      "reporting_period": "March 2019–2026 snapshots",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-DEM_METHOD",
+          "retrieved_at": "2026-12-29T04:04:04.658007+00:00",
+          "bytes": 215449,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-05",
+        "R24-UKT-06",
+        "R24-UKT-07",
+        "R24-UKT-08",
+        "R24-UKT-10",
+        "R24-UKT-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-ddf536d01fadb917cd55",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/6b103f8f2554ec7bae04460c/DCMS_Economic_Estimates_Business_Demographics_2026.ods",
+      "sha256": "533975a70e384f48b8e007109131d659152cc4254922788dfd546812817251d8",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-DEM_DATA"
+      ],
+      "publisher": "DCMS",
+      "title": "DCMS business demographics 2026 data tables ODS",
+      "document_date": "2026-12-03",
+      "reporting_period": "March 2019–2026 snapshots",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-DEM_DATA",
+          "retrieved_at": "2026-12-29T04:04:17.713288+00:00",
+          "bytes": 102470,
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-05",
+        "R24-UKT-06",
+        "R24-UKT-07",
+        "R24-UKT-08",
+        "R24-UKT-09",
+        "R24-UKT-10"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-3b2aa65b676619df6c76",
+      "exact_original_url": "https://www.gov.uk/government/publications/dcms-sectors-economic-estimates-methodology/dcms-sector-economic-estimates-methodology",
+      "sha256": "442226ddb4401e0d33ebf82a9f5f6818577c3612d31100e0313c9dcd7f64e622",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-DEFINITIONS"
+      ],
+      "publisher": "DCMS",
+      "title": "DCMS sectors economic estimates methodological definitions",
+      "document_date": "2026-12-03",
+      "reporting_period": "SIC2007 boundary at retrieval; 2026 planned revision not in operational use",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-DEFINITIONS",
+          "retrieved_at": "2026-12-29T04:04:04.659554+00:00",
+          "bytes": 104098,
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-05"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-2088e25a9a00e40b5ea8",
+      "exact_original_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/researchanddevelopmentexpenditure/bulletins/businessenterpriseresearchanddevelopment/2025",
+      "sha256": "cac3e437cc66f1f86fb0dd17628602ab0b12d909af914ac0da23ebdab830dd81",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-BERD25"
+      ],
+      "publisher": "ONS",
+      "title": "Business enterprise R&D UK 2025 bulletin",
+      "document_date": "2026-11-27",
+      "reporting_period": "CY2025, revisions to CY2022–24",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-BERD25",
+          "retrieved_at": "2026-12-29T04:04:09.040147+00:00",
+          "bytes": 50638,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-12"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-45dc22e89b36b139eb1f",
+      "exact_original_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/researchanddevelopmentexpenditure/datasets/ukbusinessenterpriseresearchanddevelopment",
+      "sha256": "295f2e67bd0e5c7b0264ff49136e2d600857e5a943ec72e4032966974a4e0c21",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-BERD_DATA_RELEASE"
+      ],
+      "publisher": "ONS",
+      "title": "BERD UK accredited statistics dataset landing page",
+      "document_date": "2026-11-27",
+      "reporting_period": "CY2022–25",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-BERD_DATA_RELEASE",
+          "retrieved_at": "2026-12-29T04:05:32.152057+00:00",
+          "bytes": 44343,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-12",
+        "R24-UKT-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-7f2fc30898ae9f0e475a",
+      "exact_original_url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025",
+      "sha256": "a227f71260d459e4cad20bf541aa99322d792c9e86db41944549441cf1f17135",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-BIRTH25"
+      ],
+      "publisher": "ONS",
+      "title": "Business demography UK 2025 bulletin",
+      "document_date": "2026-12-16",
+      "reporting_period": "CY2025; original release 2026-11-19, notice 2026-12-16",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-BIRTH25",
+          "retrieved_at": "2026-12-29T04:04:09.097989+00:00",
+          "bytes": 106964,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-11"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-b19d6f84d37b2c607a35",
+      "exact_original_url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemographyquarterlyexperimentalstatisticsuk/julytoseptember2026",
+      "sha256": "5153436d77ab36555d3c984f52ce865411f41bcb0273ae39138468ab02f817f3",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-BIRTH26Q3"
+      ],
+      "publisher": "ONS",
+      "title": "Business demography quarterly UK July–September 2026 bulletin",
+      "document_date": "2026-12-16",
+      "reporting_period": "Q3 2026 original 2026-10-29, updated with notice 2026-12-16",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-BIRTH26Q3",
+          "retrieved_at": "2026-12-29T04:05:03.435047+00:00",
+          "bytes": 68127,
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    },
+    {
+      "revision_key": "R24-SRC-ec52464f851ece82adad",
+      "exact_original_url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyquarterlyexperimentalstatisticsuk",
+      "sha256": "96826f9162edc94a656eeefd57680f8ea16e2f6807523dad50eec213b1698709",
+      "bundled_lifecycle_at_main": "not_listed",
+      "prior_reported_revision_pair_match": false,
+      "historical_failed_attempt_response_only_match": false,
+      "prior_same_literal_url_other_digests": [],
+      "other_bundled_revisions_same_url": [],
+      "aliases": [
+        "R24-UKT-BIRTH_Q_DATA_RELEASE"
+      ],
+      "publisher": "ONS",
+      "title": "Quarterly business demography dataset landing page",
+      "document_date": "2026-10-29",
+      "reporting_period": "Q3 2026",
+      "retrievals": [
+        {
+          "strand": "UKT",
+          "source_alias": "R24-UKT-BIRTH_Q_DATA_RELEASE",
+          "retrieved_at": "2026-12-29T04:05:32.152712+00:00",
+          "bytes": 85224,
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "limitation": "No live Source owner or admission proof. Publisher revision date or release dates per cover; retrieval hash is revision identity, not acceptance. No query-bearing ONS workbook accessed."
+        }
+      ],
+      "used_by_group_ids": [
+        "R24-UKT-13"
+      ],
+      "same_digest_other_url": [],
+      "effective_Source_status": "unverified; candidate only; not admitted or served",
+      "operation": "Research-only exact original retrieval and factual/derived assessment; no new Source rights",
+      "hold": "independent Source-owner review and exact scope, purpose, audience and operation needed"
+    }
+  ],
+  "unresolved_provenance": [
+    {
+      "strand": "ARM",
+      "alias": "D24-ARM-S-legal24",
+      "url": "https://investors.arm.com/static-files/5027b3aa-0e23-4ef5-a5f3-4e0abdb6096b",
+      "original_hash": null,
+      "revision_identity": "DocuSign F5FD03BA-AFD3-418A-A6E5-AFBB3CD89C75 / 71742DFD-CD28-4AB4-8FF9-E4C74542256B; 83 PDF pages",
+      "disposition": "held incomplete byte-exact provenance or response-only digest; no claim admission",
+      "source_status": "held_primary_indexed_reader_byte_capture_blocked",
+      "publisher": "Arm Limited via issuer Arm IR governance",
+      "title": "Arm Limited Annual Report and Financial Statements FY24",
+      "document_date": "2024-05-29 (board authorisation)",
+      "retrieved_at": "2026-12-29T04:02:41.583018+00:00",
+      "limitations": "Original issuer PDF accessible via web indexed primary document reader, direct byte capture HTTP403. Printed page and zero-based web PDF page locator retained, no SHA or presumed access/identity. Existing signed-query Companies House predecessor remains held, was not retrieved or bypassed. Numbers held review candidates only."
+    },
+    {
+      "strand": "ARM",
+      "alias": "D24-ARM-S-legal25",
+      "url": "https://investors.arm.com/static-files/24a81e4d-6457-42f6-884d-fb44a544d4a7",
+      "original_hash": null,
+      "revision_identity": "DocuSign 16318265-6A65-4C5B-977B-8B07E2F4A7E0; 79 PDF pages",
+      "disposition": "held incomplete byte-exact provenance or response-only digest; no claim admission",
+      "source_status": "held_primary_indexed_reader_byte_capture_blocked",
+      "publisher": "Arm Limited via issuer Arm IR governance",
+      "title": "Arm Limited Annual Report and Financial Statements FY25",
+      "document_date": "2025-05-28 (board authorisation)",
+      "retrieved_at": "2026-12-29T04:02:41.585537+00:00",
+      "limitations": "Original issuer PDF accessible via web indexed primary document reader, direct byte capture HTTP403. Printed page and zero-based web PDF page locator retained, no SHA or presumed access/identity. Existing signed-query Companies House predecessor remains held, was not retrieved or bypassed. Numbers held review candidates only."
+    },
+    {
+      "strand": "ARM",
+      "alias": "D24-ARM-S-legal26",
+      "url": "https://investors.arm.com/static-files/994c7b29-ee72-45e6-9693-45d1440b554d",
+      "original_hash": null,
+      "revision_identity": "DocuSign 40D29B90-8C3C-830A-8069-1B82FA9C531F; 80 PDF pages",
+      "disposition": "held incomplete byte-exact provenance or response-only digest; no claim admission",
+      "source_status": "held_primary_indexed_reader_byte_capture_blocked",
+      "publisher": "Arm Limited via issuer Arm IR governance",
+      "title": "Arm Limited Annual Report and Financial Statements FY26",
+      "document_date": "2026-05-26 (board authorisation)",
+      "retrieved_at": "2026-12-29T04:02:41.587974+00:00",
+      "limitations": "Original issuer PDF accessible via web indexed primary document reader, direct byte capture HTTP403. Printed page and zero-based web PDF page locator retained, no SHA or presumed access/identity. Existing signed-query Companies House predecessor remains held, was not retrieved or bypassed. Numbers held review candidates only."
+    }
+  ],
+  "unresolved_uses": [
+    {
+      "group_id": "R24-ARM-21",
+      "alias": "D24-ARM-S-legal24",
+      "locator": "Income statement printed p25 (web P26); Note 5 p51 and Note 9"
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "alias": "D24-ARM-S-legal25",
+      "locator": "Income statement printed p26 (web P27); Note 5 p50 and Note 9"
+    },
+    {
+      "group_id": "R24-ARM-21",
+      "alias": "D24-ARM-S-legal26",
+      "locator": "Income statement printed p27 (web P28); Note 5 p51"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "alias": "D24-ARM-S-legal24",
+      "locator": "Balance sheet printed p27 (web P28)"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "alias": "D24-ARM-S-legal25",
+      "locator": "Balance sheet printed p28 (web P29)"
+    },
+    {
+      "group_id": "R24-ARM-22",
+      "alias": "D24-ARM-S-legal26",
+      "locator": "Balance sheet printed p29 (web P30); Note 3 printed pp33–34; Note 23 p67"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "alias": "D24-ARM-S-legal24",
+      "locator": "Note 5 Revenue printed p51; Note 8 Employee benefits printed p53"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "alias": "D24-ARM-S-legal25",
+      "locator": "Note 5 Revenue printed p50; Note 8 Employee benefits printed p52"
+    },
+    {
+      "group_id": "R24-ARM-23",
+      "alias": "D24-ARM-S-legal26",
+      "locator": "Note 5 Revenue printed p51; Note 8 Employee benefits printed p53"
+    }
+  ],
+  "unmatched_group_refs": [],
+  "governance_holds": [
+    "Original query-bearing ONS GDP workbook hold intact; new ONS detailed BERD and Q3 demography workbook discovery only, not accessed",
+    "Previously held Arm Limited standalone accounts exact byte digest and owner operation; any indexed-primary finding explicitly held",
+    "Previously held Microsoft UK statutory accounts and legal scope; no silent bypass",
+    "Treat original/changed revisions, current and superseded archive, purpose and audience separately; no eligibility inference from HTTP 200",
+    "TPC-004 live independent inventory/two-cycle gate remains open; no integration"
+  ]
+}

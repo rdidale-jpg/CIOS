@@ -1248,7 +1248,125 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_23": 68
+    "deep_partial_candidates_after_run_23": 68,
+    "wave7_run24": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 60,
+      "new_or_materially_extended_groups": 56,
+      "enterprise_new_or_materially_extended_groups": 44,
+      "industry_new_or_materially_extended_groups": 12,
+      "new_groups_by_strand": {
+        "ARM": 20,
+        "MS": 24,
+        "UKT": 12
+      },
+      "revalidation_only_groups": 0,
+      "held_only_groups": 4,
+      "source_manifest": {
+        "exact_revision_pairs": 81,
+        "evidence_linked_pairs": 77,
+        "previously_reported_exact_pairs": 1,
+        "new_exact_pairs_not_in_prior_reported_index": 80,
+        "current_bundled_exact_pairs": 1,
+        "same_literal_url_changed_digest_pairs": 5,
+        "within_slot_same_digest_different_url_pairs": 0,
+        "unresolved_aliases": 3,
+        "candidate_only": true
+      },
+      "capture_ledger": 108,
+      "retained_inventory": {
+        "verified_repository_paths": 225,
+        "main_paths": 191,
+        "pilot_paths": 21,
+        "calibration_paths": 13,
+        "prior_technology_observation_groups": 303,
+        "distinct_prior_technology_observation_group_ids": 303,
+        "wave05_primary_observation_groups": 150,
+        "run15_primary_observation_groups": 153,
+        "focus_linked_observation_group_ids": 126,
+        "wave05_retained_source_keys": 229,
+        "wave05_retained_unique_original_pairs": 228,
+        "wave05_retained_claim_rows": 306,
+        "wave05_retained_provider_rows": 80,
+        "wave05_retained_r2_relationship_rows": 105,
+        "wave05_retained_r2_offering_rows": 158,
+        "wave05_retained_foundation_programmes": 34,
+        "run15_retained_source_trace_rows": 657,
+        "run15_retained_prior_pairs": 338,
+        "run15_retained_claim_relationship_pointers": 667,
+        "run15_capture_attempts": 185,
+        "archival_distinct_pointer_records": 1760,
+        "archival_pointer_trace_count": 2445,
+        "prior_exact_source_pairs": 557,
+        "prior_reported_locator_digest_trace_keys": 574,
+        "failed_response_digest_only_keys": 17,
+        "incomplete_source_url_keys": 181,
+        "source_trace_occurrences": 2615,
+        "bundled_exact_state_count": {
+          "not_listed": 314,
+          "current": 243
+        },
+        "all_current_main_bundled_lifecycle_rows": {
+          "current": 301,
+          "superseded": 3
+        },
+        "p70_technology_source_rows": 150,
+        "p70_technology_existing_routes": 79,
+        "p70_technology_profile_role_records": 32,
+        "p72_historical_technology_routes": 79,
+        "retained_conditional_projection_rows": 310,
+        "retained_conditional_relationship_rows": 105,
+        "prior_field_gap_rows": 21,
+        "main_r2_literal_sources": 223,
+        "main_r2_literal_claims": 289,
+        "wave05_main_source_key_reconciliation": {
+          "exact_current_main_literal_source_key": 229
+        },
+        "focus_direct_record_counts": {
+          "arm_run15": 40,
+          "microsoft_run15": 40,
+          "arm_wave05_prefix": 6,
+          "microsoft_wave05_prefix": 7
+        },
+        "cross_context_or_linked_focus_note": "Focus-linked broad index includes related customer, regulator, partner and other-context groups, not additional direct candidate counts."
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "role_worklists": 9,
+      "local_candidate_pointers_not_denominator": 713,
+      "typed_index_counts": {
+        "ARM": {
+          "metric_rows": 271,
+          "distinct_local_pointers": 271,
+          "candidate_review": 185,
+          "retained_or_revalidation": 1,
+          "held_or_missing": 85
+        },
+        "MS": {
+          "metric_rows": 197,
+          "distinct_local_pointers": 197,
+          "candidate_review": 182,
+          "retained_or_revalidation": 15
+        },
+        "UKT": {
+          "metric_rows": 245,
+          "distinct_local_pointers": 245,
+          "candidate_review": 243,
+          "retained_or_revalidation": 2
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_24": 68
   },
   "waves": [
     {
@@ -6870,6 +6988,240 @@
             "R23-NG-20"
           ],
           "shared_scope_rule": "No profile addition; UK physical flow/role evidence separate from enterprise group or licensed scope. REPD label candidates no binding; D/E weights not GVA."
+        },
+        {
+          "run_index": 24,
+          "date": "2026-12-29",
+          "industry": "Technology",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 60,
+            "new_or_materially_extended_groups": 56,
+            "enterprise_new_or_materially_extended_groups": 44,
+            "industry_new_or_materially_extended_groups": 12,
+            "new_groups_by_strand": {
+              "ARM": 20,
+              "MS": 24,
+              "UKT": 12
+            },
+            "revalidation_only_groups": 0,
+            "held_only_groups": 4,
+            "source_manifest": {
+              "exact_revision_pairs": 81,
+              "evidence_linked_pairs": 77,
+              "previously_reported_exact_pairs": 1,
+              "new_exact_pairs_not_in_prior_reported_index": 80,
+              "current_bundled_exact_pairs": 1,
+              "same_literal_url_changed_digest_pairs": 5,
+              "within_slot_same_digest_different_url_pairs": 0,
+              "unresolved_aliases": 3,
+              "candidate_only": true
+            },
+            "capture_ledger": 108,
+            "retained_inventory": {
+              "verified_repository_paths": 225,
+              "main_paths": 191,
+              "pilot_paths": 21,
+              "calibration_paths": 13,
+              "prior_technology_observation_groups": 303,
+              "distinct_prior_technology_observation_group_ids": 303,
+              "wave05_primary_observation_groups": 150,
+              "run15_primary_observation_groups": 153,
+              "focus_linked_observation_group_ids": 126,
+              "wave05_retained_source_keys": 229,
+              "wave05_retained_unique_original_pairs": 228,
+              "wave05_retained_claim_rows": 306,
+              "wave05_retained_provider_rows": 80,
+              "wave05_retained_r2_relationship_rows": 105,
+              "wave05_retained_r2_offering_rows": 158,
+              "wave05_retained_foundation_programmes": 34,
+              "run15_retained_source_trace_rows": 657,
+              "run15_retained_prior_pairs": 338,
+              "run15_retained_claim_relationship_pointers": 667,
+              "run15_capture_attempts": 185,
+              "archival_distinct_pointer_records": 1760,
+              "archival_pointer_trace_count": 2445,
+              "prior_exact_source_pairs": 557,
+              "prior_reported_locator_digest_trace_keys": 574,
+              "failed_response_digest_only_keys": 17,
+              "incomplete_source_url_keys": 181,
+              "source_trace_occurrences": 2615,
+              "bundled_exact_state_count": {
+                "not_listed": 314,
+                "current": 243
+              },
+              "all_current_main_bundled_lifecycle_rows": {
+                "current": 301,
+                "superseded": 3
+              },
+              "p70_technology_source_rows": 150,
+              "p70_technology_existing_routes": 79,
+              "p70_technology_profile_role_records": 32,
+              "p72_historical_technology_routes": 79,
+              "retained_conditional_projection_rows": 310,
+              "retained_conditional_relationship_rows": 105,
+              "prior_field_gap_rows": 21,
+              "main_r2_literal_sources": 223,
+              "main_r2_literal_claims": 289,
+              "wave05_main_source_key_reconciliation": {
+                "exact_current_main_literal_source_key": 229
+              },
+              "focus_direct_record_counts": {
+                "arm_run15": 40,
+                "microsoft_run15": 40,
+                "arm_wave05_prefix": 6,
+                "microsoft_wave05_prefix": 7
+              },
+              "cross_context_or_linked_focus_note": "Focus-linked broad index includes related customer, regulator, partner and other-context groups, not additional direct candidate counts."
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "role_worklists": 9,
+            "local_candidate_pointers_not_denominator": 713,
+            "typed_index_counts": {
+              "ARM": {
+                "metric_rows": 271,
+                "distinct_local_pointers": 271,
+                "candidate_review": 185,
+                "retained_or_revalidation": 1,
+                "held_or_missing": 85
+              },
+              "MS": {
+                "metric_rows": 197,
+                "distinct_local_pointers": 197,
+                "candidate_review": 182,
+                "retained_or_revalidation": 15
+              },
+              "UKT": {
+                "metric_rows": 245,
+                "distinct_local_pointers": 245,
+                "candidate_review": 243,
+                "retained_or_revalidation": 2
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "Arm Holdings",
+              "existing_route_suffix": "/mundara/uk/technology/arm",
+              "maturity": "Existing deep partial research candidate, strengthened only; no independent accepted promotion or certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R24-ARM-01",
+                "R24-ARM-02",
+                "R24-ARM-03",
+                "R24-ARM-04",
+                "R24-ARM-05",
+                "R24-ARM-06",
+                "R24-ARM-07",
+                "R24-ARM-08",
+                "R24-ARM-09",
+                "R24-ARM-10",
+                "R24-ARM-11",
+                "R24-ARM-12",
+                "R24-ARM-13",
+                "R24-ARM-14",
+                "R24-ARM-15",
+                "R24-ARM-16",
+                "R24-ARM-17",
+                "R24-ARM-18",
+                "R24-ARM-19",
+                "R24-ARM-20",
+                "R24-ARM-21",
+                "R24-ARM-22",
+                "R24-ARM-23"
+              ],
+              "field_matrix": "2026-12-29-run-24-technology-certification-field-gap-matrix.json",
+              "family_review": "2026-12-29-run-24-technology-certification-requirements-crosswalk.json"
+            },
+            {
+              "name": "Microsoft",
+              "existing_route_suffix": "/mundara/uk/technology/microsoft",
+              "maturity": "Existing deep partial research candidate, strengthened only; no independent accepted promotion or certification",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R24-MS-01",
+                "R24-MS-02",
+                "R24-MS-03",
+                "R24-MS-04",
+                "R24-MS-05",
+                "R24-MS-06",
+                "R24-MS-07",
+                "R24-MS-08",
+                "R24-MS-09",
+                "R24-MS-10",
+                "R24-MS-11",
+                "R24-MS-12",
+                "R24-MS-13",
+                "R24-MS-14",
+                "R24-MS-15",
+                "R24-MS-16",
+                "R24-MS-17",
+                "R24-MS-18",
+                "R24-MS-19",
+                "R24-MS-20",
+                "R24-MS-21",
+                "R24-MS-22",
+                "R24-MS-23",
+                "R24-MS-24"
+              ],
+              "field_matrix": "2026-12-29-run-24-technology-certification-field-gap-matrix.json",
+              "family_review": "2026-12-29-run-24-technology-certification-requirements-crosswalk.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R24-UKT-01",
+            "R24-UKT-02",
+            "R24-UKT-03",
+            "R24-UKT-04",
+            "R24-UKT-05",
+            "R24-UKT-06",
+            "R24-UKT-07",
+            "R24-UKT-08",
+            "R24-UKT-09",
+            "R24-UKT-10",
+            "R24-UKT-11",
+            "R24-UKT-12",
+            "R24-UKT-13"
+          ],
+          "artifacts": [
+            "2026-12-29-run-24-technology-certification-arm-observations.json",
+            "2026-12-29-run-24-technology-certification-authority-manifest.json",
+            "2026-12-29-run-24-technology-certification-candidate-QA.json",
+            "2026-12-29-run-24-technology-certification-capture-attempt-ledger.json",
+            "2026-12-29-run-24-technology-certification-deduplicated-delta.json",
+            "2026-12-29-run-24-technology-certification-economic-experience-handoff.json",
+            "2026-12-29-run-24-technology-certification-field-gap-matrix.json",
+            "2026-12-29-run-24-technology-certification-handover.md",
+            "2026-12-29-run-24-technology-certification-industry-observations.json",
+            "2026-12-29-run-24-technology-certification-microsoft-observations.json",
+            "2026-12-29-run-24-technology-certification-requirements-crosswalk.json",
+            "2026-12-29-run-24-technology-certification-retained-inventory.json",
+            "2026-12-29-run-24-technology-certification-retained-pairs.json",
+            "2026-12-29-run-24-technology-certification-retained-pointers.json",
+            "2026-12-29-run-24-technology-certification-source-manifest.json",
+            "2026-12-29-run-24-technology-certification-typed-candidate-index.json"
+          ],
+          "next": "05:00 Europe/London Telecommunications: inspect exact latest main/#829/#809 and actual prior status; prioritize BT and VodafoneThree (or existing canonical candidate supported by register), distinct from earlier evidence. Technology returns 10:00: Arm Limited clean statutory revision/access and consolidation bridge, verified licensing/supplier legal terms and AGI actual shipment, internal estate/leadership; Microsoft UK Ltd and Ireland signed accounts/control/country revenue scope, exact customer and infrastructure service operation and terms, current controls and UK workload evidence. Industry resolve ONS IDBR payroll note, APS alternative source/current interim, technology role participant population and exact source review. No integration/deployment.",
+          "held_ids": [
+            "R24-ARM-21",
+            "R24-ARM-22",
+            "R24-ARM-23",
+            "R24-UKT-13"
+          ],
+          "revalidation_ids": [],
+          "shared_scope_rule": "No new profile names; UK Digital Sector official SIC, role perimeter, job, business/site and R&D scopes distinct from corporate group/legal/market customer and economic GVA/weights."
         }
       ]
     }
@@ -6878,9 +7230,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 23,
+  "run_index": 24,
   "latest_verified_main": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
-  "branch_expected_parent": "9caf9b980e8e7190dce826b29547fcd3749a3d93",
+  "branch_expected_parent": "0b9034bbee8d318e2479cca2a5af758fa3e230c8",
   "run_history": [
     {
       "run_index": 1,
@@ -7157,6 +7509,19 @@
       "prior_run_status": "Previous 02:00 run completed 02:27:33.027545 UTC. Current 03:00 only in progress at start. Expected-head lease and no concurrent writes required.",
       "capture_ledger": "2026-12-29-run-23-energy-certification-capture-attempt-ledger.json",
       "allocation_index": 3
+    },
+    {
+      "run_index": 24,
+      "date": "2026-12-29",
+      "wave": 7,
+      "kind": "04:00 scheduled hourly opportunity; Technology certification-led depth Arm/Microsoft and whole-industry business/workforce scope",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "0b9034bbee8d318e2479cca2a5af758fa3e230c8",
+      "main_verified": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "Previous 03:00 run completed 03:20:33.716652 UTC. Current 04:00 only in progress at start; exact lease and no concurrent writes required.",
+      "capture_ledger": "2026-12-29-run-24-technology-certification-capture-attempt-ledger.json",
+      "allocation_index": 4
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -7241,9 +7606,18 @@
         "allocated_sector": "Energy & Utilities",
         "research_run_index": 23,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-29T03:20:33.716652+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing National Grid and SSE plus distinct Energy & Utilities industry scope/population, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-29T04:00:00+00:00",
+        "allocated_sector": "Technology",
+        "research_run_index": 24,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing Arm and Microsoft plus distinct Technology industry scope/population, no certificate"
       }
     ],
     "table": [
@@ -7290,12 +7664,12 @@
       {
         "industry": "Technology",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 0,
-        "candidate_delivered_in_slot": 0,
+        "planned_due_as_of_current_slot": 1,
+        "candidate_delivered_in_slot": 1,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 20
+        "future_planned": 19
       },
       {
         "industry": "Telecommunications",
