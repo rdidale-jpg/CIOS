@@ -1,0 +1,135 @@
+{
+  "main": "00fc830375dddd464a96946c6c344573afe9323d",
+  "dot": "d4746d1d09a5a1962182a0efb722261c46e06e1b",
+  "scope": "isolated fixture only; no live canonical state read or written",
+  "authority": "tests.flora_security_fixtures.fixture_context; no production authentication or Source approval",
+  "results": [
+    {
+      "entity": "NatWest Group plc",
+      "proposed_owner": "natwest-group-plc",
+      "public_route": "/mundara/uk/banking/natwest",
+      "archive_sha256": "d5a34dfa1c22014d7db1a0279745ec28c2926f55a481df6c03a8d2589f10e308",
+      "current_bundled_source": false,
+      "real_disposition": "hold: effective Source/claim/Financial/subject and workspace owner decisions absent",
+      "fixture_only": true,
+      "staged": 4,
+      "real_plan_mutations": 0,
+      "wrong_scope_denied": true,
+      "rollback_passed": true,
+      "new_package_exact_mapping_no_mutations": true,
+      "evidence_withdrawal_blocks_reprojection_but_existing_model_remains_trusted": true,
+      "explicit_observation_retirement_retains_history": true,
+      "same_scope_same_period_numeric_conflict_preserved_original": true,
+      "explicit_supersession_preserved_prior_observation": true,
+      "fixture_mutations": 4,
+      "model_attributes_before": 0,
+      "model_attributes_after": 2,
+      "model_projection": "complete",
+      "same_approval_replay": "repeat_no_change",
+      "model_bytes_unchanged": true,
+      "existing_factual_twin_workspace_rendered": true,
+      "native_public_groe_rendered": false,
+      "projection_results": [
+        {
+          "observation_id": "OBS-706D5416AC5B1BF6",
+          "enterprise_id": "natwest-group-plc",
+          "affected_attribute": "financial_performance.metrics.operating_profit.2026-01-01_to_2026-09-30.actual",
+          "status": "applied",
+          "action": "created"
+        },
+        {
+          "observation_id": "OBS-68517613E9AE348E",
+          "enterprise_id": "natwest-group-plc",
+          "affected_attribute": "financial_performance.metrics.operating_profit.2025-01-01_to_2025-09-30.actual",
+          "status": "applied",
+          "action": "created"
+        }
+      ]
+    },
+    {
+      "entity": "British Airways (IAG operating company)",
+      "proposed_owner": "british-airways-iag-operating-company",
+      "public_route": "/mundara/uk/aviation/british-airways",
+      "archive_sha256": "17d6e6d60070e36f4de77601fe88ed278fd645d17bbcc6830796a9c17a6c0beb",
+      "current_bundled_source": false,
+      "real_disposition": "hold: effective Source/claim/Financial/subject and workspace owner decisions absent",
+      "fixture_only": true,
+      "staged": 4,
+      "real_plan_mutations": 0,
+      "wrong_scope_denied": true,
+      "rollback_passed": true,
+      "new_package_exact_mapping_no_mutations": true,
+      "evidence_withdrawal_blocks_reprojection_but_existing_model_remains_trusted": true,
+      "explicit_observation_retirement_retains_history": true,
+      "same_scope_same_period_numeric_conflict_preserved_original": true,
+      "explicit_supersession_preserved_prior_observation": true,
+      "fixture_mutations": 4,
+      "model_attributes_before": 0,
+      "model_attributes_after": 2,
+      "model_projection": "complete",
+      "same_approval_replay": "repeat_no_change",
+      "model_bytes_unchanged": true,
+      "existing_factual_twin_workspace_rendered": true,
+      "native_public_groe_rendered": false,
+      "projection_results": [
+        {
+          "observation_id": "OBS-80EA6FCEDAD18F47",
+          "enterprise_id": "british-airways-iag-operating-company",
+          "affected_attribute": "financial_performance.metrics.operating_profit_pre_exceptional.2026-01-01_to_2026-09-30.actual",
+          "status": "applied",
+          "action": "created"
+        },
+        {
+          "observation_id": "OBS-F8A7EB22400888ED",
+          "enterprise_id": "british-airways-iag-operating-company",
+          "affected_attribute": "financial_performance.metrics.operating_profit_pre_exceptional.2025-01-01_to_2025-09-30.actual",
+          "status": "applied",
+          "action": "created"
+        }
+      ]
+    },
+    {
+      "entity": "NATS Holdings Limited consolidated group",
+      "proposed_owner": "nats-holdings-limited",
+      "public_route": "/mundara/uk/aviation/nats",
+      "archive_sha256": "79513fa58e0679ca01e425e688a596840df2e94a8ea2d0e7c70c0f5c3478c962",
+      "current_bundled_source": false,
+      "real_disposition": "hold: effective Source/claim/Financial/subject and workspace owner decisions absent",
+      "fixture_only": true,
+      "staged": 4,
+      "real_plan_mutations": 0,
+      "wrong_scope_denied": true,
+      "rollback_passed": true,
+      "new_package_exact_mapping_no_mutations": true,
+      "evidence_withdrawal_blocks_reprojection_but_existing_model_remains_trusted": true,
+      "explicit_observation_retirement_retains_history": true,
+      "same_scope_same_period_numeric_conflict_preserved_original": true,
+      "explicit_supersession_preserved_prior_observation": true,
+      "fixture_mutations": 4,
+      "model_attributes_before": 0,
+      "model_attributes_after": 2,
+      "model_projection": "complete",
+      "same_approval_replay": "repeat_no_change",
+      "model_bytes_unchanged": true,
+      "existing_factual_twin_workspace_rendered": true,
+      "native_public_groe_rendered": false,
+      "projection_results": [
+        {
+          "observation_id": "OBS-B7FEFADA670E4312",
+          "enterprise_id": "nats-holdings-limited",
+          "affected_attribute": "financial_performance.metrics.revenue.2024-04-01_to_2025-03-31.actual",
+          "status": "applied",
+          "action": "created"
+        },
+        {
+          "observation_id": "OBS-B42E2D24455E6CB3",
+          "enterprise_id": "nats-holdings-limited",
+          "affected_attribute": "financial_performance.metrics.revenue.2025-04-01_to_2026-03-31.actual",
+          "status": "applied",
+          "action": "created"
+        }
+      ]
+    }
+  ],
+  "new_production_claims": 0
+}
