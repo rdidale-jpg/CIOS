@@ -18,6 +18,15 @@ from tools.research.tpc002_fixture import archive, canonical, sha
 
 ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / 'docs/flora-runtime/groe-li1/calibration-input.json'
+# Exact, equivalent phrasing for this isolated fixture's typed metrics only.
+# The original reported terminology, revision and locator remain in lineage.
+# Do not transform arbitrary input or use this as a production admission rule.
+_FIXTURE_LABELS = {
+    ('profit_before_tax', 'statutory profit before tax'): 'statutory pre-tax profit',
+    ('group_headline_pbt', 'headline profit before tax'): 'headline pre-tax profit',
+    ('holidays_revenue_net', 'external holidays revenue'): 'external holidays revenue',
+    ('group_underlying_nii', 'group underlying net interest income'): 'group underlying net interest income',
+}
 
 
 def git_blob(path):
@@ -46,13 +55,19 @@ def records_for(pack, atom, owner):
     from cios.applications.flora.memory.models import stable_observation_fingerprint, stable_observation_id
     source = atom['source']; start, end = atom['start'], atom['end']; amount = atom['amount_gbp_million']
     attr = f"financial_performance.metrics.{atom['metric']}.{start}_to_{end}.actual"
-    statement = f"{atom['subject']} reported {atom['reported_label']} £{amount}m for the period ended {end}."
+    reported_label = atom['reported_label']
+    try:
+        fixture_label = _FIXTURE_LABELS[(atom['metric'], reported_label)]
+    except KeyError as exc:
+        raise ValueError('Unreviewed calibration metric or source label') from exc
+    statement = f"{atom['subject']} reported {fixture_label} £{amount}m for the period ended {end}."
     oid_fp = stable_observation_fingerprint(owner, 'financial_metric_reported', statement, attr, end)
     oid = stable_observation_id(oid_fp)
     eid = 'EVID-LI1-' + sha(canonical([owner, atom['scope'], atom['basis'], attr, source['url'], source['sha256'], atom['locator'], amount]))[:24].upper()
     lineage = {'dot_checkpoint':pack['dot'], 'dot_file':atom['dot_file'], 'dot_group_id':atom['dot_group'],
                'dot_group_sha256':atom['dot_group_sha256'], 'source_url':source['url'], 'source_revision':source['sha256'],
-               'source_locator':atom['locator'], 'publisher':source['publisher'], 'published':source['published'],
+               'source_locator':atom['locator'], 'source_reported_label':reported_label,
+               'publisher':source['publisher'], 'published':source['published'],
                'retrieved_at':source['retrieved'], 'scope':atom['scope'], 'basis':atom['basis'],
                'period_start':start, 'period_end':end, 'measurement_state':'actual',
                'decision':'pending actual independent Source, identity and Financial review', 'production_authority':False,

@@ -112,3 +112,39 @@ The exact successor check is now registered after owner approval;
 all required hosted workflows and the R1 receipt must pass for this exact
 candidate. Record terminal results; don't mark ready, merge or deploy
 without the separate exact-candidate release decision and established gates.
+
+## Hosted blocker and bounded recovery (29 December 2026)
+
+Exact first hosted candidate `531f107d3483366854380e9ac57e36424df555a6`
+against the unchanged main `f4785d02e8fc2ae8e4cd70df4c0c6cb0841b3176`
+finished 16/18 workflows green, including BIE-2, BIE-3, FIG-1, G1,
+FLORA validation and security. Economics living job 162350739291
+(878 passed, 4 failed) rejected the protected Blueprint atomicity change;
+Economics aggregate and R1 consequently failed. Preserve the failed
+candidate and its hosted receipts. No release authority from that result.
+
+Restore blueprint_import/atomicity.py byte-for-byte to existing main
+(Git blob `3db73ac4304fd31c97272192d497af08e8185e03`). No new guard or
+exception for that owner. All four failed historical scope checks remain
+unchanged. Their protected path diffs are empty against the historical
+cuts. The isolated test harness alone uses a finite allowlist of exact
+metric/source-label pairs: statutory/headline profit before tax becomes
+statutory/headline pre-tax profit in synthetic observations. Original
+source wording, locator, revision, entity/scope, basis, value, currency,
+period and measurement state remain pinned. The original label is
+explicitly retained in fixture lineage. Unknown metric/label pairs are
+rejected, not rewritten. Raw before/after claims are still subject to
+the literal protected validator. Its existing from/to tokenization
+does not reject every transition with a currency symbol; this is not a
+general atomicity fix and no production normalization is enabled.
+Uncertain or non-atomic production claims remain for owner review.
+The historical input and receipt documents remain untouched.
+
+The exact, previously approved memory service and projection dependency
+digests, F2 route, snapshot, source boundaries and all historical tests
+remain unchanged. No new owner authority is requested. Local financial,
+fixture, review, owner-only Atlas and native public regression checks:
+24 passed, 26 subtests passed. All four exact historical tests that
+failed in Economics living passed locally unchanged (164.99 seconds).
+Require fresh full hosted validation for the corrected head and separate R1 release decision; do not reuse the
+failed receipt or count previous runs as current success.

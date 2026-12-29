@@ -11,14 +11,7 @@ SEMICOLON_OR_COLON = re.compile(r"[;:]")
 MULTI_FACT = re.compile(r"\b(and|while|but|because|therefore)\b", re.I)
 SPECULATIVE = re.compile(r"\b(may|might|could|possibly|probably|likely|appears to|suggests|indicates|uncertain|contradicts|contradiction)\b", re.I)
 RECOMMEND = re.compile(r"\b(should|recommend|recommended|next action|must engage|proposal|pitch|sell|pursue)\b", re.I)
-BEFORE_AFTER = re.compile(r"\b(?:before|after|prior state|current state)\b|\bfrom\s+.+?\s+to\s+", re.I)
-
-ACCOUNTING_LABEL = re.compile(r"\bprofit (?:before|after) tax\b", re.I)
-
-def _has_temporal_transition(text: str) -> bool:
-    # Accounting metric names are not temporal transitions. Preserve all
-    # other atomicity checks, including genuine before/after language.
-    return bool(BEFORE_AFTER.search(ACCOUNTING_LABEL.sub("profit tax", text)))
+BEFORE_AFTER = re.compile(r"\b(before|after|prior state|current state|from .+ to )\b", re.I)
 
 @dataclass(frozen=True)
 class AtomicityFinding:
@@ -39,7 +32,7 @@ def validate_atomic_statement(statement: Any) -> AtomicityFinding:
         return AtomicityFinding(False, "uncertainty or contradiction language belongs outside canonical Observation statements", False)
     if RECOMMEND.search(text):
         return AtomicityFinding(False, "recommendation language belongs outside canonical Observation statements", False)
-    if _has_temporal_transition(text):
+    if BEFORE_AFTER.search(text):
         return AtomicityFinding(False, "before/after state is bundled into one statement", False)
     if SEMICOLON_OR_COLON.search(text):
         return AtomicityFinding(False, "semicolon- or colon-separated assertions are not atomic", _can_split(text))
@@ -56,7 +49,7 @@ def split_atomic_statements(statement: Any) -> tuple[str, ...]:
     text = normalise_statement(statement)
     if not text:
         return ()
-    if SPECULATIVE.search(text) or RECOMMEND.search(text) or _has_temporal_transition(text):
+    if SPECULATIVE.search(text) or RECOMMEND.search(text) or BEFORE_AFTER.search(text):
         return ()
     # Only split explicit assertion delimiters. Do not split causal/conjunction prose.
     if ";" not in text:
