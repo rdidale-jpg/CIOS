@@ -400,3 +400,12 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 00–21 scheduler completed; 22 candidate delivery only upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 23:00 Telecommunications; Technology returns 04:00 on 30 December.
 
 - Prepublication main independently refreshed at `ba539318f4cc78c6973e9697f80811382483714a` (new LI-6 engineering; no accepted research-authority changes, existing Source controls unchanged, production activation HOLD). Existing branch parent and scope unchanged; see exact authority manifest. No integration operation performed.
+
+
+### Run 43 · 29 December 2026 · 23:00 Europe/London · Telecommunications
+
+[Executive handover](2026-12-29-run-43-telecommunications-certification-handover.md) · [Source manifest](2026-12-29-run-43-telecommunications-certification-source-manifest.json) · [Candidate delta](2026-12-29-run-43-telecommunications-certification-deduplicated-delta.json) · [Requirements and field gap matrix](2026-12-29-run-43-telecommunications-certification-requirements-and-field-gap-matrix.json) · [Retained inventory](2026-12-29-run-43-telecommunications-certification-retained-inventory.json) · [P6.1/P6.2 research handoff](2026-12-29-run-43-telecommunications-certification-economic-experience-handoff.json)
+
+- 38 group records: 38 materially new/revised/extended candidate groups; 0 revalidation-only; 0 held-only. Existing VodafoneThree and CityFibre deep partial revisited, no distinct-profile increment or promotion. 55 nonheld exact URL/digest pairs; 585 retained pairs and 581 earlier groups reconciled.
+- Industry: independent ADR, 2026 access and compensation mechanisms, membership and definition breaks, three CISAS annual periods, eight quarterly scheme-specific decision windows; malformed CO billing value and compliance-rate contradiction held. No UK GVA or SIC assignment from case events, rates, global/group or programme measures. Exact main `ba539318f4cc78c6973e9697f80811382483714a`, expected parent `c91a40777829df1944bb2fb27a78026745f043e6`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`.
+- 00–22 scheduler completed; 23 candidate delivery upon verified lease. No certification, Source admission, model/served acceptance or integration. Next 30 Dec 00:00 Banking; Telecom returns 30 Dec 05:00.
