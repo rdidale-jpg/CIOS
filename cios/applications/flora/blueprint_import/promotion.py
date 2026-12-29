@@ -107,6 +107,9 @@ class CanonicalPromotionApproval:
     superseded: bool = False
     twin_identity_fingerprint: str = ''
     candidate_fingerprint: str = ''
+    # Policy approvals are not human approvals; the human executor cannot use them.
+    approval_kind: str = 'human'
+    standing_policy_ref: str = ''
     def to_dict(self):
         d=asdict(self); d["approved_expected_effects"]=list(self.approved_expected_effects); d["unresolved_warnings_accepted"]=list(self.unresolved_warnings_accepted); return d
 
@@ -249,8 +252,29 @@ class CanonicalPromotionService:
         plan=self._load_plan(import_run_id, a.approved_plan_id); package=self.registry.get(a.package_ref)
         if not package or not can_execute_blueprint_promotion(headers, package.identity.enterprise_id):
             raise BlueprintPromotionError("Actor is not authorised to execute Blueprint canonical promotion")
+        if a.approval_kind != 'human':
+            raise BlueprintPromotionError('Policy approval requires its dedicated verified executor')
         self._assert_still_valid(a, plan, package.package_sha256)
         self._assert_target_ownership(import_run_id, plan, headers)
+        return self._execute_authorized_plan(import_run_id,a,plan,package,actor,headers)
+
+    def _execute_authorized_plan(self, import_run_id, a, plan, package, actor, headers):
+        # Shared existing atomic execution only after an independently
+        # verified human or standing-policy boundary. No caller flags confer
+        # authority. Policy context is checked again inside the transaction.
+        automated = a.approval_kind == 'standing_factual_policy'
+        if automated:
+            from .automatic_promotion import require_active_policy_execution
+            require_active_policy_execution(import_run_id,a,plan,package,actor)
+        else:
+            if a.approval_kind != 'human' or not authenticated_flora_user(headers) or actor != authenticated_flora_user(headers) or not can_execute_blueprint_promotion(headers,package.identity.enterprise_id):
+                raise BlueprintPromotionError('Executor does not match verified authority')
+            self._assert_target_ownership(import_run_id,plan,headers)
+        if (self.repo.load_approval(import_run_id,a.approval_id)!=a
+                or self._load_plan(import_run_id,a.approved_plan_id)!=plan
+                or self.registry.get(a.package_ref)!=package):
+            raise BlueprintPromotionError('Exact persisted approval or plan unavailable')
+        self._assert_still_valid(a, plan, package.package_sha256)
         from .twin_governance import project_twin_identity
         if a.twin_identity_fingerprint and a.twin_identity_fingerprint!=_fp(project_twin_identity(package).to_dict()):
             raise BlueprintPromotionError('Governed Twin identity changed after approval')
@@ -259,7 +283,7 @@ class CanonicalPromotionService:
                  for e in plan["effects"] if e["record_class"]=="observation" and e["effect_type"] in {"create","update"}}
         from .lifecycle import ImportLifecycleService,TwinImportLifecycleService
         lifecycle=ImportLifecycleService();releases=TwinImportLifecycleService()
-        previous_release=releases.current_release(package)
+        previous_release=None if automated else releases.current_release(package)
         paths=self._canonical_paths()+[self.models.path_for(target) for target in targets]+[self.ledger.path,lifecycle.path(import_run_id)]
         if previous_release: paths.append(lifecycle.path(previous_release.import_run_id))
         if any(Path(str(path)+".bpi_backup").exists() for path in paths):
@@ -308,7 +332,15 @@ class CanonicalPromotionService:
             result=CanonicalPromotionResult("1.0",eid,a.approved_plan_id,a.approval_id,actor,started,utc_now(),
                 tuple(created),tuple(updated),tuple(mapped),tuple(unchanged),tuple(skipped),tuple(blocked),(),
                 a.approved_expected_mutation_count,actual,"not_required","succeeded",model_projection_status=projection_status,model_projection_results=tuple(projections))
-            lifecycle.mark_promoted(import_run_id,actor,actual,eid)
+            if automated:
+                # A factual increment is accepted history, not a replacement
+                # of the current whole-Twin Blueprint release.
+                if projection_status != 'complete':
+                    raise BlueprintPromotionError('Incomplete automatic model projection')
+                require_active_policy_execution(import_run_id,a,plan,package,actor,after_write=True)
+                lifecycle.mark_factual_increment(import_run_id,actor,actual,eid)
+            else:
+                lifecycle.mark_promoted(import_run_id,actor,actual,eid)
             if previous_release: lifecycle.mark_superseded(previous_release.import_run_id,actor,import_run_id,eid)
             # Receipt and audit errors are promotion errors, not successful
             # reconciliation. Keep these inside the compensated operation.

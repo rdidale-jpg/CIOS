@@ -82,6 +82,11 @@ class DryRunPlanningService:
         package = self.registry.get(str(candidates[0]["source_package_ref"]))
         if not package or not can_review_blueprint_candidate(headers, package.identity.enterprise_id, package.workspace_id):
             raise BlueprintReviewError("Actor is not authorised to run Blueprint dry-run planning")
+        return self._create_scoped_plan(import_run_id,actor,headers,package,candidates)
+
+    def _create_scoped_plan(self, import_run_id, actor, headers, package, candidates):
+        # Shared existing effect planner. Automated callers must establish
+        # exact scope and fact-only eligibility before invoking this helper.
         decisions = self.reviews.latest_by_candidate(import_run_id)
         mappings = {m["candidate_id"]: m for m in self.mappings.list(import_run_id)}
         effects = tuple(self._effect(c, decisions.get(c["candidate_record_id"]), mappings.get(c["candidate_record_id"])) for c in candidates)

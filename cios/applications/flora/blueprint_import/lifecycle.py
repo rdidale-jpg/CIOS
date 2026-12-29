@@ -72,6 +72,17 @@ class ImportLifecycleService:
                         prior_lifecycle_state=self.get(run_id).to_dict())
         atomic_write_json(self.path(run_id),row.to_dict()); return row
 
+    def mark_factual_increment(self,run_id,actor,writes,execution_id):
+        """Accepted append-only delta; never supersede a whole-Twin baseline."""
+        self.assert_active(run_id)
+        row=ImportLifecycle(run_id,"promoted",utc_now(),actor,"history",
+                            "Governed factual increment; existing current Twin release preserved.",
+                            writes,False,"")
+        row=replace(row,acceptance_execution_id=execution_id,acceptance_run_id=run_id,
+                    prior_lifecycle_state=self.get(run_id).to_dict())
+        atomic_write_json(self.path(run_id),row.to_dict())
+        return row
+
     def mark_superseded(self, run_id, actor, replacement_run_id, execution_id=""):
         old = self.get(run_id)
         if old.state != "promoted": raise ValueError("Only a promoted release can be superseded.")
