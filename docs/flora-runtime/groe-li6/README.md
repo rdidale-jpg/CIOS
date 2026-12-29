@@ -138,3 +138,42 @@ delivery module. Historical cuts, prior exact hashes, unchanged canonical
 promotion, planning, lifecycle and comparator scope remain. Mixed or
 unreviewed byte changes fail. Existing R1 gates and fresh hosted checks
 are mandatory before merge/deploy; code approval is not activation approval.
+
+## Native owner activation and machine submission (LI-6 extension)
+
+Owner-requested bounded extension: Profile → Intelligence Integration opens
+`/mundara/integration-control` for an existing verified owner only. A managed
+owner's recent authentication, CSRF, exact existing resource grant and
+displayed proposal digest are mandatory for activation. The proposal shows
+the enterprise, measurement axes, exact Source decision revision prefixes,
+expiry and atom cap. A pending signed proposal alone confers no promotion
+authority. The owner can pause, resume or revoke; recurring mode becomes
+available only after first append and exact no-change replay. Cadence is a
+minimum per-policy delivery interval, not a scheduler. The console reports
+aggregate outcomes and never exposes machine credentials.
+
+`POST /operations/integration/deliver` is the only new machine route, with
+one bounded JSON body and one complete group, no browser credentials or
+ambient session, and independent pinned Ed25519 review and Source signatures.
+An independently reviewed finite standing-policy offer can be submitted
+within the same packet; future submissions need exact active policy and
+owner/twin/axis binding plus independently current staging and canonical
+Source decisions. A request-local private temporary inbox reuses existing
+handoff and Source validation. The canonical promotion owner, existing
+approval path and protected Blueprint promotion/planning/lifecycle are
+unchanged. No generic command execution, public private-data read, new ACL,
+Source registry writes or credential export. The transport refuses mixed,
+unapproved or expired inputs and returns aggregate outcomes only. Existing
+browser routes still use their original gates. The compatibility verifier
+accepts only the exact new route and transport byte cuts; earlier pins remain
+unchanged.
+
+Production must independently establish the two issuer identities and trust
+pins, real current Source approval, exact target identity and existing
+rights, and complete eligible groups. No signing keys are created for live
+use by this extension, no production activation is performed, and no
+research/integration automation schedule is changed. An independent trusted
+submitter must deliver actual batches. Cross-group priority belongs to the
+upstream reviewed queue; native requests accept one signed group, not an
+arbitrary unreviewed queue. Local tests use synthetic isolated authorities
+for Lloyds and easyJet, not production admission or Source-rights evidence.

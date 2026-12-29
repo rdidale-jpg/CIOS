@@ -402,6 +402,8 @@ def p72_brand_predecessor(root, path, current):
 
 
 def mundara_predecessor(root, path, current):
+    from .groe_li6_control_evolution import predecessor as li6_native_predecessor
+    current = li6_native_predecessor(path, current)
     current = p72_brand_predecessor(root, path, current)
     current = atlas_predecessor(root, path, current)
     # P5.7.1 adds precisely the guarded, non-HTTP Source delivery startup call.

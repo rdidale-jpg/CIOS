@@ -73,7 +73,9 @@ def assert_promotion_owner_evolution(root,path,expected):
         # Historical handoff must not be combined with the new adapter.
         accepted={**accepted,HANDOFF:DIRECTORY_AFTER[HANDOFF]}
     else:
-        accepted={**CURRENT_COMPANIONS,**LI6_DELIVERY_COMPANIONS}
+        # Exact historical transport remains valid only without the new control.
+        delivery_pins = NATIVE_DELIVERY_COMPANIONS if (root/CONTROL).exists() else LI6_DELIVERY_COMPANIONS
+        accepted={**CURRENT_COMPANIONS,**delivery_pins}
     for dependency,expected_sha in accepted.items():
         target=root/dependency
         assert target.is_file() and not target.is_symlink() and not target.stat().st_mode&0o111,'Unreviewed LI-5 companion: '+dependency
@@ -107,6 +109,12 @@ CURRENT_COMPANIONS={**COMPANIONS,AUTOMATIC:'89b2137572f7c184fab9fbea911e5d41e9db
 LI6_DELIVERY_COMPANIONS={
     HANDOFF:'14bdccd4d65097d4198de603edf1a7655aa1e2a0a6b389c0e8cb3f338cf7f885',
     DELIVERY:'d9128a812fdf6cc568cef3f5af459166861ea2f794d13f2527793a4ad81a950f',
+}
+CONTROL='cios/applications/flora/integration_control.py'
+NATIVE_DELIVERY_COMPANIONS={
+    **LI6_DELIVERY_COMPANIONS,
+    DELIVERY:'ebe7731d7de18c77e8ff75c11da027099f378fef511e2d5b15f85e29b66a4e28',
+    CONTROL:'7b29919458872c04cf1ac33e3734ea27cde851ed059bb77a5e3859e003bcf0e4',
 }
 CURRENT_DIRECTORY_AFTER={**DIRECTORY_AFTER,**CURRENT_COMPANIONS,HANDOFF:LI6_DELIVERY_COMPANIONS[HANDOFF]}
 
