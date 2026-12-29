@@ -101,6 +101,12 @@ def assert_owner_compatible(root,path,expected):
         from tools.research.groe_li2_owner_evolution import assert_memory_owner_evolution
         assert_memory_owner_evolution(root, path, expected)
         return
+    if path=='cios/applications/flora/blueprint_import/promotion.py':
+        # LI-5: exact owner-approved successor, preserving all historical
+        # bytes and the other owner contracts. Not a runtime or release grant.
+        from tools.research.groe_li5_owner_evolution import assert_promotion_owner_evolution
+        assert_promotion_owner_evolution(root,path,expected)
+        return
     if path=='cios/applications/flora/security_store.py':
         from tools.research.auth1_quality import assert_store_evolution
         assert_store_evolution(root,path,expected)

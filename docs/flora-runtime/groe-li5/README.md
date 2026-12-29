@@ -120,3 +120,45 @@ regression suite before any merge/release. Adding the tests to the existing
 commercial workflow does not authorise activation. Do not modify the
 research PR, deployed configuration, Source registry/lifecycle, existing
 ACLs, private canonical data or baseline expectations.
+
+## 29 December — exact owner evolution and activation engineering
+
+The first hosted candidate `1472a2d4a04693bbdd53d68cb31bdc9383781759`
+was blocked by the BIE-2/3 and FIG-1 historical protected-owner contract; R1 correctly
+refused. Rob specifically approved the exact bounded Blueprint owner
+evolution in that reviewed head, only for fresh testing, not actual Source
+rights, identity grants or live release. The original historical manifests,
+predecessors and failure/skip comparators remain unchanged. The new exact
+compatibility verifier checks the original promotion owner, the reviewed
+successor and all three exact companion hashes. Its structural check
+reassembles the original human execution sequence, preserving the previous
+transaction and all other statements. An unknown predecessor, successor or
+companion is rejected. The failed hosted receipt is not reusable.
+
+The subsequent candidate also contains two distinct offline/private
+activation components, not live operations:
+
+- `integration_policy_operator`: exact prospective plan against existing
+  owner/principal/membership/ACL, expected root and quiesced operational
+  attestation; explicit schema migration and grant apply only after the
+  independent operator decision and exact plan digest; one-time private
+  credential delivery, hash-only authority record, audit and exact
+  revocation. No automatic migration or human-role creation. Tests apply
+  to isolated temporary stores only. Do not execute on the production
+  store without separate activation authority and approved mechanism.
+- `blueprint_import.integration_handoff`: internal machine-stage operation
+  uses an independently resolved exact immutable reviewed candidate group
+  and Source staging-use decision, then calls the existing Blueprint registry
+  and validator (no human impersonation). Exact group, claims, revision,
+  archive, owner and staging authority are rechecked, with rollback, then
+  the separate canonical gate runs. An eligible staged candidate that holds
+  at the canonical gate remains available for existing exception review.
+  Replay is no-change. No external archive, identity or approval payload is
+  trusted. The actual transport/Source adapter has not been connected and
+  returns no decision.
+
+The earlier descriptions of test-only schema and manual staging describe
+the first candidate, not these newly tested offline/private components.
+The two independent live adapters, actual Source decisions, reviewed
+target identities, operational provisioning and owner-scoped live proof
+remain HOLD. No new schedule is commissioned. See [activation worklist](activation-worklist.md).
