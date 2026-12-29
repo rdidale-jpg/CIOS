@@ -8,6 +8,7 @@ from pathlib import Path
 
 from . import mundara_banking_research as banking, mundara_public_evidence as additional, mundara_r2 as r2
 from . import mundara_ie1 as ie1, mundara_p59_evidence as p59, mundara_p510_evidence as p510
+from . import mundara_li1_evidence as li1
 from .research_intelligence.source_import import routine_factual_use
 from .research_intelligence.source_lifecycle import current_revisions
 
@@ -147,8 +148,8 @@ def published_evidence_many(enterprises, *, include_r2=False):
         else:
             result[enterprise] = (tuple(entry for key in sources for entry in read(key, False))
                                   + tuple(entry for key in ie1.SOURCES.get(enterprise, ()) for entry in read(key, False, ie1)))
-        # New P5.9 research never falls back to the bundled release ledger.
-        for batch in (p59, p510):
+        # New research (including LI-1) never falls back to the bundled release ledger.
+        for batch in (p59, p510, li1):
             for key in batch.ORGANISATION_SOURCES.get(enterprise, ()):
                 doc = batch.DOCUMENTS[key]
                 if {digest for url, digest in current(True) if url == doc[1]} == {doc[6]}:

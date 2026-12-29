@@ -154,7 +154,8 @@ ROWS = {
 }
 
 def identifiers(enterprise):
-    return {row[0] for source in SOURCES.get(enterprise, ()) for row in ROWS[source]}
+    from .mundara_li1_evidence import identifiers as strict_identifiers
+    return {row[0] for source in SOURCES.get(enterprise, ()) for row in ROWS[source]} | strict_identifiers(enterprise)
 
 
 # Editorial analysis keyed to an exact eligible observation. The wording is a proposed

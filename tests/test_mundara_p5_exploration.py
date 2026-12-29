@@ -763,3 +763,60 @@ def test_p62_native_enterprise_withdrawals(native_server):
 def test_p62_existing_release_batch_identity():
     from tests.test_mundara_p62_enterprises import test_p62_no_source_delivery_or_protected_scope_change
     test_p62_no_source_delivery_or_protected_scope_change()
+
+
+# LI-1 public-only: register both existing focused suites with this already
+# hosted journey suite; no workflow, test baseline or owner guard is changed.
+from tests.test_groe_li1_native_journey import LI1NativeJourneyTests
+from tests.test_groe_li1_public_projection import LI1PublicProjectionTests
+
+
+def test_li1_anonymous_http_public_projection(native_server):
+    from cios.applications.flora import mundara_li1_evidence as li1
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+
+    # native_server provides an isolated temporary FLORA_DATA_DIR. These are
+    # fixture-only lifecycle records, never a live Source grant or seed.
+    docs = [li1.DOCUMENTS[k] for k in ('li1-lbg-q326', 'li1-ezj-h126')]
+    rows = [{'url': d[1], 'sha256': d[6], 'lifecycle': 'current'} for d in docs]
+    targets = (
+        (p5.LLOYDS, 'Interest income is a major driver of Lloyds earnings',
+         (11084, 10106), 'nine months ended 30 September 2026 and 2025'),
+        (p5.EASYJET, 'Passenger fares and additional services drive airline revenue',
+         (2361, 2156, 1075, 978), 'six months ended 31 March 2026 and 2025'),
+    )
+
+    def write():
+        atomic_write_json(lifecycle_path(), {'schema_version': '1.0', 'revisions': rows})
+
+    def pages(path):
+        for route in (path, p5.url(path, 'inside', 'economics')):
+            status, body = native_server(route)
+            assert status == 200, (route, status)
+            yield body.decode('utf-8')
+
+    # Missing owned lifecycle: do not fall back to bundled Source metadata.
+    for path, title, _, _ in targets:
+        assert all(title not in body for body in pages(path))
+    write()
+    for index, (path, title, values, scope) in enumerate(targets):
+        other = targets[1-index][1]
+        for body in pages(path):
+            assert title in body and other not in body
+            assert all(f'{value} GBP million' in body for value in values)
+            assert scope in body and docs[index][6] in body
+            assert docs[index][3] in body
+            assert 'li1-fixture-' not in body and 'EVID-LI1-' not in body
+    # No cross-enterprise selection in otherwise unrelated public profiles.
+    for unrelated in (experience.GRID, experience.connected.BT):
+        status, body = native_server(unrelated)
+        assert status == 200, (unrelated, status)
+        assert all(title.encode('utf-8') not in body for _, title, _, _ in targets)
+    rows[0]['lifecycle'] = 'withdrawn'
+    write()
+    assert all(targets[0][1] not in body for body in pages(targets[0][0]))
+    assert all(targets[1][1] in body for body in pages(targets[1][0]))
+    rows.append({**rows[1], 'sha256': 'a' * 64})
+    write()
+    assert all(targets[1][1] not in body for body in pages(targets[1][0]))
