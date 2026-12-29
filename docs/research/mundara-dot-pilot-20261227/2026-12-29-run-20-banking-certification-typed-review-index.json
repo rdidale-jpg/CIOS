@@ -1,0 +1,1995 @@
+{
+  "scope": "Research-only / Wave 7 / scheduled 29 December 2026 00:00 Europe/London. No new source admission, canonical data, model/served changes, or certification.",
+  "rows": [
+    {
+      "candidate_id": "D20-LBG-01",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution; banking-only APM where indicated",
+      "period": "FY2023–FY2025 separate full years",
+      "metric_count": 9,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        },
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p316/PDF p320 Banking net interest margin definition"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p310/PDF p312 Banking net interest margin definition"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-05",
+        "LBG-F-06",
+        "LBG-F-07"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Small multiples: annual NII (£m) and issuer banking NIM (%) with separate banking-assets tooltip; no stitched 9M trend.",
+        "explanatory_wording": "Three comparable annual Group income periods; bank NIM is separately scoped.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-02",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "period": "FY2023–FY2025 separate full years",
+      "metric_count": 9,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-05",
+        "LBG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Annual bridge from NII and other income through signed lease depreciation to net income; independent plot only.",
+        "explanatory_wording": "Net underlying income reconciles to three independently stated inputs.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-03",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "period": "FY2023–FY2025 separate full years",
+      "metric_count": 12,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-05",
+        "LBG-F-06",
+        "LBG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Independent signed annual profit bridges; keep cost and impairment labels distinct.",
+        "explanatory_wording": "Operating cost, remediation and impairment are separate deductions before underlying profit.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-04",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "period": "FY2023–FY2025 separate full years",
+      "metric_count": 12,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-05",
+        "LBG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Independent annual underlying-to-statutory bridge; tax/PAT drill-down on separate basis.",
+        "explanatory_wording": "Statutory results include adjustments omitted from underlying performance.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-05",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "mixed_new_annual_axes_and_retained_pointer",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "period": "31 December 2023, 2024, 2025 (stocks)",
+      "metric_count": 3,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p214/PDF p218 consolidated balance sheet, customer deposits row, FY2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p213/PDF p215 consolidated balance sheet, customer deposits FY2025 and FY2024"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-06",
+        "LBG-F-07"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Annual closing stocks line separate from September 2026 point and from any net income chart.",
+        "explanatory_wording": "The Group closing deposits series describes funding stock, not UK market share.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-06",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "mixed_new_annual_axes_and_retained_pointer",
+      "scope": "prudential consolidated Group, not legal-bank/IFRS balance sheet",
+      "period": "31 December 2023, 2024, 2025",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-06",
+        "LBG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Independent separate panels for RWA stock and reported CET1 ratio; label actual versus pro forma.",
+        "explanatory_wording": "Capital ratios and risk-weighted exposure reflect prudential scope.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-07",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds customer-support suspected debit-card fraud workflow; legal-bank/brand population beyond described Lloyds not disclosed",
+      "period": "June announcement to October 2026 operating update",
+      "metric_count": 1,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S04",
+          "source_revision_key": "D20-SRC-e0499bf460a18ba41a40",
+          "locator": "Scaling AI-led fraud protection; Agentic AI with human accountability"
+        },
+        {
+          "source_id": "D20-LBG-S05",
+          "source_revision_key": "D20-SRC-0a5bda47c3d1d7cf4047",
+          "locator": "How the AI works; A simpler experience when customers need support"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-14",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-22"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Bounded sequence: customer contact → agent support/coordinator → human decision → case record; no unverified system/vendor edges.",
+        "explanatory_wording": "Agents support investigation; trained specialists retain decision accountability.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-08",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Reported fraud specialist decision-support cases; issuer-defined evaluation population",
+      "period": "90 days reported by 26 October 2026; September 2026 accuracy (endpoints/sample sizes unknown)",
+      "metric_count": 5,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S05",
+          "source_revision_key": "D20-SRC-0a5bda47c3d1d7cf4047",
+          "locator": "Improved through use in more than 10,600 customer cases; opening update; How the AI works"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Separate cards for volume, changes and two accuracy definitions; no confusion matrix with absent denominators.",
+        "explanatory_wording": "Lloyds reports monitored live usage and improved decision accuracy; the test design and independent validation are not disclosed.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-09",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Reported debit-card fraud specialist workflow",
+      "period": "Operating update as of 26 October 2026; historical process baseline timing and override comparison unspecified",
+      "metric_count": 4,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S05",
+          "source_revision_key": "D20-SRC-0a5bda47c3d1d7cf4047",
+          "locator": "Fewer systems, faster support; How the AI works"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-12",
+        "LBG-F-16",
+        "LBG-F-20",
+        "LBG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Actual-versus-target narrative timeline; no inferred net savings chart.",
+        "explanatory_wording": "A reduction in reported staff-system touchpoints is a bounded operational signal, not measured financial return.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-10",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Group cyber/security function",
+      "period": "13 November dated announcement; stated effective 16 November; workforce size at announcement",
+      "metric_count": 1,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S06",
+          "source_revision_key": "D20-SRC-d46ac11dd8cef071868b",
+          "locator": "Strengthening security and resilience for customers; Deep cyber security and technology experience; Building on strong foundations"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-13",
+        "LBG-F-17",
+        "LBG-F-22",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Dated role edge and succession with effective date; show security mandate but not procurement.",
+        "explanatory_wording": "Named Group security accountability changed in November; commercial decision rights remain unknown.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-11",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_about_announced_intended_appointment",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Group office; intended scope",
+      "period": "16 April 2026 announcement; intended June 2026 start",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S07",
+          "source_revision_key": "D20-SRC-ddd14c0682ccdc550178",
+          "locator": "Appointment and role detail; responsible use and governance"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-13",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-22",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Dated announcement node marked expected; withhold current reporting line until revalidated.",
+        "explanatory_wording": "Announced data and AI executive mandate; actual effective date/current role not confirmed.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-12",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "retained_revalidation_only",
+      "scope": "Group management organisation, not legal entity or reportable segment",
+      "period": "21 September 2026 announced; October 2026 effective per dynamic current biography; observed 29 December",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S09",
+          "source_revision_key": "D20-SRC-9e02828b7feed3160d88",
+          "locator": "Appointment date and scope; conditional 1 October start"
+        },
+        {
+          "source_id": "D20-LBG-S08",
+          "source_revision_key": "D20-SRC-db7399b3e0cbf8200620",
+          "locator": "Nick Williams – Connected Finance CEO biography"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-02",
+        "LBG-F-10",
+        "LBG-F-22",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Date-labelled organisation node separate from FY25 reporting segmentation, no brand/segment equivalence.",
+        "explanatory_wording": "Current management label revalidated; prior announcement retained as history.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-13",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "UK exporting businesses; includes non-Lloyds customers; specific service and Complidata platform",
+      "period": "11 November 2026 issuer launch",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S10",
+          "source_revision_key": "D20-SRC-e08a5ae1c17bfa62bed6",
+          "locator": "Opening launch and availability; document discrepancy mechanism; Complidata CEO attribution"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-04",
+        "LBG-F-08",
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-16",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Service flow exporter → pre-submission document check → discrepancy indication; show Complidata as platform provider, not generic outsourcing.",
+        "explanatory_wording": "A named third-party platform supports trade-document prechecking.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-14",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Named exporter Halspan Ltd; UK exporter tool",
+      "period": "Early experience reported 11 November 2026; exact engagement date not stated",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S10",
+          "source_revision_key": "D20-SRC-e08a5ae1c17bfa62bed6",
+          "locator": "Halspan exporter example and Ruth Robertson attribution"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-04",
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-18",
+        "LBG-F-29"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Typed example-use edge with historical date; no claim of bank customer or contract.",
+        "explanatory_wording": "Halspan is a reported early service user, not verified banking customer.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-15",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds colleague training and separate eligible SME England programme",
+      "period": "2025 executive course; 2026 provider; 1 December 2026 announcement; two-year delivery aim",
+      "metric_count": 4,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S11",
+          "source_revision_key": "D20-SRC-f200c4d0c7ec186bcb02",
+          "locator": "Turning interest into practical action; Cambridge Spark quote; 2025/2026 provider history"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-08",
+        "LBG-F-13",
+        "LBG-F-16",
+        "LBG-F-18",
+        "LBG-F-19",
+        "LBG-F-20",
+        "LBG-F-21",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Separate internal historical provider and planned external programme lanes; label leads, target and 2027 clinics.",
+        "explanatory_wording": "Named training collaboration has existing internal roles; new SME outcomes not established.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-16",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Lloyds corporate and institutional selected clients; specific wallet service",
+      "period": "7 December 2026 launch; planned wider 2027 rollout",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S12",
+          "source_revision_key": "D20-SRC-5aa3d0a7ca408f1847c3",
+          "locator": "Opening release; Building the future of finance"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-04",
+        "LBG-F-08",
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-27",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Conceptual limited operating service flow (bank deposit → token deposit → marketplace → simultaneous transfer), explicitly mark unknown providers and rollout state.",
+        "explanatory_wording": "Limited customer wallet launch, not live adoption at scale or proof of market displacement.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-17",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Named Lloyds Bank Corporate Markets business, Archax and Canton network; issuer HTML does not resolve exact contracting entity",
+      "period": "Completed transaction reported 20 January 2026; execution day not independently stated",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S13",
+          "source_revision_key": "D20-SRC-4f5917252a31f4c403cc",
+          "locator": "Transaction participant description; Big benefits for businesses; validator node paragraph"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-17",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Typed transaction flow with dated demonstration; separate institutional counterparty and actual validator-node role.",
+        "explanatory_wording": "A specific completed tokenised asset purchase tested cash-to-blockchain flow; ongoing deployment is not proven.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-18",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "Named trading counterpart Aberdeen; Archax asset issuance/transfer/custody role; specific pilot",
+      "period": "Completed pilot reported 14 July 2025; exact transaction day absent",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S14",
+          "source_revision_key": "D20-SRC-834736b2d4d71782b0f7",
+          "locator": "Opening transaction description; Archax CEO identifies Nest transfer network"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Dated collateral flow: Aberdeen/Lloyds trade and Archax token role; do not connect to December wallet without evidence.",
+        "explanatory_wording": "A specific historical institutional-collateral demonstration establishes bounded counterpart roles.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-19",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "PSR directed-PSP cluster “Lloyds, Bank of Scotland, Halifax”; Annex 6 identifies Lloyds Bank plc / Bank of Scotland plc; not entire LBG consolidated Group or separate brand-level amounts",
+      "period": "Transaction window pre-7 October 2024; closure within calendar 2024; report February 2026",
+      "metric_count": 3,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "pp3,6,18 scope; p7 refund value chart; p8 full/partial case chart; p21 legal entities"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-07",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Three discrete historic outcome measures, with scope and policy-break annotation; no current ranking.",
+        "explanatory_wording": "A two-bank historical PSP cluster has regulator-reported refund outcomes; no current compliance inference.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-20",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "PSR directed-PSP cluster “Lloyds, Bank of Scotland, Halifax”; Annex 6 identifies Lloyds Bank plc / Bank of Scotland plc; not entire LBG consolidated Group or separate brand-level amounts",
+      "period": "Transaction window pre-7 October 2024; closure within calendar 2024",
+      "metric_count": 2,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "pp3,6,18 scope; p9 sending value chart; p10 sending volume chart; p21 legal entities"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-07",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Two different denominators shown separately; no ratio or benchmark rank.",
+        "explanatory_wording": "Historical fraud sent measures differ by monetary and transaction denominators.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-21",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "scope": "PSR directed-PSP cluster “Lloyds, Bank of Scotland, Halifax”; Annex 6 identifies Lloyds Bank plc / Bank of Scotland plc; not entire LBG consolidated Group or separate brand-level amounts",
+      "period": "Transaction window pre-7 October 2024; closure within calendar 2024",
+      "metric_count": 2,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "pp3,6,18 scope; p11 receiving value chart; p13 receiving volume chart; p21 legal entities"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-07",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Receiving rates separate from sent rates and refund proportions; withhold current comparison.",
+        "explanatory_wording": "These are historic receiving measures with regulator-specific recoveries and cohort definitions.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-22",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "bounded_analytical_method_observation",
+      "disposition": "held_methodological_comparison",
+      "scope": "UK Faster Payments reimbursement regime; separate from individual PSP cluster",
+      "period": "Policy boundary 7 October 2024; Q2 2026 aggregate release; observed 29 December 2026",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "p3 introduction and p6 limitation; p18 Annex 3"
+        },
+        {
+          "source_id": "D20-LBG-S16",
+          "source_revision_key": "D20-SRC-1838bafea417aead7465",
+          "locator": "Scope of data and reimbursement rate comparison notes"
+        },
+        {
+          "source_id": "D20-LBG-S17",
+          "source_revision_key": "D20-SRC-52b548e56514b14cf018",
+          "locator": "2024 two-report method-change rationale"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Policy boundary and visibly separate before/after populations, no joined chart.",
+        "explanatory_wording": "Policy and measurement definitions changed; firm-specific comparison remains unavailable.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-LBG-23",
+      "subject": "LBG",
+      "research_file": "2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "class_": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "retained_revalidation_only",
+      "scope": "Consolidated Group, banking metrics and prudential scope per retained key",
+      "period": "Nine months ended 30 September 2026/25, closing dates as specified in PFI; observed 29 December",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-LBG-S03",
+          "source_revision_key": "D20-SRC-4407994abe573ab89406",
+          "locator": "Retained PFI exact typed binding locators: printed p2 result tables; p3 balance-sheet; p6 and p15 banking APM context; individual keys in existing inventory"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-05",
+        "LBG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Use existing approved nine-month and stock-period views only, with labels; no duplicate publication.",
+        "explanatory_wording": "Existing Q3 research reused by exact source revision and existing keys; new annual history separately candidate.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-01",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "FY2025 governance snapshot",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p114 Subsidiary governance and ring-fencing; p293 Consolidated balance sheet"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-01",
+        "DOT20-NWG-F-02",
+        "DOT20-NWG-F-10",
+        "DOT20-NWG-F-22"
+      ],
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Nested scope tree with solid ownership only where evidenced; shared board as governance edge, not ownership",
+        "explanatory_wording": "NatWest’s operating franchises and legal reporting entities are related but not interchangeable.",
+        "drill_down": "Group → ring-fenced holding entity → distinct bank boards; governance roles source detail",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-02",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "FY2025/FY2024/FY2023",
+      "metric_count": 10,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p291 Consolidated income statement, continuing operations; p293 company number"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-05",
+        "DOT20-NWG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Stacked income/expense bars and PBT bridge with signed values",
+        "explanatory_wording": "Earnings grew through higher net interest and non-interest income in FY25; disclose all three statutory years.",
+        "drill_down": "income → component → reporting note → original page",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-03",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "FY2025/FY2024/FY2023",
+      "metric_count": 5,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p291 statutory profit; p292 Consolidated statement of comprehensive income"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-05",
+        "DOT20-NWG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Waterfall continuing → discontinued → profit and separate OCI panel",
+        "explanatory_wording": "The annual profit basis matters: continuing operations are not identical to total operations in 2024 and 2023.",
+        "drill_down": "profit measure → operations perimeter → annual note",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-04",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "31 Dec 2025/2024/2023",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p293 Consolidated balance sheet"
+        },
+        {
+          "source_id": "D20-NAT-S-ar24",
+          "source_revision_key": "D20-SRC-38815039516dd30931ee",
+          "locator": "printed p295 Consolidated balance sheet"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Year-end line series for lending and deposits; separate equity scale",
+        "explanatory_wording": "FY23 provides a third consistent year-end anchor; liabilities and equity reconcile to assets.",
+        "drill_down": "measure → stock date → statutory statement revision",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-05",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "FY2025/FY2024/FY2023",
+      "metric_count": 7,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p297 Consolidated cash flow statement"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Annual cash movement waterfall plus ending stock",
+        "explanatory_wording": "Operating cash flows recovered from a negative FY23, while cash equivalents declined across the series.",
+        "drill_down": "annual statement → cash flow categories → signed reconciliation",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-06",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "FY2025/FY2024/FY2023",
+      "metric_count": 8,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p310 Notes, 4 Segmental analysis, IFRS 8"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-02",
+        "DOT20-NWG-F-04",
+        "DOT20-NWG-F-05",
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-10"
+      ],
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Grouped annual segment income/profit bars; central separate",
+        "explanatory_wording": "Retail, wealth and commercial franchises contribute different earnings; central is part of reconciliation, not a fourth customer franchise.",
+        "drill_down": "segment → IFRS 8 → disclosed functions → annual values",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-07",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "FY2025/FY2024/FY2023",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p313 Note 4 Segmental analysis, Geographical segments"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-03",
+        "DOT20-NWG-F-05",
+        "DOT20-NWG-F-06"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "UK/USA/Europe/RoW annual income partition; do not show as GVA",
+        "explanatory_wording": "The UK office partition is separately disclosed and reconciles to consolidated income, but measures banking income rather than GVA.",
+        "drill_down": "geography → location convention → measures → intercompany footnotes",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-08",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "30 Sep 2026 / quarterly as shown",
+      "metric_count": 5,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p3 Presentation of information; p5 Annex I UK KM1, rows 1–12"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Separate capital amount, RWA and ratio panels; no common axis for unlike units",
+        "explanatory_wording": "Regulatory capital and exposure changed together; CET1 ratio is capital relative to risk-weighted assets.",
+        "drill_down": "PRA perimeter → KM1 row → comparator quarter/date",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-09",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "30 Sep 2026 / quarterly as shown",
+      "metric_count": 7,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p5 Annex I UK KM1 rows 13–20 and footnotes (3),(4)"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Quarter lines with averaging window on legends",
+        "explanatory_wording": "Liquidity and funding ratios use different rolling bases; display separately with the regulatory scope.",
+        "drill_down": "KM1 → exact row / footnote → date",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-10",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "30 Sep / 30 Jun 2026",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p6 UK OV1 risk-weighted exposure amounts, row 29 and rows 1,6,16,20,23,25"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Stacked risk component bar; footnote no duplicate subset rows",
+        "explanatory_wording": "Credit risk dominates disclosed Group RWA; the other risk-type measures are distinct and should not be mistaken for losses.",
+        "drill_down": "OV1 → risk category → nested method and own-funds requirements",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-11",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Holdings Group ring-fenced body subgroup (nested within NW Group)",
+      "period": "30 September 2026",
+      "metric_count": 5,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-holdingsp326",
+          "source_revision_key": "D20-SRC-e3c95d49a392139d13fb",
+          "locator": "printed p3 Presentation of information; p5 KM1 rows 1,4,5,17,20"
+        },
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p3 separate Group vs NWH disclosures; p5 KM1"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-01",
+        "DOT20-NWG-F-02",
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Scope-labelled side-by-side (not stack) or separate drill-down",
+        "explanatory_wording": "Specific ring-fenced regulatory metrics belong to NWH Group; broader Group includes additional activities.",
+        "drill_down": "scope selector → NWH Pillar3 vs parent Pillar3 → KM1",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-12",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "nine months to 30 Sep 2026",
+      "metric_count": 2,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p19 Capital flow statement; footnote 1; Capital generation pre-distributions"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-09",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-21",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Waterfall with Evelyn deduction explicit; counterfactual separate label",
+        "explanatory_wording": "Acquisition-related capital deductions materially affected capital generation; the disclosed alternative excludes this day-one impact.",
+        "drill_down": "capital flow statement → deductions → exact acquisition note → adjusted measure",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-13",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "30 Sep 2026 vs 31 Dec 2025",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p22 Credit risk, Segment analysis – portfolio summary, stages and footnotes 1–4"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Stage loan stocks and separate ECL coverage chart",
+        "explanatory_wording": "Risk classification and provision coverage shifted across FY26; retain method and management’s uncertainty.",
+        "drill_down": "credit risk → stage → segment → definition / management discussion",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-14",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "9m Sep26 vs 9m Sep25",
+      "metric_count": 5,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p39 Non-IFRS measures, tables 1 and 2"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-05",
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two comparison panels: income reconciliation and cost/income definitions",
+        "explanatory_wording": "Adjusted income and cost efficiency ratios are management metrics; show with statutory anchors and excluded items.",
+        "drill_down": "measure selector → full denominator and excluded items → exact table",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-15",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "9m Sep26 vs 9m Sep25",
+      "metric_count": 7,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p41 table 7 Group return on tangible equity and table 8 segment return on equity"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-05",
+        "DOT20-NWG-F-06",
+        "DOT20-NWG-F-21"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Paired ratio cards only with measure denominators available; group separately from segment",
+        "explanatory_wording": "Returns depend on the chosen equity definition and annualisation; drill down before comparison.",
+        "drill_down": "RoTE/ROE → numerator, denominator → segment methodology",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-16",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group plc consolidated",
+      "period": "September 2026 development, as reported 30 October",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p34 Note 2 Litigation and regulatory matters, Investment advice review"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-17",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-21",
+        "DOT20-NWG-F-22",
+        "DOT20-NWG-F-24",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Dated lifecycle timeline with historical review/remediation closure; no severity score",
+        "explanatory_wording": "A specific historic investment-advice remediation programme was reported closed; this is not proof of wider compliance status.",
+        "drill_down": "regulatory matter → review scope → lifecycle → note date",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-17",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest C&I trade finance / Cleareye.ai",
+      "period": "27 May 2026 announcement",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-cleareye",
+          "source_revision_key": "D20-SRC-7ab18eb51c6e53e92b4f",
+          "locator": "release body – ClearTrade implementation and ICC/TBML checks; Michael Gilham attribution"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-14",
+        "DOT20-NWG-F-16",
+        "DOT20-NWG-F-18",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-29",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Role-labelled supplier → trade workflow → controls diagram as proposed",
+        "explanatory_wording": "ClearTrade is an announced trade-processing and compliance automation mechanism, not proof of a live contract outcome.",
+        "drill_down": "counterparty → role and dated state → workflow → missing deployment KPI",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-18",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "Payit by NatWest / East Lancashire Moneyline",
+      "period": "12 May 2026 announcement; pilot timing not stated",
+      "metric_count": 5,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-moneyline",
+          "source_revision_key": "D20-SRC-d890cce16ab093cacbed",
+          "locator": "release body – incumbent VRP provider exit, replacement, and pilot feedback; Notes About Payit"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-04",
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-12",
+        "DOT20-NWG-F-16",
+        "DOT20-NWG-F-18",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-21",
+        "DOT20-NWG-F-29",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Service flow with Moneyline and Payit; pilot percentages text only until sample verified",
+        "explanatory_wording": "Payit replaced an exited VRP provider for a social lender; borrower feedback is promising but lacks sample context.",
+        "drill_down": "counterparty → service flow → implementation state → pilot basis/gaps",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-19",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "UK NatWest branded protection and Aviva underwriting",
+      "period": "25 Feb 2026 launch announcement",
+      "metric_count": 1,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-insurance",
+          "source_revision_key": "D20-SRC-e62d313be4d5467d7327",
+          "locator": "release body (product portfolio; all products underwritten by Aviva); footnote mobile-app pre-population"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-04",
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-10",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-18",
+        "DOT20-NWG-F-29",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Customer → NatWest distribution channel → Aviva underwriting role; no value-width",
+        "explanatory_wording": "NatWest distributes a branded protection product while Aviva underwrites; channel roadmap and live state must remain separate.",
+        "drill_down": "product group → distribution vs underwriter → announcement and product terms",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-20",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group expanded data and engineering function",
+      "period": "29 July 2026 announcement; expected Jan 2027",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-dataofficer",
+          "source_revision_key": "D20-SRC-12c90a2cadf292bcff1d",
+          "locator": "release body – appointment, expected January start, reporting to Group CIO, remit"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-16",
+        "DOT20-NWG-F-22",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated incoming accountability edge, not filled current role box",
+        "explanatory_wording": "The announced role combines data and engineering accountability and has a future effective start.",
+        "drill_down": "leadership role → appointment date → expected effective date → verification action",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-21",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "Group Enterprise Data Transformation with AWS and Accenture",
+      "period": "12 Nov 2026; first programme year",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-dataprogress",
+          "source_revision_key": "D20-SRC-b835b173654663996002",
+          "locator": "Q&A: progress, examples, Data Marketplace and next stage"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-14",
+        "DOT20-NWG-F-15",
+        "DOT20-NWG-F-16",
+        "DOT20-NWG-F-18",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-29",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Mechanism pathway: sources → catalogue → self-service C&I/Finance; no performance chart",
+        "explanatory_wording": "A year into the existing collaboration, the core data-access layer is reported in place; claimed operational changes remain qualitative.",
+        "drill_down": "same programme → operational milestones → reported applications → outcome verification",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-22",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Retail, NatWest Boxed and Sainsbury’s/Nectar",
+      "period": "1 April 2026 agreement; anticipated H2 rollout",
+      "metric_count": 1,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-sainsbury",
+          "source_revision_key": "D20-SRC-445deac1e577925f51b4",
+          "locator": "release body – acquisition distinction, product list, expected availability; Notes About NatWest Boxed"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-04",
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-14",
+        "DOT20-NWG-F-18",
+        "DOT20-NWG-F-19",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-29",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Two role-based distribution lanes; one card and one embedded-finance platform; no quantified economics",
+        "explanatory_wording": "Retail distribution and Boxed embedded finance are distinct channels under a new agreement following the acquisition.",
+        "drill_down": "Sainsbury’s → product / channel → platform → planned vs live → terms gap",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-23",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "PB&WM combined Coutts/Evelyn organisation",
+      "period": "26 Nov 2026 investor spotlight follow-up",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-wealthplan",
+          "source_revision_key": "D20-SRC-f2a982b2748a945c0f5a",
+          "locator": "Where we see opportunities for growth; Bringing the businesses together; Redesigning financial planning and advice"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-02",
+        "DOT20-NWG-F-04",
+        "DOT20-NWG-F-09",
+        "DOT20-NWG-F-10",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-22",
+        "DOT20-NWG-F-29",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Phased dated current-v-planned roadmap and service pathways",
+        "explanatory_wording": "Leadership and referrals are reported integrated; service and technology convergence remain future milestones.",
+        "drill_down": "programme → milestone → date → observed/planned state → original investor follow-up",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-24",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "mixed factual issuer attribution and forward-looking management target",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "PB&WM segment as reported post-acquisition",
+      "period": "2026 reported outcome and 2030 targets",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-wealthplan",
+          "source_revision_key": "D20-SRC-f2a982b2748a945c0f5a",
+          "locator": "A stronger platform for growth; Where we see opportunities for growth; Turning growth into sustainable returns; Supporting wider investment case"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-04",
+        "DOT20-NWG-F-09",
+        "DOT20-NWG-F-12",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-21",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Forces / Inside",
+        "graphic": "Observed result cards with explicit period; separate target road-map and no implied trajectories",
+        "explanatory_wording": "Reported investor growth and future synergy targets are distinct; no target counts as achieved.",
+        "drill_down": "reported metric → period → basis; future targets → strategy and later actual validation",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-NAT-25",
+      "subject": "NWG",
+      "research_file": "2026-12-29-run-20-banking-certification-nwg-observations.json",
+      "class_": "direct_factual_observation",
+      "disposition": "incremental_candidate_vs_reviewed_W1_R07",
+      "scope": "NatWest Group franchises and central functions",
+      "period": "1 Oct 2025 effective change; Nov 2026 dated CIO role reconfirmation",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "D20-NAT-S-operatingofficer",
+          "source_revision_key": "D20-SRC-62bfaa5638bbbf07da30",
+          "locator": "dated release body – Holian remit, CIO refocus, named teams reporting to CEO"
+        },
+        {
+          "source_id": "D20-NAT-S-dataprogress",
+          "source_revision_key": "D20-SRC-b835b173654663996002",
+          "locator": "12 Nov 2026 byline and Q&A – Group CIO"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-10",
+        "DOT20-NWG-F-13",
+        "DOT20-NWG-F-22",
+        "DOT20-NWG-F-30"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated accountability diagram with named central functions; proposed currentness badge withheld",
+        "explanatory_wording": "The 2025 reorganisation separated customer-operating coordination from CIO technology leadership, with central functions reporting to CEO.",
+        "drill_down": "role → remit / direct reporting → start date → current validation",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-01",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "revised_retained_locator_revalidation",
+      "scope": "Bank of Scotland plc and Lloyds Bank plc, not listed parent as participant",
+      "period": "roster as retrieved 2026-12-29 (page updated Aug 2026)",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "source_revision_key": "D20-SRC-09be0e04930e25a0cfa5",
+          "locator": "CHAPS Direct Participants list; two Lloyds group rows"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-01",
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-29",
+        "UKB-07",
+        "UKB-08",
+        "UKB-11",
+        "UKB-12"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "Two Lloyds group banks are listed as CHAPS direct participants.",
+        "graphic": "Directed role edge for each legal bank → CHAPS; do not duplicate the group as a third participant.",
+        "drilldown": "Operator roster; legal entity register and exact claim owner review."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-02",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "revised_retained_locator_revalidation",
+      "scope": "National Westminster Bank plc and Royal Bank of Scotland plc, not consolidated Group",
+      "period": "roster as retrieved 2026-12-29 (page updated Aug 2026)",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "source_revision_key": "D20-SRC-09be0e04930e25a0cfa5",
+          "locator": "CHAPS Direct Participants list; National Westminster Bank plc and Royal Bank of Scotland plc rows"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "DOT20-NWG-F-01",
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-29",
+        "UKB-07",
+        "UKB-08",
+        "UKB-11",
+        "UKB-12"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "NatWest’s two named legal banks have direct CHAPS roles.",
+        "graphic": "Two legal-bank nodes and operation-specific edges only.",
+        "drilldown": "Operator roster then legal identity and approved scope."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-03",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "revised_retained_locator_revalidation",
+      "scope": "Bank of England CHAPS; all direct participant scheme obligations; indirect users via direct institutions",
+      "period": "current as reported page last updated 2026-08-17",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "source_revision_key": "D20-SRC-09be0e04930e25a0cfa5",
+          "locator": "How does CHAPS work?; What are the benefits?; What are the costs of direct access?"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-08",
+        "DOT20-NWG-F-08",
+        "UKB-05",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "A bank using CHAPS directly settles in central-bank money; many other users access it indirectly.",
+        "graphic": "Conceptual three-role flow: customer/PSP → direct bank → CHAPS/RTGS; no link widths or institution-specific workflow.",
+        "drilldown": "Scheme rule scope; financing, central-bank account and assurance requirements."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-04",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_candidate_not_admitted",
+      "scope": "Average daily RTGS settlement volumes, CHAPS and CREST DvP debits only",
+      "period": "Q4 2025–Q3 2026",
+      "metric_count": 12,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-RTGS-CURRENT",
+          "source_revision_key": "D20-SRC-895c0b0d43830f470e7c",
+          "locator": "Average daily RTGS settlement volumes table; all four quarter columns; CREST DvP definition immediately below charts"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-11",
+        "UKB-22"
+      ],
+      "presentation": {
+        "screen": "Landscape",
+        "wording": "Quarterly daily settlement activity: CHAPS and separately measured CREST debits.",
+        "graphic": "Two separate lines for comparable within-series quarters; units counts/day; no stacked retail counts.",
+        "drilldown": "Source table and scope definition."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-05",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_candidate_not_admitted",
+      "scope": "RTGS quarterly UK system settlement, including PEXA net; measures not underlying transaction value or UK GVA",
+      "period": "Q4 2025–Q3 2026",
+      "metric_count": 40,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-RTGS-CURRENT",
+          "source_revision_key": "D20-SRC-895c0b0d43830f470e7c",
+          "locator": "Average daily RTGS settlement values table; definition of net settlement and CREST DvP"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-22"
+      ],
+      "presentation": {
+        "screen": "Landscape",
+        "wording": "RTGS settlement values are not UK economic production or payment-operator revenue.",
+        "graphic": "Quarterly small multiples, units £m/day, gross or net in labels; no revenue/GVA tile.",
+        "drilldown": "RTGS exact table and methodology."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-06",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_extraction_from_retained_candidate",
+      "scope": "CHAPS calendar-year daily average volumes and values; not bank group activity",
+      "period": "2023–2025",
+      "metric_count": 6,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-FMI",
+          "source_revision_key": "D20-SRC-8e09c93c9695119248c2",
+          "locator": "printed p56 / PDF p60, Recognised payment systems and securities settlement systems; CHAPS row and footnotes (a)–(c)"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "presentation": {
+        "screen": "Landscape",
+        "wording": "CHAPS annual daily volumes and values, consistently sourced for 2023–25.",
+        "graphic": "Two axes as separate lines, not dual-axis; retain annual vs quarterly views separately.",
+        "drilldown": "Exact FMI report page, table and source-owner review."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-07",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_candidate_not_admitted",
+      "scope": "FCA-authorised EMIs/payment institutions seeking RTGS settlement access, generic not named provider",
+      "period": "guide updated 2026-05-06",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-NONBANK",
+          "source_revision_key": "D20-SRC-aff92bf94d4f61e7d92f",
+          "locator": "Payment system access; Eligibility for NBPSP to hold accounts to settle payment system obligations in RTGS; NBPSP account types"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "Non-bank providers may access clearing and settlement through different paths; direct settlement eligibility requires separate review.",
+        "graphic": "Role taxonomy only; no participant map.",
+        "drilldown": "Bank guide and operator-specific rule; FCA authorization plus approved scope."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-08",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_candidate_not_admitted",
+      "scope": "CHAPS direct participants; UK system decision, including legal Lloyds and NatWest banks only as roster role candidates",
+      "period": "2026-02-24 decision; intended September 2027 subject to timeline confirmation",
+      "metric_count": 2,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-HOURS-POLICY",
+          "source_revision_key": "D20-SRC-b69d6467175e2876e0d9",
+          "locator": "Sections 1–2; Scope; Sending payments, Receiving payments, Crediting funds"
+        },
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "source_revision_key": "D20-SRC-f30ae72e392a69fd8fee",
+          "locator": "Section 3: Future roadmap; Extending settlement hours"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-11",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-24",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-17",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-24",
+        "UKB-12",
+        "UKB-15",
+        "UKB-19",
+        "UKB-21"
+      ],
+      "presentation": {
+        "screen": "Forces",
+        "wording": "A phased earlier opening creates a receiving/readiness obligation for CHAPS direct banks; early sending remains optional.",
+        "graphic": "Dated policy-to-implementation timeline with conditional status; no actual readiness symbols.",
+        "drilldown": "Exact policy scope plus entity-specific operational evidence, then independent pressure qualification."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-09",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_candidate_not_admitted",
+      "scope": "CHAPS direct participants; Bank policy and scope restrictions",
+      "period": "2025-09-22 statement, July 2026 update; November 2027 planned applicability",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-DATA-POLICY",
+          "source_revision_key": "D20-SRC-99ee181dae031d2d9413",
+          "locator": "Overview, Policy position for November 2027, Box A, July 2026 update on structured remittance, Section 3"
+        },
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "source_revision_key": "D20-SRC-f30ae72e392a69fd8fee",
+          "locator": "Enhancing payments data and cross-border payments"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-16",
+        "LBG-F-20",
+        "LBG-F-24",
+        "DOT20-NWG-F-16",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-24",
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-22"
+      ],
+      "presentation": {
+        "screen": "Forces",
+        "wording": "The 2027 enhanced-data policy distinguishes purpose-code obligations from the now-rescinded structured-remittance mandate.",
+        "graphic": "Two dated obligation lanes; one rescission, no fictitious replacement date or compliance status.",
+        "drilldown": "Policy Box A and Section 3, actual rulebook/approved firm scope."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-10",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "new_candidate_not_admitted",
+      "scope": "CHAPS DPs versus net settlement system operators, separate December 2026 documents",
+      "period": "27 August 2026 delay; planned change revision 21 Dec 2026 for November 2027",
+      "metric_count": 0,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-DELAY",
+          "source_revision_key": "D20-SRC-5166cb398b957494c191",
+          "locator": "Statement"
+        },
+        {
+          "source_id": "R20-UKB-CHANGES-DP",
+          "source_revision_key": "D20-SRC-4bb184be8df71afbcac4",
+          "locator": "pp1–3; participant version, scope and implementation sections"
+        },
+        {
+          "source_id": "R20-UKB-CHANGES",
+          "source_revision_key": "D20-SRC-5c4a05306c1e50cdb729",
+          "locator": "pp1–2; net settlement operators, scope and timing"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "LBG-F-14",
+        "LBG-F-20",
+        "LBG-F-24",
+        "DOT20-NWG-F-14",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-24",
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-22"
+      ],
+      "presentation": {
+        "screen": "Forces",
+        "wording": "The November 2026 release was deferred; December 2026 outlines a differentiated planned 2027 standards package.",
+        "graphic": "Milestone sequence including planned versus superseded state.",
+        "drilldown": "Versioned December participant document, final package and firm-specific verified migration evidence."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    },
+    {
+      "candidate_id": "D20-UKB-11",
+      "subject": "UKB",
+      "research_file": "2026-12-29-run-20-banking-certification-ukb-observations.json",
+      "class_": "attributed_reported_fact",
+      "disposition": "mixed_new_and_revalidation",
+      "scope": "Bank of England RTGS/CHAPS system, not individual bank",
+      "period": "annual update 2026 (published 1 December)",
+      "metric_count": 3,
+      "exact_source_ref_keys": [
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "source_revision_key": "D20-SRC-f30ae72e392a69fd8fee",
+          "locator": "Section 2 Running live operations: Access; section Future roadmap: Further enhancements to operational resilience; Enhancing payments data"
+        }
+      ],
+      "proposed_requirement_refs": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-12",
+        "UKB-14",
+        "UKB-17",
+        "UKB-19",
+        "UKB-22"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "Wholesale settlement uses a mix of direct and indirect access; central system resilience and enhanced data are distinct operator outcomes.",
+        "graphic": "Separate text callouts with qualifiers; no market share pie or bank ranking.",
+        "drilldown": "December update and specific underlying denominators, roster and resilience records."
+      },
+      "owner_review": "resolve each factual/inference class and each precise source/metric locator; separate retained comparator, candidate fact, plan, observed state and hypothesis; never treat group as automatic atomic acceptance"
+    }
+  ],
+  "proposed_only": true,
+  "no_assessed_denominator": true
+}

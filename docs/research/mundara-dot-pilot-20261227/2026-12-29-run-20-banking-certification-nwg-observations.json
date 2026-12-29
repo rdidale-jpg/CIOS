@@ -1,0 +1,2462 @@
+{
+  "as_of": "2026-12-29",
+  "scheduled_slot": "2026-12-29T00:00:00+00:00",
+  "run_index": 20,
+  "wave": 7,
+  "enterprise": "NatWest Group plc",
+  "sector": "Banking and wider Financial Services",
+  "existing_route": "/mundara/uk/banking/natwest",
+  "main_ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+  "prior_research_head": "b2454945daf32c8cabd7b5c7669a8d857847a8c1",
+  "prior_authority": {
+    "current_audit_context": "P7.2 current main industry audit CSV blob 5fbe8076e0b7580bdc4050331d60982735dbe22c; NatWest Focused Economics / Suppliers and relationships; no current served inspection",
+    "factual_family_schedule": "5de809e2e5f2e8a2bf1837c2234518f49161f33e research planning only",
+    "analytical_models": "75f59abc00856b3da8afdd4af261623f40b101c4",
+    "industry_schedule": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+    "certification_standard": "f73012364b3defb5e0601e9e7e5f6cde841408e8 v0.1; independent stage gate untouched"
+  },
+  "retained_inventory": {
+    "wave1_blob": "d6ac487ef3354d1aa9161d4f1635188126b3e229",
+    "run07_observations_blob": "a624c0fb0f06758f8c20653bac7e7370dfbe160d",
+    "run07_matrix_blob": "2224538c746d54be09d55a62d6c7d2c358f5d65c",
+    "run07_sources_blob": "a78129a77aef461244ee6020cf5f29d7ac6b48a1",
+    "run07_inventory_blob": "0e83f5aabb01a36333e50615c2e882e6ef171a17",
+    "reevaluated_groups": [
+      "Wave1 NatWest Group identity, PBT/assets/loans/deposits FY25/24, interim FY26, announced Evelyn EV, Cora and suppliers OpenAI, ServiceNow, Cognizant Tyl, IBM, AWS/Accenture, Featurespace, Finastra",
+      "Run07 DOT07-NWG-01 through -07 and legal FCA group: nine-month incomes/funding/FTE, Q3 wealth bridge, leadership, Cora and mortgage flow; not replicated as new candidate groups",
+      "Run07 banking inventory included 92 traces, 80 unique exact source pairs, 12 current exact and 76 pointers across Banking; no inference of eligibility. NatWest names/sources and distinctions used for dedup."
+    ],
+    "newly_approved_eligible_reuse_count": 0,
+    "reused_exact_original_revision_count": 2,
+    "reused_revision_keys": [
+      "ar25",
+      "q326"
+    ],
+    "retained_context": "Prior source locations revisited and existing anchors reused; claim-level admission or lifecycle decision not independently proven. Group prior LINK candidates not taken as effective eligible claims."
+  },
+  "counts": {
+    "candidate_observation_groups": 25,
+    "clean_primary_captures": 18,
+    "claim_linked_sources": 13,
+    "new_revision_captures_vs_known_prior": 16,
+    "retained_original_revisions_reused": 2,
+    "source_admissions": 0,
+    "certifications": 0,
+    "profile_full": 0,
+    "profile_partial": 1,
+    "profile_role_only": 0,
+    "new_profile_names": 0
+  },
+  "qa": {
+    "income_bridge_fy25": true,
+    "income_bridge_fy24": true,
+    "income_bridge_fy23": true,
+    "balance_assets_fy23": true,
+    "segment_income_all_three": true,
+    "geography_income_all_three": true,
+    "rwa_components_sep_jun": true,
+    "CET1_bridge": true,
+    "credit_stages": true,
+    "cashflow_annual_changes_all_three": true,
+    "all_sources_clean": true,
+    "all_observation_source_refs_resolve": true,
+    "unique_candidate_key_count": 25
+  },
+  "economic_handoff": "IFRS8 annual business franchise partition and office-location UK income/asset/PBT series are source-scoped candidate context for P6.1. Neither is official SIC or UK GVA. No enterprise attribution to official GVA; no ONS query-bearing workbook read or release; no cross-industry addition.",
+  "next_actions": [
+    "Check exact candidate keys against latest main/PR wave register and accepted retained evidence IDs; maintain source owner decision and independent eligibility check at exact URL and hash before any LINK claim.",
+    "Obtain current organisation/legal registry and Pillar 3 reporting perimeter for Group, NWH and each bank; reconcile canonical BK-ENT-002; keep the conflicting bank BK-ENT-003 linkage quarantined. Confirm post-2025 governance and effective Jan 2027 appointment after start.",
+    "Verify later primary original disclosures for go-live dates, contract states and quantitative outcomes of Cleareye ClearTrade, Sainsbury Boxed/Nectar, Aviva app features. Obtain Moneyline pilot denominator and fieldwork period; no extrapolation without these.",
+    "Verify current supplier dependencies, group operating service inventory, accountabilities, customer flows and contract lifecycle; financial and service KPIs, source completeness and explicit conflict handling.",
+    "Reconcile annual 2025 pre-Evelyn economics to Q3 2026 actual acquisition accounting, scope and calendar. Obtain FY2026 only when actually published; independent analytical and served review pending. Maintain P6.1/P6.2 handoff only.",
+    "Separate independent Stage admission, model, served and certification review; TPC-004 gate remains open. Do not change Source, schema or runtime. Candidate groups not a denominator and not a certified readiness score."
+  ],
+  "go_no_go": "GO for bounded independent researcher/architect evidence review after dedup; NO-GO for certification, integration, release or admission from this artifact alone",
+  "records": [
+    {
+      "id": "D20-NAT-01",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "identity and legal/reporting perimeter; leadership and accountability",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p114 Subsidiary governance and ring-fencing; p293 Consolidated balance sheet"
+        }
+      ],
+      "observation": "Parent registered in Scotland as SC45551. NWH Ltd holds the ring-fenced operations (Retail, PB&WM and part of C&I); NWH Ltd, RBS plc and National Westminster Bank Plc share concurrent boards. Francesca Barnes became NWH subgroup SID 1 March 2025; Karin Cook joined 5 May 2025; Mark Rennison appointed 1 September 2023. These double-independent NEDs have distinct subgroup independence oversight.",
+      "reporting_period": "FY2025 governance snapshot",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [],
+      "limitations": "Not a complete legal-entity tree; dates are historical and require current governance check. Keep NatWest Group, NWH Group and individual ring-fenced bank legal entities separate.",
+      "retained_context_ids": "W1 BK-ENT-002/003 perimeter; Run07 leadership only",
+      "canonical_measure_key": "scope:ring-fence:2025",
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Nested scope tree with solid ownership only where evidenced; shared board as governance edge, not ownership",
+        "explanatory_wording": "NatWest’s operating franchises and legal reporting entities are related but not interchangeable.",
+        "drill_down": "Group → ring-fenced holding entity → distinct bank boards; governance roles source detail",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p114 Subsidiary governance and ring-fencing; p293 Consolidated balance sheet"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-02",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p291 Consolidated income statement, continuing operations; p293 company number"
+        }
+      ],
+      "observation": "Three-year statutory income components and expense bridge. FY2023 PBT £6,178m expands the two-year retained trajectory. FY25 net interest + non-interest income = £16,641m, less expenses £8,262m and impairment £671m gives £7,708m. FY24/23 reconciles similarly. Retained FY25/24 PBT is anchor, not counted again.",
+      "reporting_period": "FY2025/FY2024/FY2023",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "net interest income",
+          "values": [
+            12829,
+            11275,
+            11049
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "non-interest income",
+          "values": [
+            3812,
+            3428,
+            3703
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total income",
+          "values": [
+            16641,
+            14703,
+            14752
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "staff costs",
+          "values": [
+            -4174,
+            -4061,
+            -3901
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "premises/equipment",
+          "values": [
+            -1291,
+            -1211,
+            -1153
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "other administration",
+          "values": [
+            -1643,
+            -1819,
+            -2008
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "D&A",
+          "values": [
+            -1154,
+            -1058,
+            -934
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "operating expenses",
+          "values": [
+            -8262,
+            -8149,
+            -7996
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "impairment losses",
+          "values": [
+            -671,
+            -359,
+            -578
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "new FY23 PBT",
+          "values": [
+            6178
+          ],
+          "periods": [
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Group statutory IFRS continuing operations, not UK GVA; costs signed as expense. FY25/24 totals retained anchor.",
+      "retained_context_ids": "W1 FY25/24 PBT",
+      "canonical_measure_key": "finance:statutory-income-bridge:FY23-FY25",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Stacked income/expense bars and PBT bridge with signed values",
+        "explanatory_wording": "Earnings grew through higher net interest and non-interest income in FY25; disclose all three statutory years.",
+        "drill_down": "income → component → reporting note → original page",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p291 Consolidated income statement, continuing operations; p293 company number"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-03",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p291 statutory profit; p292 Consolidated statement of comprehensive income"
+        }
+      ],
+      "observation": "Continuing-operation profit and discontinued-operation items reconcile to total profit. Latest reported comparative discontinued gains/losses are £81m and -£112m for FY24 and FY23 respectively; do not mix continuing and all-operations earnings.",
+      "reporting_period": "FY2025/FY2024/FY2023",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "continuing-operation profit",
+          "values": [
+            5834,
+            4730,
+            4744
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "discontinued-operation profit/loss net of tax",
+          "values": [
+            0,
+            81,
+            -112
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total profit",
+          "values": [
+            5834,
+            4811,
+            4632
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "other comprehensive income net of tax",
+          "values": [
+            838,
+            290,
+            54
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total comprehensive income",
+          "values": [
+            6672,
+            5101,
+            4686
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "OCI is not operational profit; published dashes reflect no FY25 discontinued result.",
+      "retained_context_ids": "W1 statutory PBT",
+      "canonical_measure_key": "finance:profit-perimeter:FY23-FY25",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Waterfall continuing → discontinued → profit and separate OCI panel",
+        "explanatory_wording": "The annual profit basis matters: continuing operations are not identical to total operations in 2024 and 2023.",
+        "drill_down": "profit measure → operations perimeter → annual note",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p291 statutory profit; p292 Consolidated statement of comprehensive income"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-04",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p293 Consolidated balance sheet"
+        },
+        {
+          "source_id": "D20-NAT-S-ar24",
+          "location": "printed p295 Consolidated balance sheet"
+        }
+      ],
+      "observation": "FY23 total assets, loans and deposits add third comparable year; FY24 balances agree across 2024 and 2025 statement revisions. Equity + liabilities = assets across all three disclosed balance sheets.",
+      "reporting_period": "31 Dec 2025/2024/2023",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "total assets",
+          "values": [
+            714553,
+            707985,
+            692673
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "loans to customers, amortised cost",
+          "values": [
+            418881,
+            400326,
+            381433
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "customer deposits",
+          "values": [
+            442998,
+            433490,
+            431377
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total equity",
+          "values": [
+            42613,
+            39378,
+            37188
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total liabilities",
+          "values": [
+            671940,
+            668607,
+            655485
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "intangible assets",
+          "values": [
+            7292,
+            7588,
+            7614
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Stocks year end; past FY25/24 asset/loan/deposit values already present, used only as exact join keys. Not customer assets under management or GVA.",
+      "retained_context_ids": "W1 two-year assets lending deposits",
+      "canonical_measure_key": "finance:year-end-balance:FY23-FY25",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Year-end line series for lending and deposits; separate equity scale",
+        "explanatory_wording": "FY23 provides a third consistent year-end anchor; liabilities and equity reconcile to assets.",
+        "drill_down": "measure → stock date → statutory statement revision",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p293 Consolidated balance sheet"
+        },
+        {
+          "source_id": "D20-NAT-S-ar24",
+          "source_revision_key": "D20-SRC-38815039516dd30931ee",
+          "locator": "printed p295 Consolidated balance sheet"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-05",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p297 Consolidated cash flow statement"
+        }
+      ],
+      "observation": "Cash flows changed across the three years, particularly change in banking operating assets and liabilities. Account for currency effects in closing cash; cash and cash equivalents are not total assets or free cash flow.",
+      "reporting_period": "FY2025/FY2024/FY2023",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "change in operating assets and liabilities",
+          "values": [
+            972,
+            -7267,
+            -25679
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "net operating cash flow",
+          "values": [
+            7072,
+            1772,
+            -17438
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "net investing cash flow",
+          "values": [
+            -13765,
+            -12699,
+            -14694
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "net financing cash flow",
+          "values": [
+            -3494,
+            -1886,
+            -6304
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "exchange effect",
+          "values": [
+            775,
+            -1166,
+            -1189
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "net decrease cash equivalents",
+          "values": [
+            -9412,
+            -13979,
+            -39625
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "closing cash equivalents",
+          "values": [
+            95433,
+            104845,
+            118824
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Bank balance sheet flows drive operating cash; do not extrapolate ordinary industrial free cash flow or liquidity adequacy from net cash alone.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "finance:cashflow:FY23-FY25",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Annual cash movement waterfall plus ending stock",
+        "explanatory_wording": "Operating cash flows recovered from a negative FY23, while cash equivalents declined across the series.",
+        "drill_down": "annual statement → cash flow categories → signed reconciliation",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p297 Consolidated cash flow statement"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-06",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; functions/customer and service flows",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p310 Notes, 4 Segmental analysis, IFRS 8"
+        }
+      ],
+      "observation": "Annual IFRS8 operating income and operating profit for three franchises plus central items reconcile to the Group. Group functions distinguish UK retail personal banking, UK-connected wealth, and C&I business banking/mid-market, markets and international banking. International operations include Channel Islands, Isle of Man, Gibraltar and Luxembourg.",
+      "reporting_period": "FY2025/FY2024/FY2023",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "Retail total income",
+          "values": [
+            6495,
+            5650,
+            5931
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "PB&WM total income",
+          "values": [
+            1131,
+            969,
+            990
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "C&I total income",
+          "values": [
+            8809,
+            7957,
+            7421
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "Central items/other total income",
+          "values": [
+            206,
+            127,
+            410
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "Retail operating profit",
+          "values": [
+            3121,
+            2431,
+            2638
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "PB&WM operating profit",
+          "values": [
+            394,
+            264,
+            291
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "C&I operating profit",
+          "values": [
+            4064,
+            3585,
+            3236
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "Central items/other operating profit",
+          "values": [
+            129,
+            -85,
+            13
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Historical annual segment perimeter prior to FY26 Evelyn acquisition. Central costs and intragroup allocations exist; do not treat segment income as independently additive outside the Group. Not SIC codes.",
+      "retained_context_ids": "Run07 9m FY26/25 segment comparison, not annual",
+      "canonical_measure_key": "finance:segment-annual:FY23-FY25",
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Grouped annual segment income/profit bars; central separate",
+        "explanatory_wording": "Retail, wealth and commercial franchises contribute different earnings; central is part of reconciliation, not a fourth customer franchise.",
+        "drill_down": "segment → IFRS 8 → disclosed functions → annual values",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p310 Notes, 4 Segmental analysis, IFRS 8"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-07",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; identity and legal/reporting perimeter",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "location": "printed p313 Note 4 Segmental analysis, Geographical segments"
+        }
+      ],
+      "observation": "Publisher allocates geography by office location. UK office total income £15,556m FY25, £14,095m FY24, £14,004m FY23; group totals £16,641m, £14,703m, £14,752m. Geography also supports UK profit and assets separately. This is stronger local economic context, not national-account GVA.",
+      "reporting_period": "FY2025/FY2024/FY2023",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "UK office total income",
+          "values": [
+            15556,
+            14095,
+            14004
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "office location; net total income, internal service fee income excluded"
+        },
+        {
+          "metric": "USA total income",
+          "values": [
+            246,
+            208,
+            143
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "Europe total income",
+          "values": [
+            745,
+            304,
+            505
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "Rest-of-world total income",
+          "values": [
+            94,
+            96,
+            100
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "UK operating PBT",
+          "values": [
+            7109,
+            6146,
+            6196
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "UK office assets",
+          "values": [
+            638475,
+            627519,
+            610831
+          ],
+          "periods": [
+            "FY2025",
+            "FY2024",
+            "FY2023"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Office allocation is not customer location, legal domicile or UK national-account value added; no extrapolated GVA/share. Group reporting and ONS hold unchanged.",
+      "retained_context_ids": "W1 group-only headline",
+      "canonical_measure_key": "finance:geographic-office-income:FY23-FY25",
+      "presentation": {
+        "target_screen": "Landscape",
+        "graphic": "UK/USA/Europe/RoW annual income partition; do not show as GVA",
+        "explanatory_wording": "The UK office partition is separately disclosed and reconciles to consolidated income, but measures banking income rather than GVA.",
+        "drill_down": "geography → location convention → measures → intercompany footnotes",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-ar25",
+          "source_revision_key": "D20-SRC-c5b9ff33b96e8864e8d6",
+          "locator": "printed p313 Note 4 Segmental analysis, Geographical segments"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-08",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "location": "printed p3 Presentation of information; p5 Annex I UK KM1, rows 1–12"
+        }
+      ],
+      "observation": "Prudential five-quarter capital and RWA measures distinguish amount and ratio. September CET1 capital £27,107m vs June £26,306m; RWA £200,518m vs £199,480m. Current PRA disclosure shows distinct capital ratios and overall requirements; never derive admission or commercial opportunity from prudential headroom.",
+      "reporting_period": "30 Sep 2026 / quarterly as shown",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "CET1 capital",
+          "values": [
+            27107,
+            26306,
+            27996,
+            27066,
+            26769
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total capital",
+          "values": [
+            37335,
+            37651,
+            38850,
+            37375,
+            38292
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total RWA",
+          "values": [
+            200518,
+            199480,
+            196010,
+            193288,
+            189126
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "CET1 ratio",
+          "values": [
+            13.5,
+            13.2,
+            14.3,
+            14.0,
+            14.2
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "overall capital requirements",
+          "values": [
+            15.1,
+            15.1,
+            15.1,
+            15.1,
+            15.1
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "total overall requirement, not CET1-specific threshold"
+        }
+      ],
+      "limitations": "Group regulatory consolidation, not statutory equity. June/Dec CET1 already retained; only expanded series and component/reconciliation new.",
+      "retained_context_ids": "W1 H1 CET1 ratio",
+      "canonical_measure_key": "risk:regulatory-capital:Q3-2026",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Separate capital amount, RWA and ratio panels; no common axis for unlike units",
+        "explanatory_wording": "Regulatory capital and exposure changed together; CET1 ratio is capital relative to risk-weighted assets.",
+        "drill_down": "PRA perimeter → KM1 row → comparator quarter/date",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p3 Presentation of information; p5 Annex I UK KM1, rows 1–12"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-09",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "location": "printed p5 Annex I UK KM1 rows 13–20 and footnotes (3),(4)"
+        }
+      ],
+      "observation": "Group leverage excluding central-bank claims fell to 4.6%, with separate 12-month average LCR 137% and four-quarter average NSFR 131%. All five points are published and comparable under the disclosed method.",
+      "reporting_period": "30 Sep 2026 / quarterly as shown",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "leverage excluding central-bank claims",
+          "values": [
+            4.6,
+            4.7,
+            4.8,
+            4.8,
+            5.0
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "HQLA weighted average",
+          "values": [
+            153976,
+            155983,
+            157047,
+            158667,
+            159634
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "adjusted net cash outflows",
+          "values": [
+            113030,
+            111915,
+            109140,
+            108146,
+            108058
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "LCR 12-month average",
+          "values": [
+            137,
+            140,
+            144,
+            147,
+            148
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "NSFR four-quarter average",
+          "values": [
+            131,
+            132,
+            134,
+            135,
+            135
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "available stable funding",
+          "values": [
+            446629,
+            443082,
+            440349,
+            438001,
+            434231
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "required stable funding",
+          "values": [
+            342156,
+            335039,
+            329299,
+            324800,
+            320987
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Do not equate trailing average ratios to spot quarter-end ratios in interim business report. Basis ratios rounded. Regulatory liquidity is not business cash flow.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "risk:liquidity-KM1:Q3-2026",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Quarter lines with averaging window on legends",
+        "explanatory_wording": "Liquidity and funding ratios use different rolling bases; display separately with the regulatory scope.",
+        "drill_down": "KM1 → exact row / footnote → date",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p5 Annex I UK KM1 rows 13–20 and footnotes (3),(4)"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-10",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "location": "printed p6 UK OV1 risk-weighted exposure amounts, row 29 and rows 1,6,16,20,23,25"
+        }
+      ],
+      "observation": "RWA breakdown by nonoverlapping principal risk types reconciles to £200,518m September and £199,480m June (September exact; June rounded total differs by £0m from these rows).",
+      "reporting_period": "30 Sep / 30 Jun 2026",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "credit risk excluding counterparty",
+          "values": [
+            152611,
+            152452
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "counterparty credit risk",
+          "values": [
+            7654,
+            7670
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "non-trading book securitisation",
+          "values": [
+            8984,
+            8538
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "market risk",
+          "values": [
+            4934,
+            4485
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "operational risk",
+          "values": [
+            26327,
+            26327
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "other exposure",
+          "values": [
+            8,
+            8
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Disclosed row 24 threshold exposures already included elsewhere, do not add; subset rows not separate components. Regulatory risk weights are not observed losses or scores.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "risk:rwa-partition:Q3-2026",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Stacked risk component bar; footnote no duplicate subset rows",
+        "explanatory_wording": "Credit risk dominates disclosed Group RWA; the other risk-type measures are distinct and should not be mistaken for losses.",
+        "drill_down": "OV1 → risk category → nested method and own-funds requirements",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p6 UK OV1 risk-weighted exposure amounts, row 29 and rows 1,6,16,20,23,25"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-11",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "identity and legal/reporting perimeter; multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-holdingsp326",
+          "location": "printed p3 Presentation of information; p5 KM1 rows 1,4,5,17,20"
+        },
+        {
+          "source_id": "D20-NAT-S-p326",
+          "location": "printed p3 separate Group vs NWH disclosures; p5 KM1"
+        }
+      ],
+      "observation": "Ring-fenced subgroup separately reported CET1 capital £20,652m, RWA £166,052m, CET1 12.4%, LCR 124% and NSFR 129%. Parent Group values are not substitutable. Treat nested subgroup as comparison, not additional enterprise scale.",
+      "reporting_period": "30 September 2026",
+      "scope": "NatWest Holdings Group ring-fenced body subgroup (nested within NW Group)",
+      "metrics": [
+        {
+          "metric": "NWH CET1 capital",
+          "values": [
+            20652,
+            20829,
+            21460,
+            20006,
+            21586
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "NWH RWA",
+          "values": [
+            166052,
+            166095,
+            162495,
+            160863,
+            157398
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "NWH CET1 ratio",
+          "values": [
+            12.4,
+            12.5,
+            13.2,
+            12.4,
+            13.7
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "NWH LCR 12m average",
+          "values": [
+            124,
+            127,
+            132,
+            136,
+            138
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "NWH NSFR 4q average",
+          "values": [
+            129,
+            130,
+            131,
+            133,
+            133
+          ],
+          "periods": [
+            "30 Sep 2026",
+            "30 Jun 2026",
+            "31 Mar 2026",
+            "31 Dec 2025",
+            "30 Sep 2025"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Separate NWH regulator-defined consolidation, not National Westminster Bank plc alone; no subtraction to estimate unconsolidated activities.",
+      "retained_context_ids": "W1 legal/group separation hold",
+      "canonical_measure_key": "scope:NWH:ring-fenced-risk:Q3-2026",
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Scope-labelled side-by-side (not stack) or separate drill-down",
+        "explanatory_wording": "Specific ring-fenced regulatory metrics belong to NWH Group; broader Group includes additional activities.",
+        "drill_down": "scope selector → NWH Pillar3 vs parent Pillar3 → KM1",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-holdingsp326",
+          "source_revision_key": "D20-SRC-e3c95d49a392139d13fb",
+          "locator": "printed p3 Presentation of information; p5 KM1 rows 1,4,5,17,20"
+        },
+        {
+          "source_id": "D20-NAT-S-p326",
+          "source_revision_key": "D20-SRC-aab7fbbf39ef7ac7cd4f",
+          "locator": "printed p3 separate Group vs NWH disclosures; p5 KM1"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-12",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "location": "printed p19 Capital flow statement; footnote 1; Capital generation pre-distributions"
+        }
+      ],
+      "observation": "CET1 capital bridge: opening £27,066m, attributable profit +£4,567m, interim dividend -£954m, foreseeable dividends -£1,329m, goodwill/intangible deduction movement -£2,397m (including £2.7bn Evelyn acquisition impact), other signed movements net +£154m, closes £27,107m. Reported pre-distribution generation 0.66%; excluding acquisition day-one impact 2.08%.",
+      "reporting_period": "nine months to 30 Sep 2026",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "CET1 movement components",
+          "values": [
+            27066,
+            4567,
+            -954,
+            -1329,
+            -2397,
+            154,
+            27107
+          ],
+          "unit": "GBP million",
+          "basis": "other net arithmetic from disclosed remaining CET1 row movements; opening and closing stocks"
+        },
+        {
+          "metric": "pre-distribution generation",
+          "values": [
+            0.66,
+            2.08
+          ],
+          "unit": "percent",
+          "basis": "reported inclusive and counterfactual ex day-one acquisition impact"
+        }
+      ],
+      "limitations": "The £2.7bn goodwill/intangibles-related regulatory impact is not the separate £2.7bn enterprise value measure in W1. The exclusion outcome is counterfactual management measure. No estimated later integration benefits.",
+      "retained_context_ids": "W1 Evelyn completion/EV; Run07 AUMA, not this capital mechanism",
+      "canonical_measure_key": "finance:CET1-bridge:Evelyn:2026",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Waterfall with Evelyn deduction explicit; counterfactual separate label",
+        "explanatory_wording": "Acquisition-related capital deductions materially affected capital generation; the disclosed alternative excludes this day-one impact.",
+        "drill_down": "capital flow statement → deductions → exact acquisition note → adjusted measure",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p19 Capital flow statement; footnote 1; Capital generation pre-distributions"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-13",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "location": "printed p22 Credit risk, Segment analysis – portfolio summary, stages and footnotes 1–4"
+        }
+      ],
+      "observation": "Credit stage distribution and ECL exposures disclose increasing stage-2 gross loans; stage-3 total ECL coverage reduced. Group gross loans within IFRS9 ECL framework and FVOCI are not equal to net statutory customer lending. Retail and C&I explanations describe different drivers; management notes uncertain macro inputs and credit card cohort maturation.",
+      "reporting_period": "30 Sep 2026 vs 31 Dec 2025",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "stage 1 gross loans",
+          "values": [
+            412897,
+            386651
+          ],
+          "periods": [
+            "Sep26",
+            "Dec25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "stage 2 gross loans",
+          "values": [
+            47254,
+            38582
+          ],
+          "periods": [
+            "Sep26",
+            "Dec25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "stage 3 gross loans",
+          "values": [
+            4729,
+            4683
+          ],
+          "periods": [
+            "Sep26",
+            "Dec25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total gross loans",
+          "values": [
+            464880,
+            429916
+          ],
+          "periods": [
+            "Sep26",
+            "Dec25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "total ECL provisions",
+          "values": [
+            3602,
+            3585
+          ],
+          "periods": [
+            "Sep26",
+            "Dec25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "stage 3 ECL coverage",
+          "values": [
+            43.26,
+            46.44
+          ],
+          "periods": [
+            "Sep26",
+            "Dec25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Gross loans customers and banks, includes FVOCI, excludes amounts outside framework; provisions include other assets/unutilised exposures. Stage distributions not realised defaults or predictions of customer intention.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "risk:IFRS9-credit-stage:Q3-2026",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Stage loan stocks and separate ECL coverage chart",
+        "explanatory_wording": "Risk classification and provision coverage shifted across FY26; retain method and management’s uncertainty.",
+        "drill_down": "credit risk → stage → segment → definition / management discussion",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p22 Credit risk, Segment analysis – portfolio summary, stages and footnotes 1–4"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-14",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "location": "printed p39 Non-IFRS measures, tables 1 and 2"
+        }
+      ],
+      "observation": "Management income excluding notable items differs from total income by £243m 9m26 vs £189m 9m25. Disclose 9m cost-income 46.4% vs 48.8% and its exclusion of conduct/litigation 45.7% vs 47.8% as separate metrics.",
+      "reporting_period": "9m Sep26 vs 9m Sep25",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "income excluding notable items",
+          "values": [
+            13259,
+            12128
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "notable item adjustments",
+          "values": [
+            243,
+            189
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "litigation/conduct costs",
+          "values": [
+            92,
+            130
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "reported cost:income ratio",
+          "values": [
+            46.4,
+            48.8
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "cost:income excluding litigation/conduct",
+          "values": [
+            45.7,
+            47.8
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Difference from total income includes management-designated items; no interchange of adjusted and IFRS earnings; 9m periods not annualised.",
+      "retained_context_ids": "Run07 reported income and cost groups",
+      "canonical_measure_key": "finance:adjusted-cost-income:9m2026",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Two comparison panels: income reconciliation and cost/income definitions",
+        "explanatory_wording": "Adjusted income and cost efficiency ratios are management metrics; show with statutory anchors and excluded items.",
+        "drill_down": "measure selector → full denominator and excluded items → exact table",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p39 Non-IFRS measures, tables 1 and 2"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-15",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "multi-period economics and reconciliations",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "location": "printed p41 table 7 Group return on tangible equity and table 8 segment return on equity"
+        }
+      ],
+      "observation": "9m annualised attributable profit £6,089m vs £5,448m; adjusted average tangible equity £30,080m vs £27,868m; disclosed RoTE 20.2% vs 19.5%, distinct from RoE 14.1% vs 13.3%. Franchise RoE uses notional equity based on RWAe and equity factor.",
+      "reporting_period": "9m Sep26 vs 9m Sep25",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [
+        {
+          "metric": "annualised attributable profit",
+          "values": [
+            6089,
+            5448
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "adjusted average tangible equity",
+          "values": [
+            30080,
+            27868
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "GBP million",
+          "basis": "published"
+        },
+        {
+          "metric": "Group RoTE",
+          "values": [
+            20.2,
+            19.5
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "Group RoE",
+          "values": [
+            14.1,
+            13.3
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "Retail segment RoE",
+          "values": [
+            26.8,
+            24.7
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "PB&WM segment RoE",
+          "values": [
+            26.8,
+            21.0
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        },
+        {
+          "metric": "C&I segment RoE",
+          "values": [
+            21.1,
+            19.0
+          ],
+          "periods": [
+            "9m26",
+            "9m25"
+          ],
+          "unit": "percent",
+          "basis": "published"
+        }
+      ],
+      "limitations": "Annualisation and adjusted denominators differ; segment RoE not group RoTE or index score. No unsupported comparisons across competitors.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "finance:ROTE-ROE:9m2026",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Paired ratio cards only with measure denominators available; group separately from segment",
+        "explanatory_wording": "Returns depend on the chosen equity definition and annualisation; drill down before comparison.",
+        "drill_down": "RoTE/ROE → numerator, denominator → segment methodology",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p41 table 7 Group return on tangible equity and table 8 segment return on equity"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-16",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "strategy/forces/mechanisms, measured outcomes and uncertainties; leadership and accountability",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "location": "printed p34 Note 2 Litigation and regulatory matters, Investment advice review"
+        }
+      ],
+      "observation": "The 2019 FCA skilled-person review of 2010–15 investment advice concluded in 2021; issuer reports remediation work completed and programme closed by this Q3 disclosure.",
+      "reporting_period": "September 2026 development, as reported 30 October",
+      "scope": "NatWest Group plc consolidated",
+      "metrics": [],
+      "limitations": "Issuer statement on specific programme, not general regulatory clearance, removal of future risk or admission evidence. No affected customer data or remediation amount stated.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "force:investment-advice-remediation:Q3-2026",
+      "presentation": {
+        "target_screen": "Forces",
+        "graphic": "Dated lifecycle timeline with historical review/remediation closure; no severity score",
+        "explanatory_wording": "A specific historic investment-advice remediation programme was reported closed; this is not proof of wider compliance status.",
+        "drill_down": "regulatory matter → review scope → lifecycle → note date",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-q326",
+          "source_revision_key": "D20-SRC-fc22c3419376caf4f765",
+          "locator": "printed p34 Note 2 Litigation and regulatory matters, Investment advice review"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-17",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "technology and dependencies; supplier/customer/contract role and state",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-cleareye",
+          "location": "release body – ClearTrade implementation and ICC/TBML checks; Michael Gilham attribution"
+        }
+      ],
+      "observation": "Announced Cleareye.ai supplier collaboration for ClearTrade platform: planned extraction/classification of paper/digital trade-document data, automated International Chamber of Commerce examination and trade-based money laundering checks. Michael Gilham identified as Trade Product Lead.",
+      "reporting_period": "27 May 2026 announcement",
+      "scope": "NatWest C&I trade finance / Cleareye.ai",
+      "metrics": [],
+      "limitations": "Announced future deployment, price/term, live system dependency, coverage and realised productivity/control outcome not disclosed. No inference of other clients or commercial intent.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "relationship:Cleareye:ClearTrade:2026-05-27",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Role-labelled supplier → trade workflow → controls diagram as proposed",
+        "explanatory_wording": "ClearTrade is an announced trade-processing and compliance automation mechanism, not proof of a live contract outcome.",
+        "drill_down": "counterparty → role and dated state → workflow → missing deployment KPI",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-cleareye",
+          "source_revision_key": "D20-SRC-7ab18eb51c6e53e92b4f",
+          "locator": "release body – ClearTrade implementation and ICC/TBML checks; Michael Gilham attribution"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-18",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "supplier/customer/contract role and state; functions/customer and service flows; technology and dependencies",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-moneyline",
+          "location": "release body – incumbent VRP provider exit, replacement, and pilot feedback; Notes About Payit"
+        }
+      ],
+      "observation": "Moneyline is named Payit customer and longer-standing NatWest banking customer (>15 years as of May announcement). Following previous provider exit, Payit and Moneyline implemented replacement open-banking Variable Recurring Payments; borrowers can vary repayments via their own bank app.",
+      "reporting_period": "12 May 2026 announcement; pilot timing not stated",
+      "scope": "Payit by NatWest / East Lancashire Moneyline",
+      "metrics": [
+        {
+          "metric": "banking relationship age as stated",
+          "value": 15,
+          "unit": "years",
+          "basis": "more than 15 as of 12 May 2026"
+        },
+        {
+          "metric": "pilot respondents reporting greater flexibility",
+          "value": 87,
+          "unit": "percent",
+          "basis": "Moneyline pilot, sample unknown"
+        },
+        {
+          "metric": "prefer VRP over direct debit",
+          "value": 84,
+          "unit": "percent",
+          "basis": "same pilot"
+        },
+        {
+          "metric": "report reduced stress/worry",
+          "value": 76,
+          "unit": "percent",
+          "basis": "same pilot"
+        },
+        {
+          "metric": "feel more payment/budget control",
+          "value": 89,
+          "unit": "percent",
+          "basis": "same pilot"
+        }
+      ],
+      "limitations": "Issuer-reported pilot respondent feedback; sample size, questions, dates, ownership consent limits and actual payment volume missing; no extrapolation across Moneyline customers. Named customer vs anonymous borrowers, no identifying borrowers. Contract values not disclosed.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "relationship:Moneyline:Payit-VRP:2026-05-12",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Service flow with Moneyline and Payit; pilot percentages text only until sample verified",
+        "explanatory_wording": "Payit replaced an exited VRP provider for a social lender; borrower feedback is promising but lacks sample context.",
+        "drill_down": "counterparty → service flow → implementation state → pilot basis/gaps",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-moneyline",
+          "source_revision_key": "D20-SRC-d890cce16ab093cacbed",
+          "locator": "release body – incumbent VRP provider exit, replacement, and pilot feedback; Notes About Payit"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-19",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "supplier/customer/contract role and state; functions/customer and service flows",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-insurance",
+          "location": "release body (product portfolio; all products underwritten by Aviva); footnote mobile-app pre-population"
+        }
+      ],
+      "observation": "NatWest launched own-branded protection including life insurance, critical illness and over-50s cover with Aviva underwriting all products. Critical illness cover specified 52 conditions. Mortgage journey integrations include digital and app channels; app quote pre-population stated for March.",
+      "reporting_period": "25 Feb 2026 launch announcement",
+      "scope": "UK NatWest branded protection and Aviva underwriting",
+      "metrics": [
+        {
+          "metric": "critical illness listed conditions",
+          "value": 52,
+          "unit": "conditions",
+          "basis": "announced enhanced cover; terms apply"
+        }
+      ],
+      "limitations": "Aviva is underwriter, not automatically sole technology supplier. Distinguish protection customer service from retail mortgage loan. March feature planned, verify it actually launched; premiums/contract term/volume missing.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "relationship:Aviva:protection:2026-02-25",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Customer → NatWest distribution channel → Aviva underwriting role; no value-width",
+        "explanatory_wording": "NatWest distributes a branded protection product while Aviva underwrites; channel roadmap and live state must remain separate.",
+        "drill_down": "product group → distribution vs underwriter → announcement and product terms",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-insurance",
+          "source_revision_key": "D20-SRC-e62d313be4d5467d7327",
+          "locator": "release body (product portfolio; all products underwritten by Aviva); footnote mobile-app pre-population"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-20",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "leadership and accountability; technology and dependencies",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-dataofficer",
+          "location": "release body – appointment, expected January start, reporting to Group CIO, remit"
+        }
+      ],
+      "observation": "Triona O’Keeffe was appointed incoming Chief Data and Analytics Officer, expected to join January 2027 reporting to Group CIO Scott Marcar. Expanded remit integrates engineering, data and AI. Do not present as current holder before effective start.",
+      "reporting_period": "29 July 2026 announcement; expected Jan 2027",
+      "scope": "NatWest Group expanded data and engineering function",
+      "metrics": [],
+      "limitations": "Expected start after run date; current incumbent and precise effective date unknown. Appointment evidence only; adoption/efficiency outcomes not established.",
+      "retained_context_ids": "",
+      "canonical_measure_key": "leadership:CD&AO:announced:2026-07-29",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated incoming accountability edge, not filled current role box",
+        "explanatory_wording": "The announced role combines data and engineering accountability and has a future effective start.",
+        "drill_down": "leadership role → appointment date → expected effective date → verification action",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-dataofficer",
+          "source_revision_key": "D20-SRC-12c90a2cadf292bcff1d",
+          "locator": "release body – appointment, expected January start, reporting to Group CIO, remit"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-21",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "technology and dependencies; supplier/customer/contract role and state; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-dataprogress",
+          "location": "Q&A: progress, examples, Data Marketplace and next stage"
+        }
+      ],
+      "observation": "First-year progress update establishes core Data Marketplace in place; a central internal data access capability, not sales marketplace. C&I teams can self-serve analysis; Finance identified balance-sheet efficiency/liquidity opportunities; CIO reports some data engineering elapsed time moved from weeks to days.",
+      "reporting_period": "12 Nov 2026; first programme year",
+      "scope": "Group Enterprise Data Transformation with AWS and Accenture",
+      "metrics": [],
+      "limitations": "Qualitative issuer account only; no universal cycle-time metric, liquidity amount, deployment coverage, cost or attributable supplier-specific benefits. Existing 5-year AWS/Accenture collaboration retained as same programme, not new relationship; no multiplication of counterparties or assumed procurement.",
+      "retained_context_ids": "W1 AWS + Accenture five-year agreement",
+      "canonical_measure_key": "programme:AWS-Accenture:EDT:2026-year1",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Mechanism pathway: sources → catalogue → self-service C&I/Finance; no performance chart",
+        "explanatory_wording": "A year into the existing collaboration, the core data-access layer is reported in place; claimed operational changes remain qualitative.",
+        "drill_down": "same programme → operational milestones → reported applications → outcome verification",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-dataprogress",
+          "source_revision_key": "D20-SRC-b835b173654663996002",
+          "locator": "Q&A: progress, examples, Data Marketplace and next stage"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-22",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "functions/customer and service flows; supplier/customer/contract role and state; technology and dependencies",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-sainsbury",
+          "location": "release body – acquisition distinction, product list, expected availability; Notes About NatWest Boxed"
+        }
+      ],
+      "observation": "Post-2025 core bank portfolio acquisition, new distribution agreement separately announced for NatWest Nectar credit card (NatWest Retail) and instant access savings/unsecured loans via Sainsbury digital channels (NatWest Boxed). NatWest Boxed describes cloud-native BaaS with platform, licensing, compliance and support; same release identifies earlier AA and Saga partners as role context.",
+      "reporting_period": "1 April 2026 agreement; anticipated H2 rollout",
+      "scope": "NatWest Retail, NatWest Boxed and Sainsbury’s/Nectar",
+      "metrics": [
+        {
+          "metric": "Boxed employees at announcement",
+          "value": 600,
+          "unit": "people",
+          "basis": "more than 600 across UK and Poland; issuer notes"
+        }
+      ],
+      "limitations": "H2 expected availability is not verified live. Agreement value and contractual terms unknown; acquisition and new partnership distinct, not double-counted. AA/Saga not independently updated. Boxed employee figure not UK-only.",
+      "retained_context_ids": "W1 acquisition history if present",
+      "canonical_measure_key": "relationship:Sainsburys:Nectar-Boxed:2026-04-01",
+      "presentation": {
+        "target_screen": "Landscape / Inside",
+        "graphic": "Two role-based distribution lanes; one card and one embedded-finance platform; no quantified economics",
+        "explanatory_wording": "Retail distribution and Boxed embedded finance are distinct channels under a new agreement following the acquisition.",
+        "drill_down": "Sainsbury’s → product / channel → platform → planned vs live → terms gap",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-sainsbury",
+          "source_revision_key": "D20-SRC-445deac1e577925f51b4",
+          "locator": "release body – acquisition distinction, product list, expected availability; Notes About NatWest Boxed"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-23",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "functions/customer and service flows; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-wealthplan",
+          "location": "Where we see opportunities for growth; Bringing the businesses together; Redesigning financial planning and advice"
+        }
+      ],
+      "observation": "PB&WM CEO reports common leadership, bidirectional referrals and single Financial Planning and Investment leadership already in place. Service/process convergence is planned from 2027; digital/platform convergence from 2028, including common payments infrastructure. Advice design includes digital, remote and in-person pathways, with planner judgement retained.",
+      "reporting_period": "26 Nov 2026 investor spotlight follow-up",
+      "scope": "PB&WM combined Coutts/Evelyn organisation",
+      "metrics": [],
+      "limitations": "Reported present state distinguish from planned change. No claim of current common technology platform, individual customer intent, procurement opportunity, integration completion or full UK economic partition.",
+      "retained_context_ids": "Run07 Evelyn leadership and AUMA, not delivery milestones",
+      "canonical_measure_key": "programme:Evelyn-integration:phased-model:2026-11-26",
+      "presentation": {
+        "target_screen": "Inside / Forces",
+        "graphic": "Phased dated current-v-planned roadmap and service pathways",
+        "explanatory_wording": "Leadership and referrals are reported integrated; service and technology convergence remain future milestones.",
+        "drill_down": "programme → milestone → date → observed/planned state → original investor follow-up",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-wealthplan",
+          "source_revision_key": "D20-SRC-f2a982b2748a945c0f5a",
+          "locator": "Where we see opportunities for growth; Bringing the businesses together; Redesigning financial planning and advice"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-24",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "functions/customer and service flows; strategy/forces/mechanisms, measured outcomes and uncertainties",
+      "classification": "mixed factual issuer attribution and forward-looking management target",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-wealthplan",
+          "location": "A stronger platform for growth; Where we see opportunities for growth; Turning growth into sustainable returns; Supporting wider investment case"
+        }
+      ],
+      "observation": "Issuer reports H1 2026 increase in new AUM inflows 33%, 45,000 new investors from Group (+60% year on year), and 30% rise in first-time Retail NatWest Invest users over 9m 2026. Separately targets £150m revenue and £120m cost synergies by 2030 and >£200bn AUMA. Target amounts are management projections, not observed outcomes.",
+      "reporting_period": "2026 reported outcome and 2030 targets",
+      "scope": "PB&WM segment as reported post-acquisition",
+      "metrics": [
+        {
+          "metric": "H1 new AUM inflow increase",
+          "value": 33,
+          "unit": "percent",
+          "basis": "issuer-reported H1 2026"
+        },
+        {
+          "metric": "new Group investors",
+          "value": 45000,
+          "unit": "people",
+          "basis": "H1 issuer-reported; +60% YoY"
+        },
+        {
+          "metric": "first-time Retail digital investors growth",
+          "value": 30,
+          "unit": "percent",
+          "basis": "9m FY26, issuer reported"
+        },
+        {
+          "metric": "2030 revenue synergy target",
+          "value": 150,
+          "unit": "GBP million",
+          "basis": "around, projected"
+        },
+        {
+          "metric": "2030 cost synergy target",
+          "value": 120,
+          "unit": "GBP million",
+          "basis": "around, projected"
+        },
+        {
+          "metric": "2030 AUMA ambition",
+          "value": 200,
+          "unit": "GBP billion",
+          "basis": "more than, target only"
+        }
+      ],
+      "limitations": "No customer identifiers or buyer intention; no unverified attribution of growth to merger; AUMA stock already reported in Run07 and excluded from new observations except target. Targets may change; later actuals and denominator definitions missing.",
+      "retained_context_ids": "Run07 actual AUMA bridge",
+      "canonical_measure_key": "strategy:PBWM:outcomes-targets:2026-11-26",
+      "presentation": {
+        "target_screen": "Forces / Inside",
+        "graphic": "Observed result cards with explicit period; separate target road-map and no implied trajectories",
+        "explanatory_wording": "Reported investor growth and future synergy targets are distinct; no target counts as achieved.",
+        "drill_down": "reported metric → period → basis; future targets → strategy and later actual validation",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-wealthplan",
+          "source_revision_key": "D20-SRC-f2a982b2748a945c0f5a",
+          "locator": "A stronger platform for growth; Where we see opportunities for growth; Turning growth into sustainable returns; Supporting wider investment case"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-NAT-25",
+      "enterprise": "NatWest Group plc",
+      "existing_route": "/mundara/uk/banking/natwest",
+      "canonical_binding_candidate": "research-subject:natwest-group-plc / BK-ENT-002; confirm current canonical mapping",
+      "field": "leadership and accountability; functions/customer and service flows; technology and dependencies",
+      "classification": "direct_factual_observation",
+      "novelty": "incremental_candidate_vs_reviewed_W1_R07",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-NAT-S-operatingofficer",
+          "location": "dated release body – Holian remit, CIO refocus, named teams reporting to CEO"
+        },
+        {
+          "source_id": "D20-NAT-S-dataprogress",
+          "location": "12 Nov 2026 byline and Q&A – Group CIO"
+        }
+      ],
+      "observation": "James Holian’s role as Chief Customer and Operations Officer was effective 1 October 2025, coordinating three customer franchises and expert functions. CIO Scott Marcar refocused on technology, AI and data; People, Corporate Affairs, Marketing and Legal/Governance/Regulatory Affairs moved to direct CEO reporting. Nov26 Q&A confirms CIO role.",
+      "reporting_period": "1 Oct 2025 effective change; Nov 2026 dated CIO role reconfirmation",
+      "scope": "NatWest Group franchises and central functions",
+      "metrics": [],
+      "limitations": "Prior Run07 may already contain Holian and Marcar names; only dated responsibility/reporting-line change is incremental, not new names. Subsequent changes may exist; do not present entire current organisation chart until currentness checked.",
+      "retained_context_ids": "Run07 ExCo names; not duplicate names",
+      "canonical_measure_key": "leadership:operating-model:2025-10-01",
+      "presentation": {
+        "target_screen": "Inside",
+        "graphic": "Dated accountability diagram with named central functions; proposed currentness badge withheld",
+        "explanatory_wording": "The 2025 reorganisation separated customer-operating coordination from CIO technology leadership, with central functions reporting to CEO.",
+        "drill_down": "role → remit / direct reporting → start date → current validation",
+        "render_status": "proposal_not_rendered_or_admitted"
+      },
+      "independent_stages": "source owner admission pending; independent model/served/review stages not evidenced",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-NAT-S-operatingofficer",
+          "source_revision_key": "D20-SRC-62bfaa5638bbbf07da30",
+          "locator": "dated release body – Holian remit, CIO refocus, named teams reporting to CEO"
+        },
+        {
+          "source_id": "D20-NAT-S-dataprogress",
+          "source_revision_key": "D20-SRC-b835b173654663996002",
+          "locator": "12 Nov 2026 byline and Q&A – Group CIO"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    }
+  ],
+  "manifest": "2026-12-29-run-20-banking-certification-source-manifest.json",
+  "capture_ledger": "2026-12-29-run-20-banking-certification-capture-attempt-ledger.json",
+  "field_matrix": "2026-12-29-run-20-banking-certification-field-gap-matrix.json"
+}

@@ -1,0 +1,2631 @@
+{
+  "as_of": "2026-12-29",
+  "scheduled_slot_local": "2026-12-29T00:00:00+00:00",
+  "run_index_candidate": 20,
+  "industry": "Banking / wider Financial Services",
+  "enterprise": "Lloyds Banking Group plc",
+  "existing_entity_binding_candidate": "BK-ENT-001; research-subject:lloyds-banking-group-plc; /mundara/uk/banking/lloyds; no verification of private/production canonical ID",
+  "authority": "Research-only. Current accepted main and exact reviewed prior #809 branch; #829 calibration only, no certification seal, Source admission, canonical/serving promotion or integration.",
+  "authority_review": {
+    "main_sha": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+    "pilot_head": "b2454945daf32c8cabd7b5c7669a8d857847a8c1",
+    "calibration_head": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+    "repository_files": [
+      {
+        "name": "reuse",
+        "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+        "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+        "blob_sha": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a"
+      },
+      {
+        "name": "nonfinancial",
+        "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+        "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+        "blob_sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273"
+      },
+      {
+        "name": "comparative",
+        "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+        "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+        "blob_sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8"
+      },
+      {
+        "name": "inventory",
+        "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+        "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+        "blob_sha": "4fac140545e0b883d15a9239c8286a2179c67cdc"
+      },
+      {
+        "name": "ref",
+        "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d"
+      },
+      {
+        "name": "factual",
+        "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e"
+      },
+      {
+        "name": "contract",
+        "path": "docs/architecture/enterprise-twin-production/README.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6"
+      },
+      {
+        "name": "models",
+        "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "75f59abc00856b3da8afdd4af261623f40b101c4"
+      },
+      {
+        "name": "p7audit",
+        "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c"
+      },
+      {
+        "name": "wave07",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-27-run-07-banking-depth-observations.json",
+        "ref": "b2454945daf32c8cabd7b5c7669a8d857847a8c1",
+        "blob_sha": "a624c0fb0f06758f8c20653bac7e7370dfbe160d"
+      },
+      {
+        "name": "p73",
+        "path": "docs/flora-runtime/mundara-p73/README.md",
+        "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+        "blob_sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a"
+      },
+      {
+        "name": "revisions",
+        "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "9461f04a000c4e00094a9b2179533cc58a01d74c"
+      },
+      {
+        "path": "enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "a16f35b83722c1ad6dda5aba3e26af5a74770e22"
+      },
+      {
+        "path": "enterprise-knowledge/banking/research-model/Assessment-Overlay.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "b0fe5fdab3c71e5633aee8ba0c6c0db7d777a7cd"
+      },
+      {
+        "path": "enterprise-knowledge/banking/enterprises/lloyds/Lloyds-Enterprise-Twin.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "0dd53188458f674d9ef5ff5010b3e978a2f2fb3c"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Backlog-Disposition.csv",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "44a2f98070edfbe9f6b73f4a1227f370c21c8a54"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Proof.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "1f2b94ea8cacb45a8bd3cd4d1fa94b94957d23b3"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Completion.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "970e1e89d198ec8549741d0a46af5dcee97d7b7d"
+      },
+      {
+        "path": "docs/flora-runtime/public-facts-policy/lloyds-q3-disposition.md",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "4f5e4b2a720dd0465f1aa8624639195604a83036"
+      },
+      {
+        "path": "cios/applications/flora/mundara_public_evidence.py",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "b75d47871f2862ba0412cc08930402e7fbafb95b"
+      },
+      {
+        "path": "cios/applications/flora/mundara_r2_platforms.py",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3"
+      },
+      {
+        "path": "docs/research/mundara-r3/package-inputs/suppliers.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "a9708345dd9fc49d649a811ddc9219d4861eb4a0"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Recovery.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "e71b163ed4d2a19408dea89d0111ed8eb833c230"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Source-Register.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "2a6f5094f077474ee5789ea67806f5f69385cd97"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Entity-Crosswalk.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "7e87af8692ab75530ee27b87b58b1457b3e1ef53"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/Deduplication.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "cb01f6aecc008705af1cc315dafd9dfd286b5846"
+      },
+      {
+        "path": "docs/research/lloyds-intelligence-recovery/File-Inventory.txt",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "7669a4680235c07d5339d2ac51e4c232466de63c"
+      },
+      {
+        "path": "enterprise-knowledge/banking/research-model/source-snapshots/LEI-Lloyds-H126.json",
+        "ref": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+        "blob_sha": "c616a79049600daf4dfe8aa9d0e1dbc1cfd838ff"
+      }
+    ],
+    "retained_reference": "Exact current accepted production contract and Lloyds reference ; proposed #829 calibration inventories, comparative worklist, Q326 reuse and non-financial candidate worklist; source-owner determination 27 November supersedes older §2 restriction for ordinary factual method."
+  },
+  "retained_reuse": {
+    "q326": {
+      "record": "PFI-LBG-Q326",
+      "blob_sha": "a16f35b83722c1ad6dda5aba3e26af5a74770e22",
+      "typed_binding_keys": [
+        "group_underlying_nii",
+        "banking_nim",
+        "average_banking_assets",
+        "group_underlying_nii-2025",
+        "other_income-2026",
+        "other_income-2025",
+        "lease_depreciation-2026",
+        "lease_depreciation-2025",
+        "net_operating_income-2026",
+        "net_operating_income-2025",
+        "operating_costs-2026",
+        "operating_costs-2025",
+        "remediation-2026",
+        "remediation-2025",
+        "credit_impairment-2026",
+        "credit_impairment-2025",
+        "underlying_profit_before_tax-2026",
+        "underlying_profit_before_tax-2025",
+        "restructuring-2026",
+        "restructuring-2025",
+        "volatility-2026",
+        "volatility-2025",
+        "profit_before_tax-2026",
+        "profit_before_tax-2025",
+        "profit_after_tax-2026",
+        "profit_after_tax-2025",
+        "banking_nim-2025",
+        "average_banking_assets-2025",
+        "customer_deposits-2026",
+        "customer_deposits-2025",
+        "risk_weighted_assets-2026",
+        "risk_weighted_assets-2025",
+        "cet1-2026",
+        "cet1-2025",
+        "cet1-proforma-2025"
+      ],
+      "comparisons": 9,
+      "bridges": 2,
+      "scope": "attributed_analytical_working_views",
+      "audience": "flora_research_views",
+      "source_revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562"
+    },
+    "q326_identity_revalidated": true,
+    "annual_duplicate_q326_stock_axes": 3,
+    "distinct_input_records": [
+      "PFI-LBG-Q326 (35 typed value pointers, 9 comparisons, 2 bridges; verified same source digest)",
+      "LEI-Lloyds-H126 (74 H1 segment measurements and 19 comparisons; retained references not revalidated to originals in this slot)",
+      "Assessment Overlay (40 sources, 148 claims; review all retained claim strings for overlap, no bulk new copying)",
+      "Recovery R01-R21 and concept notes, proof and Source register; exact scope and isolated proofs retained, not production acceptance",
+      "LGV2-FRAUD June workflow/owner, R02/R04 Connected Finance role, LCE-SETTLEMENT Visa pilot, and REC-TIER-F07 retained; distinct later or separate event evidence, no duplicates"
+    ],
+    "new_source_admissions": 0,
+    "new_eligible_retained_claims": 0,
+    "eligible_operation_note": "Owner supports minimal ordinary factual research. Exact current source digest and prior eligible projections remain governed; no claim of new or generic eligibility."
+  },
+  "comparative_worklist": {
+    "planned_seed_atoms": 82,
+    "annual_atoms_researched_by_exact_proposed_ids": 51,
+    "annual_new_axes_candidate": 48,
+    "annual_reuses": 3,
+    "current_interim_pointer_count": 35,
+    "annual_metrics": [
+      "LBG-F-06/banking_nim/2023-01-01_2023-12-31",
+      "LBG-F-06/banking_nim/2024-01-01_2024-12-31",
+      "LBG-F-06/banking_nim/2025-01-01_2025-12-31",
+      "LBG-F-06/average_banking_assets/2023-01-01_2023-12-31",
+      "LBG-F-06/average_banking_assets/2024-01-01_2024-12-31",
+      "LBG-F-06/average_banking_assets/2025-01-01_2025-12-31",
+      "LBG-F-06/group_underlying_nii/2023-01-01_2023-12-31",
+      "LBG-F-06/group_underlying_nii/2024-01-01_2024-12-31",
+      "LBG-F-06/group_underlying_nii/2025-01-01_2025-12-31",
+      "LBG-F-06/net_operating_income/2023-01-01_2023-12-31",
+      "LBG-F-06/net_operating_income/2024-01-01_2024-12-31",
+      "LBG-F-06/net_operating_income/2025-01-01_2025-12-31",
+      "LBG-F-06/other_income/2023-01-01_2023-12-31",
+      "LBG-F-06/other_income/2024-01-01_2024-12-31",
+      "LBG-F-06/other_income/2025-01-01_2025-12-31",
+      "LBG-F-06/lease_depreciation/2023-01-01_2023-12-31",
+      "LBG-F-06/lease_depreciation/2024-01-01_2024-12-31",
+      "LBG-F-06/lease_depreciation/2025-01-01_2025-12-31",
+      "LBG-F-06/underlying_profit_before_tax/2023-01-01_2023-12-31",
+      "LBG-F-06/underlying_profit_before_tax/2024-01-01_2024-12-31",
+      "LBG-F-06/underlying_profit_before_tax/2025-01-01_2025-12-31",
+      "LBG-F-06/credit_impairment/2023-01-01_2023-12-31",
+      "LBG-F-06/credit_impairment/2024-01-01_2024-12-31",
+      "LBG-F-06/credit_impairment/2025-01-01_2025-12-31",
+      "LBG-F-06/operating_costs/2023-01-01_2023-12-31",
+      "LBG-F-06/operating_costs/2024-01-01_2024-12-31",
+      "LBG-F-06/operating_costs/2025-01-01_2025-12-31",
+      "LBG-F-06/remediation/2023-01-01_2023-12-31",
+      "LBG-F-06/remediation/2024-01-01_2024-12-31",
+      "LBG-F-06/remediation/2025-01-01_2025-12-31",
+      "LBG-F-06/profit_after_tax/2023-01-01_2023-12-31",
+      "LBG-F-06/profit_after_tax/2024-01-01_2024-12-31",
+      "LBG-F-06/profit_after_tax/2025-01-01_2025-12-31",
+      "LBG-F-06/profit_before_tax/2023-01-01_2023-12-31",
+      "LBG-F-06/profit_before_tax/2024-01-01_2024-12-31",
+      "LBG-F-06/profit_before_tax/2025-01-01_2025-12-31",
+      "LBG-F-06/volatility/2023-01-01_2023-12-31",
+      "LBG-F-06/volatility/2024-01-01_2024-12-31",
+      "LBG-F-06/volatility/2025-01-01_2025-12-31",
+      "LBG-F-06/restructuring/2023-01-01_2023-12-31",
+      "LBG-F-06/restructuring/2024-01-01_2024-12-31",
+      "LBG-F-06/restructuring/2025-01-01_2025-12-31",
+      "LBG-F-06/customer_deposits/2023-12-31",
+      "LBG-F-06/customer_deposits/2024-12-31",
+      "LBG-F-06/customer_deposits/2025-12-31",
+      "LBG-F-06/cet1/2023-12-31",
+      "LBG-F-06/cet1/2024-12-31",
+      "LBG-F-06/cet1/2025-12-31",
+      "LBG-F-06/risk_weighted_assets/2023-12-31",
+      "LBG-F-06/risk_weighted_assets/2024-12-31",
+      "LBG-F-06/risk_weighted_assets/2025-12-31"
+    ],
+    "reconciliation_checks": [
+      {
+        "year": 2023,
+        "bridge_residual_gbp_m": {
+          "income": 0,
+          "underlying_profit": 0,
+          "statutory_pbt": 0
+        },
+        "classification": "original_reconciliation_check_not_new_issuer_fact"
+      },
+      {
+        "year": 2024,
+        "bridge_residual_gbp_m": {
+          "income": 0,
+          "underlying_profit": 0,
+          "statutory_pbt": 0
+        },
+        "classification": "original_reconciliation_check_not_new_issuer_fact"
+      },
+      {
+        "year": 2025,
+        "bridge_residual_gbp_m": {
+          "income": 0,
+          "underlying_profit": 0,
+          "statutory_pbt": 0
+        },
+        "classification": "original_reconciliation_check_not_new_issuer_fact"
+      }
+    ],
+    "limitation": "Proposed #829 sample atoms only, not approved denominator or completeness measure. Annual 2024 figures exact matched across two original reports; 9M 2026 comparison unchanged. Additional role-specific measures and annual legal-bank, segment, liquidity and return evidence still required."
+  },
+  "scope_reconciliation": [
+    "LBG Group consolidated, prudential scope, interest-earning banking APM, operating unit, service user, and PSR combined legal PSP scopes remain distinct; no global Group revenue treated as UK GVA.",
+    "No P6.1 economic partition value advanced; official SIC crosswalk remains separate from operating roles, and ONS query-bearing workbook untouched.",
+    "Named provider / user / trading counterparty / technology network / legal contract are different edges; no actual contract term, value or expiry invented.",
+    "GSI legal-entity versus UK-operations route unchanged, not evaluated or merged."
+  ],
+  "next_actions": [
+    "Independent Source/Financial review on FY2024/25 original revisions and 48 candidate annual axis pointers; reconcile exact existing FY25 stocks and current Q326 retained values before ingestion; preserve compatible issuer-homepage attribution and §5 PDF deep-link hold.",
+    "Resolve legal/reporting/operating group identity and current canonical bindings; retain exact PSP dual-entity cluster; no inferred UK GVA, legal-bank allocation or group brand equivalence.",
+    "Obtain confirmed current Sameer Gupta and Manija Poulatova roles, decision rights and committee/operating accountability; no budget/buyer inference.",
+    "Trace October fraud workflow to actual named systems, host and precise cohort; independent control assurance and measured time/loss/overrides/denominator and fully scoped net cost/benefit.",
+    "Obtain current firm-specific APP reimbursement data under changed policy and compatible denominators; do not compare current aggregate with historical group-cluster rate.",
+    "Confirm exact contract actors, service/hosting/notice/term/role for Complidata and Cambridge Spark, Halspan actual relationship status, and December wallet service provider, counterparties/volume/implementation state; official GBS award notice and commencement still unverified.",
+    "Independent model review of LBG-F and LBG-M proposed anchors, approved scope/atomic census, lifecycle/withdrawal and actual served/access review; no certificate, no score, no TPC-004 change."
+  ],
+  "QA": {
+    "unique_observation_ids": true,
+    "distinct_deduplication_keys": true,
+    "source_refs_resolve": true,
+    "clean_original_http200": true,
+    "fy2024_bridge_overlap_reconciled": true,
+    "annual_axis_unique": 51,
+    "retained_2025_stock_atoms_not_new": 3,
+    "bridges_residual_zero": true,
+    "no_protected_document_persisted": true,
+    "source_regime_break_recorded": true,
+    "status_counts": {
+      "new_candidate_vs_reviewed_retained_and_calibration": 18,
+      "mixed_new_annual_axes_and_retained_pointer": 2,
+      "retained_revalidation_only": 2,
+      "held_methodological_comparison": 1
+    },
+    "new_verified_candidate_groups_excluding_revalidation_and_method_hold": 20,
+    "new_certified_full_twins": 0,
+    "new_source_admissions": 0,
+    "accepted_rendered_delta": 0,
+    "review_caveat": "No global duplicate or live private inventory proof; novelty bounded to exact reviewed main, #829 worklists and prior pilot materials. Proposal IDs not canonical requirement denominator. No reliable usage/spend measure."
+  },
+  "candidate_status": "partial/research-ready groups; independent admission/model/served/review still missing; no maturity change",
+  "records": [
+    {
+      "id": "D20-LBG-01",
+      "observation_id": "D20-LBG-01",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Annual net-interest and banking margin history",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        },
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p316/PDF p320 Banking net interest margin definition"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p310/PDF p312 Banking net interest margin definition"
+        }
+      ],
+      "observation": "Aligned three annual periods for group underlying net interest income, separate banking NIM and average banking asset base. FY2024 matches across both report revisions. No annual/interim conflation.",
+      "reporting_period": "FY2023–FY2025 separate full years",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution; banking-only APM where indicated",
+      "metrics": [
+        {
+          "metric": "banking_nim",
+          "value": 3.11,
+          "unit": "percent",
+          "basis": "issuer banking APM",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "interest-earning banking business, not consolidated Group-wide margin",
+          "atom_candidate": "LBG-F-06/banking_nim/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "banking_nim",
+          "value": 2.95,
+          "unit": "percent",
+          "basis": "issuer banking APM",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "interest-earning banking business, not consolidated Group-wide margin",
+          "atom_candidate": "LBG-F-06/banking_nim/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "banking_nim",
+          "value": 3.06,
+          "unit": "percent",
+          "basis": "issuer banking APM",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "interest-earning banking business, not consolidated Group-wide margin",
+          "atom_candidate": "LBG-F-06/banking_nim/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "average_banking_assets",
+          "value": 453.3,
+          "unit": "GBP bn",
+          "basis": "issuer period average banking APM",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "interest-earning banking assets, period averages",
+          "atom_candidate": "LBG-F-06/average_banking_assets/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "average_banking_assets",
+          "value": 451.2,
+          "unit": "GBP bn",
+          "basis": "issuer period average banking APM",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "interest-earning banking assets, period averages",
+          "atom_candidate": "LBG-F-06/average_banking_assets/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "average_banking_assets",
+          "value": 462.9,
+          "unit": "GBP bn",
+          "basis": "issuer period average banking APM",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "interest-earning banking assets, period averages",
+          "atom_candidate": "LBG-F-06/average_banking_assets/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "group_underlying_nii",
+          "value": 13765,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/group_underlying_nii/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "group_underlying_nii",
+          "value": 12845,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/group_underlying_nii/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "group_underlying_nii",
+          "value": 13635,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/group_underlying_nii/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        }
+      ],
+      "limitations": "NIM numerator removes non-banking expense; do not divide consolidated Group NII by banking assets. FY2026 9M remains separate existing record.",
+      "proposed_requirement_ids": [
+        "LBG-F-05",
+        "LBG-F-06",
+        "LBG-F-07"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-05",
+        "LBG-M-09"
+      ],
+      "proposed_atomic_refs": [
+        "LBG-F-06/banking_nim/2023-01-01_2023-12-31",
+        "LBG-F-06/banking_nim/2024-01-01_2024-12-31",
+        "LBG-F-06/banking_nim/2025-01-01_2025-12-31",
+        "LBG-F-06/average_banking_assets/2023-01-01_2023-12-31",
+        "LBG-F-06/average_banking_assets/2024-01-01_2024-12-31",
+        "LBG-F-06/average_banking_assets/2025-01-01_2025-12-31",
+        "LBG-F-06/group_underlying_nii/2023-01-01_2023-12-31",
+        "LBG-F-06/group_underlying_nii/2024-01-01_2024-12-31",
+        "LBG-F-06/group_underlying_nii/2025-01-01_2025-12-31"
+      ],
+      "retained_context_ids": [
+        "LBG-F-05",
+        "LBG-F-06",
+        "PFI-LBG-Q326 9M atoms",
+        "REC R01"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Small multiples: annual NII (£m) and issuer banking NIM (%) with separate banking-assets tooltip; no stitched 9M trend.",
+        "explanatory_wording": "Three comparable annual Group income periods; bank NIM is separately scoped.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Source owner reconcile actual annual revision and individual atoms; independent Financial reviewer confirm APM definitions and reporting scope.",
+      "deduplication_key": "378827ed44b347e9946e9bc3e33d5201bb463616c92f4e366c5a9fb215b37542",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        },
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p316/PDF p320 Banking net interest margin definition"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p310/PDF p312 Banking net interest margin definition"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-02",
+      "observation_id": "D20-LBG-02",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Annual income composition and lease-cost reconciliation",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "observation": "Underlying income equals underlying NII plus other income minus operating-lease depreciation in each annual period; the repeated FY2024 measures agree.",
+      "reporting_period": "FY2023–FY2025 separate full years",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "metrics": [
+        {
+          "metric": "net_operating_income",
+          "value": 17932,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/net_operating_income/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "net_operating_income",
+          "value": 17117,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/net_operating_income/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "net_operating_income",
+          "value": 18301,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/net_operating_income/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "other_income",
+          "value": 5123,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/other_income/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "other_income",
+          "value": 5597,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/other_income/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "other_income",
+          "value": 6120,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/other_income/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "lease_depreciation",
+          "value": -956,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/lease_depreciation/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "lease_depreciation",
+          "value": -1325,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/lease_depreciation/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "lease_depreciation",
+          "value": -1454,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/lease_depreciation/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        }
+      ],
+      "limitations": "Three arithmetic identities reproduced using signed lease amounts; no gross revenue, UK turnover or GVA equivalence; cannot allocate lease expense to legal entity without note-level evidence.",
+      "proposed_requirement_ids": [
+        "LBG-F-05",
+        "LBG-F-06"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-05"
+      ],
+      "proposed_atomic_refs": [
+        "LBG-F-06/net_operating_income/2023-01-01_2023-12-31",
+        "LBG-F-06/net_operating_income/2024-01-01_2024-12-31",
+        "LBG-F-06/net_operating_income/2025-01-01_2025-12-31",
+        "LBG-F-06/other_income/2023-01-01_2023-12-31",
+        "LBG-F-06/other_income/2024-01-01_2024-12-31",
+        "LBG-F-06/other_income/2025-01-01_2025-12-31",
+        "LBG-F-06/lease_depreciation/2023-01-01_2023-12-31",
+        "LBG-F-06/lease_depreciation/2024-01-01_2024-12-31",
+        "LBG-F-06/lease_depreciation/2025-01-01_2025-12-31"
+      ],
+      "retained_context_ids": [
+        "PFI-LBG-Q326 existing 9M bridge",
+        "REC R01/R03"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Annual bridge from NII and other income through signed lease depreciation to net income; independent plot only.",
+        "explanatory_wording": "Net underlying income reconciles to three independently stated inputs.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Reviewer validate source/lifecycle plus scope and model bridge without duplicating existing Q326 entities.",
+      "deduplication_key": "c6aa25187adc4d9d7725b461bb564e5228da147dd79727aaf090c588272363eb",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-03",
+      "observation_id": "D20-LBG-03",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Annual operating cost, remediation and impairment bridge",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "observation": "Annual underlying profit reconciles from net income after signed operating costs, remediation and impairment. FY2024 repeated comparators match.",
+      "reporting_period": "FY2023–FY2025 separate full years",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "metrics": [
+        {
+          "metric": "underlying_profit_before_tax",
+          "value": 7809,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/underlying_profit_before_tax/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "underlying_profit_before_tax",
+          "value": 6343,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/underlying_profit_before_tax/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "underlying_profit_before_tax",
+          "value": 6777,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/underlying_profit_before_tax/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "credit_impairment",
+          "value": -308,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/credit_impairment/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "credit_impairment",
+          "value": -433,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/credit_impairment/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "credit_impairment",
+          "value": -795,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/credit_impairment/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "operating_costs",
+          "value": -9140,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/operating_costs/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "operating_costs",
+          "value": -9442,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/operating_costs/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "operating_costs",
+          "value": -9761,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/operating_costs/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "remediation",
+          "value": -675,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/remediation/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "remediation",
+          "value": -899,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/remediation/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "remediation",
+          "value": -968,
+          "unit": "GBP m",
+          "basis": "issuer underlying APM (not statutory IFRS)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/remediation/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        }
+      ],
+      "limitations": "Underlying profit is a non-IFRS issuer APM; remediation is not inferred as sole motor-finance amount; no cost or causal decomposition to suppliers.",
+      "proposed_requirement_ids": [
+        "LBG-F-05",
+        "LBG-F-06",
+        "LBG-F-21"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-05",
+        "LBG-M-13"
+      ],
+      "proposed_atomic_refs": [
+        "LBG-F-06/underlying_profit_before_tax/2023-01-01_2023-12-31",
+        "LBG-F-06/underlying_profit_before_tax/2024-01-01_2024-12-31",
+        "LBG-F-06/underlying_profit_before_tax/2025-01-01_2025-12-31",
+        "LBG-F-06/credit_impairment/2023-01-01_2023-12-31",
+        "LBG-F-06/credit_impairment/2024-01-01_2024-12-31",
+        "LBG-F-06/credit_impairment/2025-01-01_2025-12-31",
+        "LBG-F-06/operating_costs/2023-01-01_2023-12-31",
+        "LBG-F-06/operating_costs/2024-01-01_2024-12-31",
+        "LBG-F-06/operating_costs/2025-01-01_2025-12-31",
+        "LBG-F-06/remediation/2023-01-01_2023-12-31",
+        "LBG-F-06/remediation/2024-01-01_2024-12-31",
+        "LBG-F-06/remediation/2025-01-01_2025-12-31"
+      ],
+      "retained_context_ids": [
+        "REC R01/R03",
+        "PFI-LBG-Q326 existing 9M bridge"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Independent signed annual profit bridges; keep cost and impairment labels distinct.",
+        "explanatory_wording": "Operating cost, remediation and impairment are separate deductions before underlying profit.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Review expense and APM labels, legal-bank allocation and period comparability; Source approval and model review remain independent.",
+      "deduplication_key": "6a02029fc8c2817f8ed202bf75e076990ffbfe45ea94bca1f51db1d77ff3f7d0",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-04",
+      "observation_id": "D20-LBG-04",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Annual statutory profit reconciliation",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "observation": "Underlying profit plus signed restructuring and aggregate volatility/other adjustment reconciles statutory PBT in all three annual periods. Statutory PAT reported separately; 2024 comparator matches.",
+      "reporting_period": "FY2023–FY2025 separate full years",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "metrics": [
+        {
+          "metric": "profit_after_tax",
+          "value": 5518,
+          "unit": "GBP m",
+          "basis": "statutory consolidated Group",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/profit_after_tax/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "profit_after_tax",
+          "value": 4477,
+          "unit": "GBP m",
+          "basis": "statutory consolidated Group",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/profit_after_tax/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "profit_after_tax",
+          "value": 4757,
+          "unit": "GBP m",
+          "basis": "statutory consolidated Group",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/profit_after_tax/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "profit_before_tax",
+          "value": 7503,
+          "unit": "GBP m",
+          "basis": "statutory consolidated Group",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/profit_before_tax/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "profit_before_tax",
+          "value": 5971,
+          "unit": "GBP m",
+          "basis": "statutory consolidated Group",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/profit_before_tax/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "profit_before_tax",
+          "value": 6661,
+          "unit": "GBP m",
+          "basis": "statutory consolidated Group",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/profit_before_tax/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "volatility",
+          "value": -152,
+          "unit": "GBP m",
+          "basis": "combined volatility and other items statutory reconciliation adjustment",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/volatility/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "volatility",
+          "value": -332,
+          "unit": "GBP m",
+          "basis": "combined volatility and other items statutory reconciliation adjustment",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/volatility/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "volatility",
+          "value": -70,
+          "unit": "GBP m",
+          "basis": "combined volatility and other items statutory reconciliation adjustment",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/volatility/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "restructuring",
+          "value": -154,
+          "unit": "GBP m",
+          "basis": "statutory reconciliation adjustment",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/restructuring/2023-01-01_2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "restructuring",
+          "value": -40,
+          "unit": "GBP m",
+          "basis": "statutory reconciliation adjustment",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/restructuring/2024-01-01_2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "restructuring",
+          "value": -46,
+          "unit": "GBP m",
+          "basis": "statutory reconciliation adjustment",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/restructuring/2025-01-01_2025-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        }
+      ],
+      "limitations": "Volatility is aggregate volatility and other items, not only market volatility; its labels/composition may differ. Do not compare underlying and statutory profits as interchangeable.",
+      "proposed_requirement_ids": [
+        "LBG-F-05",
+        "LBG-F-06"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-05"
+      ],
+      "proposed_atomic_refs": [
+        "LBG-F-06/profit_after_tax/2023-01-01_2023-12-31",
+        "LBG-F-06/profit_after_tax/2024-01-01_2024-12-31",
+        "LBG-F-06/profit_after_tax/2025-01-01_2025-12-31",
+        "LBG-F-06/profit_before_tax/2023-01-01_2023-12-31",
+        "LBG-F-06/profit_before_tax/2024-01-01_2024-12-31",
+        "LBG-F-06/profit_before_tax/2025-01-01_2025-12-31",
+        "LBG-F-06/volatility/2023-01-01_2023-12-31",
+        "LBG-F-06/volatility/2024-01-01_2024-12-31",
+        "LBG-F-06/volatility/2025-01-01_2025-12-31",
+        "LBG-F-06/restructuring/2023-01-01_2023-12-31",
+        "LBG-F-06/restructuring/2024-01-01_2024-12-31",
+        "LBG-F-06/restructuring/2025-01-01_2025-12-31"
+      ],
+      "retained_context_ids": [
+        "PFI-LBG-Q326 9M bridge",
+        "REC R01"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Independent annual underlying-to-statutory bridge; tax/PAT drill-down on separate basis.",
+        "explanatory_wording": "Statutory results include adjustments omitted from underlying performance.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Verify volatility semantic alias against proposed atom and exact admitted identity; independently review tax and statements notes.",
+      "deduplication_key": "68ffd10ad10fefdd209e5d75b77ab5ee2c5b013bf2adbb29325ff747978ba2d3",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-05",
+      "observation_id": "D20-LBG-05",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Annual customer deposits exact closing stocks",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "mixed_new_annual_axes_and_retained_pointer",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p214/PDF p218 consolidated balance sheet, customer deposits row, FY2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p213/PDF p215 consolidated balance sheet, customer deposits FY2025 and FY2024"
+        }
+      ],
+      "observation": "Verified 2023 and 2024 annual customer deposit stocks, exact FY2025 balance matches already retained Q326 PFI customer_deposits-2025 (link not duplicate). FY2024 cross-document match.",
+      "reporting_period": "31 December 2023, 2024, 2025 (stocks)",
+      "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+      "metrics": [
+        {
+          "metric": "customer_deposits",
+          "value": 471396,
+          "unit": "GBP m",
+          "basis": "statutory consolidated closing customer deposits",
+          "period": "2023-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/customer_deposits/2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "customer_deposits",
+          "value": 482745,
+          "unit": "GBP m",
+          "basis": "statutory consolidated closing customer deposits",
+          "period": "2024-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/customer_deposits/2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "customer_deposits",
+          "value": 496457,
+          "unit": "GBP m",
+          "basis": "statutory consolidated closing customer deposits",
+          "period": "2025-12-31",
+          "scope": "Lloyds Banking Group plc consolidated Group; not Lloyds Bank plc standalone, UK GVA, UK-only geography or product contribution",
+          "atom_candidate": "LBG-F-06/customer_deposits/2025-12-31",
+          "disposition": "revalidate_existing_pointer",
+          "prior_pointer": {
+            "record": "PFI-LBG-Q326",
+            "key": "customer_deposits-2025",
+            "locator": "LEI-1 S3; printed page 5; 2025 12-31; consolidated Group; Customer deposits",
+            "source_revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562"
+          },
+          "source_id": "D20-LBG-S01"
+        }
+      ],
+      "limitations": "Not volumes of payments, deposit flows, average assets, primary accounts or geography; 2025 is reuse/revalidation, not new.",
+      "proposed_requirement_ids": [
+        "LBG-F-06",
+        "LBG-F-07"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-01",
+        "LBG-M-05",
+        "LBG-M-09"
+      ],
+      "proposed_atomic_refs": [
+        "LBG-F-06/customer_deposits/2023-12-31",
+        "LBG-F-06/customer_deposits/2024-12-31",
+        "LBG-F-06/customer_deposits/2025-12-31"
+      ],
+      "retained_context_ids": [
+        "PFI-LBG-Q326:customer_deposits-2025",
+        "LBG-AR25-DEPOSITS",
+        "L1",
+        "G-PRIMARY"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Annual closing stocks line separate from September 2026 point and from any net income chart.",
+        "explanatory_wording": "The Group closing deposits series describes funding stock, not UK market share.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Retain exact FY2025 binding; independently match two older periods. Obtain legal-bank deposit measures and primacy denominators separately.",
+      "deduplication_key": "3d2fb1a8524769748bf4376f78b3d9875ae9fe34df41f1411ae4f27786fda3e4",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p214/PDF p218 consolidated balance sheet, customer deposits row, FY2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p213/PDF p215 consolidated balance sheet, customer deposits FY2025 and FY2024"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-06",
+      "observation_id": "D20-LBG-06",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Annual prudential capital and RWA series",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "mixed_new_annual_axes_and_retained_pointer",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S02",
+          "location": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "location": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "observation": "FY2023/24 reported CET1 and RWA closing measures align; FY2025 reported measures match retained Q326 PFI 2025 pointers; they are not fresh facts.",
+      "reporting_period": "31 December 2023, 2024, 2025",
+      "scope": "prudential consolidated Group, not legal-bank/IFRS balance sheet",
+      "metrics": [
+        {
+          "metric": "cet1",
+          "value": 14.6,
+          "unit": "percent",
+          "basis": "reported prudential CET1 ratio",
+          "period": "2023-12-31",
+          "scope": "prudential consolidated Group",
+          "atom_candidate": "LBG-F-06/cet1/2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "cet1",
+          "value": 14.2,
+          "unit": "percent",
+          "basis": "reported prudential CET1 ratio",
+          "period": "2024-12-31",
+          "scope": "prudential consolidated Group",
+          "atom_candidate": "LBG-F-06/cet1/2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "cet1",
+          "value": 14.0,
+          "unit": "percent",
+          "basis": "reported prudential CET1 ratio",
+          "period": "2025-12-31",
+          "scope": "prudential consolidated Group",
+          "atom_candidate": "LBG-F-06/cet1/2025-12-31",
+          "disposition": "revalidate_existing_pointer",
+          "prior_pointer": {
+            "record": "PFI-LBG-Q326",
+            "key": "cet1-2025",
+            "locator": "LEI-1 S3; printed page 2; 2025 12-31; consolidated Group; CET1 ratio",
+            "source_revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562"
+          },
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "risk_weighted_assets",
+          "value": 219.1,
+          "unit": "GBP bn",
+          "basis": "reported prudential closing RWA",
+          "period": "2023-12-31",
+          "scope": "prudential consolidated Group",
+          "atom_candidate": "LBG-F-06/risk_weighted_assets/2023-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S02"
+        },
+        {
+          "metric": "risk_weighted_assets",
+          "value": 224.6,
+          "unit": "GBP bn",
+          "basis": "reported prudential closing RWA",
+          "period": "2024-12-31",
+          "scope": "prudential consolidated Group",
+          "atom_candidate": "LBG-F-06/risk_weighted_assets/2024-12-31",
+          "disposition": "candidate_new_axis_in_reviewed_worklist",
+          "prior_pointer": null,
+          "source_id": "D20-LBG-S01"
+        },
+        {
+          "metric": "risk_weighted_assets",
+          "value": 235.5,
+          "unit": "GBP bn",
+          "basis": "reported prudential closing RWA",
+          "period": "2025-12-31",
+          "scope": "prudential consolidated Group",
+          "atom_candidate": "LBG-F-06/risk_weighted_assets/2025-12-31",
+          "disposition": "revalidate_existing_pointer",
+          "prior_pointer": {
+            "record": "PFI-LBG-Q326",
+            "key": "risk_weighted_assets-2025",
+            "locator": "LEI-1 S3; printed page 2; 2025 12-31; consolidated Group; Risk-weighted assets",
+            "source_revision": "ed140d8f092e26ee85895f5dd8ccd4176501188148984d3374edd43fffed3562"
+          },
+          "source_id": "D20-LBG-S01"
+        }
+      ],
+      "limitations": "Reported CET1 and pro-forma CET1 differ; preserve respective scope, no reverse engineering capital amount or ratio trend across changed rules; 2025 two pointers reuse only.",
+      "proposed_requirement_ids": [
+        "LBG-F-06",
+        "LBG-F-21"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-05",
+        "LBG-M-13"
+      ],
+      "proposed_atomic_refs": [
+        "LBG-F-06/cet1/2023-12-31",
+        "LBG-F-06/cet1/2024-12-31",
+        "LBG-F-06/cet1/2025-12-31",
+        "LBG-F-06/risk_weighted_assets/2023-12-31",
+        "LBG-F-06/risk_weighted_assets/2024-12-31",
+        "LBG-F-06/risk_weighted_assets/2025-12-31"
+      ],
+      "retained_context_ids": [
+        "PFI-LBG-Q326: cet1-2025; risk_weighted_assets-2025",
+        "LBG-F-06",
+        "REC R01"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Independent separate panels for RWA stock and reported CET1 ratio; label actual versus pro forma.",
+        "explanatory_wording": "Capital ratios and risk-weighted exposure reflect prudential scope.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Check rule, transitional accounting and capital perimeter; no pro-forma substitutions.",
+      "deduplication_key": "ac7f173644ca3f1e0c7e5461780b528ec2947a6885c676b492e1d98aec6b55bd",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S02",
+          "source_revision_key": "D20-SRC-3bf20c3d384e8587c8ed",
+          "locator": "printed p62/PDF p66 income statement underlying basis and key balance-sheet metrics; 2023 comparator"
+        },
+        {
+          "source_id": "D20-LBG-S01",
+          "source_revision_key": "D20-SRC-9e15d7bb905bbb76db3b",
+          "locator": "printed p51/PDF p53 income statement underlying basis and key balance-sheet metrics; FY2024 repeated comparator and FY2025"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-07",
+      "observation_id": "D20-LBG-07",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "functions/customer and service flows",
+      "title": "Fraud support live operating workflow",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S04",
+          "location": "Scaling AI-led fraud protection; Agentic AI with human accountability"
+        },
+        {
+          "source_id": "D20-LBG-S05",
+          "location": "How the AI works; A simpler experience when customers need support"
+        }
+      ],
+      "observation": "The October issuer update describes an operating debit-card fraud investigation workflow: specialist agents collect/assess information, a central coordinator sequences up to nine case stages, specialists review suggested action and remain decision-makers. June Envoy design is retained context, October live stage is a dated incremental finding.",
+      "reporting_period": "June announcement to October 2026 operating update",
+      "scope": "Lloyds customer-support suspected debit-card fraud workflow; legal-bank/brand population beyond described Lloyds not disclosed",
+      "metrics": [
+        {
+          "metric": "case stages supported",
+          "value": 9,
+          "unit": "maximum workflow stages",
+          "basis": "issuer described central coordination, not a universal fixed count"
+        }
+      ],
+      "limitations": "Not APP fraud, whole platform deployment or independent controls assurance; no specific production workload hosting or named system versions.",
+      "proposed_requirement_ids": [
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-14",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-22"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-02",
+        "LBG-M-03",
+        "LBG-M-04",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LGV2-FRAUD",
+        "LBG-V2-FRAUDWORKFLOW",
+        "LBG-V2-HUMANCONTROL",
+        "LBG-CAND-001",
+        "REC-R2-OBS-ENVOY-DATE"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Bounded sequence: customer contact → agent support/coordinator → human decision → case record; no unverified system/vendor edges.",
+        "explanatory_wording": "Agents support investigation; trained specialists retain decision accountability.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Obtain case-stage/system names, legal service perimeter and validated accountable role; no assumed Google host for this workload.",
+      "deduplication_key": "c74a12370d9524b6b6c18d71795ed693537aca7173e43ccc15e6ab2752a6e8fd",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S04",
+          "source_revision_key": "D20-SRC-e0499bf460a18ba41a40",
+          "locator": "Scaling AI-led fraud protection; Agentic AI with human accountability"
+        },
+        {
+          "source_id": "D20-LBG-S05",
+          "source_revision_key": "D20-SRC-0a5bda47c3d1d7cf4047",
+          "locator": "How the AI works; A simpler experience when customers need support"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-08",
+      "observation_id": "D20-LBG-08",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "technology and dependencies",
+      "title": "Fraud agent test-and-improvement outcome",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S05",
+          "location": "Improved through use in more than 10,600 customer cases; opening update; How the AI works"
+        }
+      ],
+      "observation": "Issuer reports use across more than 10,600 real suspected debit-card fraud cases over 90 days; testing against completed outcomes and specialist feedback led to 50 improvements in seven updates. September overall decision accuracy exceeded 90%; more than 90% of its fraud-flagged cases were confirmed as fraud.",
+      "reporting_period": "90 days reported by 26 October 2026; September 2026 accuracy (endpoints/sample sizes unknown)",
+      "scope": "Reported fraud specialist decision-support cases; issuer-defined evaluation population",
+      "metrics": [
+        {
+          "metric": "live customer cases supported",
+          "value": 10600,
+          "qualifier": "greater than",
+          "unit": "cases",
+          "basis": "issuer over 90 days"
+        },
+        {
+          "metric": "improvements delivered",
+          "value": 50,
+          "unit": "improvements",
+          "basis": "issuer 90-day window"
+        },
+        {
+          "metric": "updates",
+          "value": 7,
+          "unit": "updates",
+          "basis": "same window"
+        },
+        {
+          "metric": "overall decision accuracy",
+          "value": 90,
+          "qualifier": "greater than",
+          "unit": "percent",
+          "basis": "issuer September accuracy"
+        },
+        {
+          "metric": "flagged fraud confirmed",
+          "value": 90,
+          "qualifier": "greater than",
+          "unit": "percent",
+          "basis": "among platform fraud flags"
+        }
+      ],
+      "limitations": "Overall accuracy and positive predictive value are not recall; no denominator counts for confirmations/test-set, fraud losses, baseline or independent assurance. No net AI benefit or APP reimbursement inference.",
+      "proposed_requirement_ids": [
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-21"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-03",
+        "LBG-M-13",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-CAND-001",
+        "R08/R20",
+        "G-AI-BENEFITS"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Separate cards for volume, changes and two accuracy definitions; no confusion matrix with absent denominators.",
+        "explanatory_wording": "Lloyds reports monitored live usage and improved decision accuracy; the test design and independent validation are not disclosed.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Seek actual denominators, reviewed periods, case definition, missed-fraud/false-positive rates and control assurance.",
+      "deduplication_key": "763e5ea60aad777d49a81282a409712b33ee65af8120ea08fed96d984fc580cb",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S05",
+          "source_revision_key": "D20-SRC-0a5bda47c3d1d7cf4047",
+          "locator": "Improved through use in more than 10,600 customer cases; opening update; How the AI works"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-09",
+      "observation_id": "D20-LBG-09",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "strategy/forces/mechanisms and outcomes",
+      "title": "Fraud specialist effort and override change",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S05",
+          "location": "Fewer systems, faster support; How the AI works"
+        }
+      ],
+      "observation": "The issuer says specialists used roughly half as many systems during calls as before, where the prior process drew on 12–15 systems, and colleague overrides of recommendations fell by 30%. A year-end aim of two to three systems remains a target.",
+      "reporting_period": "Operating update as of 26 October 2026; historical process baseline timing and override comparison unspecified",
+      "scope": "Reported debit-card fraud specialist workflow",
+      "metrics": [
+        {
+          "metric": "prior systems accessed",
+          "value": [
+            12,
+            15
+          ],
+          "unit": "systems",
+          "basis": "pre-change issuer range"
+        },
+        {
+          "metric": "change in systems accessed",
+          "value": "approximately half",
+          "unit": "relative workload-system usage",
+          "basis": "issuer report, no exact current count"
+        },
+        {
+          "metric": "override change",
+          "value": -30,
+          "unit": "percent relative change",
+          "basis": "issuer reported change, denominator unavailable"
+        },
+        {
+          "metric": "year-end systems ambition",
+          "value": [
+            2,
+            3
+          ],
+          "unit": "systems",
+          "basis": "management target only"
+        }
+      ],
+      "limitations": "No measured call-time improvement, productivity hours, outcome causality, override denominator or realised net savings. Do not turn “roughly half” into exact new system count or planned target into actual.",
+      "proposed_requirement_ids": [
+        "LBG-F-12",
+        "LBG-F-16",
+        "LBG-F-20",
+        "LBG-F-21"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-03",
+        "LBG-M-05",
+        "LBG-M-13",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "R08",
+        "R20",
+        "LBG-CAND-001"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Actual-versus-target narrative timeline; no inferred net savings chart.",
+        "explanatory_wording": "A reduction in reported staff-system touchpoints is a bounded operational signal, not measured financial return.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Request measured handling times, staffing baseline, support costs and residual-risk review.",
+      "deduplication_key": "4601fc3558778e447aa38b27810d7f71a145bf8cb2884be000ed7f5d6c222121",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S05",
+          "source_revision_key": "D20-SRC-0a5bda47c3d1d7cf4047",
+          "locator": "Fewer systems, faster support; How the AI works"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-10",
+      "observation_id": "D20-LBG-10",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "leadership and accountability",
+      "title": "Security leadership succession and mandate",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S06",
+          "location": "Strengthening security and resilience for customers; Deep cyber security and technology experience; Building on strong foundations"
+        }
+      ],
+      "observation": "Lloyds announced Manija Poulatova would take the Group Chief Security Officer role on 16 November 2026, reporting to COO Ron van Kemenade, succeeding Matt Rowe. The remit covers cyber governance, technology resilience and group operations/brands. Her prior security engineering/operations role led more than 600 specialists.",
+      "reporting_period": "13 November dated announcement; stated effective 16 November; workforce size at announcement",
+      "scope": "Group cyber/security function",
+      "metrics": [
+        {
+          "metric": "prior security specialists led",
+          "value": 600,
+          "qualifier": "greater than",
+          "unit": "people",
+          "basis": "issuer prior role at announcement"
+        }
+      ],
+      "limitations": "Reported effective date not independent current confirmation; prior team size cannot be assigned to full CSO remit; no spend/delegated purchase authority or control effectiveness.",
+      "proposed_requirement_ids": [
+        "LBG-F-13",
+        "LBG-F-17",
+        "LBG-F-22",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-03",
+        "LBG-M-13",
+        "LBG-M-19"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "REC R04",
+        "L10",
+        "LGV2-LEADERS"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Dated role edge and succession with effective date; show security mandate but not procurement.",
+        "explanatory_wording": "Named Group security accountability changed in November; commercial decision rights remain unknown.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Confirm current appointment and operational-resilience decision hierarchy, independent role/identity review.",
+      "deduplication_key": "179511d2551dfa303f490496a488fee027a212803b2e2ba80b0e47e8f9c80b96",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S06",
+          "source_revision_key": "D20-SRC-d46ac11dd8cef071868b",
+          "locator": "Strengthening security and resilience for customers; Deep cyber security and technology experience; Building on strong foundations"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-11",
+      "observation_id": "D20-LBG-11",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "leadership and accountability",
+      "title": "Chief data and AI accountability announcement",
+      "classification": "fact_about_announced_intended_appointment",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S07",
+          "location": "Appointment and role detail; responsible use and governance"
+        }
+      ],
+      "observation": "April disclosure announced Sameer Gupta as Chief Data and AI Officer to join in June reporting to Ron van Kemenade, with strategic AI scaling, customer experience, fraud, colleague enablement and responsible-use governance remit.",
+      "reporting_period": "16 April 2026 announcement; intended June 2026 start",
+      "scope": "Group office; intended scope",
+      "metrics": [],
+      "limitations": "Effective appointment not corroborated by a later current named page in inspected sample; no asserted signing, procurement, spending or singular ownership of the October fraud agent.",
+      "proposed_requirement_ids": [
+        "LBG-F-13",
+        "LBG-F-16",
+        "LBG-F-17",
+        "LBG-F-22",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-03",
+        "LBG-M-13",
+        "LBG-M-19"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "REC R04",
+        "L10"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Dated announcement node marked expected; withhold current reporting line until revalidated.",
+        "explanatory_wording": "Announced data and AI executive mandate; actual effective date/current role not confirmed.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Obtain independent issuer current-role confirmation and precise effective date; no role promotion.",
+      "deduplication_key": "8d1927c8bbd037e99a65ca88efc7b4fc1a1717a6683c35c1afe43487ab7af525",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S07",
+          "source_revision_key": "D20-SRC-ddd14c0682ccdc550178",
+          "locator": "Appointment and role detail; responsible use and governance"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-12",
+      "observation_id": "D20-LBG-12",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "identity and legal/reporting perimeter",
+      "title": "Connected Finance historical/current labels",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "retained_revalidation_only",
+      "source_status": "retained_pointer_candidate_no_new_admission",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S09",
+          "location": "Appointment date and scope; conditional 1 October start"
+        },
+        {
+          "source_id": "D20-LBG-S08",
+          "location": "Nick Williams – Connected Finance CEO biography"
+        }
+      ],
+      "observation": "September announcement called the intended unit Partner Finance; current Group executive page observed on 29 December uses Connected Finance and says Williams became CEO in October. Transport, European retail banking and embedded finance appear under this organisational unit. Revalidate earlier retained current role without asserting a reportable-segment rename.",
+      "reporting_period": "21 September 2026 announced; October 2026 effective per dynamic current biography; observed 29 December",
+      "scope": "Group management organisation, not legal entity or reportable segment",
+      "metrics": [],
+      "limitations": "Historical/current labels may be different stage/designations; exact formal rename date not stated. The existing role itself is retained, not new.",
+      "proposed_requirement_ids": [
+        "LBG-F-02",
+        "LBG-F-10",
+        "LBG-F-22",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-01",
+        "LBG-M-03",
+        "LBG-M-19"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "REC-TIER-F07",
+        "REC R02/R04",
+        "LGV2-LEADERS"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Date-labelled organisation node separate from FY25 reporting segmentation, no brand/segment equivalence.",
+        "explanatory_wording": "Current management label revalidated; prior announcement retained as history.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Obtain internal or official formal crosswalk confirming taxonomy change and segment allocations.",
+      "deduplication_key": "f7e02777265a6100396b475eb7720c00cf33e8f7faf8990e3c18fafcf9272f0b",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S09",
+          "source_revision_key": "D20-SRC-9e02828b7feed3160d88",
+          "locator": "Appointment date and scope; conditional 1 October start"
+        },
+        {
+          "source_id": "D20-LBG-S08",
+          "source_revision_key": "D20-SRC-db7399b3e0cbf8200620",
+          "locator": "Nick Williams – Connected Finance CEO biography"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-13",
+      "observation_id": "D20-LBG-13",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "functions/customer and service flows",
+      "title": "Export Assist named fintech workflow and availability",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S10",
+          "location": "Opening launch and availability; document discrepancy mechanism; Complidata CEO attribution"
+        }
+      ],
+      "observation": "Lloyds reports launching Export Assist using Complidata’s TradeSpeed platform, open to UK exporters including non-bank customers. It checks Letter of Credit paperwork for discrepancies before submission. This is an identified product-provider relationship and customer journey, not a bank-wide estate role.",
+      "reporting_period": "11 November 2026 issuer launch",
+      "scope": "UK exporting businesses; includes non-Lloyds customers; specific service and Complidata platform",
+      "metrics": [],
+      "limitations": "No exact contracting entities, commercial terms, hosting, processing obligations, legal supplier agreement, observed savings, bank customer primacy or uptake; 500,000 days is an estimated problem size, not outcome.",
+      "proposed_requirement_ids": [
+        "LBG-F-04",
+        "LBG-F-08",
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-16",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-01",
+        "LBG-M-02",
+        "LBG-M-03",
+        "LBG-M-04",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-F-18/19",
+        "L8/L9",
+        "R18/R19"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Service flow exporter → pre-submission document check → discrepancy indication; show Complidata as platform provider, not generic outsourcing.",
+        "explanatory_wording": "A named third-party platform supports trade-document prechecking.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Verify reciprocal provider disclosure, exact contracting entities, contract state/term, data boundaries and observed document-correction outcomes.",
+      "deduplication_key": "4f5c47b9712025c0abb05bb43373888beb5af97a3ce97ea8e2b48f0fe08a15cc",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S10",
+          "source_revision_key": "D20-SRC-e08a5ae1c17bfa62bed6",
+          "locator": "Opening launch and availability; document discrepancy mechanism; Complidata CEO attribution"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-14",
+      "observation_id": "D20-LBG-14",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "supplier/customer/contract role and state",
+      "title": "Named early Export Assist participant",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S10",
+          "location": "Halspan exporter example and Ruth Robertson attribution"
+        }
+      ],
+      "observation": "Scottish exporter Halspan Ltd, with an export manager quoted by the issuer, was identified among early users of Export Assist. This is a named example of product participation; availability does not require Lloyds banking relationship.",
+      "reporting_period": "Early experience reported 11 November 2026; exact engagement date not stated",
+      "scope": "Named exporter Halspan Ltd; UK exporter tool",
+      "metrics": [],
+      "limitations": "No evidence Halspan is a Lloyds banking customer, paid customer or formal contractual counterpart; no quantified efficacy or transaction values.",
+      "proposed_requirement_ids": [
+        "LBG-F-04",
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-18",
+        "LBG-F-29"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-01",
+        "LBG-M-02",
+        "LBG-M-04",
+        "LBG-M-09"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-F-04",
+        "R05"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Typed example-use edge with historical date; no claim of bank customer or contract.",
+        "explanatory_wording": "Halspan is a reported early service user, not verified banking customer.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Verify Halspan’s own primary account, relationship status and any measured before/after data.",
+      "deduplication_key": "586c1f3e72e435a84c109376db9c7b2e3c3034fffb764d2961d8fbfdba8aa424",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S10",
+          "source_revision_key": "D20-SRC-e08a5ae1c17bfa62bed6",
+          "locator": "Halspan exporter example and Ruth Robertson attribution"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-15",
+      "observation_id": "D20-LBG-15",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "supplier/customer/contract role and state",
+      "title": "Cambridge Spark role and actual vs intended SME programme",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S11",
+          "location": "Turning interest into practical action; Cambridge Spark quote; 2025/2026 provider history"
+        }
+      ],
+      "observation": "Issuer says Cambridge Spark developed a six-month, 80-hour executive course with Lloyds in 2025 and became the Level 6 AI Engineer apprenticeship training provider in 2026. A new funded programme for eligible SMEs in England was announced in December (500 apprenticeships aimed over two years, about 300 initial leads/referrals from pilot, clinics planned 2027). This establishes a dated provider relationship and programme states without contract terms.",
+      "reporting_period": "2025 executive course; 2026 provider; 1 December 2026 announcement; two-year delivery aim",
+      "scope": "Lloyds colleague training and separate eligible SME England programme",
+      "metrics": [
+        {
+          "metric": "executive course duration",
+          "value": 6,
+          "unit": "months",
+          "basis": "reported 2025 design"
+        },
+        {
+          "metric": "executive course hours",
+          "value": 80,
+          "unit": "hours",
+          "basis": "reported 2025 design"
+        },
+        {
+          "metric": "SME pilot leads/referrals",
+          "value": 300,
+          "qualifier": "about",
+          "unit": "leads and referrals",
+          "basis": "issuer report"
+        },
+        {
+          "metric": "funded apprenticeships aim",
+          "value": 500,
+          "unit": "apprenticeships",
+          "basis": "announced target over two years"
+        }
+      ],
+      "limitations": "Leads/referrals ≠ enrolments or completion; 500 planned not achieved; no participant outcome, supplier agreement value, exact notice/expiry or group-wide workforce penetration.",
+      "proposed_requirement_ids": [
+        "LBG-F-08",
+        "LBG-F-13",
+        "LBG-F-16",
+        "LBG-F-18",
+        "LBG-F-19",
+        "LBG-F-20",
+        "LBG-F-21",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-03",
+        "LBG-M-04",
+        "LBG-M-13",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "R07/R09",
+        "LBG-F-13/18/19"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Separate internal historical provider and planned external programme lanes; label leads, target and 2027 clinics.",
+        "explanatory_wording": "Named training collaboration has existing internal roles; new SME outcomes not established.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Review counterpart status, legal entities, procurement documentation and actual starts/completions.",
+      "deduplication_key": "ce11a7fbfa19a563273ab84e0fae1bee854b767523af53e72675049227bcad3f",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S11",
+          "source_revision_key": "D20-SRC-f200c4d0c7ec186bcb02",
+          "locator": "Turning interest into practical action; Cambridge Spark quote; 2025/2026 provider history"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-16",
+      "observation_id": "D20-LBG-16",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "functions/customer and service flows",
+      "title": "Digital asset wallet: launched bounded operating service",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S12",
+          "location": "Opening release; Building the future of finance"
+        }
+      ],
+      "observation": "Issuer reports launching a wallet for selected corporate/institutional clients: funding from existing Lloyds account into tokenised deposits on a privacy-enabled public blockchain; access to marketplace for buying/selling tokenised money-market funds with simultaneous payment/asset transfer. Wider rollout in new year and future features are intended, not measured outcomes.",
+      "reporting_period": "7 December 2026 launch; planned wider 2027 rollout",
+      "scope": "Lloyds corporate and institutional selected clients; specific wallet service",
+      "metrics": [],
+      "limitations": "No present client identities, volume, wallet provider, exact blockchain name for December service, full legal entity terms, deployment controls or actual settlement savings. Treat “first UK bank” as issuer claim not comparative fact.",
+      "proposed_requirement_ids": [
+        "LBG-F-04",
+        "LBG-F-08",
+        "LBG-F-10",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-27",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-01",
+        "LBG-M-02",
+        "LBG-M-03",
+        "LBG-M-04",
+        "LBG-M-16",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-CE-ARCHAX",
+        "LBG-CE-CANTON",
+        "LBG-F-27/29",
+        "REC R09"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Conceptual limited operating service flow (bank deposit → token deposit → marketplace → simultaneous transfer), explicitly mark unknown providers and rollout state.",
+        "explanatory_wording": "Limited customer wallet launch, not live adoption at scale or proof of market displacement.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Verify exact December operator/technology counterparty, permissible transaction volumes, control scope and customer consent.",
+      "deduplication_key": "e74293589fc49b29ffe2c2a451918333ed2520b14f1cf5733ff7a95e65fc5fd3",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S12",
+          "source_revision_key": "D20-SRC-5aa3d0a7ca408f1847c3",
+          "locator": "Opening release; Building the future of finance"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-17",
+      "observation_id": "D20-LBG-17",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "technology and dependencies",
+      "title": "Completed tokenised gilt transaction and named node",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S13",
+          "location": "Transaction participant description; Big benefits for businesses; validator node paragraph"
+        }
+      ],
+      "observation": "In January issuer described completed tokenised deposit issuance on Canton Network, Lloyds Bank Corporate Markets using them to purchase a tokenised gilt from Archax, Archax converting proceeds back to its ordinary Lloyds account, and Lloyds running its own Canton validator node for the transaction. This is specific historical transaction evidence, distinct from later Visa stablecoin pilot.",
+      "reporting_period": "Completed transaction reported 20 January 2026; execution day not independently stated",
+      "scope": "Named Lloyds Bank Corporate Markets business, Archax and Canton network; issuer HTML does not resolve exact contracting entity",
+      "metrics": [],
+      "limitations": "Not a current wallet supplier, universal core payment workload or commercial contract; no exact volume, recurring state, SLA or term. Do not imply separate legal role absent evidence beyond this revision.",
+      "proposed_requirement_ids": [
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-17",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-02",
+        "LBG-M-04",
+        "LBG-M-16",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-CE-ARCHAX",
+        "LBG-CE-CANTON (distinct Visa use case)",
+        "L8"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Typed transaction flow with dated demonstration; separate institutional counterparty and actual validator-node role.",
+        "explanatory_wording": "A specific completed tokenised asset purchase tested cash-to-blockchain flow; ongoing deployment is not proven.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Resolve legal issuer and purchaser against official transaction documentation; seek role and live workload scope for December launch.",
+      "deduplication_key": "e1711a11b554120d033e6faad6f3fa87329eb9021ca3a06653124b6edffd4387",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S13",
+          "source_revision_key": "D20-SRC-4f5917252a31f4c403cc",
+          "locator": "Transaction participant description; Big benefits for businesses; validator node paragraph"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-18",
+      "observation_id": "D20-LBG-18",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "supplier/customer/contract role and state",
+      "title": "Aberdeen/Archax tokenised collateral demonstration",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S14",
+          "location": "Opening transaction description; Archax CEO identifies Nest transfer network"
+        }
+      ],
+      "observation": "July 2025 issuer-reported pilot used tokenised units of Aberdeen Investments’ money-market fund and tokenised UK gilts as asset collateral for FX trades between Aberdeen and Lloyds. Archax issued, transferred and held the tokens using Hedera Hashgraph infrastructure; Archax CEO described Nest collateral-transfer network. This is historical role evidence, not a general supply contract.",
+      "reporting_period": "Completed pilot reported 14 July 2025; exact transaction day absent",
+      "scope": "Named trading counterpart Aberdeen; Archax asset issuance/transfer/custody role; specific pilot",
+      "metrics": [],
+      "limitations": "No commercial term, current status, production usage/volume or savings; no assumption these counterparties underpin the December wallet. UK market-wide FX volume not assigned to Group.",
+      "proposed_requirement_ids": [
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-14",
+        "LBG-F-15",
+        "LBG-F-18",
+        "LBG-F-20",
+        "LBG-F-29",
+        "LBG-F-30"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-02",
+        "LBG-M-04",
+        "LBG-M-16",
+        "LBG-M-19",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-CE-ARCHAX",
+        "LBG-F-29",
+        "R18/R19"
+      ],
+      "presentation": {
+        "target_screen": "Inside",
+        "potential_graphic": "Dated collateral flow: Aberdeen/Lloyds trade and Archax token role; do not connect to December wallet without evidence.",
+        "explanatory_wording": "A specific historical institutional-collateral demonstration establishes bounded counterpart roles.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Obtain counterpart disclosures and legal entity names; distinguish demonstrator from actual current supplier or trading contract.",
+      "deduplication_key": "b04068f6474645fbd50cf12b3a2aacd4e2a90127eeea4a9ca403f11f04cc8a53",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S14",
+          "source_revision_key": "D20-SRC-834736b2d4d71782b0f7",
+          "locator": "Opening transaction description; Archax CEO identifies Nest transfer network"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-19",
+      "observation_id": "D20-LBG-19",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "strategy/forces/mechanisms and outcomes",
+      "title": "Pre-policy APP reimbursement outcomes for two-bank PSP cluster",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S15",
+          "location": "pp3,6,18 scope; p7 refund value chart; p8 full/partial case chart; p21 legal entities"
+        }
+      ],
+      "observation": "Regulator reports 49% of APP scam loss value refunded and separate case outcomes of 68% fully reimbursed and 14% partly reimbursed for the Lloyds/Bank of Scotland/Halifax cluster before the new regime.",
+      "reporting_period": "Transaction window pre-7 October 2024; closure within calendar 2024; report February 2026",
+      "scope": "PSR directed-PSP cluster “Lloyds, Bank of Scotland, Halifax”; Annex 6 identifies Lloyds Bank plc / Bank of Scotland plc; not entire LBG consolidated Group or separate brand-level amounts",
+      "metrics": [
+        {
+          "metric": "loss value refunded",
+          "value": 49,
+          "unit": "percent",
+          "basis": "Metric A value"
+        },
+        {
+          "metric": "cases fully reimbursed",
+          "value": 68,
+          "unit": "percent of reported cases",
+          "basis": "Metric A volume"
+        },
+        {
+          "metric": "cases partially reimbursed",
+          "value": 14,
+          "unit": "percent of reported cases",
+          "basis": "Metric A volume"
+        }
+      ],
+      "limitations": "Faster Payments APP scam transactions before 7 October 2024, closed during 1 January–31 December 2024; incomplete year; no post-policy like-for-like comparison. Ombudsman reimbursements excluded; percentages do not measure debit-card fraud assistant or current policy performance.",
+      "proposed_requirement_ids": [
+        "LBG-F-07",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-09",
+        "LBG-M-13",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-FRAUD-GAP",
+        "L2/L6",
+        "R14"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Three discrete historic outcome measures, with scope and policy-break annotation; no current ranking.",
+        "explanatory_wording": "A two-bank historical PSP cluster has regulator-reported refund outcomes; no current compliance inference.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Seek firm-level post-policy outcomes with aligned cases and scope; independent regulation applicability review.",
+      "deduplication_key": "3690609296f2dae223600add3a0427068af3ee933a3a83cbe67ff7c881e83792",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "pp3,6,18 scope; p7 refund value chart; p8 full/partial case chart; p21 legal entities"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-20",
+      "observation_id": "D20-LBG-20",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "strategy/forces/mechanisms and outcomes",
+      "title": "Pre-policy APP sending scam incidence",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S15",
+          "location": "pp3,6,18 scope; p9 sending value chart; p10 sending volume chart; p21 legal entities"
+        }
+      ],
+      "observation": "Regulator reports £218 of APP scam value per £1 million sent and 92 APP scam payments per million transactions sent for the scoped PSP cluster.",
+      "reporting_period": "Transaction window pre-7 October 2024; closure within calendar 2024",
+      "scope": "PSR directed-PSP cluster “Lloyds, Bank of Scotland, Halifax”; Annex 6 identifies Lloyds Bank plc / Bank of Scotland plc; not entire LBG consolidated Group or separate brand-level amounts",
+      "metrics": [
+        {
+          "metric": "APP scam value sent rate",
+          "value": 218,
+          "unit": "GBP per GBP 1m sent",
+          "basis": "PSR Metric B value"
+        },
+        {
+          "metric": "APP scam transactions sent rate",
+          "value": 92,
+          "unit": "cases per 1m transactions sent",
+          "basis": "PSR Metric B volume"
+        }
+      ],
+      "limitations": "Faster Payments APP scam transactions before 7 October 2024, closed during 1 January–31 December 2024; incomplete year; no post-policy like-for-like comparison. Metric B excludes recoveries; no annual totals or extrapolation; no attribution to technology programme.",
+      "proposed_requirement_ids": [
+        "LBG-F-07",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-09",
+        "LBG-M-13",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-FRAUD-GAP",
+        "L2/L6"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Two different denominators shown separately; no ratio or benchmark rank.",
+        "explanatory_wording": "Historical fraud sent measures differ by monetary and transaction denominators.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Seek aligned regulator post-policy cohort; separate firm-level and industry measures.",
+      "deduplication_key": "7417fed6ba8d005ffd2565ba76538e30dd1be3125ebb3e773ce6f065c3c795fe",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "pp3,6,18 scope; p9 sending value chart; p10 sending volume chart; p21 legal entities"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-21",
+      "observation_id": "D20-LBG-21",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "strategy/forces/mechanisms and outcomes",
+      "title": "Pre-policy APP receiving scam incidence",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "new_candidate_vs_reviewed_retained_and_calibration",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S15",
+          "location": "pp3,6,18 scope; p11 receiving value chart; p13 receiving volume chart; p21 legal entities"
+        }
+      ],
+      "observation": "Regulator reports £133 of APP scam value per £1 million received and 51 APP scam payments per million transactions received for the scoped PSP cluster.",
+      "reporting_period": "Transaction window pre-7 October 2024; closure within calendar 2024",
+      "scope": "PSR directed-PSP cluster “Lloyds, Bank of Scotland, Halifax”; Annex 6 identifies Lloyds Bank plc / Bank of Scotland plc; not entire LBG consolidated Group or separate brand-level amounts",
+      "metrics": [
+        {
+          "metric": "APP scam value received rate",
+          "value": 133,
+          "unit": "GBP per GBP 1m received",
+          "basis": "PSR Metric C value"
+        },
+        {
+          "metric": "APP scam transactions received rate",
+          "value": 51,
+          "unit": "cases per 1m transactions received",
+          "basis": "PSR Metric C volume"
+        }
+      ],
+      "limitations": "Faster Payments APP scam transactions before 7 October 2024, closed during 1 January–31 December 2024; incomplete year; no post-policy like-for-like comparison. Metric C subtracts recovered and returned funds; different receiving population/cross-provider reconciliation from Metric B; no net loss bridge, no inferred mule attribution.",
+      "proposed_requirement_ids": [
+        "LBG-F-07",
+        "LBG-F-11",
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-09",
+        "LBG-M-13",
+        "LBG-M-20"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-FRAUD-GAP",
+        "L2/L6"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Receiving rates separate from sent rates and refund proportions; withhold current comparison.",
+        "explanatory_wording": "These are historic receiving measures with regulator-specific recoveries and cohort definitions.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Find eligible post-regime firm-specific counter-fraud measures; obtain safe interpretation with regulation reviewer.",
+      "deduplication_key": "ed8a273f7ba6a4b52ea3f1ef5dff849d0b7f8c8ce362e31b949b34b6fc805145",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "pp3,6,18 scope; p11 receiving value chart; p13 receiving volume chart; p21 legal entities"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-22",
+      "observation_id": "D20-LBG-22",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "strategy/forces/mechanisms and outcomes",
+      "title": "APP policy-method break, current firm outcome held",
+      "classification": "bounded_analytical_method_observation",
+      "disposition": "held_methodological_comparison",
+      "source_status": "candidate_not_admitted",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S15",
+          "location": "p3 introduction and p6 limitation; p18 Annex 3"
+        },
+        {
+          "source_id": "D20-LBG-S16",
+          "location": "Scope of data and reimbursement rate comparison notes"
+        },
+        {
+          "source_id": "D20-LBG-S17",
+          "location": "2024 two-report method-change rationale"
+        }
+      ],
+      "observation": "Analytical observation: current PSR post-policy dashboard aggregates financial firms and defines reimbursable closed claims under new rules. Its Q2 2026 measure cannot be used as Lloyds-specific trend or compared with the pre-policy firm result without aligned cohorts. Policy commenced 7 October 2024.",
+      "reporting_period": "Policy boundary 7 October 2024; Q2 2026 aggregate release; observed 29 December 2026",
+      "scope": "UK Faster Payments reimbursement regime; separate from individual PSP cluster",
+      "metrics": [],
+      "limitations": "Regulatory applicability and precise current firm response need decision-level evidence; no pressure score, compliance, causal AI improvement or rank.",
+      "proposed_requirement_ids": [
+        "LBG-F-12",
+        "LBG-F-21",
+        "LBG-F-24"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-06",
+        "LBG-M-09",
+        "LBG-M-13"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "LBG-FRAUD-GAP",
+        "LBG-F-24"
+      ],
+      "presentation": {
+        "target_screen": "Forces",
+        "potential_graphic": "Policy boundary and visibly separate before/after populations, no joined chart.",
+        "explanatory_wording": "Policy and measurement definitions changed; firm-specific comparison remains unavailable.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Find firm-level post-policy dataset on matched definitions and exact law/instrument; independent regulatory and model review.",
+      "deduplication_key": "33cf23390e4858acd86d05ea135b702d82c91334b4c8de07719709bacbe75c96",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S15",
+          "source_revision_key": "D20-SRC-f61969c164750a88a247",
+          "locator": "p3 introduction and p6 limitation; p18 Annex 3"
+        },
+        {
+          "source_id": "D20-LBG-S16",
+          "source_revision_key": "D20-SRC-1838bafea417aead7465",
+          "locator": "Scope of data and reimbursement rate comparison notes"
+        },
+        {
+          "source_id": "D20-LBG-S17",
+          "source_revision_key": "D20-SRC-52b548e56514b14cf018",
+          "locator": "2024 two-report method-change rationale"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-LBG-23",
+      "observation_id": "D20-LBG-23",
+      "enterprise": "Lloyds Banking Group plc",
+      "canonical_subject_candidate": "research-subject:lloyds-banking-group-plc | BK-ENT-001 | /mundara/uk/banking/lloyds (exact binding not verified)",
+      "field": "multi-period economics and reconciliations",
+      "title": "Retained Q326 exact revision and PFI keys",
+      "classification": "fact_attributed_to_issuer_or_regulator",
+      "disposition": "retained_revalidation_only",
+      "source_status": "retained_pointer_candidate_no_new_admission",
+      "source_refs": [
+        {
+          "source_id": "D20-LBG-S03",
+          "location": "Retained PFI exact typed binding locators: printed p2 result tables; p3 balance-sheet; p6 and p15 banking APM context; individual keys in existing inventory"
+        }
+      ],
+      "observation": "Direct current Q326 bytes reproduced the registered digest and prior #829 review. Reuse the 35 typed values, nine comparisons and two bridges by exact existing PFI keys, not duplicate values or claims. Existing owner determination permits ordinary lawful reading and independently stated minimal facts; exact audience and lifecycle stay with retained records.",
+      "reporting_period": "Nine months ended 30 September 2026/25, closing dates as specified in PFI; observed 29 December",
+      "scope": "Consolidated Group, banking metrics and prudential scope per retained key",
+      "metrics": [],
+      "limitations": "Digest match is not admission, whole-Twin certification, new private Financial run, new public PDF link or new comparison. PFI raw content SHA historically null; do not mutate it.",
+      "proposed_requirement_ids": [
+        "LBG-F-05",
+        "LBG-F-06"
+      ],
+      "proposed_model_ids": [
+        "LBG-M-05"
+      ],
+      "proposed_atomic_refs": [],
+      "retained_context_ids": [
+        "PFI-LBG-Q326",
+        "lloyds-q326",
+        "Lloyds-Q326-reuse-review-20261228",
+        "Current Source-owner determination 2026-11-27"
+      ],
+      "presentation": {
+        "target_screen": "Landscape",
+        "potential_graphic": "Use existing approved nine-month and stock-period views only, with labels; no duplicate publication.",
+        "explanatory_wording": "Existing Q3 research reused by exact source revision and existing keys; new annual history separately candidate.",
+        "drill_down": "Source revision and exact section, basis/entity/period; candidate only until independent Source/model/served/review gates.",
+        "rendered_coverage": "not rendered by this research; prior route only"
+      },
+      "next_action": "Existing Source and Financial owners verify actual operation/audience and canonical binding, no duplicate ingestion.",
+      "deduplication_key": "f448b5e8d66433a143f6e35f96fc782199dbc249b6b1ff5d7eb18ae52f335b56",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "D20-LBG-S03",
+          "source_revision_key": "D20-SRC-4407994abe573ab89406",
+          "locator": "Retained PFI exact typed binding locators: printed p2 result tables; p3 balance-sheet; p6 and p15 banking APM context; individual keys in existing inventory"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    }
+  ],
+  "manifest": "2026-12-29-run-20-banking-certification-source-manifest.json",
+  "capture_ledger": "2026-12-29-run-20-banking-certification-capture-attempt-ledger.json",
+  "field_matrix": "2026-12-29-run-20-banking-certification-field-gap-matrix.json"
+}

@@ -1,0 +1,1057 @@
+{
+  "scope": "Wave7 / 29 Dec 00:00 Banking industry role evidence supporting named reference enterprise dossiers, not a separate enterprise.",
+  "governance": [
+    "Pay.UK participant/guarantor/account/tariff hold explicitly preserved from Wave1 banking-economics.md and finance-enablers.md. #829 participant links are non-authority planning pointers. Four discovery captures occurred before hold reconciliation; no participant facts, counts, names or claims retained, raw files removed; no attempt to reconstruct the hold from an alternate source.",
+    "No ONS workbook or query-bearing URL accessed; UK SIC K64–K66 existing canonical perimeter remains a role crosswalk, not group financial allocation.",
+    "New factual candidates and retained-candidate extraction/revalidation are not Source-owner admission or eligible public claims; no model/served or certificate."
+  ],
+  "records": [
+    {
+      "id": "D20-UKB-01",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "revised_retained_locator_revalidation",
+      "source_status": "candidate_not_admitted",
+      "title": "Two legally scoped Lloyds banking entities identified as CHAPS direct participants",
+      "scope": "Bank of Scotland plc and Lloyds Bank plc, not listed parent as participant",
+      "period": "roster as retrieved 2026-12-29 (page updated Aug 2026)",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "locator": "CHAPS Direct Participants list; two Lloyds group rows"
+        }
+      ],
+      "observation": "Bank of England lists both Lloyds Bank plc and Bank of Scotland plc as direct CHAPS participants, distinct legal-bank roles.",
+      "metrics": [],
+      "limitation": "Revalidation of R3 payment sources; exact list digest changed since R3; verify prior claim IDs. Not a Pay.UK participant list or proof of individual services/volume/contract. No direct membership claim about LBG parent.",
+      "requirements": [
+        "UKB-07",
+        "UKB-08",
+        "UKB-11",
+        "UKB-12",
+        "LBG-F-01",
+        "LBG-F-08",
+        "LBG-F-11",
+        "LBG-F-29"
+      ],
+      "related_profiles": [
+        "Lloyds Banking Group"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "Two Lloyds group banks are listed as CHAPS direct participants.",
+        "graphic": "Directed role edge for each legal bank → CHAPS; do not duplicate the group as a third participant.",
+        "drilldown": "Operator roster; legal entity register and exact claim owner review."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "retained_predecessor_refs": [
+        "r3-pay-lloyds",
+        "r3-eco-pay-chaps"
+      ],
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "source_revision_key": "D20-SRC-09be0e04930e25a0cfa5",
+          "locator": "CHAPS Direct Participants list; two Lloyds group rows"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-02",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "revised_retained_locator_revalidation",
+      "source_status": "candidate_not_admitted",
+      "title": "Two legally scoped NatWest banking entities identified as CHAPS direct participants",
+      "scope": "National Westminster Bank plc and Royal Bank of Scotland plc, not consolidated Group",
+      "period": "roster as retrieved 2026-12-29 (page updated Aug 2026)",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "locator": "CHAPS Direct Participants list; National Westminster Bank plc and Royal Bank of Scotland plc rows"
+        }
+      ],
+      "observation": "Bank of England lists both legal banks as CHAPS direct participants.",
+      "metrics": [],
+      "limitation": "Revalidation of R3 payment source; verify separate legal identity and prior claim IDs. No assumption of direct membership by every ring-fenced bank, Coutts, parent or Pay.UK participants.",
+      "requirements": [
+        "UKB-07",
+        "UKB-08",
+        "UKB-11",
+        "UKB-12",
+        "DOT20-NWG-F-01",
+        "DOT20-NWG-F-08",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-29"
+      ],
+      "related_profiles": [
+        "NatWest Group"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "NatWest’s two named legal banks have direct CHAPS roles.",
+        "graphic": "Two legal-bank nodes and operation-specific edges only.",
+        "drilldown": "Operator roster then legal identity and approved scope."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "retained_predecessor_refs": [
+        "r3-pay-natwest",
+        "r3-eco-pay-chaps"
+      ],
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "source_revision_key": "D20-SRC-09be0e04930e25a0cfa5",
+          "locator": "CHAPS Direct Participants list; National Westminster Bank plc and Royal Bank of Scotland plc rows"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-03",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "revised_retained_locator_revalidation",
+      "source_status": "candidate_not_admitted",
+      "title": "CHAPS wholesale settlement economics and role boundaries",
+      "scope": "Bank of England CHAPS; all direct participant scheme obligations; indirect users via direct institutions",
+      "period": "current as reported page last updated 2026-08-17",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "locator": "How does CHAPS work?; What are the benefits?; What are the costs of direct access?"
+        }
+      ],
+      "observation": "The Bank settles each CHAPS direct participant obligation individually in RTGS. Direct participants require liquidity, a settlement account and ongoing assurance; the scheme charges an annual and per-item fee. Indirect users rely on an institution with direct access.",
+      "metrics": [],
+      "limitation": "Role-level mechanism and price structure only: no exact fees, institution cash costs, GVA, provider revenues, named indirect sponsorship or contract. R3 retained CHAPS candidate locus; newly scoped cost/role wording requires review.",
+      "requirements": [
+        "UKB-05",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-15",
+        "LBG-F-08",
+        "DOT20-NWG-F-08"
+      ],
+      "related_profiles": [
+        "Lloyds Banking Group",
+        "NatWest Group"
+      ],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "A bank using CHAPS directly settles in central-bank money; many other users access it indirectly.",
+        "graphic": "Conceptual three-role flow: customer/PSP → direct bank → CHAPS/RTGS; no link widths or institution-specific workflow.",
+        "drilldown": "Scheme rule scope; financing, central-bank account and assurance requirements."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "retained_predecessor_refs": [
+        "r3-pay-boe",
+        "r3-pay-swift",
+        "r3-eco-pay-chaps"
+      ],
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-CHAPS-CURRENT",
+          "source_revision_key": "D20-SRC-09be0e04930e25a0cfa5",
+          "locator": "How does CHAPS work?; What are the benefits?; What are the costs of direct access?"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-04",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "title": "CHAPS/CREST quarterly settlement volume series",
+      "scope": "Average daily RTGS settlement volumes, CHAPS and CREST DvP debits only",
+      "period": "Q4 2025–Q3 2026",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-RTGS-CURRENT",
+          "locator": "Average daily RTGS settlement volumes table; all four quarter columns; CREST DvP definition immediately below charts"
+        }
+      ],
+      "observation": "Q3 2026 daily CHAPS volume was 203,946; CREST DvP volume 14,659. Their reported total was 218,605.",
+      "metrics": [
+        {
+          "metric": "CHAPS volume",
+          "period": "2025-Q4",
+          "value": 213676,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CHAPS volume",
+          "period": "2026-Q1",
+          "value": 205733,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CHAPS volume",
+          "period": "2026-Q2",
+          "value": 215118,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CHAPS volume",
+          "period": "2026-Q3",
+          "value": 203946,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CREST DvP RTGS debit count",
+          "period": "2025-Q4",
+          "value": 13970,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CREST DvP RTGS debit count",
+          "period": "2026-Q1",
+          "value": 15654,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CREST DvP RTGS debit count",
+          "period": "2026-Q2",
+          "value": 15695,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "CREST DvP RTGS debit count",
+          "period": "2026-Q3",
+          "value": 14659,
+          "unit": "count/day",
+          "basis": "quarter daily average"
+        },
+        {
+          "metric": "total reported settlement volumes",
+          "period": "2025-Q4",
+          "value": 227646,
+          "unit": "count/day",
+          "basis": "quarter daily average reported"
+        },
+        {
+          "metric": "total reported settlement volumes",
+          "period": "2026-Q1",
+          "value": 221387,
+          "unit": "count/day",
+          "basis": "quarter daily average reported"
+        },
+        {
+          "metric": "total reported settlement volumes",
+          "period": "2026-Q2",
+          "value": 230813,
+          "unit": "count/day",
+          "basis": "quarter daily average reported"
+        },
+        {
+          "metric": "total reported settlement volumes",
+          "period": "2026-Q3",
+          "value": 218605,
+          "unit": "count/day",
+          "basis": "quarter daily average reported"
+        }
+      ],
+      "limitation": "CREST metric is RTGS-cycle debit count, not all CREST securities trades. Do not compare this combined count to retail payment transaction counts or infer enterprise market share.",
+      "requirements": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-11",
+        "UKB-22"
+      ],
+      "related_profiles": [],
+      "presentation": {
+        "screen": "Landscape",
+        "wording": "Quarterly daily settlement activity: CHAPS and separately measured CREST debits.",
+        "graphic": "Two separate lines for comparable within-series quarters; units counts/day; no stacked retail counts.",
+        "drilldown": "Source table and scope definition."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-RTGS-CURRENT",
+          "source_revision_key": "D20-SRC-895c0b0d43830f470e7c",
+          "locator": "Average daily RTGS settlement volumes table; all four quarter columns; CREST DvP definition immediately below charts"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-05",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "title": "Gross versus net RTGS settlement values",
+      "scope": "RTGS quarterly UK system settlement, including PEXA net; measures not underlying transaction value or UK GVA",
+      "period": "Q4 2025–Q3 2026",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-RTGS-CURRENT",
+          "locator": "Average daily RTGS settlement values table; definition of net settlement and CREST DvP"
+        }
+      ],
+      "observation": "Q3 2026 daily average total RTGS value was £889,448m. CHAPS £394,529m and CREST DvP £483,047m are separately reported; retail settlement amounts are net across RTGS.",
+      "metrics": [
+        {
+          "metric": "CHAPS value",
+          "period": "2025-Q4",
+          "value": 387890,
+          "unit": "GBP million/day",
+          "basis": "gross RTGS"
+        },
+        {
+          "metric": "CHAPS value",
+          "period": "2026-Q1",
+          "value": 399457,
+          "unit": "GBP million/day",
+          "basis": "gross RTGS"
+        },
+        {
+          "metric": "CHAPS value",
+          "period": "2026-Q2",
+          "value": 411562,
+          "unit": "GBP million/day",
+          "basis": "gross RTGS"
+        },
+        {
+          "metric": "CHAPS value",
+          "period": "2026-Q3",
+          "value": 394529,
+          "unit": "GBP million/day",
+          "basis": "gross RTGS"
+        },
+        {
+          "metric": "CREST DvP value",
+          "period": "2025-Q4",
+          "value": 460405,
+          "unit": "GBP million/day",
+          "basis": "RTGS cycle debits"
+        },
+        {
+          "metric": "CREST DvP value",
+          "period": "2026-Q1",
+          "value": 485260,
+          "unit": "GBP million/day",
+          "basis": "RTGS cycle debits"
+        },
+        {
+          "metric": "CREST DvP value",
+          "period": "2026-Q2",
+          "value": 477841,
+          "unit": "GBP million/day",
+          "basis": "RTGS cycle debits"
+        },
+        {
+          "metric": "CREST DvP value",
+          "period": "2026-Q3",
+          "value": 483047,
+          "unit": "GBP million/day",
+          "basis": "RTGS cycle debits"
+        },
+        {
+          "metric": "FPS net",
+          "period": "2025-Q4",
+          "value": 2104,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "FPS net",
+          "period": "2026-Q1",
+          "value": 2287,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "FPS net",
+          "period": "2026-Q2",
+          "value": 2298,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "FPS net",
+          "period": "2026-Q3",
+          "value": 2281,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Bacs net",
+          "period": "2025-Q4",
+          "value": 5653,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Bacs net",
+          "period": "2026-Q1",
+          "value": 5800,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Bacs net",
+          "period": "2026-Q2",
+          "value": 6205,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Bacs net",
+          "period": "2026-Q3",
+          "value": 5748,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "LINK net",
+          "period": "2025-Q4",
+          "value": 235,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "LINK net",
+          "period": "2026-Q1",
+          "value": 213,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "LINK net",
+          "period": "2026-Q2",
+          "value": 238,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "LINK net",
+          "period": "2026-Q3",
+          "value": 222,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "cheque imaging net",
+          "period": "2025-Q4",
+          "value": 38,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "cheque imaging net",
+          "period": "2026-Q1",
+          "value": 37,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "cheque imaging net",
+          "period": "2026-Q2",
+          "value": 37,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "cheque imaging net",
+          "period": "2026-Q3",
+          "value": 29,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Visa Europe net",
+          "period": "2025-Q4",
+          "value": 2273,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Visa Europe net",
+          "period": "2026-Q1",
+          "value": 2173,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Visa Europe net",
+          "period": "2026-Q2",
+          "value": 2356,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Visa Europe net",
+          "period": "2026-Q3",
+          "value": 2238,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Mastercard net",
+          "period": "2025-Q4",
+          "value": 1451,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Mastercard net",
+          "period": "2026-Q1",
+          "value": 1385,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Mastercard net",
+          "period": "2026-Q2",
+          "value": 1480,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "Mastercard net",
+          "period": "2026-Q3",
+          "value": 1352,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "PEXA net",
+          "period": "2025-Q4",
+          "value": 1,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "PEXA net",
+          "period": "2026-Q1",
+          "value": 0,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "PEXA net",
+          "period": "2026-Q2",
+          "value": 1,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "PEXA net",
+          "period": "2026-Q3",
+          "value": 1,
+          "unit": "GBP million/day",
+          "basis": "net settlement"
+        },
+        {
+          "metric": "total settlement",
+          "period": "2025-Q4",
+          "value": 860050,
+          "unit": "GBP million/day",
+          "basis": "reported settlement total rounded"
+        },
+        {
+          "metric": "total settlement",
+          "period": "2026-Q1",
+          "value": 896612,
+          "unit": "GBP million/day",
+          "basis": "reported settlement total rounded"
+        },
+        {
+          "metric": "total settlement",
+          "period": "2026-Q2",
+          "value": 902018,
+          "unit": "GBP million/day",
+          "basis": "reported settlement total rounded"
+        },
+        {
+          "metric": "total settlement",
+          "period": "2026-Q3",
+          "value": 889448,
+          "unit": "GBP million/day",
+          "basis": "reported settlement total rounded"
+        }
+      ],
+      "limitation": "Rounded to nearest £m; zero below £0.5m; gross CHAPS and net rails not interchangeable. No Pay.UK held participant/guarantor/account/tariff data used. Independent BoE aggregate, not operator economics.",
+      "requirements": [
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-11",
+        "UKB-22"
+      ],
+      "related_profiles": [],
+      "presentation": {
+        "screen": "Landscape",
+        "wording": "RTGS settlement values are not UK economic production or payment-operator revenue.",
+        "graphic": "Quarterly small multiples, units £m/day, gross or net in labels; no revenue/GVA tile.",
+        "drilldown": "RTGS exact table and methodology."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-RTGS-CURRENT",
+          "source_revision_key": "D20-SRC-895c0b0d43830f470e7c",
+          "locator": "Average daily RTGS settlement values table; definition of net settlement and CREST DvP"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-06",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_extraction_from_retained_candidate",
+      "source_status": "candidate_not_admitted",
+      "title": "Three comparable annual CHAPS system indicators",
+      "scope": "CHAPS calendar-year daily average volumes and values; not bank group activity",
+      "period": "2023–2025",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-FMI",
+          "locator": "printed p56 / PDF p60, Recognised payment systems and securities settlement systems; CHAPS row and footnotes (a)–(c)"
+        }
+      ],
+      "observation": "CHAPS daily volume rose from 203,759 in 2023 to 210,483 in 2025; daily value was £364,444m in 2023, £344,409m in 2024 and £371,332m in 2025.",
+      "metrics": [
+        {
+          "metric": "CHAPS transactions",
+          "period": "2023",
+          "value": 203759,
+          "unit": "count/day",
+          "basis": "annual daily average"
+        },
+        {
+          "metric": "CHAPS transactions",
+          "period": "2024",
+          "value": 207609,
+          "unit": "count/day",
+          "basis": "annual daily average"
+        },
+        {
+          "metric": "CHAPS transactions",
+          "period": "2025",
+          "value": 210483,
+          "unit": "count/day",
+          "basis": "annual daily average"
+        },
+        {
+          "metric": "CHAPS value",
+          "period": "2023",
+          "value": 364444,
+          "unit": "GBP million/day",
+          "basis": "annual daily average"
+        },
+        {
+          "metric": "CHAPS value",
+          "period": "2024",
+          "value": 344409,
+          "unit": "GBP million/day",
+          "basis": "annual daily average"
+        },
+        {
+          "metric": "CHAPS value",
+          "period": "2025",
+          "value": 371332,
+          "unit": "GBP million/day",
+          "basis": "annual daily average"
+        }
+      ],
+      "limitation": "Exact previous Wave1 N1 PDF bytes; prior Wave1 metrics relate to Bacs/FPS/LINK. This distinct CHAPS row is a new scoped extraction from retained candidate, not newly captured source; avoid comparing availability between entities.",
+      "requirements": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-22"
+      ],
+      "related_profiles": [],
+      "presentation": {
+        "screen": "Landscape",
+        "wording": "CHAPS annual daily volumes and values, consistently sourced for 2023–25.",
+        "graphic": "Two axes as separate lines, not dual-axis; retain annual vs quarterly views separately.",
+        "drilldown": "Exact FMI report page, table and source-owner review."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "retained_predecessor_refs": [
+        "Wave1 N1 exact PDF capture, finance-enablers.md"
+      ],
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-FMI",
+          "source_revision_key": "D20-SRC-8e09c93c9695119248c2",
+          "locator": "printed p56 / PDF p60, Recognised payment systems and securities settlement systems; CHAPS row and footnotes (a)–(c)"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-07",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "title": "Non-bank settlement access route and applicability",
+      "scope": "FCA-authorised EMIs/payment institutions seeking RTGS settlement access, generic not named provider",
+      "period": "guide updated 2026-05-06",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-NONBANK",
+          "locator": "Payment system access; Eligibility for NBPSP to hold accounts to settle payment system obligations in RTGS; NBPSP account types"
+        }
+      ],
+      "observation": "Direct operator access is distinct from direct settlement. Eligible non-bank PSPs can apply for settlement but not reserves accounts. The Bank identifies a discretionary decision and FCA review including appropriate assurance/remediation.",
+      "metrics": [],
+      "limitation": "Guide introduction mistakenly groups CHAPS with Pay.UK; do not repeat that statement; body expressly identifies the Bank as CHAPS operator, corroborated by CHAPS own page. This is not a license or evidence of any particular PSP permission. No Pay.UK roster use.",
+      "requirements": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-11",
+        "UKB-12",
+        "UKB-15"
+      ],
+      "related_profiles": [],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "Non-bank providers may access clearing and settlement through different paths; direct settlement eligibility requires separate review.",
+        "graphic": "Role taxonomy only; no participant map.",
+        "drilldown": "Bank guide and operator-specific rule; FCA authorization plus approved scope."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-NONBANK",
+          "source_revision_key": "D20-SRC-aff92bf94d4f61e7d92f",
+          "locator": "Payment system access; Eligibility for NBPSP to hold accounts to settle payment system obligations in RTGS; NBPSP account types"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-08",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "title": "2027 CHAPS early-opening decision: impacts depend on sending and receiving",
+      "scope": "CHAPS direct participants; UK system decision, including legal Lloyds and NatWest banks only as roster role candidates",
+      "period": "2026-02-24 decision; intended September 2027 subject to timeline confirmation",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-HOURS-POLICY",
+          "locator": "Sections 1–2; Scope; Sending payments, Receiving payments, Crediting funds"
+        },
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "locator": "Section 3: Future roadmap; Extending settlement hours"
+        }
+      ],
+      "observation": "Decision moves intended settlement opening from 06:00 to 01:30; direct participants may elect early sending but receive settlements from opening regardless. Internal crediting and processing remain institution decisions subject to law.",
+      "metrics": [
+        {
+          "metric": "current CHAPS settlement opening",
+          "value": "06:00",
+          "unit": "local clock",
+          "period": "current baseline",
+          "basis": "Bank policy"
+        },
+        {
+          "metric": "intended CHAPS settlement opening",
+          "value": "01:30",
+          "unit": "local clock",
+          "period": "September 2027 planned",
+          "basis": "Bank policy subject to confirmation"
+        }
+      ],
+      "limitation": "Policy intended date remains subject to final confirmation; not evidence of any subject’s planned sending, staffing, architecture, readiness or purchase. Other schemes excluded from this decision.",
+      "requirements": [
+        "UKB-12",
+        "UKB-15",
+        "UKB-19",
+        "UKB-21",
+        "LBG-F-11",
+        "LBG-F-17",
+        "LBG-F-20",
+        "LBG-F-24",
+        "DOT20-NWG-F-11",
+        "DOT20-NWG-F-17",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-24"
+      ],
+      "related_profiles": [
+        "Lloyds Banking Group",
+        "NatWest Group"
+      ],
+      "presentation": {
+        "screen": "Forces",
+        "wording": "A phased earlier opening creates a receiving/readiness obligation for CHAPS direct banks; early sending remains optional.",
+        "graphic": "Dated policy-to-implementation timeline with conditional status; no actual readiness symbols.",
+        "drilldown": "Exact policy scope plus entity-specific operational evidence, then independent pressure qualification."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-HOURS-POLICY",
+          "source_revision_key": "D20-SRC-b69d6467175e2876e0d9",
+          "locator": "Sections 1–2; Scope; Sending payments, Receiving payments, Crediting funds"
+        },
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "source_revision_key": "D20-SRC-f30ae72e392a69fd8fee",
+          "locator": "Section 3: Future roadmap; Extending settlement hours"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-09",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "title": "ISO 20022 enhanced data: revised obligations versus proposed changes",
+      "scope": "CHAPS direct participants; Bank policy and scope restrictions",
+      "period": "2025-09-22 statement, July 2026 update; November 2027 planned applicability",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-DATA-POLICY",
+          "locator": "Overview, Policy position for November 2027, Box A, July 2026 update on structured remittance, Section 3"
+        },
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "locator": "Enhancing payments data and cross-border payments"
+        }
+      ],
+      "observation": "Purpose-code expansion is intended for November 2027; the Bank explicitly limits expansion to payment initiation channels under direct participant control at this stage. July 2026 rescinded the November 2027 structured-remittance mandate and published no replacement date. Existing receipt support and other obligations must be separately reviewed.",
+      "metrics": [],
+      "limitation": "No invented revised deadline; do not interpret headline all payments as unrestricted channel scope. Verify final rulebook, exact payment message scopes and controls before asserting firm-specific compliance. Not an opportunity or certified force.",
+      "requirements": [
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-22",
+        "LBG-F-16",
+        "LBG-F-20",
+        "LBG-F-24",
+        "DOT20-NWG-F-16",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-24"
+      ],
+      "related_profiles": [
+        "Lloyds Banking Group",
+        "NatWest Group"
+      ],
+      "presentation": {
+        "screen": "Forces",
+        "wording": "The 2027 enhanced-data policy distinguishes purpose-code obligations from the now-rescinded structured-remittance mandate.",
+        "graphic": "Two dated obligation lanes; one rescission, no fictitious replacement date or compliance status.",
+        "drilldown": "Policy Box A and Section 3, actual rulebook/approved firm scope."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-DATA-POLICY",
+          "source_revision_key": "D20-SRC-99ee181dae031d2d9413",
+          "locator": "Overview, Policy position for November 2027, Box A, July 2026 update on structured remittance, Section 3"
+        },
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "source_revision_key": "D20-SRC-f30ae72e392a69fd8fee",
+          "locator": "Enhancing payments data and cross-border payments"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-10",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "new_candidate_not_admitted",
+      "source_status": "candidate_not_admitted",
+      "title": "Deferred standards release and exact differentiated December change windows",
+      "scope": "CHAPS DPs versus net settlement system operators, separate December 2026 documents",
+      "period": "27 August 2026 delay; planned change revision 21 Dec 2026 for November 2027",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-DELAY",
+          "locator": "Statement"
+        },
+        {
+          "source_id": "R20-UKB-CHANGES-DP",
+          "locator": "pp1–3; participant version, scope and implementation sections"
+        },
+        {
+          "source_id": "R20-UKB-CHANGES",
+          "locator": "pp1–2; net settlement operators, scope and timing"
+        }
+      ],
+      "observation": "August statement deferred planned November 2026 standards release; December revisions place delayed and new schema work in the planned November 2027 release, with participant-type documents differentiated. Draft guidance expected January 2027; final package expected April 2027. The CHAPS direct participant change document lists mandatory/interoperability, other planned, and backlog categories separately.",
+      "metrics": [],
+      "limitation": "Planning, not delivered or contract. No use of operators’ version to project a bank’s specific obligations. No vendor-specific system, implementation spend or completion.",
+      "requirements": [
+        "UKB-12",
+        "UKB-15",
+        "UKB-17",
+        "UKB-19",
+        "UKB-22",
+        "LBG-F-14",
+        "LBG-F-20",
+        "LBG-F-24",
+        "DOT20-NWG-F-14",
+        "DOT20-NWG-F-20",
+        "DOT20-NWG-F-24"
+      ],
+      "related_profiles": [
+        "Lloyds Banking Group",
+        "NatWest Group"
+      ],
+      "presentation": {
+        "screen": "Forces",
+        "wording": "The November 2026 release was deferred; December 2026 outlines a differentiated planned 2027 standards package.",
+        "graphic": "Milestone sequence including planned versus superseded state.",
+        "drilldown": "Versioned December participant document, final package and firm-specific verified migration evidence."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-DELAY",
+          "source_revision_key": "D20-SRC-5166cb398b957494c191",
+          "locator": "Statement"
+        },
+        {
+          "source_id": "R20-UKB-CHANGES-DP",
+          "source_revision_key": "D20-SRC-4bb184be8df71afbcac4",
+          "locator": "pp1–3; participant version, scope and implementation sections"
+        },
+        {
+          "source_id": "R20-UKB-CHANGES",
+          "source_revision_key": "D20-SRC-5c4a05306c1e50cdb729",
+          "locator": "pp1–2; net settlement operators, scope and timing"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    },
+    {
+      "id": "D20-UKB-11",
+      "profile": "UK Banking ecosystem",
+      "classification": "attributed_reported_fact",
+      "novelty": "mixed_new_and_revalidation",
+      "source_status": "candidate_not_admitted",
+      "title": "Operator-side access and operational resilience evidence",
+      "scope": "Bank of England RTGS/CHAPS system, not individual bank",
+      "period": "annual update 2026 (published 1 December)",
+      "source_refs": [
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "locator": "Section 2 Running live operations: Access; section Future roadmap: Further enhancements to operational resilience; Enhancing payments data"
+        }
+      ],
+      "observation": "Bank reports two new CHAPS direct participants during 2026, estimates about half of CHAPS payments originate via indirect participants, and reports above 91% compliance with already mandated Purpose Code and LEI requirements within their scoped population. The Bank also describes Swift-hosted MIRS tertiary settlement contingency.",
+      "metrics": [
+        {
+          "metric": "new CHAPS direct participants",
+          "period": "2026 as reported 1 Dec",
+          "value": 2,
+          "unit": "participants",
+          "basis": "operator reported count"
+        },
+        {
+          "metric": "CHAPS payments originating indirectly",
+          "period": "most recent data as at annual update",
+          "value": 50,
+          "qualifier": "approximately",
+          "unit": "percent",
+          "basis": "operator estimate; exact period/denominator not disclosed"
+        },
+        {
+          "metric": "compliance with mandated purpose code and LEI requirements",
+          "period": "as reported 1 Dec 2026",
+          "value": 91,
+          "qualifier": "greater than",
+          "unit": "percent",
+          "basis": "in-scope payments; exact denominator not disclosed"
+        }
+      ],
+      "limitation": "Approximate attributed industry estimates/system outcomes; do not infer each bank, name unverified joins, exact concentration, comprehensive control efficacy, or software supplier contract. No Pay.UK participant data.",
+      "requirements": [
+        "UKB-07",
+        "UKB-09",
+        "UKB-10",
+        "UKB-12",
+        "UKB-14",
+        "UKB-17",
+        "UKB-19",
+        "UKB-22"
+      ],
+      "related_profiles": [],
+      "presentation": {
+        "screen": "Inside",
+        "wording": "Wholesale settlement uses a mix of direct and indirect access; central system resilience and enhanced data are distinct operator outcomes.",
+        "graphic": "Separate text callouts with qualifiers; no market share pie or bank ranking.",
+        "drilldown": "December update and specific underlying denominators, roster and resilience records."
+      },
+      "admission": "not admitted",
+      "canonical_model": "not bound",
+      "served": "not rendered",
+      "independent_review": "pending",
+      "retained_predecessor_refs": [
+        "r3-eco-chaps-indirect",
+        "r3-eco-chaps-onboarding",
+        "r3-eco-pay-rtgs"
+      ],
+      "novelty_detail": "Two access metrics retained/revalidated from R3. Above-91% scoped data compliance and explicitly Swift-hosted MIRS contingency are distinct additional research elements from refreshed report; not new rail/member claims.",
+      "run20_source_revision_keys": [
+        {
+          "source_id": "R20-UKB-ANNUAL-UPDATE",
+          "source_revision_key": "D20-SRC-f30ae72e392a69fd8fee",
+          "locator": "Section 2 Running live operations: Access; section Future roadmap: Further enhancements to operational resilience; Enhancing payments data"
+        }
+      ],
+      "review_stage": "candidate/reference only; no new admission, model, projection or independent completion"
+    }
+  ],
+  "manifest": "2026-12-29-run-20-banking-certification-source-manifest.json",
+  "capture_ledger": "2026-12-29-run-20-banking-certification-capture-attempt-ledger.json",
+  "field_matrix": "2026-12-29-run-20-banking-certification-field-gap-matrix.json"
+}
