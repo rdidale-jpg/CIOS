@@ -1,5 +1,7 @@
 # LI-1 — Lloyds / easyJet integration calibration
 
+**Initial checkpoint (historical).** See [completion candidate](completion.md) for the typed projection repair and bounded native public selections. The original receipt below is preserved unchanged.
+
 **Disposition: conditional isolated transaction proof, HOLD live activation.**
 No production changes, Source decisions, identity mappings, certification,
 public claim publication or DOT schedule changes are authorised by this work.

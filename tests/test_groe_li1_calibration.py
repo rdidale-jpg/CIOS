@@ -36,11 +36,12 @@ class GroeLI1CalibrationTests(unittest.TestCase):
                 self.assertEqual(receipt['new_package_replay_mutations'], 0)
                 self.assertEqual(receipt['production_mutations'], 0)
 
-    def test_known_nii_projection_gap_is_held(self):
+    def test_nii_typed_projection_and_exact_repair(self):
         pack = json.loads(INPUT.read_text())
         receipt = exercise_pair(
             pack, [pack['additional_held_probe'], pack['atoms'][1]],
-            'lloyds-nii', held_projection_probe=True,
+            'lloyds-nii', typed_repair_probe=True,
         )
-        self.assertEqual(receipt['effective_trust'], 'support_unavailable')
-        self.assertEqual(receipt['reconciliation'], 'unresolved')
+        self.assertTrue(receipt['typed_projection_repair_tested'])
+        self.assertTrue(receipt['retained_exact_reuse'])
+        self.assertEqual(receipt['production_mutations'], 0)

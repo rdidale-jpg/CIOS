@@ -12,6 +12,7 @@ from typing import Any
 from cios.applications.flora.memory.models import EnterpriseModelAttribute, EnterpriseUnknown, ModelUpdateResult, Observation, MaterialPressure, now_iso
 from cios.applications.flora.live.source_registry import canonical_enterprise_id
 from cios.applications.flora.memory.repository import EnterpriseModelRepository, ObservationRepository, EvidenceRepository
+from .financial_projection import typed_dot_projection
 
 DOMAIN_MAP = {"AI Modernisation":"technology_events","AI Readiness":"technology_events","Technology Debt":"technology_events","Procurement Readiness":"procurement_events","Cost Pressure":"financial_pressure","Investment Pressure":"financial_pressure","Spending Pressure":"financial_pressure","Operational Resilience":"transformation_programmes","Network Resilience":"transformation_programmes","Digital Leadership":"transformation_programmes","Operational Efficiency":"transformation_programmes"}
 CONFLICT_TERMS = ("cancelled", "paused", "delayed", "ended", "withdrawn", "terminated", "no longer")
@@ -451,7 +452,11 @@ class ObservationMemoryService:
             model=self.models.get(observation.enterprise_id)
             current=model.attributes.get(key)
             state='superseded' if observation.lifecycle_state.casefold()=='superseded' else 'retired'
-            old_value=_financial_model_value(observation.atomic_statement) if observation.observation_type=='financial_metric_reported' else observation.atomic_statement
+            try:
+                typed=typed_dot_projection(observation, self.evidence.list() if observation.observation_type=='financial_metric_reported' else (), require_current=False)
+            except ValueError:
+                typed=None
+            old_value=typed.amount if typed is not None else (_financial_model_value(observation.atomic_statement) if observation.observation_type=='financial_metric_reported' else observation.atomic_statement)
             if (current and oid in current.observation_ids
                     and str(current.current_value)==str(old_value)
                     and current.last_observed_date in {observation.observation_date,observation.last_confirmed_date}):
@@ -476,12 +481,46 @@ class ObservationMemoryService:
             model.unknowns[unknown_id] = EnterpriseUnknown(unknown_id, observation.enterprise_id, f"Unknown model state for {key}", domain, "medium", ("accepted corroborating evidence",), "open", related, review_at=observation.last_confirmed_date); model.updated_at = now_iso(); self.models.save(model)
             return ModelUpdateResult(observation.enterprise_id, oid, key, "unknown_created", unknown_created=True)
         existing = model.attributes.get(key)
+        financial_evidence = self.evidence.list() if observation.observation_type=='financial_metric_reported' else ()
+        typed = typed_dot_projection(observation, financial_evidence)
+        if typed is not None:
+            # No collision across accounting basis, currency, scope or period
+            # just because a derived attribute path happens to be the same.
+            ledger=self.observations.list()
+            replaced={o.supersedes_observation_id for o in ledger if o.lifecycle_state in {'accepted','Validated'}
+                      and not o.retired_at and o.enterprise_id==observation.enterprise_id
+                      and o.affected_attribute==key}
+            for previous in ledger:
+                if (previous.observation_id == oid or previous.enterprise_id != observation.enterprise_id
+                        or previous.affected_attribute != key or previous.lifecycle_state not in {'accepted','Validated'}
+                        or previous.retired_at or (previous.observation_id in replaced and previous.observation_id!=observation.supersedes_observation_id)):
+                    continue
+                previous_typed = typed_dot_projection(previous, financial_evidence, require_current=False)
+                if previous_typed is None or previous_typed.key != typed.key:
+                    raise ValueError('Existing model axis has incompatible or unresolved typed identity')
         if existing and oid in existing.observation_ids:
             # Replays and corroboration may extend lineage, never restore an old
             # value or append the same confidence assessment again.
             evidence = tuple(dict.fromkeys((*existing.evidence_ids, *observation.supporting_evidence_ids)))
             confidence = max(existing.confidence, observation.confidence)
-            if evidence == existing.evidence_ids and confidence == existing.confidence:
+            # Repair only the exact current text representation of a single,
+            # independently supported, uncontradicted accepted Observation.
+            # No broad migration, historical resurrection or new admission.
+            repair = (typed is not None and existing.current_value == observation.atomic_statement
+                      and existing.observation_ids == (oid,)
+                      and existing.evidence_ids == observation.supporting_evidence_ids
+                      and existing.last_observed_date == observation.last_confirmed_date
+                      and existing.trust_state == 'trusted' and existing.contradiction_state == 'none'
+                      and not observation.contradicted_by_observation_ids
+                      and not any(o.supersedes_observation_id == oid and o.lifecycle_state in {'accepted','Validated'}
+                                  and not o.retired_at for o in self.observations.list()))
+            if repair:
+                existing.prior_values = (*existing.prior_values, {
+                    'value': existing.current_value, 'effective_date':existing.last_observed_date,
+                    'observation_ids':(oid,), 'reason':'typed_projection_representation_repair',
+                    'superseded_at':now_iso()})
+                existing.current_value=typed.amount
+            if not repair and evidence == existing.evidence_ids and confidence == existing.confidence:
                 return ModelUpdateResult(observation.enterprise_id, oid, key, 'unchanged', contradiction=existing.contradiction_state != 'none')
             existing.evidence_ids = evidence
             if confidence != existing.confidence:
@@ -501,13 +540,15 @@ class ObservationMemoryService:
                      and o.enterprise_id == observation.enterprise_id and o.affected_attribute == key
                      and o.human_provenance.get('scope') == observation.human_provenance.get('scope')
                      and _effective_period(o) == _effective_period(observation)
-                     and _assertions_conflict(o, observation)]
+                     and (_assertions_conflict(o, observation)
+                          if typed is None else
+                          typed_dot_projection(o, financial_evidence, require_current=False).amount != typed.amount)]
         if conflicts:
             self.observations.record_conflict([oid, *(o.observation_id for o in conflicts)])
         contradiction = bool(conflicts)
         recorded_at = now_iso()
         is_older = bool(existing and observation.observation_date < existing.last_observed_date)
-        value = getattr(observation, 'normalised_amount', None)
+        value = typed.amount if typed is not None else getattr(observation, 'normalised_amount', None)
         if value is None:
             value = _financial_model_value(observation.atomic_statement) if observation.observation_type == 'financial_metric_reported' else observation.atomic_statement
         if existing:

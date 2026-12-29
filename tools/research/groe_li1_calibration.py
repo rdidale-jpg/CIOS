@@ -72,7 +72,7 @@ def records_for(pack, atom, owner):
             {'external_id':oid,'record_class':'observation','truth_class':'observed','payload':obs}]
 
 
-def exercise_pair(pack, atoms, slug, *, held_projection_probe=False):
+def exercise_pair(pack, atoms, slug, *, typed_repair_probe=False):
     from cios.applications.flora import access, security
     from cios.applications.flora.blueprint_import import (BlueprintPackageRegistry, BlueprintPackageValidator,
         CandidateReviewService, ImportMappingService, DryRunPlanningService, CanonicalPromotionService, BlueprintPromotionError)
@@ -124,18 +124,27 @@ def exercise_pair(pack, atoms, slug, *, held_projection_probe=False):
         lifecycle(); assert current_support(old_e) and not current_support(new_e)
         base,base_rows=stage(existing,'1.0.0'); p=plan(base,base_rows,'approve'); assert p.expected_canonical_mutation_count==2
         _,result=execute(base,p); assert result.final_execution_status=='succeeded' and result.actual_mutation_count==2
-        if held_projection_probe:
+        if typed_repair_probe:
             key=old_o['affected_attribute']
-            durable=models.get(owner).attributes[key]
-            effective=models.get_effective(owner).attributes[key]
-            disposition=compare_row(old_e)
-            assert durable.current_value==old_o['atomic_statement']
-            assert effective.trust_state=='support_unavailable'
-            assert disposition['disposition']=='unresolved' and not disposition['canonical_mutation_allowed']
-            return {'metric':retained['metric'],'amount_gbp_million':retained['amount_gbp_million'],
-                    'durable_value_type':'statement_text','effective_trust':effective.trust_state,
-                    'reconciliation':disposition['disposition'],'production_mutations':0,
-                    'disposition':'hold: typed financial projection requires separate correction'}
+            original=models.get(owner)
+            assert original.attributes[key].current_value==old_e['normalised_amount']
+            # Reproduce the previous persisted representation in this isolated
+            # fixture only, then use the existing model service to repair it.
+            original.attributes[key].current_value=old_o['atomic_statement']
+            models.save(original)
+            assert models.get_effective(owner).attributes[key].trust_state=='support_unavailable'
+            old_bytes=model_bytes()
+            from cios.applications.flora.memory.service import ObservationMemoryService
+            action=ObservationMemoryService().apply_observation(o_repo.get(old_o['observation_id']))
+            assert action.action=='updated' and model_bytes()!=old_bytes
+            corrected=models.get(owner).attributes[key]
+            assert corrected.current_value==old_e['normalised_amount']
+            assert corrected.prior_values[-1]['reason']=='typed_projection_representation_repair'
+            stable=model_bytes()
+            assert ObservationMemoryService().apply_observation(o_repo.get(old_o['observation_id'])).action=='unchanged'
+            assert model_bytes()==stable
+            assert models.get_effective(owner).attributes[key].trust_state=='trusted'
+            assert compare_row(old_e)['disposition']=='exact_claim_and_source_candidate'
         assert len(models.get(owner).attributes)==1 and compare_row(old_e)['disposition']=='exact_claim_and_source_candidate', (models.get(owner).to_dict(),compare_row(old_e),result.to_dict())
         initial=model_bytes(); pending,pending_rows=stage(new,'1.0.1'); held=plan(pending,pending_rows,'defer')
         assert held.expected_canonical_mutation_count==0 and model_bytes()==initial and len(o_repo.list())==1
@@ -175,7 +184,7 @@ def exercise_pair(pack, atoms, slug, *, held_projection_probe=False):
         assert effective.attributes[new_o['affected_attribute']].trust_state=='support_unavailable'
         assert compare_row(new_e)['disposition']=='unresolved' and model_bytes()==stable
         assert service._project_observation(new_o['observation_id'])['status']=='not_projected'
-        return {'subject':retained['subject'],'fixture':True,'retained_fixture_objects':2,'new_candidate_preclearance_mutations':0,
+        return {'subject':retained['subject'],'typed_projection_repair_tested':typed_repair_probe,'fixture':True,'retained_fixture_objects':2,'new_candidate_preclearance_mutations':0,
                 'conditional_candidate_objects':2,'model_attributes_before':1,'model_attributes_after':2,
                 'retained_exact_reuse':True,'wrong_scope_denied':True,'rollback_preserved_prior':True,
                 'scope_and_conflict_held':True,'same_approval_replay':replay.final_execution_status,
@@ -188,8 +197,8 @@ def run():
     pack=load_calibration(); results=[]
     for i,slug in ((0,'lloyds'),(2,'easyjet')):
         results.append(exercise_pair(pack,pack['atoms'][i:i+2],slug))
-    held=exercise_pair(pack,[pack['additional_held_probe'],pack['atoms'][1]],'lloyds-nii',held_projection_probe=True)
-    return {'held_projection_probe':held,'base':pack['main'],'dot_checkpoint':pack['dot'],'authority':'isolated existing service test fixture only',
+    repaired=exercise_pair(pack,[pack['additional_held_probe'],pack['atoms'][1]],'lloyds-nii',typed_repair_probe=True)
+    return {'typed_projection_repair_probe':repaired,'base':pack['main'],'dot_checkpoint':pack['dot'],'authority':'isolated existing service test fixture only',
             'results':results,'live_integration_proven':False,'activation_ready':False,'new_source_admissions':0,'new_public_claims':0}
 
 if __name__=='__main__':

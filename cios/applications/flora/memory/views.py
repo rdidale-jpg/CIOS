@@ -99,6 +99,7 @@ def factual_digital_twin_workspace(enterprise_id: str, models: EnterpriseModelRe
         from decimal import Decimal, InvalidOperation
         from datetime import date
         from .service import _financial_model_value
+        from .financial_projection import typed_dot_projection
         from .support import observation_active
         from ..research_intelligence.source_lifecycle import current_support as evidence_is_current
         display_value = str(attr.current_value)
@@ -114,9 +115,14 @@ def factual_digital_twin_workspace(enterprise_id: str, models: EnterpriseModelRe
                         or not all(evidence_is_current(evidence_by_id.get(ref)) for ref in obs.supporting_evidence_ids)):
                     continue
                 try:
-                    if Decimal(str(_financial_model_value(obs.atomic_statement))) != Decimal(str(attr.current_value)):
+                    typed=typed_dot_projection(obs, [evidence_by_id[ref] for ref in obs.supporting_evidence_ids if ref in evidence_by_id])
+                    value=typed.amount if typed is not None else _financial_model_value(obs.atomic_statement)
+                    if Decimal(str(value)) != Decimal(str(attr.current_value)):
                         continue
-                except InvalidOperation:
+                    if typed is not None:
+                        display_value=typed.display
+                        break
+                except (InvalidOperation, ValueError):
                     continue
                 m = re.search(r'(£\s*[0-9][0-9,]*(?:\.[0-9]+)?\s*(?:bn|billion|m|million)?)', obs.atomic_statement, re.I)
                 if m:
