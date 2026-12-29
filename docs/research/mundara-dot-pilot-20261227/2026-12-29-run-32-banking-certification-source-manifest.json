@@ -1,0 +1,3473 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 47,
+    "evidence_linked_pairs": 34,
+    "prior_banking_exact_pairs": 4,
+    "not_in_reconciled_banking_pair_index": 43,
+    "same_literal_url_changed_digest_pairs": 0,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 6,
+    "explicit_strand_hold_rows": 15,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R32-SRC-555c0934d33fde8f475d",
+      "exact_original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2023-2024/annual-report-and-accounts-2024.pdf",
+      "sha256": "89349755cebafed1411b7b632dfe3797a4d5df2267f26e5dbb922cf9216ffcfe",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-FY24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-02",
+        "R32-NBS-03",
+        "R32-NBS-04",
+        "R32-NBS-05",
+        "R32-NBS-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Annual Report and Accounts 2024",
+      "document_date": "2024-05-22",
+      "reporting_period": "Year ended 2024-04-04; FY23 comparative",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-FY24",
+          "retrieved_at": "2026-12-29T12:04:04.127527+00:00",
+          "bytes": 8856689,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide Building Society and subsidiaries consolidated Group (UK Financial Services; acquired Virgin Money 1 October 2024; prior legacy Group before that date). Separate Society columns, audited cash-flow/statement; risk report source-attributed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-9c35657aced7d415ab36",
+      "exact_original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2025-2026/annual-report-and-accounts-2026.pdf",
+      "sha256": "8d4e0d7807d4a68164bc8d136702686dbd323cdff78bbc0fa3ec0988770b6587",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-dc3271677607cb04ded307",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-FY26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-01",
+        "R32-NBS-02",
+        "R32-NBS-03",
+        "R32-NBS-04",
+        "R32-NBS-05",
+        "R32-NBS-07",
+        "R32-NBS-09",
+        "R32-NBS-12",
+        "R32-NBS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Annual Report and Accounts 2026",
+      "document_date": "2026-05-20",
+      "reporting_period": "Year ended 2026-03-31 and FY25 comparative, subsequent events through 20 May 2026",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-FY26",
+          "retrieved_at": "2026-12-29T12:04:04.126212+00:00",
+          "bytes": 4807844,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide Building Society and subsidiaries consolidated Group (UK Financial Services; acquired Virgin Money 1 October 2024; prior legacy Group before that date). FY25 includes 6 months Virgin Money; separate Society columns; risk/strategy disclosures distinct from audited financial statements."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-0b424a361f2df36e7a9f",
+      "exact_original_url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+      "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-ec4dfcf5d2f04aebe8f5e3",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-H126"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-01",
+        "R32-NBS-03",
+        "R32-NBS-05",
+        "R32-NBS-06",
+        "R32-NBS-07",
+        "R32-NBS-08",
+        "R32-NBS-09",
+        "R32-NBS-12",
+        "R32-NBS-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Interim Results September 2026",
+      "document_date": "2026-11-18",
+      "reporting_period": "Half year ended 2026-09-30 and comparative periods",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-H126",
+          "retrieved_at": "2026-12-29T12:04:04.128265+00:00",
+          "bytes": 1561877,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide Building Society and subsidiaries consolidated Group (UK Financial Services; acquired Virgin Money 1 October 2024; prior legacy Group before that date). Reviewed not audited consolidated statements; no standalone post-transfer balance sheet."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-2f65775e57c074e6653a",
+      "exact_original_url": "https://ukstories.microsoft.com/features/nationwide-building-its-ai-future-one-foundation-at-a-time/",
+      "sha256": "23e53ca0be14b8dcf7b82c37173bb92d518a86c3c747c8994f1dc8d92fa39715",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-MICROSOFT"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-10",
+        "R32-NBS-11",
+        "R32-NBS-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Microsoft UK Stories",
+      "title": "Nationwide: building its AI future one foundation at a time",
+      "document_date": "2026-09-08",
+      "reporting_period": "Reported as at 2026-09-08; some historical periods identified",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-MICROSOFT",
+          "retrieved_at": "2026-12-29T12:04:10.098270+00:00",
+          "bytes": 227519,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide technology estate as described by named executives or supplier; no assumption of combined estate, legal buyer, contract or complete population. Supplier-published executive accounts, not audited independent outcomes or binding contracts."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-bdc62cc7717db416dc10",
+      "exact_original_url": "https://press.aboutamazon.com/aws/2026/1/amazon-web-services-announces-new-agreement-with-nationwide-building-society-to-accelerate-digital-innovation-and-enhance-customer-experience",
+      "sha256": "9f84b16974a51a092f0ea3348bf79de45aea71fef038678c5cb974c34f8f69d0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-AWS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-18"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Amazon Web Services",
+      "title": "Amazon Web Services announces new agreement with Nationwide Building Society",
+      "document_date": "2026-01-26",
+      "reporting_period": "Agreement announcement January 2026; 2024–25 contextual scam reports",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-AWS",
+          "retrieved_at": "2026-12-29T12:04:10.963204+00:00",
+          "bytes": 152344,
+          "http_status": "200",
+          "content_type": "text/html;charset=UTF-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide-branded retail customer processes or reported programme scope as stated; not blanket combined Group deployment. Supplier press announcement; terms and customer metric denominator limited."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-e0735b43d42449c02842",
+      "exact_original_url": "https://www.nationwide.co.uk/media/news/nationwide-becomes-first-lender-to-allow-mortgage-deeds-to-be-signed-digitally",
+      "sha256": "a970d471a2e7b98bf905425af7cb1de84fd1f5e1899e6e5216c996949100e519",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-QES"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Nationwide becomes first lender to allow mortgage deeds to be signed digitally",
+      "document_date": "2026-02-10",
+      "reporting_period": "February 2026 announced live journey",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-QES",
+          "retrieved_at": "2026-12-29T12:06:26.868123+00:00",
+          "bytes": 32238,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide-branded retail customer processes or reported programme scope as stated; not blanket combined Group deployment. Issuer publicity; one observed transaction, no quantified time reduction."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-c16e082f558ecbb39fbc",
+      "exact_original_url": "https://www.nationwide.co.uk/media/news/nationwide-partners-with-female-founders-rise-to-help-unlock-potential-of-women-entrepreneurs",
+      "sha256": "2ef9bb0f54c9a494ec48401b969d9cb66d821c2ce55ac00e24b07e53f9804bbe",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-FFR"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Nationwide partners with Female Founders Rise",
+      "document_date": "2026-08-04",
+      "reporting_period": "Dated partnership announcement",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-FFR",
+          "retrieved_at": "2026-12-29T12:06:26.869693+00:00",
+          "bytes": 27875,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide-branded retail customer processes or reported programme scope as stated; not blanket combined Group deployment. Existing Virgin-branded business service; planned Society-branded proposition not launched at announcement."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-0cab8fabc22a8733337d",
+      "exact_original_url": "https://www.vividhomes.co.uk/news/2024/new-75m-facility",
+      "sha256": "75387751e5a0b0cd5a66d2b53329dcf8a456b9f35dbbc989d48d7c1e6130dbc8",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-VIVID"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "VIVID",
+      "title": "New £75m facility agreement with Nationwide Building Society",
+      "document_date": "2024-04 (month stated)",
+      "reporting_period": "April 2024 announcement",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-VIVID",
+          "retrieved_at": "2026-12-29T12:06:26.870702+00:00",
+          "bytes": 76227,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide Building Society legal lender and named social housing counterparties only; no aggregate UK benefit or GVA. Counterparty public announcement, no utilisation/current balance/terms beyond published particulars."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-65e67b26dd575aba3352",
+      "exact_original_url": "https://www.housingregulator.gov.scot/landlord-performance/national-reports/financial-analysis/annual-review-of-rsls-loan-portfolios-2026/",
+      "sha256": "2e5cbc3858034d5be718cc30645fcdae7927c56db1604eba372bb8af21466ced",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-SHREG"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Scottish Housing Regulator",
+      "title": "Annual Review of RSLs’ Loan Portfolios – 2026",
+      "document_date": "2026-10-15",
+      "reporting_period": "2025/26, facility position as at 2026-03-31 and comparatives",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-SHREG",
+          "retrieved_at": "2026-12-29T12:06:26.875078+00:00",
+          "bytes": 218827,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Scottish RSLs private lending facility returns; lender classification as reported; facilities not drawn debt or UK totals."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-1c970e2499dfe1aba65c",
+      "exact_original_url": "https://www.nationwide.co.uk/media/news/nationwide-appoints-director-of-mortgage-intermediaries-and-partnerships",
+      "sha256": "a3a11a2973ae372cacbdcd77a848d75d6841a3be8dfe9b065f90dd7a06bb81cf",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-INTERMEDIARY"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Nationwide appoints Director of Mortgage Intermediaries and Partnerships",
+      "document_date": "2025-09-25",
+      "reporting_period": "Appointment effective 2025-10-01",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-INTERMEDIARY",
+          "retrieved_at": "2026-12-29T12:06:26.880749+00:00",
+          "bytes": 27689,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide Building Society and subsidiaries consolidated Group (UK Financial Services; acquired Virgin Money 1 October 2024; prior legacy Group before that date). Named accountability and Aviva underwriting role at announcement; commercial terms not disclosed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-40ca3aef88624a97cc6c",
+      "exact_original_url": "https://www.nationwide.co.uk/media/news/nationwide-appoints-richard-walker-as-its-new-head-of-intermediary-sales-and-new-build",
+      "sha256": "33d31d567b5e5892335326a34690a528663c55a31e6c6d6170b98f51fb7ce47a",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-WALKER"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-NBS-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Nationwide Building Society",
+      "title": "Nationwide appoints Richard Walker as its new Head of Intermediary Sales and New Build",
+      "document_date": "2026-09-15",
+      "reporting_period": "Appointment announcement dated 2026-09-15",
+      "retrievals": [
+        {
+          "strand": "NBS",
+          "source_alias": "R32-NBS-S-WALKER",
+          "retrieved_at": "2026-12-29T12:06:26.885381+00:00",
+          "bytes": 28508,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Nationwide Building Society and subsidiaries consolidated Group (UK Financial Services; acquired Virgin Money 1 October 2024; prior legacy Group before that date). Dated named accountability only; current role needs confirmation."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-9877a3fa1c2830a2b596",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2024/Barclays-Bank-UK-Annual-Report-2024.pdf",
+      "sha256": "403d539d7aafc20490230eea220ff87de8d7d2004e1d0557e068e3974f269437",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUAL24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-01",
+        "R32-BUK-02",
+        "R32-BUK-03",
+        "R32-BUK-05",
+        "R32-BUK-08",
+        "R32-BUK-10",
+        "R32-BUK-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Annual Report 2024",
+      "document_date": "2025-02-12 (board approval)",
+      "reporting_period": "FY ended 31 Dec 2024, FY23 comparative",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUAL24",
+          "retrieved_at": "2026-12-29T12:04:47.897992+00:00",
+          "bytes": 2901071,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Legal and consolidated ring-fenced group accounts, Tesco consolidation from 1 Nov 2024; FY23 cash-flow re-presentation."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-10be0f5ac5b409c35e82",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+      "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-47e5d59f989da77505c4a5",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUAL25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-01",
+        "R32-BUK-02",
+        "R32-BUK-03",
+        "R32-BUK-05",
+        "R32-BUK-06",
+        "R32-BUK-08",
+        "R32-BUK-10",
+        "R32-BUK-11",
+        "R32-BUK-12",
+        "R32-BUK-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Annual Report 2025",
+      "document_date": "2026-02-09 (board approval)",
+      "reporting_period": "FY ended 31 Dec 2025 and 2024 comparator",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUAL25",
+          "retrieved_at": "2026-12-29T12:04:47.899159+00:00",
+          "bytes": 3181609,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Audited legal group/standalone financials, issuer-reported nonfinancial observations; same R7 digest, no owner admission. New locations for incremental candidates."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-ccdcfb5f04c356978bbc",
+      "exact_original_url": "https://home.barclays/investor-relations/reports-and-events/annual-reports/",
+      "sha256": "550c9b3931fd8aaaf1fb16eff923b47159c4e46d0a82ec225f4f015ba3511871",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUALINDEX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays PLC",
+      "title": "Annual reports index",
+      "document_date": "Dynamic undated",
+      "reporting_period": "Retrieved 29 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUALINDEX",
+          "retrieved_at": "2026-12-29T12:04:47.901471+00:00",
+          "bytes": 400316,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Direct publisher locator index, not annual observations."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-6013295ef1a274700450",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12024Results/Barclays-Bank-UK-PLC-H1-2024-Results-Announcement.pdf",
+      "sha256": "0600efeb577e0dba31257ba04822546b42e94992f56d0c8b7188de25bdc98d33",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-H124"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "H1 2024 Results Announcement",
+      "document_date": "2024-06-30 cover period end",
+      "reporting_period": "H1 2024",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-H124",
+          "retrieved_at": "2026-12-29T12:04:47.904358+00:00",
+          "bytes": 364283,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Research discovery capture only, no incremental observations claimed."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-32e28a3084c87ac3110c",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/Barclays-Bank-UK-Annual-Report-2023-Results-committee.pdf",
+      "sha256": "46a67b9924adf7d21fd83303f72d767293f98f7439f730fa2cca362c34570479",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUAL23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-01",
+        "R32-BUK-02",
+        "R32-BUK-03",
+        "R32-BUK-06",
+        "R32-BUK-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Annual Report 2023",
+      "document_date": "2024-02-19 (board approval)",
+      "reporting_period": "FY ended 31 Dec 2023, FY22 comparator",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-ANNUAL23",
+          "retrieved_at": "2026-12-29T12:05:17.478300+00:00",
+          "bytes": 2527669,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Legal company and consolidated ring-fenced group separately identified; historical original; 2023 cash flow classifications later re-presented."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-f05a206fb3c627510407",
+      "exact_original_url": "https://home.barclays/investor-relations/reports-and-events/financial-results/",
+      "sha256": "0d33be8beed7703f9847ca5756712f8c0b5e9231c01c509980ae55e82fadd19c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-FINANCIALINDEX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays PLC",
+      "title": "Financial results index",
+      "document_date": "Dynamic undated",
+      "reporting_period": "Retrieved 29 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-FINANCIALINDEX",
+          "retrieved_at": "2026-12-29T12:05:17.478976+00:00",
+          "bytes": 286481,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Issuer locator index confirms distinct latest legal H1 interim and Q3 Pillar 3, Q3 global report only."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-8692bf1620dfa4931e63",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2025Results/FY25-BBUKPLC-Pillar-3.pdf",
+      "sha256": "734cb831b51a16dbb369d66cb1b69d4f4cf0bcee38e9cfb09e1731de961245a1",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-P325"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "FY2025 Pillar 3 report",
+      "document_date": "2025-12-31 cover period end",
+      "reporting_period": "FY25",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-P325",
+          "retrieved_at": "2026-12-29T12:05:17.479327+00:00",
+          "bytes": 3521239,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory original discovery; defer granular table decomposition to next run."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-c0d668998cd5a1781516",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2024Results/FY24-Barclays-Bank-UK-PLC-Pillar-3-Report.pdf",
+      "sha256": "4201a5bc798b5aa286881e706b541bde69a12f7e01d068454477d60dacf49df1",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-P324"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "FY2024 Pillar 3 report",
+      "document_date": "2024-12-31 cover period end",
+      "reporting_period": "FY24",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-P324",
+          "retrieved_at": "2026-12-29T12:05:17.479560+00:00",
+          "bytes": 1199927,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory original discovery; IFRS9 transitional treatment compared with later report."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-901d5fe0b6a2e5cfd653",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/BB-UK-Pillar-3-Report-2023.pdf",
+      "sha256": "a1fac859215851781337ab0a0de937478adbec40ef272e00d9721d8b97696649",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-P323"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "FY2023 Pillar 3 report",
+      "document_date": "2023-12-31 cover period end",
+      "reporting_period": "FY23",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-P323",
+          "retrieved_at": "2026-12-29T12:05:17.480070+00:00",
+          "bytes": 1290495,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory original discovery; IFRS9 transitional treatment compared with later report."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-8b5abfc6ade3e8304053",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/Q226-BBUKPLC-Results-Announcement.pdf",
+      "sha256": "94c3586185476ae0d0cfdc40ee210c4b6378daa2de9d002ce55cf44078605db9",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-H126"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-01",
+        "R32-BUK-04",
+        "R32-BUK-05",
+        "R32-BUK-07",
+        "R32-BUK-09",
+        "R32-BUK-11",
+        "R32-BUK-14",
+        "R32-BUK-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Interim Results Announcement",
+      "document_date": "2026-07-27 (board approval)",
+      "reporting_period": "6 months ended 30 Jun 2026/2025, balance sheet Jun26/Dec25",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-H126",
+          "retrieved_at": "2026-12-29T12:05:36.915989+00:00",
+          "bytes": 497455,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Condensed consolidated IAS 34 interim, independently reviewed not annual statutory accounts."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-6decff6e2121827f489a",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BBUKPLC-Pillar3.pdf",
+      "sha256": "1d9b011c451aadf29ef308ba845a03a6a4a7cd233f22891dc2000a8e2e0ba7c2",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-Q326P3"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-06",
+        "R32-BUK-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Q3 2026 Pillar 3 Report",
+      "document_date": "2026-09-30 (cover as-of; release date not stated)",
+      "reporting_period": "30 Sep 2026, comparator quarters to Sep25",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-Q326P3",
+          "retrieved_at": "2026-12-29T12:05:36.916657+00:00",
+          "bytes": 178863,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory consolidation; separate PLC and group leverage; averaged liquidity/NSFR."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-15bdb693d11fbba330db",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/H126%20Barclays%20Bank%20UK%20PLC%20Pillar%203%20Report.pdf",
+      "sha256": "294c8a25737cf6f138bc87bd3c2769b2c1bed237ce96884d0d5974707ad387e0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-H126P3"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "H1 2026 Pillar 3 Report",
+      "document_date": "2026-06-30 cover period end",
+      "reporting_period": "H1 2026",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-H126P3",
+          "retrieved_at": "2026-12-29T12:05:36.917413+00:00",
+          "bytes": 1100443,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory disclosure separate from IAS34; captured for follow-on requirement-linked gap closure."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-dba8f31cac791738f64c",
+      "exact_original_url": "https://www.tescobank.com/transfer-scheme/",
+      "sha256": "64fbf26bda5c97a112c7e1f99043aa4df90270554096abef7b0dfae7abd2a827",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-TESCO"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Tesco Bank (trading name Barclays Bank UK PLC)",
+      "title": "Tesco Bank is now part of Barclays Bank UK PLC",
+      "document_date": "Undated dynamic page",
+      "reporting_period": "17 Oct 2024 court approval, 1 Nov 2024 transfer; retrieved 29 Dec 2026",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-TESCO",
+          "retrieved_at": "2026-12-29T12:06:26.283239+00:00",
+          "bytes": 107365,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Official customer transfer; specified included/excluded products, brand and financial entity, not current migration metrics."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-444ac3a16498e9908977",
+      "exact_original_url": "https://www.ipsos.com/en-uk/personal-banking-service-quality-great-britain-august-2026",
+      "sha256": "7a1e674c51aef2f7a3b2cfac5958904e4b19dae9676e17e94c418b692bb2847d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-IPSOS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ipsos",
+      "title": "Personal banking service quality Great Britain",
+      "document_date": "2026-08-17",
+      "reporting_period": "July 2025–June 2026",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-IPSOS",
+          "retrieved_at": "2026-12-29T12:06:26.283972+00:00",
+          "bytes": 46684,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact HTML publication and methods/supporting document link, brand-level GB sample."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-3f895991e63f1088a63c",
+      "exact_original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BPLC-Results-RA.pdf",
+      "sha256": "777c4dfc72aba4d5c8172b7cf8615e0c033b3369ef5fd3dcbb53d90af2f32207",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-GROUPQ326"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Barclays PLC",
+      "title": "Q3 2026 Results Announcement",
+      "document_date": "2026-09-30 (report period end; release date not verified)",
+      "reporting_period": "9M and Q3 2026; subsequent Oct1 event",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-GROUPQ326",
+          "retrieved_at": "2026-12-29T12:07:21.719360+00:00",
+          "bytes": 526676,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Global group and management divisions; only explicitly attributed GoHenry acquisition event used."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-490de580f7c2f99eb3ae",
+      "exact_original_url": "https://www.ipsos.com/sites/default/files/PCAGB_3rd_Party_Aug2026_v1.pdf_0.pdf",
+      "sha256": "a0397e969ae099843d9efacd8dab593e7b359b6684e7dace291586f50e3a73ff",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-1c903c257e1041095831fb",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-IPSPDF"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-BUK-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Ipsos",
+      "title": "Personal banking service quality Great Britain August 2026",
+      "document_date": "2026-08-17 (linked issuer publication date)",
+      "reporting_period": "July 2025–June 2026; published August 2026",
+      "retrievals": [
+        {
+          "strand": "BUK",
+          "source_alias": "R32-BUK-S-IPSPDF",
+          "retrieved_at": "2026-12-29T12:07:21.721572+00:00",
+          "bytes": 529044,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "GB brand-level personal current-account survey, percentages among eligible respondents, not legal company-wide outcomes or NPS. Logos visually examined."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-1d4408fb783b47df0a50",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2023/2023",
+      "sha256": "e505f913dd7f1a89cb68bf6df8375cf9df249cf07135718f5869ef4bfe9df447",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU23"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union annual statistics - 2023",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "FY2023, mostly 30 Sep",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU23",
+          "retrieved_at": "2026-12-29T12:04:31.334207+00:00",
+          "bytes": 74084,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-ff021535f075ef92f28c",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2024/2024",
+      "sha256": "f58b85bf139968dd7524bf51427777db8599ea193628975d54823cd96b383f96",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union annual statistics - 2024",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "FY2024, mostly 30 Sep",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU24",
+          "retrieved_at": "2026-12-29T12:04:31.336216+00:00",
+          "bytes": 74171,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-bd43ac965cc94efa02a1",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2025/2025",
+      "sha256": "af0043b1eda86b69454889a567538a84e55c807c1a265e89d4cd1b3ec10d615e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union annual statistics – 2025",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "FY2025, mostly 30 Sep; workbook 2021–25",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25",
+          "retrieved_at": "2026-12-29T12:04:31.336744+00:00",
+          "bytes": 74119,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-6c4a960748c1c598162f",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q2",
+      "sha256": "44b3b99152b993a072e82092b431f9180981da54993f76494c07e9f4e4a68cc8",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q2"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union quarterly statistics - 2026 Q2",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "2026 Q2; workbook 2025 Q2–2026 Q2",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q2",
+          "retrieved_at": "2026-12-29T12:04:31.343973+00:00",
+          "bytes": 73865,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-0283cd8dbdaf4a6d73ee",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q1",
+      "sha256": "f466a645711082cc46627758dce68b04702b8c1535261cc8210f1460886e8dab",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q1"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union quarterly statistics - 2026 Q1",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "2026 Q1",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q1",
+          "retrieved_at": "2026-12-29T12:04:31.345356+00:00",
+          "bytes": 74569,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-9297ecd725701ca055ec",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2025/2025-q4",
+      "sha256": "7094de7e7bd93c7817bb774e2476985719555fc845461206f224b36c514aac52",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25Q4"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union quarterly statistics - 2025 Q4",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "2025 Q4",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25Q4",
+          "retrieved_at": "2026-12-29T12:04:31.345972+00:00",
+          "bytes": 74198,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-d8bdad23a81e8d36bbca",
+      "exact_original_url": "https://www.bankofengland.co.uk/statistics/details/further-details-about-credit-union-statistics-data",
+      "sha256": "d4f72c4706e4fafa8e5e418947787e002b690991ebd1f0a3b5a024cd03b4f492",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CUMETHOD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-01",
+        "R32-UKB-05",
+        "R32-UKB-06",
+        "R32-UKB-07",
+        "R32-UKB-08",
+        "R32-UKB-15",
+        "R32-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Further details about Credit Union statistics data",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "Methodology current on retrieval",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CUMETHOD",
+          "retrieved_at": "2026-12-29T12:04:35.671512+00:00",
+          "bytes": 79043,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-d2e54decbf0352e2e3a4",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/annual-complaints-data-and-insight-2025-26",
+      "sha256": "03628c4053307975b2f57f696a040bc38d9ec05301b6af5a825f13d298973e12",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSANNUAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-10",
+        "R32-UKB-11",
+        "R32-UKB-12",
+        "R32-UKB-13",
+        "R32-UKB-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Annual complaints data and insight 2025/26",
+      "document_date": "Companion release 2026-05-21; table page undated",
+      "reporting_period": "FY2025/26, 1 Apr 2025–31 Mar 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSANNUAL",
+          "retrieved_at": "2026-12-29T12:04:35.777147+00:00",
+          "bytes": 126900,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-393b2e748826cf9aea53",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/quarterly-complaints-data-q2-2026-27",
+      "sha256": "59ecce67bb65e66f8cd0bf18a28f20687d0407867b20ce479de9f5bc0ae4248a",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSQ2"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-10",
+        "R32-UKB-11",
+        "R32-UKB-12",
+        "R32-UKB-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Quarterly complaints data: Q2 2026/27",
+      "document_date": "Companion release 2026-10-22; table page undated",
+      "reporting_period": "FY2026/27 Q2 Jul–Sep 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSQ2",
+          "retrieved_at": "2026-12-29T12:04:35.888242+00:00",
+          "bytes": 128072,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-bda743d33b81933da898",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/quarterly-complaints-data-q1-2026-27",
+      "sha256": "9d401600751b1f56ff9293459790de511d28a38bd90e5f0a1e33884cab69906b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSQ1"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-10",
+        "R32-UKB-11",
+        "R32-UKB-12",
+        "R32-UKB-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Quarterly complaints data: Q1 2026/27",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "FY2026/27 Q1 Apr–Jun 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSQ1",
+          "retrieved_at": "2026-12-29T12:04:35.933146+00:00",
+          "bytes": 127077,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-3086f866ed278dceff1a",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "sha256": "9b6af7a61b255c3df3d9fc9de2e80043aec7c5cf4877e0b53ce94dcb78901418",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSH1"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H1 2026",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "H1 calendar 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSH1",
+          "retrieved_at": "2026-12-29T12:04:36.015650+00:00",
+          "bytes": 139737,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-aa2af4f6e7ed03e25a11",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+      "sha256": "4ec3cdb4f57fc148816c89c93282a17f783550ca54ed68bffbd44f4c5b9c0f33",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSMETHOD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-11",
+        "R32-UKB-12",
+        "R32-UKB-13",
+        "R32-UKB-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "How we categorise data",
+      "document_date": "No independent page publication date stated on captured original; see reporting period",
+      "reporting_period": "Taxonomy as captured",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSMETHOD",
+          "retrieved_at": "2026-12-29T12:04:38.914920+00:00",
+          "bytes": 94129,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-56d8782e9e70f6789889",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-resolved-220000-cases-last-year",
+      "sha256": "11a9dad6ba0fdfe3bbad371068d64b0ad2d2c809893f6d75f1d5c61a5399536e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSNEWSANNUAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-10",
+        "R32-UKB-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Financial Ombudsman resolved more than 220,000 cases in the last year",
+      "document_date": "2026-05-21",
+      "reporting_period": "FY2025/26 with FY2023/24, FY2024/25 comparators",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSNEWSANNUAL",
+          "retrieved_at": "2026-12-29T12:04:38.955733+00:00",
+          "bytes": 101505,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-03ed4993d1c821b8de70",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-received-57000-cases-second-quarter-202627",
+      "sha256": "3c265f523a9e062bb84ab1b4ee36e88ddbca0d9c07ba7133cfaa6556ddb0826c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSNEWSQ2"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Financial Ombudsman Service received 57,000 cases in the second quarter of 2026/27",
+      "document_date": "2026-10-22",
+      "reporting_period": "FY2026/27 Q2 Jul–Sep 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-FOSNEWSQ2",
+          "retrieved_at": "2026-12-29T12:04:39.002339+00:00",
+          "bytes": 101431,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-276386e8ceec9157af10",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2023/credit-union-annual-statisitcs-2023.xlsx",
+      "sha256": "9a5748e1572b49911ca7d57583a1c93ec5adc6937f0ce4a912e62cf2f42a0c59",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU23BOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-05",
+        "R32-UKB-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union annual statistics - 2023 — linked workbook",
+      "document_date": "2024-07-31",
+      "reporting_period": "FY2023, mostly 30 Sep",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU23BOOK",
+          "retrieved_at": "2026-12-29T12:04:52.837683+00:00",
+          "bytes": 106294,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-a8ae2d7b555a2458bfbf",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2024/credit-union-annual-statisitcs-2024.xlsx",
+      "sha256": "a7e18bb101503400da4a19a6a2c6cf236439235488552049b7f571aa37abea09",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU24BOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-05",
+        "R32-UKB-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union annual statistics - 2024 — linked workbook",
+      "document_date": "Header 31 July 2024 (inconsistent with FY2024 release; date held, not asserted as actual publication)",
+      "reporting_period": "FY2024, mostly 30 Sep",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU24BOOK",
+          "retrieved_at": "2026-12-29T12:04:52.838594+00:00",
+          "bytes": 105887,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-1934696df0dd46e46c6c",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2025/credit-union-annual-statisitcs-2025.xlsx",
+      "sha256": "ea22b206857adcb0c59e5d8c48349ad4cff7220a315f8daf1ee4bd0eff44c79e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25BOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-01",
+        "R32-UKB-02",
+        "R32-UKB-03",
+        "R32-UKB-04",
+        "R32-UKB-05",
+        "R32-UKB-08",
+        "R32-UKB-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union annual statistics – 2025 — linked workbook",
+      "document_date": "2026-07-31",
+      "reporting_period": "FY2025, mostly 30 Sep; workbook 2021–25",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25BOOK",
+          "retrieved_at": "2026-12-29T12:04:52.840760+00:00",
+          "bytes": 104621,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-3b29451b9cd89d10cb73",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2026/credit-union-statistics-2026-q2.xlsx",
+      "sha256": "9c0ae7eda58ecd7117b7d74999ae4903c256e7daa6e68ed472063d9d53d84d63",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q2BOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-06",
+        "R32-UKB-07",
+        "R32-UKB-08",
+        "R32-UKB-09",
+        "R32-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union quarterly statistics - 2026 Q2 — linked workbook",
+      "document_date": "2026-10-30",
+      "reporting_period": "2026 Q2; workbook 2025 Q2–2026 Q2",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q2BOOK",
+          "retrieved_at": "2026-12-29T12:04:52.845149+00:00",
+          "bytes": 55217,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-947b8e9bbfe0a106876c",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2026/credit-union-statistics-2026-q1.xlsx",
+      "sha256": "1768c15697e787b4d08490f8b5f0cf16ecfa3eaf90212197b57220a87d7552db",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q1BOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union quarterly statistics - 2026 Q1 — linked workbook",
+      "document_date": "2026-08-28",
+      "reporting_period": "2026 Q1",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU26Q1BOOK",
+          "retrieved_at": "2026-12-29T12:04:52.846607+00:00",
+          "bytes": 56182,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R32-SRC-e7000da084a1c2f2e4d0",
+      "exact_original_url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2025/credit-union-statistics-2025-q4.xlsx",
+      "sha256": "3689e5ffaab0a496d1c0f1b3e63a4a85d377b712c8e3383aa69f9f2350bba1ee",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25Q4BOOK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R32-UKB-09",
+        "R32-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank of England",
+      "title": "Credit union quarterly statistics - 2025 Q4 — linked workbook",
+      "document_date": "2026-04-30",
+      "reporting_period": "2025 Q4",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R32-UKB-CU25Q4BOOK",
+          "retrieved_at": "2026-12-29T12:04:52.850281+00:00",
+          "bytes": 55949,
+          "http_status": "200",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [
+    {
+      "strand": "BUK",
+      "alias": "R32-BUK-S-IPSOSBIZ",
+      "original_url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+      "reported_hash": "f2a6b52f52f87da4184349f4c609c399894e3458a10daa8a74515107038a1561",
+      "source_status": "held_not_admitted",
+      "http_status": "200",
+      "reason": "incomplete/held original revision or query-bearing source; no verified new claim; see exact dossier",
+      "record": {
+        "id": "R32-BUK-S-IPSOSBIZ",
+        "url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+        "retrieved_at": "2026-12-29T12:06:26.285083+00:00",
+        "status": "200",
+        "content_type": "text/html; charset=utf-8",
+        "redirect": "",
+        "curl_returncode": 0,
+        "bytes": 52843,
+        "sha256": "f2a6b52f52f87da4184349f4c609c399894e3458a10daa8a74515107038a1561",
+        "source_id": "R32-BUK-S-IPSOSBIZ",
+        "key": "IPSOSBIZ",
+        "original_url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+        "original_bytes_sha256": "f2a6b52f52f87da4184349f4c609c399894e3458a10daa8a74515107038a1561",
+        "publisher": "Ipsos",
+        "title": "Business banking service quality: Great Britain Results",
+        "document_date": "2026-08-17",
+        "reporting_period": "July 2025–June 2026",
+        "precise_scope": "Host asserts Ipsos as survey operator while linked PDF names BVA BDRC; source conflict, hold.",
+        "limitations": "Host asserts Ipsos as survey operator while linked PDF names BVA BDRC; source conflict, hold.",
+        "source_status": "held_not_admitted",
+        "http_status": 200,
+        "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+        "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+        "prior_exact_matches": [],
+        "prior_same_locator_other_revision": [],
+        "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+        "redirect_chain": [
+          {
+            "url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+            "status": 200
+          }
+        ]
+      }
+    },
+    {
+      "strand": "BUK",
+      "alias": "R32-BUK-S-IPSBIZPDF",
+      "original_url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+      "reported_hash": "c11a27e86267e86736ae9e2e59ff2ea8457c87ca417666b67de3430c45449fc8",
+      "source_status": "held_not_admitted",
+      "http_status": "200",
+      "reason": "incomplete/held original revision or query-bearing source; no verified new claim; see exact dossier",
+      "record": {
+        "id": "R32-BUK-S-IPSBIZPDF",
+        "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+        "retrieved_at": "2026-12-29T12:07:21.724618+00:00",
+        "status": "200",
+        "content_type": "application/pdf",
+        "redirect": "",
+        "curl_returncode": 0,
+        "bytes": 674783,
+        "sha256": "c11a27e86267e86736ae9e2e59ff2ea8457c87ca417666b67de3430c45449fc8",
+        "source_id": "R32-BUK-S-IPSBIZPDF",
+        "key": "IPSBIZPDF",
+        "original_url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+        "original_bytes_sha256": "c11a27e86267e86736ae9e2e59ff2ea8457c87ca417666b67de3430c45449fc8",
+        "publisher": "BVA BDRC per PDF / Ipsos-hosted original",
+        "title": "Business banking service quality Great Britain August 2026",
+        "document_date": "2026-08-17 (linked web page publication date)",
+        "reporting_period": "July 2025–June 2026; August 2026 publication",
+        "precise_scope": "PDF explicitly attributes survey to BVA BDRC while its Ipsos host page attributes to Ipsos. Hold documentary publisher and methodology reconciliation; metrics captured visually, not admitted.",
+        "limitations": "PDF explicitly attributes survey to BVA BDRC while its Ipsos host page attributes to Ipsos. Hold documentary publisher and methodology reconciliation; metrics captured visually, not admitted.",
+        "source_status": "held_not_admitted",
+        "http_status": 200,
+        "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+        "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+        "prior_exact_matches": [],
+        "prior_same_locator_other_revision": [],
+        "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+        "redirect_chain": [
+          {
+            "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+            "status": 200
+          }
+        ]
+      }
+    },
+    {
+      "strand": "UKB",
+      "alias": "R32-UKB-CU26Q3HOLD",
+      "original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q3",
+      "reported_hash": "31114d00b05729e11421a658b792b8e9f5b6be2e40e9928ad6aad4c5d9d39eb5",
+      "source_status": "held_future_release",
+      "http_status": "200",
+      "reason": "incomplete/held original revision or query-bearing source; no verified new claim; see exact dossier",
+      "record": {
+        "source_id": "R32-UKB-CU26Q3HOLD",
+        "original_url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q3",
+        "original_sha256": "31114d00b05729e11421a658b792b8e9f5b6be2e40e9928ad6aad4c5d9d39eb5",
+        "bytes": 73421,
+        "retrieved_at": "2026-12-29T12:04:35.588842+00:00",
+        "http_status": "200",
+        "content_type": "text/html; charset=utf-8",
+        "publisher": "Bank of England",
+        "title": "Credit union quarterly statistics - 2026 Q3 (scheduled release notice)",
+        "document_date": "scheduled 2027-01-29; not released",
+        "reporting_period": "2026 Q3 future release",
+        "source_status": "held_future_release",
+        "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required."
+      }
+    },
+    {
+      "strand": "UKB",
+      "alias": "R32-UKB-FOSANNUALBOOK",
+      "original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324759/Annual-complaints-data-2025-26.xlsx",
+      "reported_hash": null,
+      "source_status": "held_failed_original_HTTP_404",
+      "http_status": "404",
+      "reason": "incomplete/held original revision or query-bearing source; no verified new claim; see exact dossier",
+      "record": {
+        "source_id": "R32-UKB-FOSANNUALBOOK",
+        "original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324759/Annual-complaints-data-2025-26.xlsx",
+        "original_sha256": null,
+        "bytes": null,
+        "retrieved_at": "2026-12-29T12:04:56.059227+00:00",
+        "http_status": "404",
+        "content_type": "text/html; charset=UTF-8",
+        "publisher": "Financial Ombudsman Service",
+        "title": "Annual complaints data and insight 2025/26 — linked workbook",
+        "document_date": "No independent page publication date stated on captured original; see reporting period",
+        "reporting_period": "FY2025/26, 1 Apr 2025–31 Mar 2026",
+        "source_status": "held_failed_original_HTTP_404",
+        "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required."
+      }
+    },
+    {
+      "strand": "UKB",
+      "alias": "R32-UKB-FOSQ2BOOK",
+      "original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324901/Quarterly-complaints-data-Q2-2026-2027.xlsx",
+      "reported_hash": null,
+      "source_status": "held_failed_original_HTTP_404",
+      "http_status": "404",
+      "reason": "incomplete/held original revision or query-bearing source; no verified new claim; see exact dossier",
+      "record": {
+        "source_id": "R32-UKB-FOSQ2BOOK",
+        "original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324901/Quarterly-complaints-data-Q2-2026-2027.xlsx",
+        "original_sha256": null,
+        "bytes": null,
+        "retrieved_at": "2026-12-29T12:04:56.059845+00:00",
+        "http_status": "404",
+        "content_type": "text/html; charset=UTF-8",
+        "publisher": "Financial Ombudsman Service",
+        "title": "Quarterly complaints data: Q2 2026/27 — linked workbook",
+        "document_date": "No independent page publication date stated on captured original; see reporting period",
+        "reporting_period": "FY2026/27 Q2 Jul–Sep 2026",
+        "source_status": "held_failed_original_HTTP_404",
+        "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required."
+      }
+    },
+    {
+      "strand": "UKB",
+      "alias": "R32-UKB-FOSQ1BOOK",
+      "original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324822/Quarterly-complaints-data-Q1-2026-27.xlsx",
+      "reported_hash": null,
+      "source_status": "held_failed_original_HTTP_404",
+      "http_status": "404",
+      "reason": "incomplete/held original revision or query-bearing source; no verified new claim; see exact dossier",
+      "record": {
+        "source_id": "R32-UKB-FOSQ1BOOK",
+        "original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324822/Quarterly-complaints-data-Q1-2026-27.xlsx",
+        "original_sha256": null,
+        "bytes": null,
+        "retrieved_at": "2026-12-29T12:04:56.296705+00:00",
+        "http_status": "404",
+        "content_type": "text/html; charset=UTF-8",
+        "publisher": "Financial Ombudsman Service",
+        "title": "Quarterly complaints data: Q1 2026/27 — linked workbook",
+        "document_date": "No independent page publication date stated on captured original; see reporting period",
+        "reporting_period": "FY2026/27 Q1 Apr–Jun 2026",
+        "source_status": "held_failed_original_HTTP_404",
+        "operation": "Read exact original, SHA256 and paraphrased factual observations; candidate only; no raw workbook or protected text retained in research artefacts; independent rights, operation, purpose/audience and lifecycle review required."
+      }
+    }
+  ],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-H01",
+      "state": "held unchanged",
+      "reason": "FY25 issuer standalone report discovered only query-bearing variants; not opened/downloaded or stripped. FY26 FY25 audited comparison usable research candidate with 361-day/acquisition breaks; original FY25 as-of document and complete comparable schedule not established.",
+      "prior_claims": [
+        "nw-operating_cash-2025",
+        "DOT07-NBS-01"
+      ],
+      "next_action": "Source owner provide authorised exact clean FY25 original and comparable-period reconciliation."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-H02",
+      "state": "held newly observed access/identity",
+      "reason": "Virgin Money UK PLC report/corporate repository and former named borrower article URLs redirect to general corporate landing, not actual documents. No redirect followed, no alternative mirrors; Clydesdale legal FY26 residual financial statements and borrower migration contract states missing.",
+      "prior_claims": [
+        "DOT07-NBS-06",
+        "BK-ENT-003 §§1,6D"
+      ],
+      "next_action": "Source owner provide actual current legal accounts, audited and effective transfer/exclusion schedule and exact borrower continuity evidence."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-H03",
+      "state": "held transport",
+      "reason": "Red Hat 403 and HPE 503 originals; no claim taken from snippets or bypassed.",
+      "prior_claims": [
+        "DOT07-NBS-06"
+      ],
+      "next_action": "Revisit only with authorised primary original clean access; do not assert savings or suite dependency."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-H04",
+      "state": "same locator other revision held",
+      "reason": "Current transfer page SHA256 54664384b51cdf4c6904b1f1e3b95343abcda4b7cb9bcc2caef784dadcc7cb51 differs from two retained source pairs BANK-RP-0a9c003c683073915a71fd and BANK-RP-d132f5ff9bcaf44686233e; no current revision authority and no new claim taken from this locator.",
+      "prior_claims": [
+        "DOT07-NBS-06"
+      ],
+      "next_action": "Source lifecycle owner compare revision, identify eligible status exact operation/audience and affected bindings."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-H05",
+      "state": "population uncertainty",
+      "reason": "15m legacy core customers, 18m legacy savings accounts, approx 5m Virgin planned customers, and approx 6.8m legally transferred customers have different scope and unresolved cohort relationships. No migration percentage or contradictory overwrite.",
+      "prior_claims": [
+        "BK-ENT-003 §6E",
+        "DOT07-NBS-06"
+      ],
+      "next_action": "Obtain reconciled migration cohorts and count definitions, service-impact controls and source currentness."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-H06",
+      "state": "Source and model holds",
+      "reason": "PRA/FCA/issuer/vendor sources candidate only, source-owner approved eligible exact claim not established. Prior narrow revenue binding nw-total_income-2026 remains intact; no extension to FY26 report. ONS workbook hold and TPC-004 unchanged.",
+      "prior_claims": [
+        "nw-total_income-2026",
+        "DOT07-NBS-FCA"
+      ],
+      "next_action": "Independent owner exact-source revision, operation, purpose, audience, withdrawal/currentness and canonical claim adjudication; independent model/experience/architecture review."
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-H01",
+      "state": "canonical binding held",
+      "reason": "Main BK-ENT-006 broad Barclays global Twin vs legal ring-fenced BBUK and management division. No route remap or assignment of GSI/Global Markets/Group AI, nCino, CGI, Komgo to BBUK.",
+      "next_action": "Independent identity and rights/admission reviewer binds exact sub-perimeter and role claims; separate entity and scope reconciliation."
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-H02",
+      "state": "held publisher discrepancy",
+      "reason": "SME service survey PDF BVA BDRC vs Ipsos web page as operator; captured amounts do not count as verified candidate ready. Barclays own service quality page HTTP403 did not supply evidence.",
+      "source_attempt_refs": [
+        "R32-BUK-S-IPSBIZPDF",
+        "R32-BUK-S-IPSOSBIZ",
+        "R32-BUK-S-QUALITY"
+      ],
+      "next_action": "Independent primary survey attribution/revision and legal brand denoms; no bypass."
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-H03",
+      "state": "retained holds unchanged",
+      "reason": "Previous H2 2025 FCA firm workbook capture held; Group-wide supplier/AI contracts and legal buyer roles unresolved. ONS query-bearing workbook hold and TPC-004 independent live inventory/two-cycle gate unchanged.",
+      "next_action": "Exact owner-approved clean original and authorised operation, no Integration Dot."
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-H04",
+      "state": "comparability and evidence gaps",
+      "reason": "Annual cash-flow reclassification, Tesco acquisition period, 2025 segment change, IFRS9 regulatory transition and pension sectionalisation constrain comparable series. Scope of all material suppliers, controls, services and customers incomplete.",
+      "next_action": "Independent financial and evidence review; pursue legal FY26 when available, material role census, independent models and live evidence projections."
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-H01",
+      "hold": "2025 CY original release arrears £234.79m vs labelled workbook 192,287.141k. Prior CY arrears table header dates (2023 book G8 2022; 2024 book G8 2023) conflict with release year. No silent relabel, compare or chart. 2024 workbook updated header July 2024 not reliable publication date."
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-H02",
+      "hold": "2026 Q3 BoE future 29 Jan 2027; no data retrieved. Current Q2 source is latest verified in this run, not guaranteed all future releases."
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-H03",
+      "hold": "FOS exact three workbook links HTTP404; use official original public HTML tables only, not guessed or reconstructed data; numeric suppression markers held."
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-H04",
+      "hold": "Annual vs quarterly populations, publication vintage, stocks and flows, FOS receipts vs resolutions vs FCA complaints not interchangeable. No GVA or official SIC assignment from role taxonomy; ONS held query workbook untouched."
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-H05",
+      "hold": "Professional representative withdrawal denominator wording differs across source pages; fees and case share observed, causal effect and precise withdrawal cohort held."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [
+    {
+      "strand": "BUK",
+      "group_id": "R32-BUK-16",
+      "alias": "R32-BUK-S-IPSBIZPDF",
+      "locator": "PDF1 methodology; PDF2–6 visually verified Barclays logo rows",
+      "reason": "held/missing exact revision or locator"
+    },
+    {
+      "strand": "BUK",
+      "group_id": "R32-BUK-16",
+      "alias": "R32-BUK-S-IPSOSBIZ",
+      "locator": "Date Published and business accounts methodology paragraph",
+      "reason": "held/missing exact revision or locator"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-FY26",
+      "url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2025-2026/annual-report-and-accounts-2026.pdf",
+      "retrieved_at": "2026-12-29T12:04:04.126212+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 4807844,
+      "sha256": "8d4e0d7807d4a68164bc8d136702686dbd323cdff78bbc0fa3ec0988770b6587",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-FY24",
+      "url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2023-2024/annual-report-and-accounts-2024.pdf",
+      "retrieved_at": "2026-12-29T12:04:04.127527+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 8856689,
+      "sha256": "89349755cebafed1411b7b632dfe3797a4d5df2267f26e5dbb922cf9216ffcfe",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-H126",
+      "url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2026-2027/interim-results-september-2026.pdf",
+      "retrieved_at": "2026-12-29T12:04:04.128265+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1561877,
+      "sha256": "6b86d334809a935d3881a5283ca99687b6854c9cb82d0ae3369f72611dc38e8f",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-RESULTS",
+      "url": "https://www.nationwide.co.uk/about-us/governance-reports-and-results/results-and-accounts",
+      "retrieved_at": "2026-12-29T12:04:04.129395+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 631824,
+      "sha256": "74fd28d9c394e93633323a1bab5a0837fb28c16e4dbfa8e1377cfc7eab67f8c8",
+      "disposition": "context inspected; not relied on for candidate claims",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-VMUK",
+      "url": "https://www.virginmoneyukplc.com/downloads/pdf/vmuk-ara-2026-signed.pdf",
+      "retrieved_at": "2026-12-29T12:04:04.132034+00:00",
+      "status": "301",
+      "content_type": "",
+      "redirect": "https://uk.virginmoney.com/corporate/",
+      "curl_returncode": 0,
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-VMARS",
+      "url": "https://www.virginmoneyukplc.com/investor-relations/results-and-reporting/annual-reports/",
+      "retrieved_at": "2026-12-29T12:04:04.136053+00:00",
+      "status": "301",
+      "content_type": "",
+      "redirect": "https://uk.virginmoney.com/corporate/",
+      "curl_returncode": 0,
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-MICROSOFT",
+      "url": "https://ukstories.microsoft.com/features/nationwide-building-its-ai-future-one-foundation-at-a-time/",
+      "retrieved_at": "2026-12-29T12:04:10.098270+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 227519,
+      "sha256": "23e53ca0be14b8dcf7b82c37173bb92d518a86c3c747c8994f1dc8d92fa39715",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-REDHAT",
+      "url": "https://www.redhat.com/en/about/press-releases/nationwide-saves-5800-days-engineering-time-red-hat-ansible-automation-platform",
+      "retrieved_at": "2026-12-29T12:04:10.844256+00:00",
+      "status": "403",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-AWS",
+      "url": "https://press.aboutamazon.com/aws/2026/1/amazon-web-services-announces-new-agreement-with-nationwide-building-society-to-accelerate-digital-innovation-and-enhance-customer-experience",
+      "retrieved_at": "2026-12-29T12:04:10.963204+00:00",
+      "status": "200",
+      "content_type": "text/html;charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 152344,
+      "sha256": "9f84b16974a51a092f0ea3348bf79de45aea71fef038678c5cb974c34f8f69d0",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-HPE",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/11/nationwide-building-society-delivers-on-hybrid-cloud-vision-by-migrating-on-premises-it-estate-to-hpe-greenlake-cloud.html",
+      "retrieved_at": "2026-12-29T12:04:11.071633+00:00",
+      "status": "503",
+      "content_type": "text/plain",
+      "redirect": "",
+      "curl_returncode": 0,
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-VMCUSTOMER1",
+      "url": "https://www.virginmoneyukplc.com/newsroom/article/rosehill-polymers-group-deal/",
+      "retrieved_at": "2026-12-29T12:04:13.701689+00:00",
+      "status": "301",
+      "content_type": "",
+      "redirect": "https://uk.virginmoney.com/corporate/",
+      "curl_returncode": 0,
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-VMCUSTOMER2",
+      "url": "https://www.virginmoneyukplc.com/newsroom/article/ferguson-whisky-secures-funding-package-from-virgin-money/",
+      "retrieved_at": "2026-12-29T12:04:14.240837+00:00",
+      "status": "301",
+      "content_type": "",
+      "redirect": "https://uk.virginmoney.com/corporate/",
+      "curl_returncode": 0,
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-TERMS",
+      "url": "https://www.nationwide.co.uk/business/terms-and-conditions",
+      "retrieved_at": "2026-12-29T12:04:14.249406+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 260116,
+      "sha256": "fe80d499eba70a8435673addef6517bbfb7c217d9ce5e5b7e3bd5d2f77ab8c03",
+      "disposition": "context inspected; not relied on for candidate claims",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-TRANSFER",
+      "url": "https://www.nationwide.co.uk/nationwide-and-virgin-money-transfer",
+      "retrieved_at": "2026-12-29T12:04:14.380740+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 521020,
+      "sha256": "54664384b51cdf4c6904b1f1e3b95343abcda4b7cb9bcc2caef784dadcc7cb51",
+      "disposition": "withheld_not_relied_upon",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-QES",
+      "url": "https://www.nationwide.co.uk/media/news/nationwide-becomes-first-lender-to-allow-mortgage-deeds-to-be-signed-digitally",
+      "retrieved_at": "2026-12-29T12:06:26.868123+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 32238,
+      "sha256": "a970d471a2e7b98bf905425af7cb1de84fd1f5e1899e6e5216c996949100e519",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-FFR",
+      "url": "https://www.nationwide.co.uk/media/news/nationwide-partners-with-female-founders-rise-to-help-unlock-potential-of-women-entrepreneurs",
+      "retrieved_at": "2026-12-29T12:06:26.869693+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 27875,
+      "sha256": "2ef9bb0f54c9a494ec48401b969d9cb66d821c2ce55ac00e24b07e53f9804bbe",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-VIVID",
+      "url": "https://www.vividhomes.co.uk/news/2024/new-75m-facility",
+      "retrieved_at": "2026-12-29T12:06:26.870702+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 76227,
+      "sha256": "75387751e5a0b0cd5a66d2b53329dcf8a456b9f35dbbc989d48d7c1e6130dbc8",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-SHREG",
+      "url": "https://www.housingregulator.gov.scot/landlord-performance/national-reports/financial-analysis/annual-review-of-rsls-loan-portfolios-2026/",
+      "retrieved_at": "2026-12-29T12:06:26.875078+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 218827,
+      "sha256": "2e5cbc3858034d5be718cc30645fcdae7927c56db1604eba372bb8af21466ced",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-INTERMEDIARY",
+      "url": "https://www.nationwide.co.uk/media/news/nationwide-appoints-director-of-mortgage-intermediaries-and-partnerships",
+      "retrieved_at": "2026-12-29T12:06:26.880749+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 27689,
+      "sha256": "a3a11a2973ae372cacbdcd77a848d75d6841a3be8dfe9b065f90dd7a06bb81cf",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-WALKER",
+      "url": "https://www.nationwide.co.uk/media/news/nationwide-appoints-richard-walker-as-its-new-head-of-intermediary-sales-and-new-build",
+      "retrieved_at": "2026-12-29T12:06:26.885381+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 28508,
+      "sha256": "33d31d567b5e5892335326a34690a528663c55a31e6c6d6170b98f51fb7ce47a",
+      "disposition": "used_direct_candidate",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-FAIRS",
+      "url": "https://www.nationwide.co.uk/about-us/fairer-share/terms-and-conditions",
+      "retrieved_at": "2026-12-29T12:06:32.031424+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 530202,
+      "sha256": "646a7a3c51886bc84c318407da1347bbe310072783eb92929ca7a9bffc449c9b",
+      "disposition": "context inspected; not relied on for candidate claims",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-LENDING",
+      "url": "https://www.nationwide.co.uk/business/lending",
+      "retrieved_at": "2026-12-29T12:06:32.069725+00:00",
+      "status": "200",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 272443,
+      "sha256": "24b341beae6937fccfc2db4c165c0f03319b68090b29de740968623ff4236c17",
+      "disposition": "context inspected; not relied on for candidate claims",
+      "source_operation": "Research capture only; not Source admitted; no redirect followed."
+    },
+    {
+      "strand": "NBS",
+      "id": "R32-NBS-S-FY25-DISCOVERY",
+      "url": "https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/about/how-we-are-run/results-and-accounts/2024-2025/annual-report-and-accounts-2025.pdf",
+      "retrieved_at": "2026-12-29 (discovery only)",
+      "status": "not_requested_query_locator_held",
+      "disposition": "query-bearing issuer locator only; no clean direct URL verified, NO request performed; base pathname displayed for identification, not an available clean source",
+      "source_operation": "No access to held query-bearing source; query values not retained."
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-ANNUAL24",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2024/Barclays-Bank-UK-Annual-Report-2024.pdf",
+      "retrieved_at": "2026-12-29T12:04:47.897992+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 2901071,
+      "sha256": "403d539d7aafc20490230eea220ff87de8d7d2004e1d0557e068e3974f269437",
+      "source_id": "R32-BUK-S-ANNUAL24",
+      "key": "ANNUAL24",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2024/Barclays-Bank-UK-Annual-Report-2024.pdf",
+      "original_bytes_sha256": "403d539d7aafc20490230eea220ff87de8d7d2004e1d0557e068e3974f269437",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Annual Report 2024",
+      "document_date": "2025-02-12 (board approval)",
+      "reporting_period": "FY ended 31 Dec 2024, FY23 comparative",
+      "precise_scope": "Legal and consolidated ring-fenced group accounts, Tesco consolidation from 1 Nov 2024; FY23 cash-flow re-presentation.",
+      "limitations": "Legal and consolidated ring-fenced group accounts, Tesco consolidation from 1 Nov 2024; FY23 cash-flow re-presentation.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2024/Barclays-Bank-UK-Annual-Report-2024.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-ANNUAL25",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+      "retrieved_at": "2026-12-29T12:04:47.899159+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 3181609,
+      "sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+      "source_id": "R32-BUK-S-ANNUAL25",
+      "key": "ANNUAL25",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+      "original_bytes_sha256": "09b31bada88fe06a6b243f4dfbb89e4421b7669a06e3388405aac6d9f1008931",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Annual Report 2025",
+      "document_date": "2026-02-09 (board approval)",
+      "reporting_period": "FY ended 31 Dec 2025 and 2024 comparator",
+      "precise_scope": "Audited legal group/standalone financials, issuer-reported nonfinancial observations; same R7 digest, no owner admission. New locations for incremental candidates.",
+      "limitations": "Audited legal group/standalone financials, issuer-reported nonfinancial observations; same R7 digest, no owner admission. New locations for incremental candidates.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [
+        "BANK-RP-47e5d59f989da77505c4a5"
+      ],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "exact prior candidate pair revalidated; owner eligibility not established",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-Bank-UK-PLC-Annual-Report-2025.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-ANNUALINDEX",
+      "url": "https://home.barclays/investor-relations/reports-and-events/annual-reports/",
+      "retrieved_at": "2026-12-29T12:04:47.901471+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 400316,
+      "sha256": "550c9b3931fd8aaaf1fb16eff923b47159c4e46d0a82ec225f4f015ba3511871",
+      "source_id": "R32-BUK-S-ANNUALINDEX",
+      "key": "ANNUALINDEX",
+      "original_url": "https://home.barclays/investor-relations/reports-and-events/annual-reports/",
+      "original_bytes_sha256": "550c9b3931fd8aaaf1fb16eff923b47159c4e46d0a82ec225f4f015ba3511871",
+      "publisher": "Barclays PLC",
+      "title": "Annual reports index",
+      "document_date": "Dynamic undated",
+      "reporting_period": "Retrieved 29 Dec 2026",
+      "precise_scope": "Direct publisher locator index, not annual observations.",
+      "limitations": "Direct publisher locator index, not annual observations.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/investor-relations/reports-and-events/annual-reports/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-RESULTSINDEX",
+      "url": "https://home.barclays/investor-relations/reports-and-events/results/",
+      "retrieved_at": "2026-12-29T12:04:47.903603+00:00",
+      "status": "301",
+      "content_type": "text/html;charset=utf-8",
+      "redirect": "https://home.barclays/.html",
+      "curl_returncode": 0,
+      "source_id": "R32-BUK-S-RESULTSINDEX",
+      "key": "RESULTSINDEX",
+      "original_url": "https://home.barclays/investor-relations/reports-and-events/results/",
+      "original_bytes_sha256": null,
+      "publisher": "Barclays PLC",
+      "title": "Financial results legacy path",
+      "document_date": "Unavailable",
+      "reporting_period": "No document retrieved",
+      "precise_scope": "HTTP301 to generic page; not followed.",
+      "limitations": "HTTP301 to generic page; not followed.",
+      "source_status": "held_not_admitted",
+      "http_status": 301,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/investor-relations/reports-and-events/results/",
+          "status": 301
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-H124",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12024Results/Barclays-Bank-UK-PLC-H1-2024-Results-Announcement.pdf",
+      "retrieved_at": "2026-12-29T12:04:47.904358+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 364283,
+      "sha256": "0600efeb577e0dba31257ba04822546b42e94992f56d0c8b7188de25bdc98d33",
+      "source_id": "R32-BUK-S-H124",
+      "key": "H124",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12024Results/Barclays-Bank-UK-PLC-H1-2024-Results-Announcement.pdf",
+      "original_bytes_sha256": "0600efeb577e0dba31257ba04822546b42e94992f56d0c8b7188de25bdc98d33",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "H1 2024 Results Announcement",
+      "document_date": "2024-06-30 cover period end",
+      "reporting_period": "H1 2024",
+      "precise_scope": "Research discovery capture only, no incremental observations claimed.",
+      "limitations": "Research discovery capture only, no incremental observations claimed.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12024Results/Barclays-Bank-UK-PLC-H1-2024-Results-Announcement.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-ANNUAL23",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/Barclays-Bank-UK-Annual-Report-2023-Results-committee.pdf",
+      "retrieved_at": "2026-12-29T12:05:17.478300+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 2527669,
+      "sha256": "46a67b9924adf7d21fd83303f72d767293f98f7439f730fa2cca362c34570479",
+      "source_id": "R32-BUK-S-ANNUAL23",
+      "key": "ANNUAL23",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/Barclays-Bank-UK-Annual-Report-2023-Results-committee.pdf",
+      "original_bytes_sha256": "46a67b9924adf7d21fd83303f72d767293f98f7439f730fa2cca362c34570479",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Annual Report 2023",
+      "document_date": "2024-02-19 (board approval)",
+      "reporting_period": "FY ended 31 Dec 2023, FY22 comparator",
+      "precise_scope": "Legal company and consolidated ring-fenced group separately identified; historical original; 2023 cash flow classifications later re-presented.",
+      "limitations": "Legal company and consolidated ring-fenced group separately identified; historical original; 2023 cash flow classifications later re-presented.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/Barclays-Bank-UK-Annual-Report-2023-Results-committee.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-FINANCIALINDEX",
+      "url": "https://home.barclays/investor-relations/reports-and-events/financial-results/",
+      "retrieved_at": "2026-12-29T12:05:17.478976+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 286481,
+      "sha256": "0d33be8beed7703f9847ca5756712f8c0b5e9231c01c509980ae55e82fadd19c",
+      "source_id": "R32-BUK-S-FINANCIALINDEX",
+      "key": "FINANCIALINDEX",
+      "original_url": "https://home.barclays/investor-relations/reports-and-events/financial-results/",
+      "original_bytes_sha256": "0d33be8beed7703f9847ca5756712f8c0b5e9231c01c509980ae55e82fadd19c",
+      "publisher": "Barclays PLC",
+      "title": "Financial results index",
+      "document_date": "Dynamic undated",
+      "reporting_period": "Retrieved 29 Dec 2026",
+      "precise_scope": "Issuer locator index confirms distinct latest legal H1 interim and Q3 Pillar 3, Q3 global report only.",
+      "limitations": "Issuer locator index confirms distinct latest legal H1 interim and Q3 Pillar 3, Q3 global report only.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/investor-relations/reports-and-events/financial-results/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-P325",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2025Results/FY25-BBUKPLC-Pillar-3.pdf",
+      "retrieved_at": "2026-12-29T12:05:17.479327+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 3521239,
+      "sha256": "734cb831b51a16dbb369d66cb1b69d4f4cf0bcee38e9cfb09e1731de961245a1",
+      "source_id": "R32-BUK-S-P325",
+      "key": "P325",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2025Results/FY25-BBUKPLC-Pillar-3.pdf",
+      "original_bytes_sha256": "734cb831b51a16dbb369d66cb1b69d4f4cf0bcee38e9cfb09e1731de961245a1",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "FY2025 Pillar 3 report",
+      "document_date": "2025-12-31 cover period end",
+      "reporting_period": "FY25",
+      "precise_scope": "Regulatory original discovery; defer granular table decomposition to next run.",
+      "limitations": "Regulatory original discovery; defer granular table decomposition to next run.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2025Results/FY25-BBUKPLC-Pillar-3.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-P324",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2024Results/FY24-Barclays-Bank-UK-PLC-Pillar-3-Report.pdf",
+      "retrieved_at": "2026-12-29T12:05:17.479560+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1199927,
+      "sha256": "4201a5bc798b5aa286881e706b541bde69a12f7e01d068454477d60dacf49df1",
+      "source_id": "R32-BUK-S-P324",
+      "key": "P324",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2024Results/FY24-Barclays-Bank-UK-PLC-Pillar-3-Report.pdf",
+      "original_bytes_sha256": "4201a5bc798b5aa286881e706b541bde69a12f7e01d068454477d60dacf49df1",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "FY2024 Pillar 3 report",
+      "document_date": "2024-12-31 cover period end",
+      "reporting_period": "FY24",
+      "precise_scope": "Regulatory original discovery; IFRS9 transitional treatment compared with later report.",
+      "limitations": "Regulatory original discovery; IFRS9 transitional treatment compared with later report.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2024Results/FY24-Barclays-Bank-UK-PLC-Pillar-3-Report.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-P323",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/BB-UK-Pillar-3-Report-2023.pdf",
+      "retrieved_at": "2026-12-29T12:05:17.480070+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1290495,
+      "sha256": "a1fac859215851781337ab0a0de937478adbec40ef272e00d9721d8b97696649",
+      "source_id": "R32-BUK-S-P323",
+      "key": "P323",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/BB-UK-Pillar-3-Report-2023.pdf",
+      "original_bytes_sha256": "a1fac859215851781337ab0a0de937478adbec40ef272e00d9721d8b97696649",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "FY2023 Pillar 3 report",
+      "document_date": "2023-12-31 cover period end",
+      "reporting_period": "FY23",
+      "precise_scope": "Regulatory original discovery; IFRS9 transitional treatment compared with later report.",
+      "limitations": "Regulatory original discovery; IFRS9 transitional treatment compared with later report.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2023/BB-UK-Pillar-3-Report-2023.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-H126",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/Q226-BBUKPLC-Results-Announcement.pdf",
+      "retrieved_at": "2026-12-29T12:05:36.915989+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 497455,
+      "sha256": "94c3586185476ae0d0cfdc40ee210c4b6378daa2de9d002ce55cf44078605db9",
+      "source_id": "R32-BUK-S-H126",
+      "key": "H126",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/Q226-BBUKPLC-Results-Announcement.pdf",
+      "original_bytes_sha256": "94c3586185476ae0d0cfdc40ee210c4b6378daa2de9d002ce55cf44078605db9",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Interim Results Announcement",
+      "document_date": "2026-07-27 (board approval)",
+      "reporting_period": "6 months ended 30 Jun 2026/2025, balance sheet Jun26/Dec25",
+      "precise_scope": "Condensed consolidated IAS 34 interim, independently reviewed not annual statutory accounts.",
+      "limitations": "Condensed consolidated IAS 34 interim, independently reviewed not annual statutory accounts.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/Q226-BBUKPLC-Results-Announcement.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-Q326P3",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BBUKPLC-Pillar3.pdf",
+      "retrieved_at": "2026-12-29T12:05:36.916657+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 178863,
+      "sha256": "1d9b011c451aadf29ef308ba845a03a6a4a7cd233f22891dc2000a8e2e0ba7c2",
+      "source_id": "R32-BUK-S-Q326P3",
+      "key": "Q326P3",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BBUKPLC-Pillar3.pdf",
+      "original_bytes_sha256": "1d9b011c451aadf29ef308ba845a03a6a4a7cd233f22891dc2000a8e2e0ba7c2",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "Q3 2026 Pillar 3 Report",
+      "document_date": "2026-09-30 (cover as-of; release date not stated)",
+      "reporting_period": "30 Sep 2026, comparator quarters to Sep25",
+      "precise_scope": "Regulatory consolidation; separate PLC and group leverage; averaged liquidity/NSFR.",
+      "limitations": "Regulatory consolidation; separate PLC and group leverage; averaged liquidity/NSFR.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BBUKPLC-Pillar3.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-H126P3",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/H126%20Barclays%20Bank%20UK%20PLC%20Pillar%203%20Report.pdf",
+      "retrieved_at": "2026-12-29T12:05:36.917413+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1100443,
+      "sha256": "294c8a25737cf6f138bc87bd3c2769b2c1bed237ce96884d0d5974707ad387e0",
+      "source_id": "R32-BUK-S-H126P3",
+      "key": "H126P3",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/H126%20Barclays%20Bank%20UK%20PLC%20Pillar%203%20Report.pdf",
+      "original_bytes_sha256": "294c8a25737cf6f138bc87bd3c2769b2c1bed237ce96884d0d5974707ad387e0",
+      "publisher": "Barclays Bank UK PLC",
+      "title": "H1 2026 Pillar 3 Report",
+      "document_date": "2026-06-30 cover period end",
+      "reporting_period": "H1 2026",
+      "precise_scope": "Regulatory disclosure separate from IAS34; captured for follow-on requirement-linked gap closure.",
+      "limitations": "Regulatory disclosure separate from IAS34; captured for follow-on requirement-linked gap closure.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/H126%20Barclays%20Bank%20UK%20PLC%20Pillar%203%20Report.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-TESCO",
+      "url": "https://www.tescobank.com/transfer-scheme/",
+      "retrieved_at": "2026-12-29T12:06:26.283239+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 107365,
+      "sha256": "64fbf26bda5c97a112c7e1f99043aa4df90270554096abef7b0dfae7abd2a827",
+      "source_id": "R32-BUK-S-TESCO",
+      "key": "TESCO",
+      "original_url": "https://www.tescobank.com/transfer-scheme/",
+      "original_bytes_sha256": "64fbf26bda5c97a112c7e1f99043aa4df90270554096abef7b0dfae7abd2a827",
+      "publisher": "Tesco Bank (trading name Barclays Bank UK PLC)",
+      "title": "Tesco Bank is now part of Barclays Bank UK PLC",
+      "document_date": "Undated dynamic page",
+      "reporting_period": "17 Oct 2024 court approval, 1 Nov 2024 transfer; retrieved 29 Dec 2026",
+      "precise_scope": "Official customer transfer; specified included/excluded products, brand and financial entity, not current migration metrics.",
+      "limitations": "Official customer transfer; specified included/excluded products, brand and financial entity, not current migration metrics.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://www.tescobank.com/transfer-scheme/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-IPSOS",
+      "url": "https://www.ipsos.com/en-uk/personal-banking-service-quality-great-britain-august-2026",
+      "retrieved_at": "2026-12-29T12:06:26.283972+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 46684,
+      "sha256": "7a1e674c51aef2f7a3b2cfac5958904e4b19dae9676e17e94c418b692bb2847d",
+      "source_id": "R32-BUK-S-IPSOS",
+      "key": "IPSOS",
+      "original_url": "https://www.ipsos.com/en-uk/personal-banking-service-quality-great-britain-august-2026",
+      "original_bytes_sha256": "7a1e674c51aef2f7a3b2cfac5958904e4b19dae9676e17e94c418b692bb2847d",
+      "publisher": "Ipsos",
+      "title": "Personal banking service quality Great Britain",
+      "document_date": "2026-08-17",
+      "reporting_period": "July 2025–June 2026",
+      "precise_scope": "Exact HTML publication and methods/supporting document link, brand-level GB sample.",
+      "limitations": "Exact HTML publication and methods/supporting document link, brand-level GB sample.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://www.ipsos.com/en-uk/personal-banking-service-quality-great-britain-august-2026",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-IPSOSBIZ",
+      "url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+      "retrieved_at": "2026-12-29T12:06:26.285083+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 52843,
+      "sha256": "f2a6b52f52f87da4184349f4c609c399894e3458a10daa8a74515107038a1561",
+      "source_id": "R32-BUK-S-IPSOSBIZ",
+      "key": "IPSOSBIZ",
+      "original_url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+      "original_bytes_sha256": "f2a6b52f52f87da4184349f4c609c399894e3458a10daa8a74515107038a1561",
+      "publisher": "Ipsos",
+      "title": "Business banking service quality: Great Britain Results",
+      "document_date": "2026-08-17",
+      "reporting_period": "July 2025–June 2026",
+      "precise_scope": "Host asserts Ipsos as survey operator while linked PDF names BVA BDRC; source conflict, hold.",
+      "limitations": "Host asserts Ipsos as survey operator while linked PDF names BVA BDRC; source conflict, hold.",
+      "source_status": "held_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://www.ipsos.com/en-uk/business-banking-service-quality-great-britain",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-QUALITY",
+      "url": "https://www.barclays.co.uk/current-accounts/service-quality-metrics/",
+      "retrieved_at": "2026-12-29T12:06:26.285560+00:00",
+      "status": "403",
+      "content_type": "text/html",
+      "redirect": "",
+      "curl_returncode": 0,
+      "source_id": "R32-BUK-S-QUALITY",
+      "key": "QUALITY",
+      "original_url": "https://www.barclays.co.uk/current-accounts/service-quality-metrics/",
+      "original_bytes_sha256": null,
+      "publisher": "Barclays",
+      "title": "Independent service quality survey results",
+      "document_date": "Unavailable",
+      "reporting_period": "Not verified",
+      "precise_scope": "Direct Barclays page HTTP403. No content extracted; independent original survey distinct from issuer repost.",
+      "limitations": "Direct Barclays page HTTP403. No content extracted; independent original survey distinct from issuer repost.",
+      "source_status": "held_not_admitted",
+      "http_status": 403,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://www.barclays.co.uk/current-accounts/service-quality-metrics/",
+          "status": 403
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-GROUPQ326",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BPLC-Results-RA.pdf",
+      "retrieved_at": "2026-12-29T12:07:21.719360+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 526676,
+      "sha256": "777c4dfc72aba4d5c8172b7cf8615e0c033b3369ef5fd3dcbb53d90af2f32207",
+      "source_id": "R32-BUK-S-GROUPQ326",
+      "key": "GROUPQ326",
+      "original_url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BPLC-Results-RA.pdf",
+      "original_bytes_sha256": "777c4dfc72aba4d5c8172b7cf8615e0c033b3369ef5fd3dcbb53d90af2f32207",
+      "publisher": "Barclays PLC",
+      "title": "Q3 2026 Results Announcement",
+      "document_date": "2026-09-30 (report period end; release date not verified)",
+      "reporting_period": "9M and Q3 2026; subsequent Oct1 event",
+      "precise_scope": "Global group and management divisions; only explicitly attributed GoHenry acquisition event used.",
+      "limitations": "Global group and management divisions; only explicitly attributed GoHenry acquisition event used.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-BPLC-Results-RA.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-IPSPDF",
+      "url": "https://www.ipsos.com/sites/default/files/PCAGB_3rd_Party_Aug2026_v1.pdf_0.pdf",
+      "retrieved_at": "2026-12-29T12:07:21.721572+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 529044,
+      "sha256": "a0397e969ae099843d9efacd8dab593e7b359b6684e7dace291586f50e3a73ff",
+      "source_id": "R32-BUK-S-IPSPDF",
+      "key": "IPSPDF",
+      "original_url": "https://www.ipsos.com/sites/default/files/PCAGB_3rd_Party_Aug2026_v1.pdf_0.pdf",
+      "original_bytes_sha256": "a0397e969ae099843d9efacd8dab593e7b359b6684e7dace291586f50e3a73ff",
+      "publisher": "Ipsos",
+      "title": "Personal banking service quality Great Britain August 2026",
+      "document_date": "2026-08-17 (linked issuer publication date)",
+      "reporting_period": "July 2025–June 2026; published August 2026",
+      "precise_scope": "GB brand-level personal current-account survey, percentages among eligible respondents, not legal company-wide outcomes or NPS. Logos visually examined.",
+      "limitations": "GB brand-level personal current-account survey, percentages among eligible respondents, not legal company-wide outcomes or NPS. Logos visually examined.",
+      "source_status": "candidate_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [
+        "BANK-RP-1c903c257e1041095831fb"
+      ],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "exact prior candidate pair revalidated; owner eligibility not established",
+      "redirect_chain": [
+        {
+          "url": "https://www.ipsos.com/sites/default/files/PCAGB_3rd_Party_Aug2026_v1.pdf_0.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "BUK",
+      "id": "R32-BUK-S-IPSBIZPDF",
+      "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+      "retrieved_at": "2026-12-29T12:07:21.724618+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 674783,
+      "sha256": "c11a27e86267e86736ae9e2e59ff2ea8457c87ca417666b67de3430c45449fc8",
+      "source_id": "R32-BUK-S-IPSBIZPDF",
+      "key": "IPSBIZPDF",
+      "original_url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+      "original_bytes_sha256": "c11a27e86267e86736ae9e2e59ff2ea8457c87ca417666b67de3430c45449fc8",
+      "publisher": "BVA BDRC per PDF / Ipsos-hosted original",
+      "title": "Business banking service quality Great Britain August 2026",
+      "document_date": "2026-08-17 (linked web page publication date)",
+      "reporting_period": "July 2025–June 2026; August 2026 publication",
+      "precise_scope": "PDF explicitly attributes survey to BVA BDRC while its Ipsos host page attributes to Ipsos. Hold documentary publisher and methodology reconciliation; metrics captured visually, not admitted.",
+      "limitations": "PDF explicitly attributes survey to BVA BDRC while its Ipsos host page attributes to Ipsos. Hold documentary publisher and methodology reconciliation; metrics captured visually, not admitted.",
+      "source_status": "held_not_admitted",
+      "http_status": 200,
+      "operation": "Direct clean primary original factual paraphrase only; no approved Source operation, legal/purpose/audience eligibility or serving inferred.",
+      "source_operation": "Candidate research only; no Source operation/admission/rights change.",
+      "prior_exact_matches": [],
+      "prior_same_locator_other_revision": [],
+      "prior_pair_revalidation_status": "no exact prior pair in Run26 retained pair index",
+      "redirect_chain": [
+        {
+          "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-08/Business-Banking-Service-Quality-GB-August-2026.pdf",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU23",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2023/2023",
+      "retrieved_at": "2026-12-29T12:04:31.334207+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74084,
+      "sha256": "e505f913dd7f1a89cb68bf6df8375cf9df249cf07135718f5869ef4bfe9df447"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU24",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2024/2024",
+      "retrieved_at": "2026-12-29T12:04:31.336216+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74171,
+      "sha256": "f58b85bf139968dd7524bf51427777db8599ea193628975d54823cd96b383f96"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU25",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2025/2025",
+      "retrieved_at": "2026-12-29T12:04:31.336744+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74119,
+      "sha256": "af0043b1eda86b69454889a567538a84e55c807c1a265e89d4cd1b3ec10d615e"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU26Q2",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q2",
+      "retrieved_at": "2026-12-29T12:04:31.343973+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 73865,
+      "sha256": "44b3b99152b993a072e82092b431f9180981da54993f76494c07e9f4e4a68cc8"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU26Q1",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q1",
+      "retrieved_at": "2026-12-29T12:04:31.345356+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74569,
+      "sha256": "f466a645711082cc46627758dce68b04702b8c1535261cc8210f1460886e8dab"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU25Q4",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2025/2025-q4",
+      "retrieved_at": "2026-12-29T12:04:31.345972+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74198,
+      "sha256": "7094de7e7bd93c7817bb774e2476985719555fc845461206f224b36c514aac52"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU26Q3HOLD",
+      "url": "https://www.bankofengland.co.uk/statistics/credit-union/2026/2026-q3",
+      "retrieved_at": "2026-12-29T12:04:35.588842+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 73421,
+      "sha256": "31114d00b05729e11421a658b792b8e9f5b6be2e40e9928ad6aad4c5d9d39eb5"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CUMETHOD",
+      "url": "https://www.bankofengland.co.uk/statistics/details/further-details-about-credit-union-statistics-data",
+      "retrieved_at": "2026-12-29T12:04:35.671512+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 79043,
+      "sha256": "d4f72c4706e4fafa8e5e418947787e002b690991ebd1f0a3b5a024cd03b4f492"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSANNUAL",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/annual-complaints-data-and-insight-2025-26",
+      "retrieved_at": "2026-12-29T12:04:35.777147+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 126900,
+      "sha256": "03628c4053307975b2f57f696a040bc38d9ec05301b6af5a825f13d298973e12"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSQ2",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/quarterly-complaints-data-q2-2026-27",
+      "retrieved_at": "2026-12-29T12:04:35.888242+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 128072,
+      "sha256": "59ecce67bb65e66f8cd0bf18a28f20687d0407867b20ce479de9f5bc0ae4248a"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSQ1",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/quarterly-complaints-data-q1-2026-27",
+      "retrieved_at": "2026-12-29T12:04:35.933146+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 127077,
+      "sha256": "9d401600751b1f56ff9293459790de511d28a38bd90e5f0a1e33884cab69906b"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSH1",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "retrieved_at": "2026-12-29T12:04:36.015650+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 139737,
+      "sha256": "9b6af7a61b255c3df3d9fc9de2e80043aec7c5cf4877e0b53ce94dcb78901418"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSMETHOD",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+      "retrieved_at": "2026-12-29T12:04:38.914920+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 94129,
+      "sha256": "4ec3cdb4f57fc148816c89c93282a17f783550ca54ed68bffbd44f4c5b9c0f33"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSNEWSANNUAL",
+      "url": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-resolved-220000-cases-last-year",
+      "retrieved_at": "2026-12-29T12:04:38.955733+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 101505,
+      "sha256": "11a9dad6ba0fdfe3bbad371068d64b0ad2d2c809893f6d75f1d5c61a5399536e"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSNEWSQ2",
+      "url": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-received-57000-cases-second-quarter-202627",
+      "retrieved_at": "2026-12-29T12:04:39.002339+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 101431,
+      "sha256": "3c265f523a9e062bb84ab1b4ee36e88ddbca0d9c07ba7133cfaa6556ddb0826c"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU23BOOK",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2023/credit-union-annual-statisitcs-2023.xlsx",
+      "retrieved_at": "2026-12-29T12:04:52.837683+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 106294,
+      "sha256": "9a5748e1572b49911ca7d57583a1c93ec5adc6937f0ce4a912e62cf2f42a0c59"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU24BOOK",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2024/credit-union-annual-statisitcs-2024.xlsx",
+      "retrieved_at": "2026-12-29T12:04:52.838594+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 105887,
+      "sha256": "a7e18bb101503400da4a19a6a2c6cf236439235488552049b7f571aa37abea09"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU25BOOK",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2025/credit-union-annual-statisitcs-2025.xlsx",
+      "retrieved_at": "2026-12-29T12:04:52.840760+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 104621,
+      "sha256": "ea22b206857adcb0c59e5d8c48349ad4cff7220a315f8daf1ee4bd0eff44c79e"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU26Q2BOOK",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2026/credit-union-statistics-2026-q2.xlsx",
+      "retrieved_at": "2026-12-29T12:04:52.845149+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 55217,
+      "sha256": "9c0ae7eda58ecd7117b7d74999ae4903c256e7daa6e68ed472063d9d53d84d63"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU26Q1BOOK",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2026/credit-union-statistics-2026-q1.xlsx",
+      "retrieved_at": "2026-12-29T12:04:52.846607+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 56182,
+      "sha256": "1768c15697e787b4d08490f8b5f0cf16ecfa3eaf90212197b57220a87d7552db"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-CU25Q4BOOK",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/credit-union/2025/credit-union-statistics-2025-q4.xlsx",
+      "retrieved_at": "2026-12-29T12:04:52.850281+00:00",
+      "status": "200",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 55949,
+      "sha256": "3689e5ffaab0a496d1c0f1b3e63a4a85d377b712c8e3383aa69f9f2350bba1ee"
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSANNUALBOOK",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324759/Annual-complaints-data-2025-26.xlsx",
+      "retrieved_at": "2026-12-29T12:04:56.059227+00:00",
+      "status": "404",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSQ2BOOK",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324901/Quarterly-complaints-data-Q2-2026-2027.xlsx",
+      "retrieved_at": "2026-12-29T12:04:56.059845+00:00",
+      "status": "404",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0
+    },
+    {
+      "strand": "UKB",
+      "id": "R32-UKB-FOSQ1BOOK",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/files/324822/Quarterly-complaints-data-Q1-2026-27.xlsx",
+      "retrieved_at": "2026-12-29T12:04:56.296705+00:00",
+      "status": "404",
+      "content_type": "text/html; charset=UTF-8",
+      "redirect": "",
+      "curl_returncode": 0
+    }
+  ],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}

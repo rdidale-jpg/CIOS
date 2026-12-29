@@ -1,0 +1,29 @@
+{
+  "P6.1": {
+    "industry": {
+      "recommendation": "Distinguish deposit-taking/mutual lending, customer payment and debt service roles, financial redress oversight; map official UK production independently using existing approved classification and sector-account sources. No firm count inferred from annual returns, no receipts-as-provider-count, overlapping annual/quarterly data or redress as sector output.",
+      "no_gva": "No loan stocks, balance sheet assets, gross interest, complaint counts or costs as GVA. Existing ONS workbook hold remains; no forced taxonomy or weighting.",
+      "decision": "P6.2 candidate native role flow, separate stock/flow and annual/quarterly, intake vs resolution with caveats, source state and drill-down. Hold annual arrears and all suppressed metrics."
+    },
+    "enterprise": "Separate Nationwide Society, consolidated Group and Virgin Money acquisition/transfer perimeter and Barclays PLC global, UK segment and Barclays Bank UK PLC legal subgroup. No double count of internal funding, interest flows, financial stocks, customers or subsidiaries; none equates to UK GVA.",
+    "enterprise_dossier_handoffs": {
+      "NBS": {
+        "p61": "Group/Society cash flows, loan impairments, financial commitments and borrowing are stocks/flows and financial instruments, not UK GVA or UK economic contribution; separate legal transfers, lending/deposit reclassifications and service roles (retail, business banking, insurer, conveyancing, regulator/technology) from SIC classification; Scottish regulatory facilities geographic subset not add to group. Preserve held ONS workbook.",
+        "p62": "Candidate existing Landscape legal/reporting bridges, distinct product/finance and role mappings, Inside measured workflow and dependencies, Forces migration and change timeline; no actual rendering/Source integration.",
+        "review_stage": "Independent Source, financial model, canonical, architecture and experience review only; TPC-004 gate remains open."
+      },
+      "BUK": {
+        "p61": "Separate retail/business banking, payment/credit, ring-fenced funding, shared intra-group technology, and product/brand partnership roles. Group/regulated/legal stocks, related-party expenses and loan/deposit flows are not UK GVA; no aggregate or SIC assignment. UK residence and output/intermediate-use/eliminations require independent evidence. Workbook hold remains.",
+        "p62": "Potential scoped Landscape annual/H1 economics, Inside consumer/service and shared-dependency lanes, Forces time-qualified transaction/pension changes. No published graphics, no canonical route/Source changes.",
+        "review_stage": "Independent research/Source, canonical, financial, architecture, and served validation only; TPC-004 open."
+      }
+    },
+    "held": "ONS query-bearing workbook and GSI identity hold unchanged; annual credit union arrears webpage/workbook conflict and suppressed FOS entries held."
+  },
+  "P6.2": {
+    "native_views": "Conditional candidate presentation only; no verified served/access/withdrawal or UI/runtime change.",
+    "target": "Landscape: separately scoped accounting, capital, liquidity, customer and financial performance series; group/legal and segment scopes. Inside: mutual and ring-fenced retail operating model, legal transfer vs service migration, counterparties and state explicit. Forces: dated reforms, strategy and actual outcomes vs hypotheses. No invented scores or commercial intent.",
+    "review": "Independent exact Source use/admission, current canonical binding, model, served/access/withdrawal review."
+  },
+  "TPC-004": "open; no Integration Dot, integration contract, publication or deployment"
+}
