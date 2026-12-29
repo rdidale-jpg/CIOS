@@ -307,3 +307,21 @@ def test_li2_review_queue_is_owner_only(web, actor):
     assert web('/mundara/twins',authenticated=False)[0] == 403
     status, public, _ = web('/mundara/uk',authenticated=False)
     assert status == 200 and 'li2-integration-review' not in public
+
+
+@pytest.mark.real_security_boundary
+def test_li3_incremental_intake_is_owner_only(web, actor):
+    status, body, _ = web('/mundara/twins')
+    assert status == 200
+    for label in ('Integration priorities · waves 22–29','456 retained candidate groups',
+                  '100 additional groups','356 earlier groups verified unchanged',
+                  '193 groups linked','137 have proposed material requirement links',
+                  'no certification denominator established'):
+        assert label in body
+    for hidden in ('row_sha256','R28-DEF-01','R26-LBG-F01','group_requirement_links'):
+        assert hidden not in body
+    assert web('/mundara/twins',authenticated=False)[0] == 403
+    for route in ('/mundara/uk','/mundara/uk/banking/lloyds?view=inside',
+                  '/mundara/uk/aviation/easyjet?view=inside'):
+        status, public, _ = web(route,authenticated=False)
+        assert status == 200 and 'li3-integration-intake' not in public

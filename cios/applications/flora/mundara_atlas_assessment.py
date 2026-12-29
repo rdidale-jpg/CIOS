@@ -87,6 +87,40 @@ def _integration_review():
         return '<section id="li2-integration-review"><h3>Integration review queue</h3><p>Reviewed snapshot unavailable. No readiness inferred.</p></section>'
 
 
+def _incremental_intake():
+    # Checked-in research metadata, not live private receipts or admission.
+    path = Path(__file__).resolve().parents[3] / 'docs/flora-runtime/groe-li3/intake.json'
+    try:
+        raw = path.read_bytes()
+        if sha256(raw).hexdigest() != '7605d95e50e15a9951566f96e5b22f171ca157f7455b9fdf90ca16f73ee16042':
+            raise ValueError('Unreviewed intake')
+        data = json.loads(raw)
+        counts = data['counts']
+        lanes = counts['lanes']
+        rows = ''.join(f'<li>{e(k.title())} · {v} groups</li>'
+                       for k, v in sorted(counts['industries'].items()))
+        return ('<section id="li3-integration-intake"><h3>Integration priorities · waves 22–29</h3>'
+                f'<p>{counts["groups"]} retained candidate groups across six industries, '
+                f'including {counts["added"]} additional groups from Government and Energy. '
+                f'{data["verified_overlap"]} earlier groups verified unchanged.</p>'
+                f'<p>{counts["linked_groups"]} groups linked to explicit research worklists; '
+                f'{counts["material_linked_groups"]} have proposed material requirement links. '
+                'These links are not approved certification atoms or evidence of closure. '
+                'Unlinked groups remain for review; no certification denominator established.</p>'
+                '<ol>'
+                f'<li>Exceptions and conflicting revisions · {lanes["exception_review"]}</li>'
+                f'<li>Lloyds and easyJet reference twins · {lanes["reference_twin_review"]}</li>'
+                f'<li>Other enterprise twins · {lanes["enterprise_review"]}</li>'
+                f'<li>Industry research · {lanes["industry_review"]}</li>'
+                f'<li>Revalidation · {lanes["maintenance_review"]}</li></ol>'
+                '<p>Rotate industries within each lane; proposed material worklist links first within each enterprise cohort. '
+                'Canonical reconciliation requires separate owner-scoped inspection; Source approval, '
+                'promotion, publication and certification remain independent decisions.</p>'
+                '<details><summary>Retained research by industry</summary><ul>'+rows+'</ul></details></section>')
+    except (OSError, ValueError, KeyError, TypeError):
+        return '<section id="li3-integration-intake"><h3>Integration priorities</h3><p>Reviewed intake unavailable. No readiness inferred.</p></section>'
+
+
 def schedule_summary(headers):
     from .mundara_users import owner
     from .research_intelligence import registry, model, understanding, cycle
@@ -128,5 +162,5 @@ def schedule_summary(headers):
     return ('<section class="atlas-assessments" id="atlas-schedules"><h2>Research readiness and applicable schedules</h2>'
             '<p>IT-001 / EI-001 / EIF-001 v1 owner results, where supplied. Candidate packages and retained assessment overlays '
             'are separate from the selected public reading projection. Absence of an owner result means unassessed.</p>'
-            +_integration_review()+'<h3>Retained assessment overlays</h3>'+''.join(sections)
+            +_incremental_intake()+'<details><summary>Previous LI-2 review checkpoint</summary>'+_integration_review()+'</details><h3>Retained assessment overlays</h3>'+''.join(sections)
             +'<h3>Authorised Blueprint candidate packages</h3>'+packages+'</section>')
