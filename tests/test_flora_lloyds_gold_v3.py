@@ -120,7 +120,8 @@ def test_owners_research_original_images_and_comparator_are_byte_preserved():
     from tests.flora_lloyds_research_contract import preserved_research_cut
     preserved_research_cut()
     paths=('architecture/decisions','cios/applications/flora/visual_streams.py','cios/applications/flora/blueprint_import','tools/ci/flora_ci.py','tools/ci/flora-baseline-v1.json')
-    assert not subprocess.check_output(['git','diff','--name-only',BASE,'--',*paths],cwd=ROOT)
+    from tools.research.groe_li5_owner_evolution import assert_protected_paths_compatible
+    assert_protected_paths_compatible(ROOT,BASE,paths)
     from tools.research.ux_unify_compatibility import mundara_predecessor
     for owner in ('security_store.py', 'security_web.py', 'supabase_identity.py'):
         path = 'cios/applications/flora/' + owner

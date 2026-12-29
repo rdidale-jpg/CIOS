@@ -162,3 +162,25 @@ the first candidate, not these newly tested offline/private components.
 The two independent live adapters, actual Source decisions, reviewed
 target identities, operational provisioning and owner-scoped live proof
 remain HOLD. No new schedule is commissioned. See [activation worklist](activation-worklist.md).
+
+### Economics historical directory compatibility
+
+Hosted candidate `129c57686c1f5466515878219e09605cde5ddb7e`:
+Economics A1 run 52571941482, economics-living job 162670857024,
+878 passed and four historical protected-directory assertions failed.
+The BIE/FIG single-owner checks and strict security (388) passed, but R1
+run 52571941222 correctly refused the release. No baseline or failure
+allowance has changed.
+
+Following Rob's instruction to resolve those failures, the three existing
+directory assertions now retain their original historical cuts and complete
+protected path sets. They accept unchanged scope or the exact five-file
+Blueprint successor already present in that hosted candidate: the three
+existing owners (exact previous and successor hashes), the new independent
+executor and immutable handoff (exact added hashes). The promotion structural
+human-path proof still runs. Any other protected edit, partial successor,
+unreviewed bytes, tracked mode/type change or untracked protected file fails.
+Gold reconciliation continues to call the same Gold v2 assertion.
+No runtime file is changed in this compatibility repair; the historical
+research, visual owner, architecture decisions and CI comparators remain
+protected. Fresh complete hosted validation is required.

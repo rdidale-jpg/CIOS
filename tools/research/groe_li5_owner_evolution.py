@@ -69,3 +69,74 @@ def assert_promotion_owner_evolution(root,path,expected):
     verify_proposal(expected,(root/path).read_bytes())
     for dependency,expected_sha in COMPANIONS.items():
         assert sha256((root/dependency).read_bytes()).hexdigest()==expected_sha,'Unreviewed LI-5 companion: '+dependency
+
+
+# These are the three existing Economics directory-level contracts, not new
+# baseline cuts. Keep every original protected path and reject any change
+# outside the exact reviewed LI-5 Blueprint directory evolution.
+import subprocess
+from pathlib import Path
+
+BLUEPRINT='cios/applications/flora/blueprint_import'
+HANDOFF=BLUEPRINT+'/integration_handoff.py'
+DIRECTORY_BEFORE={
+    PATH:BEFORE,
+    BLUEPRINT+'/planning.py':'cd85ebf142bb13af02bc9f8982d2800f9ead43e5ace2571eb4521608a10cde9a',
+    BLUEPRINT+'/lifecycle.py':'4cdc7d938b9040f0c0687946b100f09041ee4271224c0600fa78e94e749449f9',
+}
+DIRECTORY_AFTER={
+    PATH:AFTER,**COMPANIONS,
+    HANDOFF:'7e8f74e49b0bf749170bfae3049b7469a85b0a6627745f6a6a8d4c57d90258f5',
+}
+_COMMON_PROTECTED=frozenset((
+    'architecture/decisions',BLUEPRINT,'tools/ci/flora-baseline-v1.json','tools/ci/flora_ci.py',
+))
+_EXTENDED_PROTECTED=_COMMON_PROTECTED|{'cios/applications/flora/visual_streams.py'}
+HISTORICAL_SCOPES={
+    '1c8c8ae17bb2af3c95bf264d7df9befb60b0b576':_COMMON_PROTECTED,
+    '3d9bdb84e64908a3a99dea1f857fecb57b835b88':_EXTENDED_PROTECTED,
+    '08763fca342fcaf67c37f261948d8a8c9642d2c3':_EXTENDED_PROTECTED,
+}
+DIRECTORY_CHANGES={
+    path:('100644','100644','M') if path in DIRECTORY_BEFORE else ('000000','100644','A')
+    for path in DIRECTORY_AFTER
+}
+
+
+def _protected_changes(raw):
+    if not raw:
+        return {}
+    fields=raw.rstrip(b'\0').split(b'\0')
+    assert len(fields)%2==0,'Unexpected protected diff record'
+    changes={}
+    for header,path in zip(fields[::2],fields[1::2]):
+        oldmode,newmode,_,_,status=header.decode().removeprefix(':').split()
+        name=path.decode()
+        assert name not in changes,'Duplicate protected diff path'
+        changes[name]=(oldmode,newmode,status)
+    return changes
+
+
+def _verify_directory_successor(root,changes,read_before):
+    assert changes==DIRECTORY_CHANGES,'Unexpected protected directory change set: '+repr(changes)
+    for path,expected_sha in DIRECTORY_BEFORE.items():
+        assert sha256(read_before(path)).hexdigest()==expected_sha,'Unreviewed historical directory owner: '+path
+    for path,expected_sha in DIRECTORY_AFTER.items():
+        target=root/path
+        assert target.is_file() and not target.is_symlink() and not target.stat().st_mode&0o111, 'Unreviewed LI-5 file type/mode: '+path
+        assert sha256(target.read_bytes()).hexdigest()==expected_sha,'Unreviewed LI-5 directory successor: '+path
+    assert_promotion_owner_evolution(root,PATH,read_before(PATH))
+
+
+def assert_protected_paths_compatible(root,base,paths):
+    """Preserve the full historical contract, or prove its one exact successor."""
+    assert base in HISTORICAL_SCOPES,'Unknown historical protected cut'
+    assert frozenset(paths)==HISTORICAL_SCOPES[base] and len(paths)==len(HISTORICAL_SCOPES[base]),'Changed historical protected scope'
+    root=Path(root)
+    def git(*args):
+        return subprocess.check_output(['git',*args],cwd=root)
+    assert not git('ls-files','--others','--exclude-standard','-z','--',*paths),'Untracked protected path'
+    changes=_protected_changes(git('diff','--raw','--no-renames','--no-abbrev','-z',base,'--',*paths))
+    if not changes:
+        return  # Original byte-preserved cut remains valid.
+    _verify_directory_successor(root,changes,lambda path:git('show',base+':'+path))

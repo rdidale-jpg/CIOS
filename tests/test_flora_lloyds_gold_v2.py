@@ -29,7 +29,8 @@ def test_original_research_and_permissions_are_preserved_with_only_additive_clai
     assert len(new['claims'])-len(old['claims'])==39
     assert len(new['sources'])-len(old['sources'])==7
     protected=('architecture/decisions','cios/applications/flora/blueprint_import','tools/ci/flora-baseline-v1.json','tools/ci/flora_ci.py')
-    assert not subprocess.check_output(['git','diff','--name-only',BASE,'--',*protected],cwd=ROOT,text=True)
+    from tools.research.groe_li5_owner_evolution import assert_protected_paths_compatible
+    assert_protected_paths_compatible(ROOT,BASE,protected)
     from tools.research.ux_unify_compatibility import mundara_predecessor
     for owner in ('security_store.py', 'security_web.py'):
         path = 'cios/applications/flora/' + owner
