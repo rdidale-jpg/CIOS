@@ -1,0 +1,3452 @@
+{
+  "subject": "UK Telecommunications industry Twin — separate from enterprises",
+  "scheduled_slot": "2026-12-29T05:00:00+00:00",
+  "records": [
+    {
+      "id": "R25-UKTEL-01",
+      "title": "UK Telecoms annual nominal GVA: four-year comparable release",
+      "observation": "Published revised/provisional UK J61 GVA £33,944m in 2021, £34,545m in 2022, £35,239m in 2023 and £34,254m in 2024. 2024 remains provisional. The 2024 current-price telecom subset is 19.3% of Digital Sector (£177,184m) and about 1.31% of all UK GVA (£2,619,658m), derived using same table and rounded. The official class is not the entire CIOS telecom ecosystem.",
+      "scope": "UK SIC2007 J61, nominal annual GVA; Digital Sector includes J61",
+      "reporting_period": "2021–2024",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "Table 1 C26:D29; Table 2 I19:I22, B/C19:22; cover and Notes 1,3",
+          "original_url": "https://assets.publishing.service.gov.uk/media/698b9c4446be5092a1cfd8ac/Economic-Estimates-Digital-Sector-Annual-Regional-GVA-2024.ods",
+          "original_bytes_sha256": "5204f093efb13f78252e1bfb2a36cbbe12479aa61dab9473444a4024e502cbd6",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-GVA26",
+          "locator": "sections 3–5.1, revision and methodology",
+          "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+          "original_bytes_sha256": "d8630a3d09476aac92ec78ae954dee8364cd31f61b3cb618eed9619171d1f944",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-GVAMETHOD",
+          "locator": "section 3 definitions and annual method",
+          "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added-technical-and-quality-assurance-report",
+          "original_bytes_sha256": "23935165a3817661d4452cfa174922d6533a889b42bd5d6c71a15600c062fd1c",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Telecommunications current price GVA",
+          "value": 33944,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 I19",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Digital Sector current price GVA",
+          "value": 149326,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 B19",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "All UK industries current price GVA",
+          "value": 2086257,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 C19",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications current price GVA",
+          "value": 34545,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 I20",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Digital Sector current price GVA",
+          "value": 159577,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 B20",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "All UK industries current price GVA",
+          "value": 2322457,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 C20",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications current price GVA",
+          "value": 35239,
+          "unit": "GBP million",
+          "period": "2023",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 I21",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Digital Sector current price GVA",
+          "value": 168546,
+          "unit": "GBP million",
+          "period": "2023",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 B21",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "All UK industries current price GVA",
+          "value": 2497390,
+          "unit": "GBP million",
+          "period": "2023",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 C21",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications current price GVA",
+          "value": 34254,
+          "unit": "GBP million",
+          "period": "2024",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 I22",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Digital Sector current price GVA",
+          "value": 177184,
+          "unit": "GBP million",
+          "period": "2024",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 B22",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "All UK industries current price GVA",
+          "value": 2619658,
+          "unit": "GBP million",
+          "period": "2024",
+          "scope": "UK",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "2 C22",
+          "basis": "DSIT annual UK national GVA in current prices £million; SIC2007 61.10/61.20/61.30/61.90; revised 2021–23, 2024 provisional; not company turnover.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-06",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "limitations": "2024 provisional; National Accounts balancing and ABS revisions. Not revenue or global group values. 19.3% Digital share published, 1.31% UK share is derived; no duplication of nested Telecom and Digital.",
+      "remaining_action": "Owner review exact Source/use and whether P6.1 maps a nonoverlapping J61 row; reconcile all other host classes, no workbook hold change.",
+      "prior_overlap": "W06 TEL6-O080/081 GDP(O) 13.7 per thousand weight, not £GVA; R24 Digital aggregate not independent new total.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Separate annual current price J61 £m line, revised/provisional marker; drilldown to 4 classes, no nested sum.",
+        "explanatory_wording": "Published revised/provisional UK J61 GVA £33,944m in 2021, £34,545m in 2022, £35,239m in 2023 and £34,254m in 2024. 2024 remains provisional. The 2024 current-price telecom subset is 19.3% of Digital Sector (£177,184m) and about 1.31% of all UK GVA (£2,619,658m), derived using same table and rounded. The official class is not the entire CIOS telecom ecosystem.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-02",
+      "title": "Real output series and price basis separated",
+      "observation": "Real J61 GVA £29,173m, £30,916m, £35,239m and £34,205m in 2023 prices (2021–24); 2024 index 97.1 vs 100 in 2023, approximately 2.9% real decline. Nominal and constant-price series are separately measured.",
+      "scope": "UK J61 CVM",
+      "reporting_period": "2021–2024",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "Tables 3 and 4 I19:I22, Notes 2–4",
+          "original_url": "https://assets.publishing.service.gov.uk/media/698b9c4446be5092a1cfd8ac/Economic-Estimates-Digital-Sector-Annual-Regional-GVA-2024.ods",
+          "original_bytes_sha256": "5204f093efb13f78252e1bfb2a36cbbe12479aa61dab9473444a4024e502cbd6",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-GVA26",
+          "locator": "Section 5.1 Figure 4/5",
+          "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+          "original_bytes_sha256": "d8630a3d09476aac92ec78ae954dee8364cd31f61b3cb618eed9619171d1f944",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Telecommunications real GVA",
+          "value": 29173,
+          "unit": "GBP million in 2023 prices",
+          "period": "2021",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "3 I19",
+          "basis": "DSIT annual UK chained volume measures in 2023 prices £million; 2024 provisional; nonadditive before 2023 base.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications volume index",
+          "value": 82.8,
+          "unit": "index 2023=100",
+          "period": "2021",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "4 I19",
+          "basis": "DSIT CVM 2023=100, 2024 provisional",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications real GVA",
+          "value": 30916,
+          "unit": "GBP million in 2023 prices",
+          "period": "2022",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "3 I20",
+          "basis": "DSIT annual UK chained volume measures in 2023 prices £million; 2024 provisional; nonadditive before 2023 base.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications volume index",
+          "value": 87.7,
+          "unit": "index 2023=100",
+          "period": "2022",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "4 I20",
+          "basis": "DSIT CVM 2023=100, 2024 provisional",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications real GVA",
+          "value": 35239,
+          "unit": "GBP million in 2023 prices",
+          "period": "2023",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "3 I21",
+          "basis": "DSIT annual UK chained volume measures in 2023 prices £million; 2024 provisional; nonadditive before 2023 base.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications volume index",
+          "value": 100,
+          "unit": "index 2023=100",
+          "period": "2023",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "4 I21",
+          "basis": "DSIT CVM 2023=100, 2024 provisional",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications real GVA",
+          "value": 34205,
+          "unit": "GBP million in 2023 prices",
+          "period": "2024",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "3 I22",
+          "basis": "DSIT annual UK chained volume measures in 2023 prices £million; 2024 provisional; nonadditive before 2023 base.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Telecommunications volume index",
+          "value": 97.1,
+          "unit": "index 2023=100",
+          "period": "2024",
+          "scope": "UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "4 I22",
+          "basis": "DSIT CVM 2023=100, 2024 provisional",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-03",
+        "UKTEL-06",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "limitations": "CVM not additive before 2023; provisional latest; no 2025 or 2026 comparable value from this release. Do not infer deflator-adjusted firm margins.",
+      "remaining_action": "Use compatible later DSIT official release when available; 2025 rough contextual strategy estimate held from numerical series.",
+      "prior_overlap": "Different from prior GDP output weights and R24 total Digital GVA.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Separate indexed trend with 2023=100 base and provisional marker; avoid summing CVM components.",
+        "explanatory_wording": "Real J61 GVA £29,173m, £30,916m, £35,239m and £34,205m in 2023 prices (2021–24); 2024 index 97.1 vs 100 in 2023, approximately 2.9% real decline. Nominal and constant-price series are separately measured.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-03",
+      "title": "ITL1 regional telecom contribution from same release",
+      "observation": "Regional UK telecom aggregate £33,106m in 2022 versus national annual J61 £34,545m. London £7,726m and South East £6,896m on the regional basis, together about 44% of regional UK J61. Data for 12 ITL1 regions and three periods retained.",
+      "scope": "UK ITL1 regional J61 current price",
+      "reporting_period": "2020–2022",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O:Q rows 12,21,30,39,48,57,66,75,84,93,102,111,120; Notes and Cover",
+          "original_url": "https://assets.publishing.service.gov.uk/media/698b9c4446be5092a1cfd8ac/Economic-Estimates-Digital-Sector-Annual-Regional-GVA-2024.ods",
+          "original_bytes_sha256": "5204f093efb13f78252e1bfb2a36cbbe12479aa61dab9473444a4024e502cbd6",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-GVA26",
+          "locator": "sections 4.1 and 5.2: national and regional data not additive across series",
+          "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+          "original_bytes_sha256": "d8630a3d09476aac92ec78ae954dee8364cd31f61b3cb618eed9619171d1f944",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-GVAMETHOD",
+          "locator": "regional estimation and revision discussion",
+          "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added-technical-and-quality-assurance-report",
+          "original_bytes_sha256": "23935165a3817661d4452cfa174922d6533a889b42bd5d6c71a15600c062fd1c",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 1328,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "North East J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O12",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 1641,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "North East J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P12",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 1740,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "North East J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q12",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 3220,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "North West J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O21",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 3346,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "North West J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P21",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 3026,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "North West J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q21",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2296,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "Yorkshire and The Humber J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O30",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2277,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "Yorkshire and The Humber J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P30",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2232,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "Yorkshire and The Humber J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q30",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 831,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "East Midlands J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O39",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 969,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "East Midlands J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P39",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 783,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "East Midlands J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q39",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2108,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "West Midlands J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O48",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2307,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "West Midlands J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P48",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2358,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "West Midlands J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q48",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2653,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "East of England J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O57",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2470,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "East of England J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P57",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2388,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "East of England J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q57",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 8085,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "London J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O66",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 7432,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "London J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P66",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 7726,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "London J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q66",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 8498,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "South East J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O75",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 7960,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "South East J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P75",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 6896,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "South East J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q75",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 1906,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "South West J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O84",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2253,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "South West J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P84",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2395,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "South West J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q84",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 994,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "Wales J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O93",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 1073,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "Wales J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P93",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 1128,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "Wales J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q93",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2002,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "Scotland J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O102",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2339,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "Scotland J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P102",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 2274,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "Scotland J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q102",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 184,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "Northern Ireland J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O111",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 129,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "Northern Ireland J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P111",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 160,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "Northern Ireland J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q111",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 34105,
+          "unit": "GBP million",
+          "period": "2020",
+          "scope": "Overall UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a O120",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 34196,
+          "unit": "GBP million",
+          "period": "2021",
+          "scope": "Overall UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a P120",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Regional nominal telecom GVA",
+          "value": 33106,
+          "unit": "GBP million",
+          "period": "2022",
+          "scope": "Overall UK J61",
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "6a Q120",
+          "basis": "Regional current-price ITL1 estimation; 2022 latest revised; overall UK regional series different from annual national; rounding.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-22",
+        "UKTEL-23"
+      ],
+      "limitations": "Regional totals not interchangeable with national annual GVA and 2023 regional values deliberately not published in release. Regional sites, company headquarters and customer geography are different.",
+      "remaining_action": "Review updated regional statistics before current geographic mosaic, not calculate shares against national series.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Separate regional 2022 bars, regional denominator and stale-year label, no map of customer/cell site locations.",
+        "explanatory_wording": "Regional UK telecom aggregate £33,106m in 2022 versus national annual J61 £34,545m. London £7,726m and South East £6,896m on the regional basis, together about 44% of regional UK J61. Data for 12 ITL1 regions and three periods retained.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-04",
+      "title": "Advanced Connectivity Technologies distinct population and tier taxonomy",
+      "observation": "DSIT commissioned study identifies 501 UK-based ACT companies, 320 core and 181 hybrid. Technologies are grouped by maturity and activity, with deployment/integration/managed services a separate services tier; semiconductor, materials, quantum and cyber security are enabling drivers rather than standalone ACT technology rows. Non-ACT standard connectivity is excluded. This is distinct from the CIOS whole-industry ecosystem and IDBR SIC61.",
+      "scope": "UK ACT scope (including foreign-owned UK entities)",
+      "reporting_period": "June 2026 study",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp5–9 §§2.2,2.3,3.1,3.2, Table 1/Figs1–5",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-ACT26",
+          "locator": "Sections 2–3",
+          "original_url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026/advanced-connectivity-technologies-sector-study-2026",
+          "original_bytes_sha256": "17a3bbfd9401ad1c5beca85446810c7a565d1a3a5f218fa6bb07a5dfec9d9285",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "2025 methodology scope and definition",
+          "original_url": "https://assets.publishing.service.gov.uk/media/68541c5ba3a282804858153a/act-market-scoping-analysis-2025.pdf",
+          "original_bytes_sha256": "5b1d18c5ba002f45edd3e1d18cb0d0c5711ac498b6df87464aca5bac565ce40b",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-GVA26ODS",
+          "locator": "Table 1 rows 26–29",
+          "original_url": "https://assets.publishing.service.gov.uk/media/698b9c4446be5092a1cfd8ac/Economic-Estimates-Digital-Sector-Annual-Regional-GVA-2024.ods",
+          "original_bytes_sha256": "5204f093efb13f78252e1bfb2a36cbbe12479aa61dab9473444a4024e502cbd6",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Core ACT firms",
+          "value": 320,
+          "unit": "companies",
+          "period": "June 2026 snapshot",
+          "scope": "UK-based ACT firms (including foreign-owned UK-registered companies)",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "Table 1",
+          "basis": "Manual SIC/keyword/active/duplicate screening with broader keyword coverage; not official SIC61 census; source rounded.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Hybrid ACT firms",
+          "value": 181,
+          "unit": "companies",
+          "period": "June 2026 snapshot",
+          "scope": "UK-based ACT firms (including foreign-owned UK-registered companies)",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "Table 1",
+          "basis": "Manual SIC/keyword/active/duplicate screening with broader keyword coverage; not official SIC61 census; source rounded.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Total ACT firms",
+          "value": 501,
+          "unit": "companies",
+          "period": "June 2026 snapshot",
+          "scope": "UK-based ACT firms (including foreign-owned UK-registered companies)",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "Table 1",
+          "basis": "Manual SIC/keyword/active/duplicate screening with broader keyword coverage; not official SIC61 census; source rounded.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "London and South East concentration",
+          "value": 54,
+          "unit": "percent",
+          "period": "June 2026 snapshot",
+          "scope": "UK-based ACT firms (including foreign-owned UK-registered companies)",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p8 Figure 4",
+          "basis": "Manual SIC/keyword/active/duplicate screening with broader keyword coverage; not official SIC61 census; source rounded.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-17",
+        "UKTEL-22"
+      ],
+      "limitations": "501 not all telecom firms. Multi-technology categories overlap; method has changed since 2025. Study notes possible missed/misclassified firms and subjective screening.",
+      "remaining_action": "Build owner-approved distinct role census linking core operators, wholesalers, tower/neutral host, NTN, managed/private networks, vendors, oversight and smaller enablers; no canonical new names.",
+      "prior_overlap": "Contrast existing Wave06 role list and R18/R19 role profiles; no extra enterprise count inferred.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Core/hybrid counts within ACT only, separate from SIC61 denominator; qualitative maturity tiers without scoring.",
+        "explanatory_wording": "DSIT commissioned study identifies 501 UK-based ACT companies, 320 core and 181 hybrid. Technologies are grouped by maturity and activity, with deployment/integration/managed services a separate services tier; semiconductor, materials, quantum and cyber security are enabling drivers rather than standalone ACT technology rows. Non-ACT standard connectivity is excluded. This is distinct from the CIOS whole-industry ecosystem and IDBR SIC61.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-05",
+      "title": "Modeled ACT UK activity — separate from official J61 GVA",
+      "observation": "Estimated ACT revenue £32.9bn and aGVA £13.2bn in 2025; core £8.4bn revenue/£3.3bn aGVA and hybrid £24.4bn/£9.9bn. Revenue components total £32.8bn because rounded. Models allocate latest disclosures to ACT and UK, CPI normalization, £100k per employee where unknown and company or GDP proxy where no direct geographic split, plus benchmark ABS ratios. No comparable 2024 estimate from prior study.",
+      "scope": "UK ACT activity not J61, model not National Accounts",
+      "reporting_period": "2025 baseline",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2; pp29–31 §§8.4–8.5",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-ACT26",
+          "locator": "4.1 and methodology",
+          "original_url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026/advanced-connectivity-technologies-sector-study-2026",
+          "original_bytes_sha256": "17a3bbfd9401ad1c5beca85446810c7a565d1a3a5f218fa6bb07a5dfec9d9285",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "p21/22 Table 3.1 separate worldwide filed accounts",
+          "original_url": "https://assets.publishing.service.gov.uk/media/68541c5ba3a282804858153a/act-market-scoping-analysis-2025.pdf",
+          "original_bytes_sha256": "5b1d18c5ba002f45edd3e1d18cb0d0c5711ac498b6df87464aca5bac565ce40b",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "ACT-attributable estimated revenue",
+          "value": 8.4,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "Core ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2",
+          "basis": "UK modeled apportioned ACT activity; CPI standardized 31 Dec 2025; actual disclosures plus proxy estimates; rounded",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "ACT estimated approximate GVA",
+          "value": 3.3,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "Core ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2",
+          "basis": "UK modeled approximate GVA by applying ABS aGVA/turnover ratio to revenue; distinct from national accounts GVA; rounded",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "ACT-attributable estimated revenue",
+          "value": 24.4,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "Hybrid ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2",
+          "basis": "UK modeled apportioned ACT activity; CPI standardized 31 Dec 2025; actual disclosures plus proxy estimates; rounded",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "ACT estimated approximate GVA",
+          "value": 9.9,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "Hybrid ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2",
+          "basis": "UK modeled approximate GVA by applying ABS aGVA/turnover ratio to revenue; distinct from national accounts GVA; rounded",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "ACT-attributable estimated revenue",
+          "value": 32.9,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "Total ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2",
+          "basis": "UK modeled apportioned ACT activity; CPI standardized 31 Dec 2025; actual disclosures plus proxy estimates; rounded",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "ACT estimated approximate GVA",
+          "value": 13.2,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "Total ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10 Table 2",
+          "basis": "UK modeled approximate GVA by applying ABS aGVA/turnover ratio to revenue; distinct from national accounts GVA; rounded",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-22"
+      ],
+      "limitations": "Approximate modeled aGVA; ABS ratio vintage 2023, 2021 for fixed & NTN; estimates uncertain; never sum against national J61 or use proxies as named company revenue.",
+      "remaining_action": "P6.1 contextual separate nonadditive ACT overlay only after exact Source and method review; verify actual company-specific scope if needed.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Separate explicitly estimated ACT revenue and aGVA bars with core/hybrid; no stacked addition into national mosaic.",
+        "explanatory_wording": "Estimated ACT revenue £32.9bn and aGVA £13.2bn in 2025; core £8.4bn revenue/£3.3bn aGVA and hybrid £24.4bn/£9.9bn. Revenue components total £32.8bn because rounded. Models allocate latest disclosures to ACT and UK, CPI normalization, £100k per employee where unknown and company or GDP proxy where no direct geographic split, plus benchmark ABS ratios. No comparable 2024 estimate from prior study.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-06",
+      "title": "ACT role-based economic composition",
+      "observation": "Fixed network operators account for about 45% of modeled ACT revenue; services providers 22%, MNO/MVNO 18%, together 85%. Technology-led segments ~15%, including fibre/optical transport 6% and satellite platforms 3%. Mobile ACT allocation uses share of UK connections using 5G; fixed offer gigabit service turnover estimated as ACT aligned. These are study categories, not market-share measures or evidence of a company’s service mix.",
+      "scope": "UK ACT estimated modeled revenue role category",
+      "reporting_period": "2025",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp10–11 §4.1 Figure 6, p31 §8.5 ACT service allocation",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Estimated ACT revenue share",
+          "value": 45,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Fixed network operators",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10–11 §4.1, Figure 6",
+          "basis": "Approximate share in modeled ACT revenue; 5G share used for mobile apportionment; rounding; main technology grouping",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated ACT revenue share",
+          "value": 22,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "ACT service providers",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10–11 §4.1, Figure 6",
+          "basis": "Approximate share in modeled ACT revenue; 5G share used for mobile apportionment; rounding; main technology grouping",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated ACT revenue share",
+          "value": 18,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "MNOs including MVNOs",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10–11 §4.1, Figure 6",
+          "basis": "Approximate share in modeled ACT revenue; 5G share used for mobile apportionment; rounding; main technology grouping",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated ACT revenue share",
+          "value": 15,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "All technology-led segments",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10–11 §4.1, Figure 6",
+          "basis": "Approximate share in modeled ACT revenue; 5G share used for mobile apportionment; rounding; main technology grouping",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated ACT revenue share",
+          "value": 6,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Fibre optics/optical transport",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10–11 §4.1, Figure 6",
+          "basis": "Approximate share in modeled ACT revenue; 5G share used for mobile apportionment; rounding; main technology grouping",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated ACT revenue share",
+          "value": 3,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Satellite communications platforms",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p10–11 §4.1, Figure 6",
+          "basis": "Approximate share in modeled ACT revenue; 5G share used for mobile apportionment; rounding; main technology grouping",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-14",
+        "UKTEL-17"
+      ],
+      "limitations": "Rounded shares; technology subgroups overlap with 15% parent; no specific provider attribution.",
+      "remaining_action": "Map value-chain role classes to CIOS without assuming SIC or share; obtain actual industry demand, competition and customer flows for each role.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Inside",
+        "potential_graphic": "Separate 45/22/18/15 study composition, technology subset drilldown; no enterprise ranking.",
+        "explanatory_wording": "Fixed network operators account for about 45% of modeled ACT revenue; services providers 22%, MNO/MVNO 18%, together 85%. Technology-led segments ~15%, including fibre/optical transport 6% and satellite platforms 3%. Mobile ACT allocation uses share of UK connections using 5G; fixed offer gigabit service turnover estimated as ACT aligned. These are study categories, not market-share measures or evidence of a company’s service mix.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-07",
+      "title": "ACT technology control and ownership boundary",
+      "observation": "Among technology-led categories, the DSIT study attributes 44% of NTN revenue to UK-headquartered parent groups, compared with 19% network infrastructure, 30% transmission and 23% physical layer. HQ attribution is distinct from UK operating revenue and does not imply exclusive supply, sovereignty or control of every capability.",
+      "scope": "UK ACT technology categories excluding services/operators",
+      "reporting_period": 2025,
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p11 Table 3 and surrounding §4.2",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Revenue proportion by UK ultimate-parent HQ",
+          "value": 19,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Network infrastructure",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p11 Table 3",
+          "basis": "Service providers and operators excluded; estimates by ultimate HQ, not UK domestic production or technology sovereignty.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Revenue proportion by UK ultimate-parent HQ",
+          "value": 44,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Non-terrestrial networks",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p11 Table 3",
+          "basis": "Service providers and operators excluded; estimates by ultimate HQ, not UK domestic production or technology sovereignty.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Revenue proportion by UK ultimate-parent HQ",
+          "value": 30,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Transmission technologies",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p11 Table 3",
+          "basis": "Service providers and operators excluded; estimates by ultimate HQ, not UK domestic production or technology sovereignty.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Revenue proportion by UK ultimate-parent HQ",
+          "value": 23,
+          "unit": "percent",
+          "period": 2025,
+          "scope": "Physical layer",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p11 Table 3",
+          "basis": "Service providers and operators excluded; estimates by ultimate HQ, not UK domestic production or technology sovereignty.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18"
+      ],
+      "limitations": "HQ proxy and model uncertainties; not specific dependency or procurement opportunities.",
+      "remaining_action": "Review actual legal/operator/technology dependencies from named public evidence; no implied buyer strategy.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Four parallel scoped HQ proportions, not sum or ranking of companies.",
+        "explanatory_wording": "Among technology-led categories, the DSIT study attributes 44% of NTN revenue to UK-headquartered parent groups, compared with 19% network infrastructure, 30% transmission and 23% physical layer. HQ attribution is distinct from UK operating revenue and does not imply exclusive supply, sovereignty or control of every capability.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-08",
+      "title": "ACT workforce and training pipeline",
+      "observation": "Model estimates 109,400 people in UK ACT employment from modeled company disclosures, 31,700 core and 77,700 hybrid. Study reports 79% undergraduate and 32% postgraduate ACT-related course entrants UK permanent residents in 2024–25. This is an education pipeline/domicile observation, not retention or UK skill shortfall measurement.",
+      "scope": "UK ACT company employment estimates and separate education entrants",
+      "reporting_period": "2025; 2024–25",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp3–4, p12 Table 4, §5 Future Workforce",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Estimated UK ACT employment",
+          "value": 31700,
+          "unit": "people",
+          "period": 2025,
+          "scope": "Core ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p12 Table 4",
+          "basis": "Latest company disclosures and survey estimates; modeled, assumed no headcount growth; distinct from APS filled jobs/FTE",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated UK ACT employment",
+          "value": 77700,
+          "unit": "people",
+          "period": 2025,
+          "scope": "Hybrid ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p12 Table 4",
+          "basis": "Latest company disclosures and survey estimates; modeled, assumed no headcount growth; distinct from APS filled jobs/FTE",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Estimated UK ACT employment",
+          "value": 109400,
+          "unit": "people",
+          "period": 2025,
+          "scope": "Total ACT",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p12 Table 4",
+          "basis": "Latest company disclosures and survey estimates; modeled, assumed no headcount growth; distinct from APS filled jobs/FTE",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "UK permanent resident share of undergraduate ACT course entrants",
+          "value": 79,
+          "unit": "percent",
+          "period": "2024–25",
+          "scope": "UK HE ACT-related courses",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p4 executive summary / §5",
+          "basis": "Course entrant domicile; not completion/workforce",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "UK permanent resident share of postgraduate ACT course entrants",
+          "value": 32,
+          "unit": "percent",
+          "period": "2024–25",
+          "scope": "UK HE ACT-related courses",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p4 executive summary / §5",
+          "basis": "Course entrant domicile; not completion/workforce",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-16",
+        "UKTEL-17"
+      ],
+      "limitations": "No precise employment/FTE comparison with APS; modeled no growth; course entrants not hires. Secondary engineering shortfall estimate not independently captured and held.",
+      "remaining_action": "Check directly sourced workforce series, qualification/role requirements and supplier delivery constraints; no inferred labour shortage by firm.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "Separate workforce estimate and two entrant shares with distinct denominators.",
+        "explanatory_wording": "Model estimates 109,400 people in UK ACT employment from modeled company disclosures, 31,700 core and 77,700 hybrid. Study reports 79% undergraduate and 32% postgraduate ACT-related course entrants UK permanent residents in 2024–25. This is an education pipeline/domicile observation, not retention or UK skill shortfall measurement.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-09",
+      "title": "Historic ACT research scope break — no false UK GVA or growth",
+      "observation": "2025 market scoping analysis reported £101.7bn worldwide revenue of 851 UK-registered firms and £43.2bn worldwide calculated GVA from 424 firms, based on most recent filed accounts generally 2024. 2026 ACT study explicitly narrows/refines population and UK ACT apportionment; no like-for-like change can be derived.",
+      "scope": "UK-registered worldwide company activity vs modeled UK ACT",
+      "reporting_period": "2024/latest accounts vs 2025 modeled baseline",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "p4 executive summary and §3 Table 3.1, scope note",
+          "original_url": "https://assets.publishing.service.gov.uk/media/68541c5ba3a282804858153a/act-market-scoping-analysis-2025.pdf",
+          "original_bytes_sha256": "5b1d18c5ba002f45edd3e1d18cb0d0c5711ac498b6df87464aca5bac565ce40b",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p7 Table 1; p10 Table 2 note; pp28–31 methodology",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Known filed worldwide revenue",
+          "value": 101.7,
+          "unit": "GBP billion",
+          "period": "2024/latest filed",
+          "scope": "UK-registered wider telecom firms with known revenue",
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "§3 Table 3.1",
+          "basis": "Reported worldwide domestic+international activity; 851 firms",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Firm-level calculated global GVA",
+          "value": 43.2,
+          "unit": "GBP billion",
+          "period": "2024/latest filed",
+          "scope": "UK-registered firms with sufficient filed data",
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "§3 Table 3.1",
+          "basis": "Domestic+international activity; 424 firms, not national accounts GVA",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Firms with reported revenue",
+          "value": 851,
+          "unit": "firms",
+          "period": "2024/latest filed",
+          "scope": "UK-registered telecom company sample",
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "§3 Table 3.1",
+          "basis": "Known filings only",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Firms with estimated GVA",
+          "value": 424,
+          "unit": "firms",
+          "period": "2024/latest filed",
+          "scope": "UK-registered telecom company sample",
+          "source_id": "R25-UKTEL-ACT25PDF",
+          "locator": "§3 Table 3.1",
+          "basis": "Known filings only; value added measure based on company financial statements",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-22"
+      ],
+      "limitations": "Separate historic worldwide scope from local estimates; do not sum or derive year-on-year growth.",
+      "remaining_action": "Retain method break and compare only genuine repeat-collection data; separate prior J61 national accounts.",
+      "prior_overlap": "No overlap with prior W06 SIC weights; historical study reviewed only for reconciliation.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "No trend graphic across incompatible series; side-by-side basis labels only.",
+        "explanatory_wording": "2025 market scoping analysis reported £101.7bn worldwide revenue of 851 UK-registered firms and £43.2bn worldwide calculated GVA from 424 firms, based on most recent filed accounts generally 2024. 2026 ACT study explicitly narrows/refines population and UK ACT apportionment; no like-for-like change can be derived.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-10",
+      "title": "ACT enabling finance — reported cohorts, not revenue or signed buyers",
+      "observation": "Study estimates about £140m grant funding to identified ACT company base 2018–Feb 2026, 963 organisations participating in the wider ACT-aligned Innovate UK projects, and just over £300m equity funding to UK-headquartered ACT companies 2022–25. Different populations and funding instruments; not current contract values or public economic contribution.",
+      "scope": "UK ACT company cohort vs wider projects; UK HQ equity cohort",
+      "reporting_period": "2018–Feb 2026 / 2022–25",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "§6.2 pp19–22 and §6.3 p23; Table 6; late-year incompleteness",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "ACT company-base Innovate UK participation funding",
+          "value": 140,
+          "unit": "GBP million approximately",
+          "period": "2018–Feb 2026",
+          "scope": "UK ACT firms or wider project population per measure",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp19–22 §6.2",
+          "basis": "Grant and equity populations distinct; awards/actual spending not interchangeable; later-year lags and sample boundaries.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "UK headquartered ACT equity investment",
+          "value": 300,
+          "unit": "GBP million just over",
+          "period": "2022–2025",
+          "scope": "UK ACT firms or wider project population per measure",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p23 §6.3",
+          "basis": "Grant and equity populations distinct; awards/actual spending not interchangeable; later-year lags and sample boundaries.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "ACT-aligned project organisations",
+          "value": 963,
+          "unit": "organisations",
+          "period": "2018–Feb 2026",
+          "scope": "UK ACT firms or wider project population per measure",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp19–22 §6.2",
+          "basis": "Grant and equity populations distinct; awards/actual spending not interchangeable; later-year lags and sample boundaries.",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "limitations": "Approximate/rounded; one-time equity spike, not recurring revenue, awards not cash paid.",
+      "remaining_action": "Review actual grant recipient/award records for named existing roles only; do not infer commercial opportunities.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Forces",
+        "potential_graphic": "No combined funding bar because populations/instruments differ; separate dated evidence cards and drilldown.",
+        "explanatory_wording": "Study estimates about £140m grant funding to identified ACT company base 2018–Feb 2026, 963 organisations participating in the wider ACT-aligned Innovate UK projects, and just over £300m equity funding to UK-headquartered ACT companies 2022–25. Different populations and funding instruments; not current contract values or public economic contribution.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-11",
+      "title": "Conditional forecast, not observed growth",
+      "observation": "DSIT study scenario projects ACT revenue £62.8bn by 2031 from £32.9bn in 2025; MNO apportioned activity £5.9bn to £21.2bn, substantially driven by model’s 5G share. Baseline market share and apportionment held constant while analyst market forecasts applied. This is publisher forecast, not CIOS forecast, operator strategy or outcome.",
+      "scope": "UK ACT scenario",
+      "reporting_period": "2025–2031",
+      "classification": "publisher_forecast_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp26–27 §7 ACT Revenue Forecast",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+          "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "ACT revenue forecast",
+          "value": 62.8,
+          "unit": "GBP billion in modeled 2025 baseline approach",
+          "period": 2031,
+          "scope": "UK ACT modeled scenario",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "pp26–27 §7",
+          "basis": "Publisher forecast ceteris paribus; 2025 share and apportionment constant",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "MNO ACT forecast",
+          "value": 21.2,
+          "unit": "GBP billion",
+          "period": 2031,
+          "scope": "UK ACT apportioned MNO revenue",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p26 §7",
+          "basis": "Forecast, not actual; growth partly from 5G apportionment",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "MNO ACT baseline",
+          "value": 5.9,
+          "unit": "GBP billion",
+          "period": 2025,
+          "scope": "UK ACT apportioned MNO revenue",
+          "source_id": "R25-UKTEL-ACT26PDF",
+          "locator": "p26 §7",
+          "basis": "Model baseline, not actual whole-operator revenue",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "limitations": "Conditional model; actual changes in market share, adoption, policy and investment may differ. No confidence range beyond published scenario.",
+      "remaining_action": "Only use as labelled external scenario after Source review, define triggers with actual subscriber/5G revenue evidence; no opportunity.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Forces",
+        "potential_graphic": "Separate dashed publisher forecast endpoints, no invented inter-year path or company projection.",
+        "explanatory_wording": "DSIT study scenario projects ACT revenue £62.8bn by 2031 from £32.9bn in 2025; MNO apportioned activity £5.9bn to £21.2bn, substantially driven by model’s 5G share. Baseline market share and apportionment held constant while analyst market forecasts applied. This is publisher forecast, not CIOS forecast, operator strategy or outcome.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-12",
+      "title": "Reported telecom security/resilience events comparable annual windows",
+      "observation": "Second Ofcom security report records resilience incident notifications 1,518 then 616, cyber 8 then 9, total 1,526 then 625 for Oct–Sep reporting years 2023–24 and 2024–25. Regulator links lower resilience report counts partly to PSTN migration and fewer customers crossing thresholds, plus provider category/reporting changes. First report’s 2,732 resilience reports over Sep 2022–Sep 2024 is a different 24-month window; no subtraction for earlier annual data.",
+      "scope": "UK regulated PECN/S incident reports, not all incidents",
+      "reporting_period": "2023-10 to 2025-09",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "pp12–13 Table 1 and narrative; pp4–5 summary",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6984d08e2880fa17a26c7e26/Ofcom_Telecoms_Security_report_for_DSIT_SoS_-_Dec_2025__redacted_.pdf",
+          "original_bytes_sha256": "69d8f446d43857067f91828394d6917cf77ab949483f2a254c4162b266cd3778",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-SECURITY25",
+          "locator": "Section 3 security compromise reporting",
+          "original_url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2024-to-october-2025/ofcom-security-report-for-the-period-october-2024-to-october-2025",
+          "original_bytes_sha256": "0833291cd644a62b91c78bd463cf8e343bd63a02690d5017b3891e5a889b7aba",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-SECURITY24PDF",
+          "locator": "pp17–19 footnote 27 different time span",
+          "original_url": "https://assets.publishing.service.gov.uk/media/677ebd2bd721a08c006655b8/telecoms-security-report-oct-2022-to-2024-to-dsit_Redacted.pdf",
+          "original_bytes_sha256": "0b2f95d6d4208fff432d6c50c820023058c473f738bffeac7e65611f7c930451",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Resilience reports",
+          "value": 1518,
+          "unit": "report count",
+          "period": "2023-10-01/2024-09-30",
+          "scope": "UK reportable public electronic communication network/service incidents",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p12 Table 1",
+          "basis": "s105K significant security compromise reports under Ofcom reporting guidance; counts not outage rates/control scores",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Cyber reports",
+          "value": 8,
+          "unit": "report count",
+          "period": "2023-10-01/2024-09-30",
+          "scope": "UK reportable public electronic communication network/service incidents",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p12 Table 1",
+          "basis": "s105K significant security compromise reports under Ofcom reporting guidance; counts not outage rates/control scores",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Total security reports",
+          "value": 1526,
+          "unit": "report count",
+          "period": "2023-10-01/2024-09-30",
+          "scope": "UK reportable public electronic communication network/service incidents",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p12 Table 1",
+          "basis": "s105K significant security compromise reports under Ofcom reporting guidance; counts not outage rates/control scores",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Resilience reports",
+          "value": 616,
+          "unit": "report count",
+          "period": "2024-10-01/2025-09-30",
+          "scope": "UK reportable public electronic communication network/service incidents",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p12 Table 1",
+          "basis": "s105K significant security compromise reports under Ofcom reporting guidance; counts not outage rates/control scores",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Cyber reports",
+          "value": 9,
+          "unit": "report count",
+          "period": "2024-10-01/2025-09-30",
+          "scope": "UK reportable public electronic communication network/service incidents",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p12 Table 1",
+          "basis": "s105K significant security compromise reports under Ofcom reporting guidance; counts not outage rates/control scores",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Total security reports",
+          "value": 625,
+          "unit": "report count",
+          "period": "2024-10-01/2025-09-30",
+          "scope": "UK reportable public electronic communication network/service incidents",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p12 Table 1",
+          "basis": "s105K significant security compromise reports under Ofcom reporting guidance; counts not outage rates/control scores",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "limitations": "Disclosure thresholds, reporting category changes, rural effects and provider reporting agreements affect counts. Do not imply individual operator risk reduction or security effectiveness. 2025–26 next published period not located.",
+      "remaining_action": "Monitor later exact statutory report; need operator-specific scoped interruption metrics, root-cause and measured continuity evidence, actual controls.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Forces",
+        "potential_graphic": "Two annual report-count paired bars; annotate threshold changes. Do not rank operators.",
+        "explanatory_wording": "Second Ofcom security report records resilience incident notifications 1,518 then 616, cyber 8 then 9, total 1,526 then 625 for Oct–Sep reporting years 2023–24 and 2024–25. Regulator links lower resilience report counts partly to PSTN migration and fewer customers crossing thresholds, plus provider category/reporting changes. First report’s 2,732 resilience reports over Sep 2022–Sep 2024 is a different 24-month window; no subtraction for earlier annual data.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-13",
+      "title": "Supplier security oversight and resilience control evidence",
+      "observation": "Ofcom identified possible weaknesses when a regulated telecoms provider buys service from another provider, including MVNO-to-MNO oversight. Almost a quarter of Code measures concern supply-chain security. Just under 50% Tier 1 and 10% Tier 2 providers may not properly apply those measures in provider-to-provider cases; about half Tier 1 regularly test backup restoration. Regulator explicitly had not opened compliance investigations on these findings at the report time.",
+      "scope": "UK Ofcom monitored provider cohorts; no named firm findings",
+      "reporting_period": "2024-10 to 2025-09",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "pp8–10 Providers’ progress, Code monitoring concerns; third-party supplier relationships",
+          "original_url": "https://assets.publishing.service.gov.uk/media/6984d08e2880fa17a26c7e26/Ofcom_Telecoms_Security_report_for_DSIT_SoS_-_Dec_2025__redacted_.pdf",
+          "original_bytes_sha256": "69d8f446d43857067f91828394d6917cf77ab949483f2a254c4162b266cd3778",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-SECURITY25",
+          "locator": "Code monitoring findings and supplier oversight",
+          "original_url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2024-to-october-2025/ofcom-security-report-for-the-period-october-2024-to-october-2025",
+          "original_bytes_sha256": "0833291cd644a62b91c78bd463cf8e343bd63a02690d5017b3891e5a889b7aba",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Tier 1 providers regular backup restoration testing",
+          "value": 50,
+          "unit": "percent approximately",
+          "period": "2024-10/2025-09",
+          "scope": "Tier 1 monitored provider cohort",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p8",
+          "basis": "Ofcom approximate monitoring finding, not operator compliance or denominator disclosed",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Tier 1 providers potential supplier oversight weakness",
+          "value": 50,
+          "unit": "percent just under",
+          "period": "2024-10/2025-09",
+          "scope": "Tier 1 monitored provider cohort",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p9",
+          "basis": "Ofcom observation not investigation or compliance conclusion",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "name": "Tier 2 providers potential supplier oversight weakness",
+          "value": 10,
+          "unit": "percent",
+          "period": "2024-10/2025-09",
+          "scope": "Tier 2 monitored provider cohort",
+          "source_id": "R25-UKTEL-SECURITY25PDF",
+          "locator": "p9",
+          "basis": "Ofcom observation not investigation or compliance conclusion",
+          "disposition": "new_candidate",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "requirements": [
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19"
+      ],
+      "limitations": "Approximate tier cohorts, no disclosed exact firms/denominators; cannot infer BT, VodafoneThree or any other compliance failure. No private operational details extrapolated.",
+      "remaining_action": "Independent role-specific evidence from operator disclosed dependency, supplier contract, security accountability and documented verification. Do not rank or invent noncompliance.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Inside",
+        "potential_graphic": "Qualitative regulated provider → wholesale supplier oversight obligation; explicitly generic, no named firm edge without proof.",
+        "explanatory_wording": "Ofcom identified possible weaknesses when a regulated telecoms provider buys service from another provider, including MVNO-to-MNO oversight. Almost a quarter of Code measures concern supply-chain security. Just under 50% Tier 1 and 10% Tier 2 providers may not properly apply those measures in provider-to-provider cases; about half Tier 1 regularly test backup restoration. Regulator explicitly had not opened compliance investigations on these findings at the report time.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-14",
+      "title": "Designated strategic priorities — current regulator policy mechanism",
+      "observation": "SSP designated on 27 Apr 2026 under s2A Communications Act. Directs Ofcom to have regard to policy priorities of pro-investment fixed/mobile networks, market competition and quality, protection of vulnerable people during legacy migrations, consumer and inclusion outcomes, and spectrum use. Includes PIA transparency/fair pricing and monitoring quality and investment, not new firm contract or immediate enforceable company-specific rule.",
+      "scope": "UK policy to Ofcom; regulated networks, retail market, spectrum",
+      "reporting_period": "2026-04-27 / publication Apr 2026",
+      "classification": "factual_observation",
+      "group_disposition": "new_candidate",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-SSP26",
+          "locator": "designation; Strategic Priority 1a, 1b, 1c; priorities 2–3; spectrum section",
+          "original_url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services",
+          "original_bytes_sha256": "4134c5f9adec68412af5061d205e952a50c41dfb1bb457ea68a54217813eafc2",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-SSPLANDING",
+          "locator": "designation and publication",
+          "original_url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services",
+          "original_bytes_sha256": "8d4290fea97614a4da0d0642353a0b0534d101946fe07614d818a019fa690f05",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [],
+      "requirements": [
+        "UKTEL-12",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22"
+      ],
+      "limitations": "SSP is designated policy to regulator, not evidence of individual rule compliance, costs, investment or delivery. Existing BT/VodafoneThree/other operator licences and undertakings need separate exact analysis.",
+      "remaining_action": "Map each material measure to actual subsequent final licence/regulation and exact subject where supported; planned policy response distinct from delivery.",
+      "prior_overlap": "Distinct from 425 prior telecommunications W06/R11/R18/R19 groups; reviewer must reconcile canonical claim ledger.",
+      "canonical_binding": "Existing UK Telecommunications industry route/subject; no new canonical object or source. Exact industry owner binding pending.",
+      "presentation": {
+        "screen": "Forces",
+        "potential_graphic": "Dated policy-to-regulator-to-industry mechanism, no severity or impact scores.",
+        "explanatory_wording": "SSP designated on 27 Apr 2026 under s2A Communications Act. Directs Ofcom to have regard to policy priorities of pro-investment fixed/mobile networks, market competition and quality, protection of vulnerable people during legacy migrations, consumer and inclusion outcomes, and spectrum use. Includes PIA transparency/fair pricing and monitoring quality and investment, not new firm contract or immediate enforceable company-specific rule.",
+        "drilldown": "Original document and specific table/section/period cited; candidate not served."
+      },
+      "independent_stages": {
+        "research": "candidate or held as noted",
+        "source_admission": "not admitted",
+        "model_binding": "not independently accepted",
+        "served": "not verified",
+        "review": "pending independent review"
+      }
+    },
+    {
+      "id": "R25-UKTEL-15",
+      "title": "Cross-industry reuse and nonadditivity: Telecom workforce, enterprise and site census",
+      "observation": "Reuse precise R24 Telecom subpopulation: 183k/162k/166k annual filled jobs 2023–25 (APS estimates), 7,855/7,960/7,845/7,695 registered businesses March 2023–26 (IDBR), 6,710 micro and 65 large in latest snapshot, 11,600 local units. All 7,695 telecom entities are within DCMS Digital classification. Existing source and metric pointers only, not new observations or approved reuse.",
+      "scope": "UK Telecom SIC-based APS and IDBR; distinct company, site and workforce denominators",
+      "group_disposition": "retained_candidate_revalidation_only",
+      "classification": "retained research reference (not established eligibility)",
+      "reporting_period": "2023–26",
+      "source_refs": [],
+      "metrics": [],
+      "prior_metric_pointers": [
+        {
+          "prior_group_id": "R24-UKT-02",
+          "name": "All filled jobs",
+          "value": 183,
+          "unit": "thousand filled jobs",
+          "period": "CY2023",
+          "scope": "Telecommunications",
+          "source_id": "R24-UKT-EMP23_DATA",
+          "locator": "sheet 3a-2023, F8",
+          "basis": "APS survey weighted first and second jobs by employer SIC industry, employees and self-employed, full/part-time, estimates not unique people/FTE. Units 1,000 jobs. Historical values rounded to same 1,000 for display; original cell precision linked.",
+          "disposition": "new_candidate",
+          "reported_cell_value": 182.684
+        },
+        {
+          "prior_group_id": "R24-UKT-02",
+          "name": "All filled jobs",
+          "value": 162,
+          "unit": "thousand filled jobs",
+          "period": "CY2024",
+          "scope": "Telecommunications",
+          "source_id": "R24-UKT-EMP24_DATA",
+          "locator": "sheet 3a, K8",
+          "basis": "APS survey weighted first and second jobs by employer SIC industry, employees and self-employed, full/part-time, estimates not unique people/FTE. Units 1,000 jobs. Historical values rounded to same 1,000 for display; original cell precision linked.",
+          "disposition": "new_candidate",
+          "reported_cell_value": 161.675,
+          "cv_percent": 6.55,
+          "cv_locator": "sheet 3c, K9 (same characteristic; match header and labels)"
+        },
+        {
+          "prior_group_id": "R24-UKT-02",
+          "name": "All filled jobs",
+          "value": 166,
+          "unit": "thousand filled jobs",
+          "period": "CY2025",
+          "scope": "Telecommunications",
+          "source_id": "R24-UKT-EMP_DATA",
+          "locator": "sheet 3a, K8",
+          "basis": "APS survey weighted first and second jobs by employer SIC industry, employees and self-employed, full/part-time, estimates not unique people/FTE. Units 1,000 jobs. Historical values rounded to same 1,000 for display; original cell precision linked.",
+          "disposition": "new_candidate",
+          "reported_cell_value": 166,
+          "cv_percent": 6.0,
+          "cv_locator": "sheet 3c, K9 (same characteristic; match header and labels)"
+        },
+        {
+          "prior_group_id": "R24-UKT-02",
+          "name": "relative standard error (CV)",
+          "value": 6.0,
+          "unit": "percent",
+          "period": "CY2025",
+          "scope": "Telecommunications",
+          "source_id": "R24-UKT-EMP_DATA",
+          "locator": "3c K9",
+          "basis": "Raw fraction ×100; same population as 3a total; not confidence interval or error bound",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-06",
+          "name": "registered enterprise count",
+          "value": 7855,
+          "unit": "enterprises",
+          "period": "March 2023",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "2 G38",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows.",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-06",
+          "name": "registered enterprise count",
+          "value": 7960,
+          "unit": "enterprises",
+          "period": "March 2024",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "2 H38",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows.",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-06",
+          "name": "registered enterprise count",
+          "value": 7845,
+          "unit": "enterprises",
+          "period": "March 2025",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "2 I38",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows.",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-06",
+          "name": "registered enterprise count",
+          "value": 7695,
+          "unit": "enterprises",
+          "period": "March 2026",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "2 J38",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows.",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-07",
+          "name": "overlapping registered enterprises",
+          "value": 7695,
+          "unit": "enterprises",
+          "period": "March 2026",
+          "scope": "Digital Sector ∩ Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "3 G7",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows. Classification overlap, not companies with two observed revenue lines",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-08",
+          "name": "registered enterprises, Micro Businesses (0 to 9)",
+          "value": 6710,
+          "unit": "enterprises",
+          "period": "March 2026",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "4 D297",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows. Employee-size band, not employee counts.",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-08",
+          "name": "registered enterprises, Large Businesses (250+)",
+          "value": 65,
+          "unit": "enterprises",
+          "period": "March 2026",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "4 G297",
+          "basis": "DCMS UK IDBR snapshot, enterprises registered VAT/PAYE within SIC2007 publisher scope; rounded to nearest 5; distinct from business sites and annual active-enterprise flows. Employee-size band, not employee counts.",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-10",
+          "name": "business sites: London",
+          "value": 2105,
+          "unit": "local units",
+          "period": "March 2026",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "6 J298",
+          "basis": "IDBR regional local units, nearest 5; not enterprise or employee count",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-10",
+          "name": "business sites: South East",
+          "value": 1955,
+          "unit": "local units",
+          "period": "March 2026",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "6 K298",
+          "basis": "IDBR regional local units, nearest 5; not enterprise or employee count",
+          "disposition": "new_candidate"
+        },
+        {
+          "prior_group_id": "R24-UKT-10",
+          "name": "business sites: Sum of all regions",
+          "value": 11600,
+          "unit": "local units",
+          "period": "March 2026",
+          "scope": "Telecoms",
+          "source_id": "R24-UKT-DEM_DATA",
+          "locator": "6 P298",
+          "basis": "IDBR regional local units, nearest 5; not enterprise or employee count",
+          "disposition": "new_candidate"
+        }
+      ],
+      "prior_artifact": {
+        "ref": "30ad6392f7fd9de317593ac470611eddcd20f159",
+        "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-24-technology-certification-industry-observations.json",
+        "sha256_local": "74c118a0d3fdec4776c694b629d0ad4b2f655f8b20b035311c040afcf75c55f3"
+      },
+      "requirements": [
+        "UKTEL-02",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-22"
+      ],
+      "limitations": "No independent live Source use; job sampling, IDBR rounding, payroll feed and population limitations unchanged. ACT 501 not subset with exact membership proof; no netting.",
+      "remaining_action": "Review existing R24 original document revisions and eligibility at exact operation and purpose; avoid duplicate ingestion.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "No separate new series from reuse; cross-industry pointer and distinct population labels."
+      },
+      "independent_stages": {
+        "research": "retained candidate pointers",
+        "source_admission": "not established",
+        "model_binding": "not reviewed",
+        "served": "not verified",
+        "review": "pending"
+      }
+    },
+    {
+      "id": "R25-UKTEL-16",
+      "title": "Held annual market revenue/currentness and original data routes",
+      "observation": "Ofcom CMR 2026 landing publishes links to query-bearing annual workbook and summary PDF, not retrieved. Smart Data strategy gives an approximate 2025 real Telecom GVA figure, no comparable precise current-price J61 period/revision established. Keep the latest quarterly W06 values separate, and do not substitute CMR query route or Smart Data estimate for exact annual data.",
+      "scope": "UK telecom sector annual market metrics and recent GVA",
+      "reporting_period": "2025 and 2026 latest interim unresolved",
+      "classification": "held gap register; no promoted evidence",
+      "group_disposition": "held_only",
+      "source_refs": [
+        {
+          "source_id": "R25-UKTEL-CMR26",
+          "locator": "landing description and original link locators",
+          "original_url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+          "original_bytes_sha256": "0183410da999005192357f7bb230bcf0cbc3c57b515b523a4e11e3f91b7ceeeb",
+          "source_status": "candidate_not_admitted"
+        },
+        {
+          "source_id": "R25-UKTEL-SMARTDATA",
+          "locator": "p38 telecommunications contextual GVA statement",
+          "original_url": "https://assets.publishing.service.gov.uk/media/69c50b1e93cc6e8b87a6f708/smart-data-strategy-large-print.pdf",
+          "original_bytes_sha256": "d54dc3414e4a3ce9b033af8a8d71c3b0e6db3c1c093d51d540f7da4c97482bee",
+          "source_status": "candidate_not_admitted"
+        }
+      ],
+      "metrics": [],
+      "held_discovery": [
+        {
+          "publisher": "Ofcom",
+          "discovered_title": "Communications Market Report 2026 (PDF, 208 KB)",
+          "discovered_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr26/communications-market-report-2026.pdf?v=420233",
+          "discovered_from": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+          "discovered_at": "2026-12-29T05:01:24.266398+00:00",
+          "status": "held original query-bearing route; not opened or stripped",
+          "reason": "Detailed annual market data exact revision and source operation unresolved; existing hold preserved."
+        },
+        {
+          "publisher": "Ofcom",
+          "discovered_title": "Adroddiad ar y Farchnad Gyfathrebu 2026 (PDF, 256 KB)",
+          "discovered_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr26/cy-communications-market-report-2026.pdf?v=420234",
+          "discovered_from": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+          "discovered_at": "2026-12-29T05:01:24.266398+00:00",
+          "status": "held original query-bearing route; not opened or stripped",
+          "reason": "Detailed annual market data exact revision and source operation unresolved; existing hold preserved."
+        },
+        {
+          "publisher": "Ofcom",
+          "discovered_title": "Telecoms-data (CSV)",
+          "discovered_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr26/data/telecoms-data.xlsx?v=420243",
+          "discovered_from": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+          "discovered_at": "2026-12-29T05:01:24.266398+00:00",
+          "status": "held original query-bearing route; not opened or stripped",
+          "reason": "Detailed annual market data exact revision and source operation unresolved; existing hold preserved."
+        }
+      ],
+      "requirements": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-06",
+        "UKTEL-22"
+      ],
+      "limitations": "Original CMR detail has query-bearing link; exact clean original and approval needed, no bypass. Smart Data strategy rounded real GVA and cites ONS low aggregates source; cannot substitute nominal series. Original held ONS workbook untouched.",
+      "remaining_action": "Source owner review exact clean approved original annual telecom market data and next full/interim ONS/DSIT revision; no new admission; research scope incomplete.",
+      "presentation": {
+        "screen": "Landscape",
+        "potential_graphic": "No trend chart for unverified 2025/26 annual data; latest eligible period clearly labelled."
+      },
+      "independent_stages": {
+        "research": "held",
+        "source_admission": "not admitted",
+        "model_binding": "not reviewed",
+        "served": "not verified",
+        "review": "pending"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "R25-UKTEL-ACT26",
+      "original_url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026/advanced-connectivity-technologies-sector-study-2026",
+      "original_bytes_sha256": "17a3bbfd9401ad1c5beca85446810c7a565d1a3a5f218fa6bb07a5dfec9d9285",
+      "publisher": "DSIT / Deecon Consulting",
+      "title": "Advanced Connectivity Technologies Sector Study 2026",
+      "document_date": "2026-06-05",
+      "reporting_period": "2025 economic baseline; 2026 company population",
+      "retrieved_at": "2026-12-29T05:01:18.592661+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 276002,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-ACT26LANDING",
+      "original_url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026",
+      "original_bytes_sha256": "2954411ebea6a5b7af266a650d623466a74217175f9661da7ad13a9eabc6d02d",
+      "publisher": "DSIT",
+      "title": "Advanced Connectivity Technologies Sector Study 2026 publication",
+      "document_date": "2026-06-05",
+      "reporting_period": "2025 baseline",
+      "retrieved_at": "2026-12-29T05:01:18.618526+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 69145,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-ACT26PDF",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+      "original_bytes_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+      "publisher": "DSIT / Deecon Consulting",
+      "title": "Advanced Connectivity Technologies Sector Study 2026, final PDF",
+      "document_date": "2026-06 (published 2026-06-05)",
+      "reporting_period": "2025 economic baseline, June 2026 study",
+      "retrieved_at": "2026-12-29T05:01:18.619147+00:00",
+      "content_type": "application/pdf",
+      "http_status": "200",
+      "bytes": 1229563,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-ACT25",
+      "original_url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-market-scoping-analysis-2025/act-market-scoping-analysis-2025",
+      "original_bytes_sha256": "5486aa0a7c0a550b3605307af053f7255d190897ac9e3c359451c1457a2d2fee",
+      "publisher": "DSIT / Perspective Economics",
+      "title": "Advanced Connectivity Technologies Market Scoping Analysis 2025",
+      "document_date": "2025-06-19",
+      "reporting_period": "latest filed accounts typically 2024; worldwide activity",
+      "retrieved_at": "2026-12-29T05:01:18.620100+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 275475,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-ACT25PDF",
+      "original_url": "https://assets.publishing.service.gov.uk/media/68541c5ba3a282804858153a/act-market-scoping-analysis-2025.pdf",
+      "original_bytes_sha256": "5b1d18c5ba002f45edd3e1d18cb0d0c5711ac498b6df87464aca5bac565ce40b",
+      "publisher": "DSIT / Perspective Economics",
+      "title": "Advanced Connectivity Technologies Market Scoping Analysis 2025, PDF",
+      "document_date": "2025-06 (published 2025-06-19)",
+      "reporting_period": "latest filed accounts typically 2024; worldwide activity",
+      "retrieved_at": "2026-12-29T05:01:18.620508+00:00",
+      "content_type": "application/pdf",
+      "http_status": "200",
+      "bytes": 982170,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SECURITY25",
+      "original_url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2024-to-october-2025/ofcom-security-report-for-the-period-october-2024-to-october-2025",
+      "original_bytes_sha256": "0833291cd644a62b91c78bd463cf8e343bd63a02690d5017b3891e5a889b7aba",
+      "publisher": "Ofcom / DSIT",
+      "title": "Second telecommunications security report (HTML)",
+      "document_date": "2026-03-06",
+      "reporting_period": "2024-10-01 to 2025-09-30",
+      "retrieved_at": "2026-12-29T05:01:18.621339+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 200998,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SECURITY25PDF",
+      "original_url": "https://assets.publishing.service.gov.uk/media/6984d08e2880fa17a26c7e26/Ofcom_Telecoms_Security_report_for_DSIT_SoS_-_Dec_2025__redacted_.pdf",
+      "original_bytes_sha256": "69d8f446d43857067f91828394d6917cf77ab949483f2a254c4162b266cd3778",
+      "publisher": "Ofcom",
+      "title": "Second telecommunications security report, redacted original PDF",
+      "document_date": "2025-12 (published 2026-03-06)",
+      "reporting_period": "2024-10-01 to 2025-09-30",
+      "retrieved_at": "2026-12-29T05:01:21.672573+00:00",
+      "content_type": "application/pdf",
+      "http_status": "200",
+      "bytes": 490601,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SSP26",
+      "original_url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services",
+      "original_bytes_sha256": "4134c5f9adec68412af5061d205e952a50c41dfb1bb457ea68a54217813eafc2",
+      "publisher": "DSIT / Secretary of State",
+      "title": "Designated Statement of Strategic Priorities for telecommunications, radio spectrum and postal services",
+      "document_date": "2026-04-30 (designated 2026-04-27)",
+      "reporting_period": "designated 27 April 2026",
+      "retrieved_at": "2026-12-29T05:01:21.920930+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 194379,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SSPLANDING",
+      "original_url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services",
+      "original_bytes_sha256": "8d4290fea97614a4da0d0642353a0b0534d101946fe07614d818a019fa690f05",
+      "publisher": "DSIT",
+      "title": "Statement of Strategic Priorities publication",
+      "document_date": "2026-04-30 (designation)",
+      "reporting_period": "April 2026",
+      "retrieved_at": "2026-12-29T05:01:22.089435+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 93923,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-GVA26",
+      "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+      "original_bytes_sha256": "d8630a3d09476aac92ec78ae954dee8364cd31f61b3cb618eed9619171d1f944",
+      "publisher": "DSIT",
+      "title": "Economic Estimates Digital Sector Annual 2010–2024 and Regional 2010–2022 GVA",
+      "document_date": "2026-02-12",
+      "reporting_period": "revised 2010–23 annual; provisional 2024; revised regional to 2022",
+      "retrieved_at": "2026-12-29T05:01:22.231370+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 165823,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-GVA26LANDING",
+      "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+      "original_bytes_sha256": "25f8718be469f8cbc3fccc6d1792e73f3e71c25fcb729d8c7a7a7df538b23c81",
+      "publisher": "DSIT",
+      "title": "Economic Estimates Digital Sector GVA release",
+      "document_date": "2026-02-12",
+      "reporting_period": "annual 2010–24 and regional 2010–22",
+      "retrieved_at": "2026-12-29T05:01:24.114220+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 94210,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-CMR26",
+      "original_url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+      "original_bytes_sha256": "0183410da999005192357f7bb230bcf0cbc3c57b515b523a4e11e3f91b7ceeeb",
+      "publisher": "Ofcom",
+      "title": "Communications Market 2026 publication landing",
+      "document_date": "2026-06-30",
+      "reporting_period": "2025 annual data; detailed query-bearing originals not fetched",
+      "retrieved_at": "2026-12-29T05:01:24.266398+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 71519,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SMARTDATA",
+      "original_url": "https://assets.publishing.service.gov.uk/media/69c50b1e93cc6e8b87a6f708/smart-data-strategy-large-print.pdf",
+      "original_bytes_sha256": "d54dc3414e4a3ce9b033af8a8d71c3b0e6db3c1c093d51d540f7da4c97482bee",
+      "publisher": "DSIT",
+      "title": "Smart Data 2035 UK Smart Data Strategy (large print)",
+      "document_date": "2026-03",
+      "reporting_period": "2025 contextual rough real GVA estimate",
+      "retrieved_at": "2026-12-29T05:01:24.397068+00:00",
+      "content_type": "application/pdf",
+      "http_status": "200",
+      "bytes": 545099,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-GVA26ODS",
+      "original_url": "https://assets.publishing.service.gov.uk/media/698b9c4446be5092a1cfd8ac/Economic-Estimates-Digital-Sector-Annual-Regional-GVA-2024.ods",
+      "original_bytes_sha256": "5204f093efb13f78252e1bfb2a36cbbe12479aa61dab9473444a4024e502cbd6",
+      "publisher": "DSIT",
+      "title": "Economic Estimates Digital Sector Annual Regional GVA 2024 ODS",
+      "document_date": "2026-02-12",
+      "reporting_period": "annual 2010–24 / regional 2010–22; 2024 provisional",
+      "retrieved_at": "2026-12-29T05:01:40.363068+00:00",
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "http_status": "200",
+      "bytes": 74274,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SECURITY24",
+      "original_url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2022-to-october-2024/security-report-for-the-period-october-2022-to-october-2024",
+      "original_bytes_sha256": "58dd7ab4e1f4f88f6a56ad1ee3601c6c961e978b90584efae9bd0f3b897c0096",
+      "publisher": "Ofcom / DSIT",
+      "title": "First telecommunications security report (HTML)",
+      "document_date": "2025-01-23",
+      "reporting_period": "2022-10 to 2024-10; resilience count 2022-09-01 to 2024-09-01",
+      "retrieved_at": "2026-12-29T05:01:40.364052+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 237949,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SECURITY24PDF",
+      "original_url": "https://assets.publishing.service.gov.uk/media/677ebd2bd721a08c006655b8/telecoms-security-report-oct-2022-to-2024-to-dsit_Redacted.pdf",
+      "original_bytes_sha256": "0b2f95d6d4208fff432d6c50c820023058c473f738bffeac7e65611f7c930451",
+      "publisher": "Ofcom",
+      "title": "First telecommunications security report, redacted original PDF",
+      "document_date": "2024-12 (published 2025-01-23)",
+      "reporting_period": "2022-10 to 2024-10; resilience count 2022-09-01 to 2024-09-01",
+      "retrieved_at": "2026-12-29T05:01:40.364495+00:00",
+      "content_type": "application/pdf",
+      "http_status": "200",
+      "bytes": 665305,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SECURITY25LANDING",
+      "original_url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2024-to-october-2025",
+      "original_bytes_sha256": "572971b1cab32c62bad125c3c805e886a009b630fb9d193f2026931689026353",
+      "publisher": "DSIT / Ofcom",
+      "title": "Second security report publication",
+      "document_date": "2026-03-06",
+      "reporting_period": "2024-10-01 to 2025-09-30",
+      "retrieved_at": "2026-12-29T05:01:40.364930+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 77200,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-SECTORPLAN",
+      "original_url": "https://www.gov.uk/government/publications/digital-and-technologies-sector-plan-year-one-update/digital-and-technologies-sector-plan-year-one-update",
+      "original_bytes_sha256": "284368f304f5a433518fc98490bba83f3f15c2399aec81bb26f734bc9ee964c4",
+      "publisher": "DSIT",
+      "title": "Digital and Technologies Sector Plan: Year One Update",
+      "document_date": "2026-06-10",
+      "reporting_period": "first year update, prospective and announced events",
+      "retrieved_at": "2026-12-29T05:01:40.366565+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 370185,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-GVA_COLLECTION",
+      "original_url": "https://www.gov.uk/government/collections/digital-sector-economic-estimates-gross-value-added-gva",
+      "original_bytes_sha256": "0a694c362cadc924b513897f18cec1e788f1cb74fccf7b1517df333cd18dd086",
+      "publisher": "DSIT",
+      "title": "Digital Sector Economic Estimates GVA collection",
+      "document_date": "retrieved 2026-12-29; collection page continuously maintained",
+      "reporting_period": "release listing",
+      "retrieved_at": "2026-12-29T05:01:40.369559+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 91103,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-MOBILEQUALITY",
+      "original_url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/mobile-connectivity-you-can-count-on",
+      "original_bytes_sha256": "de975343bbd26028406eee7cfdb4b93ac7feb4db279d03ae0705bc6df32afd72",
+      "publisher": "Ofcom",
+      "title": "Mobile connectivity you can count on discussion paper landing",
+      "document_date": "2026-06 (publication date to confirm)",
+      "reporting_period": "discussion paper; no final rule inferred",
+      "retrieved_at": "2026-12-29T05:01:44.133705+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 178642,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    },
+    {
+      "source_id": "R25-UKTEL-GVAMETHOD",
+      "original_url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added-technical-and-quality-assurance-report",
+      "original_bytes_sha256": "23935165a3817661d4452cfa174922d6533a889b42bd5d6c71a15600c062fd1c",
+      "publisher": "DSIT",
+      "title": "Digital Sector Annual and Regional GVA technical and quality assurance report",
+      "document_date": "2026-02-12",
+      "reporting_period": "2024 provisional / 2022 regional",
+      "retrieved_at": "2026-12-29T05:02:35.050990+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": "200",
+      "bytes": 232127,
+      "source_status": "candidate_not_admitted",
+      "operation": "research-only exact clean public original capture; no admission or raw source reproduction",
+      "raw_retained_in_pr": false
+    }
+  ],
+  "capture_attempts": [
+    {
+      "id": "R25-UKTEL-ACT26",
+      "url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026/advanced-connectivity-technologies-sector-study-2026",
+      "retrieved_at": "2026-12-29T05:01:18.592661+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 276002,
+      "sha256": "17a3bbfd9401ad1c5beca85446810c7a565d1a3a5f218fa6bb07a5dfec9d9285"
+    },
+    {
+      "id": "R25-UKTEL-ACT26LANDING",
+      "url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026",
+      "retrieved_at": "2026-12-29T05:01:18.618526+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 69145,
+      "sha256": "2954411ebea6a5b7af266a650d623466a74217175f9661da7ad13a9eabc6d02d"
+    },
+    {
+      "id": "R25-UKTEL-ACT26PDF",
+      "url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+      "retrieved_at": "2026-12-29T05:01:18.619147+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 1229563,
+      "sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce"
+    },
+    {
+      "id": "R25-UKTEL-ACT25",
+      "url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-market-scoping-analysis-2025/act-market-scoping-analysis-2025",
+      "retrieved_at": "2026-12-29T05:01:18.620100+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 275475,
+      "sha256": "5486aa0a7c0a550b3605307af053f7255d190897ac9e3c359451c1457a2d2fee"
+    },
+    {
+      "id": "R25-UKTEL-ACT25PDF",
+      "url": "https://assets.publishing.service.gov.uk/media/68541c5ba3a282804858153a/act-market-scoping-analysis-2025.pdf",
+      "retrieved_at": "2026-12-29T05:01:18.620508+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 982170,
+      "sha256": "5b1d18c5ba002f45edd3e1d18cb0d0c5711ac498b6df87464aca5bac565ce40b"
+    },
+    {
+      "id": "R25-UKTEL-SECURITY25",
+      "url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2024-to-october-2025/ofcom-security-report-for-the-period-october-2024-to-october-2025",
+      "retrieved_at": "2026-12-29T05:01:18.621339+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 200998,
+      "sha256": "0833291cd644a62b91c78bd463cf8e343bd63a02690d5017b3891e5a889b7aba"
+    },
+    {
+      "id": "R25-UKTEL-SECURITY25PDF",
+      "url": "https://assets.publishing.service.gov.uk/media/6984d08e2880fa17a26c7e26/Ofcom_Telecoms_Security_report_for_DSIT_SoS_-_Dec_2025__redacted_.pdf",
+      "retrieved_at": "2026-12-29T05:01:21.672573+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 490601,
+      "sha256": "69d8f446d43857067f91828394d6917cf77ab949483f2a254c4162b266cd3778"
+    },
+    {
+      "id": "R25-UKTEL-SSP26",
+      "url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services",
+      "retrieved_at": "2026-12-29T05:01:21.920930+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 194379,
+      "sha256": "4134c5f9adec68412af5061d205e952a50c41dfb1bb457ea68a54217813eafc2"
+    },
+    {
+      "id": "R25-UKTEL-SSPLANDING",
+      "url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-for-telecommunications-the-management-of-radio-spectrum-and-postal-services",
+      "retrieved_at": "2026-12-29T05:01:22.089435+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 93923,
+      "sha256": "8d4290fea97614a4da0d0642353a0b0534d101946fe07614d818a019fa690f05"
+    },
+    {
+      "id": "R25-UKTEL-GVA26",
+      "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+      "retrieved_at": "2026-12-29T05:01:22.231370+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 165823,
+      "sha256": "d8630a3d09476aac92ec78ae954dee8364cd31f61b3cb618eed9619171d1f944"
+    },
+    {
+      "id": "R25-UKTEL-GVA26LANDING",
+      "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+      "retrieved_at": "2026-12-29T05:01:24.114220+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 94210,
+      "sha256": "25f8718be469f8cbc3fccc6d1792e73f3e71c25fcb729d8c7a7a7df538b23c81"
+    },
+    {
+      "id": "R25-UKTEL-CMR26",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+      "retrieved_at": "2026-12-29T05:01:24.266398+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 71519,
+      "sha256": "0183410da999005192357f7bb230bcf0cbc3c57b515b523a4e11e3f91b7ceeeb"
+    },
+    {
+      "id": "R25-UKTEL-SMARTDATA",
+      "url": "https://assets.publishing.service.gov.uk/media/69c50b1e93cc6e8b87a6f708/smart-data-strategy-large-print.pdf",
+      "retrieved_at": "2026-12-29T05:01:24.397068+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 545099,
+      "sha256": "d54dc3414e4a3ce9b033af8a8d71c3b0e6db3c1c093d51d540f7da4c97482bee"
+    },
+    {
+      "id": "R25-UKTEL-GVA26ODS",
+      "url": "https://assets.publishing.service.gov.uk/media/698b9c4446be5092a1cfd8ac/Economic-Estimates-Digital-Sector-Annual-Regional-GVA-2024.ods",
+      "retrieved_at": "2026-12-29T05:01:40.363068+00:00",
+      "status": "200",
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 74274,
+      "sha256": "5204f093efb13f78252e1bfb2a36cbbe12479aa61dab9473444a4024e502cbd6"
+    },
+    {
+      "id": "R25-UKTEL-SECURITY24",
+      "url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2022-to-october-2024/security-report-for-the-period-october-2022-to-october-2024",
+      "retrieved_at": "2026-12-29T05:01:40.364052+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 237949,
+      "sha256": "58dd7ab4e1f4f88f6a56ad1ee3601c6c961e978b90584efae9bd0f3b897c0096"
+    },
+    {
+      "id": "R25-UKTEL-SECURITY24PDF",
+      "url": "https://assets.publishing.service.gov.uk/media/677ebd2bd721a08c006655b8/telecoms-security-report-oct-2022-to-2024-to-dsit_Redacted.pdf",
+      "retrieved_at": "2026-12-29T05:01:40.364495+00:00",
+      "status": "200",
+      "content_type": "application/pdf",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 665305,
+      "sha256": "0b2f95d6d4208fff432d6c50c820023058c473f738bffeac7e65611f7c930451"
+    },
+    {
+      "id": "R25-UKTEL-SECURITY25LANDING",
+      "url": "https://www.gov.uk/government/publications/ofcom-security-report-for-the-period-october-2024-to-october-2025",
+      "retrieved_at": "2026-12-29T05:01:40.364930+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 77200,
+      "sha256": "572971b1cab32c62bad125c3c805e886a009b630fb9d193f2026931689026353"
+    },
+    {
+      "id": "R25-UKTEL-SECTORPLAN",
+      "url": "https://www.gov.uk/government/publications/digital-and-technologies-sector-plan-year-one-update/digital-and-technologies-sector-plan-year-one-update",
+      "retrieved_at": "2026-12-29T05:01:40.366565+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 370185,
+      "sha256": "284368f304f5a433518fc98490bba83f3f15c2399aec81bb26f734bc9ee964c4"
+    },
+    {
+      "id": "R25-UKTEL-GVA_COLLECTION",
+      "url": "https://www.gov.uk/government/collections/digital-sector-economic-estimates-gross-value-added-gva",
+      "retrieved_at": "2026-12-29T05:01:40.369559+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 91103,
+      "sha256": "0a694c362cadc924b513897f18cec1e788f1cb74fccf7b1517df333cd18dd086"
+    },
+    {
+      "id": "R25-UKTEL-MOBILEQUALITY",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/mobile-connectivity-you-can-count-on",
+      "retrieved_at": "2026-12-29T05:01:44.133705+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 178642,
+      "sha256": "de975343bbd26028406eee7cfdb4b93ac7feb4db279d03ae0705bc6df32afd72"
+    },
+    {
+      "id": "R25-UKTEL-GVAMETHOD",
+      "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added-technical-and-quality-assurance-report",
+      "retrieved_at": "2026-12-29T05:02:35.050990+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 232127,
+      "sha256": "23935165a3817661d4452cfa174922d6533a889b42bd5d6c71a15600c062fd1c"
+    },
+    {
+      "publisher": "Ofcom",
+      "discovered_title": "Communications Market Report 2026 (PDF, 208 KB)",
+      "discovered_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr26/communications-market-report-2026.pdf?v=420233",
+      "discovered_from": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+      "discovered_at": "2026-12-29T05:01:24.266398+00:00",
+      "status": "held original query-bearing route; not opened or stripped",
+      "reason": "Detailed annual market data exact revision and source operation unresolved; existing hold preserved."
+    },
+    {
+      "publisher": "Ofcom",
+      "discovered_title": "Adroddiad ar y Farchnad Gyfathrebu 2026 (PDF, 256 KB)",
+      "discovered_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr26/cy-communications-market-report-2026.pdf?v=420234",
+      "discovered_from": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+      "discovered_at": "2026-12-29T05:01:24.266398+00:00",
+      "status": "held original query-bearing route; not opened or stripped",
+      "reason": "Detailed annual market data exact revision and source operation unresolved; existing hold preserved."
+    },
+    {
+      "publisher": "Ofcom",
+      "discovered_title": "Telecoms-data (CSV)",
+      "discovered_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr26/data/telecoms-data.xlsx?v=420243",
+      "discovered_from": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/the-communications-market-2026",
+      "discovered_at": "2026-12-29T05:01:24.266398+00:00",
+      "status": "held original query-bearing route; not opened or stripped",
+      "reason": "Detailed annual market data exact revision and source operation unresolved; existing hold preserved."
+    }
+  ],
+  "industry_schedule": [
+    {
+      "requirement_id": "UKTEL-01",
+      "calibration_seed_analogue": "UKB-01/UKA-01",
+      "proposed_certification_family": "I01",
+      "family": "Geographic/economic perimeter and exclusions",
+      "scope": "UK activity, J61 vs ACT vs cross-industry and company group reporting",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-01",
+        "R25-UKTEL-04",
+        "R25-UKTEL-07",
+        "R25-UKTEL-09"
+      ],
+      "remaining_action": "Confirm approved UK economic/role perimeter and exclusions, separating official J61, Digital, modeled ACT, UK legal entities and overseas groups.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-02",
+      "calibration_seed_analogue": "UKB-02/UKA-02",
+      "proposed_certification_family": "I01",
+      "family": "Official classifications and overlap",
+      "scope": "J61 61.10/20/30/90; DCMS Digital includes telecom; role taxonomy separate",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-01",
+        "R25-UKTEL-03",
+        "R25-UKTEL-04",
+        "R25-UKTEL-05",
+        "R25-UKTEL-06",
+        "R25-UKTEL-07",
+        "R25-UKTEL-09",
+        "R25-UKTEL-15"
+      ],
+      "remaining_action": "Review Table 1/2 source classification, map each of four J61 classes without stacking; assign cross-industry overlaps explicitly.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-03",
+      "calibration_seed_analogue": "UKB-03/UKA-03",
+      "proposed_certification_family": "I02",
+      "family": "Economic size and contribution",
+      "scope": "Three-plus annual comparable nominal GVA, ACT aGVA separate",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-01",
+        "R25-UKTEL-02",
+        "R25-UKTEL-03",
+        "R25-UKTEL-05",
+        "R25-UKTEL-06",
+        "R25-UKTEL-08",
+        "R25-UKTEL-09",
+        "R25-UKTEL-16"
+      ],
+      "remaining_action": "Obtain next available annual UK J61 vintage and independent eligible 2024 provisional/revision status; retain ACT approximate value separately.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-04",
+      "calibration_seed_analogue": "UKB-04/UKA-04",
+      "proposed_certification_family": "I02",
+      "family": "Demand and activity time series",
+      "scope": "Actual broadband/mobile/voice takeup, usage, market revenue; existing quarterly/annual source holds",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-08",
+        "R25-UKTEL-12",
+        "R25-UKTEL-15",
+        "R25-UKTEL-16"
+      ],
+      "remaining_action": "Acquire exact clean current Ofcom CMR annual and quarterly datasets with table revisions and denominators; do not alter query-bearing route or ONS hold.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-05",
+      "calibration_seed_analogue": "UKB-05/UKA-05",
+      "proposed_certification_family": "I02",
+      "family": "Economic mechanisms by major role",
+      "scope": "MNO, retail MVNO, fixed access, wholesale, tower, integrator, vendor and NTN economics",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-05",
+        "R25-UKTEL-06"
+      ],
+      "remaining_action": "Reconcile distinct retail, wholesale access, infrastructure and enabling roles to measures from original operator and regulatory disclosures; avoid summing flows twice.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-06",
+      "calibration_seed_analogue": "UKB-06/UKA-06",
+      "proposed_certification_family": "I02",
+      "family": "Historical comparable periods",
+      "scope": "Annual GVA history to 2024, actual interim and annual market data gaps",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-01",
+        "R25-UKTEL-02",
+        "R25-UKTEL-03",
+        "R25-UKTEL-05",
+        "R25-UKTEL-09",
+        "R25-UKTEL-12",
+        "R25-UKTEL-15",
+        "R25-UKTEL-16"
+      ],
+      "remaining_action": "Close 2025/26 comparable annual J61 and latest interim market activity; document release differences, inflation and revision breaks.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-07",
+      "calibration_seed_analogue": "UKB-07/UKA-07",
+      "proposed_certification_family": "I03",
+      "family": "Material participant population and tier approvals",
+      "scope": "Approve materiality, operators, smaller providers and supplier populations; ACT 501 not entire census",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-03",
+        "R25-UKTEL-04",
+        "R25-UKTEL-05",
+        "R25-UKTEL-06",
+        "R25-UKTEL-07",
+        "R25-UKTEL-08",
+        "R25-UKTEL-09",
+        "R25-UKTEL-10",
+        "R25-UKTEL-15"
+      ],
+      "remaining_action": "Approve material role population against registry and regulatory census, reconcile ACT 501 modeled firms rather than count as entire market.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-08",
+      "calibration_seed_analogue": "UKB-08/UKA-08",
+      "proposed_certification_family": "I03",
+      "family": "Core role profiles",
+      "scope": "BT/Openreach, operator groups, VodafoneThree, VMO2, CityFibre, alternative networks and MVNO role scope",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-04",
+        "R25-UKTEL-06",
+        "R25-UKTEL-13"
+      ],
+      "remaining_action": "Bind BT/VodafoneThree/CityFibre and other existing core profiles only after exact canonical and coverage review; unresolved suppliers retained as role-only.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-09",
+      "calibration_seed_analogue": "UKB-09/UKA-09",
+      "proposed_certification_family": "I03",
+      "family": "Enabling and oversight role profiles",
+      "scope": "Neutral host, towers, equipment, systems integration, NTN, construction, interconnect, Ofcom/BDUK and public customers",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-04",
+        "R25-UKTEL-06",
+        "R25-UKTEL-07",
+        "R25-UKTEL-08",
+        "R25-UKTEL-10",
+        "R25-UKTEL-13",
+        "R25-UKTEL-15"
+      ],
+      "remaining_action": "Compare neutral host, tower, equipment, NTN, public oversight and infrastructure suppliers against retained gap register; prioritize evidenced omitted role.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-10",
+      "calibration_seed_analogue": "UKB-10/UKA-10",
+      "proposed_certification_family": "I03",
+      "family": "Competition and structure",
+      "scope": "Market-specific denominators, overlap & regulatory scope, not total revenues-based share",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-04",
+        "R25-UKTEL-06",
+        "R25-UKTEL-07"
+      ],
+      "remaining_action": "Retrieve original denominator for each fixed/mobile/wholesale share and current merger remedies; reject worldwide revenue share proxy.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-11",
+      "calibration_seed_analogue": "UKB-11/UKA-11",
+      "proposed_certification_family": "I04",
+      "family": "Role value chains",
+      "scope": "Network build, spectrum, fibre/access and wholesale service/retail customer; permissioned provider relationships",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-06",
+        "R25-UKTEL-12",
+        "R25-UKTEL-13"
+      ],
+      "remaining_action": "Trace actual role-level customer→retail operator→wholesale network→infrastructure/service flows with named role evidence and contract state.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-12",
+      "calibration_seed_analogue": "UKB-12/UKA-12",
+      "proposed_certification_family": "I04",
+      "family": "Dependencies and control points",
+      "scope": "Regulated inter-provider service and controls; actual electricity, backhaul, supplier/role dependencies",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-12",
+        "R25-UKTEL-13",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Obtain verified public supplier controls and network dependency observations, distinguishing monitoring policy from measured controls; no infrastructure assumptions.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-13",
+      "calibration_seed_analogue": "UKB-13/UKA-13",
+      "proposed_certification_family": "I05",
+      "family": "Customers and demand alternatives",
+      "scope": "Households, SME, enterprise and public-sector procurement actual service flows",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "no new bounded evidence; prior review remains open",
+      "candidate_pointers": [],
+      "remaining_action": "Acquire exact buyer-side contracts and market customer denominator separately; confirm contract performance data against actual term and population.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-14",
+      "calibration_seed_analogue": "UKB-14/UKA-14",
+      "proposed_certification_family": "I05",
+      "family": "Suppliers and inter-industry dependencies",
+      "scope": "Named and evidenced role edges; ACT and technology dependency not inferred from category",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-06",
+        "R25-UKTEL-07",
+        "R25-UKTEL-10",
+        "R25-UKTEL-13"
+      ],
+      "remaining_action": "Review named supplier edges in BT/V3 dossiers, actual active status/contract scope and ACT technical role, avoid automatic technology sector cross-binding.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-15",
+      "calibration_seed_analogue": "UKB-15/UKA-15",
+      "proposed_certification_family": "I06",
+      "family": "Regulatory landscape and dated obligations",
+      "scope": "SSP, merger undertakings, licence, access and security obligations distinct from policies",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-12",
+        "R25-UKTEL-13",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Review exact operative Ofcom obligations/licences and merger undertaking variations with owner; policy intention is not compliance.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-16",
+      "calibration_seed_analogue": "UKB-16/UKA-16",
+      "proposed_certification_family": "I06",
+      "family": "Economic societal environmental forces",
+      "scope": "Cost, employment, skills, inclusion, resilience and energy pressures with measured exposures",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-07",
+        "R25-UKTEL-08",
+        "R25-UKTEL-10",
+        "R25-UKTEL-11",
+        "R25-UKTEL-12",
+        "R25-UKTEL-13",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Collect compatible UK cost/workforce/energy and affordability exposure data with dates; separate observed outcome and scenario.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-17",
+      "calibration_seed_analogue": "UKB-17/UKA-17",
+      "proposed_certification_family": "I06",
+      "family": "Technology and competitive disruption",
+      "scope": "ACT maturity, 5G SA, NTN, fibre, AI and adoption evidence separate from research forecast",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-04",
+        "R25-UKTEL-06",
+        "R25-UKTEL-07",
+        "R25-UKTEL-08",
+        "R25-UKTEL-10",
+        "R25-UKTEL-11",
+        "R25-UKTEL-13",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Compare technology deployment/service metrics by actual population and time, distinguishing trial, live service and plan; avoid unsupported competitive labels.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-18",
+      "calibration_seed_analogue": "UKB-18/UKA-18",
+      "proposed_certification_family": "I06",
+      "family": "PESTLE, Five Forces, SWOT synthesis",
+      "scope": "Await compatible accepted evidence, alternatives, scope; no blanket pressure ratings",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-07",
+        "R25-UKTEL-11",
+        "R25-UKTEL-13",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Build independent causal mechanism, evidence and uncertainty for every PESTLE/Five Forces/SWOT assertion after eligible admission; no fabricated score.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-19",
+      "calibration_seed_analogue": "UKB-19/UKA-19",
+      "proposed_certification_family": "I07",
+      "family": "Structural change and programmes",
+      "scope": "Copper/2G/3G migration, consolidation, fibre rollout, actual vs planned programmes",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-10",
+        "R25-UKTEL-11",
+        "R25-UKTEL-12",
+        "R25-UKTEL-13",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Collect actual milestones and dependencies for digital telephony, mobile consolidation and fibre build; distinguish plan, delivered site, activated user.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-20",
+      "calibration_seed_analogue": "UKB-20/UKA-20",
+      "proposed_certification_family": "I07",
+      "family": "Disclosed contracts partnerships commercial questions",
+      "scope": "Only exact named counterparty stage, terms known, no opportunity inferred",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-10"
+      ],
+      "remaining_action": "Obtain primary contractual evidence and dated award/implementation/renewal states, confirm no unsupported opportunity or customer intent.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-21",
+      "calibration_seed_analogue": "UKB-21/UKA-21",
+      "proposed_certification_family": "I07",
+      "family": "Scenarios and decision triggers",
+      "scope": "External ACT forecast explicitly scenario; need independent assumptions and counterevidence",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-11",
+        "R25-UKTEL-14"
+      ],
+      "remaining_action": "Review published ACT scenario method/assumptions and downside sensitivities; do not treat projection as current measured output.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-22",
+      "calibration_seed_analogue": "UKB-22/UKA-22",
+      "proposed_certification_family": "I08",
+      "family": "Temporal revision and conflicts",
+      "scope": "2025–26 comparable annual sources, revisions and scope breaks, exact source owner review",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-01",
+        "R25-UKTEL-02",
+        "R25-UKTEL-03",
+        "R25-UKTEL-04",
+        "R25-UKTEL-05",
+        "R25-UKTEL-09",
+        "R25-UKTEL-11",
+        "R25-UKTEL-12",
+        "R25-UKTEL-14",
+        "R25-UKTEL-15",
+        "R25-UKTEL-16"
+      ],
+      "remaining_action": "Revalidate exact published versions and revision/withdrawal records, measure definitions, currentness and reporting breaks; resolve ONS/CMR holds independently.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-23",
+      "calibration_seed_analogue": "UKB-23/UKA-23",
+      "proposed_certification_family": "I08",
+      "family": "Industry user journey and provenance",
+      "scope": "Native Landscape Inside Forces graphic propositions, actual served evidence and access pending",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "candidate extension/revalidation only; remaining material population/measure review",
+      "candidate_pointers": [
+        "R25-UKTEL-01",
+        "R25-UKTEL-02",
+        "R25-UKTEL-03"
+      ],
+      "remaining_action": "Review accepted Landscape/Inside/Forces user journeys, source drill-down, access and withdrawal with actual served release; no inferred screen coverage.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    },
+    {
+      "requirement_id": "UKTEL-24",
+      "calibration_seed_analogue": "UKB-24/UKA-24",
+      "proposed_certification_family": "I08",
+      "family": "Scope and independent release review",
+      "scope": "Presence of candidate not proof; approved exact population, standard, model and served review required",
+      "before": "Prior W06/R11/R18/R19 and R24 contain partial candidate research; no independently confirmed applicable denominator or current served proof.",
+      "after": "no new bounded evidence; prior review remains open",
+      "candidate_pointers": [],
+      "remaining_action": "Independently approve exact atomic populations and model/served evidence; no seal, readiness percentage or passed gate from this document.",
+      "applicability": "proposed applicable; no independent exclusions",
+      "independent_stages": {
+        "admission": "pending",
+        "canonical_model": "pending",
+        "served": "not tested",
+        "independent_review": "pending"
+      }
+    }
+  ],
+  "economic_handoff": "P6.1 separate official J61 nominal and real national/ITL1 figures; nonadditive with Digital/Technology, ACT model and wide worldwide filed accounts. No integration/Source or GVA workbook change.",
+  "scope_and_role_population": "Existing whole UK telecom ecosystem with operators/MVNOs, retail and wholesale networks, tower/neutral host, fibre build, systems and tech suppliers, regulators and public enabling services. ACT method separate evidence frame, no new canonical profiles or full material participant list claimed.",
+  "next_actions": [
+    "Resolve exact eligible 2025 annual market metrics and later GVA revision without query-bearing hold bypass.",
+    "Approve material role population including smaller enabling providers, reconcile 501 ACT firms vs SIC61 GDP/output, IDBR registered businesses and actual market participants.",
+    "Review exact Source operation/revision and currentness, model/served/access independently.",
+    "Keep CityFibre distinct (existing depth research; financing/covenants and project outcome gap carried forward)."
+  ]
+}

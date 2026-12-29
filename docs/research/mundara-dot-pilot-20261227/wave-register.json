@@ -1366,7 +1366,181 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_24": 68
+    "deep_partial_candidates_after_run_24": 68,
+    "wave7_run25": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 62,
+      "new_or_materially_extended_groups": 59,
+      "wholly_new_or_revised_groups": 50,
+      "mixed_incremental_revalidation_groups": 9,
+      "enterprise_new_or_materially_extended_groups": 45,
+      "industry_new_or_materially_extended_groups": 14,
+      "new_groups_by_strand": {
+        "BT": 20,
+        "V3": 25,
+        "UKTEL": 14
+      },
+      "revalidation_only_groups": 2,
+      "held_only_groups": 1,
+      "source_manifest": {
+        "exact_original_pairs": 78,
+        "evidence_linked_pairs": 70,
+        "prior_telecom_exact_pairs": 6,
+        "prior_R24_exact_pairs": 0,
+        "not_in_reconciled_Telecom_or_R24_pair_index": 72,
+        "same_literal_url_changed_digest_pairs": 3,
+        "bundled_current_pairs_not_proof_of_eligibility": 0,
+        "held_or_unresolved_source_aliases": 0,
+        "explicit_strand_hold_rows": 17
+      },
+      "capture_ledger_rows": 140,
+      "retained_inventory": {
+        "verified_repository_paths": 231,
+        "main_paths": 169,
+        "pilot_paths": 51,
+        "calibration_paths": 11,
+        "prior_telecom_observation_groups": 425,
+        "distinct_prior_group_ids": 425,
+        "prior_group_counts_by_wave_run": {
+          "6": 81,
+          "11": 90,
+          "18": 138,
+          "19": 116
+        },
+        "prior_manifest_records_by_wave_run": {
+          "6": 84,
+          "11": 138,
+          "18": 83,
+          "19": 151
+        },
+        "attempt_ledger_rows_by_run": {
+          "11": 171,
+          "18": 84,
+          "19": 155
+        },
+        "source_trace_occurrences": 2090,
+        "prior_exact_source_pairs": 449,
+        "pairs_with_pilot_prior_manifest_or_trace": 439,
+        "pairs_solely_main_retained_pins": 10,
+        "prior_reported_locator_digest_trace_keys": 455,
+        "archival_digest_pointer_only_keys": 0,
+        "failed_response_digest_only_keys": 6,
+        "incomplete_source_url_keys": 93,
+        "exact_prior_source_pair_bundled_states": {
+          "not_listed": 432,
+          "current": 17
+        },
+        "all_current_main_bundled_lifecycle_rows": {
+          "current": 301,
+          "superseded": 3
+        },
+        "same_literal_url_multiple_reported_revisions": 21,
+        "prior_source_alias_unresolved": 0,
+        "prior_direct_group_counts_focus": {
+          "VodafoneThree": 61,
+          "CityFibre": 51,
+          "BT": 45
+        },
+        "existing_retained_profile_rows": 14,
+        "existing_role_only_crosslinks": 4,
+        "old_wave06_exact_source_key_reconciliation": {
+          "exact main literal source key": 14,
+          "exact main literal claim ID mapped to exact original source key": 10
+        },
+        "main_literal_all_source_keys_inspected": 305,
+        "telecom_main_conditional_source_rows": 21,
+        "main_conditional_claim_rows": 30,
+        "main_conditional_relationship_rows": 3,
+        "main_conditional_offering_rows": 7,
+        "selected_main_cross_research_pointers": 29,
+        "p70_existing_telecom_route_crosswalk_rows": 9,
+        "p72_historical_telecom_route_audit_rows": 9,
+        "legacy_record_pointers": 527,
+        "legacy_pointer_unresolved": 0,
+        "current_staged_candidate_count": 647,
+        "staged_id_symdiff": 0,
+        "staged_tuple_drift": 0,
+        "staging_candidate_classes": {
+          "relationship": 358,
+          "refresh_trigger": 95,
+          "evidence": 92,
+          "unknown": 30,
+          "transformation_programme": 13,
+          "contradiction": 11,
+          "transformation_pressure_view": 7,
+          "enterprise_twin": 6,
+          "market_participant_twin": 17,
+          "opportunity_hypothesis": 17,
+          "industry_twin": 1
+        },
+        "staging_candidate_states": [
+          {
+            "governance": "awaiting explicit candidate review",
+            "visibility": "candidate read-model visible",
+            "projection_eligibility": true,
+            "count": 640
+          },
+          {
+            "governance": "quarantined by validation",
+            "visibility": "advanced-inspection only",
+            "projection_eligibility": false,
+            "count": 7
+          }
+        ],
+        "prior_field_gap_rows": 63,
+        "prior_typed_numeric_review_rows": 1063
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "native_worklist_rows": {
+        "BT": 58,
+        "V3": 58
+      },
+      "typed_distinct_candidate_pointers_not_denominator": 395,
+      "typed_index_counts": {
+        "BT": {
+          "new_revised_or_mixed_candidate": 20,
+          "group_records": 20,
+          "mixed_extension_groups": 3,
+          "distinct_local_metric_pointers": 176,
+          "metric_retained_or_revalidation": 14,
+          "metric_candidate_review": 162,
+          "new_or_revised_groups_without_mixed_label": 17,
+          "metric_candidate_derived": 12
+        },
+        "V3": {
+          "new_revised_or_mixed_candidate": 25,
+          "group_records": 26,
+          "mixed_extension_groups": 6,
+          "new_or_revised_groups_without_mixed_label": 19,
+          "revalidation_only": 1,
+          "distinct_local_metric_pointers": 116,
+          "metric_candidate_review": 95,
+          "metric_retained_or_revalidation": 21,
+          "metric_candidate_derived": 2
+        },
+        "UKTEL": {
+          "new_revised_or_mixed_candidate": 14,
+          "group_records": 16,
+          "new_or_revised_groups_without_mixed_label": 14,
+          "distinct_local_metric_pointers": 103,
+          "metric_candidate_review": 103,
+          "revalidation_only": 1,
+          "held_only": 1
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_25": 68
   },
   "waves": [
     {
@@ -7222,6 +7396,292 @@
           ],
           "revalidation_ids": [],
           "shared_scope_rule": "No new profile names; UK Digital Sector official SIC, role perimeter, job, business/site and R&D scopes distinct from corporate group/legal/market customer and economic GVA/weights."
+        },
+        {
+          "run_index": 25,
+          "date": "2026-12-29",
+          "industry": "Telecommunications",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 62,
+            "new_or_materially_extended_groups": 59,
+            "wholly_new_or_revised_groups": 50,
+            "mixed_incremental_revalidation_groups": 9,
+            "enterprise_new_or_materially_extended_groups": 45,
+            "industry_new_or_materially_extended_groups": 14,
+            "new_groups_by_strand": {
+              "BT": 20,
+              "V3": 25,
+              "UKTEL": 14
+            },
+            "revalidation_only_groups": 2,
+            "held_only_groups": 1,
+            "source_manifest": {
+              "exact_original_pairs": 78,
+              "evidence_linked_pairs": 70,
+              "prior_telecom_exact_pairs": 6,
+              "prior_R24_exact_pairs": 0,
+              "not_in_reconciled_Telecom_or_R24_pair_index": 72,
+              "same_literal_url_changed_digest_pairs": 3,
+              "bundled_current_pairs_not_proof_of_eligibility": 0,
+              "held_or_unresolved_source_aliases": 0,
+              "explicit_strand_hold_rows": 17
+            },
+            "capture_ledger_rows": 140,
+            "retained_inventory": {
+              "verified_repository_paths": 231,
+              "main_paths": 169,
+              "pilot_paths": 51,
+              "calibration_paths": 11,
+              "prior_telecom_observation_groups": 425,
+              "distinct_prior_group_ids": 425,
+              "prior_group_counts_by_wave_run": {
+                "6": 81,
+                "11": 90,
+                "18": 138,
+                "19": 116
+              },
+              "prior_manifest_records_by_wave_run": {
+                "6": 84,
+                "11": 138,
+                "18": 83,
+                "19": 151
+              },
+              "attempt_ledger_rows_by_run": {
+                "11": 171,
+                "18": 84,
+                "19": 155
+              },
+              "source_trace_occurrences": 2090,
+              "prior_exact_source_pairs": 449,
+              "pairs_with_pilot_prior_manifest_or_trace": 439,
+              "pairs_solely_main_retained_pins": 10,
+              "prior_reported_locator_digest_trace_keys": 455,
+              "archival_digest_pointer_only_keys": 0,
+              "failed_response_digest_only_keys": 6,
+              "incomplete_source_url_keys": 93,
+              "exact_prior_source_pair_bundled_states": {
+                "not_listed": 432,
+                "current": 17
+              },
+              "all_current_main_bundled_lifecycle_rows": {
+                "current": 301,
+                "superseded": 3
+              },
+              "same_literal_url_multiple_reported_revisions": 21,
+              "prior_source_alias_unresolved": 0,
+              "prior_direct_group_counts_focus": {
+                "VodafoneThree": 61,
+                "CityFibre": 51,
+                "BT": 45
+              },
+              "existing_retained_profile_rows": 14,
+              "existing_role_only_crosslinks": 4,
+              "old_wave06_exact_source_key_reconciliation": {
+                "exact main literal source key": 14,
+                "exact main literal claim ID mapped to exact original source key": 10
+              },
+              "main_literal_all_source_keys_inspected": 305,
+              "telecom_main_conditional_source_rows": 21,
+              "main_conditional_claim_rows": 30,
+              "main_conditional_relationship_rows": 3,
+              "main_conditional_offering_rows": 7,
+              "selected_main_cross_research_pointers": 29,
+              "p70_existing_telecom_route_crosswalk_rows": 9,
+              "p72_historical_telecom_route_audit_rows": 9,
+              "legacy_record_pointers": 527,
+              "legacy_pointer_unresolved": 0,
+              "current_staged_candidate_count": 647,
+              "staged_id_symdiff": 0,
+              "staged_tuple_drift": 0,
+              "staging_candidate_classes": {
+                "relationship": 358,
+                "refresh_trigger": 95,
+                "evidence": 92,
+                "unknown": 30,
+                "transformation_programme": 13,
+                "contradiction": 11,
+                "transformation_pressure_view": 7,
+                "enterprise_twin": 6,
+                "market_participant_twin": 17,
+                "opportunity_hypothesis": 17,
+                "industry_twin": 1
+              },
+              "staging_candidate_states": [
+                {
+                  "governance": "awaiting explicit candidate review",
+                  "visibility": "candidate read-model visible",
+                  "projection_eligibility": true,
+                  "count": 640
+                },
+                {
+                  "governance": "quarantined by validation",
+                  "visibility": "advanced-inspection only",
+                  "projection_eligibility": false,
+                  "count": 7
+                }
+              ],
+              "prior_field_gap_rows": 63,
+              "prior_typed_numeric_review_rows": 1063
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "native_worklist_rows": {
+              "BT": 58,
+              "V3": 58
+            },
+            "typed_distinct_candidate_pointers_not_denominator": 395,
+            "typed_index_counts": {
+              "BT": {
+                "new_revised_or_mixed_candidate": 20,
+                "group_records": 20,
+                "mixed_extension_groups": 3,
+                "distinct_local_metric_pointers": 176,
+                "metric_retained_or_revalidation": 14,
+                "metric_candidate_review": 162,
+                "new_or_revised_groups_without_mixed_label": 17,
+                "metric_candidate_derived": 12
+              },
+              "V3": {
+                "new_revised_or_mixed_candidate": 25,
+                "group_records": 26,
+                "mixed_extension_groups": 6,
+                "new_or_revised_groups_without_mixed_label": 19,
+                "revalidation_only": 1,
+                "distinct_local_metric_pointers": 116,
+                "metric_candidate_review": 95,
+                "metric_retained_or_revalidation": 21,
+                "metric_candidate_derived": 2
+              },
+              "UKTEL": {
+                "new_revised_or_mixed_candidate": 14,
+                "group_records": 16,
+                "new_or_revised_groups_without_mixed_label": 14,
+                "distinct_local_metric_pointers": 103,
+                "metric_candidate_review": 103,
+                "revalidation_only": 1,
+                "held_only": 1
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "BT Group",
+              "existing_route_suffix": "/mundara/uk/telecommunications/bt",
+              "maturity": "existing partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R25-BT-01",
+                "R25-BT-02",
+                "R25-BT-03",
+                "R25-BT-04",
+                "R25-BT-05",
+                "R25-BT-06",
+                "R25-BT-07",
+                "R25-BT-08",
+                "R25-BT-09",
+                "R25-BT-10",
+                "R25-BT-11",
+                "R25-BT-12",
+                "R25-BT-13",
+                "R25-BT-14",
+                "R25-BT-15",
+                "R25-BT-16",
+                "R25-BT-17",
+                "R25-BT-18",
+                "R25-BT-19",
+                "R25-BT-20"
+              ],
+              "field_matrix": "2026-12-29-run-25-telecommunications-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-29-run-25-telecommunications-certification-requirements-and-field-gap-matrix.json"
+            },
+            {
+              "name": "VodafoneThree",
+              "existing_route_suffix": "/mundara/uk/technology/vodafonethree",
+              "maturity": "existing partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R25-V3-01",
+                "R25-V3-02",
+                "R25-V3-03",
+                "R25-V3-04",
+                "R25-V3-05",
+                "R25-V3-06",
+                "R25-V3-07",
+                "R25-V3-08",
+                "R25-V3-09",
+                "R25-V3-10",
+                "R25-V3-11",
+                "R25-V3-12",
+                "R25-V3-13",
+                "R25-V3-14",
+                "R25-V3-15",
+                "R25-V3-16",
+                "R25-V3-17",
+                "R25-V3-18",
+                "R25-V3-19",
+                "R25-V3-20",
+                "R25-V3-21",
+                "R25-V3-22",
+                "R25-V3-23",
+                "R25-V3-24",
+                "R25-V3-25",
+                "R25-V3-26"
+              ],
+              "field_matrix": "2026-12-29-run-25-telecommunications-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-29-run-25-telecommunications-certification-requirements-and-field-gap-matrix.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R25-UKTEL-01",
+            "R25-UKTEL-02",
+            "R25-UKTEL-03",
+            "R25-UKTEL-04",
+            "R25-UKTEL-05",
+            "R25-UKTEL-06",
+            "R25-UKTEL-07",
+            "R25-UKTEL-08",
+            "R25-UKTEL-09",
+            "R25-UKTEL-10",
+            "R25-UKTEL-11",
+            "R25-UKTEL-12",
+            "R25-UKTEL-13",
+            "R25-UKTEL-14",
+            "R25-UKTEL-15",
+            "R25-UKTEL-16"
+          ],
+          "held_ids": [
+            "R25-UKTEL-16"
+          ],
+          "revalidation_ids": [
+            "R25-V3-03",
+            "R25-UKTEL-15"
+          ],
+          "artifacts": [
+            "2026-12-29-run-25-telecommunications-certification-bt-observations.json",
+            "2026-12-29-run-25-telecommunications-certification-vodafonethree-observations.json",
+            "2026-12-29-run-25-telecommunications-certification-industry-observations.json",
+            "2026-12-29-run-25-telecommunications-certification-retained-inventory.json",
+            "2026-12-29-run-25-telecommunications-certification-authority-manifest.json",
+            "2026-12-29-run-25-telecommunications-certification-source-manifest.json",
+            "2026-12-29-run-25-telecommunications-certification-deduplicated-delta.json",
+            "2026-12-29-run-25-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "2026-12-29-run-25-telecommunications-certification-economic-experience-handoff.json",
+            "2026-12-29-run-25-telecommunications-certification-handover.md"
+          ],
+          "next": "06:00 Banking: re-read exact latest register and use Lloyds/NatWest owner-priority or next best under actual gap evidence, no repeat. Next Telecom 11:00: carry material BT plc consolidation versus issuer and VodafoneThree merger legal/current scope, service-flow accountability, exact supplier contract/operating status and remaining UK economics; review CityFibre existing financing/covenant/substantial role gap when warranted. Resolve source-owner review and actual current annual market data, no integration.",
+          "shared_scope_rule": "Preserve exact existing enterprise identity and distinct subsidiary/legal/market perimeter. Official J61, Digital, ACT, UK enterprise and global group measures not additive. No new profiles or Source change."
         }
       ]
     }
@@ -7230,9 +7690,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 24,
+  "run_index": 25,
   "latest_verified_main": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
-  "branch_expected_parent": "0b9034bbee8d318e2479cca2a5af758fa3e230c8",
+  "branch_expected_parent": "30ad6392f7fd9de317593ac470611eddcd20f159",
   "run_history": [
     {
       "run_index": 1,
@@ -7522,6 +7982,19 @@
       "prior_run_status": "Previous 03:00 run completed 03:20:33.716652 UTC. Current 04:00 only in progress at start; exact lease and no concurrent writes required.",
       "capture_ledger": "2026-12-29-run-24-technology-certification-capture-attempt-ledger.json",
       "allocation_index": 4
+    },
+    {
+      "run_index": 25,
+      "date": "2026-12-29",
+      "wave": 7,
+      "kind": "05:00 Telecommunications certification-led BT/VodafoneThree gap depth and distinct industry economic, ACT and governance scope",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "30ad6392f7fd9de317593ac470611eddcd20f159",
+      "main_verified": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; verify complete tree difference beyond compare cap",
+      "prior_run_status": "Previous 04:00 completed 04:23:01.476503 UTC. Current 05:00 execution in progress at start; no collision exposed; exact head lease required.",
+      "capture_ledger": "2026-12-29-run-25-telecommunications-certification-source-manifest.json",
+      "allocation_index": 5
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -7615,9 +8088,18 @@
         "allocated_sector": "Technology",
         "research_run_index": 24,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-29T04:23:01.476503+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing Arm and Microsoft plus distinct Technology industry scope/population, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-29T05:00:00+00:00",
+        "allocated_sector": "Telecommunications",
+        "research_run_index": 25,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing BT and VodafoneThree, separate industry scope; no certificate"
       }
     ],
     "table": [
@@ -7674,12 +8156,12 @@
       {
         "industry": "Telecommunications",
         "planned_window": 19,
-        "planned_due_as_of_current_slot": 0,
-        "candidate_delivered_in_slot": 0,
+        "planned_due_as_of_current_slot": 1,
+        "candidate_delivered_in_slot": 1,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 19
+        "future_planned": 18
       }
     ]
   }
