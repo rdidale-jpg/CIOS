@@ -880,7 +880,75 @@
       "first_substantive_Dot_enrichment_existing_reference": 1,
       "revisited_initial_profile": 1
     },
-    "deep_partial_candidates_after_run_20": 68
+    "deep_partial_candidates_after_run_20": 68,
+    "wave7_run21": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 54,
+      "new_or_materially_extended_groups": 52,
+      "enterprise_new_or_materially_extended_groups": 39,
+      "industry_new_or_materially_extended_groups": 13,
+      "revalidation_only_groups": 1,
+      "held_admin_groups": 1,
+      "source_manifest": {
+        "source_aliases": 89,
+        "unique_exact_revision_pairs": 89,
+        "claim_linked_aliases": 82,
+        "claim_linked_pairs": 82,
+        "administrative_or_unused_aliases": 7,
+        "held_confidential_exact_pairs": 2,
+        "manifest_pairs_prior_exact": 26,
+        "claim_linked_pairs_prior_exact": 26,
+        "claim_linked_pairs_bundled_current": 1,
+        "calibration_exact_pair": 1
+      },
+      "capture_ledger": {
+        "total_records": 105,
+        "http_200": 98,
+        "not_http_200": 7,
+        "held_http200_metadata_only": 2
+      },
+      "retained_inventory": {
+        "verified_git_blob_paths": 145,
+        "all_304_bundle_rows_checked": 304,
+        "exact_literal_url_sha256_pairs": 323,
+        "pair_states": {
+          "not_listed": 302,
+          "current": 21
+        },
+        "query_bearing_pairs": 1,
+        "fragment_bearing_pairs": 7,
+        "different_url_same_digest_alias_pairs": 4,
+        "incomplete_traces": 128,
+        "claim_and_relationship_trace_pointers": 1067,
+        "distinct_pointer_IDs_not_claims_or_accepted_counts": 368,
+        "existing_owner_projection_claim_pointers": 41,
+        "R2_batch_documents_examined": 218,
+        "R2_batch_relationships_examined": 105,
+        "R2_aviation_relationship_pointers": 9,
+        "P7_0_Wave2_profile_rows": 19,
+        "P7_0_Wave2_candidate_source_reconciliation_rows": 71,
+        "newly_admitted": 0,
+        "newly_certified": 0,
+        "live_eligibility_verified": 0,
+        "incomplete_distinct_literal_urls": 26,
+        "existing_owner_projection_claim_pointers_excluding_two_unrelated_false_positives": 39,
+        "exact_pair_index_includes_cross_context_trace_only": true
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "proposal_atom_pointers": 604,
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_21": 68
   },
   "waves": [
     {
@@ -5721,6 +5789,202 @@
             "D20-UKB-11"
           ],
           "shared_edge_rule": "Retain exact R3 CHAPS direct edges as revalidation; bank-specific 2027 readiness unverified. Keep Pay.UK evidence hold, do not reconstruct held roster. Source and certification independent, no integration. Prior Lloyds benchmark-only not unique research profile; first substantive existing reference enrichment counted once; count is research scope, not accepted profile maturity."
+        },
+        {
+          "run_index": 21,
+          "date": "2026-12-29",
+          "wave": 7,
+          "industry": "Commercial Aviation",
+          "state": "research_delivered_review_pending; certification research incomplete",
+          "expected_parent": "0a54e680ca435b2effe69489fb411c1410286894",
+          "verified_main": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+          "counts": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 54,
+            "new_or_materially_extended_groups": 52,
+            "enterprise_new_or_materially_extended_groups": 39,
+            "industry_new_or_materially_extended_groups": 13,
+            "revalidation_only_groups": 1,
+            "held_admin_groups": 1,
+            "source_manifest": {
+              "source_aliases": 89,
+              "unique_exact_revision_pairs": 89,
+              "claim_linked_aliases": 82,
+              "claim_linked_pairs": 82,
+              "administrative_or_unused_aliases": 7,
+              "held_confidential_exact_pairs": 2,
+              "manifest_pairs_prior_exact": 26,
+              "claim_linked_pairs_prior_exact": 26,
+              "claim_linked_pairs_bundled_current": 1,
+              "calibration_exact_pair": 1
+            },
+            "capture_ledger": {
+              "total_records": 105,
+              "http_200": 98,
+              "not_http_200": 7,
+              "held_http200_metadata_only": 2
+            },
+            "retained_inventory": {
+              "verified_git_blob_paths": 145,
+              "all_304_bundle_rows_checked": 304,
+              "exact_literal_url_sha256_pairs": 323,
+              "pair_states": {
+                "not_listed": 302,
+                "current": 21
+              },
+              "query_bearing_pairs": 1,
+              "fragment_bearing_pairs": 7,
+              "different_url_same_digest_alias_pairs": 4,
+              "incomplete_traces": 128,
+              "claim_and_relationship_trace_pointers": 1067,
+              "distinct_pointer_IDs_not_claims_or_accepted_counts": 368,
+              "existing_owner_projection_claim_pointers": 41,
+              "R2_batch_documents_examined": 218,
+              "R2_batch_relationships_examined": 105,
+              "R2_aviation_relationship_pointers": 9,
+              "P7_0_Wave2_profile_rows": 19,
+              "P7_0_Wave2_candidate_source_reconciliation_rows": 71,
+              "newly_admitted": 0,
+              "newly_certified": 0,
+              "live_eligibility_verified": 0,
+              "incomplete_distinct_literal_urls": 26,
+              "existing_owner_projection_claim_pointers_excluding_two_unrelated_false_positives": 39,
+              "exact_pair_index_includes_cross_context_trace_only": true
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "proposal_atom_pointers": 604,
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "easyJet plc",
+              "existing_route_suffix": "/mundara/uk/aviation/easyjet",
+              "maturity": "Existing deep partial research profile; Detailed reference in prior P7.2; strengthened, no accepted promotion, no certification.",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "D21-EZJ-01",
+                "D21-EZJ-02",
+                "D21-EZJ-03",
+                "D21-EZJ-04",
+                "D21-EZJ-05",
+                "D21-EZJ-06",
+                "D21-EZJ-07",
+                "D21-EZJ-08",
+                "D21-EZJ-09",
+                "D21-EZJ-10",
+                "D21-EZJ-11",
+                "D21-EZJ-12",
+                "D21-EZJ-13",
+                "D21-EZJ-14",
+                "D21-EZJ-15",
+                "D21-EZJ-16",
+                "D21-EZJ-17"
+              ],
+              "field_matrix": "2026-12-29-run-21-aviation-certification-field-gap-matrix.json",
+              "family_review": "2026-12-29-run-21-aviation-certification-requirements-crosswalk.json"
+            },
+            {
+              "name": "British Airways",
+              "existing_route_suffix": "/mundara/uk/aviation/british-airways",
+              "maturity": "Existing deep partial research profile; Focused route in prior P7.2; strengthened, no assumed accepted maturity; statutory hold separate.",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "D21-BA-01",
+                "D21-BA-02",
+                "D21-BA-03",
+                "D21-BA-04",
+                "D21-BA-05",
+                "D21-BA-06",
+                "D21-BA-07",
+                "D21-BA-08",
+                "D21-BA-09",
+                "D21-BA-10",
+                "D21-BA-11",
+                "D21-BA-12",
+                "D21-BA-13",
+                "D21-BA-14",
+                "D21-BA-15",
+                "D21-BA-16",
+                "D21-BA-17",
+                "D21-BA-18",
+                "D21-BA-19",
+                "D21-BA-20",
+                "D21-BA-21",
+                "D21-BA-22",
+                "D21-BA-23",
+                "D21-BA-24"
+              ],
+              "field_matrix": "2026-12-29-run-21-aviation-certification-field-gap-matrix.json",
+              "family_review": "2026-12-29-run-21-aviation-certification-requirements-crosswalk.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "D21-UKA-01",
+            "D21-UKA-02",
+            "D21-UKA-03",
+            "D21-UKA-04",
+            "D21-UKA-05",
+            "D21-UKA-06",
+            "D21-UKA-07",
+            "D21-UKA-08",
+            "D21-UKA-09",
+            "D21-UKA-10",
+            "D21-UKA-11",
+            "D21-UKA-12",
+            "D21-UKA-13"
+          ],
+          "artifacts": [
+            "2026-12-29-run-21-aviation-certification-authority-manifest.json",
+            "2026-12-29-run-21-aviation-certification-ba-atom-worklist.json",
+            "2026-12-29-run-21-aviation-certification-ba-observations.json",
+            "2026-12-29-run-21-aviation-certification-capture-attempt-ledger.json",
+            "2026-12-29-run-21-aviation-certification-deduplicated-delta.json",
+            "2026-12-29-run-21-aviation-certification-economic-handoff.json",
+            "2026-12-29-run-21-aviation-certification-ezj-atom-worklist.json",
+            "2026-12-29-run-21-aviation-certification-ezj-observations.json",
+            "2026-12-29-run-21-aviation-certification-field-gap-matrix.json",
+            "2026-12-29-run-21-aviation-certification-handover.md",
+            "2026-12-29-run-21-aviation-certification-requirements-crosswalk.json",
+            "2026-12-29-run-21-aviation-certification-retained-claim-pointers.json",
+            "2026-12-29-run-21-aviation-certification-retained-inventory.json",
+            "2026-12-29-run-21-aviation-certification-retained-source-pairs.json",
+            "2026-12-29-run-21-aviation-certification-source-manifest.json",
+            "2026-12-29-run-21-aviation-certification-typed-review-index.json",
+            "2026-12-29-run-21-aviation-certification-uka-atom-worklist.json",
+            "2026-12-29-run-21-aviation-certification-uka-observations.json",
+            "2026-12-29-run-21-aviation-certification-handover.md"
+          ],
+          "next": "02:00 Europe/London Central Government scheduled hourly opportunity: recheck exact #809 head, main, current #829 and prior run status; select Defra/HMRC or next existing material evidence-rich profile per actual register; pursue exact source/role/project remaining obligations, including public body remit/accountability and programme/contract/service evidence. Aviation carry legal BA holds, easyJet current Source/ownership/contract gaps and unresolved industry role/population into 07:00. No deployment/integration.",
+          "held_ids": [
+            "D21-BA-23"
+          ],
+          "revalidation_ids": [
+            "D21-EZJ-09"
+          ],
+          "mixed_ids": [
+            "D21-EZJ-01",
+            "D21-EZJ-02",
+            "D21-EZJ-03",
+            "D21-EZJ-04",
+            "D21-EZJ-05",
+            "D21-EZJ-07",
+            "D21-EZJ-08",
+            "D21-EZJ-16",
+            "D21-BA-03",
+            "D21-BA-04",
+            "D21-BA-05"
+          ],
+          "shared_scope_rule": "CAA operator rows linked in industry and enterprise gap worklists only once. Distinct UK geographic airport vs reporting airlines vs corporate scope. BA legal/statutory and confidential interims remain held; exact H1 easyJet retained existing approved use only. No profile count increase, no new admitted intelligence."
         }
       ]
     }
@@ -5729,9 +5993,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 20,
+  "run_index": 21,
   "latest_verified_main": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
-  "branch_expected_parent": "b2454945daf32c8cabd7b5c7669a8d857847a8c1",
+  "branch_expected_parent": "0a54e680ca435b2effe69489fb411c1410286894",
   "run_history": [
     {
       "run_index": 1,
@@ -5969,6 +6233,19 @@
       "prior_run_status": "Previous 22:00 opportunity completed 22:21:31 UTC. Current 00:00 only in progress at start; expected-head lease and exact path scope required upon publication; no scheduler completion inferred.",
       "capture_ledger": "2026-12-29-run-20-banking-certification-capture-attempt-ledger.json",
       "allocation_index": 0
+    },
+    {
+      "run_index": 21,
+      "date": "2026-12-29",
+      "wave": 7,
+      "kind": "01:00 scheduled hourly opportunity; Aviation certification-led depth easyJet/BA plus distinct industry official activity/SAF statistical evidence",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "0a54e680ca435b2effe69489fb411c1410286894",
+      "main_verified": "a9edb3a25fa95bd1afd7779a679ab1d364bfb196",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "Previous 00:00 opportunity completed 00:28:30.187155 UTC. Current 01:00 only in progress at start; no scheduler completion inferred. Exact expected-head lease required before ref update.",
+      "capture_ledger": "2026-12-29-run-21-aviation-certification-capture-attempt-ledger.json",
+      "allocation_index": 1
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -6026,7 +6303,17 @@
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
         "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
         "collision": "none exposed at start",
-        "retained_candidate_depth": "existing Lloyds and NatWest, no certification"
+        "retained_candidate_depth": "existing Lloyds and NatWest, no certification",
+        "scheduler_status_followup": "completed; previous run record completion 29 Dec 00:28:30.187155 UTC verified before current run"
+      },
+      {
+        "scheduled_for": "2026-12-29T01:00:00+00:00",
+        "allocated_sector": "Commercial Aviation",
+        "research_run_index": 21,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start",
+        "retained_candidate_depth": "existing easyJet and British Airways plus separate UKA role obligations; no certification"
       }
     ],
     "table": [
@@ -6043,12 +6330,12 @@
       {
         "industry": "Commercial Aviation",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 0,
-        "candidate_delivered_in_slot": 0,
+        "planned_due_as_of_current_slot": 1,
+        "candidate_delivered_in_slot": 1,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 20
+        "future_planned": 19
       },
       {
         "industry": "Central Government",

@@ -1,0 +1,66 @@
+{
+  "scope": "Wave7 / Run21, 29 Dec 2026 01:00 Europe/London scheduled Commercial Aviation hourly opportunity. Research candidates only; no new source admission, model, served, canonical, maturity or certification.",
+  "retained_P61": {
+    "series": "Wave2/P6.1 existing UK SIC2007 WGDP H51 1.8, H52 12.4, H 36.1 per 1000 total output weight; 2024 vintage 15 Oct 2026. Not GVA £m. Distinguish prior release vintage. No new ONS source/series, no query-bearing workbook access.",
+    "role_crosswalk": {
+      "source": "Wave02 aviation-economic-candidates.json; Run08/09/10 economics handoffs; accepted P6 taxonomy and P61 evidence on exact main",
+      "role_rows": [
+        {
+          "role": "Passenger/freight air operator",
+          "statistical_host": "H51",
+          "examples": "easyJet airline, BA, Ryanair, Virgin Atlantic, Jet2 airline (not holidays)"
+        },
+        {
+          "role": "Airport, air navigation, ground handling, cargo support",
+          "statistical_host": "H52.23 can include airport/ATC and related services; H52 across all transport modes; no H52 allocation",
+          "examples": "Heathrow, Gatwick, Stansted, Luton, MAG, NATS, Menzies service roles; enterprise legal entity SIC not asserted"
+        },
+        {
+          "role": "Aircraft/engine design, manufacture and repair",
+          "statistical_host": "C30.3 manufacture; C33.16 repair and maintenance, with activity-specific handling",
+          "examples": "Rolls-Royce Civil Aero; Airbus/Boeing role; Lufthansa Technik UK and STS repair"
+        },
+        {
+          "role": "Tour operation, travel and brokerage",
+          "statistical_host": "N79 where applicable; brokerage classification verify separately",
+          "examples": "easyJet holidays, Jet2 holidays, Virgin Holidays; Air Charter Service brokerage/courier distinct; not assigned a SIC without evidence"
+        },
+        {
+          "role": "Fuel, utilities, leasing, finance and technology",
+          "statistical_host": "G/D/K/N/J and other hosts depending on actual activity",
+          "examples": "Fuel provider, aircraft lessor, travel distribution, data and digital suppliers; do not add full entity revenue or GVA"
+        },
+        {
+          "role": "Regulation and policy",
+          "statistical_host": "Regulatory remit; confirm institutional/official classification separately",
+          "examples": "CAA, DfT and Planning Inspectorate; no GVA assignment solely from role"
+        }
+      ],
+      "retained_weight_vintage": "2024 output weights, 15 Oct 2026 revised; H51 1.8 per 1000, H52 12.4 (all transport support), H 36.1; old vintage separate; candidate/not admitted, not GVA level, no enterprise allocation",
+      "hold": "Query-bearing SUT workbook unchanged"
+    }
+  },
+  "industry_claim_refs": [
+    "D21-UKA-01",
+    "D21-UKA-02",
+    "D21-UKA-03",
+    "D21-UKA-04",
+    "D21-UKA-05",
+    "D21-UKA-06",
+    "D21-UKA-07",
+    "D21-UKA-08",
+    "D21-UKA-09",
+    "D21-UKA-10",
+    "D21-UKA-11",
+    "D21-UKA-12",
+    "D21-UKA-13"
+  ],
+  "partitions": [
+    "UK airport reporting terminal/transit, aircraft movement and freight tonnes: UK facility scope (excluding separately reported non-UK locations), independent of airline UK reporting-operator network; passenger counts not unique travellers, cargo double handling possible; no UK GVA. Annual, rolling, monthly windows separate.",
+    "CAA airline operator stage-flight, seats-km, cargo and own-aircraft in-service, UK licensed/reporting scope rather than UK geographic output. UKA-08–11 BA legal and easyJet UK Ltd rows cannot silently rebase IAG/Group results.",
+    "easyJet FY24–FY26 audited annual group/airline/holidays segment, eliminations, fiscal September, statutory vs headline; country-of-origin disclosed revenue not UK GVA. Separate H1; capacity figures alternate precision.",
+    "BA IAG operating-company GBP CY FY23 restated management, FY24/FY25 and Q3 FY26; separate statutory BA FY23–24 legal accounts, Holidays transfer and residual; held legal FY25/interim not replaced by IAG.",
+    "SAF DfT mandated UK fuel-supplier reporting/certification, two different states with cutoff, distinct from airline fuel costs or direct carrier emissions; do not turn fuel volume or certificates into industry GVA."
+  ],
+  "blockers": "H52.23 only a possible activity host for airport/ATC/handling; C30.3/C33.16 and N79 etc separate real activity, no assigning entire group or H52. Existing ONS workbook and GSI legal holds. Source owner, economist/canonical/legal identity and actual compatible allocation all pending. No P6.1/P6.2 changes."
+}
