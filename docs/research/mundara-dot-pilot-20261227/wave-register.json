@@ -5030,7 +5030,186 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_46": 68
+    "deep_partial_candidates_after_run_46": 68,
+    "wave7_run47": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 48,
+      "new_or_materially_extended_groups": 47,
+      "wholly_new_or_revised_groups": 44,
+      "mixed_incremental_revalidation_groups": 3,
+      "candidate_groups_with_explicit_held_conflicts": 0,
+      "research_inference_recommendation_group_count": 1,
+      "enterprise_new_or_materially_extended_groups": 32,
+      "industry_new_or_materially_extended_groups": 15,
+      "new_groups_by_strand": {
+        "NG": 16,
+        "SSE": 16,
+        "UKE": 15
+      },
+      "revalidation_only_groups": 1,
+      "held_only_groups": 0,
+      "source_manifest": {
+        "exact_original_pairs": 41,
+        "evidence_linked_pairs": 40,
+        "prior_energy_exact_pairs": 4,
+        "not_in_reconciled_energy_pair_index": 37,
+        "same_literal_url_changed_digest_pairs": 0,
+        "bundled_current_pairs_not_proof_of_eligibility": 0,
+        "held_or_unresolved_source_aliases": 0,
+        "explicit_strand_hold_rows": 47,
+        "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+        "capture_only_exact_retained_pairs": 6,
+        "failed_capture_attempts": 9,
+        "held_before_request_count": 0,
+        "excluded_held_discovery_response_count": 1,
+        "redirect_only_count": 1,
+        "discovery_only_not_relied_on_count": 26
+      },
+      "capture_ledger_rows": 80,
+      "retained_inventory": {
+        "verified_exact_repository_paths": 470,
+        "verified_by_ref": {
+          "04b4a1768890c6d960af77c7a19c9c919ec271ce": 13,
+          "be6934c40419dead5d3e1a200466a18c2492dbf1": 246,
+          "53ef6592dd6f3b4abeb6298de02d304741cea96d": 2,
+          "470c6e4703ede67eb62cbce66555e01192e802e0": 2,
+          "94c7b23520924834997fd42d5d3a9761290f25c5": 2,
+          "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 201,
+          "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 3,
+          "28984894914c89dbdaa54def3035f57546093b80": 1
+        },
+        "verified_all_prior_energy_artifact_paths": 124,
+        "prior_R41_reverified_paths": 407,
+        "prior_R41_exact_member_assembly_verified": true,
+        "prior_R41_initial_pairs_reported": 542,
+        "prior_R41_initial_pairs_nonheld": 540,
+        "prior_R41_initial_pairs_held": 2,
+        "prior_R41_manifest_source_records": 50,
+        "prior_R41_manifest_match_to_old_exact_pairs": 1,
+        "prior_R41_manifest_increment_vs_old_pair_set": 49,
+        "prior_R41_manifest_pair_held": 0,
+        "prior_R41_clean_pairs_increment": 49,
+        "prior_R41_attempt_rows": 59,
+        "prior_R41_attempt_dispositions": {
+          "200_not_manifested": 8,
+          "linked_manifest_clean": 50,
+          "failed_or_unverified_no_digest": 1
+        },
+        "retained_exact_revision_pair_count": 589,
+        "retained_source_trace_occurrences": 1836,
+        "retained_pair_lifecycle_counts": {
+          "not_listed": 572,
+          "current": 17
+        },
+        "current_bundled_all_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "same_literal_url_with_other_digests_pairs": 26,
+        "same_digest_other_literal_urls_pairs": 4,
+        "held_locator_trace_rows": 243,
+        "failed_response_trace_rows": 78,
+        "failed_response_distinct_digest_keys": 64,
+        "incomplete_source_locator_traces": 44,
+        "prior_group_records_by_run": {
+          "4": 66,
+          "12": 100,
+          "13": 139,
+          "14": 137,
+          "23": 60,
+          "29": 51,
+          "35": 48,
+          "41": 48
+        },
+        "prior_group_records_total": 649,
+        "prior_group_records_Run41": 48,
+        "distinct_prior_group_ids": 649,
+        "prior_R41_typed_metric_pointers": 529,
+        "prior_R41_field_rows": 14,
+        "prior_R41_requirement_rows": 252,
+        "prior_R41_native_requirement_rows": 116,
+        "prior_R41_industry_requirement_rows": 24,
+        "prior_historical_field_rows": 42,
+        "historical_alias_resolution_counts": {
+          "clean": 961,
+          "ambiguous/held": 70,
+          "unresolved/non-exact": 2
+        },
+        "historical_unresolved_group_source_refs": 72,
+        "cross_sector_group_search_counts_run42_46": {
+          "42": 50,
+          "43": 38,
+          "44": 42,
+          "45": 42,
+          "46": 46
+        },
+        "cross_sector_exact_pair_search_counts_run42_46": {
+          "42": 45,
+          "43": 55,
+          "44": 41,
+          "45": 43,
+          "46": 36
+        },
+        "cross_sector_related_context_group_rows": 5,
+        "cross_sector_lexical_false_positive_group_rows": 0,
+        "cross_sector_related_original_revision_rows": 10,
+        "main_P70_profile_reconciliation_rows": 21,
+        "main_P70_energy_candidate_reconciliation_rows": 66,
+        "prior_claim_and_relationship_trace_pointers": 1069,
+        "live_eligibility_verified": 0,
+        "new_claims_admitted": 0,
+        "new_source_captures_this_strand": 0,
+        "quarantined_prior_pairs": 2,
+        "R41_manifest_unlinked_originals": 6
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "total_planning_rows_including_role_obligations": 150,
+      "native_worklist_rows": {
+        "NG": 58,
+        "SSE": 58
+      },
+      "typed_distinct_candidate_pointers_not_denominator": 407,
+      "typed_index_counts": {
+        "NG": {
+          "new_revised_or_mixed_candidate": 16,
+          "group_records": 16,
+          "new_or_revised_groups_without_mixed_label": 16,
+          "distinct_local_metric_pointers": 228,
+          "metric_candidate_review": 228
+        },
+        "SSE": {
+          "new_revised_or_mixed_candidate": 16,
+          "group_records": 17,
+          "new_or_revised_groups_without_mixed_label": 13,
+          "mixed_extension_groups": 3,
+          "distinct_local_metric_pointers": 137,
+          "metric_retained_or_revalidation": 19,
+          "metric_candidate_review": 118,
+          "revalidation_only": 1
+        },
+        "UKE": {
+          "new_revised_or_mixed_candidate": 15,
+          "group_records": 15,
+          "new_or_revised_groups_without_mixed_label": 15,
+          "distinct_local_metric_pointers": 42,
+          "metric_candidate_review": 42,
+          "metric_candidate_derived": 9
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_47": 68
   },
   "waves": [
     {
@@ -16781,6 +16960,293 @@
           ],
           "next": "03:00 Energy & Utilities: reread exact main/head/register/calibration/scheduler; bounded existing profiles. Government returns 08:00: resolve Defra ALB accounting/control and latest interim, HMRC Large Business compliance scope/history and R&D denominator/assurance, ombudsman complaint stage/CSV discrepancies and exact lifecycle; carry prior NISTA/grants gaps forward; seek independent Source/binding/model/served review.",
           "shared_scope_rule": "Separate central/devolved/local, department/group/accounting entity, statutory functions, agency delivery, recipients, overseers, suppliers, programme and funding roles; no GVA or SIC assignment from group accounts, grants, tax, public expenditure, claims or portfolio costs. Existing Source holds and blueprint validation unchanged."
+        },
+        {
+          "run_index": 47,
+          "date": "2026-12-30",
+          "industry": "Energy & Utilities",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 48,
+            "new_or_materially_extended_groups": 47,
+            "wholly_new_or_revised_groups": 44,
+            "mixed_incremental_revalidation_groups": 3,
+            "candidate_groups_with_explicit_held_conflicts": 0,
+            "research_inference_recommendation_group_count": 1,
+            "enterprise_new_or_materially_extended_groups": 32,
+            "industry_new_or_materially_extended_groups": 15,
+            "new_groups_by_strand": {
+              "NG": 16,
+              "SSE": 16,
+              "UKE": 15
+            },
+            "revalidation_only_groups": 1,
+            "held_only_groups": 0,
+            "source_manifest": {
+              "exact_original_pairs": 41,
+              "evidence_linked_pairs": 40,
+              "prior_energy_exact_pairs": 4,
+              "not_in_reconciled_energy_pair_index": 37,
+              "same_literal_url_changed_digest_pairs": 0,
+              "bundled_current_pairs_not_proof_of_eligibility": 0,
+              "held_or_unresolved_source_aliases": 0,
+              "explicit_strand_hold_rows": 47,
+              "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+              "capture_only_exact_retained_pairs": 6,
+              "failed_capture_attempts": 9,
+              "held_before_request_count": 0,
+              "excluded_held_discovery_response_count": 1,
+              "redirect_only_count": 1,
+              "discovery_only_not_relied_on_count": 26
+            },
+            "capture_ledger_rows": 80,
+            "retained_inventory": {
+              "verified_exact_repository_paths": 470,
+              "verified_by_ref": {
+                "04b4a1768890c6d960af77c7a19c9c919ec271ce": 13,
+                "be6934c40419dead5d3e1a200466a18c2492dbf1": 246,
+                "53ef6592dd6f3b4abeb6298de02d304741cea96d": 2,
+                "470c6e4703ede67eb62cbce66555e01192e802e0": 2,
+                "94c7b23520924834997fd42d5d3a9761290f25c5": 2,
+                "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 201,
+                "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 3,
+                "28984894914c89dbdaa54def3035f57546093b80": 1
+              },
+              "verified_all_prior_energy_artifact_paths": 124,
+              "prior_R41_reverified_paths": 407,
+              "prior_R41_exact_member_assembly_verified": true,
+              "prior_R41_initial_pairs_reported": 542,
+              "prior_R41_initial_pairs_nonheld": 540,
+              "prior_R41_initial_pairs_held": 2,
+              "prior_R41_manifest_source_records": 50,
+              "prior_R41_manifest_match_to_old_exact_pairs": 1,
+              "prior_R41_manifest_increment_vs_old_pair_set": 49,
+              "prior_R41_manifest_pair_held": 0,
+              "prior_R41_clean_pairs_increment": 49,
+              "prior_R41_attempt_rows": 59,
+              "prior_R41_attempt_dispositions": {
+                "200_not_manifested": 8,
+                "linked_manifest_clean": 50,
+                "failed_or_unverified_no_digest": 1
+              },
+              "retained_exact_revision_pair_count": 589,
+              "retained_source_trace_occurrences": 1836,
+              "retained_pair_lifecycle_counts": {
+                "not_listed": 572,
+                "current": 17
+              },
+              "current_bundled_all_source_lifecycle_counts": {
+                "current": 301,
+                "superseded": 3
+              },
+              "same_literal_url_with_other_digests_pairs": 26,
+              "same_digest_other_literal_urls_pairs": 4,
+              "held_locator_trace_rows": 243,
+              "failed_response_trace_rows": 78,
+              "failed_response_distinct_digest_keys": 64,
+              "incomplete_source_locator_traces": 44,
+              "prior_group_records_by_run": {
+                "4": 66,
+                "12": 100,
+                "13": 139,
+                "14": 137,
+                "23": 60,
+                "29": 51,
+                "35": 48,
+                "41": 48
+              },
+              "prior_group_records_total": 649,
+              "prior_group_records_Run41": 48,
+              "distinct_prior_group_ids": 649,
+              "prior_R41_typed_metric_pointers": 529,
+              "prior_R41_field_rows": 14,
+              "prior_R41_requirement_rows": 252,
+              "prior_R41_native_requirement_rows": 116,
+              "prior_R41_industry_requirement_rows": 24,
+              "prior_historical_field_rows": 42,
+              "historical_alias_resolution_counts": {
+                "clean": 961,
+                "ambiguous/held": 70,
+                "unresolved/non-exact": 2
+              },
+              "historical_unresolved_group_source_refs": 72,
+              "cross_sector_group_search_counts_run42_46": {
+                "42": 50,
+                "43": 38,
+                "44": 42,
+                "45": 42,
+                "46": 46
+              },
+              "cross_sector_exact_pair_search_counts_run42_46": {
+                "42": 45,
+                "43": 55,
+                "44": 41,
+                "45": 43,
+                "46": 36
+              },
+              "cross_sector_related_context_group_rows": 5,
+              "cross_sector_lexical_false_positive_group_rows": 0,
+              "cross_sector_related_original_revision_rows": 10,
+              "main_P70_profile_reconciliation_rows": 21,
+              "main_P70_energy_candidate_reconciliation_rows": 66,
+              "prior_claim_and_relationship_trace_pointers": 1069,
+              "live_eligibility_verified": 0,
+              "new_claims_admitted": 0,
+              "new_source_captures_this_strand": 0,
+              "quarantined_prior_pairs": 2,
+              "R41_manifest_unlinked_originals": 6
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "additional_role_requirement_rows": 14,
+            "total_planning_rows_including_role_obligations": 150,
+            "native_worklist_rows": {
+              "NG": 58,
+              "SSE": 58
+            },
+            "typed_distinct_candidate_pointers_not_denominator": 407,
+            "typed_index_counts": {
+              "NG": {
+                "new_revised_or_mixed_candidate": 16,
+                "group_records": 16,
+                "new_or_revised_groups_without_mixed_label": 16,
+                "distinct_local_metric_pointers": 228,
+                "metric_candidate_review": 228
+              },
+              "SSE": {
+                "new_revised_or_mixed_candidate": 16,
+                "group_records": 17,
+                "new_or_revised_groups_without_mixed_label": 13,
+                "mixed_extension_groups": 3,
+                "distinct_local_metric_pointers": 137,
+                "metric_retained_or_revalidation": 19,
+                "metric_candidate_review": 118,
+                "revalidation_only": 1
+              },
+              "UKE": {
+                "new_revised_or_mixed_candidate": 15,
+                "group_records": 15,
+                "new_or_revised_groups_without_mixed_label": 15,
+                "distinct_local_metric_pointers": 42,
+                "metric_candidate_review": 42,
+                "metric_candidate_derived": 9
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "National Grid",
+              "existing_route_suffix": "/mundara/uk/energy/national-grid",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R47-NG-01",
+                "R47-NG-02",
+                "R47-NG-03",
+                "R47-NG-04",
+                "R47-NG-05",
+                "R47-NG-06",
+                "R47-NG-07",
+                "R47-NG-08",
+                "R47-NG-09",
+                "R47-NG-10",
+                "R47-NG-11",
+                "R47-NG-12",
+                "R47-NG-13",
+                "R47-NG-14",
+                "R47-NG-15",
+                "R47-NG-16"
+              ],
+              "field_matrix": "2026-12-30-run-47-energy-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-47-energy-certification-requirements-and-field-gap-matrix.json"
+            },
+            {
+              "name": "SSE",
+              "existing_route_suffix": "/mundara/uk/energy/sse",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R47-SSE-01",
+                "R47-SSE-02",
+                "R47-SSE-03",
+                "R47-SSE-04",
+                "R47-SSE-05",
+                "R47-SSE-06",
+                "R47-SSE-07",
+                "R47-SSE-08",
+                "R47-SSE-09",
+                "R47-SSE-10",
+                "R47-SSE-11",
+                "R47-SSE-12",
+                "R47-SSE-13",
+                "R47-SSE-14",
+                "R47-SSE-15",
+                "R47-SSE-16",
+                "R47-SSE-17"
+              ],
+              "field_matrix": "2026-12-30-run-47-energy-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-47-energy-certification-requirements-and-field-gap-matrix.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R47-UKE-01",
+            "R47-UKE-02",
+            "R47-UKE-03",
+            "R47-UKE-04",
+            "R47-UKE-05",
+            "R47-UKE-06",
+            "R47-UKE-07",
+            "R47-UKE-08",
+            "R47-UKE-09",
+            "R47-UKE-10",
+            "R47-UKE-11",
+            "R47-UKE-12",
+            "R47-UKE-13",
+            "R47-UKE-14",
+            "R47-UKE-15"
+          ],
+          "held_ids": [],
+          "revalidation_ids": [
+            "R47-SSE-17"
+          ],
+          "artifacts": [
+            "2026-12-30-run-47-energy-certification-national-grid-observations.json",
+            "2026-12-30-run-47-energy-certification-sse-observations.json",
+            "2026-12-30-run-47-energy-certification-industry-observations.json",
+            "2026-12-30-run-47-energy-certification-retained-exact-revision-pairs-01.json",
+            "2026-12-30-run-47-energy-certification-retained-exact-revision-pairs-02.json",
+            "2026-12-30-run-47-energy-certification-retained-exact-revision-pairs-03.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-group-index-01.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-group-index-02.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-group-index-03.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-R29-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-R41-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-Run41-requirement-pointers-01.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-Run29-requirement-pointers-01.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-R35-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-47-energy-certification-retained-prior-Run35-requirement-pointers-01.json",
+            "2026-12-30-run-47-energy-certification-retained-inventory.json",
+            "2026-12-30-run-47-energy-certification-authority-manifest.json",
+            "2026-12-30-run-47-energy-certification-source-manifest.json",
+            "2026-12-30-run-47-energy-certification-deduplicated-delta.json",
+            "2026-12-30-run-47-energy-certification-requirements-and-field-gap-matrix.json",
+            "2026-12-30-run-47-energy-certification-economic-experience-handoff.json",
+            "2026-12-30-run-47-energy-certification-candidate-QA.json",
+            "2026-12-30-run-47-energy-certification-handover.md"
+          ],
+          "next": "04:00 Technology: reread exact main, head/register, scheduler and #829 proposals. Energy returns 09:00 on 30 December; carry unresolved licensee perimeter, currentness, named counterparty and comparable period gaps, and exact heat-network census/admission/role mapping.",
+          "shared_scope_rule": "Separate group/licensee/regulated/merchant roles and heat generation/recovery, operation, heat supply, ancillary roles, geography and official SIC. No GVA, current census or contract inference from regulatory amounts, notifications or grants."
         }
       ]
     }
@@ -16789,9 +17255,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 46,
+  "run_index": 47,
   "latest_verified_main": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
-  "branch_expected_parent": "909e08d499ce0fd1735d22cc4a32e0d7a76da3a5",
+  "branch_expected_parent": "be6934c40419dead5d3e1a200466a18c2492dbf1",
   "run_history": [
     {
       "run_index": 1,
@@ -17369,6 +17835,19 @@
       "prior_run_status": "Previous 01:00 completed 01:16:39.213007 UTC. Current 02:00 in progress at start; no collision exposed; exact head lease required.",
       "capture_ledger": "2026-12-30-run-46-government-certification-source-manifest.json",
       "allocation_index": 26
+    },
+    {
+      "run_index": 47,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "03:00 Energy & Utilities certification-led National Grid and SSE plus heat-network role/consumer/registry/zoning research",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "be6934c40419dead5d3e1a200466a18c2492dbf1",
+      "main_verified": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; complete tree verification required",
+      "prior_run_status": "Previous 02:00 completed 02:13:11.157965 UTC. Current 03:00 in progress at start; no collision exposed; exact head lease required.",
+      "capture_ledger": "2026-12-30-run-47-energy-certification-source-manifest.json",
+      "allocation_index": 27
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -17660,9 +18139,18 @@
         "allocated_sector": "Central Government",
         "research_run_index": 46,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T02:13:11.157965+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing Defra and HMRC; separate industry scope, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-30T03:00:00+00:00",
+        "allocated_sector": "Energy & Utilities",
+        "research_run_index": 47,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing National Grid and SSE; separate industry scope, no certificate"
       }
     ],
     "table": [
@@ -17699,12 +18187,12 @@
       {
         "industry": "Energy & Utilities",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 4,
-        "candidate_delivered_in_slot": 4,
+        "planned_due_as_of_current_slot": 5,
+        "candidate_delivered_in_slot": 5,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 16
+        "future_planned": 15
       },
       {
         "industry": "Technology",
