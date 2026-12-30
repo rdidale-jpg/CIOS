@@ -1,0 +1,24 @@
+name: Groe LI-7 controlled independent review
+on:
+  workflow_dispatch:
+    inputs:
+      deliver:
+        description: Deliver exact verified group (requires separately approved live trust and Source authority)
+        type: boolean
+        default: false
+      proposal:
+        description: Submit exact standing-policy proposal rather than first append
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  review:
+    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main'
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d
+    with:
+      deliver: ${{ inputs.deliver }}
+      proposal: ${{ inputs.proposal }}
+    secrets:
+      operator_scope: ${{ secrets.GROE_LI7_OPERATOR_SCOPE }}
