@@ -28,6 +28,10 @@ CUTS = {
 }
 
 def predecessor(path, current):
+    # Exact additive proof-only successor; the predecessor LI-6 pin and
+    # all historical bytes, cuts and comparison requirements remain intact.
+    from .groe_workload_handshake_evolution import predecessor as handshake_predecessor
+    current=handshake_predecessor(path,current)
     cut = CUTS.get(path)
     if cut is None or sha256(current).hexdigest() != cut[0]:
         return current

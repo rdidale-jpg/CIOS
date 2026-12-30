@@ -8,7 +8,7 @@ MAX_BODY = 20000
 SUBJECT = "repo:rdidale-jpg/CIOS:ref:refs/heads/main"
 # This is a proof-only pin, separate from production trust and Source decisions.
 # The exact reviewed immutable reusable workflow is pinned in its successor commit.
-REVIEWER_SHA = "UNCONFIGURED"
+REVIEWER_SHA = "9b385ea591ee714f3185c8e5fa8591f49d283904"
 DENIED = {"status": "identity_hold", "production_authority": False, "canonical_mutations": 0}
 _LOCK = Lock()
 
