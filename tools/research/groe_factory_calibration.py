@@ -105,9 +105,14 @@ def _line_input(line):
 
 def airline_comparison():
     """Do not turn easyJet's segment facts into a BA or sector comparison."""
-    key = "aviation-airline-revenue-cohort-v1"
     rows = evidence.published_evidence_many(("easyjet", "british-airways"))
-    own = [r for r in rows["easyjet"] if r["id"] == "li1-ezj-airline-revenue-mix"]
+    return airline_from_owner_rows(rows["easyjet"])
+
+
+def airline_from_owner_rows(rows):
+    """Use the same exact, already selected public rows as the twin view proof."""
+    key = "aviation-airline-revenue-cohort-v1"
+    own = [r for r in rows if r["id"] == "li1-ezj-airline-revenue-mix"]
     if len(own) != 1:
         return receipt(key, [], None, status="hold", reason="Eligible exact easyJet source revision unavailable")
     row = own[0]
