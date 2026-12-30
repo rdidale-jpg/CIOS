@@ -114,7 +114,7 @@ def load_group(checkpoint,path,expected_blob,manifest_path,expected_manifest_blo
     return matches[0],json.loads(source)
 
 
-def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_axes,review_confidence):
+def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_axes,review_confidence,source_labels=None):
     """Build only exact, complete, typed archive; actual independent review still required."""
     result=assess_group(row,manifest)
     if result['status']!='structurally_prepared_unsigned':return result,None
@@ -125,6 +125,11 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
     axes={tuple(a) for a in allowed_axes}
     if any((a['scope'],a['metric'],a['basis'],'actual',a['currency']) not in axes for a in result['atoms']):
         return {'status':'hold_complete_group','reasons':['unapproved_semantic_axis'],'metric_count':result['metric_count']},None
+    if source_labels is not None:
+        if (not isinstance(source_labels,dict) or set(source_labels)!={a['metric'] for a in result['atoms']}
+                or not all(isinstance(v,str) and 0<len(v)<=120 and v.strip()==v
+                           and not any(ord(c)<32 for c in v) for v in source_labels.values())):
+            raise ValueError('Exact independently reviewed original labels required')
     # Stable statement and identity, do not copy original issuer text or use
     # caller-provided candidate IDs. No inferred/calculated value is admitted.
     records=[];claims=[];group_hash=h(row);owner=scope['enterprise_id']
@@ -137,7 +142,7 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
         fingerprint=stable_observation_fingerprint(owner,'financial_metric_reported',statement,attr,end)
         oid=stable_observation_id(fingerprint)
         lineage=dict(dot_checkpoint=checkpoint,dot_file=path,dot_group_id=row['id'],dot_group_sha256=group_hash,
-            source_url=a['url'],source_revision=a['revision'],source_locator=a['locator'],source_reported_label=a['metric'],
+            source_url=a['url'],source_revision=a['revision'],source_locator=a['locator'],source_reported_label=source_labels[a['metric']] if source_labels is not None else a['metric'],
             publisher=a['publisher'],published=a['published'],retrieved_at=a['retrieved'],scope=a['scope'],
             basis=a['basis'],period_start=start,period_end=end,measurement_state='actual')
         amount=Decimal(a['amount'])
