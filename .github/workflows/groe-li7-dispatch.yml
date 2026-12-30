@@ -10,15 +10,33 @@ on:
         description: Submit exact standing-policy proposal rather than first append
         type: boolean
         default: false
+      portfolio:
+        description: Use the independently reviewed six-sector catalogue (dry by default)
+        type: boolean
+        default: false
+      window:
+        description: Bounded fair delivery window (routing only; no authority)
+        type: number
+        default: 0
 permissions:
   contents: read
   id-token: write
 jobs:
   review:
-    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main'
+    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && !inputs.portfolio
     uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d
     with:
       deliver: ${{ inputs.deliver }}
       proposal: ${{ inputs.proposal }}
     secrets:
       operator_scope: ${{ secrets.GROE_LI7_OPERATOR_SCOPE }}
+  portfolio:
+    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && inputs.portfolio
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@ced6d46fcbc91e016387454904f7d0b4c2d3d02a
+    with:
+      portfolio: true
+      deliver: ${{ inputs.deliver }}
+      proposal: ${{ inputs.proposal }}
+      window: ${{ inputs.window }}
+    secrets:
+      portfolio_catalogue: ${{ secrets.GROE_LI8_OPERATOR_CATALOGUE }}
