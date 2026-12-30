@@ -5572,7 +5572,192 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_49": 68
+    "deep_partial_candidates_after_run_49": 68,
+    "wave7_run50": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 45,
+      "new_or_materially_extended_groups": 45,
+      "wholly_new_or_revised_groups": 40,
+      "mixed_incremental_revalidation_groups": 5,
+      "enterprise_new_or_materially_extended_groups": 28,
+      "industry_new_or_materially_extended_groups": 17,
+      "new_groups_by_strand": {
+        "LBG": 16,
+        "NWG": 12,
+        "UKB": 17
+      },
+      "revalidation_only_groups": 0,
+      "held_only_groups": 0,
+      "source_manifest": {
+        "exact_original_pairs": 46,
+        "historical_reference_only_pairs": 1,
+        "evidence_linked_pairs": 43,
+        "prior_banking_exact_pairs": 7,
+        "not_in_reconciled_banking_pair_index": 39,
+        "same_literal_url_changed_digest_pairs": 0,
+        "bundled_current_pairs_not_proof_of_eligibility": 0,
+        "held_or_unresolved_source_aliases": 0,
+        "explicit_strand_hold_rows": 69,
+        "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+        "capture_only_exact_retained_pairs": 7,
+        "failed_capture_attempts": 2,
+        "rejected_batch_unverified_locator_count": 8,
+        "held_before_request_count": 2,
+        "excluded_held_discovery_response_count": 0
+      },
+      "capture_ledger_rows": 59,
+      "retained_inventory": {
+        "verified_exact_repository_paths": 358,
+        "verified_by_ref": {
+          "704de80fdd9b575861d8c9082aec12f9d379fbe6": 244,
+          "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 97,
+          "04b4a1768890c6d960af77c7a19c9c919ec271ce": 11,
+          "17f00368d0ecf9acaf9357c6e1a3293823ac0d3b": 2,
+          "86da096fff824158268eb78283a541554d7e3eef": 2,
+          "cbfdbcd9140f7d5f9cfe40f19cb164be6d7b5d86": 2
+        },
+        "verified_all_prior_banking_artifact_paths": 95,
+        "prior_R44_reverified_paths": 307,
+        "prior_R44_exact_member_assembly_verified": true,
+        "prior_R44_initial_pairs_reported": 575,
+        "prior_R44_initial_pairs_nonheld": 575,
+        "prior_R44_initial_pairs_held": 0,
+        "prior_R44_manifest_source_records": 41,
+        "prior_R44_manifest_match_to_old_exact_pairs": 0,
+        "prior_R44_manifest_increment_vs_old_pair_set": 41,
+        "prior_R44_manifest_pair_held": 0,
+        "prior_R44_clean_pairs_increment": 41,
+        "prior_R44_attempt_rows": 70,
+        "prior_R44_attempt_dispositions": {
+          "200_not_manifested": 10,
+          "linked_manifest_clean": 41,
+          "failed_or_unverified_no_digest": 9,
+          "failed_response_digest": 4,
+          "held_discovery_or_maintenance": 5,
+          "held_before_request_no_http_attempt": 1
+        },
+        "retained_exact_revision_pair_count": 616,
+        "retained_source_trace_occurrences": 1249,
+        "retained_pair_lifecycle_counts": {
+          "not_listed": 589,
+          "current": 27
+        },
+        "current_bundled_all_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "same_literal_url_with_other_digests_pairs": 78,
+        "same_digest_other_literal_urls_pairs": 12,
+        "held_locator_trace_rows": 194,
+        "failed_response_trace_rows": 9,
+        "failed_response_distinct_digest_keys": 9,
+        "incomplete_source_locator_traces": 145,
+        "prior_group_records_by_run": {
+          "07": 35,
+          "09": 49,
+          "20": 59,
+          "26": 59,
+          "32": 51,
+          "38": 45,
+          "44": 42
+        },
+        "prior_group_records_total": 340,
+        "prior_group_records_Run44": 42,
+        "distinct_prior_group_ids": 340,
+        "prior_R44_typed_metric_pointers": 240,
+        "prior_R44_field_rows": 14,
+        "prior_R44_requirement_rows": 252,
+        "prior_R44_native_requirement_rows": 116,
+        "prior_R44_industry_requirement_rows": 24,
+        "prior_historical_field_rows": 42,
+        "historical_alias_resolution_counts": {
+          "clean": 585,
+          "ambiguous/held": 19,
+          "unresolved/non-exact": 2
+        },
+        "historical_unresolved_group_source_refs": 21,
+        "cross_sector_group_search_counts_run45_49": {
+          "45": 42,
+          "46": 46,
+          "47": 48,
+          "48": 51,
+          "49": 42
+        },
+        "cross_sector_exact_pair_search_counts_run45_49": {
+          "45": 43,
+          "46": 36,
+          "47": 41,
+          "48": 38,
+          "49": 43
+        },
+        "cross_sector_related_context_group_rows": 22,
+        "cross_sector_related_original_revision_rows": 39,
+        "main_banking_source_metadata_pointers": 69,
+        "main_banking_retained_atom_claim_pointers": 373,
+        "main_canonical_store_lineage_rows": 223,
+        "main_R3_entity_rows": 44,
+        "main_R3_payments_rows": 29,
+        "main_R3_findings_rows": 64,
+        "main_wave1_reconciliation_profile_rows": 13,
+        "live_eligibility_verified": 0,
+        "new_claims_admitted": 0,
+        "new_source_captures_this_strand": 0,
+        "quarantined_prior_pairs": 0,
+        "R44_manifest_unlinked_originals": 2,
+        "cross_sector_substantive_context_group_rows": 12,
+        "cross_sector_lexical_only_group_rows": 10,
+        "cross_sector_substantive_or_match_original_revision_rows": 19,
+        "cross_sector_lexical_only_original_revision_rows": 20,
+        "prior_group_records_Run38": 45
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "total_planning_rows_including_role_obligations": 150,
+      "native_worklist_rows": {
+        "LBG": 58,
+        "NWG": 58
+      },
+      "typed_distinct_candidate_pointers_not_denominator": 292,
+      "typed_index_counts": {
+        "LBG": {
+          "new_revised_or_mixed_candidate": 16,
+          "group_records": 16,
+          "new_or_revised_groups_without_mixed_label": 15,
+          "distinct_local_metric_pointers": 160,
+          "metric_candidate_review": 160,
+          "mixed_extension_groups": 1
+        },
+        "NWG": {
+          "new_revised_or_mixed_candidate": 12,
+          "group_records": 12,
+          "mixed_extension_groups": 4,
+          "distinct_local_metric_pointers": 36,
+          "metric_candidate_review": 36,
+          "new_or_revised_groups_without_mixed_label": 8
+        },
+        "UKB": {
+          "new_revised_or_mixed_candidate": 17,
+          "group_records": 17,
+          "new_or_revised_groups_without_mixed_label": 17,
+          "distinct_local_metric_pointers": 96,
+          "metric_candidate_review": 94,
+          "metric_held_incomplete": 2,
+          "metric_candidate_derived": 1
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_50": 68
   },
   "waves": [
     {
@@ -18180,6 +18365,292 @@
           ],
           "next": "30 December 06:00 Banking/wider Financial Services: re-read exact main, head/register, scheduler and calibration; prioritize existing evidence-rich unresolved fields after dedupe. Telecom returns 30 December 11:00: carry VodafoneThree legal/reporting perimeter, three comparable annual periods, case outcomes and actual control/integration evidence; CityFibre legal financial comparator and actual contract/payment/wholesale scope; confirm Ofcom register dated snapshot, status population, comparable historic periods and formal held sources.",
           "shared_scope_rule": "Separate operating role, parent/group/legal geography, brand, customer/service contract, programme and official SIC roles. No GVA, Source state change or canonical binding."
+        },
+        {
+          "run_index": 50,
+          "date": "2026-12-30",
+          "industry": "Banking/wider Financial Services",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 45,
+            "new_or_materially_extended_groups": 45,
+            "wholly_new_or_revised_groups": 40,
+            "mixed_incremental_revalidation_groups": 5,
+            "enterprise_new_or_materially_extended_groups": 28,
+            "industry_new_or_materially_extended_groups": 17,
+            "new_groups_by_strand": {
+              "LBG": 16,
+              "NWG": 12,
+              "UKB": 17
+            },
+            "revalidation_only_groups": 0,
+            "held_only_groups": 0,
+            "source_manifest": {
+              "exact_original_pairs": 46,
+              "historical_reference_only_pairs": 1,
+              "evidence_linked_pairs": 43,
+              "prior_banking_exact_pairs": 7,
+              "not_in_reconciled_banking_pair_index": 39,
+              "same_literal_url_changed_digest_pairs": 0,
+              "bundled_current_pairs_not_proof_of_eligibility": 0,
+              "held_or_unresolved_source_aliases": 0,
+              "explicit_strand_hold_rows": 69,
+              "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+              "capture_only_exact_retained_pairs": 7,
+              "failed_capture_attempts": 2,
+              "rejected_batch_unverified_locator_count": 8,
+              "held_before_request_count": 2,
+              "excluded_held_discovery_response_count": 0
+            },
+            "capture_ledger_rows": 59,
+            "retained_inventory": {
+              "verified_exact_repository_paths": 358,
+              "verified_by_ref": {
+                "704de80fdd9b575861d8c9082aec12f9d379fbe6": 244,
+                "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 97,
+                "04b4a1768890c6d960af77c7a19c9c919ec271ce": 11,
+                "17f00368d0ecf9acaf9357c6e1a3293823ac0d3b": 2,
+                "86da096fff824158268eb78283a541554d7e3eef": 2,
+                "cbfdbcd9140f7d5f9cfe40f19cb164be6d7b5d86": 2
+              },
+              "verified_all_prior_banking_artifact_paths": 95,
+              "prior_R44_reverified_paths": 307,
+              "prior_R44_exact_member_assembly_verified": true,
+              "prior_R44_initial_pairs_reported": 575,
+              "prior_R44_initial_pairs_nonheld": 575,
+              "prior_R44_initial_pairs_held": 0,
+              "prior_R44_manifest_source_records": 41,
+              "prior_R44_manifest_match_to_old_exact_pairs": 0,
+              "prior_R44_manifest_increment_vs_old_pair_set": 41,
+              "prior_R44_manifest_pair_held": 0,
+              "prior_R44_clean_pairs_increment": 41,
+              "prior_R44_attempt_rows": 70,
+              "prior_R44_attempt_dispositions": {
+                "200_not_manifested": 10,
+                "linked_manifest_clean": 41,
+                "failed_or_unverified_no_digest": 9,
+                "failed_response_digest": 4,
+                "held_discovery_or_maintenance": 5,
+                "held_before_request_no_http_attempt": 1
+              },
+              "retained_exact_revision_pair_count": 616,
+              "retained_source_trace_occurrences": 1249,
+              "retained_pair_lifecycle_counts": {
+                "not_listed": 589,
+                "current": 27
+              },
+              "current_bundled_all_source_lifecycle_counts": {
+                "current": 301,
+                "superseded": 3
+              },
+              "same_literal_url_with_other_digests_pairs": 78,
+              "same_digest_other_literal_urls_pairs": 12,
+              "held_locator_trace_rows": 194,
+              "failed_response_trace_rows": 9,
+              "failed_response_distinct_digest_keys": 9,
+              "incomplete_source_locator_traces": 145,
+              "prior_group_records_by_run": {
+                "07": 35,
+                "09": 49,
+                "20": 59,
+                "26": 59,
+                "32": 51,
+                "38": 45,
+                "44": 42
+              },
+              "prior_group_records_total": 340,
+              "prior_group_records_Run44": 42,
+              "distinct_prior_group_ids": 340,
+              "prior_R44_typed_metric_pointers": 240,
+              "prior_R44_field_rows": 14,
+              "prior_R44_requirement_rows": 252,
+              "prior_R44_native_requirement_rows": 116,
+              "prior_R44_industry_requirement_rows": 24,
+              "prior_historical_field_rows": 42,
+              "historical_alias_resolution_counts": {
+                "clean": 585,
+                "ambiguous/held": 19,
+                "unresolved/non-exact": 2
+              },
+              "historical_unresolved_group_source_refs": 21,
+              "cross_sector_group_search_counts_run45_49": {
+                "45": 42,
+                "46": 46,
+                "47": 48,
+                "48": 51,
+                "49": 42
+              },
+              "cross_sector_exact_pair_search_counts_run45_49": {
+                "45": 43,
+                "46": 36,
+                "47": 41,
+                "48": 38,
+                "49": 43
+              },
+              "cross_sector_related_context_group_rows": 22,
+              "cross_sector_related_original_revision_rows": 39,
+              "main_banking_source_metadata_pointers": 69,
+              "main_banking_retained_atom_claim_pointers": 373,
+              "main_canonical_store_lineage_rows": 223,
+              "main_R3_entity_rows": 44,
+              "main_R3_payments_rows": 29,
+              "main_R3_findings_rows": 64,
+              "main_wave1_reconciliation_profile_rows": 13,
+              "live_eligibility_verified": 0,
+              "new_claims_admitted": 0,
+              "new_source_captures_this_strand": 0,
+              "quarantined_prior_pairs": 0,
+              "R44_manifest_unlinked_originals": 2,
+              "cross_sector_substantive_context_group_rows": 12,
+              "cross_sector_lexical_only_group_rows": 10,
+              "cross_sector_substantive_or_match_original_revision_rows": 19,
+              "cross_sector_lexical_only_original_revision_rows": 20,
+              "prior_group_records_Run38": 45
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "additional_role_requirement_rows": 14,
+            "total_planning_rows_including_role_obligations": 150,
+            "native_worklist_rows": {
+              "LBG": 58,
+              "NWG": 58
+            },
+            "typed_distinct_candidate_pointers_not_denominator": 292,
+            "typed_index_counts": {
+              "LBG": {
+                "new_revised_or_mixed_candidate": 16,
+                "group_records": 16,
+                "new_or_revised_groups_without_mixed_label": 15,
+                "distinct_local_metric_pointers": 160,
+                "metric_candidate_review": 160,
+                "mixed_extension_groups": 1
+              },
+              "NWG": {
+                "new_revised_or_mixed_candidate": 12,
+                "group_records": 12,
+                "mixed_extension_groups": 4,
+                "distinct_local_metric_pointers": 36,
+                "metric_candidate_review": 36,
+                "new_or_revised_groups_without_mixed_label": 8
+              },
+              "UKB": {
+                "new_revised_or_mixed_candidate": 17,
+                "group_records": 17,
+                "new_or_revised_groups_without_mixed_label": 17,
+                "distinct_local_metric_pointers": 96,
+                "metric_candidate_review": 94,
+                "metric_held_incomplete": 2,
+                "metric_candidate_derived": 1
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "Lloyds",
+              "existing_route_suffix": "/mundara/uk/banking/lloyds",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R50-LBG-01",
+                "R50-LBG-02",
+                "R50-LBG-03",
+                "R50-LBG-04",
+                "R50-LBG-05",
+                "R50-LBG-06",
+                "R50-LBG-07",
+                "R50-LBG-08",
+                "R50-LBG-09",
+                "R50-LBG-10",
+                "R50-LBG-11",
+                "R50-LBG-12",
+                "R50-LBG-13",
+                "R50-LBG-14",
+                "R50-LBG-15",
+                "R50-LBG-16"
+              ],
+              "field_matrix": "2026-12-30-run-50-banking-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-50-banking-certification-requirements-and-field-gap-matrix.json"
+            },
+            {
+              "name": "NatWest",
+              "existing_route_suffix": "/mundara/uk/banking/natwest",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R50-NWG-01",
+                "R50-NWG-02",
+                "R50-NWG-03",
+                "R50-NWG-04",
+                "R50-NWG-05",
+                "R50-NWG-06",
+                "R50-NWG-07",
+                "R50-NWG-08",
+                "R50-NWG-09",
+                "R50-NWG-10",
+                "R50-NWG-11",
+                "R50-NWG-12"
+              ],
+              "field_matrix": "2026-12-30-run-50-banking-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-50-banking-certification-requirements-and-field-gap-matrix.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R50-UKB-01",
+            "R50-UKB-02",
+            "R50-UKB-03",
+            "R50-UKB-04",
+            "R50-UKB-05",
+            "R50-UKB-06",
+            "R50-UKB-07",
+            "R50-UKB-08",
+            "R50-UKB-09",
+            "R50-UKB-10",
+            "R50-UKB-11",
+            "R50-UKB-12",
+            "R50-UKB-13",
+            "R50-UKB-14",
+            "R50-UKB-15",
+            "R50-UKB-16",
+            "R50-UKB-17"
+          ],
+          "held_ids": [],
+          "revalidation_ids": [],
+          "artifacts": [
+            "2026-12-30-run-50-banking-certification-lloyds-observations.json",
+            "2026-12-30-run-50-banking-certification-natwest-observations.json",
+            "2026-12-30-run-50-banking-certification-industry-observations.json",
+            "2026-12-30-run-50-banking-certification-retained-exact-revision-pairs-01.json",
+            "2026-12-30-run-50-banking-certification-retained-exact-revision-pairs-02.json",
+            "2026-12-30-run-50-banking-certification-retained-exact-revision-pairs-03.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-group-index-01.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-R26-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-R32-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-Run32-requirement-pointers-01.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-R38-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-Run38-requirement-pointers-01.json",
+            "2026-12-30-run-50-banking-certification-retained-prior-Run44-requirement-pointers-01.json",
+            "2026-12-30-run-50-banking-certification-retained-inventory.json",
+            "2026-12-30-run-50-banking-certification-authority-manifest.json",
+            "2026-12-30-run-50-banking-certification-source-manifest.json",
+            "2026-12-30-run-50-banking-certification-deduplicated-delta.json",
+            "2026-12-30-run-50-banking-certification-requirements-and-field-gap-matrix.json",
+            "2026-12-30-run-50-banking-certification-economic-experience-handoff.json",
+            "2026-12-30-run-50-banking-certification-candidate-QA.json",
+            "2026-12-30-run-50-banking-certification-handover.md"
+          ],
+          "next": "30 December 07:00 Commercial Aviation: re-read exact main, head/register, scheduler and calibration; prioritise existing easyJet/British Airways gaps. Banking returns 12:00: carry forward exact legal/regulated scope, source and supplier/partner role admission, prudential and complaints vintage conflict resolution, three comparable periods with interim; close statutory debt and advice legal role census, latest same-vintage series, NI annual and self-employed SIC holds.",
+          "shared_scope_rule": "Separate reporting group, regulated entity, legal geography, creditor, debt advice provider, statutory solution provider, licensed practitioner, regulator, customer/supplier relationship and official SIC roles. No GVA, Source state change or canonical binding."
         }
       ]
     }
@@ -18188,9 +18659,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 49,
+  "run_index": 50,
   "latest_verified_main": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
-  "branch_expected_parent": "3fa9c6ca51dd0763f9889ee3c131b757fe850531",
+  "branch_expected_parent": "704de80fdd9b575861d8c9082aec12f9d379fbe6",
   "run_history": [
     {
       "run_index": 1,
@@ -18807,6 +19278,19 @@
       "prior_run_status": "Previous 04:00 completed 04:14:41.880248 UTC. Current 05:00 in progress at start; no collision exposed; exact head lease required.",
       "capture_ledger": "2026-12-30-run-49-telecommunications-certification-source-manifest.json",
       "allocation_index": 29
+    },
+    {
+      "run_index": 50,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "06:00 Banking/wider Financial Services certification-led Lloyds and NatWest existing profiles plus consumer debt advice, statutory solutions and insolvency-profession roles",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "704de80fdd9b575861d8c9082aec12f9d379fbe6",
+      "main_verified": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; complete tree verification required",
+      "prior_run_status": "Previous 05:00 completed 05:10:33.142635 UTC. Current 06:00 in progress at start; no collision exposed; exact head lease required.",
+      "capture_ledger": "2026-12-30-run-50-banking-certification-source-manifest.json",
+      "allocation_index": 30
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -19125,21 +19609,30 @@
         "allocated_sector": "Telecommunications",
         "research_run_index": 49,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T05:10:33.142635+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing VodafoneThree and CityFibre; separate industry scope, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-30T06:00:00+00:00",
+        "allocated_sector": "Banking/wider Financial Services",
+        "research_run_index": 50,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing Lloyds and NatWest; separate industry scope, no certificate"
       }
     ],
     "table": [
       {
         "industry": "Banking/wider Financial Services",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 5,
-        "candidate_delivered_in_slot": 5,
+        "planned_due_as_of_current_slot": 6,
+        "candidate_delivered_in_slot": 6,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 15
+        "future_planned": 14
       },
       {
         "industry": "Commercial Aviation",

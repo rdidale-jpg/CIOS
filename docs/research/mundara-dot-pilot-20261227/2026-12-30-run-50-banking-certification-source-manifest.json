@@ -1,0 +1,3565 @@
+{
+  "scope": "Research only exact primary revisions; current bundled pins not eligibility; held aliases never admitted",
+  "counts": {
+    "exact_original_pairs": 46,
+    "historical_reference_only_pairs": 1,
+    "evidence_linked_pairs": 43,
+    "prior_banking_exact_pairs": 7,
+    "not_in_reconciled_banking_pair_index": 39,
+    "same_literal_url_changed_digest_pairs": 0,
+    "bundled_current_pairs_not_proof_of_eligibility": 0,
+    "held_or_unresolved_source_aliases": 0,
+    "explicit_strand_hold_rows": 69,
+    "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+    "capture_only_exact_retained_pairs": 7,
+    "failed_capture_attempts": 2,
+    "rejected_batch_unverified_locator_count": 8,
+    "held_before_request_count": 2,
+    "excluded_held_discovery_response_count": 0
+  },
+  "exact_revision_pairs": [
+    {
+      "revision_key": "R50-SRC-8ced80555f48ce43a943",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-35353e17f93f8e0d61c96a",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-02",
+        "R50-LBG-03",
+        "R50-LBG-04",
+        "R50-LBG-05",
+        "R50-LBG-06",
+        "R50-LBG-07",
+        "R50-LBG-08",
+        "R50-LBG-09",
+        "R50-LBG-10",
+        "R50-LBG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2023 year-end Pillar 3 disclosures",
+      "document_date": "31 December 2023 (cover reporting date; release day not established)",
+      "reporting_period": "31 Dec 2023",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P23",
+          "retrieved_at": "2026-12-29T23:57:58.612903+00:00",
+          "bytes": 2830558,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained non-admitted original exact URL+digest reused at research level only; local previously captured original bytes rehashed and additional table locators read on 30 Dec 2026. Original retrieval timestamp retained, no new HTTP fetch, no source-owner eligibility established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-7c56bf2d37c7072840f2",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-efe15b7e7c233a183bdb24",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-02",
+        "R50-LBG-03",
+        "R50-LBG-04",
+        "R50-LBG-05",
+        "R50-LBG-06",
+        "R50-LBG-07",
+        "R50-LBG-08",
+        "R50-LBG-09",
+        "R50-LBG-10",
+        "R50-LBG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2024 year-end Pillar 3 disclosures",
+      "document_date": "2025-02-20",
+      "reporting_period": "31 Dec 2024",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P24",
+          "retrieved_at": "2026-12-29T23:57:58.611760+00:00",
+          "bytes": 2456873,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained non-admitted original exact URL+digest reused at research level only; local previously captured original bytes rehashed and additional table locators read on 30 Dec 2026. Original retrieval timestamp retained, no new HTTP fetch, no source-owner eligibility established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-8b3ab1c6e287dee2228a",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-305485902214462caf76b5",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-01",
+        "R50-LBG-02",
+        "R50-LBG-03",
+        "R50-LBG-04",
+        "R50-LBG-05",
+        "R50-LBG-06",
+        "R50-LBG-07",
+        "R50-LBG-08",
+        "R50-LBG-09",
+        "R50-LBG-10",
+        "R50-LBG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2025 year-end Pillar 3 disclosures",
+      "document_date": "2026-02-17",
+      "reporting_period": "31 Dec 2025",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P25",
+          "retrieved_at": "2026-12-29T23:57:20.123498+00:00",
+          "bytes": 1509107,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained non-admitted original exact URL+digest reused at research level only; local previously captured original bytes rehashed and additional table locators read on 30 Dec 2026. Original retrieval timestamp retained, no new HTTP fetch, no source-owner eligibility established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-b5299a5b31be77e05000",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-0c66187304c402f934367c",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-PH26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-02",
+        "R50-LBG-03",
+        "R50-LBG-04",
+        "R50-LBG-05",
+        "R50-LBG-06",
+        "R50-LBG-07",
+        "R50-LBG-08",
+        "R50-LBG-09",
+        "R50-LBG-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "2026 half-year Pillar 3 disclosures",
+      "document_date": "2026-08-12",
+      "reporting_period": "30 Jun 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-PH26",
+          "retrieved_at": "2026-12-29T23:57:58.601402+00:00",
+          "bytes": 926560,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained non-admitted original exact URL+digest reused at research level only; local previously captured original bytes rehashed and additional table locators read on 30 Dec 2026. Original retrieval timestamp retained, no new HTTP fetch, no source-owner eligibility established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-1ced4c5920ec954b5aac",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "sha256": "aa30c2b3e228e83b35a66027d1e2b4714ceb1592b14ca8427aefc6dc9b8bad20",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-f4a45ce2cfbb881c44051c",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "Q3 2026 Pillar 3 disclosures",
+      "document_date": "2026-10-29",
+      "reporting_period": "30 Sep 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-P26",
+          "retrieved_at": "2026-12-29T23:57:58.605272+00:00",
+          "bytes": 130397,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Retained non-admitted original exact URL+digest reused at research level only; local previously captured original bytes rehashed and additional table locators read on 30 Dec 2026. Original retrieval timestamp retained, no new HTTP fetch, no source-owner eligibility established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulatory accounting consolidation for Group banking/investment operations; insurer equity subject to special regulatory treatment, not consolidated IFRS group or UK geographic measure. Reported regulatory quantities, not GVA. Disclosure unaudited unless expressly indicated."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-62c8ddd9951395b333ff",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-and-stripe.html",
+      "sha256": "ff5ac497928d76348ee3186a3a6f7dc5d19110e6d4e3d751f12411e2ab560fb8",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-STRIPELB"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "Lloyds and Stripe introduce Lloyds Accept",
+      "document_date": "2026-06-09",
+      "reporting_period": "9 June 2026 release",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-STRIPELB",
+          "retrieved_at": "2026-12-30T05:58:59.384206+00:00",
+          "bytes": 313553,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Issuer announced operating integration, service channels and typical setup, not legal contract, service-level measurement or named merchant population."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-60870772c6c0a1f60cb7",
+      "exact_original_url": "https://stripe.com/gb/newsroom/news/lloyds-and-stripe",
+      "sha256": "25b454bd0643edb1b9d0d04411276ea3693e27b3863c7931a9fed76f1f7a4c87",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-STRIPEUK"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-12",
+        "R50-LBG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Stripe",
+      "title": "Stripe powers Lloyds small-business payments tools",
+      "document_date": "2026-06-09",
+      "reporting_period": "9 June 2026 release",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-STRIPEUK",
+          "retrieved_at": "2026-12-30T06:00:43.748472+00:00",
+          "bytes": 381318,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Named technology provider corroborates announcement, not independent assurance, executed contract or current coverage."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-fbc54e4613a0fb2cc0f0",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/digitally-executed-documentary-collection.html",
+      "sha256": "d84d22ffb4280df738b849e06b7f3e0ad670f72a81c5121ce1674f5587509e5b",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-TRADELB"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "Digitally executed documentary collection completed",
+      "document_date": "2026-11-04",
+      "reporting_period": "Single completed transaction reported 4 Nov 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-TRADELB",
+          "retrieved_at": "2026-12-30T05:58:59.385208+00:00",
+          "bytes": 317477,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Named participant/roles and reported elapsed comparison; typical baseline methodology undisclosed, not a controlled cohort or legal instrument."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-8885c50aeb191e7146f8",
+      "exact_original_url": "https://enigio.com/news/uk-bangladesh-digital-trade-corridor/",
+      "sha256": "1436593025d9b9fe51e8177808b6a7f4035367808f5d4603eebb790a891daca0",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-TRADEEN"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-13"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Enigio",
+      "title": "UK–Bangladesh trade corridor goes digital in landmark documentary collection",
+      "document_date": "2026-11-04",
+      "reporting_period": "Single completed transaction reported 4 Nov 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-TRADEEN",
+          "retrieved_at": "2026-12-30T05:58:59.385655+00:00",
+          "bytes": 134167,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Substantially joint release; not independent duplicate confirmation or proof of regulatory text, full contract terms or sustained savings."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-882a71c124fa96f8c388",
+      "exact_original_url": "https://enigio.com/news/prime-bank-lloyds-and-enigio-take-uk-bangladesh-digital-trade-to-everyday-scale/",
+      "sha256": "bf93e1b0e031f082bf7735b6e223201b6a6bc67b5662a4716f8b4a01973e3e95",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-PRIMEEN"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-14",
+        "R50-LBG-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Enigio",
+      "title": "Prime Bank, Lloyds and Enigio in multiple digital trade collections",
+      "document_date": "2026-11-25",
+      "reporting_period": "Multiple transactions reported 25 Nov 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-PRIMEEN",
+          "retrieved_at": "2026-12-30T06:00:43.749397+00:00",
+          "bytes": 128438,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Provider/participant account; no count of collections, value, unnamed importer, service SLA or recurring volumes; not independently assured."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-78ee5d4c241928b320b2",
+      "exact_original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-completes-tokenised-deposit-transactions-through-project-agora.html",
+      "sha256": "808910895d95fd8b373af9d9387cf4fe1e3cbe6bef9b27fc2f31084e1396fe96",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-AGORALB"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "Lloyds completes live tokenised deposit transactions through Project Agorá",
+      "document_date": "2026-07-30",
+      "reporting_period": "Live real-value tests reported 30 Jul 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-AGORALB",
+          "retrieved_at": "2026-12-30T05:58:59.386318+00:00",
+          "bytes": 311556,
+          "http_status": "200",
+          "content_type": "text/html;charset=utf-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Participant self-report, no production rollout, settlement volumes, efficiency/risk metrics, or names of all transacting counterparties."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-ac024b7355a4710aee77",
+      "exact_original_url": "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments",
+      "sha256": "d427fe8bc1c9c4ea5878ff8551fc69eb651c51e2ef80c222de4f5a3132b8f1bc",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-AGORABIS"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank for International Settlements",
+      "title": "Project Agorá shared programmable platform for wholesale cross-border payments",
+      "document_date": "2026-05-27",
+      "reporting_period": "Prototype phase at 27 May 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-AGORABIS",
+          "retrieved_at": "2026-12-30T05:58:59.386793+00:00",
+          "bytes": 124488,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Project convener report page, not an assurance of subsequent live transaction or commercial deployment."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-7384a2fde863e739b8fd",
+      "exact_original_url": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will",
+      "sha256": "96d8cad97188380a4788488d59917363e652b3d92dc5d00d2a5cdc280dad5c34",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-AGORAPR"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-LBG-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Bank for International Settlements",
+      "title": "Project Agorá prototype announcement and further work",
+      "document_date": "2026-05-27",
+      "reporting_period": "Prototype phase and real-value testing plans 27 May 2026",
+      "retrievals": [
+        {
+          "strand": "LBG",
+          "source_alias": "D50-LBG-S-AGORAPR",
+          "retrieved_at": "2026-12-30T05:58:59.387197+00:00",
+          "bytes": 126106,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Direct clean public primary original captured; exact literal revision byte-hash verified, paraphrase-only research candidate. Owner, purpose, audience and current lifecycle unestablished.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Project convener release; planned/possible benefits not actual value or Lloyds performance."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-e3609eba4fa11f9a8ce7",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2023",
+      "sha256": "d28077cd05c4ae6e153334672f28ab1bba6c0d740c61f576e7834d26e0d0816d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos231"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H1 2023",
+      "document_date": "2023-10-11",
+      "reporting_period": "2023-01-01 to 2023-06-30",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos231",
+          "retrieved_at": "2026-12-30T06:00:22.886511+00:00",
+          "bytes": 98603,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Only aggregate HTML and period/threshold definition usable; firm rows in workbook held."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-dff21ac30f52ff242634",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2023",
+      "sha256": "925c8fba08ccc5892fc8df49793f035aab2031a6c2327be490482e96bf35a782",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos232"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H2 2023",
+      "document_date": "2024-05-01",
+      "reporting_period": "2023-07-01 to 2023-12-31",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos232",
+          "retrieved_at": "2026-12-30T06:00:22.887689+00:00",
+          "bytes": 98701,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Only aggregate HTML and period/threshold definition usable; firm rows in workbook held."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-d7fb92e31861edf7fe92",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2024",
+      "sha256": "a6d298382cbc36e22a63cc8a7ff4a66a4051111bef560fd3dc75962f93e5a149",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos241"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-01",
+        "R50-NWG-02",
+        "R50-NWG-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H1 2024",
+      "document_date": "2024-10-25",
+      "reporting_period": "2024-01-01 to 2024-06-30",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos241",
+          "retrieved_at": "2026-12-30T06:00:22.888542+00:00",
+          "bytes": 168208,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "New case table firm rows. Not bank complaints opened, delivered outcomes or upheld/resolved cohorts; workbook held."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-4e0a9676ae3a6bf9907b",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2024",
+      "sha256": "ff545bf6122682f077a0aa210a440d64b077ad7ca3534a7ea2b5b521ccab14e3",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos242"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-01",
+        "R50-NWG-02",
+        "R50-NWG-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H2 2024",
+      "document_date": "2025-05-06",
+      "reporting_period": "2024-07-01 to 2024-12-31",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos242",
+          "retrieved_at": "2026-12-30T06:00:22.889540+00:00",
+          "bytes": 138744,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "New case table firm rows. Early resolution link label appears inconsistent (2023 vs H2 2024 filename); no workbook opened or relied on."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-2f618b5166b403833de1",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2025",
+      "sha256": "a7921fdf83d996ad92ea0c90a05db8deb5117126768621e4966fa65f14d3ea5c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos251"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-01",
+        "R50-NWG-02",
+        "R50-NWG-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H1 2025",
+      "document_date": "2025-10-29",
+      "reporting_period": "2025-01-01 to 2025-06-30",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos251",
+          "retrieved_at": "2026-12-30T06:00:22.890962+00:00",
+          "bytes": 139744,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "New case table firm rows. No resolution, uphold or case denominator beyond reported new cases."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-83fe7ccac9c47cfe3d8f",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
+      "sha256": "cd868e43742b2b33a3f941c4913731e980d0ab73ab1548469b2267277ccb1c65",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos252"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-01",
+        "R50-NWG-02",
+        "R50-NWG-03",
+        "R50-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H2 2025",
+      "document_date": "2026-07-22",
+      "reporting_period": "2025-07-01 to 2026-03-31",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos252",
+          "retrieved_at": "2026-12-30T06:00:22.892336+00:00",
+          "bytes": 141114,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "One-off nine-month period and 45 new/45 resolved threshold in specific note; general body boilerplate says standard 30, resolve in favour of explicit period-specific definition. No rolling annual figures or annualised rates."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-3086f866ed278dceff1a",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "sha256": "9b6af7a61b255c3df3d9fc9de2e80043aec7c5cf4877e0b53ce94dcb78901418",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-31dc72785eeabf50ce8b37",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-01",
+        "R50-NWG-02",
+        "R50-NWG-03",
+        "R50-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "Half-yearly complaints data H1 2026",
+      "document_date": "Undated captured original; exact publication date not displayed",
+      "reporting_period": "2026-04-01 to 2026-09-30",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fos26",
+          "retrieved_at": "2026-12-29T12:04:36.015650+00:00",
+          "bytes": 139737,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Exact retained R32 original rehashed, reporting period correction proposal: R32 manifest said H1 calendar 2026, source explicitly says April to September. No claim was linked in R32; no Source change."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-aa2af4f6e7ed03e25a11",
+      "exact_original_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+      "sha256": "4ec3cdb4f57fc148816c89c93282a17f783550ca54ed68bffbd44f4c5b9c0f33",
+      "prior_banking_revision_match": true,
+      "prior_pair_ref": "BANK-RP-0979a4da03375fe463f1cd",
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fosmethod"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-04"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Ombudsman Service",
+      "title": "How we categorise data",
+      "document_date": "Undated captured original",
+      "reporting_period": "Taxonomy as retrieved 2026-12-29",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fosmethod",
+          "retrieved_at": "2026-12-29T12:04:38.914920+00:00",
+          "bytes": 94129,
+          "http_status": "200",
+          "content_type": "text/html; charset=UTF-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Retained R32 exact candidate source, not eligible. Firm half-yearly and product annual/quarterly taxonomies not directly comparable."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-0cbe72166be76a512b92",
+      "exact_original_url": "https://www.fca.org.uk/news/press-releases/natwest-fined-264.8million-anti-money-laundering-failures",
+      "sha256": "39e3644894774204f810c2fb8ce1b43f06ab2eae2e605297f40c2fd832708568",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcafine"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-05",
+        "R50-NWG-06",
+        "R50-NWG-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "NatWest fined £264.8 million for anti-money laundering failures",
+      "document_date": "2021-12-13",
+      "reporting_period": "2012–2016 underlying offences; 13 Dec 2021 sentence",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcafine",
+          "retrieved_at": "2026-12-30T06:00:22.895145+00:00",
+          "bytes": 157320,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Court fine, not FCA-imposed/received. Regulatory own summary of legal outcome, no issuer Financial input, current compliance or ongoing customer relationship."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-6935408c2d97c7b01d33",
+      "exact_original_url": "https://www.fca.org.uk/news/press-releases/natwest-plc-pleads-guilty-criminal-proceedings",
+      "sha256": "dc280c8a75aadf3f3a09183011570d104c2ebba215e065f6a3bdfd27031b3cc9",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcaplea"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-05",
+        "R50-NWG-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "NatWest Plc pleads guilty in criminal proceedings",
+      "document_date": "2021-10-07; update 2021-11-03",
+      "reporting_period": "2012–2016 underlying offences; 7 Oct 2021 pleas",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcaplea",
+          "retrieved_at": "2026-12-30T06:00:22.899071+00:00",
+          "bytes": 156030,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Historical MLR 2007 provisions superseded 2017; no finding of present noncompliance or individual responsibility."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-b886bad4d356e600bb40",
+      "exact_original_url": "https://www.fca.org.uk/news/news-stories/2021-fines",
+      "sha256": "70699da435b05e2d9b940364b0f647efa79ef03ef2a0db95ad42e1c76f31c35e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcafines"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-05"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "2021 fines",
+      "document_date": "2021-03-04; last updated 2026-03-17",
+      "reporting_period": "Calendar 2021 fines list",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcafines",
+          "retrieved_at": "2026-12-30T06:03:02.101814+00:00",
+          "bytes": 160988,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Court-vs-FCA attribution; bank fine listed for completeness, not levied or collected by FCA. Only NWB row used."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-9c6d4aeb7d9ca7a93adc",
+      "exact_original_url": "https://www.fca.org.uk/news/statements/natwest-board-announcement",
+      "sha256": "d3690667d567c7303c67e9b0e23ec87423fc5b6febc23df168f28a7ddafc22ef",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcaboard"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA statement following NatWest Board announcement",
+      "document_date": "2023-07-25",
+      "reporting_period": "25 Jul 2023 supervisory statement",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcaboard",
+          "retrieved_at": "2026-12-30T06:03:02.100438+00:00",
+          "bytes": 153105,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulator concerns/expectation of review and potential later steps. No underlying issuer reports or findings used."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-fcf7d1d5410ce8ca4648",
+      "exact_original_url": "https://www.fca.org.uk/news/statements/fca-statement-regarding-natwest-group",
+      "sha256": "b23abd1c7e89f6307b5a3ccbe205ed80de518e5399b0ecd1b90f9fe86fb4de1d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcaclose"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-08"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA statement regarding NatWest Group",
+      "document_date": "2023-10-27",
+      "reporting_period": "27 Oct 2023 supervision status",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-fcaclose",
+          "retrieved_at": "2026-12-30T06:03:02.099104+00:00",
+          "bytes": 155519,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulator described potential breaches and own review. No concluded breach, remediation or current oversight status inferred."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-9afc3cd4e4aaf7c39654",
+      "exact_original_url": "https://www.gov.uk/government/publications/cma-letter-to-natwest-about-breaching-parts-7-8-and-9-of-the-retail-banking-order",
+      "sha256": "e42522bb79caafdda7630e7b3fa563b69450549ca370a3c7621c10236bda354c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-cmaretail"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-09",
+        "R50-NWG-10",
+        "R50-NWG-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Competition and Markets Authority",
+      "title": "CMA letter to NatWest about breaching Parts 7, 8 and 9 of the Retail Banking Order",
+      "document_date": "2025-06-04",
+      "reporting_period": "May 2021–July 2024 historical breaches; letter 4 Jun 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-cmaretail",
+          "retrieved_at": "2026-12-30T06:03:02.104820+00:00",
+          "bytes": 71868,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Regulator publication summary; precise letter scope and states in PDF, not anti-bundling Undertakings."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-7a1f5f4babdd6dcb5372",
+      "exact_original_url": "https://assets.publishing.service.gov.uk/media/683f0c5e2c163eb35f1e4557/Letter_to_NatWest_Group_plc.pdf",
+      "sha256": "85c06479d67d7b88e82a388d6f7547f4944ef3cdc8aefba4f4cdfa360a0bf8e7",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-cmaretailletter"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-NWG-09",
+        "R50-NWG-10",
+        "R50-NWG-11",
+        "R50-NWG-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Competition and Markets Authority",
+      "title": "NatWest’s breaches of the Retail Banking Market Investigation Order 2017",
+      "document_date": "2025-06-04",
+      "reporting_period": "2021–2024 historical breaches and self-reported actions; CMA assessment 4 Jun 2025",
+      "retrievals": [
+        {
+          "strand": "NWG",
+          "source_alias": "R50-NWG-S-cmaretailletter",
+          "retrieved_at": "2026-12-30T06:03:23.559508+00:00",
+          "bytes": 132507,
+          "http_status": "200",
+          "content_type": "application/pdf",
+          "operation": "Exact public primary regulator original own-role evidence; direct clean source or exact retained prior bytes rehashed. Paraphrase and limited facts only. Candidate not admitted, no permitted-use or current lifecycle, Financial input, model or serving established.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Own regulator letter naming affected service cohorts, factual incident and reported remediation; neither bank-authored document nor current assurance or group financial result."
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-a756594306801afe50d6",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026/commentary-individual-insolvency-statistics-november-2026",
+      "sha256": "69e3e5bb309f32f1d557c59d23b2a698a6fac36249870cdebc42c4b1041f3f28",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-NOV26"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-01",
+        "R50-UKB-04",
+        "R50-UKB-05",
+        "R50-UKB-06",
+        "R50-UKB-07",
+        "R50-UKB-11",
+        "R50-UKB-13",
+        "R50-UKB-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Commentary – Individual insolvency statistics November 2026",
+      "document_date": "18 December 2026",
+      "reporting_period": "November 2026 and comparative months",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-NOV26",
+          "retrieved_at": "2026-12-30T05:59:30.869417+00:00",
+          "bytes": 186328,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-1a5e4ad1ca79773a5434",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026",
+      "sha256": "1ea786a5bd5faa40097c772deb384fc84cdb79a64d43ea55d0e40002c8f9f9bf",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-NOV26INDEX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Individual insolvencies November 2026 release landing",
+      "document_date": "18 December 2026",
+      "reporting_period": "November 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-NOV26INDEX",
+          "retrieved_at": "2026-12-30T05:59:30.870303+00:00",
+          "bytes": 87483,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered. Discovery/definition context only; no unlinked fact reliance.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-3e3211ec5529ebd8aded",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026/methodology-and-quality-document-individual-insolvency-statistics-november-2026",
+      "sha256": "ffd4bc211a424fbfd6c698f02782f4ff414fff7d8f5b9ff0831958638a3247a1",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-METHOD"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-04",
+        "R50-UKB-06"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Methodology and quality document – individual insolvency statistics November 2026",
+      "document_date": "18 December 2026",
+      "reporting_period": "November 2026 release methodology",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-METHOD",
+          "retrieved_at": "2026-12-30T05:59:30.870741+00:00",
+          "bytes": 113533,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-c29eea0f06ff1db55656",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-insolvencies-december-2025/commentary-individual-insolvency-statistics-december-2025",
+      "sha256": "afa4b901c4fd3c6530f2d15aa8a9af9f22d84f8512fdcd31594f38e1e833d413",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-DEC25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-02",
+        "R50-UKB-03",
+        "R50-UKB-06",
+        "R50-UKB-07"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Commentary – individual insolvency statistics December 2025",
+      "document_date": "20 January 2026",
+      "reporting_period": "CY2021–25 and December 2025",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-DEC25",
+          "retrieved_at": "2026-12-30T05:59:30.871640+00:00",
+          "bytes": 204982,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-818daf37816983d3f776",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-insolvencies-december-2024/commentary-individual-insolvency-statistics-december-2024",
+      "sha256": "8c175186c92d5d449f64a70bfd718f8b543e8d4b2a81d7e338ad7c985c56aac6",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-DEC24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-03"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Commentary – individual insolvency statistics December 2024",
+      "document_date": "21 January 2025",
+      "reporting_period": "CY2024 and earlier",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-DEC24",
+          "retrieved_at": "2026-12-30T05:59:30.876085+00:00",
+          "bytes": 190962,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-9a6e5dee453aee082130",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-voluntary-arrangements-outcomes-and-providers-2025/commentary-individual-voluntary-arrangements-outcomes-and-providers-2025",
+      "sha256": "7fd5538e95dfdaf81f18de607746f6194df0c13524e077e580ed35a8829177bb",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-IVA25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-03",
+        "R50-UKB-08",
+        "R50-UKB-09"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Commentary – individual voluntary arrangements outcomes and providers 2025",
+      "document_date": "27 February 2026",
+      "reporting_period": "CY2025, cohorts and prior years; extraction February 2026",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-IVA25",
+          "retrieved_at": "2026-12-30T05:59:30.877884+00:00",
+          "bytes": 164227,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-7a2a2271901e95fcb9db",
+      "exact_original_url": "https://www.gov.uk/government/statistics/individual-voluntary-arrangements-outcomes-and-providers-2025",
+      "sha256": "10c1324be8f73d3b572d73512147c312029123fce3fb531c66d82cb243e0e215",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-IVA25INDEX"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Individual Voluntary Arrangements outcomes and providers 2025 release landing",
+      "document_date": "27 February 2026",
+      "reporting_period": "CY2025",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-IVA25INDEX",
+          "retrieved_at": "2026-12-30T05:59:35.207808+00:00",
+          "bytes": 80819,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered. Discovery/definition context only; no unlinked fact reliance.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-d97158ac64be7720676f",
+      "exact_original_url": "https://www.aib.gov.uk/publications/scottish-statutory-debt-solutions-statistics-july-to-september-2026-2026-27-quarter-2",
+      "sha256": "66343ecb35ae639c13951ac138b6e7acc7839c18885c04a04091b812be176c3c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOTQ2"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-11"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Accountant in Bankruptcy",
+      "title": "Scottish Statutory Debt Solutions Statistics July to September 2026",
+      "document_date": "28 October 2026",
+      "reporting_period": "FY2026-27 Q2 and FY2025-26 Q2",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOTQ2",
+          "retrieved_at": "2026-12-30T05:59:35.209913+00:00",
+          "bytes": 252518,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-d1801ce29c2577464f3d",
+      "exact_original_url": "https://www.aib.gov.uk/publications/scottish-statutory-debt-solutions-annual-statistics-2025-26",
+      "sha256": "f8299b48ed1ca4912fd3e6f9bd2808c6d6fb6ce0326637fabb399c4906da2848",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOTANNUAL"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-10",
+        "R50-UKB-12"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Accountant in Bankruptcy",
+      "title": "Scottish Statutory Debt Solutions – Annual Statistics 2025-26",
+      "document_date": "26 August 2026",
+      "reporting_period": "FY2025-26 and comparative years",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOTANNUAL",
+          "retrieved_at": "2026-12-30T05:59:35.313290+00:00",
+          "bytes": 185553,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-2dc6bba087420613082f",
+      "exact_original_url": "https://www.aib.gov.uk/news/scottish-statutory-debt-solutions-statistics-for-2023-24",
+      "sha256": "1da5836f3b12619b57693e6c7db8c44cc3110c2f569ac161e844cb9ea8d1c47d",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOT24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Accountant in Bankruptcy",
+      "title": "Scottish Statutory Debt Solutions Statistics for 2023-24",
+      "document_date": "28 August 2024",
+      "reporting_period": "FY2023-24",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOT24",
+          "retrieved_at": "2026-12-30T05:59:35.733065+00:00",
+          "bytes": 22330,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-daf14397faa0c998a8cd",
+      "exact_original_url": "https://aib.gov.uk/news/scottish-statutory-debt-solutions-statistics-april-2024-to-march-2025-2024-25",
+      "sha256": "5903dcdde721a2f9484177f39c43252883212f2453dc2803f349398b47fe3a3f",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOT25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-10"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Accountant in Bankruptcy",
+      "title": "Scottish Statutory Debt Solutions Statistics for 2024-25",
+      "document_date": "27 August 2025",
+      "reporting_period": "FY2024-25 and FY2023-24",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-SCOT25",
+          "retrieved_at": "2026-12-30T05:59:35.763650+00:00",
+          "bytes": 22065,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-3c095e2ea054dd3ad9ee",
+      "exact_original_url": "https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2025/annual-review-of-insolvency-practitioner-regulation-2025",
+      "sha256": "f02004f94e9a652e016ee69e38489828522771f8c9b98be990ef0c97f6c40499",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PRACT25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-14",
+        "R50-UKB-15",
+        "R50-UKB-17"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Annual Review of Insolvency Practitioner Regulation 2025",
+      "document_date": "7 July 2026",
+      "reporting_period": "CY2025; stocks 1 January 2025/26",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PRACT25",
+          "retrieved_at": "2026-12-30T05:59:35.786861+00:00",
+          "bytes": 278808,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-4b73700f6fb56012555a",
+      "exact_original_url": "https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2024/annual-review-of-insolvency-practitioner-regulation-2024",
+      "sha256": "9b13710d6aedd2f305e04ac00e7554a640d2812814a0fdfdfc400813e69c0a85",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PRACT24"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-14",
+        "R50-UKB-15"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Annual Review of Insolvency Practitioner Regulation 2024",
+      "document_date": "10 June 2025",
+      "reporting_period": "CY2024; stocks 1 January 2024/25",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PRACT24",
+          "retrieved_at": "2026-12-30T05:59:38.556949+00:00",
+          "bytes": 281797,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-f29db3aff572683e42df",
+      "exact_original_url": "https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2023/annual-review-of-insolvency-practitioner-regulation-2023",
+      "sha256": "29a2928d0519ef1e1921fd7cb1c51a3f9fec42f8520f1fe990fad34d430f6c2c",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PRACT23"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-14"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Annual Review of Insolvency Practitioner Regulation 2023",
+      "document_date": "15 May 2024",
+      "reporting_period": "CY2023; stocks 1 January 2023/24",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PRACT23",
+          "retrieved_at": "2026-12-30T05:59:38.856893+00:00",
+          "bytes": 244664,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-0b92e87f286c27c88fda",
+      "exact_original_url": "https://www.gov.uk/government/publications/individual-voluntary-arrangement-iva-protocol/iva-protocol-2025",
+      "sha256": "f403314a9def894c0d338ce794bcbbbe5e635cf5ccaa56cc7ae1a1f3e30e0c0e",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PROTOCOL25"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-01",
+        "R50-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "IVA protocol 2025",
+      "document_date": "1 April 2025 captured publication metadata",
+      "reporting_period": "2025 protocol with amendments in captured revision",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PROTOCOL25",
+          "retrieved_at": "2026-12-30T05:59:39.128526+00:00",
+          "bytes": 115906,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "revision_note": "Public publication and public update metadata 1 April 2025; underlying page metadata updated 11 December 2026; exact captured bytes operative for research only, no current legal validation.",
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-7ff88a75a9c6499c56ed",
+      "exact_original_url": "https://www.gov.uk/government/publications/individual-voluntary-arrangement-iva-protocol-2021/iva-protocol-2021",
+      "sha256": "75d86aeab799e1004442cdc716fc9886c7adf0211a503754cfec9c4d015fbdf7",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PROTOCOL21"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-16"
+      ],
+      "source_status": "historical reference candidate only; not admitted and explicitly not for current practice; used exclusively for version boundary",
+      "publisher": "Insolvency Service",
+      "title": "IVA protocol 2021 (reference copy)",
+      "document_date": "1 April 2025 publication metadata for reference copy",
+      "reporting_period": "historical 2021 protocol; not for use after 30 June 2025",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-PROTOCOL21",
+          "retrieved_at": "2026-12-30T05:59:39.362904+00:00",
+          "bytes": 133312,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered. Historical exact reference only: publisher expressly excludes current use after 30 June 2025; used only to establish version boundary, not support current rules.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "historical_current_use": "prohibited by publisher notice; non-current reference only",
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-2414919cb7d50eb2925b",
+      "exact_original_url": "https://www.fca.org.uk/publications/policy-statements/ps23-5-debt-packagers-feedback-cp23-5-final-rules",
+      "sha256": "698f190350be41f86ea94e3fd0a2b2fb59002deaac4073a82ce345943fc727c9",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-FCA"
+        }
+      ],
+      "used_by_group_ids": [
+        "R50-UKB-01",
+        "R50-UKB-16"
+      ],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Financial Conduct Authority",
+      "title": "PS23/5 Debt packagers: feedback to CP23/5 and final rules",
+      "document_date": "2 June 2023",
+      "reporting_period": "2023 rule changes and transitional dates",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-FCA",
+          "retrieved_at": "2026-12-30T05:59:39.607291+00:00",
+          "bytes": 161297,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    },
+    {
+      "revision_key": "R50-SRC-d96746954d945c17fe84",
+      "exact_original_url": "https://www.gov.uk/government/publications/insolvency-statistics-policy-and-procedures/guide-to-insolvency-statistics",
+      "sha256": "3bc4ae41e457f50e3c9656dbf9d4dc9e1c1635759d88af2eb79b3c983d742032",
+      "prior_banking_revision_match": false,
+      "prior_pair_ref": null,
+      "prior_banking_same_url_other_digests": [],
+      "bundled_lifecycle_at_exact_main": "not_listed",
+      "other_bundled_same_url_revisions": [],
+      "aliases": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-GUIDE"
+        }
+      ],
+      "used_by_group_ids": [],
+      "source_status": "candidate only — independent current eligibility, lawful use purpose and audience unverified",
+      "publisher": "Insolvency Service",
+      "title": "Guide to insolvency statistics",
+      "document_date": "30 April 2024 publication metadata; rolling guide",
+      "reporting_period": "definitions and series history",
+      "retrievals": [
+        {
+          "strand": "UKB",
+          "source_alias": "R50-UKB-GUIDE",
+          "retrieved_at": "2026-12-30T05:59:39.621784+00:00",
+          "bytes": 210712,
+          "http_status": "200",
+          "content_type": "text/html; charset=utf-8",
+          "operation": "Exact clean original retrieval and hash; selected paraphrased facts only. Independent source-owner purpose, audience, rights, lifecycle, retention and canonical binding pending. Raw document not delivered. Discovery/definition context only; no unlinked fact reliance.",
+          "source_status_reported": "candidate_not_admitted",
+          "review_restriction": "Public statistical/official original, no raw source text or documents; exact rights and Source owner purpose/audience/operation approval pending"
+        }
+      ],
+      "prior_failed_response_traces_same_url": []
+    }
+  ],
+  "held_source_aliases": [],
+  "explicit_strand_hold_cases": [
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-TUSKSUSSEX",
+      "url": "https://www.find-tender.service.gov.uk/Notice/070899-2026",
+      "retrieved_at": "2026-12-29T18:04:17.550618+00:00",
+      "http_status": 403,
+      "status": "held/not admitted",
+      "reason": "Exact original denied or unavailable; no third-party fact reuse and no access circumvention.",
+      "research_disposition": "held until independent exact original available"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-TUSKINC",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/bf7f0f91-02d8-48e1-8278-d287f1b79230",
+      "retrieved_at": "2026-12-29T18:04:17.554883+00:00",
+      "http_status": 403,
+      "status": "held/not admitted",
+      "reason": "Exact original denied or unavailable; no third-party fact reuse and no access circumvention.",
+      "research_disposition": "held until independent exact original available"
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SFCR25",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group_sfcr_2025.pdf",
+      "status": "held conflicting completion state",
+      "reason": "SFCR p19/31 describes sold in February; pp24–25 describe SPA, conditional approval and later completion; Chesnara current-facing page still prospective.",
+      "research_disposition": "Retain agreement and prospective conditions only; do not infer sale completed/ownership changed, independent closing evidence needed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SFCR24ADD",
+      "url": "https://adviser.scottishwidows.co.uk/assets/literature/docs/group-sfcr-2024-addendum.pdf",
+      "status": "revised specific QRT rows",
+      "reason": "FY24 p183 R0630 addendum correction; do not silently substitute full group R0690. Income/expenditure corrected rows not used.",
+      "research_disposition": "Exact addendum paired, independent version review needed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "R26-LBG-S-SWL25",
+      "status": "existing specific accounting-source hold",
+      "reason": "Rothesay transfer-date component discrepancies; not reused/reopened, SFCR distinct regulatory dimensions and no held component values claimed."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D38-LBG-S-SOLVIDX",
+      "url": "https://www.scottishwidows.co.uk/about-us/financial-information/solvency-ii-returns.html",
+      "status": "latest interim missing",
+      "reason": "Issuer regulatory index lists FY25 latest; no H1 2026 matching publication located, not N/A or group proxy.",
+      "research_disposition": "Owner seek exact standalone interim/prudential return or report inaccessible."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "BOE-LIST-2025-INSURER-ANNEX",
+      "status": "not captured",
+      "reason": "Insurer annex search yielded page-fragment locator only; no original clean direct link found in verified BOE index. No values from annex asserted.",
+      "research_disposition": "Find explicit clean published original; do not derive a fragment-free substitute."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-CLOUD-SCOPE-TENSION",
+      "status": "unchanged prior hold",
+      "reason": "Cloud/data centre scope and AI net benefit unestablished."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-IRAF22",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/investor-news/2022/lbg-resolvability-assessment-framework-public-disclosure-10-june-2022.pdf",
+      "status": "held/not admitted",
+      "reason": "Issuer FY22 disclosure candidate endpoint 404; no fact use or bypass.",
+      "research_disposition": "Obtain exact official unblocked 2022 original if required; BoE 2022 independently locates regulator finding only."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-DIVISIONAL-INTERIM",
+      "status": "missing applicable",
+      "reason": "H126/Q326 Pillar 3 do not expose same divisional EAD/RWA table located in FY23–FY25.",
+      "research_disposition": "Obtain comparable latest original; no estimate or nonapplicability."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-COVERPOOL-DEC23DEC24",
+      "status": "missing applicable",
+      "reason": "Clean programme index did not yield same period-end December 2023/24 monthly investor reports; audited LLP annual reports differ in bases and FY25 annual text unavailable.",
+      "research_disposition": "Seek original same-basis period-end reports, independent review of accounting/programme bridge and distribution; no imputation."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-RAF-POST2024",
+      "status": "missing applicable",
+      "reason": "Issuer 2024 self-report and independent regulator 2024 assessment historical; no subsequent action closure evidenced.",
+      "research_disposition": "Obtain exact later assessment or response; valuation enhancement remains last verified 2024 only."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-COVERED-PLACEMENT",
+      "status": "partial / held actual external placement",
+      "reason": "Final terms and series outstanding corroborated but holder/retained vs sold, proceeds and contract actual distribution not disclosed.",
+      "research_disposition": "Seek exact source of holdings/distribution and current prospectus; no commercial opportunity, buyer, placement or incremental finance assertion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-MREL24",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2024",
+      "status": "same-locator different digest; no silent supersession",
+      "reason": "Direct current HTML captured exact hash different from prior R38-NWG-01 source revision; newly observed Lloyds row has not been compared to old bytes by owner.",
+      "prior_versions": [
+        {
+          "ref": "BANK-RP-f0fcdc6f1b4ddbea256359",
+          "sha256": "248ddfcb558acb574dcb6b406516373a2c8466dd491ed5a0c0e742174873afbe"
+        }
+      ],
+      "research_disposition": "Distinct claimant row candidate; independently reconcile revision, no old record overwritten or promotion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-MREL25",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2025",
+      "status": "same-locator different digest; no silent supersession",
+      "reason": "Direct current HTML captured exact hash different from prior R38-NWG-01 source revision; newly observed Lloyds row has not been compared to old bytes by owner.",
+      "prior_versions": [
+        {
+          "ref": "BANK-RP-a630916db3675d4f780cb8",
+          "sha256": "45fc5b0081b2e73fef9e2b4b6f8b41797b7fd15c0e7513eeffe32892e1a8ecb0"
+        }
+      ],
+      "research_disposition": "Distinct claimant row candidate; independently reconcile revision, no old record overwritten or promotion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D44-LBG-S-MREL26",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/mrels-2026",
+      "status": "same-locator different digest; no silent supersession",
+      "reason": "Direct current HTML captured exact hash different from prior R38-NWG-01 source revision; newly observed Lloyds row has not been compared to old bytes by owner.",
+      "prior_versions": [
+        {
+          "ref": "BANK-RP-d5d203b60e1c59907050da",
+          "sha256": "797e2f3e2190e0ae5b2cf7c4f4cac0b490810c37dc06d0ec6b6d3eabe43fdcaf"
+        }
+      ],
+      "research_disposition": "Distinct claimant row candidate; independently reconcile revision, no old record overwritten or promotion."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D50-LBG-S-FICO",
+      "url": "https://investors.fico.com/news-releases/news-release-details/fico-platform-helps-lloyds-banking-group-say-yes-more-customers",
+      "status": "held/not admitted",
+      "reason": "Direct original access 403; no extraction or fact use.",
+      "research_disposition": "Seek permitted exact original and independently establish owner, purpose, audience, currentness; no proxy or alternate-relay bypass."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "D50-LBG-S-STRIPESP",
+      "url": "https://stripe.com/newsroom/news/lloyds-and-stripe",
+      "status": "held/not admitted",
+      "reason": "Original issued 307 redirect, not direct successful capture; separately exact UK-locale original independently 200 and preflight clear.",
+      "research_disposition": "No fact use from redirect body or claim of admission; retain both locators."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-NPL-OPENING-BREAK",
+      "status": "unresolved comparison conflict",
+      "reason": "FY23 CR2 closing £10,763m; FY24 opening £10,764m; each bridge balances; no silent normalization, rounding cause not established.",
+      "research_disposition": "Source-owner/issuer reconcile exact original periods and explanation; no derived continuous stock chain."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-CREDIT-DETAIL-Q326",
+      "status": "missing applicable",
+      "reason": "Q326 Pillar 3 abbreviated, detailed same-scope CR1/2 CQ5 CCR1/2/8 not located; H126 latest same template reviewed.",
+      "research_disposition": "Obtain comparable next/latest original when accessible and independently reviewed; not N/A."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-OR1-INDICATOR-REVISION",
+      "status": "candidate revision preserved",
+      "reason": "FY23 management estimate 17,700m vs next FY historical 17,188m; do not overwrite prior vintage. FY24 estimate 16,290m preserved in FY25 table.",
+      "research_disposition": "Independently review revisions and basis; no maturity or cap model update."
+    },
+    {
+      "strand": "LBG",
+      "source_id": "LBG-TRADE-STRIPE-AGORA-TERMS",
+      "status": "partial role/lifecycle, missing applicable",
+      "reason": "Named relationships and test/operating cases but legal entities, actual signed terms, supplier value, ongoing volumes, service owner, independent outcomes and current contract state missing.",
+      "research_disposition": "Obtain exact current contract/service/control evidence and regulator/project/member originals; no inferred current service deployment or opportunities."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-nwm23",
+      "url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/16022024/nwm-annual-report.pdf",
+      "retrieved_at": "2026-12-29T05:58:24.593729+00:00",
+      "http_status": 404,
+      "status": "held/not admitted",
+      "reason": "Initial guessed annual report path 404; FY2023 comparative from audited FY2024 report used instead. Locate exact original FY23 source via 2024 archive and verify comparative/restatement."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-fca25h2",
+      "url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2025-h2.xlsx",
+      "retrieved_at": "2026-12-29T05:58:57.553902+00:00",
+      "http_status": 200,
+      "status": "candidate, revision collision held",
+      "reason": "Same literal URL, prior R07 HTTP503 digest 9deff96f... is failure bytes, not valid prior workbook revision; RBS aggregates/percentage definitions conflict with BK-ENT-002. Verify original source used by main and current exact workbook, identity/currentness/lifecycle; no automatic correction."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-complaintsbank",
+      "url": "https://www.natwestgroup.com/who-we-are/contact-us/feedback-and-complaints/national-westminster-bank-plc.html",
+      "retrieved_at": "2026-12-29T05:58:11.795540+00:00",
+      "http_status": 200,
+      "status": "candidate, scope/period held",
+      "reason": "Issuer H1 26 heading but literal reporting period starts 1 Jan 2025; FCA period explicit and candidate separate. Exact entity inclusion and denominator definitions must be resolved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-fca26h1",
+      "url": "https://www.fca.org.uk/publication/data/firm-level-complaints-data-2026-h1.xlsx",
+      "retrieved_at": "2026-12-29T05:58:57.553319+00:00",
+      "http_status": 200,
+      "status": "exact prior revision retained for candidate revalidation only",
+      "reason": "Latest FCA main return NWB metrics overlap R07; RBS legal name changed between periods. Source eligibility, legal ID and audience pending; no promotion."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-nwbh126",
+      "url": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/31072026/nwb-h1-2026-results.pdf",
+      "retrieved_at": "2026-12-29T05:58:03.951997+00:00",
+      "http_status": 200,
+      "status": "candidate partial, provisional accounting",
+      "reason": "Acquisition-date PPA is preliminary; no invented cause of £40m perimeter difference, no additive Group economics."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R26-NWG-S-archive26",
+      "url": "https://investors.natwestgroup.com/reports-archive/2026",
+      "retrieved_at": "2026-12-29T05:58:03.955408+00:00",
+      "http_status": 200,
+      "status": "candidate index only",
+      "reason": "NWH latest located prudential Q3 prior R20, not independently established latest IFRS interim; no absent disclosure equated to not applicable."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-psr24",
+      "url": "https://www.psr.org.uk/media/b50p3mlm/psr-2024-app-scam-performance-data-february-2026.pdf",
+      "status": "held prior R26 unresolved capture; no fetch",
+      "reason": "Exact locator on R32 held list; no request made. Resolve source-owner review and prior nonclaim capture status independently."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-psr23",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "status": "discovery captured; excluded, no reliance",
+      "reason": "R26 2023 PSR PDF exact locator had unresolved/held status, as determined during retained reconciliation; public HTML equivalent not used to substitute. PSR index similarly excluded; no PSR findings or metrics claimed."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-sagaar",
+      "url": "https://www.corporate.saga.co.uk/reports/2026.html",
+      "status": "candidate date conflict, no rewrite",
+      "reason": "Customer annual report says partnership went live Dec 2025, new savings product publicly launched Jan 2026; two separate reported milestones pending scope and legal effective date resolution. No contract expiry calculated."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R38-NWG-S-raf",
+      "url": "https://www.bankofengland.co.uk/financial-stability/resolution/resolvability-assessment-framework",
+      "status": "page update stamp conflict; candidate policy context",
+      "reason": "25 March 2026 page update stamp and 26 March 2026 policy update body both preserved; June 4 RAF disclosures page supports threshold and scope. No inferred revised RAF firm-specific assessment."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-capital",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-agrees-enable-guarantee-transaction-supporting-ps200m-funding-capital-tap",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-4syte",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/4syte-agrees-ps100m-funding-facility-natwest-supported-british-business-bank",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-rural",
+      "url": "https://www.british-business-bank.co.uk/news-and-events/news/rural-asset-finance-agrees-ps120m-funding-facility-natwest-and-bci-capital-supported-british",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-awsconnect",
+      "url": "https://aws.amazon.com/blogs/contact-center/how-natwest-simplified-contact-center-analytics-with-amazon-connect-analytics-data-lake/",
+      "status": "failed_no_reliance",
+      "http_status": 403,
+      "reason": "HTTP failure; do not rely, no mirror substitution"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-featurespace",
+      "url": "https://www.featurespace.com/case-studies/natwest",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "HTTP200 client-side shell with no substantive own evidence; no use of query-bearing PDF locator; no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma24",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2024",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Discovery index only; exact linked annual report independently captured."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cmaaction",
+      "url": "https://assets.publishing.service.gov.uk/media/630dce82d3bf7f3661760faf/NWG_Action_Plan_-_FINAL.pdf",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Regulator-hosted NatWest-authored action plan; excluded to preserve issuer proposed-use restriction. No reliance or realised completion inferred."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma23",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2023",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Discovery index only; exact linked annual report independently captured."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma22",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2022",
+      "status": "held_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Discovery index only; exact linked annual report independently captured."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-featurespace-pdf",
+      "url": null,
+      "status": "held_query_bearing_discovery_no_fetch",
+      "http_status": null,
+      "reason": "Search result exposed query-bearing alternate PDF; never opened, stripped or captured. Preserve as unresolved discovery, not source or claim."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-pegahub",
+      "url": "https://www.pega.com/customers/natwest-unlocks-customer-decision-hub",
+      "status": "held comparisons/metrics",
+      "reason": "Earlier 33 channels/19m and later 40 channels/20m supplier cohorts lack precise comparable dates/definitions. No numeric growth or sales causality; independently verify channel, customer and marketing attribution definitions."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cma23rep",
+      "url": "https://www.gov.uk/government/publications/sme-banking-2002-behavioural-undertakings-report-on-banks-compliance-audit-2023/sme-banking-behavioural-undertakings-2002-annual-report-on-compliance-july-2022-to-june-2023",
+      "status": "held bank-specific count",
+      "reason": "Cross-bank no notifications cannot become NatWest reported zero; unnamed 2021/22 event not attributed. Latest 2025/26 and interim compliance reports not established; explicit gap."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R44-NWG-S-cmavar",
+      "url": "https://assets.publishing.service.gov.uk/media/6836be3cc239ae3e866c0412/Varied_directions_to_NatWest.pdf",
+      "status": "currentness candidate only",
+      "reason": "Historical 2025 regulator rationale does not override historical exceptions or establish current compliance. Preserve actual original supersession boundary and separately check subsequent directives."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-judgment",
+      "url": "https://www.judiciary.uk/judgments/r-v-national-westminster-bank/",
+      "status": "excluded_discovery_no_reliance",
+      "http_status": 200,
+      "reason": "Judiciary index discovered; no use of fragment-bearing search hit or underlying PDF from rejected mixed batch. FCA own records sufficient."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-psr2023",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "status": "held",
+      "http_status": null,
+      "reason": "redirect or locator held: no fetch"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-psrindex",
+      "url": "https://www.psr.org.uk/app-fraud-data/",
+      "status": "held",
+      "http_status": null,
+      "reason": "redirect or locator held: no fetch"
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos231book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324341/Business-complaints-data-H1-2023.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos232book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324426/Business-complaints-data-H2-2023.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos241book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324493/Business-complaints-data-H1-2024.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos242book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324596/Business-complaints-data-H2-2024.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos251book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324668/Business-complaints-data-H1-2025.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos252book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324827/Business-complaints-data-H2-2025.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos26book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324897/Business-complaints-data-H1-2026.xlsx",
+      "status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "reason": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-judgmentpdf",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/FCA-v-Natwest-Sentencing-remarks-131221.pdf",
+      "status": "excluded_rejected_mixed_batch_no_reliance",
+      "http_status": null,
+      "reason": "Mixed capture batch rejected; no result or PDF bytes inspected or relied on. Temporary PDF removed; no alternate use of fragment-bearing search result. FCA own press release sufficient."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos252",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
+      "status": "held timing and outcomes comparisons",
+      "reason": "One-off nine-month interval and 45/45 threshold; generic 30/30 text overridden by specific note. No annualisation or 6-month comparison without matching period; no upheld/resolved or proactive settlement counts under workbook hold."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos242",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2024",
+      "status": "held early-resolution link/date conflict",
+      "reason": "Early resolution link display says July–December 2023 on H2 2024 page; filename H2 2024. No workbook inspected or date silently corrected."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fos26",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "status": "candidate metadata correction not admission",
+      "reason": "Exact retained R32 source previously unlinked and reporting period mislabelled calendar H1; actual Apr–Sep 2026. No Source/published correction."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-cmaretailletter",
+      "url": "https://assets.publishing.service.gov.uk/media/683f0c5e2c163eb35f1e4557/Letter_to_NatWest_Group_plc.pdf",
+      "status": "distinct units / unresolved currentness",
+      "reason": "58,000 letters and 46,800 accounts not unique people, despite public summary approximate 104,800 customers. No sum, overcharge, current control effectiveness, implementation assurance or affected-denominator inference."
+    },
+    {
+      "strand": "NWG",
+      "source_id": "R50-NWG-S-fcafine",
+      "url": "https://www.fca.org.uk/news/press-releases/natwest-fined-264.8million-anti-money-laundering-failures",
+      "status": "held bank Financial reconciliation",
+      "reason": "Historic court sentence not cashflow, provision, FCA receipts or issuer Finance input. Do not substitute sanction for comparable economics or assert current AML failure/relationship."
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Fgovernment%2Fconsultations%2Fthe-future-of-insolvency-regulation%2Foutcome%2Fthe-future-of-insolvency-regulation-government-response&data=05%7C02%7CJessica.Bradbury%40insolvency.gov.uk%7C28d7199917be4014501008dc2885f059%7C9a18d34af01e4c31ad16523150b47949%7C0%7C0%7C638429802932455954%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=h36HhsfZeh0JZ6onuBpsoBnNW0J5%2BmwrsG1DnM%2FyeHk%3D&reserved=0",
+      "discovery_page": "pract23.links.json",
+      "disposition": "held exact query-bearing link, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.legislation.gov.uk%2Fuksi%2F2025%2F1137%2Fcontents%2Fmade&data=05%7C02%7CSarah.Littlehales%40insolvency.gov.uk%7C80a2a0e35ebc4618dc9208de41517b3d%7C9a18d34af01e4c31ad16523150b47949%7C0%7C0%7C639020015373939594%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=mDQ7109xT63CZbJro2kqULMIp5cx%2B9GYh%2BZXX%2F2mYzM%3D&reserved=0",
+      "discovery_page": "pract25.links.json",
+      "disposition": "held exact query-bearing link, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.icaew.com%2Fregulation&data=05%7C02%7Cmartin.baker%40insolvency.gov.uk%7Cdb0aa0ff03174330387408dedc1958a3%7C9a18d34af01e4c31ad16523150b47949%7C0%7C0%7C639190198581457381%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=eHw7raqP%2BeQIw9pKfgequm1ZLIjMRTpnU220%2FGmgjI4%3D&reserved=0",
+      "discovery_page": "pract25.links.json",
+      "disposition": "held exact query-bearing link, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwebarchive.nationalarchives.gov.uk%2Fukgwa%2F20140716212200%2Fhttp%3A%2Fwww.insolvencydirect.bis.gov.uk%2Fotherinformation%2Fstatistics%2Fhistoricdata%2FHDmenu.htm&data=05%7C01%7Cstatistics%40insolvency.gov.uk%7C089c66dfcc9840297a6008da3eec4af3%7C9a18d34af01e4c31ad16523150b47949%7C1%7C0%7C637891481828945690%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=s8H6sx%2FQuYgQ78jGT3QPWbT4KiVz%2BK%2FCSQu2Ny3blK8%3D&reserved=0",
+      "discovery_page": "guide.links.json",
+      "disposition": "held exact query-bearing link, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "original_url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwebarchive.nationalarchives.gov.uk%2Fukgwa%2F20140716212200%2Fhttp%3A%2Fwww.insolvencydirect.bis.gov.uk%2Fotherinformation%2Fstatistics%2Fhistoricdata%2FHDmenu.htm&data=05%7C01%7Cstatistics%40insolvency.gov.uk%7C089c66dfcc9840297a6008da3eec4af3%7C9a18d34af01e4c31ad16523150b47949%7C1%7C0%7C637891481828945690%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=s8H6sx%2FQuYgQ78jGT3QPWbT4KiVz%2BK%2FCSQu2Ny3blK8%3D&reserved=0",
+      "discovery_page": "guide.links.json",
+      "disposition": "held exact query-bearing link, not retrieved or rewritten; no permission inference"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-HOLD-SIC",
+      "disposition": "Nov 2026 source says trader SIC unavailable; update expected by January 2027; no zero or non-applicability. ONS query-bearing workbook remains held."
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-HOLD-IVA2021",
+      "original_url": "https://www.gov.uk/government/publications/individual-voluntary-arrangement-iva-protocol-2021/iva-protocol-2021",
+      "original_sha256": "75d86aeab799e1004442cdc716fc9886c7adf0211a503754cfec9c4d015fbdf7",
+      "disposition": "historical exact reference, source says not for use after 30 June 2025; no current rule evidence; 2025 Annex 4 marked withdrawn, not fetched."
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-HOLD-ANNUAL",
+      "disposition": "Long-run series and workbook not retrieved in bounded pass; three-year annual E&W at Jan 2026 vintage plus latest month separate; no inferred annual prior histories for Breathing Space/NI or final 2026 counts."
+    }
+  ],
+  "unmatched_group_refs": [],
+  "missing_exact_revision_or_locator_refs": [],
+  "capture_attempts": [
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-STRIPEUK",
+      "source_id": "D50-LBG-S-STRIPEUK",
+      "key": "STRIPEUK",
+      "url": "https://stripe.com/gb/newsroom/news/lloyds-and-stripe",
+      "original_url": "https://stripe.com/gb/newsroom/news/lloyds-and-stripe",
+      "retrieved_at": "2026-12-30T06:00:43.748472+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 381318,
+      "sha256": "25b454bd0643edb1b9d0d04411276ea3693e27b3863c7931a9fed76f1f7a4c87",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-PRIMEEN",
+      "source_id": "D50-LBG-S-PRIMEEN",
+      "key": "PRIMEEN",
+      "url": "https://enigio.com/news/prime-bank-lloyds-and-enigio-take-uk-bangladesh-digital-trade-to-everyday-scale/",
+      "original_url": "https://enigio.com/news/prime-bank-lloyds-and-enigio-take-uk-bangladesh-digital-trade-to-everyday-scale/",
+      "retrieved_at": "2026-12-30T06:00:43.749397+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 128438,
+      "sha256": "bf93e1b0e031f082bf7735b6e223201b6a6bc67b5662a4716f8b4a01973e3e95",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P23",
+      "source_id": "D50-LBG-S-P23",
+      "key": "P23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.612903+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": "200",
+      "content_type": "application/pdf",
+      "bytes": 2830558,
+      "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [
+        "BANK-RP-35353e17f93f8e0d61c96a"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Prior captured original revalidated locally, source status not admitted, no HTTP attempt this slot.",
+      "reason": null,
+      "exact_prior_capture_pair_ref": "BANK-RP-35353e17f93f8e0d61c96a",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P24",
+      "source_id": "D50-LBG-S-P24",
+      "key": "P24",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.611760+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": "200",
+      "content_type": "application/pdf",
+      "bytes": 2456873,
+      "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [
+        "BANK-RP-efe15b7e7c233a183bdb24"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Prior captured original revalidated locally, source status not admitted, no HTTP attempt this slot.",
+      "reason": null,
+      "exact_prior_capture_pair_ref": "BANK-RP-efe15b7e7c233a183bdb24",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P25",
+      "source_id": "D50-LBG-S-P25",
+      "key": "P25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:20.123498+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": "200",
+      "content_type": "application/pdf",
+      "bytes": 1509107,
+      "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [
+        "BANK-RP-305485902214462caf76b5"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Prior captured original revalidated locally, source status not admitted, no HTTP attempt this slot.",
+      "reason": null,
+      "exact_prior_capture_pair_ref": "BANK-RP-305485902214462caf76b5",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-PH26",
+      "source_id": "D50-LBG-S-PH26",
+      "key": "PH26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.601402+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": "200",
+      "content_type": "application/pdf",
+      "bytes": 926560,
+      "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [
+        "BANK-RP-0c66187304c402f934367c"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Prior captured original revalidated locally, source status not admitted, no HTTP attempt this slot.",
+      "reason": null,
+      "exact_prior_capture_pair_ref": "BANK-RP-0c66187304c402f934367c",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P26",
+      "source_id": "D50-LBG-S-P26",
+      "key": "P26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "original_url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "retrieved_at": "2026-12-29T23:57:58.605272+00:00",
+      "retrieval_date": "2026-12-29",
+      "http_status": "200",
+      "content_type": "application/pdf",
+      "bytes": 130397,
+      "sha256": "aa30c2b3e228e83b35a66027d1e2b4714ceb1592b14ca8427aefc6dc9b8bad20",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [
+        "BANK-RP-f4a45ce2cfbb881c44051c"
+      ],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Prior captured original revalidated locally, source status not admitted, no HTTP attempt this slot.",
+      "reason": null,
+      "exact_prior_capture_pair_ref": "BANK-RP-f4a45ce2cfbb881c44051c",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-STRIPELB",
+      "source_id": "D50-LBG-S-STRIPELB",
+      "key": "STRIPELB",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-and-stripe.html",
+      "original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-and-stripe.html",
+      "retrieved_at": "2026-12-30T05:58:59.384206+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 313553,
+      "sha256": "ff5ac497928d76348ee3186a3a6f7dc5d19110e6d4e3d751f12411e2ab560fb8",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-STRIPESP",
+      "source_id": "D50-LBG-S-STRIPESP",
+      "key": "STRIPESP",
+      "url": "https://stripe.com/newsroom/news/lloyds-and-stripe",
+      "original_url": "https://stripe.com/newsroom/news/lloyds-and-stripe",
+      "retrieved_at": "2026-12-30T05:58:59.384674+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "307",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": null,
+      "sha256": null,
+      "source_status": "held/not admitted: original access failed or redirect",
+      "redirect": "https://stripe.com/gb/newsroom/news/lloyds-and-stripe",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": "Original source returned 307 to separately identified literal UK-locale original; no fact use from 307 response. Separate clean UK exact direct original 200, preflight cleared, not masking any hold.",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-TRADELB",
+      "source_id": "D50-LBG-S-TRADELB",
+      "key": "TRADELB",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/digitally-executed-documentary-collection.html",
+      "original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/digitally-executed-documentary-collection.html",
+      "retrieved_at": "2026-12-30T05:58:59.385208+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 317477,
+      "sha256": "d84d22ffb4280df738b849e06b7f3e0ad670f72a81c5121ce1674f5587509e5b",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-TRADEEN",
+      "source_id": "D50-LBG-S-TRADEEN",
+      "key": "TRADEEN",
+      "url": "https://enigio.com/news/uk-bangladesh-digital-trade-corridor/",
+      "original_url": "https://enigio.com/news/uk-bangladesh-digital-trade-corridor/",
+      "retrieved_at": "2026-12-30T05:58:59.385655+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 134167,
+      "sha256": "1436593025d9b9fe51e8177808b6a7f4035367808f5d4603eebb790a891daca0",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-FICO",
+      "source_id": "D50-LBG-S-FICO",
+      "key": "FICO",
+      "url": "https://investors.fico.com/news-releases/news-release-details/fico-platform-helps-lloyds-banking-group-say-yes-more-customers",
+      "original_url": "https://investors.fico.com/news-releases/news-release-details/fico-platform-helps-lloyds-banking-group-say-yes-more-customers",
+      "retrieved_at": "2026-12-30T05:58:59.385935+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "403",
+      "content_type": "text/html",
+      "bytes": null,
+      "sha256": null,
+      "source_status": "held/not admitted: original access failed or redirect",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": "Original provider returned 403; no fact use or retry/bypass.",
+      "research_disposition": "held_original_retrieval_failed; no fact, candidate observation, or withdrawal inference from response"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-AGORALB",
+      "source_id": "D50-LBG-S-AGORALB",
+      "key": "AGORALB",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-completes-tokenised-deposit-transactions-through-project-agora.html",
+      "original_url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-completes-tokenised-deposit-transactions-through-project-agora.html",
+      "retrieved_at": "2026-12-30T05:58:59.386318+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 311556,
+      "sha256": "808910895d95fd8b373af9d9387cf4fe1e3cbe6bef9b27fc2f31084e1396fe96",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-AGORABIS",
+      "source_id": "D50-LBG-S-AGORABIS",
+      "key": "AGORABIS",
+      "url": "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments",
+      "original_url": "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments",
+      "retrieved_at": "2026-12-30T05:58:59.386793+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 124488,
+      "sha256": "d427fe8bc1c9c4ea5878ff8551fc69eb651c51e2ef80c222de4f5a3132b8f1bc",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-AGORAPR",
+      "source_id": "D50-LBG-S-AGORAPR",
+      "key": "AGORAPR",
+      "url": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will",
+      "original_url": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will",
+      "retrieved_at": "2026-12-30T05:58:59.387197+00:00",
+      "retrieval_date": "2026-12-30",
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 126106,
+      "sha256": "96d8cad97188380a4788488d59917363e652b3d92dc5d00d2a5cdc280dad5c34",
+      "source_status": "candidate_not_admitted",
+      "redirect": "",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "same_digest_other_locators": [],
+      "prior_held_matches": [],
+      "operation": "Direct exact clean URL attempted, no automatic redirect; hash verified where linked; no Source operation or access circumvention.",
+      "reason": null
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos231",
+      "key": "fos231",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2023",
+      "retrieved_at": "2026-12-30T06:00:22.886511+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2023",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2023",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 98603,
+      "sha256": "d28077cd05c4ae6e153334672f28ab1bba6c0d740c61f576e7834d26e0d0816d",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos232",
+      "key": "fos232",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2023",
+      "retrieved_at": "2026-12-30T06:00:22.887689+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2023",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2023",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 98701,
+      "sha256": "925c8fba08ccc5892fc8df49793f035aab2031a6c2327be490482e96bf35a782",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos241",
+      "key": "fos241",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2024",
+      "retrieved_at": "2026-12-30T06:00:22.888542+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2024",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2024",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 168208,
+      "sha256": "a6d298382cbc36e22a63cc8a7ff4a66a4051111bef560fd3dc75962f93e5a149",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos242",
+      "key": "fos242",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2024",
+      "retrieved_at": "2026-12-30T06:00:22.889540+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2024",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2024",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 138744,
+      "sha256": "ff545bf6122682f077a0aa210a440d64b077ad7ca3534a7ea2b5b521ccab14e3",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos251",
+      "key": "fos251",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2025",
+      "retrieved_at": "2026-12-30T06:00:22.890962+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2025",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 139744,
+      "sha256": "a7921fdf83d996ad92ea0c90a05db8deb5117126768621e4966fa65f14d3ea5c",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos252",
+      "key": "fos252",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
+      "retrieved_at": "2026-12-30T06:00:22.892336+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 141114,
+      "sha256": "cd868e43742b2b33a3f941c4913731e980d0ab73ab1548469b2267277ccb1c65",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fcafine",
+      "key": "fcafine",
+      "url": "https://www.fca.org.uk/news/press-releases/natwest-fined-264.8million-anti-money-laundering-failures",
+      "retrieved_at": "2026-12-30T06:00:22.895145+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/news/press-releases/natwest-fined-264.8million-anti-money-laundering-failures",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.fca.org.uk/news/press-releases/natwest-fined-264.8million-anti-money-laundering-failures",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 157320,
+      "sha256": "39e3644894774204f810c2fb8ce1b43f06ab2eae2e605297f40c2fd832708568",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fcaplea",
+      "key": "fcaplea",
+      "url": "https://www.fca.org.uk/news/press-releases/natwest-plc-pleads-guilty-criminal-proceedings",
+      "retrieved_at": "2026-12-30T06:00:22.899071+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/news/press-releases/natwest-plc-pleads-guilty-criminal-proceedings",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.fca.org.uk/news/press-releases/natwest-plc-pleads-guilty-criminal-proceedings",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 156030,
+      "sha256": "dc280c8a75aadf3f3a09183011570d104c2ebba215e065f6a3bdfd27031b3cc9",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-judgment",
+      "key": "judgment",
+      "url": "https://www.judiciary.uk/judgments/r-v-national-westminster-bank/",
+      "retrieved_at": "2026-12-30T06:00:27.536948+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.judiciary.uk/judgments/r-v-national-westminster-bank/",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.judiciary.uk/judgments/r-v-national-westminster-bank/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 69794,
+      "sha256": "292e9f08aae9584319b4b8b4a62a2425d46f95bd605e7d2176d19993bb658856",
+      "source_status": "excluded_discovery_no_reliance",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": [],
+      "error": "Judiciary index discovered; no use of fragment-bearing search hit or underlying PDF from rejected mixed batch. FCA own records sufficient."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-psr2023",
+      "key": "psr2023",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "retrieved_at": "2026-12-30T06:02:01.159496+00:00",
+      "redirect_chain": [],
+      "source_status": "held",
+      "error": "redirect or locator held: no fetch",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-psrindex",
+      "key": "psrindex",
+      "url": "https://www.psr.org.uk/app-fraud-data/",
+      "retrieved_at": "2026-12-30T06:02:01.159712+00:00",
+      "redirect_chain": [],
+      "source_status": "held",
+      "error": "redirect or locator held: no fetch",
+      "research_disposition": "held_before_request; no HTTP request attempted due existing hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fcaclose",
+      "key": "fcaclose",
+      "url": "https://www.fca.org.uk/news/statements/fca-statement-regarding-natwest-group",
+      "retrieved_at": "2026-12-30T06:03:02.099104+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/news/statements/fca-statement-regarding-natwest-group",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.fca.org.uk/news/statements/fca-statement-regarding-natwest-group",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155519,
+      "sha256": "b23abd1c7e89f6307b5a3ccbe205ed80de518e5399b0ecd1b90f9fe86fb4de1d",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fcaboard",
+      "key": "fcaboard",
+      "url": "https://www.fca.org.uk/news/statements/natwest-board-announcement",
+      "retrieved_at": "2026-12-30T06:03:02.100438+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/news/statements/natwest-board-announcement",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.fca.org.uk/news/statements/natwest-board-announcement",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 153105,
+      "sha256": "d3690667d567c7303c67e9b0e23ec87423fc5b6febc23df168f28a7ddafc22ef",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fcafines",
+      "key": "fcafines",
+      "url": "https://www.fca.org.uk/news/news-stories/2021-fines",
+      "retrieved_at": "2026-12-30T06:03:02.101814+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.fca.org.uk/news/news-stories/2021-fines",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.fca.org.uk/news/news-stories/2021-fines",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160988,
+      "sha256": "70699da435b05e2d9b940364b0f647efa79ef03ef2a0db95ad42e1c76f31c35e",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-cmaretail",
+      "key": "cmaretail",
+      "url": "https://www.gov.uk/government/publications/cma-letter-to-natwest-about-breaching-parts-7-8-and-9-of-the-retail-banking-order",
+      "retrieved_at": "2026-12-30T06:03:02.104820+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.gov.uk/government/publications/cma-letter-to-natwest-about-breaching-parts-7-8-and-9-of-the-retail-banking-order",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.gov.uk/government/publications/cma-letter-to-natwest-about-breaching-parts-7-8-and-9-of-the-retail-banking-order",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 71868,
+      "sha256": "e42522bb79caafdda7630e7b3fa563b69450549ca370a3c7621c10236bda354c",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-cmaretailletter",
+      "key": "cmaretailletter",
+      "url": "https://assets.publishing.service.gov.uk/media/683f0c5e2c163eb35f1e4557/Letter_to_NatWest_Group_plc.pdf",
+      "retrieved_at": "2026-12-30T06:03:23.559508+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/683f0c5e2c163eb35f1e4557/Letter_to_NatWest_Group_plc.pdf",
+          "status": 200
+        }
+      ],
+      "final_url": "https://assets.publishing.service.gov.uk/media/683f0c5e2c163eb35f1e4557/Letter_to_NatWest_Group_plc.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 132507,
+      "sha256": "85c06479d67d7b88e82a388d6f7547f4944ef3cdc8aefba4f4cdfa360a0bf8e7",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [],
+      "same_locator_other_digests": []
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos231book",
+      "key": "fos231book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324341/Business-complaints-data-H1-2023.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos232book",
+      "key": "fos232book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324426/Business-complaints-data-H2-2023.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos241book",
+      "key": "fos241book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324493/Business-complaints-data-H1-2024.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos242book",
+      "key": "fos242book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324596/Business-complaints-data-H2-2024.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos251book",
+      "key": "fos251book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324668/Business-complaints-data-H1-2025.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos252book",
+      "key": "fos252book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324827/Business-complaints-data-H2-2025.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos26book",
+      "key": "fos26book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324897/Business-complaints-data-H1-2026.xlsx",
+      "source_status": "held_auto_review_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "FOS workbook capture batch rejected by auto-review as contrary to held-source controls; no successful response verified, no bytes inspected or relied on, no alternate workbook or proxy. Hold preserved.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-judgmentpdf",
+      "key": "judgmentpdf",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/FCA-v-Natwest-Sentencing-remarks-131221.pdf",
+      "source_status": "excluded_rejected_mixed_batch_no_reliance",
+      "http_status": null,
+      "retrieved_at": null,
+      "error": "Mixed capture batch rejected; no result or PDF bytes inspected or relied on. Temporary PDF removed; no alternate use of fragment-bearing search result. FCA own press release sufficient.",
+      "research_disposition": "rejected capture batch, no verified HTTP retrieval; no response inspected or relied on; no alternative sought; preserve hold"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos26",
+      "key": "fos26",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "retrieved_at": "2026-12-29T12:04:36.015650+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 139737,
+      "sha256": "9b6af7a61b255c3df3d9fc9de2e80043aec7c5cf4877e0b53ce94dcb78901418",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [
+        "BANK-RP-31dc72785eeabf50ce8b37"
+      ],
+      "same_locator_other_digests": [],
+      "capture_mode": "exact retained bytes locally rehashed 2026-12-30; not new retrieval",
+      "prior_source_id": "R32-SRC-3086f866ed278dceff1a",
+      "exact_prior_capture_pair_ref": "BANK-RP-31dc72785eeabf50ce8b37",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fosmethod",
+      "key": "fosmethod",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+      "retrieved_at": "2026-12-29T12:04:38.914920+00:00",
+      "redirect_chain": [
+        {
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+          "status": 200
+        }
+      ],
+      "final_url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 94129,
+      "sha256": "4ec3cdb4f57fc148816c89c93282a17f783550ca54ed68bffbd44f4c5b9c0f33",
+      "source_status": "candidate_not_admitted",
+      "prior_exact_matches": [
+        "BANK-RP-0979a4da03375fe463f1cd"
+      ],
+      "same_locator_other_digests": [],
+      "capture_mode": "exact retained bytes locally rehashed 2026-12-30; not new retrieval",
+      "prior_source_id": "R32-SRC-aa2af4f6e7ed03e25a11",
+      "exact_prior_capture_pair_ref": "BANK-RP-0979a4da03375fe463f1cd",
+      "research_disposition": "retained candidate exact revision revalidated in capture; no eligible reuse or new claim inferred"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-NOV26",
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026/commentary-individual-insolvency-statistics-november-2026",
+      "retrieved_at": "2026-12-30T05:59:30.869417+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 186328,
+      "sha256": "69e3e5bb309f32f1d557c59d23b2a698a6fac36249870cdebc42c4b1041f3f28"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-NOV26INDEX",
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026",
+      "retrieved_at": "2026-12-30T05:59:30.870303+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 87483,
+      "sha256": "1ea786a5bd5faa40097c772deb384fc84cdb79a64d43ea55d0e40002c8f9f9bf"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-METHOD",
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026/methodology-and-quality-document-individual-insolvency-statistics-november-2026",
+      "retrieved_at": "2026-12-30T05:59:30.870741+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 113533,
+      "sha256": "ffd4bc211a424fbfd6c698f02782f4ff414fff7d8f5b9ff0831958638a3247a1"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-DEC25",
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-december-2025/commentary-individual-insolvency-statistics-december-2025",
+      "retrieved_at": "2026-12-30T05:59:30.871640+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 204982,
+      "sha256": "afa4b901c4fd3c6530f2d15aa8a9af9f22d84f8512fdcd31594f38e1e833d413"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-DEC24",
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-december-2024/commentary-individual-insolvency-statistics-december-2024",
+      "retrieved_at": "2026-12-30T05:59:30.876085+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 190962,
+      "sha256": "8c175186c92d5d449f64a70bfd718f8b543e8d4b2a81d7e338ad7c985c56aac6"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-IVA25",
+      "url": "https://www.gov.uk/government/statistics/individual-voluntary-arrangements-outcomes-and-providers-2025/commentary-individual-voluntary-arrangements-outcomes-and-providers-2025",
+      "retrieved_at": "2026-12-30T05:59:30.877884+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 164227,
+      "sha256": "7fd5538e95dfdaf81f18de607746f6194df0c13524e077e580ed35a8829177bb"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-IVA25INDEX",
+      "url": "https://www.gov.uk/government/statistics/individual-voluntary-arrangements-outcomes-and-providers-2025",
+      "retrieved_at": "2026-12-30T05:59:35.207808+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 80819,
+      "sha256": "10c1324be8f73d3b572d73512147c312029123fce3fb531c66d82cb243e0e215"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-SCOTQ2",
+      "url": "https://www.aib.gov.uk/publications/scottish-statutory-debt-solutions-statistics-july-to-september-2026-2026-27-quarter-2",
+      "retrieved_at": "2026-12-30T05:59:35.209913+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 252518,
+      "sha256": "66343ecb35ae639c13951ac138b6e7acc7839c18885c04a04091b812be176c3c"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-SCOTANNUAL",
+      "url": "https://www.aib.gov.uk/publications/scottish-statutory-debt-solutions-annual-statistics-2025-26",
+      "retrieved_at": "2026-12-30T05:59:35.313290+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 185553,
+      "sha256": "f8299b48ed1ca4912fd3e6f9bd2808c6d6fb6ce0326637fabb399c4906da2848"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-SCOT24",
+      "url": "https://www.aib.gov.uk/news/scottish-statutory-debt-solutions-statistics-for-2023-24",
+      "retrieved_at": "2026-12-30T05:59:35.733065+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 22330,
+      "sha256": "1da5836f3b12619b57693e6c7db8c44cc3110c2f569ac161e844cb9ea8d1c47d"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-SCOT25",
+      "url": "https://aib.gov.uk/news/scottish-statutory-debt-solutions-statistics-april-2024-to-march-2025-2024-25",
+      "retrieved_at": "2026-12-30T05:59:35.763650+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 22065,
+      "sha256": "5903dcdde721a2f9484177f39c43252883212f2453dc2803f349398b47fe3a3f"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-PRACT25",
+      "url": "https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2025/annual-review-of-insolvency-practitioner-regulation-2025",
+      "retrieved_at": "2026-12-30T05:59:35.786861+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 278808,
+      "sha256": "f02004f94e9a652e016ee69e38489828522771f8c9b98be990ef0c97f6c40499"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-PRACT24",
+      "url": "https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2024/annual-review-of-insolvency-practitioner-regulation-2024",
+      "retrieved_at": "2026-12-30T05:59:38.556949+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 281797,
+      "sha256": "9b13710d6aedd2f305e04ac00e7554a640d2812814a0fdfdfc400813e69c0a85"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-PRACT23",
+      "url": "https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2023/annual-review-of-insolvency-practitioner-regulation-2023",
+      "retrieved_at": "2026-12-30T05:59:38.856893+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 244664,
+      "sha256": "29a2928d0519ef1e1921fd7cb1c51a3f9fec42f8520f1fe990fad34d430f6c2c"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-PROTOCOL25",
+      "url": "https://www.gov.uk/government/publications/individual-voluntary-arrangement-iva-protocol/iva-protocol-2025",
+      "retrieved_at": "2026-12-30T05:59:39.128526+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 115906,
+      "sha256": "f403314a9def894c0d338ce794bcbbbe5e635cf5ccaa56cc7ae1a1f3e30e0c0e"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-PROTOCOL21",
+      "url": "https://www.gov.uk/government/publications/individual-voluntary-arrangement-iva-protocol-2021/iva-protocol-2021",
+      "retrieved_at": "2026-12-30T05:59:39.362904+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 133312,
+      "sha256": "75d86aeab799e1004442cdc716fc9886c7adf0211a503754cfec9c4d015fbdf7"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-FCA",
+      "url": "https://www.fca.org.uk/publications/policy-statements/ps23-5-debt-packagers-feedback-cp23-5-final-rules",
+      "retrieved_at": "2026-12-30T05:59:39.607291+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 161297,
+      "sha256": "698f190350be41f86ea94e3fd0a2b2fb59002deaac4073a82ce345943fc727c9"
+    },
+    {
+      "strand": "UKB",
+      "id": "R50-UKB-GUIDE",
+      "url": "https://www.gov.uk/government/publications/insolvency-statistics-policy-and-procedures/guide-to-insolvency-statistics",
+      "retrieved_at": "2026-12-30T05:59:39.621784+00:00",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "redirect": "",
+      "curl_returncode": 0,
+      "bytes": 210712,
+      "sha256": "3bc4ae41e457f50e3c9656dbf9d4dc9e1c1635759d88af2eb79b3c983d742032"
+    }
+  ],
+  "failed_capture_holds": [
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-STRIPESP",
+      "url": "https://stripe.com/newsroom/news/lloyds-and-stripe",
+      "http_status": "307",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-FICO",
+      "url": "https://investors.fico.com/news-releases/news-release-details/fico-platform-helps-lloyds-banking-group-say-yes-more-customers",
+      "http_status": "403",
+      "action": "Obtain exact accessible original under permitted operation or owner review; preserve failure and lifecycle hold."
+    }
+  ],
+  "rejected_capture_batch_unverified_locators": [
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos231book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324341/Business-complaints-data-H1-2023.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos232book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324426/Business-complaints-data-H2-2023.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos241book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324493/Business-complaints-data-H1-2024.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos242book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324596/Business-complaints-data-H2-2024.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos251book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324668/Business-complaints-data-H1-2025.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos252book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324827/Business-complaints-data-H2-2025.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos26book",
+      "url": "https://www.financial-ombudsman.org.uk/files/324897/Business-complaints-data-H1-2026.xlsx",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-judgmentpdf",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/FCA-v-Natwest-Sentencing-remarks-131221.pdf",
+      "http_status": null,
+      "action": "Keep exact blocked original; independent Source owner review only, no circumvention."
+    }
+  ],
+  "held_before_request": [
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-psr2023",
+      "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-psrindex",
+      "url": "https://www.psr.org.uk/app-fraud-data/",
+      "http_status": null,
+      "action": "Preserve existing no-fetch hold; no substitute evidence."
+    }
+  ],
+  "excluded_held_discovery_responses": [],
+  "retained_capture_matches": [
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+      "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641",
+      "prior_pair_ref": "BANK-RP-35353e17f93f8e0d61c96a",
+      "admission": "not established"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P24",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+      "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0",
+      "prior_pair_ref": "BANK-RP-efe15b7e7c233a183bdb24",
+      "admission": "not established"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+      "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436",
+      "prior_pair_ref": "BANK-RP-305485902214462caf76b5",
+      "admission": "not established"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-PH26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+      "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674",
+      "prior_pair_ref": "BANK-RP-0c66187304c402f934367c",
+      "admission": "not established"
+    },
+    {
+      "strand": "LBG",
+      "id": "D50-LBG-S-P26",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-pillar-3.pdf",
+      "sha256": "aa30c2b3e228e83b35a66027d1e2b4714ceb1592b14ca8427aefc6dc9b8bad20",
+      "prior_pair_ref": "BANK-RP-f4a45ce2cfbb881c44051c",
+      "admission": "not established"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fos26",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
+      "sha256": "9b6af7a61b255c3df3d9fc9de2e80043aec7c5cf4877e0b53ce94dcb78901418",
+      "prior_pair_ref": "BANK-RP-31dc72785eeabf50ce8b37",
+      "admission": "not established"
+    },
+    {
+      "strand": "NWG",
+      "id": "R50-NWG-S-fosmethod",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/how-we-categorise-data",
+      "sha256": "4ec3cdb4f57fc148816c89c93282a17f783550ca54ed68bffbd44f4c5b9c0f33",
+      "prior_pair_ref": "BANK-RP-0979a4da03375fe463f1cd",
+      "admission": "not established"
+    }
+  ],
+  "query_bearing_ons_workbook": "original hold remains; no access, no stripping/reconstruction"
+}
