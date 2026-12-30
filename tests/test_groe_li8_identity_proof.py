@@ -1,4 +1,5 @@
 """Read-only release-triggered proof, separate from production delivery."""
+from dataclasses import replace
 import base64
 import time
 from pathlib import Path
@@ -135,7 +136,7 @@ def test_reusable_identity_job_cannot_use_delivery_or_research():
     workflow=Path(".github/workflows/groe-li7-review.yml").read_text()
     review,identity_job=workflow.split("\n  identity-proof:\n")
     assert "github.event_name == 'workflow_dispatch' && !inputs.identity_proof" in review
-    assert "github.event_name == 'push' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio" in identity_job
+    assert "(github.event_name == 'push' || github.event_name == 'workflow_dispatch') && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio" in identity_job
     assert "groe_factory_identity" in identity_job
     assert "secrets." not in identity_job and "groe_factory_reviewer" not in identity_job
     assert "groe_li7_reviewer" not in identity_job and "research checkpoint" not in identity_job
@@ -149,9 +150,29 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     assert "  push:\n    branches: [main]\n    paths:" in pre and "  schedule:" not in workflow
     assert pre.count("github.event_name == 'workflow_dispatch'")==2
     assert "github.event_name == 'push'" in identity_job
+    assert "github.event_name == 'workflow_dispatch' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio" in identity_job
+    assert pre.count("!inputs.identity_proof")==2
     assert "identity_proof: true" in identity_job and "secrets:" not in identity_job
     assert not any(x in identity_job for x in ("deliver:","proposal:","portfolio:","window:"))
     pins=re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",workflow)
     assert len(pins)==3 and pins[0]=="c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d"
-    assert pins[1]=="914038188a44510aa4a3b39db07fb928f89b3464"
-    assert pins[2]!=pins[1]
+    assert pins[1]==pins[2]
+
+def test_manual_event_is_bound_and_cannot_deliver(identity,monkeypatch):
+    ctx,token,jwks,now=identity
+    manual=replace(ctx,event="workflow_dispatch")
+    actual=token(event_name=manual.event,aud=manual.audience())
+    receipt=proof.verify_identity(actual,manual,keys=jwks,now=now)
+    assert receipt["event"]=="workflow_dispatch" and receipt["production_delivery"] is False
+    with pytest.raises(proof.ProofHold):
+        proof.verify_identity(actual,ctx,keys=jwks,now=now)
+    with pytest.raises(proof.ProofHold):
+        proof.verify_identity(token(),manual,keys=jwks,now=now)
+    with pytest.raises(proof.ProofHold):
+        proof.verify_identity(actual,replace(manual,event="schedule"),keys=jwks,now=now)
+    monkeypatch.setenv(att.MODE_ENV,att.MODE)
+    monkeypatch.setenv(att.WORKFLOW_ENV,ctx.reviewer_sha)
+    monkeypatch.setenv(att.SUBJECT_ENV,receipt["subject"])
+    monkeypatch.setenv(att.SOURCE_ENV,"c"*64)
+    with pytest.raises(att.AttestationHold):
+        att.verify(actual,{}, {},None,keys=jwks,now=now)

@@ -81,8 +81,8 @@ jobs:
           git checkout --detach "$TRUSTED_SHA"
           test "$(git rev-parse HEAD)" = "$TRUSTED_SHA"
           if [[ "$PORTFOLIO" == "true" ]]; then
-            git fetch --depth=1 --filter=blob:none origin 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
-            test "$(git rev-parse FETCH_HEAD)" = 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
+            git fetch --depth=1 --filter=blob:none origin cf9dee44799ca6852ea03cca62307b4ecbb2dbbe
+            test "$(git rev-parse FETCH_HEAD)" = cf9dee44799ca6852ea03cca62307b4ecbb2dbbe
           else
             git fetch --depth=1 --filter=blob:none origin 71826956570d62ba979adc574ade2cb13b968aad
           fi
@@ -125,8 +125,8 @@ jobs:
 
   identity-proof:
     # Separate job: cannot receive production delivery inputs, secrets or
-    # research payload. A push is not an accepted production event.
-    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'push' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio
+    # research payload. The dedicated proof audience is not accepted for production.
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -157,7 +157,7 @@ jobs:
           assert claims['aud']=='urn:groe:li8:identity-bootstrap'
           assert claims['repository']=='rdidale-jpg/CIOS' and claims['repository_id']=='1283098632'
           assert claims['repository_owner_id']=='297654141' and claims['ref']=='refs/heads/main'
-          assert claims['event_name']=='push' and claims['runner_environment']=='github-hosted'
+          assert claims['event_name']==os.environ['GITHUB_EVENT_NAME'] and claims['event_name'] in ('push','workflow_dispatch') and claims['runner_environment']=='github-hosted'
           assert claims['workflow_ref']=='rdidale-jpg/CIOS/.github/workflows/groe-li7-dispatch.yml@refs/heads/main'
           assert claims['job_workflow_ref']=='rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@'+sha
           assert claims['sha']==claims['workflow_sha']==os.environ['GITHUB_SHA']

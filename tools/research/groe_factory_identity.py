@@ -1,8 +1,8 @@
 """Read-only GitHub workload identity receipt, intentionally not a delivery token.
 
 Runs exclusively in the exact immutable reviewer invoked by a main-branch
-push of the controlled caller. It has no Source catalogue, owner scope,
-private API, archive or promotion endpoint. Its audience and event cannot
+push or explicitly requested manual proof of the controlled caller. It has no Source catalogue, owner scope,
+private API, archive or promotion endpoint. Its proof-only audience cannot
 satisfy the existing production verifier. No protected runtime changes.
 """
 from contextlib import contextmanager
@@ -49,23 +49,24 @@ class Context:
     main_sha: str
     run_id: str
     run_attempt: str
+    event: str = "push"
 
     def validate(self):
-        att.require(att.hex_value(self.reviewer_sha,40) and att.hex_value(self.main_sha,40)
+        att.require(self.event in ("push","workflow_dispatch") and att.hex_value(self.reviewer_sha,40) and att.hex_value(self.main_sha,40)
                     and all(isinstance(x,str) and x.isascii() and x.isdigit()
                             and 0<len(x)<=24 for x in (self.run_id,self.run_attempt)))
 
     def audience(self):
         self.validate()
         return PROOF_PREFIX+att.digest([att.REPO_ID,att.OWNER_ID,att.CALLER,self.reviewer_sha,
-                                        self.main_sha,self.run_id,self.run_attempt,"push"])
+                                        self.main_sha,self.run_id,self.run_attempt,self.event])
 
 
 def verify_identity(token, context, *, keys=None, now=None):
     """Verify real signed workload claims with no Source or production policy.
 
-    In particular, this does not establish the subject of a different event
-    (workflow_dispatch or schedule). The exact observed subject is returned
+    In particular, this establishes only the exact event in this context,
+    not a schedule or production delivery. The exact observed subject is returned
     only after checking the signature and every fixed/current context field.
     """
     with stage("context"):
@@ -83,7 +84,7 @@ def verify_identity(token, context, *, keys=None, now=None):
           and isinstance(header.get("kid"),str) and 0<len(header["kid"])<=256, "token_header")
     expected={"iss":att.ISSUER,"aud":context.audience(),"repository":att.REPO,
               "repository_id":att.REPO_ID,"repository_owner_id":att.OWNER_ID,
-              "ref":"refs/heads/main","ref_type":"branch","event_name":"push",
+              "ref":"refs/heads/main","ref_type":"branch","event_name":context.event,
               "runner_environment":"github-hosted","workflow_ref":att.CALLER,
               "job_workflow_ref":att.WORKFLOW+"@"+context.reviewer_sha,
               "job_workflow_sha":context.reviewer_sha,
@@ -118,7 +119,7 @@ def verify_identity(token, context, *, keys=None, now=None):
     # No token, jti, private scope, Source value or permission in the receipt.
     return {"status":"verified_github_workload_identity","issuer":att.ISSUER,"subject":subject,
             "repository":att.REPO,"repository_id":att.REPO_ID,"owner_id":att.OWNER_ID,
-            "caller":att.CALLER,"event":"push","ref":"refs/heads/main",
+            "caller":att.CALLER,"event":context.event,"ref":"refs/heads/main",
             "reviewer_sha":context.reviewer_sha,"main_sha":context.main_sha,
             "run_id":context.run_id,"run_attempt":context.run_attempt,
             "production_delivery":False,"source_authority":"not_evaluated",
@@ -145,11 +146,11 @@ def request_token(audience):
 def main():
     try:
         with stage("runner_context"):
-            att.require(os.environ.get("GITHUB_EVENT_NAME")=="push" and os.environ.get("GITHUB_REF")=="refs/heads/main"
+            att.require(os.environ.get("GITHUB_EVENT_NAME") in ("push","workflow_dispatch") and os.environ.get("GITHUB_REF")=="refs/heads/main"
                         and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
                         and os.environ.get("GITHUB_REPOSITORY")==att.REPO)
             context=Context(os.environ["IDENTITY_REVIEWER_SHA"],os.environ["GITHUB_SHA"],
-                            os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"])
+                            os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],os.environ["GITHUB_EVENT_NAME"])
             audience=context.audience()
         with stage("issuer_token_request"):
             token=request_token(audience)

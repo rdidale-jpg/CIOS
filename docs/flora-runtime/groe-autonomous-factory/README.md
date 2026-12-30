@@ -415,3 +415,103 @@ shared production verifier still has the previous time predicate; any
 required production correction needs separately reviewed evidence and
 owner-scope approval. Actual GitHub identity and production-event trust
 remain unproven until their respective live evidence.
+
+## One portfolio-wide operational activation package — 30 December 2026
+
+The product owner approved preparing a single revocable portfolio-wide
+activation package, with independently verified lawful current factual
+revisions, explicit staging and retention decisions, and existing
+authenticated owner/workspace/twin permissions. This is engineering scope
+only; it is not an operation approval, Source grant, credential, private
+data access, activation, schedule or release approval.
+
+PR #844 merged at `3fddaf7d61ecf0251769caeb4c69e251d8a910f3`.
+Actual GitHub [workload proof run 52844895912](https://github.com/rdidale-jpg/CIOS/actions/runs/52844895912)
+passed the issuer signature and exact context checks. Its subject was
+`repo:rdidale-jpg/CIOS:ref:refs/heads/main`, event push, no live delivery.
+It is not evidence for manual or scheduled production authority.
+
+The new explicit, mutually exclusive manual **identity_proof** option has no
+delivery/portfolio/proposal inputs, Source or scope secrets, data checkout
+or live endpoint. It verifies the actual manual event with a separately
+event-bound proof-only audience. The portfolio reviewer and proof job will
+share an exact immutable reviewer revision so the manual proof is about the
+actual intended workload, not another reviewer. The legacy reviewer pin and
+protected server files remain unchanged. The intended portfolio checkpoint
+is the observed data-only #809 branch revision
+`cf9dee44799ca6852ea03cca62307b4ecbb2dbbe` (research through run 65).
+No research branch checkout, merge, credential, dispatch or schedule
+change. The GitHub connector presently does not expose workflow dispatch;
+successful local/hosted PR tests are not the actual manual-event proof.
+A separately authorised dispatch capability is still needed. The protected
+production time predicate may also need the same independently validated
+issuer compatibility correction; it is not silently changed.
+
+The existing factual Source category **proposal** compiler now distinguishes
+monetary and structured use (exact separate staging/retention uses and
+minimal retained form). Both still require existing strict owned revision,
+independently established lawful acquisition and cumulative review, and
+routine factual-use validation; output remains proposed, never effective.
+A monetary category does not cover structured use by implication.
+
+```sh
+python -m tools.research.groe_factory_activation cf9dee44799ca6852ea03cca62307b4ecbb2dbbe
+```
+
+The executable worklist associates *each complete group* with the exact
+deduplicated source revision tickets necessary to review it, prioritising
+enterprise coverage, industry coverage, then refresh, preserving fair group
+order. A host hint is neither publisher identity nor legal permission.
+Research subject routes are never private tenant identifiers; the existing
+authenticated owner must supply the exact scope and standing policy.
+Aggregate-only command output does not contain private IDs, claim values,
+tokens or permission grants.
+
+| Sector | Independent factual-review groups | Revision review | Hold | Research-subject queues |
+| --- | ---: | ---: | ---: | ---: |
+| Banking | 278 | 26 | 167 | 12 |
+| Aviation | 212 | 3 | 318 | 23 |
+| Government | 395 | 8 | 326 | 9 |
+| Energy | 436 | 9 | 385 | 10 |
+| Technology | 329 | 6 | 325 | 6 |
+| Telecommunications | 360 | 6 | 373 | 13 |
+| Total | 2,010 | 58 | 1,894 | 73 |
+
+3,962 groups; 1,712 exact source revision tickets and 3,701 dependency
+edges. Five exact pairs have a unique existing owner record but need a
+category/revision decision; 1,707 need acquisition/admission by the
+existing Source owner. There are zero verified effective operations and
+zero verified private owner scopes. Source-ticket digest
+`38c42c1d9ae36732e55337c5b9ce1117f9781a99be9a4e71b43e412ce70fff25`;
+subject-ticket digest
+`2270708961d3fa5547a3f200cf65a656e70f2475dd4b1077ba358675edb06c1c`.
+These are routing inventories, not 73 verified twins or accepted facts.
+
+**Remaining activation sequence, one package across six sectors:**
+
+1. Establish actual safe dispatcher and issuer event evidence for the exact
+   shared immutable portfolio reviewer, plus independent effective Source
+   owner category and lawful acquisition/retention rules. For new records,
+   the existing owner must make authenticated current-revision admissions;
+   the worklist does not create a new Source writer or registry. Publisher
+   terms, legal basis, document category, original bytes and cumulative-use
+   exceptions are independently verified; public availability is not a grant.
+2. Establish authenticated existing private owner/workspace/twin identities,
+   exact admissible axes and complete group semantic reviews through the
+   existing owners. Provision the trusted catalogue via an authorised
+   secret/service route, not public Git or researcher input; the current
+   connector does not expose GitHub secret provisioning. No personal
+   credential or inferred owner identity.
+3. Prepare signed proposals only for groups with all required effective
+   decisions. Activate exact authorised standing policies through the
+   existing owner path then perform real bounded append and replay/readback.
+   Cohort/industry readback and native Lloyds/easyJet benchmark QA remain
+   required. Any ambiguous, revoked,
+   conflicting, incomplete or unsupported item is held as an exception.
+4. Prove and approve the real recurring trigger separately. No automatic
+   schedule, deployment, identity/Source grant, private access, canonical
+   mutation, certification or Pipeline change in this package.
+
+This remains an operational HOLD while Source and tenant authorities and
+actual delivery are unverified. The approved design avoids repeat owner
+claim reviews, not legitimate rights or security obligations.
