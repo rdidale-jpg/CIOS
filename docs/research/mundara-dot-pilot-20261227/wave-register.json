@@ -5940,7 +5940,193 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_51": 68
+    "deep_partial_candidates_after_run_51": 68,
+    "wave7_run52": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 44,
+      "new_or_materially_extended_groups": 41,
+      "wholly_new_or_revised_groups": 40,
+      "mixed_incremental_revalidation_groups": 1,
+      "enterprise_new_or_materially_extended_groups": 28,
+      "industry_new_or_materially_extended_groups": 13,
+      "new_groups_by_strand": {
+        "DEF": 15,
+        "HMRC": 13,
+        "UKG": 13
+      },
+      "revalidation_only_groups": 2,
+      "held_only_groups": 1,
+      "source_manifest": {
+        "exact_original_pairs": 29,
+        "evidence_linked_pairs": 29,
+        "prior_government_exact_pairs": 1,
+        "not_in_reconciled_government_pair_index": 28,
+        "same_literal_url_changed_digest_pairs": 2,
+        "bundled_current_pairs_not_proof_of_eligibility": 0,
+        "held_or_unresolved_source_aliases": 0,
+        "explicit_strand_hold_rows": 40,
+        "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+        "capture_only_exact_retained_pairs": 0,
+        "failed_capture_attempts": 0,
+        "held_before_request_count": 1,
+        "excluded_held_discovery_response_count": 1,
+        "redirect_only_count": 0,
+        "discovery_only_not_relied_on_count": 14
+      },
+      "capture_ledger_rows": 45,
+      "retained_inventory": {
+        "verified_exact_repository_paths": 446,
+        "verified_by_ref": {
+          "04b4a1768890c6d960af77c7a19c9c919ec271ce": 2,
+          "ccbee18f88e8f1fbe99a1312354d1a0246b01f25": 305,
+          "60df31fb8b36657e20a1d8a93d355c450b136e46": 2,
+          "909e08d499ce0fd1735d22cc4a32e0d7a76da3a5": 2,
+          "29f6df408474efc9ad08328e86a42c3dfd9f6": 2,
+          "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 131,
+          "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 2
+        },
+        "verified_all_prior_government_artifact_paths": 151,
+        "prior_R46_reverified_paths": 387,
+        "prior_R46_exact_member_assembly_verified": true,
+        "prior_R46_initial_pairs_reported": 817,
+        "prior_R46_initial_pairs_nonheld": 817,
+        "prior_R46_initial_pairs_held": 0,
+        "prior_R46_manifest_source_records": 36,
+        "prior_R46_manifest_match_to_old_exact_pairs": 0,
+        "prior_R46_manifest_increment_vs_old_pair_set": 36,
+        "prior_R46_manifest_pair_held": 0,
+        "prior_R46_clean_pairs_increment": 36,
+        "prior_R46_attempt_rows": 48,
+        "prior_R46_attempt_dispositions": {
+          "200_not_manifested": 10,
+          "linked_manifest_clean": 36,
+          "failed_or_unverified_no_digest": 1,
+          "held_discovery_or_maintenance": 1
+        },
+        "retained_exact_revision_pair_count": 853,
+        "retained_source_trace_occurrences": 3783,
+        "retained_pair_lifecycle_counts": {
+          "not_listed": 769,
+          "current": 84
+        },
+        "current_bundled_all_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "same_literal_url_with_other_digests_pairs": 38,
+        "same_digest_other_literal_urls_pairs": 4,
+        "held_locator_trace_rows": 240,
+        "failed_response_trace_rows": 32,
+        "failed_response_distinct_digest_keys": 18,
+        "incomplete_source_locator_traces": 323,
+        "prior_group_records_by_run": {
+          "3": 59,
+          "16": 144,
+          "17": 132,
+          "22": 69,
+          "28": 49,
+          "34": 51,
+          "40": 45,
+          "46": 46
+        },
+        "prior_group_records_total": 595,
+        "prior_group_records_Run46": 46,
+        "distinct_prior_group_ids": 595,
+        "prior_R46_typed_metric_pointers": 559,
+        "prior_R46_field_rows": 14,
+        "prior_R46_requirement_rows": 252,
+        "prior_R46_native_requirement_rows": 116,
+        "prior_R46_industry_requirement_rows": 24,
+        "prior_historical_field_rows": 14,
+        "historical_alias_resolution_counts": {
+          "clean": 861,
+          "ambiguous/held": 8
+        },
+        "historical_unresolved_group_source_refs": 9,
+        "cross_sector_group_search_counts_run47_51": {
+          "47": 48,
+          "48": 51,
+          "49": 42,
+          "50": 45,
+          "51": 36
+        },
+        "cross_sector_exact_pair_search_counts_run47_51": {
+          "47": 41,
+          "48": 38,
+          "49": 43,
+          "50": 46,
+          "51": 31
+        },
+        "cross_sector_related_context_group_rows": 1,
+        "cross_sector_related_original_revision_rows": 1,
+        "main_P70_profile_reconciliation_rows": 25,
+        "main_P70_Wave3_candidate_reconciliation_rows": 59,
+        "prior_claim_and_relationship_trace_pointers": 3859,
+        "live_eligibility_verified": 0,
+        "new_claims_admitted": 0,
+        "new_source_captures_this_strand": 0,
+        "all_historical_alias_resolution_counts": {
+          "clean": 957,
+          "ambiguous/held": 8,
+          "unresolved/non-exact": 1
+        },
+        "typed_metric_pointer_index_by_run": {
+          "28": 1428,
+          "34": 562,
+          "40": 407,
+          "46": 559
+        },
+        "quarantined_prior_pairs": 0,
+        "R46_manifest_unlinked_originals": 5
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "total_planning_rows_including_role_obligations": 150,
+      "native_worklist_rows": {
+        "DEF": 58,
+        "HMRC": 58
+      },
+      "typed_distinct_candidate_pointers_not_denominator": 424,
+      "typed_index_counts": {
+        "DEF": {
+          "new_revised_or_mixed_candidate": 15,
+          "group_records": 15,
+          "new_or_revised_groups_without_mixed_label": 15,
+          "distinct_local_metric_pointers": 227,
+          "metric_candidate_review": 227
+        },
+        "HMRC": {
+          "new_revised_or_mixed_candidate": 13,
+          "group_records": 13,
+          "new_or_revised_groups_without_mixed_label": 13,
+          "distinct_local_metric_pointers": 75,
+          "metric_candidate_review": 75
+        },
+        "UKG": {
+          "new_revised_or_mixed_candidate": 13,
+          "group_records": 16,
+          "new_or_revised_groups_without_mixed_label": 12,
+          "distinct_local_metric_pointers": 122,
+          "metric_candidate_review": 120,
+          "mixed_extension_groups": 1,
+          "metric_held_incomplete": 2,
+          "revalidation_only": 2,
+          "held_only": 1
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_52": 68
   },
   "waves": [
     {
@@ -19112,6 +19298,307 @@
           ],
           "next": "08:00 Central Government: re-read exact main, head/register, scheduler and calibration; select bounded existing candidates and atomic gaps. Aviation returns 13:00 on 30 December: pursue exact permitted issuer/legal financial history/interim and current operator/service population, measured training/engineering commissioning and BA maintenance records delivery/ground/cargo roles; obtain actual regulatory charge/service-unit/price monitoring and independent review; do not bypass held SIP25/26 or prior sources.",
           "shared_scope_rule": "Separate UK/foreign AOCs, group/legal and cargo/airport/MRO roles, actual versus planned training and engineering capacity, contracted versus delivered services, airport caps and en-route unit rates versus actual accounts, and official SIC. No GVA, Source state or canonical binding change."
+        },
+        {
+          "run_index": 52,
+          "date": "2026-12-30",
+          "industry": "Central Government",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 44,
+            "new_or_materially_extended_groups": 41,
+            "wholly_new_or_revised_groups": 40,
+            "mixed_incremental_revalidation_groups": 1,
+            "enterprise_new_or_materially_extended_groups": 28,
+            "industry_new_or_materially_extended_groups": 13,
+            "new_groups_by_strand": {
+              "DEF": 15,
+              "HMRC": 13,
+              "UKG": 13
+            },
+            "revalidation_only_groups": 2,
+            "held_only_groups": 1,
+            "source_manifest": {
+              "exact_original_pairs": 29,
+              "evidence_linked_pairs": 29,
+              "prior_government_exact_pairs": 1,
+              "not_in_reconciled_government_pair_index": 28,
+              "same_literal_url_changed_digest_pairs": 2,
+              "bundled_current_pairs_not_proof_of_eligibility": 0,
+              "held_or_unresolved_source_aliases": 0,
+              "explicit_strand_hold_rows": 40,
+              "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+              "capture_only_exact_retained_pairs": 0,
+              "failed_capture_attempts": 0,
+              "held_before_request_count": 1,
+              "excluded_held_discovery_response_count": 1,
+              "redirect_only_count": 0,
+              "discovery_only_not_relied_on_count": 14
+            },
+            "capture_ledger_rows": 45,
+            "retained_inventory": {
+              "verified_exact_repository_paths": 446,
+              "verified_by_ref": {
+                "04b4a1768890c6d960af77c7a19c9c919ec271ce": 2,
+                "ccbee18f88e8f1fbe99a1312354d1a0246b01f25": 305,
+                "60df31fb8b36657e20a1d8a93d355c450b136e46": 2,
+                "909e08d499ce0fd1735d22cc4a32e0d7a76da3a5": 2,
+                "29f6df408474efc9ad08328e86a42c3dfd9f6": 2,
+                "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 131,
+                "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 2
+              },
+              "verified_all_prior_government_artifact_paths": 151,
+              "prior_R46_reverified_paths": 387,
+              "prior_R46_exact_member_assembly_verified": true,
+              "prior_R46_initial_pairs_reported": 817,
+              "prior_R46_initial_pairs_nonheld": 817,
+              "prior_R46_initial_pairs_held": 0,
+              "prior_R46_manifest_source_records": 36,
+              "prior_R46_manifest_match_to_old_exact_pairs": 0,
+              "prior_R46_manifest_increment_vs_old_pair_set": 36,
+              "prior_R46_manifest_pair_held": 0,
+              "prior_R46_clean_pairs_increment": 36,
+              "prior_R46_attempt_rows": 48,
+              "prior_R46_attempt_dispositions": {
+                "200_not_manifested": 10,
+                "linked_manifest_clean": 36,
+                "failed_or_unverified_no_digest": 1,
+                "held_discovery_or_maintenance": 1
+              },
+              "retained_exact_revision_pair_count": 853,
+              "retained_source_trace_occurrences": 3783,
+              "retained_pair_lifecycle_counts": {
+                "not_listed": 769,
+                "current": 84
+              },
+              "current_bundled_all_source_lifecycle_counts": {
+                "current": 301,
+                "superseded": 3
+              },
+              "same_literal_url_with_other_digests_pairs": 38,
+              "same_digest_other_literal_urls_pairs": 4,
+              "held_locator_trace_rows": 240,
+              "failed_response_trace_rows": 32,
+              "failed_response_distinct_digest_keys": 18,
+              "incomplete_source_locator_traces": 323,
+              "prior_group_records_by_run": {
+                "3": 59,
+                "16": 144,
+                "17": 132,
+                "22": 69,
+                "28": 49,
+                "34": 51,
+                "40": 45,
+                "46": 46
+              },
+              "prior_group_records_total": 595,
+              "prior_group_records_Run46": 46,
+              "distinct_prior_group_ids": 595,
+              "prior_R46_typed_metric_pointers": 559,
+              "prior_R46_field_rows": 14,
+              "prior_R46_requirement_rows": 252,
+              "prior_R46_native_requirement_rows": 116,
+              "prior_R46_industry_requirement_rows": 24,
+              "prior_historical_field_rows": 14,
+              "historical_alias_resolution_counts": {
+                "clean": 861,
+                "ambiguous/held": 8
+              },
+              "historical_unresolved_group_source_refs": 9,
+              "cross_sector_group_search_counts_run47_51": {
+                "47": 48,
+                "48": 51,
+                "49": 42,
+                "50": 45,
+                "51": 36
+              },
+              "cross_sector_exact_pair_search_counts_run47_51": {
+                "47": 41,
+                "48": 38,
+                "49": 43,
+                "50": 46,
+                "51": 31
+              },
+              "cross_sector_related_context_group_rows": 1,
+              "cross_sector_related_original_revision_rows": 1,
+              "main_P70_profile_reconciliation_rows": 25,
+              "main_P70_Wave3_candidate_reconciliation_rows": 59,
+              "prior_claim_and_relationship_trace_pointers": 3859,
+              "live_eligibility_verified": 0,
+              "new_claims_admitted": 0,
+              "new_source_captures_this_strand": 0,
+              "all_historical_alias_resolution_counts": {
+                "clean": 957,
+                "ambiguous/held": 8,
+                "unresolved/non-exact": 1
+              },
+              "typed_metric_pointer_index_by_run": {
+                "28": 1428,
+                "34": 562,
+                "40": 407,
+                "46": 559
+              },
+              "quarantined_prior_pairs": 0,
+              "R46_manifest_unlinked_originals": 5
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "additional_role_requirement_rows": 14,
+            "total_planning_rows_including_role_obligations": 150,
+            "native_worklist_rows": {
+              "DEF": 58,
+              "HMRC": 58
+            },
+            "typed_distinct_candidate_pointers_not_denominator": 424,
+            "typed_index_counts": {
+              "DEF": {
+                "new_revised_or_mixed_candidate": 15,
+                "group_records": 15,
+                "new_or_revised_groups_without_mixed_label": 15,
+                "distinct_local_metric_pointers": 227,
+                "metric_candidate_review": 227
+              },
+              "HMRC": {
+                "new_revised_or_mixed_candidate": 13,
+                "group_records": 13,
+                "new_or_revised_groups_without_mixed_label": 13,
+                "distinct_local_metric_pointers": 75,
+                "metric_candidate_review": 75
+              },
+              "UKG": {
+                "new_revised_or_mixed_candidate": 13,
+                "group_records": 16,
+                "new_or_revised_groups_without_mixed_label": 12,
+                "distinct_local_metric_pointers": 122,
+                "metric_candidate_review": 120,
+                "mixed_extension_groups": 1,
+                "metric_held_incomplete": 2,
+                "revalidation_only": 2,
+                "held_only": 1
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "Defra",
+              "existing_route_suffix": "/mundara/uk/central-government/defra",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R52-DEF-01",
+                "R52-DEF-02",
+                "R52-DEF-03",
+                "R52-DEF-04",
+                "R52-DEF-05",
+                "R52-DEF-06",
+                "R52-DEF-07",
+                "R52-DEF-08",
+                "R52-DEF-09",
+                "R52-DEF-10",
+                "R52-DEF-11",
+                "R52-DEF-12",
+                "R52-DEF-13",
+                "R52-DEF-14",
+                "R52-DEF-15"
+              ],
+              "field_matrix": "2026-12-30-run-52-government-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-52-government-certification-requirements-and-field-gap-matrix.json"
+            },
+            {
+              "name": "HMRC",
+              "existing_route_suffix": "/mundara/uk/central-government/hmrc",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R52-HMRC-01",
+                "R52-HMRC-02",
+                "R52-HMRC-03",
+                "R52-HMRC-04",
+                "R52-HMRC-05",
+                "R52-HMRC-06",
+                "R52-HMRC-07",
+                "R52-HMRC-08",
+                "R52-HMRC-09",
+                "R52-HMRC-10",
+                "R52-HMRC-11",
+                "R52-HMRC-12",
+                "R52-HMRC-13"
+              ],
+              "field_matrix": "2026-12-30-run-52-government-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-52-government-certification-requirements-and-field-gap-matrix.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R52-UKG-01",
+            "R52-UKG-02",
+            "R52-UKG-03",
+            "R52-UKG-04",
+            "R52-UKG-05",
+            "R52-UKG-06",
+            "R52-UKG-07",
+            "R52-UKG-08",
+            "R52-UKG-09",
+            "R52-UKG-10",
+            "R52-UKG-11",
+            "R52-UKG-12",
+            "R52-UKG-13",
+            "R52-UKG-14",
+            "R52-UKG-15",
+            "R52-UKG-16"
+          ],
+          "held_ids": [
+            "R52-UKG-16"
+          ],
+          "revalidation_ids": [
+            "R52-UKG-12",
+            "R52-UKG-15"
+          ],
+          "artifacts": [
+            "2026-12-30-run-52-government-certification-defra-observations.json",
+            "2026-12-30-run-52-government-certification-hmrc-observations.json",
+            "2026-12-30-run-52-government-certification-industry-observations.json",
+            "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-01.json",
+            "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-02.json",
+            "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-03.json",
+            "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-04.json",
+            "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-05.json",
+            "2026-12-30-run-52-government-certification-retained-exact-revision-pairs-06.json",
+            "2026-12-30-run-52-government-certification-retained-incomplete-source-locators-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-group-index-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-group-index-02.json",
+            "2026-12-30-run-52-government-certification-retained-prior-group-index-03.json",
+            "2026-12-30-run-52-government-certification-retained-prior-R28-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-R28-typed-metric-pointer-index-02.json",
+            "2026-12-30-run-52-government-certification-retained-prior-claim-relationship-pointer-index-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-Run28-requirement-pointers-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-R34-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-Run34-requirement-pointers-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-R40-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-Run40-requirement-pointers-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-R46-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-52-government-certification-retained-prior-Run46-requirement-pointers-01.json",
+            "2026-12-30-run-52-government-certification-retained-inventory.json",
+            "2026-12-30-run-52-government-certification-authority-manifest.json",
+            "2026-12-30-run-52-government-certification-source-manifest.json",
+            "2026-12-30-run-52-government-certification-deduplicated-delta.json",
+            "2026-12-30-run-52-government-certification-requirements-and-field-gap-matrix.json",
+            "2026-12-30-run-52-government-certification-economic-experience-handoff.json",
+            "2026-12-30-run-52-government-certification-candidate-QA.json",
+            "2026-12-30-run-52-government-certification-handover.md"
+          ],
+          "next": "09:00 Energy & Utilities: reread exact main/head/register/calibration/scheduler; bounded existing profiles. Government returns 14:00: resolve Defra ALB accounting/control and latest interim, HMRC pay enforcement transition, current-state and comparable measures post-transfer, indirect procurement denominator and FY26–27 actuals, agency scope and source revision conflicts; carry prior NISTA/grants and redress gaps forward; independent Source/binding/model/served review.",
+          "shared_scope_rule": "Separate central/devolved/local, department/group/accounting entity, statutory functions, agency delivery, recipients, overseers, suppliers, programme and funding roles; no GVA or SIC assignment from group accounts, grants, tax, public expenditure, claims or portfolio costs. Existing Source holds and blueprint validation unchanged."
         }
       ]
     }
@@ -19120,9 +19607,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 51,
+  "run_index": 52,
   "latest_verified_main": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
-  "branch_expected_parent": "2f278c0e726d62ff29f2e837c63b985c1365fa9e",
+  "branch_expected_parent": "ccbee18f88e8f1fbe99a1312354d1a0246b01f25",
   "run_history": [
     {
       "run_index": 1,
@@ -19765,6 +20252,19 @@
       "prior_run_status": "Previous 06:00 completed 06:11:57.540016 UTC. Current 07:00 in progress at start; no collision exposed; exact head lease required.",
       "capture_ledger": "2026-12-30-run-51-aviation-certification-source-manifest.json",
       "allocation_index": 31
+    },
+    {
+      "run_index": 52,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "08:00 Central Government certification-led existing Defra and HMRC profiles plus procurement buyer/supplier and SME/VCSE role coverage",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "ccbee18f88e8f1fbe99a1312354d1a0246b01f25",
+      "main_verified": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; complete tree verification required",
+      "prior_run_status": "Previous 07:00 completed 07:18:26.642946 UTC. Current 08:00 in progress at start; no collision exposed; exact head lease required.",
+      "capture_ledger": "2026-12-30-run-52-government-certification-source-manifest.json",
+      "allocation_index": 32
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -20101,9 +20601,18 @@
         "allocated_sector": "Commercial Aviation",
         "research_run_index": 51,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T07:18:26.642946+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing easyJet and British Airways; separate industry scope, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-30T08:00:00+00:00",
+        "allocated_sector": "Central Government",
+        "research_run_index": 52,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing Defra and HMRC; separate industry scope, no certificate"
       }
     ],
     "table": [
@@ -20130,12 +20639,12 @@
       {
         "industry": "Central Government",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 5,
-        "candidate_delivered_in_slot": 5,
+        "planned_due_as_of_current_slot": 6,
+        "candidate_delivered_in_slot": 6,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 15
+        "future_planned": 14
       },
       {
         "industry": "Energy & Utilities",
