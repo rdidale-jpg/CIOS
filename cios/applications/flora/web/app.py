@@ -887,6 +887,29 @@ class FloraWebHandler(BaseHTTPRequestHandler):
             # One exact machine operation, with independently pinned signed
             # envelopes instead of ambient cookies/CSRF or a human session.
             # All other POST paths continue through the original browser gate.
+            if self.path == '/operations/integration/handshake':
+                # Proof-only workload identity receipt; never reaches a tenant,
+                # Source decision, delivery handler or canonical store.
+                from cios.applications.flora.integration_workload_handshake import handshake, MAX_BODY, DENIED
+                lengths=self.headers.get_all('Content-Length') or []
+                valid=(clean_target(self) and self.headers.get('Content-Type','').lower()=='application/json'
+                    and not self.headers.get('Cookie') and not self.headers.get('Origin')
+                    and not self.headers.get('Authorization') and not self.headers.get('Transfer-Encoding')
+                    and len(lengths)==1 and re.fullmatch(r'[0-9]{1,5}',lengths[0])
+                    and 0<int(lengths[0])<=MAX_BODY)
+                self.close_connection=True
+                if not valid:
+                    self._json(DENIED,status=403)
+                    return
+                self.connection.settimeout(10)
+                try:
+                    raw=self.rfile.read(int(lengths[0]))
+                except OSError:
+                    self._json(DENIED,status=403)
+                    return
+                result=handshake(raw,deployed_sha=_public_code_revision()) if len(raw)==int(lengths[0]) else DENIED
+                self._json(result,status=200 if result['status']=='workload_identity_verified' else 403)
+                return
             if self.path == '/operations/integration/deliver':
                 from cios.applications.flora.integration_control import submit, MAX_BODY
                 lengths=self.headers.get_all('Content-Length') or []

@@ -191,4 +191,5 @@ jobs:
         working-directory: reviewer
         env:
           IDENTITY_REVIEWER_SHA: ${{ steps.revision.outputs.sha }}
+          GROE_PROOF_SERVER_HANDSHAKE: ${{ github.event_name == 'push' }}
         run: .venv/bin/python -m tools.research.groe_factory_identity
