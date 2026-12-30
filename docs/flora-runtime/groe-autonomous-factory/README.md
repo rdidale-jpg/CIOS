@@ -174,12 +174,20 @@ A separately verified immutable reviewer revision and effective Source/owner
 activation are still necessary. No routine product-owner claim review is
 part of the design. No live mutation or integration schedule change completed.
 
-## Proposed owner evolution — LI-8, awaiting exact owner approval
+## Exact owner-approved evolution — LI-8, validation pending
 
 The new candidate **does not replace the historical release gates**. The
-existing exact LI-5/LI-6/LI-7 protected-owner byte and AST assertions are
-expected to reject these new bytes until the owner explicitly accepts this
-bounded successor. Do not alter historical manifests or inherited baselines.
+owner expressly approved the bounded code successor in PR #843 on 30 December
+2026, exact reviewed head `b0630d1cd9b18d39f8b252506885158e654633af`,
+tree `917730a9af568b61f28615ab35e5bf99392619ea`, base
+`32b1a385d4ff0006b000ab7bb22c35e9e203e0bf`. This approval only permits
+the exact protected code boundary to undergo fresh validation. The new
+assurance verifier pins the complete approved runtime companion set, rejects
+any changed, missing, executable, symlinked or mixed owner, and reverses
+only the two exact reviewed memory insertions to prove the unchanged LI-2
+predecessor. The existing LI-5 human executor AST proof, original hashes,
+directory change-set contracts and inherited baselines remain intact.
+Historical LI-7 tests still verify immutable prior bytes, not new hashes.
 Nothing here activates a real production identity, Source category or runner.
 
 The proposed v2 path extends the existing transaction and permission chain:
@@ -230,7 +238,8 @@ The proposed v2 path extends the existing transaction and permission chain:
   native QA remain as previously implemented; no machine-triggered live
   industry projection is yet proven.
 
-**Release HOLD:** the exact protected successor, revised independent reviewer,
-effective owner-scoped Source decisions and existing verified production
-activation must still pass the sprint exit criteria. Keep the hourly research
+**Release HOLD:** the exact protected successor has owner approval only;
+fresh validation, revised independent reviewer, effective owner-scoped
+Source decisions and existing verified production activation must still pass
+the sprint exit criteria. Keep the hourly research
 Dot unchanged. No intermediate release or routine owner claim reviews.

@@ -38,7 +38,12 @@ def verify_proposal(before, after):
 
 def assert_memory_owner_evolution(root, path, expected):
     assert path == PATH, 'Unknown LI-2 owner'
-    verify_proposal(expected, (root / path).read_bytes())
+    from . import groe_li8_owner_evolution as li8
+    current=(root / path).read_bytes()
+    if li8.present(root):
+        li8.assert_exact_successor(root)
+        current=li8.memory_predecessor(current)
+    verify_proposal(expected, current)
     # The imported financial owner is part of this exact review. Future
     # changes to either implementation must be separately reviewed.
     assert sha256((root / PROJECTION).read_bytes()).hexdigest() == PROJECTION_SHA256, 'Unreviewed typed projection dependency'

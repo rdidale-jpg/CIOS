@@ -53,6 +53,10 @@ def test_wrong_pinned_blob_rejected(monkeypatch):
 
 def test_exact_proposed_memory_owner_digest():
     after=(ROOT/PATH).read_bytes()
+    from tools.research import groe_li8_owner_evolution as li8
+    if li8.present(ROOT):
+        li8.assert_exact_successor(ROOT)
+        after=li8.memory_predecessor(after)
     assert sha256(after).hexdigest()==AFTER
     # The exact historical predecessor is checked in the full history workflow;
     # this test remains executable in a shallow checkout with no extra fetch.
