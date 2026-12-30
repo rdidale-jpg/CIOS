@@ -40,3 +40,10 @@ Groe's internal roles work as one closed loop (separate responsibilities and tru
 4. Use existing native browser and security/release assurance, versioned template/recipe tests and actual owner/readback receipts. Report operational aggregate throughput, holds by reason and requirement gaps through existing controls/logs; no new routine owner workflow, no unsupported metrics, no parallel store. Keep public certified marks truthful and do not alter certification, Pipeline, financial runs, product entitlements or pricing as part of this change. No merge/deploy without exact required checks and existing release approval.
 
 The ambition is Groe continuously improving itself under boundaries defined by the owner, not asking the owner to perform Groe's job.
+
+### Owner-agreed native quality standard
+
+The [Groe Twin Quality Standard v1](Native-Twin-Quality-Standard.md) defines the
+seven no-go rules and four QA gates. The native contract and negative regression
+examples run within existing release validation; this explicitly does not yet
+activate recurring production publication or grant any authority.

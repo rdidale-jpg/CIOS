@@ -1,0 +1,2304 @@
+{
+  "art_sha256": {
+    "/mundara/art/airport-cutaway": "70c13c54418fd08791d9dd577ff5b020fd275922cce2a3b5ea133debac831fa8",
+    "/mundara/art/aviation": "9be9f13f6b9ddf7589de7ca51eba032b0de18c75140f87badaa6ef8684928287",
+    "/mundara/art/aviation-landscape": "78f76a121f0ef523a7fc097b44437fca9f01d870883ea3220691428cb6376b1a",
+    "/mundara/art/aviation-system": "80fcef391962a09d75083090e8030593d47f1ffef8e69e30eac06bb57c9ef217",
+    "/mundara/art/aviation-topics": "e93c681762ad34686a61c27b2ad35f541a3bd7e5ee2a0670e80c37750df0042c",
+    "/mundara/art/bank-cutaway": "09e3aa0f019ea5247ac1ef357540fb66d16f18311ee6bb11cc601c10747076ac",
+    "/mundara/art/banking": "7e81bdb807addbe373c079d46edec903a0f9627a4b9ceb9bbd93c0bb6bc6196b",
+    "/mundara/art/banking-system": "db88c057ec68422b03c305b8ca5269c4452706b0e85c1220574683f71a3b9893",
+    "/mundara/art/banking-topics": "ab8d5949fb8b75f3686baac88be0cbb8cf0da0d1c00f063a9e8cc2aa12ed5a7c",
+    "/mundara/art/easyjet": "ed0d48d9cdf000dcf52d5a7ffb26193cb80e5010d54ef465b76bff4e14be4872",
+    "/mundara/art/lloyds": "fc013d6dfb29c0630c2fe75aeeaacdefabded5f63d2e8279fab0ab334189205f",
+    "/mundara/art/p55-role-aviation-0": "7ecbea65cf158389b76027bf7400f90fe2034b20b019446e943f6dee13d931f2",
+    "/mundara/art/p55-role-aviation-1": "2cad20332c6f3004d7b39f73c9ea2552a96148235ffdcd240e1b97c597ef0ff3",
+    "/mundara/art/p55-role-aviation-2": "2d3bba5443ff8351168fbb2f76a1045687c034cf37b5674cf850dc63276ed145",
+    "/mundara/art/p55-role-aviation-3": "92e855efb3f4ab27cd748d8063e629dcfcb657e3d5b57e3bd1ea07b5dd26e89c",
+    "/mundara/art/p55-role-banking-0": "17689d9e4010a397ee671b1989371b785e694a06368f0c53d592c375432119f6",
+    "/mundara/art/p55-role-banking-1": "59d91479d77dd757e438257f15b93e4cea206dbe67555025f888d57533db68fc",
+    "/mundara/art/p55-role-banking-2": "eba56518e116fe6c2346ff2e8d12bfdf9a8339a26b74bfd111695aa458da350f",
+    "/mundara/art/p55-role-banking-3": "78551bec15f557c69f98c3b5597bcb4c2d441cdea4067c5b3571b4ffa980c1ee",
+    "/mundara/art/warm-banking": "ba7cb53fb989f17df4e7d0d2d125650e31f6eeb0384b6ff286c3e6167a8ade62"
+  },
+  "baseline": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+  "routes": {
+    "/mundara/uk/aviation": {
+      "art": [
+        [
+          "/mundara/art/aviation-landscape",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p55-role-aviation-0",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-aviation-1",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-aviation-2",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-aviation-3",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/aviation-system",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "industry",
+          ""
+        ],
+        [
+          "section",
+          "p57-executive",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p6-structure",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-system-preview",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation/easyjet": {
+      "art": [
+        [
+          "/mundara/art/easyjet",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/airport-cutaway",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation/easyjet",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=forces",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "enterprise",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-system-preview",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation/easyjet?view=forces": {
+      "art": [
+        [
+          "/mundara/art/easyjet",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-0%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-200%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-0%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-100%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-200%;top:-100%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation/easyjet",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=forces",
+            "",
+            "",
+            "page"
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation/easyjet",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "forces",
+          ""
+        ],
+        [
+          "section",
+          "p52-force-index",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation/easyjet?view=inside": {
+      "art": [
+        [
+          "/mundara/art/airport-cutaway",
+          "p51-art",
+          "",
+          "Conceptual operating system",
+          "1672",
+          "941"
+        ]
+      ],
+      "hotspots": [
+        [
+          [
+            "/mundara/uk/aviation/easyjet?view=inside&topic=airline",
+            "p5-hotspot",
+            "left:72%;top:29%",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=inside&topic=turnaround",
+            "p5-hotspot",
+            "left:53%;top:63%",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=inside&topic=holidays",
+            "p5-hotspot",
+            "left:16%;top:45%",
+            ""
+          ]
+        ]
+      ],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation/easyjet",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=forces",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation/easyjet",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-title",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "div",
+          "p5-panorama",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation/easyjet?view=inside&topic=economics": {
+      "art": [
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation/easyjet",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation/easyjet?view=forces",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation/easyjet?view=inside",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-detail-title p5-reading",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation?view=forces": {
+      "art": [
+        [
+          "/mundara/art/aviation",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-0%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-200%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-0%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-100%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-200%;top:-100%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=forces",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "forces",
+          ""
+        ],
+        [
+          "section",
+          "p52-force-index",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation?view=inside": {
+      "art": [
+        [
+          "/mundara/art/aviation-system",
+          "p51-art",
+          "",
+          "Conceptual operating system",
+          "1672",
+          "941"
+        ]
+      ],
+      "hotspots": [
+        [
+          [
+            "/mundara/uk/aviation?view=inside&topic=distribution",
+            "p5-hotspot",
+            "left:15%;top:57%",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=inside&topic=airports",
+            "p5-hotspot",
+            "left:50%;top:44%",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=inside&topic=fleet-maintenance",
+            "p5-hotspot",
+            "left:77%;top:44%",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=inside&topic=fuel-cost",
+            "p5-hotspot",
+            "left:61%;top:72%",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=landscape&topic=enterprises",
+            "p5-hotspot",
+            "left:85%;top:20%",
+            ""
+          ]
+        ]
+      ],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-title",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "div",
+          "p5-panorama",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p6-activities",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p54-p58-ecosystem",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p5-threads",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/aviation?view=inside&topic=capacity-mechanism": {
+      "art": [
+        [
+          "/mundara/art/aviation-topics",
+          "",
+          "left:-200%;top:-0%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/aviation?view=inside",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-detail-title p5-reading",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking": {
+      "art": [
+        [
+          "/mundara/art/warm-banking",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p55-role-banking-0",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-banking-1",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-banking-2",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-banking-3",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/banking-system",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "industry",
+          ""
+        ],
+        [
+          "section",
+          "p57-executive",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p6-structure",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-system-preview",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking/lloyds": {
+      "art": [
+        [
+          "/mundara/art/lloyds",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/bank-cutaway",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking/lloyds",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=forces",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "enterprise",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-system-preview",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking/lloyds?view=forces": {
+      "art": [
+        [
+          "/mundara/art/lloyds",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-0%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-200%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-0%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-100%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-200%;top:-100%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking/lloyds",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=forces",
+            "",
+            "",
+            "page"
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking/lloyds",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "forces",
+          ""
+        ],
+        [
+          "section",
+          "p52-force-index",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking/lloyds?view=inside": {
+      "art": [
+        [
+          "/mundara/art/bank-cutaway",
+          "p51-art",
+          "",
+          "Conceptual operating system",
+          "1672",
+          "941"
+        ]
+      ],
+      "hotspots": [
+        [
+          [
+            "/mundara/uk/banking/lloyds?view=inside&topic=retail",
+            "p5-hotspot",
+            "left:18%;top:56%",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=inside&topic=commercial",
+            "p5-hotspot",
+            "left:78%;top:57%",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=inside&topic=technology-change",
+            "p5-hotspot",
+            "left:53%;top:40%",
+            ""
+          ]
+        ]
+      ],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking/lloyds",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=forces",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking/lloyds",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-title",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "div",
+          "p5-panorama",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking/lloyds?view=inside&topic=economics": {
+      "art": [
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking/lloyds",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking/lloyds?view=forces",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking/lloyds?view=inside",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-detail-title p5-reading",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking?view=forces": {
+      "art": [
+        [
+          "/mundara/art/banking",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-0%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-200%;top:-0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-0%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-100%;top:-100%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-200%;top:-100%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=forces",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "forces",
+          ""
+        ],
+        [
+          "section",
+          "p52-force-index",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking?view=inside": {
+      "art": [
+        [
+          "/mundara/art/banking-system",
+          "p51-art",
+          "",
+          "Conceptual operating system",
+          "1672",
+          "941"
+        ]
+      ],
+      "hotspots": [
+        [
+          [
+            "/mundara/uk/banking?view=inside&topic=funding-lending",
+            "p5-hotspot",
+            "left:13%;top:56%",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=landscape&topic=enterprises",
+            "p5-hotspot",
+            "left:47%;top:35%",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=inside&topic=payments-settlement",
+            "p5-hotspot",
+            "left:53%;top:69%",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=inside&topic=technology-ecosystem",
+            "p5-hotspot",
+            "left:70%;top:46%",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=inside&topic=risk-resilience",
+            "p5-hotspot",
+            "left:87%;top:25%",
+            ""
+          ]
+        ]
+      ],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-title",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "div",
+          "p5-panorama",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p6-activities",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p54-p58-ecosystem",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p5-threads",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking?view=inside&topic=funding-lending": {
+      "art": [
+        [
+          "/mundara/art/banking-topics",
+          "",
+          "left:-100%;top:-0%",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=inside",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk/banking?view=inside",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-detail-title p5-reading",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "d30c803f3ffbc3a5dbb3d2fa500e679bced0370ac943cac76d71c28ca44a80c9"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    }
+  },
+  "version": "groe-native-quality-v1"
+}
