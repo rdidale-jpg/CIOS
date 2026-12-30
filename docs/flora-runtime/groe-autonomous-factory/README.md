@@ -243,3 +243,54 @@ fresh validation, revised independent reviewer, effective owner-scoped
 Source decisions and existing verified production activation must still pass
 the sprint exit criteria. Keep the hourly research
 Dot unchanged. No intermediate release or routine owner claim reviews.
+
+## Portfolio reviewer successor — manual, not production-enabled
+
+The portable reviewer now has an independently provisioned catalogue of
+exact owner policy, semantic selector, original source revision, publication
+and retrieval context; a candidate can only select a unique matching binding.
+It verifies every member of a closed, complete factual group before preparing
+an existing delivery envelope. Whole-group source dependencies, value and
+scope/date/basis/unit, finite monetary or structured lanes, exact blob and
+checkpoint are retained. Unknown or mixed schemas stay held. Original HTTPS
+reads are restricted to catalogue URLs, pinned public IPs and TLS host
+verification; no redirect, proxy or candidate-provided credential. The
+existing server still owns Source use, identity, admission and receipt.
+Window selection bounds expensive reads to ten selected complete groups,
+retains fair sector ordering, and does not grant authority. No durable
+cross-run reconciliation or automatic dispatch is claimed.
+
+The immutable reusable workflow has an opt-in portfolio mode. The original
+Lloyds-only immutable workflow remains available. The portfolio mode is dry
+by default; without a trusted catalogue it returns only inventory counts.
+An expressly selected proposal mode may deliver only the independently
+designated proof digest for each policy; it cannot activate it. Delivery
+mode requires separately approved effective live trust, identity and Source
+operations. No private IDs or credentials are stored here. The catalogue is
+a trusted operator secret, not a research document; a scalable managed
+catalogue and receipt/dispatch arrangement must be provisioned before
+recurring production use. GitHub secret size limits constrain this initial
+manual transport; do not put real private catalogue data into Git.
+
+**Measured checkpoint limitation:** the exact research checkpoint has 3,704
+groups across six sectors, of which 1,888 have independent-review routing
+(271 Banking, 196 Aviation, 372 Government, 407 Energy, 301 Technology,
+341 Telecommunications). None of these 1,888 currently use the closed
+portfolio factual-group row contract. Many contain narrative, multiple
+measure shapes, or related assertions. No retroactive splitting or
+rewriting of research, no inferred Source authority. To process existing
+rich research, an independently governed complete-group normalisation or
+review plan is still required. Future research may emit the closed contract
+(`id`, `enterprise`, `classification`, `novelty`, `metrics`,
+`source_refs`; metric rows contain exact `metric`, `scope`, `period`,
+`basis`, `unit`, `value`; source references resolve to exact revision
+manifest entries with locator). Do not change the existing hourly research
+Dot or merge #809 as part of this candidate.
+
+The six-sector test exercises catalogue matching, whole-group hold, exact
+original bytes, bounded windows, dry review and confirmed delivery result;
+a real isolated signed test exercises the existing protected owner proposal,
+activation, append and replay with synthetic Source authority. No live
+writes, Source changes, trust pin, schedule, production release, or
+automatic industry projection have occurred. The previously reviewed LI-8
+protected owner remains byte-for-byte unchanged.

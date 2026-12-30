@@ -1,0 +1,297 @@
+"""Trusted portfolio reviewer, independent of research code and authority.
+
+A standing, independently provisioned catalogue binds issuer originals and
+semantic rules to exact owner policies. Candidate rows only select rules; they
+never choose private IDs, source rights, selectors, policy or destinations.
+The whole-group format admits no free prose or extra claims by construction.
+Rich legacy groups remain held, not silently split. No credentials are stored.
+"""
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
+import http.client
+import ipaddress
+import json
+import os
+import re
+import socket
+import ssl
+from urllib.error import HTTPError
+from urllib.parse import urlsplit
+from urllib.request import Request, build_opener
+
+from cios.applications.flora import integration_attestation as att, integration_delivery as d
+from cios.applications.flora.memory import structured_facts as vocabulary
+from . import groe_factory_delivery as factory, groe_factory_inventory as inv, groe_factory_verify as ver
+from . import groe_li7_reviewer as transport
+
+CHECKPOINT = "187fbd9cd45ccec114af5f9e2c52cf483bbfdf79"
+SCHEMA = "groe-portfolio-review-v1"
+ROWS = {"id", "enterprise", "classification", "novelty", "metrics", "source_refs"}
+METRIC_KEYS = {"metric", "scope", "period", "basis", "unit", "value"}
+AXES = ("metric", "scope", "period", "basis", "unit")
+
+
+def check(ok):
+    ver.require(ok)
+
+
+def keys(value, expected):
+    check(type(value) is dict and set(value) == set(expected))
+
+
+def text(value):
+    check(isinstance(value, str) and 0 < len(value) <= 300 and not any(ord(c)<32 for c in value))
+    return value
+
+
+def _selector(value):
+    check(type(value) is list and 0 < len(value) <= 12 and all(
+        (type(v) is int and 0 <= v <= 100000) or (isinstance(v, str) and 0 < len(v) <= 300)
+        for v in value))
+    return tuple(value)
+
+
+def _url(value):
+    u=urlsplit(value)
+    check(u.scheme=="https" and bool(u.hostname) and u.netloc==u.hostname
+          and bool(re.fullmatch(r"[a-z0-9][a-z0-9.-]+\.[a-z]{2,}",u.hostname))
+          and not u.fragment and not u.username and not u.password and not u.port
+          and bool(u.path) and not any(ord(c)<33 for c in value))
+    return u
+
+
+def catalogue(config):
+    """Validate independent operator config once; ambiguity is a hard HOLD."""
+    keys(config,("schema","policies","bindings"))
+    check(config["schema"]==SCHEMA and type(config["policies"]) is list
+          and type(config["bindings"]) is list and 0<len(config["policies"])<=250
+          and 0<len(config["bindings"])<=10000)
+    policies={}; ids=set()
+    for p in config["policies"]:
+        keys(p,("sector","subject","scope","policy_id","allowed_axes","max_atoms",
+                "confidence","valid_until","version","lane","max_groups_per_cycle","proposal_group"))
+        check(p["sector"] in inv.SECTORS and d._id(p["policy_id"]) and p["policy_id"] not in ids)
+        text(p["subject"]); keys(p["scope"],("owner_id","workspace_id","enterprise_id"))
+        check(all(d._id(v) for v in p["scope"].values()) and p["scope"]["enterprise_id"]!="workspace-all")
+        check(p["version"]==vocabulary.POLICY and p["lane"] in ("monetary","structured")
+              and type(p["max_atoms"]) is int and 1<=p["max_atoms"]<=20
+              and type(p["confidence"]) is int and 0<=p["confidence"]<=100
+              and type(p["max_groups_per_cycle"]) is int and 1<=p["max_groups_per_cycle"]<=10)
+        check(datetime.now(timezone.utc)<d._time(p["valid_until"])<=datetime.now(timezone.utc)+timedelta(days=30))
+        check(p["proposal_group"] is None or (isinstance(p["proposal_group"],str) and inv.SHA.fullmatch(p["proposal_group"])))
+        axes=p["allowed_axes"]
+        check(type(axes) is list and 0<len(axes)<=100 and all(type(a) is list and len(a)==5 and
+              all(isinstance(x,str) and 0<len(x)<=300 and "*" not in x for x in a)
+              and vocabulary.allowed_axis(a,p["version"]) and
+              ((p["lane"]=="monetary")==(a[4] in ("GBP","USD","EUR"))) for a in axes))
+        check(len({tuple(a) for a in axes})==len(axes))
+        key=(p["sector"],p["subject"],p["lane"]);check(key not in policies)
+        policies[key]=p;ids.add(p["policy_id"])
+    bindings={}
+    for b in config["bindings"]:
+        keys(b,("sector","subject","field","scope","period","basis","unit","kind","url","sha256",
+                "format","selector","context","publisher","published","retrieved","locator","label","review_ref"))
+        for k in ("subject","field","scope","period","basis","unit","publisher","published","retrieved","locator","label"):
+            text(b[k])
+        check(b["sector"] in inv.SECTORS and b["format"] in ("json","csv","pdf")
+              and b["kind"] in ("decimal","label") and d._id(b["review_ref"])
+              and isinstance(b["sha256"],str) and inv.SHA.fullmatch(b["sha256"]))
+        _url(b["url"]);_selector(b["selector"])
+        check(type(b["context"]) is list and 0<len(b["context"])<=20)
+        for item in b["context"]:
+            check(type(item) is list and len(item)==2)
+            _selector(item[0]);text(item[1])
+        semantic=(b["sector"],b["subject"],b["field"],b["scope"],b["period"],b["basis"],b["unit"])
+        pair=(b["url"],b["sha256"])
+        check((semantic,pair) not in bindings)
+        bindings[semantic,pair]=b
+    return policies,bindings
+
+
+def plan_for(group,row,policies,bindings):
+    """Construct an exhaustive semantic plan without trusting candidate metadata."""
+    keys(row,ROWS)
+    check(group.lane=="independent_review" and row["id"]==group.id and row["enterprise"]==group.subject
+          and inv.canonical_digest(row)==group.digest and isinstance(row["classification"],str)
+          and isinstance(row["novelty"],str) and type(row["source_refs"]) is list
+          and 0<len(row["source_refs"])<=20)
+    for ref in row["source_refs"]:
+        keys(ref,("source_id","location"));text(ref["source_id"]);text(ref["location"])
+    check(type(row["metrics"]) is list and 0<len(row["metrics"])<=20)
+    rules=[]; sources=[]; selectors=[]; lanes=set(); refs=set()
+    for i,m in enumerate(row["metrics"]):
+        keys(m,METRIC_KEYS)
+        axis=tuple(text(m[k]) for k in AXES)
+        field,scope,period,basis,unit=axis
+        signature=(group.sector,group.subject,*axis)
+        eligible=[bindings[signature,p] for p in group.pairs if (signature,p) in bindings]
+        check(len(eligible)==1)
+        b=eligible[0];pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
+        lane="monetary" if unit in factory.prep.CURRENCIES else "structured"
+        check((lane=="monetary" and b["kind"]=="decimal") or
+              (field in vocabulary.PREDICATES and vocabulary.PREDICATES[field][1:]==(b["kind"],unit)))
+        lanes.add(lane)
+        rules.append(ver.Rule(field,group.subject,scope,period,basis,unit,b["kind"],pair,b["format"],
+                         _selector(b["selector"]),tuple((_selector(s),v) for s,v in b["context"]),("metrics",i,"value")))
+        sources.append(factory.SourceBinding(pair,b["publisher"],b["published"],b["retrieved"],b["locator"],b["label"]))
+        selectors.append(tuple(("metrics",i,k) for k in AXES))
+    # One complete group, one lane. A shared review reference is a catalogue
+    # version, not a candidate assertion or a per-batch owner signature.
+    check(len(lanes)==len(refs)==1 and {r.source for r in rules}==set(group.pairs))
+    lane=next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
+    semantic=ver.Plan(group.digest,group.id,next(iter(refs)),tuple(rules),tuple(r.candidate_pointer for r in rules))
+    return factory.GroupPlan(semantic,tuple(sources),p["scope"],p["policy_id"],tuple(map(tuple,p["allowed_axes"])),
+                 p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,p["max_groups_per_cycle"])
+
+
+def _original(url,digest,allowed):
+    """Exact approved HTTPS original, public IP pinned for the TLS connection.
+
+    No redirect, proxy, caller URL, cookies, arbitrary headers or credentials.
+    """
+    check((url,digest) in allowed)
+    u=_url(url)
+    addresses=socket.getaddrinfo(u.hostname,443,type=socket.SOCK_STREAM)
+    ips=sorted({a[4][0] for a in addresses})
+    check(bool(ips) and all(ipaddress.ip_address(ip).is_global and not ipaddress.ip_address(ip).is_multicast
+                           and not ipaddress.ip_address(ip).is_reserved for ip in ips))
+    class Pinned(http.client.HTTPSConnection):
+        def connect(self):
+            raw=socket.create_connection((ips[0],443),timeout=15)
+            try:
+                self.sock=self._context.wrap_socket(raw,server_hostname=self.host)
+            except BaseException:
+                raw.close()
+                raise
+    conn=Pinned(u.hostname,443,timeout=15,context=ssl.create_default_context())
+    try:
+        conn.request("GET",u.path+("?" + u.query if u.query else ""),headers={"Accept-Encoding":"identity"})
+        with conn.getresponse() as response:
+            check(response.status==200 and response.getheader("Content-Encoding","identity")=="identity")
+            data=response.read(ver.MAX_ORIGINAL+1)
+            check(0<len(data)<=ver.MAX_ORIGINAL and sha256(data).hexdigest()==digest)
+            return data
+    finally:
+        conn.close()
+
+
+def proposal(packet,plan):
+    r=packet["review"]
+    packet["offer"]={k:r[k] for k in ("schema","issuer_role","issued_at","expires_at")} | dict(
+        kind="standing_policy_offer",policy_id=plan.policy_id,scope=plan.scope,allowed_axes=[list(a) for a in plan.allowed_axes],
+        max_atoms=plan.max_atoms,valid_until=plan.valid_until,complete_group_sha256=r["group_sha256"],
+        archive_sha256=r["archive_sha256"],review_reference=r["review_reference"],
+        repository=d.REPO,repository_id=d.REPO_ID,research_pr=d.RESEARCH_PR,
+        policy_version=plan.policy_version,fact_lane=plan.fact_lane,max_groups_per_cycle=plan.max_groups_per_cycle)
+    return packet
+
+
+def submit(packet):
+    packet["attestation"]=transport.request_token(att.audience(packet["review"],packet["queue"],packet["offer"]))
+    try:
+        with build_opener(att._NoRedirect()).open(Request(transport.SUBMIT, data=d.canonical_bytes(packet),
+                  headers={"Content-Type":"application/json"},method="POST"),timeout=60) as response:
+            check(response.status==200 and response.geturl()==transport.SUBMIT)
+            data=response.read(4097);check(len(data)<=4096)
+            return json.loads(data,object_pairs_hook=ver.unique_keys)
+    except HTTPError as e:
+        if e.code==403:
+            return {"status":"hold_or_denied","promoted_groups":0,"canonical_mutations":0}
+        raise
+
+
+def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_original=None,submit_reviewed=None):
+    check(mode in ("dry","proposal","deliver") and type(budget) is int and 1<=budget<=10
+          and type(window) is int and 0<=window<=1000000)
+    policies,bindings=catalogue(config)
+    allowed={pair for _,pair in bindings}
+    reader=read_original or (lambda u,h:_original(u,h,allowed))
+    plans={};outcomes=Counter();sectors={s:Counter() for s in inv.SECTORS}
+    for g in groups:
+        if g.lane!="independent_review" or g.digest not in rows:continue
+        try:
+            plans[g.digest]=plan_for(g,rows[g.digest][0],policies,bindings)
+        except (ver.ReviewHold,KeyError,ValueError,TypeError,AttributeError):
+            continue
+    if mode=="deliver":
+        check(submit_reviewed is not None)
+        # Bound expensive original reads even when every group fails review.
+        # A trusted dispatcher can select later fair windows without changing
+        # identity, scope, priority or eligibility. No retry cursor is stored
+        # here; receipt/reconciliation remains a deployment prerequisite.
+        ordered=[g for g in inv.fair_queue(groups) if g.digest in plans]
+        picked=ordered[window*budget:(window+1)*budget]
+        selected={g.digest for g in picked}
+        result=factory.cycle([g for g in groups if g.digest not in plans or g.digest in selected],
+                             rows,plans,reader,submit_reviewed,checkpoint=checkpoint,budget=budget)
+        for g in ordered:
+            if g.digest not in selected:
+                for counter in (result["outcomes"],result["sectors"][g.sector]):
+                    counter["deferred_cycle_capacity"]=counter.get("deferred_cycle_capacity",0)+1
+        return result
+    # Dry review and explicit proposals use the same immutable semantic proof.
+    # A proposal must match the independently specified first-proof digest;
+    # no arbitrary first group can activate or re-scope a policy.
+    attempted=0; proposed=set()
+    designated={p["policy_id"]:p["proposal_group"] for p in policies.values()}
+    for g in inv.fair_queue(groups):
+        def count(reason):
+            outcomes[reason]+=1;sectors[g.sector][reason]+=1
+        p=plans.get(g.digest)
+        if g.lane!="independent_review":count("held_or_revalidation");continue
+        if p is None:count("no_independent_semantic_plan");continue
+        if mode=="proposal" and (designated[p.policy_id]!=g.digest or p.policy_id in proposed):
+            count("not_designated_proof");continue
+        if attempted>=budget:count("deferred_cycle_capacity");continue
+        attempted+=1
+        try:
+            row,blob=rows[g.digest]
+            packet=factory.prepare(g,row,p,reader,checkpoint=checkpoint,blob=blob)
+        except (ver.ReviewHold,KeyError):
+            count("independent_review_hold");continue
+        if mode=="dry":
+            count("verified_unsigned");continue
+        check(submit_reviewed is not None);proposed.add(p.policy_id)
+        try:
+            result=submit_reviewed(proposal(packet,p))
+            keys(result,("status","promoted_groups","canonical_mutations"))
+            check(type(result["promoted_groups"]) is int and type(result["canonical_mutations"]) is int
+                  and result["promoted_groups"]==result["canonical_mutations"]==0
+                  and result["status"] in ("awaiting_owner_activation","held","hold_or_denied","replayed"))
+            count(result["status"])
+        except (OSError,ValueError,PermissionError,RuntimeError,KeyError,TypeError):
+            count("uncertain_delivery")
+    return {"outcomes":dict(outcomes),"sectors":{s:dict(v) for s,v in sectors.items()},
+            "attempted":attempted,"authority":"independent review only; existing server decides"}
+
+
+def main():
+    try:
+        mode=os.environ.get("LI8_MODE","dry")
+        check(mode in ("dry","proposal","deliver"))
+        groups,rows=factory.load_cycle_checkpoint(CHECKPOINT)
+        raw=os.environ.get("LI8_OPERATOR_CATALOGUE","")
+        if not raw:
+            check(mode=="dry")
+            print(json.dumps({"status":"catalogue_not_provisioned","groups":len(groups),"review_candidates":len(rows),
+                              "sectors":dict(Counter(g.sector for g in groups)),"promoted_groups":0}))
+            return
+        check(len(raw)<=2000000)
+        if mode!="dry":
+            check(os.environ.get("GITHUB_EVENT_NAME")=="workflow_dispatch"
+                  and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
+                  and os.environ.get("GITHUB_REF")=="refs/heads/main")
+        result=run(groups,rows,json.loads(raw,object_pairs_hook=ver.unique_keys),checkpoint=CHECKPOINT,
+                   mode=mode,window=int(os.environ.get("LI8_WINDOW","0")),submit_reviewed=submit if mode!="dry" else None)
+        print(json.dumps(result,sort_keys=True))
+        # A successful workflow is not proof of production mutation.
+        if mode!="dry" and (result["outcomes"].get("uncertain_delivery") or
+            not result["outcomes"].get("promoted" if mode=="deliver" else "awaiting_owner_activation")):
+            raise ValueError("No confirmed intended outcome")
+    except Exception:
+        raise SystemExit("Portfolio review/delivery held; no automatic retry") from None
+
+
+if __name__=="__main__":
+    main()

@@ -8,8 +8,16 @@ on:
       proposal:
         type: boolean
         default: false
+      portfolio:
+        type: boolean
+        default: false
+      window:
+        type: number
+        default: 0
     secrets:
       operator_scope:
+        required: false
+      portfolio_catalogue:
         required: false
 permissions:
   contents: read
@@ -57,6 +65,7 @@ jobs:
         shell: bash
         env:
           TRUSTED_SHA: ${{ steps.revision.outputs.sha }}
+          PORTFOLIO: ${{ inputs.portfolio }}
         run: |
           set -euo pipefail
           [[ "$TRUSTED_SHA" =~ ^[0-9a-f]{40}$ ]]
@@ -68,7 +77,12 @@ jobs:
           git sparse-checkout set cios tools/research
           git checkout --detach "$TRUSTED_SHA"
           test "$(git rev-parse HEAD)" = "$TRUSTED_SHA"
-          git fetch --depth=1 --filter=blob:none origin 71826956570d62ba979adc574ade2cb13b968aad
+          if [[ "$PORTFOLIO" == "true" ]]; then
+            git fetch --depth=1 --filter=blob:none origin 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
+            test "$(git rev-parse FETCH_HEAD)" = 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
+          else
+            git fetch --depth=1 --filter=blob:none origin 71826956570d62ba979adc574ade2cb13b968aad
+          fi
       - name: Install reviewed hash-pinned binary wheels only
         shell: bash
         working-directory: reviewer
@@ -77,6 +91,7 @@ jobs:
           python3 -m venv .venv
           .venv/bin/python -m pip --isolated install --index-url https://pypi.org/simple --require-hashes --only-binary=:all: -r tools/research/groe_li7_requirements.txt
       - name: Verify all issuer facts; optionally deliver only when expressly authorised
+        if: ${{ !inputs.portfolio }}
         shell: bash
         working-directory: reviewer
         env:
@@ -84,3 +99,23 @@ jobs:
           LI7_PROPOSAL: ${{ inputs.proposal }}
           LI7_OPERATOR_SCOPE: ${{ secrets.operator_scope }}
         run: .venv/bin/python -m tools.research.groe_li7_reviewer
+      - name: Portfolio independent complete-group review (aggregate results only)
+        if: inputs.portfolio
+        shell: bash
+        working-directory: reviewer
+        env:
+          LI8_DELIVER: ${{ inputs.deliver }}
+          LI8_PROPOSAL: ${{ inputs.proposal }}
+          LI8_WINDOW: ${{ inputs.window }}
+          LI8_OPERATOR_CATALOGUE: ${{ secrets.portfolio_catalogue }}
+        run: |
+          set -euo pipefail
+          if [[ "$LI8_DELIVER" != "true" ]]; then
+            test "$LI8_PROPOSAL" != "true"
+            export LI8_MODE=dry
+          elif [[ "$LI8_PROPOSAL" == "true" ]]; then
+            export LI8_MODE=proposal
+          else
+            export LI8_MODE=deliver
+          fi
+          .venv/bin/python -m tools.research.groe_factory_reviewer
