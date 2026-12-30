@@ -13,6 +13,7 @@ import base64
 import re
 
 from cios.applications.flora import integration_delivery as d
+from cios.applications.flora.memory import structured_facts as vocabulary
 from . import groe_factory_inventory as inv, groe_factory_verify as review
 from . import groe_li6_candidate_preparation as prep
 
@@ -42,14 +43,28 @@ class GroupPlan:
     # Dot schemas, one per rule in order. Each holds the original exact
     # candidate field/scope/period/basis/unit values, not inferred semantics.
     candidate_axes: tuple = ()
+    # Independently established active server policy. Never derived from Dot.
+    policy_version: str = 'li5-factual-append-only-v1'
+    fact_lane: str = 'monetary'
+    max_groups_per_cycle: int = 1
+
+
+def _policy_contract(plan):
+    review.require(plan.policy_version in ('li5-factual-append-only-v1',vocabulary.POLICY)
+                   and plan.fact_lane in ('monetary','structured') and type(plan.max_groups_per_cycle) is int
+                   and 1<=plan.max_groups_per_cycle<=vocabulary.MAX_GROUPS
+                   and (plan.policy_version==vocabulary.POLICY or
+                        (plan.fact_lane=='monetary' and plan.max_groups_per_cycle==1)))
+    return (tuple(sorted(plan.scope.items())),plan.policy_version,plan.fact_lane,plan.max_groups_per_cycle,
+            tuple(sorted(tuple(x) for x in plan.allowed_axes)))
+
 
 
 def prepare(group, row, plan, read_original, *, checkpoint, blob):
     """Match exact original fields then construct the current LI-7 envelope.
 
-    Restrict the current delivery path to monetary duration facts; other
-    independently verified facts remain held for the protected owner's schema
-    evolution. No split of a larger complete group into eligible rows.
+    The predecessor lane remains monetary; the proposed v2 lane requires
+    a separately established exact policy and a finite typed vocabulary. No split of a larger complete group into eligible rows.
     """
     try:
         review.require(type(plan) is GroupPlan and d._commit(checkpoint) and d._commit(blob)
@@ -61,6 +76,14 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
                        and all(d._id(v) for v in plan.scope.values())
                        and type(plan.confidence) is int and 0 <= plan.confidence <= 100
                        and d._id(plan.semantics.semantic_review_ref))
+        _policy_contract(plan)
+        if plan.fact_lane=='structured':
+            from . import groe_factory_facts as facts
+            fact_plan=facts.FactPlan(plan.semantics,plan.sources,plan.candidate_axes,
+                                     plan.scope["enterprise_id"],plan.allowed_axes)
+            return facts.prepare_envelope(group,row,fact_plan,read_original,checkpoint=checkpoint,blob=blob,
+                                          scope=plan.scope,policy_id=plan.policy_id,confidence=plan.confidence,
+                                          valid_until=plan.valid_until)
         semantic = review.verify(group, row, plan.semantics, read_original)
         review.require(semantic["matched_fields"] == len(plan.semantics.rules))
         # Require all metrics in the original group. Whole-group completeness
@@ -132,6 +155,8 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
             queue=base|dict(kind="bounded_cycle",groups=[dict(checkpoint=checkpoint,group_id=group.id,
                 scope=plan.scope,policy_id=plan.policy_id,priority=min(3,group.priority+1))]),
             offer=None,archive=base64.b64encode(archive).decode())
+        if plan.policy_version==vocabulary.POLICY:
+            packet["review"]["fact_lane"]="monetary"
         # No offer, signature, JWT, source receipt or authorisation is created.
         return packet
     except (ValueError,KeyError,TypeError,IndexError,ArithmeticError,AttributeError,OSError):
@@ -143,12 +168,12 @@ def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, bu
 
     The submitter is the existing independently trusted, content-bound delivery
     operation. This function never mints a token or calls a new route. It
-    respects the current *one group per policy cadence* server contract, and
-    only advances on a verified response. No retries after uncertain response.
+    honours the independently established policy cycle cap (v1 remains one),
+    and advances only on a verified response. No retries after uncertain response.
     """
     if type(budget) is not int or not 1<=budget<=10:
         raise ValueError("Unbounded cycle")
-    outcomes=Counter();per_sector={s:Counter() for s in inv.SECTORS};used=set();attempted=0
+    outcomes=Counter();per_sector={s:Counter() for s in inv.SECTORS};used=Counter();uncertain=set();contracts={};attempted=0
     for group in inv.fair_queue(groups):
         def count(reason):
             outcomes[reason]+=1;per_sector[group.sector][reason]+=1
@@ -157,8 +182,15 @@ def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, bu
         plan=plans.get(group.digest)
         if not plan:
             count("no_independent_semantic_plan");continue
-        if plan.policy_id in used or attempted>=budget:
+        try:
+            contract=_policy_contract(plan)
+        except (ValueError,TypeError,KeyError,AttributeError):
+            count("independent_review_hold");continue
+        if plan.policy_id in contracts and contracts[plan.policy_id]!=contract:
+            uncertain.add(plan.policy_id);count("independent_review_hold");continue
+        if plan.policy_id in uncertain or used[plan.policy_id]>=plan.max_groups_per_cycle or attempted>=budget:
             count("deferred_cycle_capacity");continue
+        contracts[plan.policy_id]=contract
         try:
             row,blob=rows[group.digest]
             packet=prepare(group,row,plan,read_original,checkpoint=checkpoint,blob=blob)
@@ -166,7 +198,7 @@ def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, bu
             count("independent_review_hold");continue
         # Never retry a policy after ambiguous delivery, even if other groups
         # targeting that policy happen to be ready.
-        used.add(plan.policy_id);attempted+=1
+        used[plan.policy_id]+=1;attempted+=1
         try:
             result=submit_reviewed(packet)
             d._keys(result,("status","promoted_groups","canonical_mutations"))
@@ -177,9 +209,9 @@ def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, bu
             elif status in {"replayed","hold_or_denied","held"} and type(n) is int and type(m) is int and n==m==0:
                 count(status)
             else:
-                count("uncertain_delivery")
+                uncertain.add(plan.policy_id);count("uncertain_delivery")
         except (OSError,ValueError,PermissionError,RuntimeError,KeyError,TypeError):
-            count("uncertain_delivery")
+            uncertain.add(plan.policy_id);count("uncertain_delivery")
     return {"outcomes":dict(outcomes),"sectors":{s:dict(v) for s,v in per_sector.items()},
             "attempted":attempted,"authority":"existing server decides; no source or scope grants"}
 

@@ -46,6 +46,27 @@ STAGE_PURPOSE = 'owner_scoped_minimal_factual_candidate_staging'
 CANONICAL_PURPOSE = 'owner_scoped_canonical_factual_admission'
 RETAINED_FORM = 'minimal_measurements_and_provenance'
 AUDIENCE = 'owner_private_twin'
+FACT_STAGE_USES = frozenset({'processing', 'structured_factual_reuse', 'candidate_staging'})
+FACT_CANONICAL_USES = frozenset({'processing', 'structured_factual_reuse', 'canonical_factual_retention'})
+FACT_RETAINED_FORM = 'minimal_structured_facts_and_provenance'
+
+def lane(review):
+    value=review.get('fact_lane','monetary')
+    _require(value in ('monetary','structured'))
+    return value
+
+def binding_fields(review):
+    return _BIND_FIELDS | ({'fact_lane'} if 'fact_lane' in review else set())
+
+def source_uses(review, purpose):
+    _require(purpose in (STAGE_PURPOSE,CANONICAL_PURPOSE))
+    if lane(review)=='structured':
+        return FACT_STAGE_USES if purpose==STAGE_PURPOSE else FACT_CANONICAL_USES
+    return STAGE_USES if purpose==STAGE_PURPOSE else CANONICAL_USES
+
+def retained_form(review):
+    return FACT_RETAINED_FORM if lane(review)=='structured' else RETAINED_FORM
+
 _SCOPE = ContextVar('li6_internal_handoff_scope', default=None)
 _NATIVE_INBOX = ContextVar('li6_native_signed_inbox', default=None)
 _KEYLESS = ContextVar('li7_verified_keyless_review', default=None)
@@ -239,7 +260,8 @@ _SOURCE_FIELDS = _BASE_FIELDS | _BIND_FIELDS | {
 def _review(directory, checkpoint, group_id, scope):
     name = _bindings(checkpoint,group_id,scope)
     p, until = _signed(directory, 'review-' + name + '.json', 'review')
-    _keys(p, _REVIEW_FIELDS)
+    _keys(p, _REVIEW_FIELDS | ({'fact_lane'} if 'fact_lane' in p else set()))
+    lane(p)
     _require(p['kind']=='reviewed_group' and p['checkpoint']==checkpoint and p['group_id']==group_id
              and p['scope']==scope and p['complete_group'] is True
              and p['repository']==REPO and p['repository_id']==REPO_ID and p['research_pr']==RESEARCH_PR
@@ -256,6 +278,7 @@ def source_receipt(directory, reviewed, name, purpose, required, deps):
     # Independent Source owner, one separate operation at a time.
     # Static transport retains the original exact signed decision.
     verified=_KEYLESS.get()
+    _require(required==source_uses(reviewed,purpose))
     if verified is None:
         label = 'staging' if purpose == STAGE_PURPOSE else 'canonical'
         p, until = _signed(directory, 'source-' + label + '-' + name + '.json', 'source')
@@ -264,11 +287,11 @@ def source_receipt(directory, reviewed, name, purpose, required, deps):
         verified.check('review',reviewed)
         p=resolve(reviewed,purpose,required,deps,verified.trust.source_pin)
         until=min(_validity(p),verified.check('review',reviewed))
-    _keys(p, _SOURCE_FIELDS)
+    _keys(p, _SOURCE_FIELDS | ({'fact_lane'} if 'fact_lane' in reviewed else set()))
     _require(p['kind']=='effective_source_operation' and p['purpose']==purpose
-             and p['audience']==AUDIENCE and p['retained_form']==RETAINED_FORM
+             and p['audience']==AUDIENCE and p['retained_form']==retained_form(reviewed)
              and p['complete_group'] is True and _id(p['authority_reference'])
-             and all(p[k]==reviewed[k] for k in _BIND_FIELDS))
+             and all(p[k]==reviewed[k] for k in binding_fields(reviewed)))
     decisions = p['decisions']
     _require(isinstance(decisions,list) and len(decisions)==len(deps))
     seen = set()
@@ -298,13 +321,13 @@ def reviewed_archive(checkpoint, group_id, record):
         directory = _directory(INBOX_ENV)
         scope = _scope(record)
         reviewed, until, deps, claims, name = _review(directory,checkpoint,group_id,scope)
-        stage_revision, stage_until = _source(directory,reviewed,name,STAGE_PURPOSE,STAGE_USES,deps)
+        stage_revision, stage_until = _source(directory,reviewed,name,STAGE_PURPOSE,source_uses(reviewed,STAGE_PURPOSE),deps)
         content = _read(directory,'archive-'+reviewed['archive_sha256']+'.zip',MAX_ARCHIVE_BYTES)
         _require(sha256(content).hexdigest()==reviewed['archive_sha256'])
         return ReviewedCandidateArchive(checkpoint,group_id,reviewed['group_sha256'],
             reviewed['archive_sha256'],content,scope['owner_id'],scope['workspace_id'],scope['enterprise_id'],
             deps,claims,stage_revision,STAGE_PURPOSE,True,min(until,stage_until),
-            reviewed['policy_id'],_digest(reviewed))
+            reviewed['policy_id'],_digest(reviewed),lane(reviewed))
     except (DeliveryHold, InvalidSignature, OSError, PermissionError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
         return None
 
@@ -337,8 +360,8 @@ def source_admission(batch_sha, dependencies, claim_fingerprints, record):
         scope = _scope(record)
         reviewed,until,deps,claims,name = _review(directory,checkpoint,group_id,scope)
         _require(deps==dependencies and claims==claim_fingerprints and reviewed['policy_id']==policy_id)
-        stage_rev,stage_until = _source(directory,reviewed,name,STAGE_PURPOSE,STAGE_USES,deps)
-        revision,source_until = _source(directory,reviewed,name,CANONICAL_PURPOSE,CANONICAL_USES,deps)
+        stage_rev,stage_until = _source(directory,reviewed,name,STAGE_PURPOSE,source_uses(reviewed,STAGE_PURPOSE),deps)
+        revision,source_until = _source(directory,reviewed,name,CANONICAL_PURPOSE,source_uses(reviewed,CANONICAL_PURPOSE),deps)
         pkg = BlueprintPackageRegistry().get('bpi-pkg-'+reviewed['archive_sha256'][:16])
         _require(pkg is not None and pkg.import_run_id==run_id
                  and pkg.package_sha256==reviewed['archive_sha256']
@@ -347,7 +370,7 @@ def source_admission(batch_sha, dependencies, claim_fingerprints, record):
         # canonical receipt revisions. A replacement mid-transaction holds.
         decision = _digest([_digest(reviewed),stage_rev,revision])
         return SourceAdmission(batch_sha,deps,claims,scope['owner_id'],scope['workspace_id'],
-             scope['enterprise_id'],decision,CANONICAL_USES,CANONICAL_PURPOSE,True,
+             scope['enterprise_id'],decision,source_uses(reviewed,CANONICAL_PURPOSE),CANONICAL_PURPOSE,True,
              min(until,stage_until,source_until))
     except (DeliveryHold, InvalidSignature, OSError, PermissionError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
         return None

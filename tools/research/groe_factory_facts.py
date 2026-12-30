@@ -1,8 +1,7 @@
-"""Proposed finite non-monetary factual vocabulary for the existing owner.
+"""Finite non-monetary factual preparation for the proposed v2 owner lane.
 
 Independently verified facts can be rendered as Evidence/Observation pairs
-for review of the protected append-only owner evolution. They cannot be
-submitted by the current signed monetary lane. No writer, grant or alternate
+and an unsigned complete delivery envelope; no signer, grant or alternate
 executor. Free prose, relationships without resolved identity, PII,
 hypotheses, recommendations, overwrites and certification remain outside it.
 """
@@ -18,18 +17,7 @@ from .groe_factory_delivery import SourceBinding
 
 # Fixed factual predicate families; no arbitrary candidate attribute paths.
 # The explicit owner approval of a predicate and scope is still separate.
-PREDICATES={
-    "registered_company_number":("identity","label","company_number"),
-    "legal_entity_status":("identity","label","status"),
-    "employees":("operations","decimal","people"),
-    "operational_sites":("operations","decimal","sites"),
-    "aircraft_fleet":("operations","decimal","aircraft"),
-    "electricity_generation_capacity":("operations","decimal","MW"),
-    "fixed_network_premises_passed":("technology","decimal","premises"),
-    "data_centres":("technology","decimal","sites"),
-    "contract_awards":("commercial","decimal","contracts"),
-}
-LABELS={"status":frozenset({"active","dissolved","in liquidation","administration","registered"})}
+from cios.applications.flora.memory.structured_facts import PREDICATES, LABELS, ATTRIBUTE_PREFIX
 
 
 @dataclass(frozen=True)
@@ -88,7 +76,7 @@ def prepare(group,row,plan,read_original,*,checkpoint):
             value=format(v,"f") if isinstance(v,Decimal) else v
             axis=(rule.scope,rule.field,rule.basis,"actual",unit)
             verify.require(axis in allowed)
-            attr=f"{domain}.reported_facts.{rule.field}.{start}_to_{end}.actual"
+            attr=f"{ATTRIBUTE_PREFIX}{domain}.{rule.field}.{start}_to_{end}.actual"
             verify.require(attr not in attributes);attributes.add(attr)
             # Fixed, minimal independently expressed atomic statement. In this
             # proposed schema current model value is the exact atomic statement;
@@ -101,7 +89,7 @@ def prepare(group,row,plan,read_original,*,checkpoint):
                 dot_group_sha256=group.digest,source_url=source.pair[0],source_revision=source.pair[1],
                 source_locator=source.locator,source_reported_label=source.label,publisher=source.publisher,
                 published=source.published,retrieved_at=source.retrieved,scope=rule.scope,basis=rule.basis,
-                period_start=start,period_end=end,measurement_state="actual")
+                period_start=start,period_end=end,measurement_state="actual",reported_subject=rule.subject)
             e=dict(evidence_id=eid,enterprise_id=plan.enterprise_id,source_url=source.pair[0],page_range=source.locator,
                 publication_date=source.published,retrieval_date=source.retrieved,supported_claim=statement,
                 scope=rule.scope,enterprise_scope=rule.scope,affected_attribute=attr,fact_identity=rule.field,
@@ -115,3 +103,53 @@ def prepare(group,row,plan,read_original,*,checkpoint):
         return {"status":"protected_owner_evolution_required","pairs":proposed,"authority":False}
     except (KeyError,TypeError,ValueError,AttributeError,ArithmeticError):
         return {"status":"HOLD","pairs":[],"authority":False}
+
+
+def prepare_envelope(group,row,plan,read_original,*,checkpoint,blob,scope,policy_id,confidence,valid_until):
+    """Construct exact unsigned v2 archive; reviewer trust must be independent."""
+    from datetime import datetime, timezone, timedelta
+    import base64, io, zipfile
+    from hashlib import sha256
+    from cios.applications.flora import integration_delivery as d
+    from cios.applications.flora.memory import structured_facts as vocabulary
+    verify.require(d._commit(blob) and d._id(policy_id) and d._id(plan.semantic.semantic_review_ref)
+                   and set(scope)=={"owner_id","workspace_id","enterprise_id"}
+                   and all(d._id(x) for x in scope.values()) and scope["enterprise_id"]==plan.enterprise_id
+                   and inv.first(row,"id","observation_id","group_id")==group.id
+                   and group.path.startswith(inv.ROOT) and group.path.endswith("-observations.json")
+                   and type(confidence) is int and 0<=confidence<=100)
+    proposed=prepare(group,row,plan,read_original,checkpoint=checkpoint)
+    verify.require(proposed["status"]=="protected_owner_evolution_required" and 0<len(proposed["pairs"])<=20)
+    records={"evidence":[],"observation":[]}
+    hashes=[]; deps=set()
+    for e,o in proposed["pairs"]:
+        vocabulary.validate(e)
+        o=dict(o,confidence=confidence)
+        hashes.append(d._digest(e))
+        deps.add((e["source_url"],e["dot_lineage"]["source_revision"]))
+        records["evidence"].append(dict(external_id=e["evidence_id"],record_class="evidence",truth_class="evidence_backed",payload=e))
+        records["observation"].append(dict(external_id=o["observation_id"],record_class="observation",truth_class="observed",payload=o))
+    verify.require(deps==set(group.pairs))
+    files={f"records/{kind}.ndjson":b"".join(d.canonical_bytes(r)+b"\n" for r in rows) for kind,rows in records.items()}
+    manifest=dict(package_id="li8-"+inv.canonical_digest([checkpoint,group.id,plan.enterprise_id])[:24],
+        package_version="1.0.0",enterprise_id=plan.enterprise_id,profile_version="1.0",
+        files=[dict(path=p,sha256=sha256(b).hexdigest(),required=True) for p,b in files.items()],
+        record_sets=[dict(record_class=kind,path=f"records/{kind}.ndjson",count=len(hashes),required=True) for kind in records])
+    stream=io.BytesIO()
+    with zipfile.ZipFile(stream,"w") as z:
+        for filename,data in [("blueprint_manifest.json",d.canonical_bytes(manifest)),*files.items()]:
+            z.writestr(zipfile.ZipInfo(filename,date_time=(2026,1,1,0,0,0)),data)
+    content=stream.getvalue()
+    verify.require(len(content)<=d.MAX_ARCHIVE_BYTES)
+    now=datetime.now(timezone.utc);end=d._time(valid_until)
+    verify.require(now<end<=now+timedelta(days=30))
+    base=dict(schema=d.SCHEMA,issuer_role="review",issued_at=now.isoformat().replace("+00:00","Z"),
+              expires_at=min(end,now+timedelta(minutes=10)).isoformat().replace("+00:00","Z"))
+    review=base|dict(kind="reviewed_group",checkpoint=checkpoint,group_id=group.id,group_sha256=group.digest,
+        archive_sha256=sha256(content).hexdigest(),scope=scope,dependencies=[dict(url=u,sha256=h) for u,h in sorted(deps)],
+        claim_fingerprints=sorted(hashes),repository=d.REPO,repository_id=d.REPO_ID,research_pr=d.RESEARCH_PR,
+        research_blob=blob,research_path=group.path,complete_group=True,review_reference=plan.semantic.semantic_review_ref,
+        policy_id=policy_id,fact_lane="structured")
+    queue=base|dict(kind="bounded_cycle",groups=[dict(checkpoint=checkpoint,group_id=group.id,scope=scope,
+        policy_id=policy_id,priority=min(3,group.priority+1))])
+    return dict(review=review,queue=queue,offer=None,archive=base64.b64encode(content).decode())

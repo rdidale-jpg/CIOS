@@ -173,3 +173,64 @@ transaction rollback, idempotence, revocation and existing approved policies.
 A separately verified immutable reviewer revision and effective Source/owner
 activation are still necessary. No routine product-owner claim review is
 part of the design. No live mutation or integration schedule change completed.
+
+## Proposed owner evolution — LI-8, awaiting exact owner approval
+
+The new candidate **does not replace the historical release gates**. The
+existing exact LI-5/LI-6/LI-7 protected-owner byte and AST assertions are
+expected to reject these new bytes until the owner explicitly accepts this
+bounded successor. Do not alter historical manifests or inherited baselines.
+Nothing here activates a real production identity, Source category or runner.
+
+The proposed v2 path extends the existing transaction and permission chain:
+
+- Explicit new `li8-factual-append-only-v2` policy version and independently
+  bound monetary or structured factual lane in the complete signed review,
+  owner proposal, and Source operation. Old policy offers and stored v1
+  grants retain their numerical-only permissions and single-group cadence.
+- Nine structured predicates: legal entity status, registered company
+  number, employee count, operational sites, aircraft fleet, generation
+  capacity, network premises passed, data centres and count of contract
+  awards. Original source and candidate scalar/semantic match, exact
+  dates, source identity, finite typed value, pair fingerprint, explicit
+  owner-approved semantic axes and exact model projection required.
+  No PII, free prose, hypotheses, contradictions, unresolved legacy overlap,
+  forecast, relationships, mixed-lane partial selection or certification.
+- Up to ten distinct groups in a 10-minute cycle within the explicitly
+  accepted policy cadence and cap. Persist group consumption before
+  minting the ephemeral credential. Replay, crash or HOLD cannot replenish
+  the budget; an uncertain response ends client attempts for that policy.
+  First proof plus replay, existing pause/revoke and exact Source/ACL checks
+  remain mandatory. A separate explicitly approved factual lane can coexist
+  with an existing monetary policy in the same twin, never two active
+  policies for the same lane.
+- Independently effective structured Source use requires
+  `integration_structured_factual_operations`, exact original revision,
+  separate acquisition and cumulative review, the existing ordinary
+  factual-use baseline, and both staging and canonical retention use.
+  Monetary permission is never positive structured-use authority.
+  Fixed read-only v2 Source-owner paths cover Banking, Aviation, Government,
+  Utilities/Energy, Technology and Telecommunications. Missing records,
+  duplicate identities, negative or ambiguous metadata hold. No new
+  metadata records, source registry/lifecycle changes or effective
+  rights are introduced. Four sector overlays still do not exist in the
+  inspected checkout; neither existing overlay grants the required
+  integration operations. No actual six-sector activation may be claimed.
+- The existing Blueprint promotion, planning and lifecycle owners, human
+  approval sequence, transaction journal and attestation identity pin
+  remain unchanged. The new projection type validates its exact typed
+  Evidence and current Source dependency before using shared model memory.
+  The test run uses temporary synthetic scopes, Source documents and signed
+  GitHub identity; no private production access or service activation.
+- The existing independent review workflow is **not** an automatic v2
+  reviewer. A reviewed immutable successor must bind portable whole-group
+  semantic plans and multiple independent groups, and a separately
+  verified trust setup must pin that successor. Neither workflow schedule
+  nor live trust pins have been changed. Industry cohort calculations and
+  native QA remain as previously implemented; no machine-triggered live
+  industry projection is yet proven.
+
+**Release HOLD:** the exact protected successor, revised independent reviewer,
+effective owner-scoped Source decisions and existing verified production
+activation must still pass the sprint exit criteria. Keep the hourly research
+Dot unchanged. No intermediate release or routine owner claim reviews.

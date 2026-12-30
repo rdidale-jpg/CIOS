@@ -47,6 +47,7 @@ class ReviewedCandidateArchive:
     expires_at: datetime
     policy_id: str
     review_revision: str
+    fact_lane: str = "monetary"
 
 
 def _resolve_existing_reviewed_handoff(checkpoint,group_id,record):
@@ -85,13 +86,14 @@ def _resolve(checkpoint,group_id,record,policy_id):
     return batch
 
 
-def _verified_packet(batch,record,axes,max_atoms,package,rows):
+def _verified_packet(batch,record,axes,max_atoms,package,rows,policy_version=auto.POLICY):
     if (package.package_sha256!=batch.archive_sha256 or package.workspace_id!=record.workspace_id
             or package.identity.enterprise_id!=record.enterprise_id):
         raise auto.AdmissionHold('hold_candidate_archive_owner')
-    packet=auto._packet(package,rows,record,axes,max_atoms)
+    packet=auto._packet(package,rows,record,axes,max_atoms,policy_version)
     _,deps,claims,evidence,*_=packet
-    if (frozenset(deps)!=batch.dependencies or frozenset(claims)!=batch.claim_fingerprints or
+    if (batch.fact_lane!=('structured' if all('fact_identity' in e for e in evidence.values()) else 'monetary')
+        or frozenset(deps)!=batch.dependencies or frozenset(claims)!=batch.claim_fingerprints or
         any((e['dot_lineage']['dot_checkpoint'],e['dot_lineage']['dot_group_id'],e['dot_lineage']['dot_group_sha256'])!=
             (batch.checkpoint,batch.group_id,batch.group_sha256) for e in evidence.values())):
         raise auto.AdmissionHold('hold_incomplete_or_changed_reviewed_group')
@@ -122,7 +124,7 @@ def stage_reviewed_group(credential,checkpoint,group_id):
                 ImportLifecycleService().assert_active(existing.import_run_id)
                 rows=staging.list_candidates(existing.import_run_id)
                 if rows:
-                    _verified_packet(batch,record,axes,g['max_atoms'],existing,rows)
+                    _verified_packet(batch,record,axes,g['max_atoms'],existing,rows,g['policy_version'])
                     return {'status':'staged_repeat_no_change','import_run_id':existing.import_run_id,'policy_id':g['policy_id']}
             ProtectedJournal(store).begin(db)
             pkg=existing or registry.receive(batch.content,'integration-candidate.zip',g['actor_id'],record.workspace_id)
@@ -134,7 +136,7 @@ def stage_reviewed_group(credential,checkpoint,group_id):
             if result.errors or result.warnings or result.canonical_mutations:
                 raise auto.AdmissionHold('hold_blueprint_validation')
             rows=staging.list_candidates(pkg.import_run_id)
-            _verified_packet(batch,record,axes,g['max_atoms'],pkg,rows)
+            _verified_packet(batch,record,axes,g['max_atoms'],pkg,rows,g['policy_version'])
             g2,r2,_=auto._authority(db,credential)
             if dict(g2)!=dict(g) or r2!=record or _resolve(checkpoint,group_id,r2,g2['policy_id'])!=batch:
                 raise auto.AdmissionHold('hold_handoff_authority_changed')

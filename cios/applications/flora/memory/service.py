@@ -18,6 +18,7 @@ DOMAIN_MAP = {"AI Modernisation":"technology_events","AI Readiness":"technology_
 CONFLICT_TERMS = ("cancelled", "paused", "delayed", "ended", "withdrawn", "terminated", "no longer")
 UNKNOWN_MARKERS = ("unknown", "insufficient", "unclear", "unconfirmed")
 CLAIM_VOCABULARY: dict[str, dict[str, Any]] = {
+    "reported_factual_attribute": {"domain": "reported_facts", "attribute_prefix": "reported_facts.", "required": ("canonical_enterprise_id", "evidence_id", "page_reference", "affected_attribute", "value", "period", "state"), "states": ("actual",)},
     "enterprise_identity_confirmed": {"domain": "identity", "attribute_prefix": "identity.", "required": ("canonical_enterprise_id", "evidence_id", "page_reference", "affected_attribute"), "states": ("actual", "current")},
     "business_unit_disclosed": {"domain": "structure", "attribute_prefix": "structure.", "required": ("canonical_enterprise_id", "evidence_id", "page_reference", "affected_attribute", "value"), "states": ("actual", "current")},
     "financial_metric_reported": {"domain": "financial_performance", "attribute_prefix": "financial_performance.metrics.", "required": ("canonical_enterprise_id", "evidence_id", "page_reference", "affected_attribute", "value", "period", "state"), "states": ("actual", "target", "guidance", "forecast", "prior_period_comparator")},
@@ -471,6 +472,22 @@ class ObservationMemoryService:
             return ModelUpdateResult(observation.enterprise_id,oid,key,'ignored')
         if observation.lifecycle_state not in {"accepted", "Validated"}:
             return ModelUpdateResult(observation.enterprise_id, oid, key, "ignored")
+        if observation.observation_type == "reported_factual_attribute":
+            # The new type is not a generic free-text projection escape hatch.
+            from . import structured_facts
+            from ..research_intelligence.source_lifecycle import current_support
+            refs=observation.supporting_evidence_ids
+            if len(refs)!=1: raise ValueError("Structured fact requires exactly one Evidence")
+            e=self.evidence.get(refs[0])
+            if e is None: raise ValueError("Structured fact Evidence unavailable")
+            axis=structured_facts.validate(e)
+            if (axis[0]!=observation.enterprise_id or e["affected_attribute"]!=key
+                or e["supported_claim"]!=observation.atomic_statement
+                or axis[4].split("/")[-1]!=observation.observation_date
+                or observation.human_provenance.get("effective_period")!=axis[4]
+                or observation.human_provenance.get("scope")!=axis[1]
+                or not current_support(e)):
+                raise ValueError("Structured fact projection binding changed")
         model = self.models.get(observation.enterprise_id)
         domain = key.split(".", 1)[0]
         lower = observation.atomic_statement.casefold()
