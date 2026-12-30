@@ -392,3 +392,26 @@ event binding; do not reuse a push-only receipt as proof of a scheduled or
 manual event. The current proof is a necessary operational step, not an
 assertion of live promotion. Preserve the Research Pilot and never merge
 research #809.
+
+## Identity proof recovery
+
+PR #843 merged exactly on 30 December 2026 at main
+`e4f96e832d280fe097e5f896fce4899a9a6e1e52` without deploying. The automatic
+[identity run](https://github.com/rdidale-jpg/CIOS/actions/runs/52839667497)
+resolved the immutable reviewer, loaded pinned dependencies and failed closed
+during the final signed identity check. The generic error does not establish
+which check failed. GitHub's [documented token example](https://docs.github.com/en/actions/concepts/security/openid-connect#understanding-the-oidc-token)
+uses a not-before timestamp 600 seconds earlier than issuance, whereas the
+proof required at most 60 seconds. This is a concrete compatibility defect
+and a plausible, not yet confirmed, cause of the observed HOLD. The proof
+now accepts the documented backdate while independently bounding issuance
+age, expiry and future clock skew exactly as before. This does not extend
+the usable time window. Fixed failure-stage labels identify the first
+failed validation without logging tokens, claim values or exception text.
+The next approved merge triggers the corrected read-only proof. No changes
+to the protected production attestation verifier, delivery pins, Source
+authority, live service, data or schedule are included. In particular the
+shared production verifier still has the previous time predicate; any
+required production correction needs separately reviewed evidence and
+owner-scope approval. Actual GitHub identity and production-event trust
+remain unproven until their respective live evidence.
