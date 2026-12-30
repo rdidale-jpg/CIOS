@@ -1,0 +1,517 @@
+{
+  "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+  "by_checkpoint": {
+    "71826956570d62ba979adc574ade2cb13b968aad": {
+      "groups": 40,
+      "metrics": 260,
+      "reasons": {
+        "missing_or_oversized_complete_metric_group": 12,
+        "mixed_revalidation_or_held_group": 19,
+        "not_reported_fact_group": 2,
+        "uncovered_group_source_dependency": 31,
+        "unresolved_exact_source_occurrence": 1,
+        "unresolved_or_ambiguous_typed_atom": 24,
+        "unsupported_unit_in_complete_group": 21
+      },
+      "routes": {
+        "HOLD_FOR_EXISTING_OWNER_CAPABILITY": 10,
+        "HOLD_FOR_NOVELTY_OR_CONFLICT": 19,
+        "INDEPENDENT_EVIDENCE_REVIEW": 3,
+        "RETURN_TO_RESEARCH": 8
+      }
+    },
+    "9a95000858da3f71acb6526d2bda28952355ffc9": {
+      "groups": 125,
+      "metrics": 830,
+      "reasons": {
+        "independent_scope_and_source_review_pending": 125,
+        "later_schema_not_reviewed_by_LI6": 125,
+        "mixed_or_unresolved_novelty": 5,
+        "nonmonetary_or_incompatible_unit": 78,
+        "not_exact_LI6_duration_format": 92,
+        "not_in_first_calibration_subject_pair": 99,
+        "outside_LI6_complete_group_atom_bound": 41,
+        "uncovered_group_source_dependency": 22
+      },
+      "routes": {
+        "HOLD_FOR_EXISTING_OWNER_CAPABILITY": 120,
+        "HOLD_FOR_NOVELTY_OR_CONFLICT": 5
+      }
+    }
+  },
+  "files": [
+    {
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "groups": 23,
+      "manifest_blob": "64e235ba0bc1c3be27de06598d292439d022f48a",
+      "metrics": 73,
+      "research_blob": "52cdad489045544921021dc9ef544adf22750b1f",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-20-banking-certification-lbg-observations.json"
+    },
+    {
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "groups": 17,
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metrics": 187,
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 16,
+      "manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "metrics": 160,
+      "research_blob": "67d88fee037f2abbab1667f82b852bf33521df4a",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-50-banking-certification-lloyds-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 12,
+      "manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "metrics": 36,
+      "research_blob": "e2ca47a3cf7c178bd8f7f87668be04b9d4d53001",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-50-banking-certification-natwest-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 17,
+      "manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "metrics": 96,
+      "research_blob": "6170d2853edef60e5f99550f2d632c0d72f86f9d",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-50-banking-certification-industry-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 10,
+      "manifest_blob": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "metrics": 27,
+      "research_blob": "166a116da122438a80e1cfabeb3030482b392ef3",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-easyjet-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 8,
+      "manifest_blob": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "metrics": 13,
+      "research_blob": "3a391387ebd1d61952eecbe3e903bc0c736cf63e",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-british-airways-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 18,
+      "manifest_blob": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "metrics": 74,
+      "research_blob": "030da94bea323ff288722332d3bd3a5a8b6f73ec",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-industry-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 15,
+      "manifest_blob": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+      "metrics": 227,
+      "research_blob": "14557679e42fddd5fe7233f223e14df82793d201",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-defra-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 13,
+      "manifest_blob": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+      "metrics": 75,
+      "research_blob": "53d3a37f6df5644292de465163e7c0f9349d89e8",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-hmrc-observations.json"
+    },
+    {
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "groups": 16,
+      "manifest_blob": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+      "metrics": 122,
+      "research_blob": "dbc38bef79947c6d9185096678ee491e55483262",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-industry-observations.json"
+    }
+  ],
+  "independent_evidence_review_nominations": [
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [
+        {
+          "sha256": "c39a7befff281d349c5ccfe8a29db6cc6adb42ad29e335e72d282e0eaad2b602",
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-annual-report.pdf"
+        },
+        {
+          "sha256": "9c7eeb9f6877c6be1fe991f2f776ede30c65043fab5a3f32475e9bc59a7a9ace",
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-annual-report.pdf"
+        }
+      ],
+      "disposition": "HOLD",
+      "group_id": "D20-LBG-02",
+      "group_sha256": "74d5e2f3642514893ec4b414d36faaa23c28ab791f4c59ed892aa57bf069743c",
+      "manifest_blob": "64e235ba0bc1c3be27de06598d292439d022f48a",
+      "metric_count": 9,
+      "next_action": "Send complete pinned group to independently established reviewer for original factual accuracy, real novelty, exact subject/axes and Source operations. No signing or staging by self-review.",
+      "planning_subject": "lbg",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [],
+      "repair_tasks": [],
+      "research_blob": "52cdad489045544921021dc9ef544adf22750b1f",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "self_review_route": "INDEPENDENT_EVIDENCE_REVIEW"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [
+        {
+          "sha256": "c39a7befff281d349c5ccfe8a29db6cc6adb42ad29e335e72d282e0eaad2b602",
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-annual-report.pdf"
+        },
+        {
+          "sha256": "9c7eeb9f6877c6be1fe991f2f776ede30c65043fab5a3f32475e9bc59a7a9ace",
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-annual-report.pdf"
+        }
+      ],
+      "disposition": "HOLD",
+      "group_id": "D20-LBG-03",
+      "group_sha256": "a31320ad4a74bf7051fb941f098f97145284f02f184c0dfc4ea806fcd062b27e",
+      "manifest_blob": "64e235ba0bc1c3be27de06598d292439d022f48a",
+      "metric_count": 12,
+      "next_action": "Send complete pinned group to independently established reviewer for original factual accuracy, real novelty, exact subject/axes and Source operations. No signing or staging by self-review.",
+      "planning_subject": "lbg",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [],
+      "repair_tasks": [],
+      "research_blob": "52cdad489045544921021dc9ef544adf22750b1f",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "self_review_route": "INDEPENDENT_EVIDENCE_REVIEW"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [
+        {
+          "sha256": "c39a7befff281d349c5ccfe8a29db6cc6adb42ad29e335e72d282e0eaad2b602",
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-annual-report.pdf"
+        },
+        {
+          "sha256": "9c7eeb9f6877c6be1fe991f2f776ede30c65043fab5a3f32475e9bc59a7a9ace",
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-annual-report.pdf"
+        }
+      ],
+      "disposition": "HOLD",
+      "group_id": "D20-LBG-04",
+      "group_sha256": "796522f7a3798745d17143ddd8047b30cf74a28a7d9fb0c9b850d85144217103",
+      "manifest_blob": "64e235ba0bc1c3be27de06598d292439d022f48a",
+      "metric_count": 12,
+      "next_action": "Send complete pinned group to independently established reviewer for original factual accuracy, real novelty, exact subject/axes and Source operations. No signing or staging by self-review.",
+      "planning_subject": "lbg",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [],
+      "repair_tasks": [],
+      "research_blob": "52cdad489045544921021dc9ef544adf22750b1f",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "self_review_route": "INDEPENDENT_EVIDENCE_REVIEW"
+    }
+  ],
+  "metrics": 1090,
+  "queue_sha256": "2ae0a1d0ff1d403fda7bc18c78119cabeaac3ecaeae221de67b18aa059772c72",
+  "research_repair_tasks": [
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D20-LBG-01",
+      "group_sha256": "f9a3d08cdc82882fe1d6d3ae14c604d69ca302fd5341c8cabe645046ffc48b85",
+      "manifest_blob": "64e235ba0bc1c3be27de06598d292439d022f48a",
+      "metric_count": 9,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "lbg",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "unresolved_exact_source_occurrence",
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "unresolved_exact_source_occurrence",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "52cdad489045544921021dc9ef544adf22750b1f",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-20-banking-certification-lbg-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-10",
+      "group_sha256": "af5f806e4a518b86181cd98ec89dff6b8d7cf8b52d81a07908c6749f1561f639",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 9,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "uncovered_group_source_dependency",
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "uncovered_group_source_dependency",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-11",
+      "group_sha256": "a02ee4651ebe2e26b90fe9b4d898d2056d8d5086d42a9f95f080c042ac53eb53",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 1,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "uncovered_group_source_dependency",
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "uncovered_group_source_dependency",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-13",
+      "group_sha256": "9d1409b246568b13c1b11be4c9ed5b67b50ef9ab0ea3a798225542972a473625",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 4,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-14",
+      "group_sha256": "3ed7a98d64febfef3bac249f7ed0c66bc9bd579171466b87b56ebce41965cd29",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 3,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "uncovered_group_source_dependency",
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "uncovered_group_source_dependency",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-15",
+      "group_sha256": "d32ccf76cc216ba66c41614fe746c8f8ef6aeae35289642be641b79080df027e",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 3,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "uncovered_group_source_dependency",
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "uncovered_group_source_dependency",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-16",
+      "group_sha256": "95a5bb5511ed2f728150ea5ecd401d938de8fda2b17c8f4ccef511950c05204b",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 5,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "unresolved_or_ambiguous_typed_atom"
+      ],
+      "repair_tasks": [
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    },
+    {
+      "authority": "none; structural self-review only, no Source decision, signer or canonical permission",
+      "capability_requirements": [],
+      "checkpoint": "71826956570d62ba979adc574ade2cb13b968aad",
+      "dependencies": [],
+      "disposition": "HOLD",
+      "group_id": "D21-EZJ-17",
+      "group_sha256": "f4253ea7481e72fde351e84717ef7e21254c88314e29c96f5d6b25491f9f769c",
+      "manifest_blob": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "metric_count": 4,
+      "next_action": "Return exact original binding or typed-atom defects to research; do not repair by inference.",
+      "planning_subject": "ezj",
+      "priority_class": "certification_gap_candidate",
+      "reasons": [
+        "unresolved_or_ambiguous_typed_atom",
+        "unsupported_unit_in_complete_group"
+      ],
+      "repair_tasks": [
+        {
+          "code": "unresolved_or_ambiguous_typed_atom",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        },
+        {
+          "code": "unsupported_unit_in_complete_group",
+          "metric_index": null,
+          "repair": "Return exact original binding or typed-atom defects to research; do not repair by inference."
+        }
+      ],
+      "research_blob": "bfc4dc64e2665c84ee2ac7d14b4d585908c41fae",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-ezj-observations.json",
+      "self_review_route": "RETURN_TO_RESEARCH"
+    }
+  ],
+  "routes": {
+    "HOLD_FOR_EXISTING_OWNER_CAPABILITY": 130,
+    "HOLD_FOR_NOVELTY_OR_CONFLICT": 24,
+    "INDEPENDENT_EVIDENCE_REVIEW": 3,
+    "RETURN_TO_RESEARCH": 8
+  },
+  "total_groups": 165
+}
