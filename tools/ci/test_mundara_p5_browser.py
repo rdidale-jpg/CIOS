@@ -1165,3 +1165,152 @@ def test_hu_calibrated_reading_and_evidence_tablets(engine, monkeypatch, tmp_pat
         finally:
             server.shutdown()
             thread.join()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_groe_quality_benchmark_ipad(engine,monkeypatch,tmp_path):
+    """Actual native browser checks for approved design plus eligible public data.
+
+    Capture PNGs for engineering visual inspection without a fragile whole-page
+    pixel baseline (text and data are permitted to change). Check fixed artwork,
+    critical geometry, hidden/overflow regressions, and the complete native set.
+    """
+    import os
+    from pathlib import Path
+    from cios.applications.flora import mundara_li1_evidence as li1
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+    from tools.research import groe_native_quality as quality
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    atomic_write_json(lifecycle_path(),{'schema_version':'1.0','revisions':[
+        {'url':d[1],'sha256':d[6],'lifecycle':'current'} for d in li1.DOCUMENTS.values()]})
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        Thread(target=server.serve_forever,daemon=True).start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    context=browser.new_context(viewport={'width':width,'height':height},has_touch=True)
+                    page=context.new_page()
+                    page.set_default_timeout(20000)
+                    assets={}
+                    def art_read(path):
+                        if path not in assets:
+                            response=context.request.get(base+path)
+                            assert response.ok,path
+                            assets[path]=response.body()
+                        return assets[path]
+                    for route,(path,view,topic) in quality.ROUTES.items():
+                        response=page.goto(base+route,wait_until='domcontentloaded')
+                        assert response.status==200,route
+                        receipt=quality.evaluate(route,response.text(),art_read=art_read)
+                        assert receipt['disposition']=='DESIGN_PASS',receipt
+                        assert page.locator('main#content').is_visible(),route
+                        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,route)
+                        assert page.get_by_role('link',name='Back a screen',exact=True).is_visible(),route
+                        assert page.get_by_role('link',name='UK home',exact=True).is_visible(),route
+                        assert page.locator('nav[aria-label="Perspectives"]').is_visible(),route
+                        assert page.locator('main h1').first.is_visible(),route
+                        # A genuine decoded image with a meaningful on-page area;
+                        # check each route's main illustration, not just its URL.
+                        image=page.locator('main img').first
+                        image.scroll_into_view_if_needed()
+                        assert image.is_visible() and image.evaluate('(i)=>i.decode().then(()=>i.naturalWidth>0)'),route
+                        box=image.bounding_box()
+                        assert box and box['width']>50 and box['height']>40,(width,route,box)
+                        if view=='inside' and topic is None:
+                            panorama=page.locator('.p5-panorama')
+                            assert panorama.is_visible()
+                            bounds=panorama.bounding_box()
+                            assert bounds and box['width']>=bounds['width']*.9,(width,route)
+                            # Preserve visible, in-panorama click targets.
+                            for hotspot in panorama.locator('a').all():
+                                assert hotspot.is_visible(),route
+                                hit=hotspot.bounding_box()
+                                assert hit and hit['width']>0 and hit['height']>0,route
+                                assert bounds['x']<=hit['x']+hit['width']/2<=bounds['x']+bounds['width'],route
+                                assert bounds['y']<=hit['y']+hit['height']/2<=bounds['y']+bounds['height'],route
+                        if capture:=os.environ.get('MUNDARA_PUBLIC_CAPTURE_DIR'):
+                            target=Path(capture);target.mkdir(parents=True,exist_ok=True)
+                            slug=path.rsplit('/',1)[-1]
+                            page.evaluate('window.scrollTo(0,0)')
+                            page.screenshot(path=str(target/f'quality-{engine}-{width}x{height}-{slug}-{view}-{topic or "overview"}.png'))
+                    context.close()
+                browser.close()
+        finally:
+            server.shutdown()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_groe_quality_sector_owner_refresh_ipad(engine,monkeypatch,tmp_path):
+    """Exact native eligible/partial/restored variant from the same public owner.
+
+    Browser gets the very page bytes reviewed against exact owner values and
+    Source revisions; no caller-supplied 'browser passed' flag.
+    """
+    from hashlib import sha256
+    from cios.applications.flora import mundara_li1_evidence as li1,mundara_p61_economic_evidence as ons
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+    from tools.research import groe_factory_quality_cycle as cycle
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    pins={(d[1],d[6]) for batch in (li1,ons) for d in batch.DOCUMENTS.values()}
+    def pin_set(selected):
+        atomic_write_json(lifecycle_path(),{"schema_version":"1.0","revisions":[
+            dict(url=u,sha256=h,lifecycle="current") for u,h in sorted(selected)]})
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        Thread(target=server.serve_forever,daemon=True).start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    context=browser.new_context(viewport={'width':width,'height':height},has_touch=True)
+                    page=context.new_page()
+                    assets={}
+                    def art_read(path):
+                        if path not in assets:
+                            response=context.request.get(base+path)
+                            assert response.ok,path
+                            assets[path]=response.body()
+                        return assets[path]
+                    for route,source in ((cycle.P5.BANKING,"KZZ8"),(cycle.P5.AVIATION,"KZY4")):
+                        doc=ons.DOCUMENTS[source]
+                        hashes=[]
+                        for state,selected in (("eligible",pins),("partial",pins-{(doc[1],doc[6])}),("restored",pins)):
+                            pin_set(selected)
+                            owner=cycle.binding.initial()
+                            brief_before=cycle._brief_snapshot(route)[2]
+                            reply=context.request.get(base+route)
+                            assert reply.ok
+                            raw=reply.text(); digest=sha256(raw.encode()).hexdigest()
+                            design_result=cycle.design.evaluate(route,raw,art_read=art_read)
+                            assert design_result['disposition']=='DESIGN_PASS',design_result
+                            assert cycle.content(route,raw,owner)==[]
+                            loaded=page.goto(base+route,wait_until='domcontentloaded')
+                            assert loaded.status==200 and sha256(loaded.text().encode()).hexdigest()==digest
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                            if state=="partial":
+                                assert design_result['variant']=="standard_or_partial"
+                                assert page.locator('.p6-composition').count()==0
+                                assert page.locator('.p6-no-composition').is_visible()
+                            else:
+                                assert design_result['variant']=="eligible_sector"
+                                assert page.locator('.p6-composition').is_visible()
+                                assert page.locator('.p6-component-key').is_visible()
+                                slot=cycle.SECTOR_ROUTES[route]
+                                expected={c['label']:c['value'] for c in owner.receipts[slot]['result']['components']}
+                                actual=page.locator('.p6-component-tile').evaluate_all('(tiles)=>Object.fromEntries(tiles.map(t=>[t.dataset.component,t.dataset.value]))')
+                                from decimal import Decimal
+                                assert {k:Decimal(v) for k,v in actual.items()}=={k:Decimal(v) for k,v in expected.items()}
+                            assert cycle.binding.initial()==owner
+                            assert cycle._brief_snapshot(route)[2]==brief_before
+                            hashes.append(digest)
+                        assert hashes[0]==hashes[2] and hashes[0]!=hashes[1]
+                    context.close()
+                browser.close()
+        finally:
+            server.shutdown()

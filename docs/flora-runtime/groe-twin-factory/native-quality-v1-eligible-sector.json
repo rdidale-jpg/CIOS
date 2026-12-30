@@ -1,0 +1,450 @@
+{
+  "art_sha256": {
+    "/mundara/art/aviation-landscape": "78f76a121f0ef523a7fc097b44437fca9f01d870883ea3220691428cb6376b1a",
+    "/mundara/art/aviation-system": "80fcef391962a09d75083090e8030593d47f1ffef8e69e30eac06bb57c9ef217",
+    "/mundara/art/banking-system": "db88c057ec68422b03c305b8ca5269c4452706b0e85c1220574683f71a3b9893",
+    "/mundara/art/p55-role-aviation-0": "7ecbea65cf158389b76027bf7400f90fe2034b20b019446e943f6dee13d931f2",
+    "/mundara/art/p55-role-aviation-1": "2cad20332c6f3004d7b39f73c9ea2552a96148235ffdcd240e1b97c597ef0ff3",
+    "/mundara/art/p55-role-aviation-2": "2d3bba5443ff8351168fbb2f76a1045687c034cf37b5674cf850dc63276ed145",
+    "/mundara/art/p55-role-aviation-3": "92e855efb3f4ab27cd748d8063e629dcfcb657e3d5b57e3bd1ea07b5dd26e89c",
+    "/mundara/art/p55-role-banking-0": "17689d9e4010a397ee671b1989371b785e694a06368f0c53d592c375432119f6",
+    "/mundara/art/p55-role-banking-1": "59d91479d77dd757e438257f15b93e4cea206dbe67555025f888d57533db68fc",
+    "/mundara/art/p55-role-banking-2": "eba56518e116fe6c2346ff2e8d12bfdf9a8339a26b74bfd111695aa458da350f",
+    "/mundara/art/p55-role-banking-3": "78551bec15f557c69f98c3b5597bcb4c2d441cdea4067c5b3571b4ffa980c1ee",
+    "/mundara/art/p74-financial-auxiliaries": "1cfd6603f58bb856699182f602c8a1b1f28b5b068ecc110d0f748e3d1dec6164",
+    "/mundara/art/p74-insurance-pensions": "01bbb66e962fbda46853ce1f098bc4bbd56c939fe113a6b36eb316d8a66570cb",
+    "/mundara/art/p74-land-transport": "cc9ff6568db6f0191d3a92662ec6fe95ed55b470b95343ba4954a17f21bdebb5",
+    "/mundara/art/p74-postal-courier": "e09f8cafaf199e56dbdecc59f2b16c6fc2ac07b0da385c9147a20ae6507f4f22",
+    "/mundara/art/p74-warehousing-support": "5f8d681d52ad1815d3ded09fe7eca1a05d7b1e33ea4d3800f1dca99c649c5424",
+    "/mundara/art/p74-water-transport": "7dabdd3cedd61d52201f6e358505b176d54713f9b97d5a6f9d633eb5c1598a54",
+    "/mundara/art/warm-banking": "ba7cb53fb989f17df4e7d0d2d125650e31f6eeb0384b6ff286c3e6167a8ade62"
+  },
+  "baseline": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+  "routes": {
+    "/mundara/uk/aviation": {
+      "art": [
+        [
+          "/mundara/art/aviation-landscape",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p74-land-transport",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p74-warehousing-support",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p74-postal-courier",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p74-water-transport",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/aviation-landscape",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p55-role-aviation-0",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-aviation-1",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-aviation-2",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-aviation-3",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/aviation-system",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/aviation",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/aviation?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/aviation?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "industry",
+          ""
+        ],
+        [
+          "section",
+          "p57-executive",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p6-structure",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-system-preview",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    },
+    "/mundara/uk/banking": {
+      "art": [
+        [
+          "/mundara/art/warm-banking",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p55-role-banking-0",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p74-financial-auxiliaries",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p74-insurance-pensions",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "/mundara/art/p55-role-banking-0",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-banking-1",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-banking-2",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/p55-role-banking-3",
+          "",
+          "",
+          "",
+          "439",
+          "439"
+        ],
+        [
+          "/mundara/art/banking-system",
+          "p51-art",
+          "",
+          "Conceptual watercolour",
+          "",
+          ""
+        ]
+      ],
+      "hotspots": [],
+      "linked_styles": [],
+      "main": [
+        "content",
+        "centre public-main p5-main",
+        "",
+        "",
+        false
+      ],
+      "navigation": {
+        "p5-perspectives": [
+          [
+            "/mundara/uk/banking",
+            "",
+            "",
+            "page"
+          ],
+          [
+            "/mundara/uk/banking?view=inside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=forces",
+            "",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk/banking?view=landscape&topic=enterprises",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "p5-return": [
+          [
+            "/mundara/uk",
+            "p5-back",
+            "",
+            ""
+          ],
+          [
+            "/mundara/uk?topic=economy",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "shell": [
+        [
+          "header",
+          "p51-lead",
+          "",
+          false,
+          "industry",
+          ""
+        ],
+        [
+          "section",
+          "p57-executive",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p6-structure",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-stages",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-system-preview",
+          "",
+          false,
+          "",
+          ""
+        ],
+        [
+          "section",
+          "p51-related",
+          "",
+          false,
+          "",
+          ""
+        ]
+      ],
+      "styles": [
+        "72fd6107b5019a80eddaa7c00b030e6169abea8486a14def5267d96a39cefc86"
+      ],
+      "surroundings": [
+        [
+          "free-surface",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-layout",
+          "",
+          "",
+          false
+        ],
+        [
+          "p5-rail",
+          "",
+          "",
+          false
+        ]
+      ]
+    }
+  },
+  "version": "groe-native-quality-v1-sector-eligible"
+}

@@ -1,0 +1,72 @@
+{
+  "checkpoint": "ccbee18f88e8f1fbe99a1312354d1a0246b01f25",
+  "files": [
+    {
+      "run": "2026-12-30-run-50-banking-certification",
+      "subject": "lloyds",
+      "research_blob": "67d88fee037f2abbab1667f82b852bf33521df4a",
+      "source_manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "groups": 16,
+      "metrics": 160,
+      "structural_ref_exceptions": 0
+    },
+    {
+      "run": "2026-12-30-run-50-banking-certification",
+      "subject": "natwest",
+      "research_blob": "e2ca47a3cf7c178bd8f7f87668be04b9d4d53001",
+      "source_manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "groups": 12,
+      "metrics": 36,
+      "structural_ref_exceptions": 0
+    },
+    {
+      "run": "2026-12-30-run-50-banking-certification",
+      "subject": "industry",
+      "research_blob": "6170d2853edef60e5f99550f2d632c0d72f86f9d",
+      "source_manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "groups": 17,
+      "metrics": 96,
+      "structural_ref_exceptions": 0
+    },
+    {
+      "run": "2026-12-30-run-51-aviation-certification",
+      "subject": "easyjet",
+      "research_blob": "166a116da122438a80e1cfabeb3030482b392ef3",
+      "source_manifest_blob": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "groups": 10,
+      "metrics": 27,
+      "structural_ref_exceptions": 0
+    },
+    {
+      "run": "2026-12-30-run-51-aviation-certification",
+      "subject": "british-airways",
+      "research_blob": "3a391387ebd1d61952eecbe3e903bc0c736cf63e",
+      "source_manifest_blob": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "groups": 8,
+      "metrics": 13,
+      "structural_ref_exceptions": 0
+    },
+    {
+      "run": "2026-12-30-run-51-aviation-certification",
+      "subject": "industry",
+      "research_blob": "030da94bea323ff288722332d3bd3a5a8b6f73ec",
+      "source_manifest_blob": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "groups": 18,
+      "metrics": 74,
+      "structural_ref_exceptions": 0
+    }
+  ],
+  "groups": 81,
+  "metrics": 406,
+  "review_only_reasons": {
+    "independent_scope_and_source_review_pending": 81,
+    "later_schema_not_reviewed_by_LI6": 81,
+    "mixed_or_unresolved_novelty": 4,
+    "nonmonetary_or_incompatible_unit": 44,
+    "not_exact_LI6_duration_format": 57,
+    "not_in_first_calibration_subject_pair": 55,
+    "outside_LI6_complete_group_atom_bound": 28
+  },
+  "queue_sha256": "3db9c6bbb0da16da1ed1a446ce1c3ad8cb9698da355de7a51697a1d7dca92919",
+  "authority": "none; no unsigned archive, signer, owner binding or live submit"
+}

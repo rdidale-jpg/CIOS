@@ -1,0 +1,119 @@
+{
+  "authority": "candidate semantic example only; no canonical or Source authority",
+  "profiles": [
+    "reported-regulatory-stock-v1-proposed",
+    "issuer-reported-completed-test-count-v1-proposed"
+  ],
+  "digest": "2b070e4e21d0ead88301c2908420ac2f5362775eb925a7175b14b26ee4095dc0",
+  "groups": [
+    {
+      "group_id": "R50-LBG-04",
+      "group_sha256": "b93ad6b60f53d34349e364325ec4daff2e97fe63f8c517ef6516826bf7121e1a",
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "research_blob": "67d88fee037f2abbab1667f82b852bf33521df4a",
+      "manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "profile": "reported-regulatory-stock-v1-proposed",
+      "disposition": "HOLD",
+      "mapped_metrics": 12,
+      "semantic_mapping": "proposed_stock_candidate",
+      "dependencies": [
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+          "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+          "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+          "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+          "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674"
+        }
+      ],
+      "authority": "candidate semantic example only; no canonical or Source authority",
+      "reason": "Independent original fact/group review and exact new owner profile, source operations and standing policy not established"
+    },
+    {
+      "group_id": "R50-LBG-09",
+      "group_sha256": "c2b6b0953f202739eee29ed198e15cf2b16152727f5a92000de29e9f46374a91",
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "research_blob": "67d88fee037f2abbab1667f82b852bf33521df4a",
+      "manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "profile": "reported-regulatory-stock-v1-proposed",
+      "disposition": "HOLD",
+      "mapped_metrics": 8,
+      "semantic_mapping": "proposed_stock_candidate",
+      "dependencies": [
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2023/q4/2023-lbg-fy-pillar-3.pdf",
+          "sha256": "588c054d1757b72a273557ae1d0b53cb71e15d1fa483ce55e353eed92776a641"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2024/q4/2024-lbg-fy-pillar-3.pdf",
+          "sha256": "3cd7dc96f380d7810aa10b87a7e0c34d8b67c5271ab13071fe7b8895f7132df0"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-fy-pillar-3.pdf",
+          "sha256": "7bdd2a718e77dbee96773774bcb6b1ec28b92221d0cd5db80f4d50e2a3afc436"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q2/2026-lbg-hy-pillar-3.pdf",
+          "sha256": "cf9ba4c5f84aaefdedd2821b1f405b1b610207ae741ce60e894052adb00e3674"
+        }
+      ],
+      "authority": "candidate semantic example only; no canonical or Source authority",
+      "reason": "Independent original fact/group review and exact new owner profile, source operations and standing policy not established"
+    },
+    {
+      "group_id": "R50-LBG-16",
+      "group_sha256": "0926205c7a2db0315b7eb54099075fe6461d96e4d6962202e8f2854ce83cd01b",
+      "checkpoint": "9a95000858da3f71acb6526d2bda28952355ffc9",
+      "research_blob": "67d88fee037f2abbab1667f82b852bf33521df4a",
+      "manifest_blob": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "profile": "issuer-reported-completed-test-count-v1-proposed",
+      "disposition": "HOLD",
+      "mapped_metrics": 1,
+      "semantic_mapping": "proposed_operational_event_count_candidate",
+      "dependencies": [
+        {
+          "url": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will",
+          "sha256": "96d8cad97188380a4788488d59917363e652b3d92dc5d00d2a5cdc280dad5c34"
+        },
+        {
+          "url": "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments",
+          "sha256": "d427fe8bc1c9c4ea5878ff8551fc69eb651c51e2ef80c222de4f5a3132b8f1bc"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-completes-tokenised-deposit-transactions-through-project-agora.html",
+          "sha256": "808910895d95fd8b373af9d9387cf4fe1e3cbe6bef9b27fc2f31084e1396fe96"
+        }
+      ],
+      "authority": "candidate semantic example only; no canonical or Source authority",
+      "reason": "No reviewed operational count projection or complete narrative/relationship admission, independent evidence and Source operation unestablished"
+    }
+  ],
+  "digest_scope": "Digest covers the full generated candidate examples (including omitted candidate atoms); rerun producer for full result.",
+  "native_proof": {
+    "group": "D20-LBG-02",
+    "head": "71826956570d62ba979adc574ade2cb13b968aad",
+    "isolated_evidence": 9,
+    "isolated_observations": 9,
+    "expected_values_verified": 9,
+    "idempotent_replay": true,
+    "authority": "synthetic test-only owner and independent test signing keys; no live admission"
+  },
+  "live_readiness": {
+    "deployed_sha": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+    "service": "Flora - Current",
+    "auto_deploy": "off",
+    "direct_review_and_source_pin_names_listed": false,
+    "linked_environment_groups": "not inspectable",
+    "effective_trust": "unproven",
+    "owner_and_source_operation": "unresolved",
+    "canonical_admission": "HOLD"
+  }
+}

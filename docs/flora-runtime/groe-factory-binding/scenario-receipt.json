@@ -1,0 +1,252 @@
+{
+  "authority": "isolated public owner-read review; not live admission",
+  "checks": {
+    "repeated_withdrawal_changed": [],
+    "restored_exact_baseline": true
+  },
+  "full_receipt_sha256": "3963c21cbd0c8055d775f4cfdd9930f55231a16e153f9d8fe6354ff0464c381f",
+  "html_sha256": "03f3e9301ba6e2c51ba7394bfc831e3a5d2e46dd06e1b578eb320d99e22a5e69",
+  "scenarios": {
+    "airline": {
+      "changed": [
+        "aviation-airline-revenue-cohort-v1",
+        "easyjet-economic-card-v1"
+      ],
+      "digest": "cc8e29d995f643b51a316b8f8c0f47d91081f64ec677c166ffa7001baf2bd62e",
+      "slots": {
+        "aviation-airline-revenue-cohort-v1": {
+          "digest": "4ae0644f87bbf287cb4d96304bb37fbd698f63a0daba306085f7fe8a8cf6f921",
+          "has_result": false,
+          "status": "hold"
+        },
+        "aviation-ons-output-weight-v1": {
+          "digest": "8b793e4d5d4b6f1259cfd15640c33ae5fc1db648aa5975776034b21ef7a732ce",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-h1-statutory-cohort-v1": {
+          "digest": "06ff5d86a055c3a293f3e541a03cbd72c924fe85d9e011fac88f9e4e93a4fba0",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-ons-output-weight-v1": {
+          "digest": "a9c38ccbd38b24812c5c0f05e64e141717f5c5a37840cbaf4698d171469366fe",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "british-airways-economic-card-v1": {
+          "digest": "9bce602c0c26af11636ed24abe0ee7f37aeea5c18bf85e56499c6e8329f5e1c4",
+          "has_result": false,
+          "status": "hold"
+        },
+        "easyjet-economic-card-v1": {
+          "digest": "efed10b8adbe4a86413db3264eef736a6709ec6c07b3cae20273b0008b1c29a0",
+          "has_result": false,
+          "status": "hold"
+        },
+        "lloyds-economic-card-v1": {
+          "digest": "6802000a2355fccb951cfc2ed731bcf389dd128c5df55c0d6a6211d2499f4643",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "natwest-economic-card-v1": {
+          "digest": "015fb598eeffea71a667c2272e73f6f8f22324b6e66f8d1820baeb44fbd6a6ea",
+          "has_result": true,
+          "status": "candidate"
+        }
+      }
+    },
+    "bank": {
+      "changed": [
+        "banking-h1-statutory-cohort-v1",
+        "natwest-economic-card-v1"
+      ],
+      "digest": "433e279600c30bbda936811eddfb720da70d8c8c4dd6db45e278eb9f5b8f46e0",
+      "slots": {
+        "aviation-airline-revenue-cohort-v1": {
+          "digest": "72481218557d7a8a328b33f0d436fcae87d890dcf2702388bc928401f1249d77",
+          "has_result": true,
+          "status": "hold"
+        },
+        "aviation-ons-output-weight-v1": {
+          "digest": "8b793e4d5d4b6f1259cfd15640c33ae5fc1db648aa5975776034b21ef7a732ce",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-h1-statutory-cohort-v1": {
+          "digest": "9f6e6476d9f219a1746dd0ef3f015ccb81de29c49ad6154610d360f148fb42bf",
+          "has_result": false,
+          "status": "hold"
+        },
+        "banking-ons-output-weight-v1": {
+          "digest": "a9c38ccbd38b24812c5c0f05e64e141717f5c5a37840cbaf4698d171469366fe",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "british-airways-economic-card-v1": {
+          "digest": "9bce602c0c26af11636ed24abe0ee7f37aeea5c18bf85e56499c6e8329f5e1c4",
+          "has_result": false,
+          "status": "hold"
+        },
+        "easyjet-economic-card-v1": {
+          "digest": "c3b21c95219970f1322c934a1ab846126d8dabd52019be88d0d40894e6842370",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "lloyds-economic-card-v1": {
+          "digest": "6802000a2355fccb951cfc2ed731bcf389dd128c5df55c0d6a6211d2499f4643",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "natwest-economic-card-v1": {
+          "digest": "8da1b8008bafdcf68a2a41495f9c320dedb6a6f7eba6701e01c8690ea723f967",
+          "has_result": false,
+          "status": "hold"
+        }
+      }
+    },
+    "baseline": {
+      "changed": [],
+      "digest": "a64d495995971652c62c1031884598566757b0d7664e5fb1c4094dc79135cf4c",
+      "slots": {
+        "aviation-airline-revenue-cohort-v1": {
+          "digest": "72481218557d7a8a328b33f0d436fcae87d890dcf2702388bc928401f1249d77",
+          "has_result": true,
+          "status": "hold"
+        },
+        "aviation-ons-output-weight-v1": {
+          "digest": "8b793e4d5d4b6f1259cfd15640c33ae5fc1db648aa5975776034b21ef7a732ce",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-h1-statutory-cohort-v1": {
+          "digest": "06ff5d86a055c3a293f3e541a03cbd72c924fe85d9e011fac88f9e4e93a4fba0",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-ons-output-weight-v1": {
+          "digest": "a9c38ccbd38b24812c5c0f05e64e141717f5c5a37840cbaf4698d171469366fe",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "british-airways-economic-card-v1": {
+          "digest": "9bce602c0c26af11636ed24abe0ee7f37aeea5c18bf85e56499c6e8329f5e1c4",
+          "has_result": false,
+          "status": "hold"
+        },
+        "easyjet-economic-card-v1": {
+          "digest": "c3b21c95219970f1322c934a1ab846126d8dabd52019be88d0d40894e6842370",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "lloyds-economic-card-v1": {
+          "digest": "6802000a2355fccb951cfc2ed731bcf389dd128c5df55c0d6a6211d2499f4643",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "natwest-economic-card-v1": {
+          "digest": "015fb598eeffea71a667c2272e73f6f8f22324b6e66f8d1820baeb44fbd6a6ea",
+          "has_result": true,
+          "status": "candidate"
+        }
+      }
+    },
+    "restored": {
+      "changed": [
+        "aviation-airline-revenue-cohort-v1",
+        "easyjet-economic-card-v1"
+      ],
+      "digest": "a64d495995971652c62c1031884598566757b0d7664e5fb1c4094dc79135cf4c",
+      "slots": {
+        "aviation-airline-revenue-cohort-v1": {
+          "digest": "72481218557d7a8a328b33f0d436fcae87d890dcf2702388bc928401f1249d77",
+          "has_result": true,
+          "status": "hold"
+        },
+        "aviation-ons-output-weight-v1": {
+          "digest": "8b793e4d5d4b6f1259cfd15640c33ae5fc1db648aa5975776034b21ef7a732ce",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-h1-statutory-cohort-v1": {
+          "digest": "06ff5d86a055c3a293f3e541a03cbd72c924fe85d9e011fac88f9e4e93a4fba0",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-ons-output-weight-v1": {
+          "digest": "a9c38ccbd38b24812c5c0f05e64e141717f5c5a37840cbaf4698d171469366fe",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "british-airways-economic-card-v1": {
+          "digest": "9bce602c0c26af11636ed24abe0ee7f37aeea5c18bf85e56499c6e8329f5e1c4",
+          "has_result": false,
+          "status": "hold"
+        },
+        "easyjet-economic-card-v1": {
+          "digest": "c3b21c95219970f1322c934a1ab846126d8dabd52019be88d0d40894e6842370",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "lloyds-economic-card-v1": {
+          "digest": "6802000a2355fccb951cfc2ed731bcf389dd128c5df55c0d6a6211d2499f4643",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "natwest-economic-card-v1": {
+          "digest": "015fb598eeffea71a667c2272e73f6f8f22324b6e66f8d1820baeb44fbd6a6ea",
+          "has_result": true,
+          "status": "candidate"
+        }
+      }
+    },
+    "sector": {
+      "changed": [
+        "aviation-ons-output-weight-v1"
+      ],
+      "digest": "1cd3487fbbbec2d1058b0fe4bfebb65648d9c21a33df3d2f7f442674f7ee29b0",
+      "slots": {
+        "aviation-airline-revenue-cohort-v1": {
+          "digest": "72481218557d7a8a328b33f0d436fcae87d890dcf2702388bc928401f1249d77",
+          "has_result": true,
+          "status": "hold"
+        },
+        "aviation-ons-output-weight-v1": {
+          "digest": "dbaa388ccebdd90bb2224a0d28f9b66dd61b64f17380acc0621dbdc1fdb6600f",
+          "has_result": false,
+          "status": "hold"
+        },
+        "banking-h1-statutory-cohort-v1": {
+          "digest": "06ff5d86a055c3a293f3e541a03cbd72c924fe85d9e011fac88f9e4e93a4fba0",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "banking-ons-output-weight-v1": {
+          "digest": "a9c38ccbd38b24812c5c0f05e64e141717f5c5a37840cbaf4698d171469366fe",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "british-airways-economic-card-v1": {
+          "digest": "9bce602c0c26af11636ed24abe0ee7f37aeea5c18bf85e56499c6e8329f5e1c4",
+          "has_result": false,
+          "status": "hold"
+        },
+        "easyjet-economic-card-v1": {
+          "digest": "c3b21c95219970f1322c934a1ab846126d8dabd52019be88d0d40894e6842370",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "lloyds-economic-card-v1": {
+          "digest": "6802000a2355fccb951cfc2ed731bcf389dd128c5df55c0d6a6211d2499f4643",
+          "has_result": true,
+          "status": "candidate"
+        },
+        "natwest-economic-card-v1": {
+          "digest": "015fb598eeffea71a667c2272e73f6f8f22324b6e66f8d1820baeb44fbd6a6ea",
+          "has_result": true,
+          "status": "candidate"
+        }
+      }
+    }
+  }
+}
