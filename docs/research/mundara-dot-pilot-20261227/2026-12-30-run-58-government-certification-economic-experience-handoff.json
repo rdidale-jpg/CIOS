@@ -1,0 +1,39 @@
+{
+  "run_index": 58,
+  "wave": 7,
+  "slot_local": "2026-12-30T14:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "404514ea3fe6e39cce70b18cd0d7c5b096da69d9",
+  "exact_expected_parent": "af585b81fe00ec6f7c83bf7993df6fbfdd5b0999",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research handoff only; independent P6.1/P6.2 teams and Source gate, no implementation or live action.",
+  "P6_1": {
+    "recommendation": "No new UK GVA or official SIC partition. Preserve institutional, regulatory/administrative and enabling delivery roles as non-additive research context.",
+    "Defra": "Use distinct institutional sector, official SIC and operational roles. OEP/NFC audited costs, grants/recharges, intercompany flows, local delivery physical metrics and independent oversight belong to distinct dimensions, not UK GVA. No sector contribution entered; seek exact statistical partition and eliminate double count.",
+    "HMRC": "Partition candidate: government indirect-tax administration vs statutory producer relief/regulated-party/customer roles, partner enforcement, and externally concession-operated national traceability service. Government administration output is not the sum of tax receipts, estimated seizure value, relief or concession headline. Exact cost/output and official economic crosswalk missing; no quantitative partition or GVA assignment. ONS query-bearing workbook hold unchanged.",
+    "industry": "Survey and worker experience are a role/capability layer not GVA, employment census, employee costs, public service output or measured AI productivity. Payment-report rows held non-additive. No SIC assignment; P6.1 no numeric mosaic contribution.",
+    "partition_guards": [
+      "Department and sponsored OEP/NFC accounts must not be added absent exact eliminations; distinct statutory, charity and operational scopes.",
+      "Trust Statement administered tax flows, cash receipts, relief cost/take-up, enforcement output and resource accounts are different bases; no tax receipts as UK GVA or HMRC turnover.",
+      "Civil Service People Survey response population and response-weighted/median indices not employment census, productivity, realised savings, SIC or whole-government coverage.",
+      "No protected workbook/release policy change."
+    ]
+  },
+  "P6_2": {
+    "Defra": "Potential Landscape/Inside/Forces/evidence view only, after independent review; no code or canonical change.",
+    "HMRC": "Potential native Inside excise service data/system roles and accrual-vs-cash timeline; Landscape producer/warehouse/import role distinction; Forces dated policy reform and explicitly planned notice not an Opportunity; candidate-only. Held contract groups and standalone series suppressed until independent correction and served acceptance.",
+    "industry": "Native Landscape/Inside/Forces/evidence context, only if eligible independently. Clear denominator labels, distinct compatible vintage trend series, no unmeasured productivity graphics; suppress whole held supplier/payee and procurement groups. No artwork/template modification.",
+    "existing_routes": [
+      "/mundara/uk/central-government/defra",
+      "/mundara/uk/central-government/hmrc"
+    ],
+    "gates": {
+      "source_admission": "open; independent exact revision, subject, lifecycle, permitted operation, purpose and audience approval required",
+      "canonical_binding": "open; bind actual existing IDs and material population with owner; never create shell here",
+      "model_acceptance": "open; factual/analytical independent evidence and reconciliation; no inferred analytical completion",
+      "served_coverage": "unchanged/unverified; no publication or renderer change",
+      "independent_review": "open; independent researcher/architect, Human Understanding and certification reviewer",
+      "native_QA": "Intelligence, Design, Experience and Impact all open on same eligible version; candidate-only self-review does not pass any gate"
+    }
+  }
+}
