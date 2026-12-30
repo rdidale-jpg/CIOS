@@ -6519,7 +6519,211 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_54": 68
+    "deep_partial_candidates_after_run_54": 68,
+    "wave7_run55": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 37,
+      "new_or_materially_extended_groups": 35,
+      "wholly_new_or_revised_groups": 29,
+      "mixed_incremental_revalidation_groups": 6,
+      "revised_subset_groups": 5,
+      "new_without_mixed_or_revised_subset": 24,
+      "enterprise_new_or_materially_extended_groups": 22,
+      "industry_new_or_materially_extended_groups": 13,
+      "new_groups_by_strand": {
+        "V3": 11,
+        "CITY": 11,
+        "UKTEL": 13
+      },
+      "revalidation_only_groups": 0,
+      "held_only_groups": 2,
+      "source_manifest": {
+        "exact_original_pairs": 37,
+        "evidence_linked_pairs": 37,
+        "prior_telecom_exact_pairs": 3,
+        "not_in_reconciled_telecom_pair_index": 34,
+        "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 1,
+        "bundled_current_pairs_not_proof_of_eligibility": 0,
+        "held_or_unresolved_source_aliases": 0,
+        "explicit_strand_hold_rows": 49,
+        "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+        "capture_exact_retained_pairs_not_evidence_linked": 0,
+        "failed_capture_attempts": 9,
+        "held_before_request_count": 1,
+        "excluded_held_discovery_response_count": 0,
+        "redirect_only_count": 0,
+        "discovery_only_not_relied_on_count": 11
+      },
+      "capture_ledger_rows": 58,
+      "retained_inventory": {
+        "verified_exact_repository_paths": 490,
+        "verified_by_ref": {
+          "04b4a1768890c6d960af77c7a19c9c919ec271ce": 11,
+          "ee77b36e5ae264b0624ca655753a855cc4c9016c": 275,
+          "4a5c026ba747b9026a3f362e88418abf5be87933": 2,
+          "3fa9c6ca51dd0763f9889ee3c131b757fe850531": 2,
+          "c91a40777829df1944bb2fb27a78026745f043e6": 2,
+          "1fd17a642662e863f0e5516dbc260426bba689ce": 2,
+          "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 190,
+          "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 3,
+          "ba539318f4cc78c6973e9697f80811382483714a": 3
+        },
+        "verified_all_prior_telecom_artifact_paths": 123,
+        "prior_R49_reverified_paths": 438,
+        "prior_R49_exact_member_assembly_verified": true,
+        "prior_R49_initial_pairs_reported": 637,
+        "prior_R49_initial_pairs_nonheld": 634,
+        "prior_R49_initial_pairs_held": 3,
+        "prior_R49_manifest_source_records": 43,
+        "prior_R49_manifest_match_to_old_exact_pairs": 3,
+        "prior_R49_manifest_increment_vs_old_pair_set": 40,
+        "prior_R49_manifest_pair_held": 0,
+        "prior_R49_clean_pairs_increment": 40,
+        "prior_R49_attempt_rows": 57,
+        "prior_R49_attempt_dispositions": {
+          "linked_manifest_clean": 43,
+          "200_not_manifested": 7,
+          "failed_or_unverified_no_digest": 5,
+          "unsafe_query_or_fragment_held": 1,
+          "held_before_request_no_http_attempt": 1
+        },
+        "retained_exact_revision_pair_count": 674,
+        "retained_source_trace_occurrences": 2296,
+        "retained_pair_lifecycle_counts": {
+          "not_listed": 658,
+          "current": 16
+        },
+        "current_bundled_all_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "same_literal_url_with_other_digests_pairs": 61,
+        "same_digest_other_literal_urls_pairs": 0,
+        "held_locator_trace_rows": 390,
+        "failed_response_trace_rows": 24,
+        "failed_response_distinct_digest_keys": 6,
+        "incomplete_source_locator_traces": 277,
+        "prior_group_records_by_run": {
+          "6": 81,
+          "11": 90,
+          "18": 138,
+          "19": 116,
+          "25": 62,
+          "31": 47,
+          "37": 47,
+          "43": 38,
+          "49": 42
+        },
+        "prior_group_records_total": 661,
+        "prior_group_records_Run43": 38,
+        "distinct_prior_group_ids": 661,
+        "prior_R49_typed_metric_pointers": 182,
+        "prior_R31_typed_metric_pointers": 229,
+        "prior_R49_field_rows": 14,
+        "prior_R49_requirement_rows": 252,
+        "prior_R49_native_requirement_rows": 116,
+        "prior_R49_industry_requirement_rows": 24,
+        "prior_historical_field_rows": 63,
+        "prior_historical_family_rows": 141,
+        "historical_alias_resolution_counts": {
+          "clean": 1061,
+          "ambiguous/held": 57,
+          "unresolved/non-exact": 1
+        },
+        "historical_unresolved_group_source_refs": 58,
+        "cross_sector_group_search_counts_run50_54": {
+          "50": 45,
+          "51": 36,
+          "52": 44,
+          "53": 47,
+          "54": 53
+        },
+        "cross_sector_exact_pair_search_counts_run50_54": {
+          "50": 46,
+          "51": 31,
+          "52": 29,
+          "53": 43,
+          "54": 42
+        },
+        "cross_sector_related_context_group_rows": 3,
+        "cross_sector_related_original_revision_rows": 7,
+        "cross_sector_lexical_false_positive_group_rows": 0,
+        "cross_sector_lexical_false_positive_source_rows": 0,
+        "prior_claim_and_relationship_index_rows": 1188,
+        "prior_claim_and_relationship_trace_pointers": 1197,
+        "R49_manifest_unlinked_originals": 0,
+        "existing_retained_profile_rows": 14,
+        "existing_role_only_crosslinks": 4,
+        "live_eligibility_verified": 0,
+        "new_claims_admitted": 0,
+        "new_source_captures_this_strand": 0,
+        "quarantined_prior_pairs": 3,
+        "all_historical_alias_resolution_counts": {
+          "clean": 1139,
+          "ambiguous/held": 57,
+          "unresolved/non-exact": 1
+        },
+        "typed_metric_pointer_index_by_run": {
+          "31": 229,
+          "37": 95,
+          "43": 175,
+          "49": 182
+        },
+        "prior_R43_typed_metric_pointers": 175,
+        "prior_group_records_Run37": 47,
+        "prior_R37_typed_metric_pointers": 95,
+        "intervening_hold_nonclaim_comparator_rows": 373,
+        "intervening_hold_exact_telecom_conflict_rows": 0,
+        "intervening_hold_digest_telecom_conflict_rows": 0,
+        "prior_group_records_Run49": 42
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "total_planning_rows_including_role_obligations": 150,
+      "native_worklist_rows": {
+        "V3": 58,
+        "CITY": 58
+      },
+      "typed_distinct_candidate_pointers_not_denominator": 108,
+      "typed_index_counts": {
+        "V3": {
+          "new_revised_or_mixed_candidate": 11,
+          "group_records": 11,
+          "new_or_revised_groups_without_mixed_label": 11,
+          "distinct_local_metric_pointers": 20,
+          "metric_candidate_review": 20
+        },
+        "CITY": {
+          "new_revised_or_mixed_candidate": 11,
+          "group_records": 12,
+          "mixed_extension_groups": 6,
+          "distinct_local_metric_pointers": 86,
+          "metric_candidate_review": 86,
+          "new_or_revised_groups_without_mixed_label": 5,
+          "held_only": 1
+        },
+        "UKTEL": {
+          "new_revised_or_mixed_candidate": 13,
+          "group_records": 14,
+          "new_or_revised_groups_without_mixed_label": 13,
+          "distinct_local_metric_pointers": 2,
+          "metric_candidate_review": 2,
+          "held_only": 1
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_55": 68
   },
   "waves": [
     {
@@ -20611,6 +20815,309 @@
           ],
           "next": "11:00 Telecommunications: reread exact main, head/register, scheduler and calibration; prioritise VodafoneThree and CityFibre material gaps, BT reference where warranted. Technology returns 16:00 on 30 December: carry legal and reporting perimeter, named customer/supplier states, comparable history and independently reviewed evidence. Quantum: resolve six-site/seven-contract scope, evaluation benefits and funding revision, exact ProQure contracts and comparability; no GVA allocation.",
           "shared_scope_rule": "Separate UK/international groups/legal entities, IP design/licensing, cloud solutions/channel and buyer/end-user roles; quantum testbed, procurement, access, skills/spinout evaluation and regulatory populations distinct. No GVA or SIC inference from group revenue, programme budgets, estimates, funding or employment studies."
+        },
+        {
+          "run_index": 55,
+          "date": "2026-12-30",
+          "industry": "Telecommunications",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 37,
+            "new_or_materially_extended_groups": 35,
+            "wholly_new_or_revised_groups": 29,
+            "mixed_incremental_revalidation_groups": 6,
+            "revised_subset_groups": 5,
+            "new_without_mixed_or_revised_subset": 24,
+            "enterprise_new_or_materially_extended_groups": 22,
+            "industry_new_or_materially_extended_groups": 13,
+            "new_groups_by_strand": {
+              "V3": 11,
+              "CITY": 11,
+              "UKTEL": 13
+            },
+            "revalidation_only_groups": 0,
+            "held_only_groups": 2,
+            "source_manifest": {
+              "exact_original_pairs": 37,
+              "evidence_linked_pairs": 37,
+              "prior_telecom_exact_pairs": 3,
+              "not_in_reconciled_telecom_pair_index": 34,
+              "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 1,
+              "bundled_current_pairs_not_proof_of_eligibility": 0,
+              "held_or_unresolved_source_aliases": 0,
+              "explicit_strand_hold_rows": 49,
+              "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+              "capture_exact_retained_pairs_not_evidence_linked": 0,
+              "failed_capture_attempts": 9,
+              "held_before_request_count": 1,
+              "excluded_held_discovery_response_count": 0,
+              "redirect_only_count": 0,
+              "discovery_only_not_relied_on_count": 11
+            },
+            "capture_ledger_rows": 58,
+            "retained_inventory": {
+              "verified_exact_repository_paths": 490,
+              "verified_by_ref": {
+                "04b4a1768890c6d960af77c7a19c9c919ec271ce": 11,
+                "ee77b36e5ae264b0624ca655753a855cc4c9016c": 275,
+                "4a5c026ba747b9026a3f362e88418abf5be87933": 2,
+                "3fa9c6ca51dd0763f9889ee3c131b757fe850531": 2,
+                "c91a40777829df1944bb2fb27a78026745f043e6": 2,
+                "1fd17a642662e863f0e5516dbc260426bba689ce": 2,
+                "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 190,
+                "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 3,
+                "ba539318f4cc78c6973e9697f80811382483714a": 3
+              },
+              "verified_all_prior_telecom_artifact_paths": 123,
+              "prior_R49_reverified_paths": 438,
+              "prior_R49_exact_member_assembly_verified": true,
+              "prior_R49_initial_pairs_reported": 637,
+              "prior_R49_initial_pairs_nonheld": 634,
+              "prior_R49_initial_pairs_held": 3,
+              "prior_R49_manifest_source_records": 43,
+              "prior_R49_manifest_match_to_old_exact_pairs": 3,
+              "prior_R49_manifest_increment_vs_old_pair_set": 40,
+              "prior_R49_manifest_pair_held": 0,
+              "prior_R49_clean_pairs_increment": 40,
+              "prior_R49_attempt_rows": 57,
+              "prior_R49_attempt_dispositions": {
+                "linked_manifest_clean": 43,
+                "200_not_manifested": 7,
+                "failed_or_unverified_no_digest": 5,
+                "unsafe_query_or_fragment_held": 1,
+                "held_before_request_no_http_attempt": 1
+              },
+              "retained_exact_revision_pair_count": 674,
+              "retained_source_trace_occurrences": 2296,
+              "retained_pair_lifecycle_counts": {
+                "not_listed": 658,
+                "current": 16
+              },
+              "current_bundled_all_source_lifecycle_counts": {
+                "current": 301,
+                "superseded": 3
+              },
+              "same_literal_url_with_other_digests_pairs": 61,
+              "same_digest_other_literal_urls_pairs": 0,
+              "held_locator_trace_rows": 390,
+              "failed_response_trace_rows": 24,
+              "failed_response_distinct_digest_keys": 6,
+              "incomplete_source_locator_traces": 277,
+              "prior_group_records_by_run": {
+                "6": 81,
+                "11": 90,
+                "18": 138,
+                "19": 116,
+                "25": 62,
+                "31": 47,
+                "37": 47,
+                "43": 38,
+                "49": 42
+              },
+              "prior_group_records_total": 661,
+              "prior_group_records_Run43": 38,
+              "distinct_prior_group_ids": 661,
+              "prior_R49_typed_metric_pointers": 182,
+              "prior_R31_typed_metric_pointers": 229,
+              "prior_R49_field_rows": 14,
+              "prior_R49_requirement_rows": 252,
+              "prior_R49_native_requirement_rows": 116,
+              "prior_R49_industry_requirement_rows": 24,
+              "prior_historical_field_rows": 63,
+              "prior_historical_family_rows": 141,
+              "historical_alias_resolution_counts": {
+                "clean": 1061,
+                "ambiguous/held": 57,
+                "unresolved/non-exact": 1
+              },
+              "historical_unresolved_group_source_refs": 58,
+              "cross_sector_group_search_counts_run50_54": {
+                "50": 45,
+                "51": 36,
+                "52": 44,
+                "53": 47,
+                "54": 53
+              },
+              "cross_sector_exact_pair_search_counts_run50_54": {
+                "50": 46,
+                "51": 31,
+                "52": 29,
+                "53": 43,
+                "54": 42
+              },
+              "cross_sector_related_context_group_rows": 3,
+              "cross_sector_related_original_revision_rows": 7,
+              "cross_sector_lexical_false_positive_group_rows": 0,
+              "cross_sector_lexical_false_positive_source_rows": 0,
+              "prior_claim_and_relationship_index_rows": 1188,
+              "prior_claim_and_relationship_trace_pointers": 1197,
+              "R49_manifest_unlinked_originals": 0,
+              "existing_retained_profile_rows": 14,
+              "existing_role_only_crosslinks": 4,
+              "live_eligibility_verified": 0,
+              "new_claims_admitted": 0,
+              "new_source_captures_this_strand": 0,
+              "quarantined_prior_pairs": 3,
+              "all_historical_alias_resolution_counts": {
+                "clean": 1139,
+                "ambiguous/held": 57,
+                "unresolved/non-exact": 1
+              },
+              "typed_metric_pointer_index_by_run": {
+                "31": 229,
+                "37": 95,
+                "43": 175,
+                "49": 182
+              },
+              "prior_R43_typed_metric_pointers": 175,
+              "prior_group_records_Run37": 47,
+              "prior_R37_typed_metric_pointers": 95,
+              "intervening_hold_nonclaim_comparator_rows": 373,
+              "intervening_hold_exact_telecom_conflict_rows": 0,
+              "intervening_hold_digest_telecom_conflict_rows": 0,
+              "prior_group_records_Run49": 42
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "additional_role_requirement_rows": 14,
+            "total_planning_rows_including_role_obligations": 150,
+            "native_worklist_rows": {
+              "V3": 58,
+              "CITY": 58
+            },
+            "typed_distinct_candidate_pointers_not_denominator": 108,
+            "typed_index_counts": {
+              "V3": {
+                "new_revised_or_mixed_candidate": 11,
+                "group_records": 11,
+                "new_or_revised_groups_without_mixed_label": 11,
+                "distinct_local_metric_pointers": 20,
+                "metric_candidate_review": 20
+              },
+              "CITY": {
+                "new_revised_or_mixed_candidate": 11,
+                "group_records": 12,
+                "mixed_extension_groups": 6,
+                "distinct_local_metric_pointers": 86,
+                "metric_candidate_review": 86,
+                "new_or_revised_groups_without_mixed_label": 5,
+                "held_only": 1
+              },
+              "UKTEL": {
+                "new_revised_or_mixed_candidate": 13,
+                "group_records": 14,
+                "new_or_revised_groups_without_mixed_label": 13,
+                "distinct_local_metric_pointers": 2,
+                "metric_candidate_review": 2,
+                "held_only": 1
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "VodafoneThree",
+              "existing_route_suffix": "/mundara/uk/technology/vodafonethree",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R55-V3-01",
+                "R55-V3-02",
+                "R55-V3-03",
+                "R55-V3-04",
+                "R55-V3-05",
+                "R55-V3-06",
+                "R55-V3-07",
+                "R55-V3-08",
+                "R55-V3-09",
+                "R55-V3-10",
+                "R55-V3-11"
+              ],
+              "field_matrix": "2026-12-30-run-55-telecommunications-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-55-telecommunications-certification-requirements-and-field-gap-matrix.json"
+            },
+            {
+              "name": "CityFibre",
+              "existing_route_suffix": "/mundara/uk/technology/cityfibre",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R55-CITY-01",
+                "R55-CITY-02",
+                "R55-CITY-03",
+                "R55-CITY-04",
+                "R55-CITY-05",
+                "R55-CITY-06",
+                "R55-CITY-07",
+                "R55-CITY-08",
+                "R55-CITY-09",
+                "R55-CITY-10",
+                "R55-CITY-11",
+                "R55-CITY-12"
+              ],
+              "field_matrix": "2026-12-30-run-55-telecommunications-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-55-telecommunications-certification-requirements-and-field-gap-matrix.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R55-UKTEL-01",
+            "R55-UKTEL-02",
+            "R55-UKTEL-03",
+            "R55-UKTEL-04",
+            "R55-UKTEL-05",
+            "R55-UKTEL-06",
+            "R55-UKTEL-07",
+            "R55-UKTEL-08",
+            "R55-UKTEL-09",
+            "R55-UKTEL-10",
+            "R55-UKTEL-11",
+            "R55-UKTEL-12",
+            "R55-UKTEL-13",
+            "R55-UKTEL-14"
+          ],
+          "held_ids": [
+            "R55-CITY-12",
+            "R55-UKTEL-14"
+          ],
+          "revalidation_ids": [],
+          "artifacts": [
+            "2026-12-30-run-55-telecommunications-certification-vodafonethree-observations.json",
+            "2026-12-30-run-55-telecommunications-certification-cityfibre-observations.json",
+            "2026-12-30-run-55-telecommunications-certification-industry-observations.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-02.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-03.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-02.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-R31-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-claim-relationship-pointer-index-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-Run31-requirement-pointers-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-Run43-requirement-pointers-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-Run37-requirement-pointers-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-prior-Run49-requirement-pointers-01.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-inventory.json",
+            "2026-12-30-run-55-telecommunications-certification-authority-manifest.json",
+            "2026-12-30-run-55-telecommunications-certification-retained-review.md",
+            "2026-12-30-run-55-telecommunications-certification-source-manifest.json",
+            "2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+            "2026-12-30-run-55-telecommunications-certification-requirements-and-field-gap-matrix.json",
+            "2026-12-30-run-55-telecommunications-certification-economic-experience-handoff.json",
+            "2026-12-30-run-55-telecommunications-certification-candidate-QA.json",
+            "2026-12-30-run-55-telecommunications-certification-handover.md"
+          ],
+          "next": "30 December 12:00 Banking/wider Financial Services: reread exact main, head/register, scheduler and calibration, close the highest unresolved requirement atoms. Telecom returns 30 December 17:00: carry VodafoneThree integrated perimeter and operating/economic comparability, named supplier contractual outcomes and service-state evidence; CityFibre group/legal financial reconciliation, commercial and wholesale delivery evidence; international data dependency methodology, exact current cooperative contracts and dated comparative economics; retain policy proposal and Source holds.",
+          "shared_scope_rule": "Separate operating role, parent/group/legal geography, brand, customer/service contract, programme and official SIC roles. No GVA, Source state change or canonical binding."
         }
       ]
     }
@@ -20619,9 +21126,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 54,
+  "run_index": 55,
   "latest_verified_main": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
-  "branch_expected_parent": "a5f26b0887c081e05ada1548877239fed82f29af",
+  "branch_expected_parent": "ee77b36e5ae264b0624ca655753a855cc4c9016c",
   "run_history": [
     {
       "run_index": 1,
@@ -21303,6 +21810,19 @@
       "prior_run_status": "Previous 09:00 completed 09:15:36.879397 UTC. Current 10:00 in progress at start; no collision exposed; exact head lease required.",
       "capture_ledger": "2026-12-30-run-54-technology-certification-source-manifest.json",
       "allocation_index": 34
+    },
+    {
+      "run_index": 55,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "11:00 Telecommunications certification-led VodafoneThree and CityFibre existing profiles plus international subsea connectivity and enabling/oversight role obligations",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "ee77b36e5ae264b0624ca655753a855cc4c9016c",
+      "main_verified": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; verify complete tree difference beyond compare cap",
+      "prior_run_status": "Previous 10:00 completed 10:19:32.549448 UTC. Current 11:00 in progress at start; no collision exposed; exact head lease required.",
+      "capture_ledger": "2026-12-30-run-55-telecommunications-certification-source-manifest.json",
+      "allocation_index": 35
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -21666,9 +22186,18 @@
         "allocated_sector": "Technology",
         "research_run_index": 54,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T10:19:32.549448+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing Arm and Microsoft; separate quantum computing R&D, procurement, operation and evaluation roles, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-30T11:00:00+00:00",
+        "allocated_sector": "Telecommunications",
+        "research_run_index": 55,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing VodafoneThree and CityFibre; separate industry scope, no certificate"
       }
     ],
     "table": [
@@ -21725,12 +22254,12 @@
       {
         "industry": "Telecommunications",
         "planned_window": 19,
-        "planned_due_as_of_current_slot": 5,
-        "candidate_delivered_in_slot": 5,
+        "planned_due_as_of_current_slot": 6,
+        "candidate_delivered_in_slot": 6,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 14
+        "future_planned": 13
       }
     ]
   }
