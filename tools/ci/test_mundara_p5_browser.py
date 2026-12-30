@@ -1241,3 +1241,76 @@ def test_groe_quality_benchmark_ipad(engine,monkeypatch,tmp_path):
                 browser.close()
         finally:
             server.shutdown()
+
+
+@pytest.mark.parametrize('engine',['chromium','webkit'])
+def test_groe_quality_sector_owner_refresh_ipad(engine,monkeypatch,tmp_path):
+    """Exact native eligible/partial/restored variant from the same public owner.
+
+    Browser gets the very page bytes reviewed against exact owner values and
+    Source revisions; no caller-supplied 'browser passed' flag.
+    """
+    from hashlib import sha256
+    from cios.applications.flora import mundara_li1_evidence as li1,mundara_p61_economic_evidence as ons
+    from cios.applications.flora.research_intelligence.source_lifecycle import lifecycle_path
+    from cios.applications.flora.storage import atomic_write_json
+    from tools.research import groe_factory_quality_cycle as cycle
+    monkeypatch.setenv('FLORA_DATA_DIR',str(tmp_path))
+    monkeypatch.setenv('FLORA_AUTH_PROVIDER','local')
+    pins={(d[1],d[6]) for batch in (li1,ons) for d in batch.DOCUMENTS.values()}
+    def pin_set(selected):
+        atomic_write_json(lifecycle_path(),{"schema_version":"1.0","revisions":[
+            dict(url=u,sha256=h,lifecycle="current") for u,h in sorted(selected)]})
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        Thread(target=server.serve_forever,daemon=True).start()
+        base=f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as w:
+                browser=getattr(w,engine).launch(**({'executable_path':which('chromium')} if engine=='chromium' and which('chromium') else {}))
+                for width,height in ((820,1180),(1194,834)):
+                    context=browser.new_context(viewport={'width':width,'height':height},has_touch=True)
+                    page=context.new_page()
+                    assets={}
+                    def art_read(path):
+                        if path not in assets:
+                            response=context.request.get(base+path)
+                            assert response.ok,path
+                            assets[path]=response.body()
+                        return assets[path]
+                    for route,source in ((cycle.P5.BANKING,"KZZ8"),(cycle.P5.AVIATION,"KZY4")):
+                        doc=ons.DOCUMENTS[source]
+                        hashes=[]
+                        for state,selected in (("eligible",pins),("partial",pins-{(doc[1],doc[6])}),("restored",pins)):
+                            pin_set(selected)
+                            owner=cycle.binding.initial()
+                            brief_before=cycle._brief_snapshot(route)[2]
+                            reply=context.request.get(base+route)
+                            assert reply.ok
+                            raw=reply.text(); digest=sha256(raw.encode()).hexdigest()
+                            design_result=cycle.design.evaluate(route,raw,art_read=art_read)
+                            assert design_result['disposition']=='DESIGN_PASS',design_result
+                            assert cycle.content(route,raw,owner)==[]
+                            loaded=page.goto(base+route,wait_until='domcontentloaded')
+                            assert loaded.status==200 and sha256(loaded.text().encode()).hexdigest()==digest
+                            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                            if state=="partial":
+                                assert design_result['variant']=="standard_or_partial"
+                                assert page.locator('.p6-composition').count()==0
+                                assert page.locator('.p6-no-composition').is_visible()
+                            else:
+                                assert design_result['variant']=="eligible_sector"
+                                assert page.locator('.p6-composition').is_visible()
+                                assert page.locator('.p6-component-key').is_visible()
+                                slot=cycle.SECTOR_ROUTES[route]
+                                expected={c['label']:c['value'] for c in owner.receipts[slot]['result']['components']}
+                                actual=page.locator('.p6-component-tile').evaluate_all('(tiles)=>Object.fromEntries(tiles.map(t=>[t.dataset.component,t.dataset.value]))')
+                                from decimal import Decimal
+                                assert {k:Decimal(v) for k,v in actual.items()}=={k:Decimal(v) for k,v in expected.items()}
+                            assert cycle.binding.initial()==owner
+                            assert cycle._brief_snapshot(route)[2]==brief_before
+                            hashes.append(digest)
+                        assert hashes[0]==hashes[2] and hashes[0]!=hashes[1]
+                    context.close()
+                browser.close()
+        finally:
+            server.shutdown()

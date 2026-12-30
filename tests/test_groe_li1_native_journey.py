@@ -126,3 +126,111 @@ def test_text_is_not_frozen_or_a_claim_of_fact_validation(quality_pages):
     assert changed!=original
     result=quality.evaluate(route,changed,art_read=get)
     assert result['disposition']=='DESIGN_PASS' and 'design check only' in result['authority']
+
+
+def test_native_self_review_and_targeted_industry_refresh(native_server):
+    from cios.applications.flora import mundara_p61_economic_evidence as ons
+    from tools.research import groe_factory_quality_cycle as cycle
+    from tools.research import groe_factory_view_binding as binding
+    from tools.research.groe_factory_refresh_proof import Stimulus
+
+    pins={(d[1],d[6]) for b in (li1,ons) for d in b.DOCUMENTS.values()}
+    def pin(values):
+        atomic_write_json(lifecycle_path(),{"schema_version":"1.0","revisions":[
+            dict(url=u,sha256=h,lifecycle="current") for u,h in sorted(values)]})
+    def get(path):
+        status,raw=native_server(path)
+        assert status==200,path
+        return raw
+    seen=[]
+    def page(route):
+        seen.append(route)
+        return get(route).decode()
+    pin(pins)
+    current=cycle.run(read_page=page,art_read=get)
+    assert current["review_status"]=="DESIGN_CONTENT_IMPACT_CHECKED",current["failed"]
+    assert len(seen)==16
+    baseline=current["candidate"]
+    assert current["publication"].startswith("HOLD_")
+    assert set(current["independent_unbound_slots"])=={binding.BANK,binding.AIR,binding.NWG,binding.BA}
+    for route in (cycle.P5.BANKING,cycle.P5.AVIATION):
+        assert baseline.routes[route]["design"]["variant"]=="eligible_sector"
+
+    # Fake a number with the same protected visual structure: design passes,
+    # content fails. A truthful eligible design cannot be selected by the page.
+    ll=cycle.P5.LLOYDS
+    raw=page(ll)
+    tampered=raw.replace("11084 GBP million","22000 GBP million")
+    assert tampered!=raw
+    assert cycle.design.evaluate(ll,tampered,art_read=get)["disposition"]=="DESIGN_PASS"
+    assert cycle.content(ll,tampered,baseline.snapshot)
+    stimulus=Stimulus("owned-source-lifecycle",li1.DOCUMENTS["li1-lbg-q326"][1])
+    rejected=cycle.run(previous=baseline,stimuli=[stimulus],
+        read_page=lambda r:tampered if r==ll else page(r),art_read=get)
+    assert rejected["review_status"]=="HOLD" and ll in rejected["failed"]
+    assert rejected["candidate"].routes[ll]["design"]["disposition"]=="DESIGN_PASS"
+    assert rejected["candidate"].routes[ll]["content"]=="HOLD"
+    # Self-correct by re-reading actual owners; no owner review or baseline overwrite.
+    retry=cycle.run(previous=baseline,stimuli=[stimulus],read_page=page,art_read=get)
+    assert retry["review_status"]=="DESIGN_CONTENT_IMPACT_CHECKED" and retry["candidate"].digest==baseline.digest
+
+    av=cycle.P5.AVIATION
+    eligible=page(av)
+    wrong=eligible.replace('data-value="1.8"','data-value="18.0"',1)
+    assert wrong!=eligible
+    assert cycle.design.evaluate(av,wrong,art_read=get)["disposition"]=="DESIGN_PASS"
+    assert cycle.content(av,wrong,baseline.snapshot)==["sector_component_differs_from_owner"]
+    swapped=eligible.replace('/mundara/art/p74-land-transport','/mundara/art/p74-water-transport',1)
+    assert swapped!=eligible and cycle.design.evaluate(av,swapped,art_read=get)["disposition"]=="HOLD"
+
+    def withdraw(doc,previous,expected,subjects):
+        seen.clear()
+        stimulus=Stimulus("owned-source-lifecycle",doc[1])
+        pin(pins-{(doc[1],doc[6])})
+        result=cycle.run(previous=previous,stimuli=[stimulus,stimulus],read_page=page,art_read=get)
+        assert result["review_status"]=="DESIGN_CONTENT_IMPACT_CHECKED",result["failed"]
+        assert set(result["changed"])==expected and set(result["nominated"])==expected
+        requested={r for r,t in cycle.design.ROUTES.items() if t[0] in subjects}
+        assert set(seen)==requested
+        for r in set(cycle.design.ROUTES)-requested:
+            assert result["candidate"].routes[r] is previous.routes[r]
+        return result,stimulus
+
+    # easyJet withdrawal invalidates airline analytical candidate, but not
+    # independently verified sector composition. It must NOT be published to
+    # the unbound airline comparison merely because the industry route renders.
+    doc=li1.DOCUMENTS["li1-ezj-h126"]
+    after,stimulus=withdraw(doc,baseline,{binding.EZJ,binding.AIR},{cycle.P5.EASYJET,cycle.P5.AVIATION})
+    assert after["candidate"].snapshot.receipts[binding.AIR]["result"] is None
+    assert after["candidate"].routes[av]["design"]["variant"]=="eligible_sector"
+    assert after["candidate"].routes[av]["page_sha256"]!=baseline.routes[av]["page_sha256"]
+    assert after["candidate"].routes[av]["design"]["sector_selection_digest"]==baseline.routes[av]["design"]["sector_selection_digest"]
+    assert 'Passenger fares and additional services drive airline revenue' not in page(av)
+    assert cycle.content(av,eligible,after["candidate"].snapshot)==["native_industry_brief_differs_from_current_owner"]
+    replay=cycle.run(previous=after["candidate"],stimuli=[stimulus],read_page=page,art_read=get)
+    assert replay["changed"]==() and replay["candidate"].digest==after["candidate"].digest
+    pin(pins)
+    restored=cycle.run(previous=after["candidate"],stimuli=[stimulus],read_page=page,art_read=get)
+    assert restored["candidate"].digest==baseline.digest
+
+    doc=li1.DOCUMENTS["li1-lbg-q326"]
+    bank,stimulus=withdraw(doc,baseline,{binding.LBG},{cycle.P5.LLOYDS,cycle.P5.BANKING})
+    assert 'Other income moved in different directions across the divisions' not in page(cycle.P5.BANKING)
+    assert bank['candidate'].routes[cycle.P5.BANKING]['brief_digest']!=baseline.routes[cycle.P5.BANKING]['brief_digest']
+    assert bank["candidate"].routes[cycle.P5.BANKING]["design"]["sector_selection_digest"]==baseline.routes[cycle.P5.BANKING]["design"]["sector_selection_digest"]
+    pin(pins)
+    assert cycle.run(previous=bank["candidate"],stimuli=[stimulus],read_page=page,art_read=get)["candidate"].digest==baseline.digest
+
+    # Economic structure is allowed to change to the approved partial design
+    # when a genuine sector input is unavailable; a stale eligible page holds.
+    doc=ons.DOCUMENTS["KZY4"]
+    partial,stimulus=withdraw(doc,baseline,{binding.AIR_SECTOR},{cycle.P5.AVIATION})
+    assert partial["candidate"].routes[av]["design"]["variant"]=="standard_or_partial"
+    assert cycle.design.evaluate(av,eligible,art_read=get)["disposition"]=="HOLD"
+    assert cycle.content(av,eligible,partial["candidate"].snapshot)
+    # No event can smuggle an unreported owner change into a successful cycle.
+    unreported=cycle.run(previous=baseline,stimuli=[],read_page=page,art_read=get)
+    assert "owner_drift_or_unreported_impact" in unreported["failed"]
+    pin(pins)
+    restored=cycle.run(previous=partial["candidate"],stimuli=[stimulus],read_page=page,art_read=get)
+    assert restored["candidate"].digest==baseline.digest

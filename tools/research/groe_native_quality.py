@@ -17,6 +17,8 @@ from cios.applications.flora import mundara_views
 
 BASELINE = "e86fbf2859a70aacd4e883510f0c36b15d5a4292"
 CONTRACT = Path(__file__).resolve().parents[2] / "docs/flora-runtime/groe-twin-factory/native-quality-v1.json"
+SECTOR_VARIANTS = CONTRACT.with_name("native-quality-v1-eligible-sector.json")
+SECTOR_ROUTES = {p5.BANKING:"banking", p5.AVIATION:"aviation"}
 SUBJECTS = {p5.LLOYDS:"economics", p5.EASYJET:"economics",
             p5.BANKING:"funding-lending", p5.AVIATION:"capacity-mechanism"}
 ROUTES = {p5.url(path,view,topic):(path,view,topic) for path,detail in SUBJECTS.items()
@@ -155,9 +157,31 @@ def _evaluate(route, raw, *, art_read, contract):
             "reasons":sorted(set(errors)),"authority":"design check only; no publication or Source authority"}
 
 
+def _sector_design_state(route):
+    # Exactly the same public-owned native economic structure selection as
+    # overview_components. Never accept a research/caller-provided state.
+    if route not in SECTOR_ROUTES:
+        return None
+    from cios.applications.flora import mundara_p6_taxonomy as taxonomy
+    model=taxonomy.composition(SECTOR_ROUTES[route])
+    return digest(json.dumps(model,sort_keys=True,default=str,separators=(",",":")).encode()) if model else None
+
+
 def evaluate(route, raw, *, art_read):
     try:
-        return _evaluate(route,raw,art_read=art_read,contract=load_contract())
+        contract=load_contract()
+        selected=_sector_design_state(route)
+        if selected is not None:
+            c=json.loads(SECTOR_VARIANTS.read_text())
+            if c["baseline"]!=BASELINE or c["version"]!="groe-native-quality-v1-sector-eligible" or set(c["routes"])!=set(SECTOR_ROUTES):
+                raise ValueError("Unreviewed eligible sector design")
+            contract={"routes":contract["routes"]|{route:c["routes"][route]},
+                      "art_sha256":contract["art_sha256"]|c["art_sha256"]}
+        result=_evaluate(route,raw,art_read=art_read,contract=contract)
+        if _sector_design_state(route)!=selected:
+            result=dict(result,disposition="HOLD",reasons=sorted(set(result["reasons"]+["owner_selection_changed_during_design_check"])))
+        return result|{"variant":"eligible_sector" if selected is not None else "standard_or_partial",
+                       "sector_selection_digest":selected}
     except (OSError,ValueError,KeyError,TypeError):
         return {"route":route,"disposition":"HOLD","reasons":["approved_contract_unavailable"],"authority":"design check only; no publication or Source authority"}
 
