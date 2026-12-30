@@ -356,3 +356,39 @@ docketed but zero real groups have been promoted. No protected runtime,
 native layout/artwork, Source record, research Dot, schedule or live service
 changes are made. Keep #843 draft until actual verified catalogue, effective
 Source authority, live trust and recurring readback are proved.
+
+## Release-triggered workload identity proof (no personal login)
+
+All 18 hosted workflows passed on the preceding exact draft head
+`e6a97816ebb6b0a6c93170ff84aad8f95d431de8`. The existing main-branch manual
+dispatch has never run; the GitHub connector does not expose workflow dispatch.
+The Render connector can directly merge environment-variable settings without
+asking the owner to sign in, but the four trust keys are absent from the
+service's direct configuration. The separate Source-authority revision,
+effective Source operations, exact private scope and independent semantic
+catalogue remain unestablished. Do not save partial or guessed configuration.
+
+A release-triggered **proof-only** job now runs on a main-branch push that
+changes the controlled workflow files. It is a separate job in the exact
+immutable reusable reviewer, uses no input secrets or research data, and
+cannot execute either delivery path. It verifies a fresh actual GitHub issuer
+RS256 signature over a dedicated proof-only audience bound to exact
+repository/owner, caller, immutable reviewer SHA, main commit, event, hosted
+runner, run ID and attempt. The receipt contains only the observed nonsecret
+claims (including the actual subject); no JWT, archive, private scope,
+Source grant, live endpoint call or mutation occurs. The existing protected
+production verifier still rejects push and proof-only audiences. Therefore
+this demonstrates the actual **push** identity only, not the subject of a
+different trigger or a live Groe handshake. The existing manual delivery
+path and pins remain unchanged apart from the reviewed opt-in reviewer
+revision; no new schedule or production access is enabled.
+
+After exact release approval, inspect the GitHub receipt for the actual
+main commit and reviewer revision. An independently verified Source-owner
+authority and exact authorized private policy must be established before
+setting any complete production trust configuration through Render. A
+separately approved authenticated recurring trigger must satisfy a verified
+event binding; do not reuse a push-only receipt as proof of a scheduled or
+manual event. The current proof is a necessary operational step, not an
+assertion of live promotion. Preserve the Research Pilot and never merge
+research #809.
