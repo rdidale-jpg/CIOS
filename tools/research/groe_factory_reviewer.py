@@ -25,7 +25,7 @@ from cios.applications.flora.memory import structured_facts as vocabulary
 from . import groe_factory_delivery as factory, groe_factory_inventory as inv, groe_factory_verify as ver
 from . import groe_li7_reviewer as transport, groe_factory_normalise as normalise
 
-CHECKPOINT = "187fbd9cd45ccec114af5f9e2c52cf483bbfdf79"
+CHECKPOINT = "cf9dee44799ca6852ea03cca62307b4ecbb2dbbe"
 SCHEMA = "groe-portfolio-review-v1"
 LEGACY_SCHEMA = "groe-portfolio-review-v2"
 ROWS = {"id", "enterprise", "classification", "novelty", "metrics", "source_refs"}

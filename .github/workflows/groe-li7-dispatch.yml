@@ -9,6 +9,10 @@ on:
       - '.github/workflows/groe-li7-review.yml'
   workflow_dispatch:
     inputs:
+      identity_proof:
+        description: Verify signed manual workload identity only (no delivery, scope or Source access)
+        type: boolean
+        default: false
       deliver:
         description: Deliver exact verified group (requires separately approved live trust and Source authority)
         type: boolean
@@ -30,7 +34,7 @@ permissions:
   id-token: write
 jobs:
   review:
-    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.portfolio
+    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.identity_proof && !inputs.portfolio
     uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d
     with:
       deliver: ${{ inputs.deliver }}
@@ -38,8 +42,8 @@ jobs:
     secrets:
       operator_scope: ${{ secrets.GROE_LI7_OPERATOR_SCOPE }}
   portfolio:
-    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.portfolio
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@914038188a44510aa4a3b39db07fb928f89b3464
+    if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.identity_proof && inputs.portfolio
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@03f79e3d88ef77ed8a7f81129c67e3a2351d6e0f
     with:
       portfolio: true
       deliver: ${{ inputs.deliver }}
@@ -48,7 +52,7 @@ jobs:
     secrets:
       portfolio_catalogue: ${{ secrets.GROE_LI8_OPERATOR_CATALOGUE }}
   identity-proof:
-    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'push'
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@890a2c432445cbca0055d9881d42d58df4992bbc
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio))
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@03f79e3d88ef77ed8a7f81129c67e3a2351d6e0f
     with:
       identity_proof: true

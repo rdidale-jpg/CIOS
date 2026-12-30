@@ -27,6 +27,7 @@ class Category:
     purpose_uses: tuple
     audience: str
     retained_form: str
+    lane: str = 'monetary'
 
 
 @dataclass(frozen=True)
@@ -56,9 +57,13 @@ def assess(category, acquisition, record, *, current_revisions, now):
                    and acquisition.sector in SECTORS and acquisition.sector in category.allowed_sectors
                    and record["publisher"] in category.allowed_publishers
                    and record["source_category"] in category.allowed_document_categories
-                   and category.audience==d.AUDIENCE and category.retained_form==d.RETAINED_FORM
+                   and category.lane in ("monetary","structured")
+                   and category.audience==d.AUDIENCE
+                   and category.retained_form==(d.FACT_RETAINED_FORM if category.lane=="structured" else d.RETAINED_FORM)
                    and d._time(category.valid_from)<=now<d._time(category.valid_until))
-        purposes={d.STAGE_PURPOSE:d.STAGE_USES,d.CANONICAL_PURPOSE:d.CANONICAL_USES}
+        purposes=({d.STAGE_PURPOSE:d.FACT_STAGE_USES,d.CANONICAL_PURPOSE:d.FACT_CANONICAL_USES}
+                  if category.lane=="structured" else
+                  {d.STAGE_PURPOSE:d.STAGE_USES,d.CANONICAL_PURPOSE:d.CANONICAL_USES})
         d._require(len(category.purpose_uses)==2 and
                    {p:frozenset(u) for p,u in category.purpose_uses}==purposes)
         d._require(d._hex(acquisition.original_sha256) and
@@ -74,7 +79,8 @@ def assess(category, acquisition, record, *, current_revisions, now):
                 (ex.get("applicable") is True or ex.get("concrete_restriction") is True
                  or ex.get("status") in {"restricted","prohibited","revoked","denied"})))
         # Existing decisions and negative metadata are never replaced.
-        d._require("integration_factual_operations" not in record)
+        d._require(("integration_structured_factual_operations" if category.lane=="structured"
+                    else "integration_factual_operations") not in record)
         operations={purpose:dict(category_id=category.category_id,authority_reference=category.authority_reference,
             decision_state="proposed",purpose=purpose,audience=category.audience,retained_form=category.retained_form,
             permitted_uses=sorted(uses),valid_from=category.valid_from,valid_until=category.valid_until,exceptions=[])
