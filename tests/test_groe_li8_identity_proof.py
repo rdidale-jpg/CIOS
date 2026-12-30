@@ -67,13 +67,54 @@ def test_wrong_identity_or_context_rejected(identity,change):
         proof.verify_identity(token(**change),ctx,keys=jwks,now=now)
 
 
+def test_documented_issuer_backdate_does_not_extend_freshness(identity):
+    ctx,token,jwks,now=identity
+    receipt=proof.verify_identity(token(nbf=now-600),ctx,keys=jwks,now=now)
+    assert receipt["status"]=="verified_github_workload_identity"
+    assert receipt["production_trust"]=="not_activated"
+    for changes,label in [
+        ({"nbf":now-601},"not_before"),
+        ({"nbf":now+31},"not_before"),
+        ({"iat":now+31},"issued_at"),
+        ({"iat":now-601,"nbf":now-601,"exp":now+1},"issued_at"),
+        ({"exp":now},"expiry"),
+        ({"exp":now+601},"expiry"),
+    ]:
+        with pytest.raises(proof.ProofHold,match="^"+label+"$"):
+            proof.verify_identity(token(**changes),ctx,keys=jwks,now=now)
+
+
+def test_failure_stage_never_discloses_claim_or_exception_data(identity,monkeypatch,capsys):
+    ctx,token,jwks,now=identity
+    for k,v in {"GITHUB_EVENT_NAME":"push","GITHUB_REF":"refs/heads/main",
+            "GITHUB_REPOSITORY_ID":att.REPO_ID,"GITHUB_REPOSITORY":att.REPO,
+            "IDENTITY_REVIEWER_SHA":ctx.reviewer_sha,"GITHUB_SHA":ctx.main_sha,
+            "GITHUB_RUN_ID":ctx.run_id,"GITHUB_RUN_ATTEMPT":ctx.run_attempt}.items():
+        monkeypatch.setenv(k,v)
+    secret="sensitive-token-or-exception"
+    monkeypatch.setattr(proof,"request_token",lambda _:token(repository_id=secret))
+    with pytest.raises(SystemExit) as failure:
+        proof.main()
+    assert str(failure.value)=="Read-only workload identity proof held at claim_repository_id; no token or live delivery"
+    assert secret not in str(failure.value)
+    def failing_request(_):
+        raise RuntimeError(secret)
+    monkeypatch.setattr(proof,"request_token",failing_request)
+    with pytest.raises(SystemExit) as failure:
+        proof.main()
+    assert str(failure.value)=="Read-only workload identity proof held at issuer_token_request; no token or live delivery"
+    assert secret not in str(failure.value)
+    assert capsys.readouterr().out==""
+    assert capsys.readouterr().err==""
+
+
 def test_signature_tampering_and_duplicate_jwks_rejected(identity):
     ctx,token,jwks,now=identity
     original=token()
     tampered=original[:-10]+("A" if original[-10]!="A" else "B")+original[-9:]
-    with pytest.raises(Exception):
+    with pytest.raises(proof.ProofHold,match="^issuer_signature$"):
         proof.verify_identity(tampered,ctx,keys=jwks,now=now)
-    with pytest.raises(att.AttestationHold):
+    with pytest.raises(proof.ProofHold,match="^issuer_key_selection$"):
         proof.verify_identity(original,ctx,keys={"keys":jwks["keys"]*2},now=now)
 
 
@@ -111,4 +152,6 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     assert "identity_proof: true" in identity_job and "secrets:" not in identity_job
     assert not any(x in identity_job for x in ("deliver:","proposal:","portfolio:","window:"))
     pins=re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",workflow)
-    assert len(pins)==3 and pins[0]=="c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d" and pins[1]==pins[2]
+    assert len(pins)==3 and pins[0]=="c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d"
+    assert pins[1]=="914038188a44510aa4a3b39db07fb928f89b3464"
+    assert pins[2]!=pins[1]
