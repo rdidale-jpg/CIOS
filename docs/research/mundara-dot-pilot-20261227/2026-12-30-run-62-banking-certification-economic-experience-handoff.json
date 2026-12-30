@@ -1,0 +1,30 @@
+{
+  "run_index": 62,
+  "wave": 7,
+  "slot_local": "2026-12-30T18:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+  "exact_expected_parent": "827d6cd0dba8ba21cdeacd8269c6553c29758712",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research handoff only; independent P6.1/P6.2 teams; no implementation.",
+  "P6_1": {
+    "LBG": "Lloyds Banking Group plc vs separately regulated Lloyds Bank plc, other bank, insurance, investment, payment, intermediary and service-provider legal objects. Complaints/handling volumes are customer-service indicators, not economic output; product and supplier boundaries require exact legal roles. Carry R56 accounting/prudential and UK geography reconciliations, do not add parent/subsidiary results.",
+    "NWG": "NatWest Group plc vs listed subsidiaries and names in actual legal roles. Shared Cash Access UK membership, cash/agency service, mortgage intermediary, payments confirmation, supplier and allocated complaint flows distinct from Group service output or realised income. Shared platform metrics not NatWest market share. Preserve legal accounting vs prudential bridge.",
+    "industry": "Existing BK-IND-002 Banking Industry Twin and BK-INF-001 UK Banking Payments Infrastructure Twin already recognise payment rails, scheme/service provider, bank and oversight dependency. Extend distinct FMI clearing/central securities depository/wholesale settlement and recognised overseas scope; role names not new canonical entities. Official UK economic taxonomy principal finance/insurance K, related inter-industry activities may sit elsewhere; no direct SIC assignment or sums based on global/currency scope. Gross payment values, margins/default funds and network volume cannot represent GVA, turnover or stock contribution; overlapping transactions may pass multiple roles. Distinct production accounts, fees and intermediate inputs required by P6.1. Three calendar-year reported series where reconciled; Bacs/FPS and ICE/SwapClear revisions held. Latest monthly original inaccessible/held; workbook hold preserved."
+  },
+  "P6_2": {
+    "existing_routes": [
+      "/mundara/uk/banking/lloyds",
+      "/mundara/uk/banking/natwest"
+    ],
+    "industry": "Native Landscape/Inside/Forces candidate role and value/process diagrams; scoped legal complaint trend and product provider allocation; NatWest shared cash access and mortgage intermediary service flows. FMI separate system-labeled series and no cross-system/GVA sums. Suppress wholly held trend/claims; explanatory narrative and evidence deep-link with exact original revision, page/table, period, scope and uncertainty. No rendered claim or design change.",
+    "stages": {
+      "source_admission": "open; exact revision, subject, lifecycle, permitted operation, purpose and audience approval required",
+      "canonical_binding": "open; bind existing IDs and material population with owner; no new shell",
+      "model_acceptance": "open; independent factual/analytical evidence and reconciliation; no inferred analytical completion",
+      "served_coverage": "unchanged/unverified; no publication or renderer change",
+      "independent_review": "open; independent researcher/architect, HUS and certification review",
+      "native_QA": "Intelligence, Design, Experience and Impact all open on same eligible version; no research-only gate pass"
+    }
+  }
+}
