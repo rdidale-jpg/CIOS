@@ -48,6 +48,7 @@ RETAINED_FORM = 'minimal_measurements_and_provenance'
 AUDIENCE = 'owner_private_twin'
 _SCOPE = ContextVar('li6_internal_handoff_scope', default=None)
 _NATIVE_INBOX = ContextVar('li6_native_signed_inbox', default=None)
+_KEYLESS = ContextVar('li7_verified_keyless_review', default=None)
 
 
 class DeliveryHold(ValueError):
@@ -151,7 +152,31 @@ def _read(directory, name, limit):
         return raw
 
 
+@contextmanager
+def keyless_review(verified):
+    # Only the native request verifier sets this request-local authority.
+    from .integration_attestation import Verified
+    _require(isinstance(verified,Verified) and _KEYLESS.get() is None)
+    token=_KEYLESS.set(verified)
+    try:
+        yield
+    finally:
+        _KEYLESS.reset(token)
+
+
 def _signed(directory, name, role):
+    verified=_KEYLESS.get()
+    if verified is not None:
+        _require(role=='review')
+        envelope=_json(_read(directory,name,MAX_RECEIPT_BYTES))
+        _keys(envelope,('payload',))
+        p=envelope['payload']
+        _require(isinstance(p,dict) and p.get('schema')==SCHEMA and p.get('issuer_role')==role)
+        purpose='queue' if name=='queue.json' else 'offer' if name=='offer.json' else 'review'
+        _require(purpose!='review' or name.startswith('review-'))
+        return p,min(_validity(p),verified.check(purpose,p))
+    from .integration_attestation import keyless_enabled
+    _require(not keyless_enabled())
     review_pin, source_pin = os.environ.get(REVIEW_PIN_ENV), os.environ.get(SOURCE_PIN_ENV)
     _require(_hex(review_pin) and _hex(source_pin) and review_pin != source_pin)
     pin = review_pin if role == 'review' else source_pin
@@ -227,11 +252,18 @@ def _review(directory, checkpoint, group_id, scope):
     return p, until, deps, claims, name
 
 
-def _source(directory, reviewed, name, purpose, required, deps):
-    # Independent signed decision per operation. A staging decision cannot
-    # be transformed into canonical retention; no inferred or default licence.
-    label = 'staging' if purpose == STAGE_PURPOSE else 'canonical'
-    p, until = _signed(directory, 'source-' + label + '-' + name + '.json', 'source')
+def source_receipt(directory, reviewed, name, purpose, required, deps):
+    # Independent Source owner, one separate operation at a time.
+    # Static transport retains the original exact signed decision.
+    verified=_KEYLESS.get()
+    if verified is None:
+        label = 'staging' if purpose == STAGE_PURPOSE else 'canonical'
+        p, until = _signed(directory, 'source-' + label + '-' + name + '.json', 'source')
+    else:
+        from .research_intelligence.integration_source_authority import resolve
+        verified.check('review',reviewed)
+        p=resolve(reviewed,purpose,required,deps,verified.trust.source_pin)
+        until=min(_validity(p),verified.check('review',reviewed))
     _keys(p, _SOURCE_FIELDS)
     _require(p['kind']=='effective_source_operation' and p['purpose']==purpose
              and p['audience']==AUDIENCE and p['retained_form']==RETAINED_FORM
@@ -251,7 +283,12 @@ def _source(directory, reviewed, name, purpose, required, deps):
                  and frozenset(row['permitted_uses'])==required and row['exceptions']==[])
         seen.add(key)
     _require(seen == set(deps))
-    return _digest(p), until
+    return p, _digest(p), until
+
+
+def _source(directory, reviewed, name, purpose, required, deps):
+    _, revision, until=source_receipt(directory,reviewed,name,purpose,required,deps)
+    return revision,until
 
 
 def reviewed_archive(checkpoint, group_id, record):
@@ -268,7 +305,7 @@ def reviewed_archive(checkpoint, group_id, record):
             reviewed['archive_sha256'],content,scope['owner_id'],scope['workspace_id'],scope['enterprise_id'],
             deps,claims,stage_revision,STAGE_PURPOSE,True,min(until,stage_until),
             reviewed['policy_id'],_digest(reviewed))
-    except (DeliveryHold, InvalidSignature, OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
+    except (DeliveryHold, InvalidSignature, OSError, PermissionError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
         return None
 
 
@@ -312,7 +349,7 @@ def source_admission(batch_sha, dependencies, claim_fingerprints, record):
         return SourceAdmission(batch_sha,deps,claims,scope['owner_id'],scope['workspace_id'],
              scope['enterprise_id'],decision,CANONICAL_USES,CANONICAL_PURPOSE,True,
              min(until,stage_until,source_until))
-    except (DeliveryHold, InvalidSignature, OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
+    except (DeliveryHold, InvalidSignature, OSError, PermissionError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
         return None
 
 

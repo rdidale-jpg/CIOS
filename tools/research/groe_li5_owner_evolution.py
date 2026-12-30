@@ -72,9 +72,13 @@ def assert_promotion_owner_evolution(root,path,expected):
         accepted=COMPANIONS
         # Historical handoff must not be combined with the new adapter.
         accepted={**accepted,HANDOFF:DIRECTORY_AFTER[HANDOFF]}
+        assert not any((root/p).exists() or (root/p).is_symlink() for p in (ATTESTATION,SOURCE_AUTHORITY)),'Unreviewed LI-5 companion mix'
     else:
         # Exact historical transport remains valid only without the new control.
-        delivery_pins = NATIVE_DELIVERY_COMPANIONS if (root/CONTROL).exists() else LI6_DELIVERY_COMPANIONS
+        if any((root/p).exists() or (root/p).is_symlink() for p in (ATTESTATION,SOURCE_AUTHORITY)):
+            delivery_pins=KEYLESS_DELIVERY_COMPANIONS
+        else:
+            delivery_pins = NATIVE_DELIVERY_COMPANIONS if (root/CONTROL).exists() else LI6_DELIVERY_COMPANIONS
         accepted={**CURRENT_COMPANIONS,**delivery_pins}
     for dependency,expected_sha in accepted.items():
         target=root/dependency
@@ -115,6 +119,17 @@ NATIVE_DELIVERY_COMPANIONS={
     **LI6_DELIVERY_COMPANIONS,
     DELIVERY:'ebe7731d7de18c77e8ff75c11da027099f378fef511e2d5b15f85e29b66a4e28',
     CONTROL:'7b29919458872c04cf1ac33e3734ea27cde851ed059bb77a5e3859e003bcf0e4',
+}
+
+ATTESTATION='cios/applications/flora/integration_attestation.py'
+SOURCE_AUTHORITY='cios/applications/flora/research_intelligence/integration_source_authority.py'
+# Exact LI-7 companion set; predecessor pins above remain unchanged.
+KEYLESS_DELIVERY_COMPANIONS={
+    **NATIVE_DELIVERY_COMPANIONS,
+    DELIVERY:'c4a56264e084adde3ad89b440436efe4952ac7514412b081acc5870daee6a734',
+    CONTROL:'b4ac58b3d4a46584b8afe1b7dbfa4610401ed49d47d97487e258c8cf77fa2af6',
+    ATTESTATION:'7bfd1818da87d336fa3fa8273996e18df2a4cb7e389e4a6c76a619bbad0ded9d',
+    SOURCE_AUTHORITY:'e3779f21badd472e434e91ab09b60c4be0931a0f4883d59720ff6f3ee4a37e26',
 }
 CURRENT_DIRECTORY_AFTER={**DIRECTORY_AFTER,**CURRENT_COMPANIONS,HANDOFF:LI6_DELIVERY_COMPANIONS[HANDOFF]}
 

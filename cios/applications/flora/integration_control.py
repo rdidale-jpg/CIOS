@@ -9,7 +9,7 @@ Source receipts remain independently effective, not decisions created here.
 from __future__ import annotations
 
 import base64
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from datetime import datetime, timezone
 from hashlib import sha256
 from html import escape
@@ -25,6 +25,7 @@ import zipfile
 
 from cryptography.exceptions import InvalidSignature
 from . import integration_delivery as delivery
+from . import integration_attestation as att
 from . import integration_policy_operator as operator
 from .blueprint_import import automatic_promotion as auto, integration_handoff as handoff
 from .access import require_resource_scope, CANONICAL_OWNER_ROLES
@@ -55,6 +56,11 @@ def _require(ok):
 
 
 def _pins():
+    try:
+        if att.keyless_enabled():
+            return att.configured().pins
+    except att.AttestationHold:
+        raise PermissionError(DENIED) from None
     p = (os.getenv(delivery.REVIEW_PIN_ENV),os.getenv(delivery.SOURCE_PIN_ENV))
     _require(all(delivery._hex(v) for v in p) and p[0] != p[1])
     return list(p)
@@ -123,11 +129,10 @@ def _decode(value, maximum):
 
 def _category_binding(directory,name,review,deps):
     """Both independent signed decisions are required before pending review."""
-    stage,stage_until=delivery._source(directory,review,name,delivery.STAGE_PURPOSE,delivery.STAGE_USES,deps)
-    canon,canon_until=delivery._source(directory,review,name,delivery.CANONICAL_PURPOSE,delivery.CANONICAL_USES,deps)
+    staging,stage,stage_until=delivery.source_receipt(directory,review,name,delivery.STAGE_PURPOSE,delivery.STAGE_USES,deps)
+    canonical_source,canon,canon_until=delivery.source_receipt(directory,review,name,delivery.CANONICAL_PURPOSE,delivery.CANONICAL_USES,deps)
     categories={}
-    for label in ('staging','canonical'):
-        p,_=delivery._signed(directory,'source-'+label+'-'+name+'.json','source')
+    for label,p in (('staging',staging),('canonical',canonical_source)):
         categories[label]=[list(v) for v in sorted({(d['category_id'],d['category_decision_revision']) for d in p['decisions']})]
     return categories,min(stage_until,canon_until),[stage,canon]
 
@@ -141,13 +146,24 @@ def _verified_bundle(raw):
     """
     _require(isinstance(raw,bytes) and 0<len(raw)<=MAX_BODY)
     packet=delivery._json(raw)
-    delivery._keys(packet,('review_pub','source_pub','queue','review','staging','canonical','archive','offer'))
     pins=_pins()
-    keys=[_decode(packet[role+'_pub'],32) for role in ('review','source')]
-    _require([sha256(k).hexdigest() for k in keys]==pins and all(len(k)==32 for k in keys))
-    envelope=packet['review']
-    delivery._keys(envelope,('payload','signature'))
-    p=envelope['payload']
+    keyless=att.keyless_enabled()
+    if keyless:
+        delivery._keys(packet,('attestation','queue','review','archive','offer'))
+        p=packet['review']
+        # Verify exact review, queue, offer and archive commitment before any
+        # scope, policy or Source access. Never persist the provider JWT.
+        verified=att.verify(packet['attestation'],p,packet['queue'],packet['offer'])
+        _require(verified.trust.pins==pins)
+        context=delivery.keyless_review(verified)
+    else:
+        delivery._keys(packet,('review_pub','source_pub','queue','review','staging','canonical','archive','offer'))
+        keys=[_decode(packet[role+'_pub'],32) for role in ('review','source')]
+        _require([sha256(k).hexdigest() for k in keys]==pins and all(len(k)==32 for k in keys))
+        envelope=packet['review']
+        delivery._keys(envelope,('payload','signature'))
+        p=envelope['payload']
+        context=nullcontext()
     _require(isinstance(p,dict))
     scope=p['scope']
     delivery._keys(scope,('owner_id','workspace_id','enterprise_id'))
@@ -158,12 +174,14 @@ def _verified_bundle(raw):
     with TemporaryDirectory(prefix='groe-li6-delivery-') as tmp:
         directory=Path(tmp).resolve()
         # _directory verifies mode, owner and separation from canonical/checkout.
-        with delivery.native_inbox(directory):
-            for role,key in zip(('review','source'),keys):
-                _privfile(directory,role+'.pub',key)
-            for key, filename in [('queue','queue.json'),('review','review-'+name+'.json'),
-                ('staging','source-staging-'+name+'.json'),('canonical','source-canonical-'+name+'.json')]:
-                data=delivery.canonical_bytes(packet[key])
+        with delivery.native_inbox(directory), context:
+            files=[('queue','queue.json'),('review','review-'+name+'.json')]
+            if not keyless:
+                for role,key in zip(('review','source'),keys):
+                    _privfile(directory,role+'.pub',key)
+                files.extend([('staging','source-staging-'+name+'.json'),('canonical','source-canonical-'+name+'.json')])
+            for key, filename in files:
+                data=delivery.canonical_bytes({'payload':packet[key]} if keyless else packet[key])
                 _require(len(data)<=delivery.MAX_RECEIPT_BYTES)
                 _privfile(directory,filename,data)
             reviewed,until,deps,claims,_=delivery._review(directory,p['checkpoint'],p['group_id'],scope)
@@ -181,7 +199,7 @@ def _verified_bundle(raw):
             _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in deps))
             offer=None
             if packet['offer'] is not None:
-                data=delivery.canonical_bytes(packet['offer'])
+                data=delivery.canonical_bytes({'payload':packet['offer']} if keyless else packet['offer'])
                 _require(len(data)<=delivery.MAX_RECEIPT_BYTES)
                 _privfile(directory,'offer.json',data)
                 offer,offer_until=delivery._signed(directory,'offer.json','review')
@@ -202,7 +220,8 @@ def _verified_bundle(raw):
             else:
                 offer_until=None
             yield dict(review=reviewed,queue=item,offer=offer,offer_until=offer_until,
-                       categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests)
+                       categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests,
+                       keyless=keyless)
 
 
 def _group(b):
@@ -218,6 +237,10 @@ def _proposal(b):
         pins=b['pins'],categories=b['categories'],dependencies=[list(x) for x in b['deps']],group=_group(b),
         review_reference=o['review_reference'],offer_digest=delivery._digest(o),
         review_digest=delivery._digest(p),source_digests=b['source_digests'],priority=b['queue']['priority'])
+    if b.get('keyless'):
+        # Private existing policy store only; needed to re-read the exact
+        # Source decision at human activation, even if no new machine POST.
+        record['source_binding']={k:p[k] for k in delivery._BIND_FIELDS|{'issued_at','expires_at'}}
     return record | {'plan_digest':digest(canonical(record))}
 
 
@@ -258,6 +281,16 @@ def _assert_plan(rec,db):
              p['plan_digest']==digest(canonical({k:v for k,v in p.items() if k!='plan_digest'})))
     revisions=current_revisions()
     _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in p['dependencies']))
+    if att.keyless_enabled():
+        from .research_intelligence.integration_source_authority import resolve
+        binding=p.get('source_binding')
+        _require(isinstance(binding,dict) and binding['scope']==p['scope'])
+        deps=delivery._pairs(binding['dependencies'])
+        _require(deps==frozenset(map(tuple,p['dependencies'])))
+        decisions=[resolve(binding,purpose,uses,deps,att.configured().source_pin)
+                   for purpose,uses in ((delivery.STAGE_PURPOSE,delivery.STAGE_USES),
+                                        (delivery.CANONICAL_PURPOSE,delivery.CANONICAL_USES))]
+        _require([delivery._digest(x) for x in decisions]==p['source_digests'])
 
 
 def _provide(db,store,rec,actor):
