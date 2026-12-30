@@ -5209,7 +5209,189 @@
       "cumulative_existing_profiles_enriched": 104,
       "cumulative_deep_partial_research_candidates": 68
     },
-    "deep_partial_candidates_after_run_47": 68
+    "deep_partial_candidates_after_run_47": 68,
+    "wave7_run48": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "full_certified": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 51,
+      "new_or_materially_extended_groups": 51,
+      "wholly_new_or_revised_groups": 46,
+      "mixed_incremental_revalidation_groups": 0,
+      "candidate_groups_with_explicit_held_conflicts": 5,
+      "research_inference_recommendation_group_count": 1,
+      "enterprise_new_or_materially_extended_groups": 33,
+      "industry_new_or_materially_extended_groups": 18,
+      "new_groups_by_strand": {
+        "ARM": 19,
+        "MS": 14,
+        "UKT": 18
+      },
+      "revalidation_only_groups": 0,
+      "held_only_groups": 0,
+      "eligible_retained_claims_reused": 0,
+      "retained_exact_candidate_sources_rehashed_no_new_request": 4,
+      "source_manifest": {
+        "exact_original_pairs": 38,
+        "evidence_linked_pairs": 38,
+        "prior_technology_exact_pairs": 4,
+        "not_in_reconciled_technology_pair_index": 34,
+        "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 2,
+        "bundled_current_pairs_not_proof_of_eligibility": 0,
+        "held_or_unresolved_source_aliases": 0,
+        "explicit_strand_hold_rows": 42,
+        "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+        "capture_exact_retained_pairs_including_evidence_linked": 0,
+        "failed_capture_attempts": 0,
+        "held_before_request_count": 0,
+        "excluded_held_discovery_response_count": 0,
+        "redirect_only_count": 1,
+        "discovery_only_not_relied_on_count": 15
+      },
+      "capture_ledger_rows": 48,
+      "retained_inventory": {
+        "verified_exact_repository_paths": 448,
+        "verified_by_ref": {
+          "04b4a1768890c6d960af77c7a19c9c919ec271ce": 13,
+          "c384b141b0aade48ee8b25ec12082c1cb6776bf0": 212,
+          "548cc15d765513756f3878a30119e9b49a5edf95": 2,
+          "a7c3a9c3b8997c7264a1c4b56fe8919274d55f54": 2,
+          "f66d6e9d4d3c91e4a965e8983015ee7e0ab0655a": 2,
+          "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 213,
+          "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 3,
+          "28984894914c89dbdaa54def3035f57546093b80": 1
+        },
+        "verified_all_prior_technology_artifact_paths": 90,
+        "prior_R42_reverified_paths": 385,
+        "prior_R42_exact_member_assembly_verified": true,
+        "prior_R42_initial_pairs_reported": 711,
+        "prior_R42_initial_pairs_nonheld": 711,
+        "prior_R42_initial_pairs_held": 0,
+        "prior_R42_manifest_source_records": 45,
+        "prior_R42_manifest_match_to_old_exact_pairs": 4,
+        "prior_R42_manifest_increment_vs_old_pair_set": 41,
+        "prior_R42_manifest_pair_held": 0,
+        "prior_R42_clean_pairs_increment": 41,
+        "prior_R42_attempt_rows": 54,
+        "prior_R42_attempt_dispositions": {
+          "linked_manifest_clean": 41,
+          "200_not_manifested": 11,
+          "failed_or_unverified_no_digest": 1,
+          "held_discovery_or_maintenance": 1
+        },
+        "retained_exact_revision_pair_count": 752,
+        "retained_source_trace_occurrences": 2717,
+        "retained_pair_lifecycle_counts": {
+          "not_listed": 509,
+          "current": 243
+        },
+        "current_bundled_all_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "same_literal_url_with_other_digests_pairs": 50,
+        "same_digest_other_literal_urls_pairs": 4,
+        "held_locator_trace_rows": 298,
+        "failed_response_trace_rows": 30,
+        "failed_response_distinct_digest_keys": 30,
+        "incomplete_source_locator_traces": 160,
+        "prior_group_records_by_run": {
+          "5": 150,
+          "15": 153,
+          "24": 60,
+          "30": 48,
+          "36": 46,
+          "42": 50
+        },
+        "prior_group_records_total": 507,
+        "prior_group_records_Run42": 50,
+        "prior_group_records_Run36": 46,
+        "distinct_prior_group_ids": 507,
+        "prior_R42_typed_metric_pointers": 431,
+        "prior_R42_field_rows": 14,
+        "prior_R42_requirement_rows": 252,
+        "prior_R42_native_requirement_rows": 116,
+        "prior_R42_industry_requirement_rows": 24,
+        "prior_R30_typed_metric_pointers": 199,
+        "prior_historical_field_rows": 21,
+        "historical_alias_resolution_counts": {
+          "clean": 648,
+          "ambiguous/held": 58
+        },
+        "historical_unresolved_group_source_refs": 58,
+        "cross_sector_group_search_counts_run43_47": {
+          "43": 38,
+          "44": 42,
+          "45": 42,
+          "46": 46,
+          "47": 48
+        },
+        "cross_sector_exact_pair_search_counts_run43_47": {
+          "43": 55,
+          "44": 41,
+          "45": 43,
+          "46": 36,
+          "47": 41
+        },
+        "cross_sector_related_context_group_rows": 13,
+        "cross_sector_related_original_revision_rows": 15,
+        "cross_sector_lexical_false_positive_group_rows": 1,
+        "cross_sector_lexical_false_positive_source_rows": 1,
+        "main_P70_profile_reconciliation_rows": 32,
+        "main_P70_technology_candidate_reconciliation_rows": 150,
+        "prior_claim_and_relationship_trace_pointers": 2505,
+        "prior_claim_and_relationship_index_rows": 1820,
+        "live_eligibility_verified": 0,
+        "new_claims_admitted": 0,
+        "new_source_captures_this_strand": 0,
+        "quarantined_prior_pairs": 0,
+        "R42_manifest_unlinked_originals": 0
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "total_planning_rows_including_role_obligations": 150,
+      "native_worklist_rows": {
+        "ARM": 58,
+        "MS": 58
+      },
+      "typed_distinct_candidate_pointers_not_denominator": 293,
+      "typed_index_counts": {
+        "ARM": {
+          "new_revised_or_mixed_candidate": 19,
+          "group_records": 19,
+          "new_or_revised_groups_without_mixed_label": 19,
+          "distinct_local_metric_pointers": 152,
+          "metric_candidate_review": 152
+        },
+        "MS": {
+          "new_revised_or_mixed_candidate": 14,
+          "group_records": 14,
+          "new_or_revised_groups_without_mixed_label": 14,
+          "distinct_local_metric_pointers": 41,
+          "metric_candidate_review": 41
+        },
+        "UKT": {
+          "new_revised_or_mixed_candidate": 18,
+          "group_records": 18,
+          "new_or_revised_groups_without_mixed_label": 13,
+          "distinct_local_metric_pointers": 100,
+          "metric_candidate_review": 94,
+          "new_with_held_conflict_groups": 5,
+          "metric_held_incomplete": 5,
+          "metric_retained_or_revalidation": 1
+        }
+      },
+      "cumulative_existing_profiles_enriched": 104,
+      "cumulative_deep_partial_research_candidates": 68
+    },
+    "deep_partial_candidates_after_run_48": 68
   },
   "waves": [
     {
@@ -17247,6 +17429,298 @@
           ],
           "next": "04:00 Technology: reread exact main, head/register, scheduler and #829 proposals. Energy returns 09:00 on 30 December; carry unresolved licensee perimeter, currentness, named counterparty and comparable period gaps, and exact heat-network census/admission/role mapping.",
           "shared_scope_rule": "Separate group/licensee/regulated/merchant roles and heat generation/recovery, operation, heat supply, ancillary roles, geography and official SIC. No GVA, current census or contract inference from regulatory amounts, notifications or grants."
+        },
+        {
+          "run_index": 48,
+          "date": "2026-12-30",
+          "industry": "Technology",
+          "state": "research_candidate_delivered_review_pending",
+          "progress": {
+            "existing_profiles_revisited": 2,
+            "existing_unique_increment": 0,
+            "deep_partial_profiles_strengthened": 2,
+            "full_certified": 0,
+            "role_level_only": 0,
+            "new_names_or_routes": 0,
+            "new_source_admissions": 0,
+            "accepted_new_claims": 0,
+            "new_rendered_coverage": 0,
+            "group_records": 51,
+            "new_or_materially_extended_groups": 51,
+            "wholly_new_or_revised_groups": 46,
+            "mixed_incremental_revalidation_groups": 0,
+            "candidate_groups_with_explicit_held_conflicts": 5,
+            "research_inference_recommendation_group_count": 1,
+            "enterprise_new_or_materially_extended_groups": 33,
+            "industry_new_or_materially_extended_groups": 18,
+            "new_groups_by_strand": {
+              "ARM": 19,
+              "MS": 14,
+              "UKT": 18
+            },
+            "revalidation_only_groups": 0,
+            "held_only_groups": 0,
+            "eligible_retained_claims_reused": 0,
+            "retained_exact_candidate_sources_rehashed_no_new_request": 4,
+            "source_manifest": {
+              "exact_original_pairs": 38,
+              "evidence_linked_pairs": 38,
+              "prior_technology_exact_pairs": 4,
+              "not_in_reconciled_technology_pair_index": 34,
+              "same_literal_url_other_historical_digest_pairs_not_proof_of_revision": 2,
+              "bundled_current_pairs_not_proof_of_eligibility": 0,
+              "held_or_unresolved_source_aliases": 0,
+              "explicit_strand_hold_rows": 42,
+              "prior_failed_response_same_url_pairs_not_revision_changes": 0,
+              "capture_exact_retained_pairs_including_evidence_linked": 0,
+              "failed_capture_attempts": 0,
+              "held_before_request_count": 0,
+              "excluded_held_discovery_response_count": 0,
+              "redirect_only_count": 1,
+              "discovery_only_not_relied_on_count": 15
+            },
+            "capture_ledger_rows": 48,
+            "retained_inventory": {
+              "verified_exact_repository_paths": 448,
+              "verified_by_ref": {
+                "04b4a1768890c6d960af77c7a19c9c919ec271ce": 13,
+                "c384b141b0aade48ee8b25ec12082c1cb6776bf0": 212,
+                "548cc15d765513756f3878a30119e9b49a5edf95": 2,
+                "a7c3a9c3b8997c7264a1c4b56fe8919274d55f54": 2,
+                "f66d6e9d4d3c91e4a965e8983015ee7e0ab0655a": 2,
+                "e86fbf2859a70aacd4e883510f0c36b15d5a4292": 213,
+                "a9edb3a25fa95bd1afd7779a679ab1d364bfb196": 3,
+                "28984894914c89dbdaa54def3035f57546093b80": 1
+              },
+              "verified_all_prior_technology_artifact_paths": 90,
+              "prior_R42_reverified_paths": 385,
+              "prior_R42_exact_member_assembly_verified": true,
+              "prior_R42_initial_pairs_reported": 711,
+              "prior_R42_initial_pairs_nonheld": 711,
+              "prior_R42_initial_pairs_held": 0,
+              "prior_R42_manifest_source_records": 45,
+              "prior_R42_manifest_match_to_old_exact_pairs": 4,
+              "prior_R42_manifest_increment_vs_old_pair_set": 41,
+              "prior_R42_manifest_pair_held": 0,
+              "prior_R42_clean_pairs_increment": 41,
+              "prior_R42_attempt_rows": 54,
+              "prior_R42_attempt_dispositions": {
+                "linked_manifest_clean": 41,
+                "200_not_manifested": 11,
+                "failed_or_unverified_no_digest": 1,
+                "held_discovery_or_maintenance": 1
+              },
+              "retained_exact_revision_pair_count": 752,
+              "retained_source_trace_occurrences": 2717,
+              "retained_pair_lifecycle_counts": {
+                "not_listed": 509,
+                "current": 243
+              },
+              "current_bundled_all_source_lifecycle_counts": {
+                "current": 301,
+                "superseded": 3
+              },
+              "same_literal_url_with_other_digests_pairs": 50,
+              "same_digest_other_literal_urls_pairs": 4,
+              "held_locator_trace_rows": 298,
+              "failed_response_trace_rows": 30,
+              "failed_response_distinct_digest_keys": 30,
+              "incomplete_source_locator_traces": 160,
+              "prior_group_records_by_run": {
+                "5": 150,
+                "15": 153,
+                "24": 60,
+                "30": 48,
+                "36": 46,
+                "42": 50
+              },
+              "prior_group_records_total": 507,
+              "prior_group_records_Run42": 50,
+              "prior_group_records_Run36": 46,
+              "distinct_prior_group_ids": 507,
+              "prior_R42_typed_metric_pointers": 431,
+              "prior_R42_field_rows": 14,
+              "prior_R42_requirement_rows": 252,
+              "prior_R42_native_requirement_rows": 116,
+              "prior_R42_industry_requirement_rows": 24,
+              "prior_R30_typed_metric_pointers": 199,
+              "prior_historical_field_rows": 21,
+              "historical_alias_resolution_counts": {
+                "clean": 648,
+                "ambiguous/held": 58
+              },
+              "historical_unresolved_group_source_refs": 58,
+              "cross_sector_group_search_counts_run43_47": {
+                "43": 38,
+                "44": 42,
+                "45": 42,
+                "46": 46,
+                "47": 48
+              },
+              "cross_sector_exact_pair_search_counts_run43_47": {
+                "43": 55,
+                "44": 41,
+                "45": 43,
+                "46": 36,
+                "47": 41
+              },
+              "cross_sector_related_context_group_rows": 13,
+              "cross_sector_related_original_revision_rows": 15,
+              "cross_sector_lexical_false_positive_group_rows": 1,
+              "cross_sector_lexical_false_positive_source_rows": 1,
+              "main_P70_profile_reconciliation_rows": 32,
+              "main_P70_technology_candidate_reconciliation_rows": 150,
+              "prior_claim_and_relationship_trace_pointers": 2505,
+              "prior_claim_and_relationship_index_rows": 1820,
+              "live_eligibility_verified": 0,
+              "new_claims_admitted": 0,
+              "new_source_captures_this_strand": 0,
+              "quarantined_prior_pairs": 0,
+              "R42_manifest_unlinked_originals": 0
+            },
+            "field_domains": 14,
+            "requirement_anchors": 136,
+            "additional_role_requirement_rows": 14,
+            "total_planning_rows_including_role_obligations": 150,
+            "native_worklist_rows": {
+              "ARM": 58,
+              "MS": 58
+            },
+            "typed_distinct_candidate_pointers_not_denominator": 293,
+            "typed_index_counts": {
+              "ARM": {
+                "new_revised_or_mixed_candidate": 19,
+                "group_records": 19,
+                "new_or_revised_groups_without_mixed_label": 19,
+                "distinct_local_metric_pointers": 152,
+                "metric_candidate_review": 152
+              },
+              "MS": {
+                "new_revised_or_mixed_candidate": 14,
+                "group_records": 14,
+                "new_or_revised_groups_without_mixed_label": 14,
+                "distinct_local_metric_pointers": 41,
+                "metric_candidate_review": 41
+              },
+              "UKT": {
+                "new_revised_or_mixed_candidate": 18,
+                "group_records": 18,
+                "new_or_revised_groups_without_mixed_label": 13,
+                "distinct_local_metric_pointers": 100,
+                "metric_candidate_review": 94,
+                "new_with_held_conflict_groups": 5,
+                "metric_held_incomplete": 5,
+                "metric_retained_or_revalidation": 1
+              }
+            },
+            "cumulative_existing_profiles_enriched": 104,
+            "cumulative_deep_partial_research_candidates": 68
+          },
+          "records": [
+            {
+              "name": "Arm",
+              "existing_route_suffix": "/mundara/uk/technology/arm",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R48-ARM-01",
+                "R48-ARM-02",
+                "R48-ARM-03",
+                "R48-ARM-04",
+                "R48-ARM-05",
+                "R48-ARM-06",
+                "R48-ARM-07",
+                "R48-ARM-08",
+                "R48-ARM-09",
+                "R48-ARM-10",
+                "R48-ARM-11",
+                "R48-ARM-12",
+                "R48-ARM-13",
+                "R48-ARM-14",
+                "R48-ARM-15",
+                "R48-ARM-16",
+                "R48-ARM-17",
+                "R48-ARM-18",
+                "R48-ARM-19"
+              ],
+              "field_matrix": "2026-12-30-run-48-technology-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-48-technology-certification-requirements-and-field-gap-matrix.json"
+            },
+            {
+              "name": "Microsoft",
+              "existing_route_suffix": "/mundara/uk/technology/microsoft",
+              "maturity": "existing deep partial candidate research strengthened only; no independent promotion",
+              "previously_in_initial_pilot": true,
+              "observation_ids": [
+                "R48-MS-01",
+                "R48-MS-02",
+                "R48-MS-03",
+                "R48-MS-04",
+                "R48-MS-05",
+                "R48-MS-06",
+                "R48-MS-07",
+                "R48-MS-08",
+                "R48-MS-09",
+                "R48-MS-10",
+                "R48-MS-11",
+                "R48-MS-12",
+                "R48-MS-13",
+                "R48-MS-14"
+              ],
+              "field_matrix": "2026-12-30-run-48-technology-certification-requirements-and-field-gap-matrix.json",
+              "family_review": "2026-12-30-run-48-technology-certification-requirements-and-field-gap-matrix.json"
+            }
+          ],
+          "industry_context_observation_ids": [
+            "R48-UKT-01",
+            "R48-UKT-02",
+            "R48-UKT-03",
+            "R48-UKT-04",
+            "R48-UKT-05",
+            "R48-UKT-06",
+            "R48-UKT-07",
+            "R48-UKT-08",
+            "R48-UKT-09",
+            "R48-UKT-10",
+            "R48-UKT-11",
+            "R48-UKT-12",
+            "R48-UKT-13",
+            "R48-UKT-14",
+            "R48-UKT-15",
+            "R48-UKT-16",
+            "R48-UKT-17",
+            "R48-UKT-18"
+          ],
+          "held_ids": [],
+          "revalidation_ids": [],
+          "artifacts": [
+            "2026-12-30-run-48-technology-certification-arm-observations.json",
+            "2026-12-30-run-48-technology-certification-microsoft-observations.json",
+            "2026-12-30-run-48-technology-certification-industry-observations.json",
+            "2026-12-30-run-48-technology-certification-retained-exact-revision-pairs-01.json",
+            "2026-12-30-run-48-technology-certification-retained-exact-revision-pairs-02.json",
+            "2026-12-30-run-48-technology-certification-retained-exact-revision-pairs-03.json",
+            "2026-12-30-run-48-technology-certification-retained-exact-revision-pairs-04.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-group-index-01.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-group-index-02.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-R42-typed-metric-pointer-index-01.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-claim-relationship-pointer-index-01.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-Run42-requirement-pointers-01.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-Run30-requirement-pointers-01.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-Run30-requirement-pointers-02.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-Run36-requirement-pointers-01.json",
+            "2026-12-30-run-48-technology-certification-retained-prior-Run36-requirement-pointers-02.json",
+            "2026-12-30-run-48-technology-certification-retained-inventory.json",
+            "2026-12-30-run-48-technology-certification-authority-manifest.json",
+            "2026-12-30-run-48-technology-certification-source-manifest.json",
+            "2026-12-30-run-48-technology-certification-deduplicated-delta.json",
+            "2026-12-30-run-48-technology-certification-requirements-and-field-gap-matrix.json",
+            "2026-12-30-run-48-technology-certification-economic-experience-handoff.json",
+            "2026-12-30-run-48-technology-certification-candidate-QA.json",
+            "2026-12-30-run-48-technology-certification-handover.md"
+          ],
+          "next": "05:00 Telecommunications: re-read exact main, head/register, scheduler and calibration; prioritise VodafoneThree and CityFibre material gaps, BT reference where warranted. Technology returns 10:00 on 30 December: continue legal/accounting/role scope, canonical/customer-supplier state, comparable history and independently reviewed evidence. Digital identity: verify exact service register and provider role populations, reporting/measurement conflicts and current operative instruments; no GVA allocation.",
+          "shared_scope_rule": "Separate UK/international groups/legal entities, IP design/licensing, cloud solutions/channel and buyer/end-user roles; digital identity study and statutory registry populations distinct. No GVA or SIC inference from group revenue, study estimates, funding or employment studies."
         }
       ]
     }
@@ -17255,9 +17729,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 47,
+  "run_index": 48,
   "latest_verified_main": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
-  "branch_expected_parent": "be6934c40419dead5d3e1a200466a18c2492dbf1",
+  "branch_expected_parent": "c384b141b0aade48ee8b25ec12082c1cb6776bf0",
   "run_history": [
     {
       "run_index": 1,
@@ -17848,6 +18322,19 @@
       "prior_run_status": "Previous 02:00 completed 02:13:11.157965 UTC. Current 03:00 in progress at start; no collision exposed; exact head lease required.",
       "capture_ledger": "2026-12-30-run-47-energy-certification-source-manifest.json",
       "allocation_index": 27
+    },
+    {
+      "run_index": 48,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "04:00 Technology certification-led existing Arm and Microsoft profiles plus UK digital identity/verification role-census, regulatory lifecycle and scoped economics",
+      "status": "research_delivered_review_pending",
+      "expected_parent": "c384b141b0aade48ee8b25ec12082c1cb6776bf0",
+      "main_verified": "e86fbf2859a70aacd4e883510f0c36b15d5a4292",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; complete tree verification required",
+      "prior_run_status": "Previous 03:00 completed 03:16:00.385597 UTC. Current 04:00 in progress at start; no collision exposed; exact head lease required.",
+      "capture_ledger": "2026-12-30-run-48-technology-certification-source-manifest.json",
+      "allocation_index": 28
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -18148,9 +18635,18 @@
         "allocated_sector": "Energy & Utilities",
         "research_run_index": 47,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T03:16:00.385597+00:00",
         "collision": "none exposed at start; exact lease required",
         "retained_candidate_depth": "existing National Grid and SSE; separate industry scope, no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-30T04:00:00+00:00",
+        "allocated_sector": "Technology",
+        "research_run_index": 48,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; do not assert scheduler completion)",
+        "collision": "none exposed at start; exact lease required",
+        "retained_candidate_depth": "existing Arm and Microsoft; separate digital identity/verification industry role/census scope, no certificate"
       }
     ],
     "table": [
@@ -18197,12 +18693,12 @@
       {
         "industry": "Technology",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 4,
-        "candidate_delivered_in_slot": 4,
+        "planned_due_as_of_current_slot": 5,
+        "candidate_delivered_in_slot": 5,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 16
+        "future_planned": 15
       },
       {
         "industry": "Telecommunications",
