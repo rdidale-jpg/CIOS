@@ -1,0 +1,976 @@
+{
+  "run_index": 63,
+  "wave": 7,
+  "slot_local": "2026-12-30T19:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+  "exact_expected_parent": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "exact_main_tree": "8e37fbdf90b43e1f1e557433dbba8a975eec1ffb",
+  "exact_parent_tree": "b44f34178b068018a635b0b4b38133b845ee8ca9",
+  "exact_calibration_tree": "66ef75e63edff50dbb667986a9291e7b693748b9",
+  "initial_pilot_base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+  "initial_pilot_base_tree": "62ab85bb292cd397ee3465c6092bc01cef2e19dc",
+  "initial_scope_check": "Complete prior nontruncated exact base/parent trees: 984 changed blob paths all allowed directory, no deletions; prospective and post-write verification required.",
+  "source_documents_verified": [
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "type": "main",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "type": "main",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "type": "main",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "type": "main",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/integration_control.py",
+      "type": "main",
+      "sha": "4a478ffe9ce4c686822f9df1d91c70e4fef1dd1e",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "4a478ffe9ce4c686822f9df1d91c70e4fef1dd1e",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "type": "main",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "type": "main",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "type": "main",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "type": "main",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "type": "main",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "type": "main",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "type": "main",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "type": "main",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "type": "main",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "type": "main",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Self-Review-and-Template-Led-Production.md",
+      "type": "main",
+      "sha": "e844922155787871c5c46c0019e2f3cdb8155c37",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e844922155787871c5c46c0019e2f3cdb8155c37",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Native-Quality-Refresh.md",
+      "type": "main",
+      "sha": "e24170fa9b91ddc91d8f0135da5130fd1d57f98a",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e24170fa9b91ddc91d8f0135da5130fd1d57f98a",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/README.md",
+      "type": "main",
+      "sha": "33f3d1a5b05fd34f79944d3181b451020bec656d",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "33f3d1a5b05fd34f79944d3181b451020bec656d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/Implementation-01.md",
+      "type": "main",
+      "sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "type": "main",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Native-Twin-Quality-Standard.md",
+      "type": "main",
+      "sha": "10600c49b37565bdc0181ab8c31ef0823b4ae2cc",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "10600c49b37565bdc0181ab8c31ef0823b4ae2cc",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/II-1-industry-intelligence.md",
+      "type": "main",
+      "sha": "dbd625cc3af76890d88156ad3ffd6a7e5f7acd9d",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "dbd625cc3af76890d88156ad3ffd6a7e5f7acd9d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "type": "main",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/README.md",
+      "type": "main",
+      "sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "type": "main",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "type": "main",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "type": "main",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "type": "main",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "629614390b3e58f70b21e25726e77f727e366567",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/TD-1-design-studio.md",
+      "type": "main",
+      "sha": "a7692f3f262c38fc81e7c83b42bc5a952a7667be",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "a7692f3f262c38fc81e7c83b42bc5a952a7667be",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "type": "main",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59.py",
+      "type": "main",
+      "sha": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+      "type": "main",
+      "sha": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p58.py",
+      "type": "main",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "type": "main",
+      "sha": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p53.py",
+      "type": "main",
+      "sha": "97b3c9356e69fa91cf062706af73c06aaaeb4301",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "97b3c9356e69fa91cf062706af73c06aaaeb4301",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "type": "main",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "type": "main",
+      "sha": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "type": "main",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Assessment-and-Validation.md",
+      "type": "main",
+      "sha": "143ba704ae95a0e7b00af7aaa46a5a0441a05b5a",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "143ba704ae95a0e7b00af7aaa46a5a0441a05b5a",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-r4/source-captures.json",
+      "type": "main",
+      "sha": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "type": "main",
+      "sha": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "type": "main",
+      "sha": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "type": "main",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-li7/README.md",
+      "type": "main",
+      "sha": "0c6278232ff7aec8db5abbcc08825bd236d52949",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "0c6278232ff7aec8db5abbcc08825bd236d52949",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/integration_attestation.py",
+      "type": "main",
+      "sha": "c60d99d501574ac287fe5d0d8f709b225522193d",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "c60d99d501574ac287fe5d0d8f709b225522193d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/integration_source_authority.py",
+      "type": "main",
+      "sha": "0d176af86889956827ab123d71fa765187c01601",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "0d176af86889956827ab123d71fa765187c01601",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/evidence/Telecommunications-Media-Sport-Executive-Research-Commission.md",
+      "type": "main",
+      "sha": "6f10beed1a71f662df9c17776a68217aec472f1b",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "6f10beed1a71f662df9c17776a68217aec472f1b",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "type": "main",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/telecommunications/README.md",
+      "type": "main",
+      "sha": "550ae1b7a66dc6a50043623bdaeb154f733fbbb9",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "550ae1b7a66dc6a50043623bdaeb154f733fbbb9",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/banking/README.md",
+      "type": "main",
+      "sha": "879106f32dba7e1a084e6b465930e9aac84b1296",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "879106f32dba7e1a084e6b465930e9aac84b1296",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/banking/industry/Banking-Industry-Twin.md",
+      "type": "main",
+      "sha": "6dc7da62759dd5ef453dd56f4cfeab00caaec233",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "6dc7da62759dd5ef453dd56f4cfeab00caaec233",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/banking/infrastructure/UK-Banking-Payments-Infrastructure-Twin.md",
+      "type": "main",
+      "sha": "87c6121b6f2a3e0fb821baf5cfde571c2f1742ae",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "87c6121b6f2a3e0fb821baf5cfde571c2f1742ae",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/banking/enterprises/lloyds/Lloyds-Enterprise-Twin.md",
+      "type": "main",
+      "sha": "0dd53188458f674d9ef5ff5010b3e978a2f2fb3c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "0dd53188458f674d9ef5ff5010b3e978a2f2fb3c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/banking/enterprises/natwest/NatWest-Enterprise-Twin.md",
+      "type": "main",
+      "sha": "c634662e940132eb2ec9e34970b437e8d038f2a6",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "c634662e940132eb2ec9e34970b437e8d038f2a6",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/banking-aviation-audit.md",
+      "type": "main",
+      "sha": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/banking/flora/Banking-Knowledge-Register.md",
+      "type": "main",
+      "sha": "6831bae985cd271b9cf06ec3f73a2e1cfd3fb1cc",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "6831bae985cd271b9cf06ec3f73a2e1cfd3fb1cc",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "architecture/decisions/UK-Banking-Theme-Taxonomy-Decision.md",
+      "type": "main",
+      "sha": "0eee8ffbe9a20619376744ef80cb1b780cc2c7ef",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "0eee8ffbe9a20619376744ef80cb1b780cc2c7ef",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/audit-snapshot.json",
+      "type": "main",
+      "sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "README.md",
+      "type": "main",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_README.md",
+        "run57/authority/README.md",
+        "run57/authority/pr817_README.md"
+      ],
+      "expected": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "type": "main",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_cios_applications_flora_mundara_p61_economics.py",
+        "run57/authority/mundara_p61_economics.py",
+        "run57/authority/pr817_cios_applications_flora_mundara_p61_economics.py"
+      ],
+      "expected": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/Codex-commission.md",
+      "type": "main",
+      "sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_groe-p74-p75_Codex-commission.md",
+        "run57/authority/Codex-commission.md",
+        "run57/authority/pr817_docs_flora-runtime_groe-p74-p75_Codex-commission.md"
+      ],
+      "expected": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "type": "main",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_mundara-p62_government-energy-audit.md",
+        "run57/authority/government-energy-audit.md",
+        "run57/authority/pr817_docs_flora-runtime_mundara-p62_government-energy-audit.md"
+      ],
+      "expected": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/live-visual-sample.json",
+      "type": "main",
+      "sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_mundara-p72_live-visual-sample.json",
+        "run57/authority/live-visual-sample.json",
+        "run57/authority/pr817_docs_flora-runtime_mundara-p72_live-visual-sample.json"
+      ],
+      "expected": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "type": "main",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_mundara-p72_profile-audit.csv",
+        "run57/authority/profile-audit.csv",
+        "run57/authority/pr817_docs_flora-runtime_mundara-p72_profile-audit.csv"
+      ],
+      "expected": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/easyJet-Enterprise-Twin.md",
+      "type": "main",
+      "sha": "a6b363815ab4296666374acbc799fea33fbd8f70",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_enterprise-knowledge_aviation_easyJet-Enterprise-Twin.md",
+        "run57/authority/easyJet-Enterprise-Twin.md",
+        "run57/authority/pr817_enterprise-knowledge_aviation_easyJet-Enterprise-Twin.md"
+      ],
+      "expected": "a6b363815ab4296666374acbc799fea33fbd8f70",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/aviation/Industry-Twin.md",
+      "type": "main",
+      "sha": "b37a9be7d9c257b804f837e1b2d459c50ffd435e",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_enterprise-knowledge_aviation_Industry-Twin.md",
+        "run57/authority/Industry-Twin.md",
+        "run57/authority/pr817_enterprise-knowledge_aviation_Industry-Twin.md"
+      ],
+      "expected": "b37a9be7d9c257b804f837e1b2d459c50ffd435e",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "enterprise-knowledge/macro/research-model/source-snapshots/MT-UK-REGISTER.txt",
+      "type": "main",
+      "sha": "62b8faf070f2f7e26c25f4c54d4412fbf5fe5bfc",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_enterprise-knowledge_macro_research-model_source-snapshots_MT-UK-REGISTER.txt",
+        "run57/authority/MT-UK-REGISTER.txt",
+        "run57/authority/pr817_enterprise-knowledge_macro_research-model_source-snapshots_MT-UK-REGISTER.txt"
+      ],
+      "expected": "62b8faf070f2f7e26c25f4c54d4412fbf5fe5bfc",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/buying-trigger-591/Source-Register.md",
+      "type": "main",
+      "sha": "b594f5ff375723cb54ded999101190a6de8683bd",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_buying-trigger-591_Source-Register.md",
+        "run57/authority/Source-Register.md",
+        "run57/authority/pr817_docs_flora-runtime_buying-trigger-591_Source-Register.md"
+      ],
+      "expected": "b594f5ff375723cb54ded999101190a6de8683bd",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/lloyds-intelligence-recovery/Source-Register.json",
+      "type": "main",
+      "sha": "2a6f5094f077474ee5789ea67806f5f69385cd97",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_docs_research_lloyds-intelligence-recovery_Source-Register.json",
+        "run57/authority/Source-Register.json",
+        "run57/authority/pr817_docs_research_lloyds-intelligence-recovery_Source-Register.json"
+      ],
+      "expected": "2a6f5094f077474ee5789ea67806f5f69385cd97",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/integration_delivery.py",
+      "type": "main",
+      "sha": "b590602cdb921871704ec7d98abcd260431186ab",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "alternates": [
+        "run57/authority/newmain_cios_applications_flora_integration_delivery.py",
+        "run57/authority/integration_delivery.py",
+        "run57/authority/pr817_cios_applications_flora_integration_delivery.py"
+      ],
+      "expected": "b590602cdb921871704ec7d98abcd260431186ab",
+      "verified": true,
+      "method": "exact current main original Git blob fetched and locally rehashed"
+    }
+  ],
+  "proposed_planning_documents_verified": [
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "type": "cal",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/EasyJet-FY26-review-20261228.md",
+      "type": "cal",
+      "sha": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "type": "cal",
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "type": "cal",
+      "sha": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "type": "cal",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "type": "cal",
+      "sha": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "type": "cal",
+      "sha": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "type": "pr817_planning",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "expected": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "type": "calibration",
+      "sha": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_groe-p8-tc2_Live-evidence-pointer-snapshot-20261228.json",
+        "run57/authority/Live-evidence-pointer-snapshot-20261228.json",
+        "run57/authority/pr817_docs_flora-runtime_groe-p8-tc2_Live-evidence-pointer-snapshot-20261228.json"
+      ],
+      "expected": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "type": "calibration",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_groe-p8-tc2_Comparative-history-worklist-v0.1.json",
+        "run57/authority/Comparative-history-worklist-v0.1.json",
+        "run57/authority/pr817_docs_flora-runtime_groe-p8-tc2_Comparative-history-worklist-v0.1.json"
+      ],
+      "expected": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "type": "calibration",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_groe-p8-tc2_Nonfinancial-review-worklist-20261228.json",
+        "run57/authority/Nonfinancial-review-worklist-20261228.json",
+        "run57/authority/pr817_docs_flora-runtime_groe-p8-tc2_Nonfinancial-review-worklist-20261228.json"
+      ],
+      "expected": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "type": "calibration",
+      "sha": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "alternates": [
+        "run57/authority/newmain_docs_flora-runtime_groe-p8-tc2_easyjet-fy26-review-worklist-20261228.json",
+        "run57/authority/easyjet-fy26-review-worklist-20261228.json",
+        "run57/authority/pr817_docs_flora-runtime_groe-p8-tc2_easyjet-fy26-review-worklist-20261228.json"
+      ],
+      "expected": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "type": "pr817_planning",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "alternates": [
+        "run57/authority/newmain_cios_applications_flora_mundara_p73_depth.py",
+        "run57/authority/mundara_p73_depth.py",
+        "run57/authority/pr817_cios_applications_flora_mundara_p73_depth.py"
+      ],
+      "expected": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    }
+  ],
+  "prior_research_verified": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-british-airways-observations.json",
+      "type": "pilot",
+      "sha": "a89ccd945479f73f5c9bb9832097a2604b224569",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "a89ccd945479f73f5c9bb9832097a2604b224569",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-candidate-QA.json",
+      "type": "pilot",
+      "sha": "cc2a5ea52c88874e1bdda3d099432c53a34d0cd6",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "cc2a5ea52c88874e1bdda3d099432c53a34d0cd6",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-easyjet-observations.json",
+      "type": "pilot",
+      "sha": "b2338f71739e90d92aad574b0312dbd656b032dd",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "b2338f71739e90d92aad574b0312dbd656b032dd",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-handover.md",
+      "type": "pilot",
+      "sha": "68ebce223f8c529e7ec1307e9ec5c78b88bdaac9",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "68ebce223f8c529e7ec1307e9ec5c78b88bdaac9",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-industry-observations.json",
+      "type": "pilot",
+      "sha": "6482e9c08caedaa162c316ecd2157eede66b5293",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "6482e9c08caedaa162c316ecd2157eede66b5293",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-requirements-and-field-gap-matrix.json",
+      "type": "pilot",
+      "sha": "3cdfb37811e4ce729b7afc2744fb4d0deba64c75",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "3cdfb37811e4ce729b7afc2744fb4d0deba64c75",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-source-manifest.json",
+      "type": "pilot",
+      "sha": "3e24e1a480a2a35cb81de4443bf625df3cb59413",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "3e24e1a480a2a35cb81de4443bf625df3cb59413",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "type": "pilot",
+      "sha": "67c0e0677a9257811430240d365b67f8892aeef6",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "67c0e0677a9257811430240d365b67f8892aeef6",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "type": "pilot",
+      "sha": "33f7a9d83ba98037862c5f7b870ecce14e91b860",
+      "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "expected": "33f7a9d83ba98037862c5f7b870ecce14e91b860",
+      "verified": true,
+      "method": "locally re-read and exact Git blob rehash against current immutable tree or exact context ref"
+    }
+  ],
+  "accepted_policy": "Exact main CIOS architecture, Product Delivery Doctrine/HUS, owner-accepted integrated Enterprise Twin production contract and applicable proposed factual/analytical/industry schedules within stated authority boundaries, P7.5, Source use/lifecycle, Certification Standard v0.1 proposed schedule and native quality. #829 160 seeds are planning only; not adopted as definitive denominator.",
+  "prior_pr_context": [
+    {
+      "number": 808,
+      "state": "closed merged",
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c"
+    },
+    {
+      "number": 816,
+      "state": "closed merged",
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7"
+    },
+    {
+      "number": 817,
+      "state": "open draft planning only",
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7"
+    },
+    {
+      "number": 829,
+      "state": "open draft calibration only",
+      "head": "04b4a1768890c6d960af77c7a19c9c919ec271ce"
+    },
+    {
+      "number": 809,
+      "state": "open draft research only",
+      "head": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "head_ref": "codex/mundara-dot-pilot-20261227"
+    }
+  ],
+  "LI7_change_review": "Main exact, LI7 control engineering finite independent Lloyds D20-LBG-02 verifier only, not this run; no standing schedule or authority. TPC-004 exact live operator/identity/Source/lifecycle and independent two-cycle proof remain open.",
+  "previous_register": {
+    "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+    "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+    "blob": "33f7a9d83ba98037862c5f7b870ecce14e91b860"
+  },
+  "previous_README": {
+    "ref": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+    "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+    "blob": "67c0e0677a9257811430240d365b67f8892aeef6"
+  },
+  "current_slot_preflight": "18:00 completed 2026-12-30T18:21:23.527106Z; current 19:00 only active at preflight; no earlier conflict exposed; exact head lease. Prior R57 complete exact prior matrix rechecked."
+}

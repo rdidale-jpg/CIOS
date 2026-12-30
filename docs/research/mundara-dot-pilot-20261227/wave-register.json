@@ -7660,6 +7660,127 @@
         "UKB": 24
       },
       "handover": "2026-12-30-run-62-banking-certification-handover.md"
+    },
+    "deep_partial_candidates_after_run_63": 68,
+    "wave7_run63": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "profiles_promoted_or_certificates_issued_by_research": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 33,
+      "new_or_materially_extended_groups": 29,
+      "explicit_revised_subset_groups": 2,
+      "mixed_revalidation_subset_groups": 1,
+      "shared_airport_context_only_groups": 1,
+      "held_whole_group_records": 2,
+      "inference_only_groups": 1,
+      "revalidation_only_group_records": 1,
+      "new_groups_by_strand": {
+        "EZJ": 10,
+        "BA": 10,
+        "UKA": 9
+      },
+      "source_manifest": {
+        "source_pairs_context_or_discovery_only": 4,
+        "source_pairs_held_even_if_no_prior_alias": 1,
+        "unique_exact_original_url_sha256_pairs": 36,
+        "exact_retained_revalidated_pairs": 0,
+        "not_in_prior_pair_index": 36,
+        "same_literal_url_changed_revision_pairs": 0,
+        "held_source_alias_matches_in_evidence_linked_pairs": 0,
+        "exact_current_bundled_matches_not_eligibility": 0,
+        "source_pairs_with_candidate_group": 29,
+        "capture_attempt_rows": 54,
+        "http_200": 41,
+        "http_other_or_unopened": 13
+      },
+      "retained_inventory": {
+        "R57_prior_exact_candidate_revision_pairs": 613,
+        "R57_manifest_evidence_linked_exact_pairs": 46,
+        "R57_exact_pair_matches": 1,
+        "R57_exact_new_revision_pairs": 45,
+        "exact_retained_revision_pair_count": 658,
+        "retained_exact_revision_pair_count": 658,
+        "same_literal_url_other_digest_pair_count": 54,
+        "same_digest_other_literal_url_pair_count": 6,
+        "current_main_bundled_pair_lifecycle_counts": {
+          "not_listed": 637,
+          "current": 21
+        },
+        "current_main_all_bundled_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "prior_group_records": 525,
+        "prior_group_records_total": 525,
+        "prior_group_records_by_run": {
+          "2": 71,
+          "8": 51,
+          "9": 25,
+          "10": 72,
+          "21": 54,
+          "27": 46,
+          "33": 52,
+          "39": 39,
+          "45": 42,
+          "51": 36,
+          "57": 37
+        },
+        "prior_typed_metric_pointer_count": 1979,
+        "total_typed_metric_pointers": 1979,
+        "distinct_prior_typed_metric_pointer_ids": 1979,
+        "prior_requirement_trace_rows": 1410,
+        "historical_group_without_resolved_pair_refs": 43,
+        "R57_added_native_requirement_trace_rows": 150,
+        "R57_added_typed_metric_pointers": 75,
+        "R57_historical_path_ledger_rows_exact_tree_match": 423,
+        "R57_historical_path_ledger_same_blob_at_current_parent": 350,
+        "prior_aviation_artifact_paths_exact_parent_tree": 150,
+        "previous_138_aviation_artifact_paths_same_blob": 138,
+        "R63_verified_local_repository_blob_reads": 110,
+        "hold_comparator_rows_all": 2809,
+        "held_literal_urls_distinct": 826,
+        "hold_comparator_classes": {
+          "held_or_nonclaim_no_reopen_pending_exact_review": 1998,
+          "no_repeat_or_reliance_comparator": 114,
+          "hard_lifecycle_hold": 3,
+          "carried_R61_telecom_older_hold_no_repeat_or_reliance_pending_exact_scope_review": 694
+        },
+        "hold_exact_pair_matches": 32,
+        "hold_exact_pair_no_repeat_matches": 6,
+        "hold_exact_pair_held_or_nonclaim_review_matches": 26,
+        "hold_literal_url_or_digest_matches": 175,
+        "intervening_R58_62_cross_sector_groups_screened": 225,
+        "intervening_R58_62_cross_sector_typed_pointers_screened": 1230,
+        "intervening_R58_62_cross_sector_revision_rows_screened": 271,
+        "all_R52_62_except_R57_cross_sector_groups_screened": 451,
+        "all_R52_62_except_R57_cross_sector_pointer_rows_screened": 2745,
+        "all_R52_62_except_R57_cross_sector_revision_rows_screened": 448,
+        "cross_sector_exact_pair_or_literal_url_or_digest_overlap": 0,
+        "cross_sector_related_context_group_rows": 5,
+        "live_eligibility_verified": 0,
+        "source_admissions": 0,
+        "new_claims_captured_this_strand": 0,
+        "R57_exact_pair_record_refs": 46
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "additional_industry_assurance_rows": 5,
+      "total_planning_rows_not_denominator": 155,
+      "typed_distinct_candidate_pointers_not_denominator": 101,
+      "typed_held_metric_pointers": 5,
+      "native_worklist_rows": {
+        "EZJ": 58,
+        "BA": 58,
+        "UKA": 24
+      },
+      "handover": "2026-12-30-run-63-aviation-certification-handover.md"
     }
   },
   "waves": [
@@ -22592,9 +22713,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 62,
+  "run_index": 63,
   "latest_verified_main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
-  "branch_expected_parent": "827d6cd0dba8ba21cdeacd8269c6553c29758712",
+  "branch_expected_parent": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
   "run_history": [
     {
       "run_index": 1,
@@ -23392,6 +23513,21 @@
       "prior_run_status": "17:00 completed 2026-12-30T17:21:40.432861Z; current only in progress at preflight.",
       "capture_ledger": "2026-12-30-run-62-banking-certification-source-manifest.json",
       "allocation_index": 42
+    },
+    {
+      "run_index": 63,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "19:00 Commercial Aviation certification-led easyJet supplier governance and statutory integrity statements; BA IAG Cargo, parent financing, pay and aviation waste; industry SAF historic RTFO and revenue certainty scheme",
+      "status": "research_delivered_review_pending upon verified exact ref lease",
+      "expected_parent": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+      "main_verified": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "research_start_main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; full tree verification required",
+      "prior_run_status": "18:00 completed 2026-12-30T18:21:23.527106Z; current only in progress at preflight.",
+      "capture_ledger": "2026-12-30-run-63-aviation-certification-source-manifest.json",
+      "allocation_index": 43
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -23827,9 +23963,18 @@
         "allocated_sector": "Banking/wider Financial Services",
         "research_run_index": 62,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T18:21:23.527106Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "Lloyds and NatWest legal, service and provider boundaries; industry FMI non-additive role context only, no certification"
+      },
+      {
+        "scheduled_for": "2026-12-30T19:00:00+00:00",
+        "allocated_sector": "Commercial Aviation",
+        "research_run_index": 63,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "collision": "none exposed at preflight; exact lease required",
+        "retained_candidate_depth": "easyJet supplier and human-rights governance, BA distinct cargo/parent funding/pay and regulatory supply roles, separate SAF ecosystem historical and policy/economic boundaries; no certificate"
       }
     ],
     "table": [
@@ -23846,12 +23991,12 @@
       {
         "industry": "Commercial Aviation",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 7,
-        "candidate_delivered_in_slot": 7,
+        "planned_due_as_of_current_slot": 8,
+        "candidate_delivered_in_slot": 8,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 13
+        "future_planned": 12
       },
       {
         "industry": "Central Government",
