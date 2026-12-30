@@ -84,13 +84,10 @@ def test_native_http_all_six_industries_and_enterprise_shells(native_server):
         return raw
     actual = native.capture(lambda p: get(p).decode(), get)
     assert len(actual) == 36
-    # Some existing native warm views currently lack the full benchmark
-    # structure. Report those as held, never silently weaken the contract.
-    assert sum(v["status"] == "native_structure_present" for v in actual.values()) == 28
-    assert {r for r, v in actual.items() if v["status"] == "HOLD"} == {
-        r for s, routes in native.ROUTES.items() if s not in ("banking", "aviation")
-        for r in routes if r.endswith("?view=forces")
-    }
+    # Fix the eight existing Forces art gaps with existing approved assets;
+    # the benchmark structure predicate is unchanged. Smoke is not approval
+    # of visual equivalence or the full accepted benchmark contract.
+    assert all(v["status"] == "native_structure_present" for v in actual.values())
     bank = native.ROUTES["banking"][0]
     assert actual[bank]["status"] == "native_structure_present"
     result = native.compare(actual, actual)

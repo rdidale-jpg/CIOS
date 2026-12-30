@@ -109,3 +109,67 @@ schedule changes are included. Research #809 is not merged.
    Keep the hourly research Dot unchanged.
 
 Do not describe the checkpoint as a functioning autonomous promotion factory.
+
+## Continuing implementation — same sprint, same PR
+
+This supersedes the initial 28/36 structural smoke finding, not the accepted
+benchmark contract or the operational HOLD.
+
+- **Portable promotion preparation:** the legacy archive format is now
+  shared by a generic independent whole-group verifier. Verified semantic
+  rules, exact original bytes, exact checkpoint/blob identity, explicit
+  candidate axes (including alternate schemas), and existing scope/axes all
+  bind one packet. No signature or policy offer is produced by this builder.
+  A bounded operator-side cycle can treat multiple independently authorised
+  twins in one pass, isolate held/uncertain deliveries and defer remaining
+  groups without retrying. It does not bypass the existing one-group per
+  policy cadence, new policy setup, or immutable workflow pin. The exact
+  pinned backlog loader resolves 1,888 independent-review candidates to
+  original data blobs (not code checkout).
+- **Real isolated owner-path proof:** a generic issuer sample passes existing
+  content-bound keyless receipt verification, synthetic Source and human
+  owner activation, canonical Evidence/Observation append and exact replay.
+  A six-sector synthetic cycle exercises independent successes, a hold,
+  and an uncertain transport response. These are fixtures, not production
+  industry promotion, source rights, or verified actual private twins.
+- **Reusable Source category worklist:** deduplicates exact pairs across
+  industries, requires independently established category, exact acquisition
+  and cumulative decision references, strict owned revision and the existing
+  ordinary use check. Proposed metadata explicitly has decision_state:
+  proposed; it does not replace a decision or confer any authority.
+- **Nonmonetary factual vocabulary proposal:** finite typed categorical and
+  count predicates are independently matched and converted into paired
+  proposed records, not signed or admitted through the monetary executor.
+  No arbitrary free prose, personal data, unresolved relationships, analysis,
+  overwrites or certification. Extending the protected existing executor,
+  semantic axes, signed operation contract and Source owner requires an exact
+  reviewed successor (no historical hash changes or gate bypass).
+- **Industry recomputation:** comparable, owner-private monetary cohort
+  calculation uses current typed Evidence and effective Models, exact
+  reporting scopes, common basis/period/currency, and explicit reviewed
+  membership. Every resource must be authorised before a private owner view
+  reads it; exact Source state is rechecked. Missing, withdrawn, contradictory,
+  mixed-workspace or incompatible input suppresses the aggregate. Tests across
+  all six sectors prove sum, order-independence and withdrawal holds. No claim
+  of a representative whole industry, public disclosure permission, automatic
+  persistence, or machine-triggered live synthesis.
+- **Native design repair:** restored existing approved sector or enterprise
+  artwork inside the eight Forces reading canvases, preserving existing
+  content and navigation. All 36 native reference pages now meet the same
+  structural smoke predicate; exact Lloyds/easyJet reference contract remains
+  unchanged. This is not visual equivalence or iPad acceptance.
+
+### Remaining operational boundary
+
+The widened preparation/cycle and cohort calculation do not create Source
+rights, a trusted new reviewer pin or standing policy. The current server
+recognises monetary duration facts only, requires a first proof with exact
+scope, and allows only one group per policy per cadence; all historical
+protected files and pins are retained. A single reviewed owner evolution must
+add the finite nonmonetary lane, explicitly bounded multiple groups per
+authorised recurring cycle, and independent Source category coverage across
+all six existing sectors, preserving the human path, exact ACL/Source gates,
+transaction rollback, idempotence, revocation and existing approved policies.
+A separately verified immutable reviewer revision and effective Source/owner
+activation are still necessary. No routine product-owner claim review is
+part of the design. No live mutation or integration schedule change completed.
