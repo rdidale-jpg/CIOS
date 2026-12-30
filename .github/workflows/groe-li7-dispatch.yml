@@ -32,7 +32,7 @@ jobs:
       operator_scope: ${{ secrets.GROE_LI7_OPERATOR_SCOPE }}
   portfolio:
     if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && inputs.portfolio
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@ced6d46fcbc91e016387454904f7d0b4c2d3d02a
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@9eae5b1abd0b01a4a77e3bc0a3faa1f846c38968
     with:
       portfolio: true
       deliver: ${{ inputs.deliver }}
