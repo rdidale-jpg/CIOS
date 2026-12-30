@@ -1,0 +1,163 @@
+{
+  "run_index": 64,
+  "wave": 7,
+  "slot_local": "2026-12-30T20:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+  "exact_expected_parent": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "group_counts": {
+    "new_or_materially_extended_candidate": 36,
+    "held_whole_group": 6,
+    "analytical_inference_candidate": 1
+  },
+  "by_sector": {
+    "DEF": {
+      "new_or_materially_extended_candidate": 12,
+      "held_whole_group": 3
+    },
+    "HMRC": {
+      "new_or_materially_extended_candidate": 13,
+      "held_whole_group": 2
+    },
+    "UKG": {
+      "new_or_materially_extended_candidate": 11,
+      "held_whole_group": 1,
+      "analytical_inference_candidate": 1
+    }
+  },
+  "typed_pointers": {
+    "candidate_only": 184,
+    "held_whole_group": 23
+  },
+  "total_metric_pointers": 207,
+  "retained_counts": {
+    "R58_inherited_government_paths": 182,
+    "R58_inherited_government_paths_same_blob_at_current_parent": 182,
+    "prior_government_artifact_paths_exact_parent_tree": 193,
+    "R58_artifact_paths_exact_parent_blob_rehashed": 11,
+    "R64_repository_blob_hash_records": 56,
+    "prior_R58_inherited_exact_candidate_pairs": 881,
+    "R58_manifest_nonheld_candidate_pairs": 46,
+    "R58_exact_pair_matches": 1,
+    "R58_exact_pair_increments": 45,
+    "exact_retained_revision_pair_count": 926,
+    "same_literal_url_other_digest_pair_count": 46,
+    "same_digest_other_literal_url_pair_count": 4,
+    "current_main_bundled_pair_lifecycle_counts": {
+      "not_listed": 842,
+      "current": 84
+    },
+    "current_main_all_bundled_source_lifecycle_counts": {
+      "current": 301,
+      "superseded": 3
+    },
+    "prior_retained_source_trace_occurrences": 3783,
+    "prior_held_locator_trace_rows": 240,
+    "prior_failed_response_digest_trace_rows": 32,
+    "prior_incomplete_source_locator_trace_rows": 323,
+    "all_prior_hold_or_nonreliance_pointer_rows": 3481,
+    "held_comparator_exact_pair_trace_matches": 0,
+    "prior_group_records": 686,
+    "prior_group_records_by_run": {
+      "3": 59,
+      "16": 144,
+      "17": 132,
+      "22": 69,
+      "28": 49,
+      "34": 51,
+      "40": 45,
+      "46": 46,
+      "52": 44,
+      "58": 47
+    },
+    "prior_typed_metric_pointer_count": 3699,
+    "total_typed_metric_pointers": 3699,
+    "distinct_prior_typed_metric_pointer_ids": 3699,
+    "prior_requirement_trace_rows": 1415,
+    "prior_claim_relationship_shard_rows": 3561,
+    "R53_57_R59_63_group_rows_screened": 430,
+    "R53_57_R59_63_typed_metric_pointers_screened": 2178,
+    "R53_57_R59_63_revision_rows_exact_compared": 455,
+    "R53_57_R59_63_related_context_group_rows": 93,
+    "R53_57_R59_63_related_context_revision_rows": 164,
+    "R53_57_R59_63_exact_pair_overlaps": 0,
+    "R53_57_R59_63_literal_url_or_digest_overlap_rows": 3,
+    "R53_57_R59_63_related_hold_rows": 387,
+    "live_eligibility_verified": 0,
+    "source_admissions": 0,
+    "new_claims_captured_this_strand": 0,
+    "R64_exact_local_repository_blob_rehash_count": 35,
+    "R64_inherited_compact_extraction_exact_current_tree_matches": 21,
+    "R58_manifest_exact_pair_rows_used_in_research_ready_group": 37,
+    "R58_manifest_exact_pair_rows_not_used_in_research_ready_group": 9,
+    "prior_requirement_trace_rows_without_exposed_historic_id": 408
+  },
+  "source_counts": {
+    "unique_exact_original_url_sha256_pairs": 59,
+    "exact_retained_revalidated_pairs": 2,
+    "not_in_prior_pair_index": 57,
+    "same_literal_url_changed_revision_pairs": 1,
+    "held_source_alias_matches": 0,
+    "held_source_pairs": 0,
+    "exact_current_bundled_matches_not_eligibility": 0,
+    "source_pairs_with_candidate_group": 50,
+    "capture_attempt_rows": 76,
+    "http_200": 72,
+    "local_or_no_retrieval_rows": 2,
+    "capture_attempt_http_status_breakdown": {
+      "200": 74,
+      "403": 2
+    }
+  },
+  "requirements_counts": {
+    "enterprise_factual_each": 31,
+    "enterprise_analytical_each": 20,
+    "enterprise_role_each": 7,
+    "industry_requirement_rows": 24,
+    "assurance_rows": 15,
+    "total_planning_rows_not_denominator": 155,
+    "field_domains": 14,
+    "no_approved_nonapplicability": true
+  },
+  "checks": {
+    "all_original_sha256_rehashed": true,
+    "all_group_ids_unique": true,
+    "all_group_requirement_refs_resolve": true,
+    "all_140_native_requirement_rows_resolve": true,
+    "typed_metric_pointer_ids_unique": true,
+    "every_group_and_metric_source_ref_resolves": true,
+    "exact_retained_and_cross_sector_source_screen": true,
+    "historical_held_url_or_digest_screen": "3481 hold/nonreliance traces, 455 cross-sector exact pair rows compared.",
+    "exact_bundled_lifecycle_screen": true,
+    "no_raw_originals_in_deliverables": true,
+    "no_eligible_reuse_inferred": true,
+    "no_held_group_candidate_credit": true,
+    "no_source_admission": true,
+    "no_runtime_other_pr_change_intended": true,
+    "dedup_semantic": "Retained DWI and student-loan scope compared across 686 groups and 3699 pointers; exact live IDs and semantic ownership remain independent. Industry source pairs new against retained indexes; 2026 £210m repeated in three documents once only; old Treasury Minutes retained source not refetched. No actual scope closure.",
+    "annual_and_interim_floor": "Target latest and three comparable years for selected objects; Defra DWI/ HMRC student-loan scope not full enterprise accounts, comparable industry GovAssure cohort absent, latest combined period vs first-cycle; missing comparable measures stay open.",
+    "requirement_completeness": "31 factual +20 analytical +7 public role each, 24 industry and 15 assurance rows; no atomic denominator or certification.",
+    "native_quality": "Intelligence, Design, Experience and Impact independently open on same eligible version; no visual if incompatible or held.",
+    "gates": {
+      "source_admission": "open; exact revision, subject, lifecycle, permitted operation, purpose and audience approval required",
+      "canonical_binding": "open; bind existing IDs and material population with owner; no new shell",
+      "model_acceptance": "open; independent factual/analytical evidence and reconciliation; no inferred analytical completion",
+      "served_coverage": "unchanged/unverified; no publication or renderer change",
+      "independent_review": "open; independent researcher/architect, HUS and certification review",
+      "native_QA": "Intelligence, Design, Experience and Impact all open on same eligible version; no research-only gate pass"
+    }
+  },
+  "profile_counts": {
+    "existing_revisited": 2,
+    "distinct_new_profiles": 0,
+    "deep_partial_research_candidates_strengthened": 2,
+    "role_only_upgrades": 0,
+    "full_twin_candidates_claimed": 0,
+    "source_admissions": 0,
+    "accepted_new_claims": 0,
+    "new_served_coverage": 0
+  },
+  "limitations": "No exact live eligibility/identity/served assessment; historical pointer-only records not treated as source originals; failed and held groups not promoted. No reliable usage or cost measure."
+}

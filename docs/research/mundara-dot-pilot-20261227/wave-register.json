@@ -7781,6 +7781,120 @@
         "UKA": 24
       },
       "handover": "2026-12-30-run-63-aviation-certification-handover.md"
+    },
+    "deep_partial_candidates_after_run_64": 68,
+    "wave7_run64": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "profiles_promoted_or_certificates_issued_by_research": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 43,
+      "new_or_materially_extended_groups": 36,
+      "held_whole_group_records": 6,
+      "inference_only_groups": 1,
+      "revalidation_only_group_records": 0,
+      "new_groups_by_strand": {
+        "DEF": 12,
+        "HMRC": 13,
+        "UKG": 11
+      },
+      "source_manifest": {
+        "unique_exact_original_url_sha256_pairs": 59,
+        "exact_retained_revalidated_pairs": 2,
+        "not_in_prior_pair_index": 57,
+        "same_literal_url_changed_revision_pairs": 1,
+        "held_source_alias_matches": 0,
+        "held_source_pairs": 0,
+        "exact_current_bundled_matches_not_eligibility": 0,
+        "source_pairs_with_candidate_group": 50,
+        "capture_attempt_rows": 76,
+        "http_200": 72,
+        "local_or_no_retrieval_rows": 2,
+        "capture_attempt_http_status_breakdown": {
+          "200": 74,
+          "403": 2
+        }
+      },
+      "retained_inventory": {
+        "R58_inherited_government_paths": 182,
+        "R58_inherited_government_paths_same_blob_at_current_parent": 182,
+        "prior_government_artifact_paths_exact_parent_tree": 193,
+        "R58_artifact_paths_exact_parent_blob_rehashed": 11,
+        "R64_repository_blob_hash_records": 56,
+        "prior_R58_inherited_exact_candidate_pairs": 881,
+        "R58_manifest_nonheld_candidate_pairs": 46,
+        "R58_exact_pair_matches": 1,
+        "R58_exact_pair_increments": 45,
+        "exact_retained_revision_pair_count": 926,
+        "same_literal_url_other_digest_pair_count": 46,
+        "same_digest_other_literal_url_pair_count": 4,
+        "current_main_bundled_pair_lifecycle_counts": {
+          "not_listed": 842,
+          "current": 84
+        },
+        "current_main_all_bundled_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "prior_retained_source_trace_occurrences": 3783,
+        "prior_held_locator_trace_rows": 240,
+        "prior_failed_response_digest_trace_rows": 32,
+        "prior_incomplete_source_locator_trace_rows": 323,
+        "all_prior_hold_or_nonreliance_pointer_rows": 3481,
+        "held_comparator_exact_pair_trace_matches": 0,
+        "prior_group_records": 686,
+        "prior_group_records_by_run": {
+          "3": 59,
+          "16": 144,
+          "17": 132,
+          "22": 69,
+          "28": 49,
+          "34": 51,
+          "40": 45,
+          "46": 46,
+          "52": 44,
+          "58": 47
+        },
+        "prior_typed_metric_pointer_count": 3699,
+        "total_typed_metric_pointers": 3699,
+        "distinct_prior_typed_metric_pointer_ids": 3699,
+        "prior_requirement_trace_rows": 1415,
+        "prior_claim_relationship_shard_rows": 3561,
+        "R53_57_R59_63_group_rows_screened": 430,
+        "R53_57_R59_63_typed_metric_pointers_screened": 2178,
+        "R53_57_R59_63_revision_rows_exact_compared": 455,
+        "R53_57_R59_63_related_context_group_rows": 93,
+        "R53_57_R59_63_related_context_revision_rows": 164,
+        "R53_57_R59_63_exact_pair_overlaps": 0,
+        "R53_57_R59_63_literal_url_or_digest_overlap_rows": 3,
+        "R53_57_R59_63_related_hold_rows": 387,
+        "live_eligibility_verified": 0,
+        "source_admissions": 0,
+        "new_claims_captured_this_strand": 0,
+        "R64_exact_local_repository_blob_rehash_count": 35,
+        "R64_inherited_compact_extraction_exact_current_tree_matches": 21,
+        "R58_manifest_exact_pair_rows_used_in_research_ready_group": 37,
+        "R58_manifest_exact_pair_rows_not_used_in_research_ready_group": 9,
+        "prior_requirement_trace_rows_without_exposed_historic_id": 408
+      },
+      "field_domains": 14,
+      "requirement_anchors": 136,
+      "additional_role_requirement_rows": 14,
+      "additional_industry_assurance_rows": 5,
+      "total_planning_rows_not_denominator": 155,
+      "typed_distinct_candidate_pointers_not_denominator": 207,
+      "typed_held_metric_pointers": 23,
+      "native_worklist_rows": {
+        "DEF": 58,
+        "HMRC": 58,
+        "UKG": 24
+      },
+      "handover": "2026-12-30-run-64-government-certification-handover.md"
     }
   },
   "waves": [
@@ -22713,9 +22827,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 63,
+  "run_index": 64,
   "latest_verified_main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
-  "branch_expected_parent": "cbb7ec151a07eb20f6ecdfaa149573379cd4e57e",
+  "branch_expected_parent": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
   "run_history": [
     {
       "run_index": 1,
@@ -23528,6 +23642,21 @@
       "prior_run_status": "18:00 completed 2026-12-30T18:21:23.527106Z; current only in progress at preflight.",
       "capture_ledger": "2026-12-30-run-63-aviation-certification-source-manifest.json",
       "allocation_index": 43
+    },
+    {
+      "run_index": 64,
+      "date": "2026-12-30",
+      "wave": 7,
+      "kind": "20:00 Central Government certification-led Defra DWI regulatory role and HMRC student-loan repayment administration; separate central cyber resilience/assurance and legacy scope",
+      "status": "research_delivered_review_pending upon verified exact ref lease",
+      "expected_parent": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "main_verified": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "research_start_main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; full tree verification required",
+      "prior_run_status": "19:00 completed 2026-12-30T19:25:17.293416Z; current only in progress at preflight.",
+      "capture_ledger": "2026-12-30-run-64-government-certification-source-manifest.json",
+      "allocation_index": 44
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -23972,9 +24101,18 @@
         "allocated_sector": "Commercial Aviation",
         "research_run_index": 63,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-30T19:25:17.293416Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "easyJet supplier and human-rights governance, BA distinct cargo/parent funding/pay and regulatory supply roles, separate SAF ecosystem historical and policy/economic boundaries; no certificate"
+      },
+      {
+        "scheduled_for": "2026-12-30T20:00:00+00:00",
+        "allocated_sector": "Central Government",
+        "research_run_index": 64,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "collision": "none exposed at preflight; exact branch lease required",
+        "retained_candidate_depth": "Defra DWI drinking-water regulator and HMRC student-loan administration; central government cyber assurance and legacy controls; no certificate"
       }
     ],
     "table": [
@@ -24001,12 +24139,12 @@
       {
         "industry": "Central Government",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 7,
-        "candidate_delivered_in_slot": 7,
+        "planned_due_as_of_current_slot": 8,
+        "candidate_delivered_in_slot": 8,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 13
+        "future_planned": 12
       },
       {
         "industry": "Energy & Utilities",

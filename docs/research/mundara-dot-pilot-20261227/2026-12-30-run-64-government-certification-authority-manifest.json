@@ -1,0 +1,779 @@
+{
+  "run_index": 64,
+  "wave": 7,
+  "slot_local": "2026-12-30T20:00:00+00:00",
+  "retrieval_date": "2026-12-30",
+  "main": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+  "exact_expected_parent": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no certification gate, Source admission, canonical/model/served acceptance or deployment.",
+  "exact_main_tree": "8e37fbdf90b43e1f1e557433dbba8a975eec1ffb",
+  "exact_parent_tree": "05d7c98bc6e9f43dfb634c986ce387ee8e93bf0c",
+  "exact_calibration_tree": "66ef75e63edff50dbb667986a9291e7b693748b9",
+  "initial_pilot_base": "e89114b9fd070b0e9c2da1db265705203b56ea67",
+  "initial_pilot_base_tree": "62ab85bb292cd397ee3465c6092bc01cef2e19dc",
+  "initial_scope_check": "Exact prior base to parent tree: 995 changed blob paths confined to dedicated research directory, no deletions; prospective and post-write verification required.",
+  "source_documents_verified": [
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/integration_control.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "4a478ffe9ce4c686822f9df1d91c70e4fef1dd1e",
+      "sha": "4a478ffe9ce4c686822f9df1d91c70e4fef1dd1e",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "33f3d1a5b05fd34f79944d3181b451020bec656d",
+      "sha": "33f3d1a5b05fd34f79944d3181b451020bec656d",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Self-Review-and-Template-Led-Production.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e844922155787871c5c46c0019e2f3cdb8155c37",
+      "sha": "e844922155787871c5c46c0019e2f3cdb8155c37",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/Implementation-01.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "sha": "b8aee714e032316097dc118ea8a793a670b5f0bd",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Native-Quality-Refresh.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e24170fa9b91ddc91d8f0135da5130fd1d57f98a",
+      "sha": "e24170fa9b91ddc91d8f0135da5130fd1d57f98a",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/Native-Twin-Quality-Standard.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "10600c49b37565bdc0181ab8c31ef0823b4ae2cc",
+      "sha": "10600c49b37565bdc0181ab8c31ef0823b4ae2cc",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/II-1-industry-intelligence.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "dbd625cc3af76890d88156ad3ffd6a7e5f7acd9d",
+      "sha": "dbd625cc3af76890d88156ad3ffd6a7e5f7acd9d",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "sha": "efb269f7ee405318dd0d9eeb361eb0a037c84edd",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "629614390b3e58f70b21e25726e77f727e366567",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-twin-factory/TD-1-design-studio.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "a7692f3f262c38fc81e7c83b42bc5a952a7667be",
+      "sha": "a7692f3f262c38fc81e7c83b42bc5a952a7667be",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/industry-twins/uk-central-government/Candidate-UK-Central-Government-Industry-Twin-Handover.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "sha": "81e850462a039701d0900e8697327aad8d2e41bc",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/industry-twins/uk-central-government/UKCG-CDT-00-Delivery-and-Input-Manifest-v1.0.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "1facf2dca9bf573459234b3de77f435460caf953",
+      "sha": "1facf2dca9bf573459234b3de77f435460caf953",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "knowledge-packs/researcher/missions/UK-Central-Government-Industry-Twin-Mission.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "37a20dee5ade2422936441541907f459555b58a0",
+      "sha": "37a20dee5ade2422936441541907f459555b58a0",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "sha": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "sha": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p58.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p53.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "97b3c9356e69fa91cf062706af73c06aaaeb4301",
+      "sha": "97b3c9356e69fa91cf062706af73c06aaaeb4301",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "sha": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "sha": "bd8917a09cb0d55f72ba6d4ef94b80ea96fc092c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "sha": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Assessment-and-Validation.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "143ba704ae95a0e7b00af7aaa46a5a0441a05b5a",
+      "sha": "143ba704ae95a0e7b00af7aaa46a5a0441a05b5a",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "sha": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-r4/source-captures.json",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "sha": "c9ec5d48efb91fe12d4df8e55a7a3cdd2e05faed",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/banking-aviation-audit.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "sha": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "sha": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/audit-snapshot.json",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "sha": "fee608d1c78d6c57a630cef63813f082d5b991e6",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/Codex-commission.md",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "sha": "ee199634821b41c44f884ff090636dcbc5c66c64",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/live-visual-sample.json",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "sha": "b6ebb49fa7bf608136b35c6ad83d5a37067b7de2",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "type": "main",
+      "ref": "32b1a385d4ff0006b000ab7bb22c35e9e203e0bf",
+      "expected": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    }
+  ],
+  "proposed_planning_documents_verified": [
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/EasyJet-FY26-review-20261228.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "sha": "81c64aa7c8904daf81e7647f1b2ed31a5abec933",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "sha": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "sha": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "sha": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "sha": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/easyjet-fy26-review-worklist-20261228.json",
+      "type": "cal",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "expected": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "sha": "a3f754700a332af0c31c10f77bfe67319dc0f37d",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    }
+  ],
+  "prior_research_verified": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-authority-manifest.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "9b30c4e52935fcb6dfc95245a3fc310a825f0e2b",
+      "sha": "9b30c4e52935fcb6dfc95245a3fc310a825f0e2b",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-candidate-QA.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "30a7949ec4751314a45265baf6ebd5160378945e",
+      "sha": "30a7949ec4751314a45265baf6ebd5160378945e",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-deduplicated-delta.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "e1e84ab6f3548a1b202303bd198bcec93184005c",
+      "sha": "e1e84ab6f3548a1b202303bd198bcec93184005c",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-defra-observations.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "d3934091bb2f571f07fbd25bd32787bdbe2babb9",
+      "sha": "d3934091bb2f571f07fbd25bd32787bdbe2babb9",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-economic-experience-handoff.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "7f7f99eb4d18d26a759744bd97105f0a67d1aa52",
+      "sha": "7f7f99eb4d18d26a759744bd97105f0a67d1aa52",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-handover.md",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "91835c4afd4f753e8d66aa613682cc2692350848",
+      "sha": "91835c4afd4f753e8d66aa613682cc2692350848",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-hmrc-observations.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "3dc85ae81bb5630b10270d6d997f9dd39b450b72",
+      "sha": "3dc85ae81bb5630b10270d6d997f9dd39b450b72",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-industry-observations.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "18cc2376c01ca694116fa25c9e0cdaf219486f98",
+      "sha": "18cc2376c01ca694116fa25c9e0cdaf219486f98",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-requirements-and-field-gap-matrix.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "4e1ecdd59c604bcf3efb69403b2a6216b25ad27e",
+      "sha": "4e1ecdd59c604bcf3efb69403b2a6216b25ad27e",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-retained-inventory.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "7883a1d5ab9a78b48b363e59af6fc88999f8660e",
+      "sha": "7883a1d5ab9a78b48b363e59af6fc88999f8660e",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-source-manifest.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "577164eb72d1f0447fdb3843abd9e0ba877b7d5b",
+      "sha": "577164eb72d1f0447fdb3843abd9e0ba877b7d5b",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "10529ce44cd1546f345b773cc86b67bf0eedbe35",
+      "sha": "10529ce44cd1546f345b773cc86b67bf0eedbe35",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+      "type": "pilot",
+      "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "expected": "118ce3d8a6055241afce7b135490bc755bd75819",
+      "sha": "118ce3d8a6055241afce7b135490bc755bd75819",
+      "verified": true,
+      "method": "local exact bytes rehashed against fresh immutable tree"
+    }
+  ],
+  "accepted_policy": "Exact main CIOS architecture, Product Delivery Doctrine and HUS, owner-accepted Enterprise Twin production contract, proposed applicable schedules in their stated authority boundaries, P7.5, Source use/lifecycle, Certification Standard v0.1 proposed and native-quality requirements. #829 calibration only; no definitive seed denominator.",
+  "prior_pr_context": [
+    {
+      "number": 808,
+      "state": "closed merged",
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c"
+    },
+    {
+      "number": 816,
+      "state": "closed merged",
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7"
+    },
+    {
+      "number": 817,
+      "state": "open draft gap planning only",
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7"
+    },
+    {
+      "number": 829,
+      "state": "open draft calibration only",
+      "head": "04b4a1768890c6d960af77c7a19c9c919ec271ce"
+    },
+    {
+      "number": 809,
+      "state": "open draft research only",
+      "head": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+      "head_ref": "codex/mundara-dot-pilot-20261227"
+    }
+  ],
+  "LI7_boundary": "Finite independent Lloyds verifier engineering is not pilot authority. TPC-004 independent live inventory and two-cycle gate remains open.",
+  "previous_register": {
+    "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+    "path": "docs/research/mundara-dot-pilot-20261227/wave-register.json",
+    "blob": "118ce3d8a6055241afce7b135490bc755bd75819"
+  },
+  "previous_README": {
+    "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+    "path": "docs/research/mundara-dot-pilot-20261227/README.md",
+    "blob": "10529ce44cd1546f345b773cc86b67bf0eedbe35"
+  },
+  "previous_requirement_matrix": {
+    "ref": "b922f4651e66ef1a4f73c67b5d086e755c3d4e81",
+    "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-requirements-and-field-gap-matrix.json",
+    "blob": "4e1ecdd59c604bcf3efb69403b2a6216b25ad27e"
+  },
+  "current_slot_preflight": "19:00 completed 2026-12-30T19:25:17.293416Z; 20:00 only active, no earlier collision exposed; exact lease required."
+}
