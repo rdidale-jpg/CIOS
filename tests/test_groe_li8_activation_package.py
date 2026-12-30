@@ -67,3 +67,9 @@ def test_structured_category_proposal_is_not_monetary_permission(monkeypatch):
     assert source.assess(category,acquisition,record|{"integration_structured_factual_operations":{}},
         current_revisions={(url,sha)},now=now)=={"status":"HOLD"}
     assert source.assess(category,acquisition,record,current_revisions=set(),now=now)=={"status":"HOLD"}
+
+def test_portfolio_checkpoint_pin_is_exact_and_workflow_bound():
+    from pathlib import Path
+    from tools.research import groe_factory_reviewer as reviewer
+    assert reviewer.CHECKPOINT=="cf9dee44799ca6852ea03cca62307b4ecbb2dbbe"
+    assert Path(".github/workflows/groe-li7-review.yml").read_text().count(reviewer.CHECKPOINT)==2

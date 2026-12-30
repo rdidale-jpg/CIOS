@@ -127,7 +127,9 @@ def test_legacy_complete_original_real_signed_policy(isolated,bundle,keyless):
 
 
 def test_actual_checkpoint_dockets_all_six_without_authority():
-    groups,rows=factory.load_cycle_checkpoint(reviewer.CHECKPOINT)
+    # Preserve the historical exact checkpoint and its frozen observations.
+    # Portfolio activation may advance its independently reviewed data pin.
+    groups,rows=factory.load_cycle_checkpoint("187fbd9cd45ccec114af5f9e2c52cf483bbfdf79")
     result=normalise.inventory(groups,rows)
     assert result["counts"]["review_dockets"]==1888
     assert result["counts"]["measurement_positions"]==13250
