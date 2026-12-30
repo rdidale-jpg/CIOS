@@ -294,3 +294,65 @@ activation, append and replay with synthetic Source authority. No live
 writes, Source changes, trust pin, schedule, production release, or
 automatic industry projection have occurred. The previously reviewed LI-8
 protected owner remains byte-for-byte unchanged.
+
+## Lossless legacy backlog normalisation — complete-group review
+
+The previous closed candidate format does not describe the existing Dot
+research. The new review docket is an immutable, lossless pointer/field-digest
+map of each original group, exact Git blob, source revision dependencies and
+all explicit measurement positions (including comparisons and compounds).
+No row is rewritten or split. Review order retains enterprise/industry/
+refresh priority and fair sector/subject rotation. The reverse index batches
+work by exact original revision without duplicate group admission.
+
+Measured on checkpoint `187fbd9cd45ccec114af5f9e2c52cf483bbfdf79`:
+
+| Sector | Complete review dockets | Candidate measurement positions | Identifiable scalar/axis positions |
+| --- | ---: | ---: | ---: |
+| Banking | 271 | 2,724 | 2,502 |
+| Aviation | 196 | 1,504 | 1,504 |
+| Government | 372 | 3,254 | 3,162 |
+| Energy | 407 | 2,849 | 2,365 |
+| Technology | 301 | 1,387 | 1,168 |
+| Telecommunications | 341 | 1,532 | 1,512 |
+| Total | 1,888 | 13,250 | 12,213 |
+
+There are 1,529 distinct exact source-revision pairs and 3,340 group/source
+dependency edges. The 12,213 positions are candidate scalar values with
+locatable axes, not independently verified or admitted facts. Every one of
+the 1,888 dockets contains substantive narrative or other non-measure
+fields. 448 have no explicit typed measure and 146 exceed the existing
+20-atom group cap (these counts overlap with other blockers). Rich
+relationships, ranges, comparisons, forward-looking, compound and uncovered
+claims remain held, not converted to monetary or typed facts.
+
+The opt-in v2 independent catalogue can now bind a **complete rich original
+group** to the existing reviewer rather than require the legacy research to
+be modified. For every covered group, it must contain independently
+established exact group and docket digests, unique original source selectors
+and semantic review reference, all permitted atom pointers and raw axes,
+and a field-by-field coverage assertion. Every substantive field and caveat
+must be independently judged fully represented by the complete atom set;
+every explicit measurement position must be included. Source/ref and routing
+fields confer no rights. A candidate cannot label its own narrative metadata,
+approve its own mapping, or supply a private policy. Missing coverage, changed
+digest, extra measure or unknown measurement schema holds the whole group.
+The verifier matches all source bytes and contextual axes; field label aliases
+must be independently reviewed source labels, period aliases must be verified
+original context, and scope, basis and unit stay exact. Existing closed v1
+group checks continue unchanged. The existing signed packet binds the
+original group digest and blob, not the docket's derived view.
+
+This coverage assertion is a trusted **independent semantic review result**,
+not a deterministic proof that arbitrary prose entails a list of atoms.
+The actual independent semantic review producer and scalable separately
+authenticated catalogue provisioning still have to be established; a
+research-authored coverage assertion cannot be promoted as trusted. None
+of these live public/owner Source decisions, credentials or reviews are
+created by this commit. Dry mode provides only aggregate docket results with
+no catalogue. Six-sector synthetic rich-group tests and a real isolated
+signed owner-engine first proof/replay pass; the measured real backlog is
+docketed but zero real groups have been promoted. No protected runtime,
+native layout/artwork, Source record, research Dot, schedule or live service
+changes are made. Keep #843 draft until actual verified catalogue, effective
+Source authority, live trust and recurring readback are proved.

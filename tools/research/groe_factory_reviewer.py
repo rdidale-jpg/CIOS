@@ -4,7 +4,7 @@ A standing, independently provisioned catalogue binds issuer originals and
 semantic rules to exact owner policies. Candidate rows only select rules; they
 never choose private IDs, source rights, selectors, policy or destinations.
 The whole-group format admits no free prose or extra claims by construction.
-Rich legacy groups remain held, not silently split. No credentials are stored.
+Rich legacy groups require exact independent whole-field coverage. No credentials are stored.
 """
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -23,10 +23,11 @@ from urllib.request import Request, build_opener
 from cios.applications.flora import integration_attestation as att, integration_delivery as d
 from cios.applications.flora.memory import structured_facts as vocabulary
 from . import groe_factory_delivery as factory, groe_factory_inventory as inv, groe_factory_verify as ver
-from . import groe_li7_reviewer as transport
+from . import groe_li7_reviewer as transport, groe_factory_normalise as normalise
 
 CHECKPOINT = "187fbd9cd45ccec114af5f9e2c52cf483bbfdf79"
 SCHEMA = "groe-portfolio-review-v1"
+LEGACY_SCHEMA = "groe-portfolio-review-v2"
 ROWS = {"id", "enterprise", "classification", "novelty", "metrics", "source_refs"}
 METRIC_KEYS = {"metric", "scope", "period", "basis", "unit", "value"}
 AXES = ("metric", "scope", "period", "basis", "unit")
@@ -145,6 +146,76 @@ def plan_for(group,row,policies,bindings):
                  p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,p["max_groups_per_cycle"])
 
 
+def legacy_catalogue(config):
+    """Separate whole-group review assertions from approved reusable bindings.
+
+    An untrusted research row cannot supply this catalogue. This explicitly
+    trusted semantic input is necessary for legacy prose; the machine still
+    independently verifies every represented source fact and its semantics.
+    """
+    if config.get("schema")==SCHEMA:
+        return (*catalogue(config),{})
+    keys(config,("schema","policies","bindings","legacy_reviews"))
+    check(config["schema"]==LEGACY_SCHEMA and type(config["legacy_reviews"]) is list
+          and len(config["legacy_reviews"])<=10000)
+    policies,bindings=catalogue({k:config[k] for k in ("policies","bindings")}|{"schema":SCHEMA})
+    reviewed={}
+    for proof in config["legacy_reviews"]:
+        keys(proof,("group_sha256","group_id","review_ref","coverage","measures"))
+        digest=proof["group_sha256"]
+        check(isinstance(digest,str) and inv.SHA.fullmatch(digest) and digest not in reviewed
+              and d._id(proof["group_id"]) and d._id(proof["review_ref"])
+              and type(proof["measures"]) is list and 0<len(proof["measures"])<=20)
+        reviewed[digest]=proof
+    return policies,bindings,reviewed
+
+
+def legacy_plan_for(group,row,blob,proof,policies,bindings):
+    """Exact full-row semantic review, never an inferred or partial import."""
+    check(group.lane=="independent_review" and group.digest==proof["group_sha256"]
+          and group.id==proof["group_id"] and inv.canonical_digest(row)==group.digest)
+    docket_=normalise.docket(group,row,blob)
+    by_pointer={m.pointer:m for m in docket_.measures}
+    rules=[];sources=[];selectors=[];raw_values=[];lanes=set()
+    for record in proof["measures"]:
+        keys(record,("value_pointer","raw_axes","binding"))
+        pointer=_selector(record["value_pointer"])
+        check(pointer in by_pointer)
+        measure=by_pointer[pointer];axis_values=record["raw_axes"]
+        check(type(axis_values) is list and len(axis_values)==5
+              and tuple(ver.pointer(row,p) for p in measure.axes)==tuple(axis_values))
+        # The exact binding key is independently provisioned, not derived
+        # by accepting candidate canonical_measure_key or source operation.
+        a=record["binding"]
+        keys(a,("field","scope","period","basis","unit","url","sha256"))
+        signature=(group.sector,group.subject,*(text(a[k]) for k in ("field","scope","period","basis","unit")))
+        pair=(a["url"],a["sha256"])
+        check(pair in group.pairs and (signature,pair) in bindings
+              and (not measure.candidate_revision or measure.candidate_revision==pair[1]))
+        b=bindings[signature,pair]
+        check(b["review_ref"]==proof["review_ref"])
+        lane="monetary" if b["unit"] in factory.prep.CURRENCIES else "structured"
+        check((lane=="monetary" and b["kind"]=="decimal") or
+              (b["field"] in vocabulary.PREDICATES and vocabulary.PREDICATES[b["field"]][1:]==(b["kind"],b["unit"])))
+        lanes.add(lane)
+        rule=ver.Rule(b["field"],group.subject,b["scope"],b["period"],b["basis"],b["unit"],b["kind"],
+                      pair,b["format"],_selector(b["selector"]),
+                      tuple((_selector(s),v) for s,v in b["context"]),pointer)
+        source=factory.SourceBinding(pair,b["publisher"],b["published"],b["retrieved"],b["locator"],b["label"])
+        # Validate raw aliases against independently reviewed source context.
+        # The actual originals are still matched by factory.prepare.
+        ver.candidate_axes_match(row,measure.axes,rule,source.label,tuple(axis_values))
+        rules.append(rule);sources.append(source);selectors.append(measure.axes);raw_values.append(tuple(axis_values))
+    pointers=tuple(r.candidate_pointer for r in rules)
+    normalise.require_coverage(docket_,group,row,proof["coverage"],pointers)
+    check(len(lanes)==1 and {r.source for r in rules}==set(group.pairs))
+    lane=next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
+    semantic=ver.Plan(group.digest,group.id,proof["review_ref"],tuple(rules),pointers)
+    return factory.GroupPlan(semantic,tuple(sources),p["scope"],p["policy_id"],tuple(map(tuple,p["allowed_axes"])),
+                 p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,
+                 p["max_groups_per_cycle"],tuple(raw_values))
+
+
 def _original(url,digest,allowed):
     """Exact approved HTTPS original, public IP pinned for the TLS connection.
 
@@ -204,14 +275,16 @@ def submit(packet):
 def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_original=None,submit_reviewed=None):
     check(mode in ("dry","proposal","deliver") and type(budget) is int and 1<=budget<=10
           and type(window) is int and 0<=window<=1000000)
-    policies,bindings=catalogue(config)
+    policies,bindings,legacy=legacy_catalogue(config)
     allowed={pair for _,pair in bindings}
     reader=read_original or (lambda u,h:_original(u,h,allowed))
     plans={};outcomes=Counter();sectors={s:Counter() for s in inv.SECTORS}
     for g in groups:
         if g.lane!="independent_review" or g.digest not in rows:continue
         try:
-            plans[g.digest]=plan_for(g,rows[g.digest][0],policies,bindings)
+            row,blob=rows[g.digest]
+            plans[g.digest]=(legacy_plan_for(g,row,blob,legacy[g.digest],policies,bindings)
+                             if g.digest in legacy else plan_for(g,row,policies,bindings))
         except (ver.ReviewHold,KeyError,ValueError,TypeError,AttributeError):
             continue
     if mode=="deliver":
@@ -275,7 +348,8 @@ def main():
         if not raw:
             check(mode=="dry")
             print(json.dumps({"status":"catalogue_not_provisioned","groups":len(groups),"review_candidates":len(rows),
-                              "sectors":dict(Counter(g.sector for g in groups)),"promoted_groups":0}))
+                              "sectors":dict(Counter(g.sector for g in groups)),"promoted_groups":0,
+                              "normalisation":normalise.inventory(groups,rows)}))
             return
         check(len(raw)<=2000000)
         if mode!="dry":

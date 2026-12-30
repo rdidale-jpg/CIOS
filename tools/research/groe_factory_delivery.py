@@ -47,6 +47,8 @@ class GroupPlan:
     policy_version: str = 'li5-factual-append-only-v1'
     fact_lane: str = 'monetary'
     max_groups_per_cycle: int = 1
+    # Only independently verified legacy semantic alias bindings.
+    candidate_axis_values: tuple = ()
 
 
 def _policy_contract(plan):
@@ -80,7 +82,7 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
         if plan.fact_lane=='structured':
             from . import groe_factory_facts as facts
             fact_plan=facts.FactPlan(plan.semantics,plan.sources,plan.candidate_axes,
-                                     plan.scope["enterprise_id"],plan.allowed_axes)
+                                     plan.scope["enterprise_id"],plan.allowed_axes,plan.candidate_axis_values)
             return facts.prepare_envelope(group,row,fact_plan,read_original,checkpoint=checkpoint,blob=blob,
                                           scope=plan.scope,policy_id=plan.policy_id,confidence=plan.confidence,
                                           valid_until=plan.valid_until)
@@ -90,7 +92,9 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
         # (including supporting prose) still comes from independent review.
         if plan.candidate_axes:
             review.require(len(plan.candidate_axes)==len(plan.semantics.rules))
+            review.require(not plan.candidate_axis_values or len(plan.candidate_axis_values)==len(plan.semantics.rules))
         else:
+            review.require(not plan.candidate_axis_values)
             metrics = row.get("metrics")
             review.require(isinstance(metrics,list) and len(metrics) == len(plan.semantics.rules)
                            and {r.candidate_pointer for r in plan.semantics.rules} ==
@@ -115,7 +119,8 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
             expected=(rule.field,rule.scope,rule.period,rule.basis,rule.unit)
             if plan.candidate_axes:
                 selectors=plan.candidate_axes[i]
-                review.require(len(selectors)==5 and tuple(review.pointer(row,p) for p in selectors)==expected)
+                review.candidate_axes_match(row,selectors,rule,source.label,
+                                            plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
             else:
                 metric=metrics[rule.candidate_pointer[1]]
                 review.require(tuple(metric.get(k) for k in ("metric","scope","period","basis","unit"))==expected)

@@ -29,6 +29,7 @@ class FactPlan:
     # Scope/identity already verified by an existing owner, not a public slug.
     enterprise_id: str
     owner_axes: tuple
+    candidate_axis_values: tuple = ()
 
 
 def normalized(rule):
@@ -50,14 +51,16 @@ def prepare(group,row,plan,read_original,*,checkpoint):
         verify.require(type(plan) is FactPlan and re.fullmatch(r"[0-9a-f]{40}",checkpoint)
                       and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}",plan.enterprise_id)
                       and plan.enterprise_id!="workspace-all"
-                      and len(plan.sources)==len(plan.candidate_axes)==len(plan.semantic.rules)<=20)
+                      and len(plan.sources)==len(plan.candidate_axes)==len(plan.semantic.rules)<=20
+                      and (not plan.candidate_axis_values or len(plan.candidate_axis_values)==len(plan.semantic.rules)))
         verify.verify(group,row,plan.semantic,read_original)
         verify.require(inv.first(row,"enterprise","subject","profile","entity","profile_key")==group.subject)
         proposed=[];attributes=set();allowed={tuple(x) for x in plan.owner_axes}
-        for rule,source,selectors in zip(plan.semantic.rules,plan.sources,plan.candidate_axes):
+        for i,(rule,source,selectors) in enumerate(zip(plan.semantic.rules,plan.sources,plan.candidate_axes)):
             domain,kind,unit=normalized(rule)
-            verify.require(rule.subject==group.subject and type(source) is SourceBinding and source.pair==rule.source
-                           and tuple(verify.pointer(row,p) for p in selectors)==(rule.field,rule.scope,rule.period,rule.basis,rule.unit))
+            verify.require(rule.subject==group.subject and type(source) is SourceBinding and source.pair==rule.source)
+            verify.candidate_axes_match(row,selectors,rule,source.label,
+                                        plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
             if "/" in rule.period:
                 start,end=rule.period.split("/")
                 verify.require(date.fromisoformat(start)<date.fromisoformat(end)<=date.today())

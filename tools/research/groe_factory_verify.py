@@ -116,6 +116,29 @@ def normal(value, kind):
     return value
 
 
+def candidate_axes_match(row,selectors,rule,source_label,raw_axes=None):
+    """Exact raw values and independently source-verified aliases only.
+
+    A legacy field label may be the independently reviewed source label.
+    A different period label must itself be present in the verified original
+    context, alongside the canonical period. Scope, basis and unit must
+    match exactly.
+    Neither candidate wording nor equality of value establishes mapping.
+    """
+    expected=(rule.field,rule.scope,rule.period,rule.basis,rule.unit)
+    require(len(selectors)==5)
+    actual=tuple(pointer(row,p) for p in selectors)
+    if raw_axes is None:
+        require(actual==expected)
+        return
+    require(type(raw_axes) is tuple and len(raw_axes)==5 and actual==raw_axes
+            and all(isinstance(x,str) and x for x in raw_axes))
+    original_context={v for _,v in rule.context}
+    for i,(raw,canonical) in enumerate(zip(raw_axes,expected)):
+        if raw==canonical:continue
+        require((i==0 and raw==source_label) or (raw in original_context and i==2))
+
+
 def verify(group, row, plan, read_original):
     """Return only receipt identity/count; no archive or source authority."""
     try:
