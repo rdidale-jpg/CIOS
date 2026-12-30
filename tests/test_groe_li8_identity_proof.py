@@ -99,3 +99,16 @@ def test_reusable_identity_job_cannot_use_delivery_or_research():
     assert "secrets." not in identity_job and "groe_factory_reviewer" not in identity_job
     assert "groe_li7_reviewer" not in identity_job and "research checkpoint" not in identity_job
     assert "FLORA_LI7" not in identity_job and "GROE_LI" not in identity_job
+
+
+def test_caller_push_only_identity_path_and_immutable_pin():
+    workflow=Path(".github/workflows/groe-li7-dispatch.yml").read_text()
+    import re
+    pre,identity_job=workflow.split("\n  identity-proof:\n")
+    assert "  push:\n    branches: [main]\n    paths:" in pre and "  schedule:" not in workflow
+    assert pre.count("github.event_name == 'workflow_dispatch'")==2
+    assert "github.event_name == 'push'" in identity_job
+    assert "identity_proof: true" in identity_job and "secrets:" not in identity_job
+    assert not any(x in identity_job for x in ("deliver:","proposal:","portfolio:","window:"))
+    pins=re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",workflow)
+    assert len(pins)==3 and pins[0]=="c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d" and pins[1]==pins[2]
