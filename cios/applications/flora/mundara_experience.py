@@ -865,6 +865,14 @@ def _p41_special(path, place, view, topic):
                 main += '<details><summary>Reviewed Lloyds strategic evidence</summary>' + change + '</details>'
     main, proof = mundara_p5.split_sources(main)
     identity = mundara_p41.industry_header(path, place, '', '')
+    # Existing owner-approved industry artwork belongs in the native reading
+    # canvas, not only the compressed masthead. Preserve the force content,
+    # exploration rail and Source handling; no new factual assertion.
+    if view == 'forces' and topic is None and path in {connected.GOV, ENERGY, connected.TECH, TELECOM}:
+        main = (f'<header class="p72-reference-lead"><h1>{e(place.title)}</h1>'
+                f'<figure>{mundara_p51.image(place.art, "Conceptual illustration of " + place.title, eager=True)}'
+                '<figcaption>Conceptual illustration</figcaption></figure></header>' + main)
+        identity = ''
     return _document(place.title, identity + mundara_p5.rail(path, view, topic, main, proof), ROOT, warm=True)
 
 
@@ -1049,7 +1057,7 @@ def render(path, view='landscape', topic=None):
     # without adding claims, changing evidence, or claiming benchmark parity.
     reference_art = {connected.ARM: 'p55-ref-arm', connected.BT: 'p55-ref-bt',
                      connected.GOV + '/defra': 'p55-ref-defra', GRID: 'p55-ref-grid'}
-    p72_reference = topic is None and view in {'landscape', 'inside'} and path in reference_art
+    p72_reference = topic is None and view in {'landscape', 'inside', 'forces'} and path in reference_art
     if p72_reference:
         main = (f'<header class="p72-reference-lead"><h1>{e(place.title)}</h1>'
                 f'<figure>{mundara_p51.image(reference_art[path], "Conceptual illustration of " + place.title, eager=True)}'

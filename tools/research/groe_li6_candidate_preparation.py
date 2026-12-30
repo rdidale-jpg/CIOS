@@ -118,6 +118,18 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
     """Build only exact, complete, typed archive; actual independent review still required."""
     result=assess_group(row,manifest)
     if result['status']!='structurally_prepared_unsigned':return result,None
+    return serialize_unsigned_atoms(row,result,scope=scope,checkpoint=checkpoint,path=path,blob=blob,
+        policy_id=policy_id,allowed_axes=allowed_axes,review_confidence=review_confidence,source_labels=source_labels)
+
+
+def serialize_unsigned_atoms(row,result,*,scope,checkpoint,path,blob,policy_id,allowed_axes,review_confidence,source_labels=None,subject=None,group_id=None):
+    """Shared deterministic archive formatting only; never verify or grant authority.
+
+    The legacy assessor and the independent factory verifier each supply an
+    already prepared whole-group result. The server still verifies the exact
+    signed group, Source operations, scope, standing policy and actual novelty.
+    """
+    if result['status']!='structurally_prepared_unsigned':return result,None
     if set(scope)!={'owner_id','workspace_id','enterprise_id'} or not all(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,127}',v) and v!='workspace-all' for v in scope.values()):
         raise ValueError('Explicit candidate scope only; not an authority')
     if type(review_confidence) not in (int,float) or not 0<=review_confidence<=100:
@@ -133,15 +145,19 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
     # Stable statement and identity, do not copy original issuer text or use
     # caller-provided candidate IDs. No inferred/calculated value is admitted.
     records=[];claims=[];group_hash=h(row);owner=scope['enterprise_id']
+    subject=row.get('enterprise') if subject is None else subject
+    group_id=row.get('id') if group_id is None else group_id
+    if not isinstance(subject,str) or not subject.strip() or not isinstance(group_id,str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,127}',group_id):
+        raise ValueError('Explicit verified original subject and group identity required')
     for a in result['atoms']:
         start,end=a['period'].split('/');attr=f"financial_performance.metrics.{a['metric']}.{start}_to_{end}.actual"
-        statement=f"{row['enterprise']} reported {a['metric'].replace('_',' ')} {a['currency']} {a['amount']} million for the period ended {end}."
+        statement=f"{subject} reported {a['metric'].replace('_',' ')} {a['currency']} {a['amount']} million for the period ended {end}."
         if not validate_atomic_statement(statement).atomic:
             return {'status':'hold_complete_group','reasons':['non_atomic_statement'],'metric_count':result['metric_count']},None
         eid='EVID-LI6-'+h([owner,a['scope'],a['basis'],attr,a['url'],a['revision'],a['locator'],a['amount']])[:24].upper()
         fingerprint=stable_observation_fingerprint(owner,'financial_metric_reported',statement,attr,end)
         oid=stable_observation_id(fingerprint)
-        lineage=dict(dot_checkpoint=checkpoint,dot_file=path,dot_group_id=row['id'],dot_group_sha256=group_hash,
+        lineage=dict(dot_checkpoint=checkpoint,dot_file=path,dot_group_id=group_id,dot_group_sha256=group_hash,
             source_url=a['url'],source_revision=a['revision'],source_locator=a['locator'],source_reported_label=source_labels[a['metric']] if source_labels is not None else a['metric'],
             publisher=a['publisher'],published=a['published'],retrieved_at=a['retrieved'],scope=a['scope'],
             basis=a['basis'],period_start=start,period_end=end,measurement_state='actual')
@@ -164,7 +180,7 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
     files={}
     for rc in ('evidence','observation'):
         files[f'records/{rc}.ndjson']=b''.join(canonical_bytes(dict(external_id=i,record_class=r,truth_class=t,payload=p))+b'\n' for r,t,i,p in records if r==rc)
-    man=dict(package_id='li6-'+h([checkpoint,row['id'],owner])[:24],package_version='1.0.0',enterprise_id=owner,profile_version='1.0',
+    man=dict(package_id='li6-'+h([checkpoint,group_id,owner])[:24],package_version='1.0.0',enterprise_id=owner,profile_version='1.0',
         files=[dict(path=p,sha256=sha256(b).hexdigest(),required=True) for p,b in files.items()],
         record_sets=[dict(record_class=rc,path=f'records/{rc}.ndjson',count=len(claims),required=True) for rc in ('evidence','observation')])
     stream=io.BytesIO()
@@ -176,7 +192,7 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
         return {'status':'hold_complete_group','reasons':['oversized_archive'],'metric_count':result['metric_count']},None
     # Unsigned fields, no complete_group flag, review reference, effective
     # Source approval, signing key or actual machine token is generated.
-    return dict(status='prepared_unsigned_independent_review_required',checkpoint=checkpoint,group_id=row['id'],
+    return dict(status='prepared_unsigned_independent_review_required',checkpoint=checkpoint,group_id=group_id,
         group_sha256=group_hash,archive_sha256=sha256(raw).hexdigest(),research_path=path,research_blob=blob,
         scope=scope,policy_id=policy_id,dependencies=result['dependencies'],claim_fingerprints=sorted(claims),
         metric_count=len(claims),authority='none'),raw

@@ -126,6 +126,10 @@ def test_li2_financial_owner_succession_rejects_any_unreviewed_dependency_or_dig
     previous=subprocess.check_output(['git','show',BASE+':'+PATH],cwd=ROOT)
     assert hashlib.sha256(previous).hexdigest()==BEFORE
     successor=(ROOT/PATH).read_bytes()
+    from tools.research import groe_li8_owner_evolution as li8
+    if li8.present(ROOT):
+        li8.assert_exact_successor(ROOT)
+        successor=li8.memory_predecessor(successor)
     projection=(ROOT/PROJECTION).read_bytes()
     assert hashlib.sha256(successor).hexdigest()==AFTER
     assert hashlib.sha256(projection).hexdigest()==PROJECTION_SHA256

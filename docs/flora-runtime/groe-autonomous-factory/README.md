@@ -1,0 +1,394 @@
+# Groe Autonomous Twin Factory — whole-portfolio engineering checkpoint
+
+**Status: incomplete / operational HOLD.** This is one continuing factory sprint,
+not a new release or approval request for every enterprise. It supersedes the
+serial single-group worklist as the scale assessment, not the existing protected
+LI-7 writer or source owner. No live state has changed.
+
+## Actual research backlog, 30 December 2026
+
+Immutable research PR #809 checkpoint
+`187fbd9cd45ccec114af5f9e2c52cf483bbfdf79`; inspect data-only blobs, never
+checkout or execute the research branch. 165 observation files, 3,704 distinct
+complete-group IDs; 58 dated runs numbered 2–59, plus earlier Banking material.
+Legacy economic candidate files are additional separate methodological/review
+artifacts, not additional counted observation groups or admitted facts.
+No group, metric/derived interpretation or certification is assumed true.
+
+| Sector | Groups | Independent factual review | Revision review | Hold |
+|---|---:|---:|---:|---:|
+| Banking | 430 | 271 | 10 | 149 |
+| Aviation | 500 | 196 | 2 | 302 |
+| Central Government | 686 | 372 | 8 | 306 |
+| Energy and Utilities | 779 | 407 | 9 | 363 |
+| Technology | 611 | 301 | 4 | 306 |
+| Telecommunications | 698 | 341 | 5 | 352 |
+| Total | 3,704 | 1,888 | 38 | 1,778 |
+
+666 hold for unresolved complete exact-source linkage; 1,112 for mixed or
+unclassified candidate status. An independent review route is not a reviewed
+fact, a source permission, or a certification gap closure. Earlier preliminary
+counts used embedded source metadata alongside manifest metadata; the final
+inventory prefers a run's dedicated manifest and therefore holds more Aviation
+groups. Unknown schemas and duplicate identities are not accepted.
+
+```sh
+python -m tools.research.groe_factory_inventory 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
+```
+
+Queue digest:
+`d0cf2f35678d4cedfa3940e7dde727b2fe0cb868736bb3161f6ecec9e685f492`.
+
+Priority: enterprise new factual coverage, then direct industry evidence, then
+revision review; no certification status inferred from a research label.
+Round-robin across sectors and subjects within each priority, holding complete
+groups rather than accepting selected rows.
+
+## Built and tested here
+
+- Exact checkpoint inventory, schema-aware source linkage, conservative routing,
+  duplicate hold, and fair sector/subject queues.
+- Whole portfolio negative Source preflight against existing owner metadata and
+  strict owned lifecycle without the public release fallback.
+- Independent original-byte and exact field matching, parameterised by
+  independently reviewed semantic rule plans for JSON, CSV and exact PDF rows;
+  matched fields are not signed admission receipts. No researcher can create
+  its own authority by supplying a plan. Unsupported structures, mixed claims
+  and partial groups hold. The verifier is not yet a trusted workflow caller.
+- All-sector native structure/asset comparison and coalesced affected-sector
+  review routing from exact existing native paths. This is read-only, not an
+  industry recomputation engine or a certification/design approval.
+- Existing native benchmark contract unchanged. Isolated native HTTP sweep
+  covers 36 pages (six sectors and six reference enterprises, Landscape,
+  Inside, Forces). 28 have benchmark-style structural primitives; eight
+  Forces pages lack required approved art in Government, Energy, Technology and
+  Telecommunications, at both levels. This is an existing design gap, not
+  evidence of a new regression. The comparison is not a substitute for native
+  browser checks or the approved Lloyds/easyJet contract.
+
+## Exact operational blockers
+
+The reviewed repository contains 40 Banking and 14 Aviation current Source
+metadata records, none with integration_factual_operations. Other four sectors
+are outside the existing Source owner's finite registry and have no overlay.
+The local isolated run finds no effective strict owned revisions. No live
+lifecycle or private canonical lookup was performed. All 1,926 routed factual
+and revision-review groups are blocked at Source preflight. Distinct URL/revision
+exception pairs per sector (not globally deduplicated): Banking 205, Aviation
+207, Government 239, Energy 322, Technology 277, Telecom 312.
+
+The existing independently verified immutable workflow only handles D20-LBG-02;
+the protected automatic promotion owner only admits approved monetary-duration
+facts. Generic field verification above does not change these restrictions.
+Exact live owner/workspace/twin scope, lawful acquisition and cumulative use
+decisions, separately effective staging/canonical permissions, and actual
+production operation trust have not been verified. No blanket grants, guessed
+identity, newly minted Source records, private access, canonical writes or
+schedule changes are included. Research #809 is not merged.
+
+## Remaining sprint exit criteria (one portfolio-wide release)
+
+1. Existing Source owner supplies a reusable, revocable decision process for
+   qualifying exact public source revisions across sectors and operations.
+   Handle exceptions systematically, never treating public availability as
+   retention authority; no per-document owner UI queue as a product feature.
+2. Bind the generic independent verifier to trusted reusable semantic templates
+   and a verified complete-group machine review path. Use exact existing
+   owner-scoped identities and policy bindings. Exercise numerical and
+   qualitative fields across sectors; expand protected append-only admission
+   only under an explicitly reviewed owner evolution. No arbitrary signer or
+   alternate writer. Verify retries and isolation through the existing owner.
+3. Demonstrate actual governed promotion of admissible research across all six
+   sectors, followed by dependency-scoped industry synthesis and native
+   readback. Preserve the existing human approval path for exceptional changes.
+   Fix existing native presentation deficits without changing reference
+   benchmarks. No automatic certification, overwrite or Pipeline mutation.
+4. Full existing release validation plus quantitative end-to-end receipts and
+   one bounded deployment approval, then verified recurring operation. Report
+   aggregates and genuine exceptions, not a request for Rob to approve claims.
+   Keep the hourly research Dot unchanged.
+
+Do not describe the checkpoint as a functioning autonomous promotion factory.
+
+## Continuing implementation — same sprint, same PR
+
+This supersedes the initial 28/36 structural smoke finding, not the accepted
+benchmark contract or the operational HOLD.
+
+- **Portable promotion preparation:** the legacy archive format is now
+  shared by a generic independent whole-group verifier. Verified semantic
+  rules, exact original bytes, exact checkpoint/blob identity, explicit
+  candidate axes (including alternate schemas), and existing scope/axes all
+  bind one packet. No signature or policy offer is produced by this builder.
+  A bounded operator-side cycle can treat multiple independently authorised
+  twins in one pass, isolate held/uncertain deliveries and defer remaining
+  groups without retrying. It does not bypass the existing one-group per
+  policy cadence, new policy setup, or immutable workflow pin. The exact
+  pinned backlog loader resolves 1,888 independent-review candidates to
+  original data blobs (not code checkout).
+- **Real isolated owner-path proof:** a generic issuer sample passes existing
+  content-bound keyless receipt verification, synthetic Source and human
+  owner activation, canonical Evidence/Observation append and exact replay.
+  A six-sector synthetic cycle exercises independent successes, a hold,
+  and an uncertain transport response. These are fixtures, not production
+  industry promotion, source rights, or verified actual private twins.
+- **Reusable Source category worklist:** deduplicates exact pairs across
+  industries, requires independently established category, exact acquisition
+  and cumulative decision references, strict owned revision and the existing
+  ordinary use check. Proposed metadata explicitly has decision_state:
+  proposed; it does not replace a decision or confer any authority.
+- **Nonmonetary factual vocabulary proposal:** finite typed categorical and
+  count predicates are independently matched and converted into paired
+  proposed records, not signed or admitted through the monetary executor.
+  No arbitrary free prose, personal data, unresolved relationships, analysis,
+  overwrites or certification. Extending the protected existing executor,
+  semantic axes, signed operation contract and Source owner requires an exact
+  reviewed successor (no historical hash changes or gate bypass).
+- **Industry recomputation:** comparable, owner-private monetary cohort
+  calculation uses current typed Evidence and effective Models, exact
+  reporting scopes, common basis/period/currency, and explicit reviewed
+  membership. Every resource must be authorised before a private owner view
+  reads it; exact Source state is rechecked. Missing, withdrawn, contradictory,
+  mixed-workspace or incompatible input suppresses the aggregate. Tests across
+  all six sectors prove sum, order-independence and withdrawal holds. No claim
+  of a representative whole industry, public disclosure permission, automatic
+  persistence, or machine-triggered live synthesis.
+- **Native design repair:** restored existing approved sector or enterprise
+  artwork inside the eight Forces reading canvases, preserving existing
+  content and navigation. All 36 native reference pages now meet the same
+  structural smoke predicate; exact Lloyds/easyJet reference contract remains
+  unchanged. This is not visual equivalence or iPad acceptance.
+
+### Remaining operational boundary
+
+The widened preparation/cycle and cohort calculation do not create Source
+rights, a trusted new reviewer pin or standing policy. The current server
+recognises monetary duration facts only, requires a first proof with exact
+scope, and allows only one group per policy per cadence; all historical
+protected files and pins are retained. A single reviewed owner evolution must
+add the finite nonmonetary lane, explicitly bounded multiple groups per
+authorised recurring cycle, and independent Source category coverage across
+all six existing sectors, preserving the human path, exact ACL/Source gates,
+transaction rollback, idempotence, revocation and existing approved policies.
+A separately verified immutable reviewer revision and effective Source/owner
+activation are still necessary. No routine product-owner claim review is
+part of the design. No live mutation or integration schedule change completed.
+
+## Exact owner-approved evolution — LI-8, validation pending
+
+The new candidate **does not replace the historical release gates**. The
+owner expressly approved the bounded code successor in PR #843 on 30 December
+2026, exact reviewed head `b0630d1cd9b18d39f8b252506885158e654633af`,
+tree `917730a9af568b61f28615ab35e5bf99392619ea`, base
+`32b1a385d4ff0006b000ab7bb22c35e9e203e0bf`. This approval only permits
+the exact protected code boundary to undergo fresh validation. The new
+assurance verifier pins the complete approved runtime companion set, rejects
+any changed, missing, executable, symlinked or mixed owner, and reverses
+only the two exact reviewed memory insertions to prove the unchanged LI-2
+predecessor. The existing LI-5 human executor AST proof, original hashes,
+directory change-set contracts and inherited baselines remain intact.
+Historical LI-7 tests still verify immutable prior bytes, not new hashes.
+Nothing here activates a real production identity, Source category or runner.
+
+The proposed v2 path extends the existing transaction and permission chain:
+
+- Explicit new `li8-factual-append-only-v2` policy version and independently
+  bound monetary or structured factual lane in the complete signed review,
+  owner proposal, and Source operation. Old policy offers and stored v1
+  grants retain their numerical-only permissions and single-group cadence.
+- Nine structured predicates: legal entity status, registered company
+  number, employee count, operational sites, aircraft fleet, generation
+  capacity, network premises passed, data centres and count of contract
+  awards. Original source and candidate scalar/semantic match, exact
+  dates, source identity, finite typed value, pair fingerprint, explicit
+  owner-approved semantic axes and exact model projection required.
+  No PII, free prose, hypotheses, contradictions, unresolved legacy overlap,
+  forecast, relationships, mixed-lane partial selection or certification.
+- Up to ten distinct groups in a 10-minute cycle within the explicitly
+  accepted policy cadence and cap. Persist group consumption before
+  minting the ephemeral credential. Replay, crash or HOLD cannot replenish
+  the budget; an uncertain response ends client attempts for that policy.
+  First proof plus replay, existing pause/revoke and exact Source/ACL checks
+  remain mandatory. A separate explicitly approved factual lane can coexist
+  with an existing monetary policy in the same twin, never two active
+  policies for the same lane.
+- Independently effective structured Source use requires
+  `integration_structured_factual_operations`, exact original revision,
+  separate acquisition and cumulative review, the existing ordinary
+  factual-use baseline, and both staging and canonical retention use.
+  Monetary permission is never positive structured-use authority.
+  Fixed read-only v2 Source-owner paths cover Banking, Aviation, Government,
+  Utilities/Energy, Technology and Telecommunications. Missing records,
+  duplicate identities, negative or ambiguous metadata hold. No new
+  metadata records, source registry/lifecycle changes or effective
+  rights are introduced. Four sector overlays still do not exist in the
+  inspected checkout; neither existing overlay grants the required
+  integration operations. No actual six-sector activation may be claimed.
+- The existing Blueprint promotion, planning and lifecycle owners, human
+  approval sequence, transaction journal and attestation identity pin
+  remain unchanged. The new projection type validates its exact typed
+  Evidence and current Source dependency before using shared model memory.
+  The test run uses temporary synthetic scopes, Source documents and signed
+  GitHub identity; no private production access or service activation.
+- The existing independent review workflow is **not** an automatic v2
+  reviewer. A reviewed immutable successor must bind portable whole-group
+  semantic plans and multiple independent groups, and a separately
+  verified trust setup must pin that successor. Neither workflow schedule
+  nor live trust pins have been changed. Industry cohort calculations and
+  native QA remain as previously implemented; no machine-triggered live
+  industry projection is yet proven.
+
+**Release HOLD:** the exact protected successor has owner approval only;
+fresh validation, revised independent reviewer, effective owner-scoped
+Source decisions and existing verified production activation must still pass
+the sprint exit criteria. Keep the hourly research
+Dot unchanged. No intermediate release or routine owner claim reviews.
+
+## Portfolio reviewer successor — manual, not production-enabled
+
+The portable reviewer now has an independently provisioned catalogue of
+exact owner policy, semantic selector, original source revision, publication
+and retrieval context; a candidate can only select a unique matching binding.
+It verifies every member of a closed, complete factual group before preparing
+an existing delivery envelope. Whole-group source dependencies, value and
+scope/date/basis/unit, finite monetary or structured lanes, exact blob and
+checkpoint are retained. Unknown or mixed schemas stay held. Original HTTPS
+reads are restricted to catalogue URLs, pinned public IPs and TLS host
+verification; no redirect, proxy or candidate-provided credential. The
+existing server still owns Source use, identity, admission and receipt.
+Window selection bounds expensive reads to ten selected complete groups,
+retains fair sector ordering, and does not grant authority. No durable
+cross-run reconciliation or automatic dispatch is claimed.
+
+The immutable reusable workflow has an opt-in portfolio mode. The original
+Lloyds-only immutable workflow remains available. The portfolio mode is dry
+by default; without a trusted catalogue it returns only inventory counts.
+An expressly selected proposal mode may deliver only the independently
+designated proof digest for each policy; it cannot activate it. Delivery
+mode requires separately approved effective live trust, identity and Source
+operations. No private IDs or credentials are stored here. The catalogue is
+a trusted operator secret, not a research document; a scalable managed
+catalogue and receipt/dispatch arrangement must be provisioned before
+recurring production use. GitHub secret size limits constrain this initial
+manual transport; do not put real private catalogue data into Git.
+
+**Measured checkpoint limitation:** the exact research checkpoint has 3,704
+groups across six sectors, of which 1,888 have independent-review routing
+(271 Banking, 196 Aviation, 372 Government, 407 Energy, 301 Technology,
+341 Telecommunications). None of these 1,888 currently use the closed
+portfolio factual-group row contract. Many contain narrative, multiple
+measure shapes, or related assertions. No retroactive splitting or
+rewriting of research, no inferred Source authority. To process existing
+rich research, an independently governed complete-group normalisation or
+review plan is still required. Future research may emit the closed contract
+(`id`, `enterprise`, `classification`, `novelty`, `metrics`,
+`source_refs`; metric rows contain exact `metric`, `scope`, `period`,
+`basis`, `unit`, `value`; source references resolve to exact revision
+manifest entries with locator). Do not change the existing hourly research
+Dot or merge #809 as part of this candidate.
+
+The six-sector test exercises catalogue matching, whole-group hold, exact
+original bytes, bounded windows, dry review and confirmed delivery result;
+a real isolated signed test exercises the existing protected owner proposal,
+activation, append and replay with synthetic Source authority. No live
+writes, Source changes, trust pin, schedule, production release, or
+automatic industry projection have occurred. The previously reviewed LI-8
+protected owner remains byte-for-byte unchanged.
+
+## Lossless legacy backlog normalisation — complete-group review
+
+The previous closed candidate format does not describe the existing Dot
+research. The new review docket is an immutable, lossless pointer/field-digest
+map of each original group, exact Git blob, source revision dependencies and
+all explicit measurement positions (including comparisons and compounds).
+No row is rewritten or split. Review order retains enterprise/industry/
+refresh priority and fair sector/subject rotation. The reverse index batches
+work by exact original revision without duplicate group admission.
+
+Measured on checkpoint `187fbd9cd45ccec114af5f9e2c52cf483bbfdf79`:
+
+| Sector | Complete review dockets | Candidate measurement positions | Identifiable scalar/axis positions |
+| --- | ---: | ---: | ---: |
+| Banking | 271 | 2,724 | 2,502 |
+| Aviation | 196 | 1,504 | 1,504 |
+| Government | 372 | 3,254 | 3,162 |
+| Energy | 407 | 2,849 | 2,365 |
+| Technology | 301 | 1,387 | 1,168 |
+| Telecommunications | 341 | 1,532 | 1,512 |
+| Total | 1,888 | 13,250 | 12,213 |
+
+There are 1,529 distinct exact source-revision pairs and 3,340 group/source
+dependency edges. The 12,213 positions are candidate scalar values with
+locatable axes, not independently verified or admitted facts. Every one of
+the 1,888 dockets contains substantive narrative or other non-measure
+fields. 448 have no explicit typed measure and 146 exceed the existing
+20-atom group cap (these counts overlap with other blockers). Rich
+relationships, ranges, comparisons, forward-looking, compound and uncovered
+claims remain held, not converted to monetary or typed facts.
+
+The opt-in v2 independent catalogue can now bind a **complete rich original
+group** to the existing reviewer rather than require the legacy research to
+be modified. For every covered group, it must contain independently
+established exact group and docket digests, unique original source selectors
+and semantic review reference, all permitted atom pointers and raw axes,
+and a field-by-field coverage assertion. Every substantive field and caveat
+must be independently judged fully represented by the complete atom set;
+every explicit measurement position must be included. Source/ref and routing
+fields confer no rights. A candidate cannot label its own narrative metadata,
+approve its own mapping, or supply a private policy. Missing coverage, changed
+digest, extra measure or unknown measurement schema holds the whole group.
+The verifier matches all source bytes and contextual axes; field label aliases
+must be independently reviewed source labels, period aliases must be verified
+original context, and scope, basis and unit stay exact. Existing closed v1
+group checks continue unchanged. The existing signed packet binds the
+original group digest and blob, not the docket's derived view.
+
+This coverage assertion is a trusted **independent semantic review result**,
+not a deterministic proof that arbitrary prose entails a list of atoms.
+The actual independent semantic review producer and scalable separately
+authenticated catalogue provisioning still have to be established; a
+research-authored coverage assertion cannot be promoted as trusted. None
+of these live public/owner Source decisions, credentials or reviews are
+created by this commit. Dry mode provides only aggregate docket results with
+no catalogue. Six-sector synthetic rich-group tests and a real isolated
+signed owner-engine first proof/replay pass; the measured real backlog is
+docketed but zero real groups have been promoted. No protected runtime,
+native layout/artwork, Source record, research Dot, schedule or live service
+changes are made. Keep #843 draft until actual verified catalogue, effective
+Source authority, live trust and recurring readback are proved.
+
+## Release-triggered workload identity proof (no personal login)
+
+All 18 hosted workflows passed on the preceding exact draft head
+`e6a97816ebb6b0a6c93170ff84aad8f95d431de8`. The existing main-branch manual
+dispatch has never run; the GitHub connector does not expose workflow dispatch.
+The Render connector can directly merge environment-variable settings without
+asking the owner to sign in, but the four trust keys are absent from the
+service's direct configuration. The separate Source-authority revision,
+effective Source operations, exact private scope and independent semantic
+catalogue remain unestablished. Do not save partial or guessed configuration.
+
+A release-triggered **proof-only** job now runs on a main-branch push that
+changes the controlled workflow files. It is a separate job in the exact
+immutable reusable reviewer, uses no input secrets or research data, and
+cannot execute either delivery path. It verifies a fresh actual GitHub issuer
+RS256 signature over a dedicated proof-only audience bound to exact
+repository/owner, caller, immutable reviewer SHA, main commit, event, hosted
+runner, run ID and attempt. The receipt contains only the observed nonsecret
+claims (including the actual subject); no JWT, archive, private scope,
+Source grant, live endpoint call or mutation occurs. The existing protected
+production verifier still rejects push and proof-only audiences. Therefore
+this demonstrates the actual **push** identity only, not the subject of a
+different trigger or a live Groe handshake. The existing manual delivery
+path and pins remain unchanged apart from the reviewed opt-in reviewer
+revision; no new schedule or production access is enabled.
+
+After exact release approval, inspect the GitHub receipt for the actual
+main commit and reviewer revision. An independently verified Source-owner
+authority and exact authorized private policy must be established before
+setting any complete production trust configuration through Render. A
+separately approved authenticated recurring trigger must satisfy a verified
+event binding; do not reuse a push-only receipt as proof of a scheduled or
+manual event. The current proof is a necessary operational step, not an
+assertion of live promotion. Preserve the Research Pilot and never merge
+research #809.

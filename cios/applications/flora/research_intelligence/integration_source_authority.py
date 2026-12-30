@@ -40,13 +40,28 @@ def resolve(review, purpose, required, deps, authority_pin):
     function binds the effective decision to that particular reviewed payload.
     """
     from .. import integration_delivery as d
-    purpose_map={d.STAGE_PURPOSE:d.STAGE_USES,d.CANONICAL_PURPOSE:d.CANONICAL_USES}
+    purpose_map={p:d.source_uses(review,p) for p in (d.STAGE_PURPOSE,d.CANONICAL_PURPOSE)}
     require(purpose in purpose_map and frozenset(required)==purpose_map[purpose]
             and deps==d._pairs(review['dependencies']) and authority_pin==att.configured().source_pin)
     now=datetime.now(timezone.utc)
     current=source_lifecycle.current_revisions()
     require(all({r for u,r in current if u==url}=={rev} for url,rev in deps))
+    # Fixed Source-owner snapshot boundaries. Missing sectors do not become
+    # permissions; the helper reads no caller-controlled path or registry.
+    from . import model
+    from pathlib import Path
+    import json
     owned=[(domain,record) for domain in ('banking','aviation') for record in source_import.current_source_records(domain)]
+    for domain in (('government','utilities','technology','telecommunications') if 'fact_lane' in review else ()):
+        relative=Path('enterprise-knowledge')/domain/'research-model'/'Assessment-Overlay.json'
+        path=model.REPO/relative
+        require(not any((model.REPO/Path(*relative.parts[:i])).is_symlink() for i in range(1,len(relative.parts)+1)))
+        if not path.exists():
+            continue
+        require(path.is_file() and path.stat().st_size<=source_import.LIMIT)
+        records=json.loads(path.read_text())['sources']
+        require(isinstance(records,list) and all(isinstance(x,dict) for x in records))
+        owned.extend((domain,x) for x in records)
     decisions=[]; starts=[]; ends=[]; authority_refs=set()
     for url,revision in sorted(deps):
         found=[(domain,record) for domain,record in owned if record.get('url')==url]
@@ -54,7 +69,11 @@ def resolve(review, purpose, required, deps, authority_pin):
         domain,record=found[0]
         # Preserve existing Source owner gates, including negative metadata
         # and ordinary-use method. No record may expand rights by silence.
-        source_import.document_use_allowed(record,domain)
+        if domain in ('banking','aviation'):
+            source_import.document_use_allowed(record,domain)
+        else:
+            require(not source_import.working_restricted(record) and not record.get('restrictions')
+                    and record.get('verification') not in ('unverified','rejected','denied'))
         require(record.get('verification')=='primary_retrieved' and record.get('retrieval_url')==url
                 and record.get('document_identity',{}).get('url')==url
                 and record.get('rights',{}).get('basis')=='ordinary_public_factual_analysis'
@@ -63,7 +82,8 @@ def resolve(review, purpose, required, deps, authority_pin):
             if 'bulk_collection' in exception['operations']:
                 require(not (exception.get('applicable') is True or exception.get('concrete_restriction') is True
                     or exception.get('status') in {'restricted','prohibited','revoked','denied'}))
-        operation=record.get('integration_factual_operations')
+        operation=record.get('integration_structured_factual_operations' if d.lane(review)=='structured'
+                             else 'integration_factual_operations')
         _keys(operation,('authority_revision','original_sha256','lawful_acquisition_reference',
                          'cumulative_review_reference','operations','exceptions'))
         require(operation['authority_revision']==authority_pin and operation['original_sha256']==revision
@@ -76,7 +96,7 @@ def resolve(review, purpose, required, deps, authority_pin):
                         'retained_form','permitted_uses','valid_from','valid_until','exceptions'))
         require(_id(category['category_id']) and _id(category['authority_reference'])
                 and category['decision_state']=='approved' and category['purpose']==purpose
-                and category['audience']==d.AUDIENCE and category['retained_form']==d.RETAINED_FORM
+                and category['audience']==d.AUDIENCE and category['retained_form']==d.retained_form(review)
                 and isinstance(category['permitted_uses'],list)
                 and len(category['permitted_uses'])==len(required) and frozenset(category['permitted_uses'])==required
                 and category['exceptions']==[])
@@ -95,6 +115,6 @@ def resolve(review, purpose, required, deps, authority_pin):
     # permission. Actual category digests and owner decision references bind.
     return dict(schema=d.SCHEMA,issuer_role='source',kind='effective_source_operation',
         issued_at=start.isoformat().replace('+00:00','Z'),expires_at=end.isoformat().replace('+00:00','Z'),
-        **{k:review[k] for k in d._BIND_FIELDS},purpose=purpose,audience=d.AUDIENCE,
-        retained_form=d.RETAINED_FORM,complete_group=True,decisions=decisions,
+        **{k:review[k] for k in d.binding_fields(review)},purpose=purpose,audience=d.AUDIENCE,
+        retained_form=d.retained_form(review),complete_group=True,decisions=decisions,
         authority_reference=next(iter(authority_refs)))

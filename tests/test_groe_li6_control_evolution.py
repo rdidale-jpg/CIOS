@@ -21,7 +21,7 @@ def test_prior_signed_delivery_and_new_control_cannot_mix(tmp_path):
     previous=subprocess.check_output(['git','show','63edd9e9efbd774aec7d80e8d0930b3ee3d41e89:'+PATH],cwd=ROOT)
     assert hashlib.sha256(previous).hexdigest()==BEFORE
     for path in {PATH,*CURRENT_COMPANIONS,*KEYLESS_DELIVERY_COMPANIONS}:
-        f=tmp_path/path; f.parent.mkdir(parents=True,exist_ok=True); f.write_bytes((ROOT/path).read_bytes())
+        f=tmp_path/path; f.parent.mkdir(parents=True,exist_ok=True); f.write_bytes(subprocess.check_output(['git','show','32b1a385d4ff0006b000ab7bb22c35e9e203e0bf:'+path],cwd=ROOT))
     assert_owner_compatible(tmp_path,PATH,previous)
     # Exact LI-7 cannot be mixed with the older native pair or incomplete modules.
     predecessor_sha='e86fbf2859a70aacd4e883510f0c36b15d5a4292'

@@ -18,6 +18,7 @@ import time
 from ..access import CANONICAL_OWNER_ROLES
 from ..enterprise_canvas.access import EnterpriseCanvasAccessRepository
 from ..memory.claim_reconciliation import claim_key, source_key
+from ..memory import structured_facts as facts
 from ..memory.models import stable_observation_fingerprint, stable_observation_id
 from ..memory.repository import EvidenceRepository, ObservationRepository, EnterpriseModelRepository
 from ..memory.twin_inventory import _slice_for_authorized_record, fingerprints
@@ -42,6 +43,7 @@ MAX_PACKET_BYTES=262144
 EVIDENCE_FIELDS=frozenset({'evidence_id','enterprise_id','source_url','page_range','publication_date','retrieval_date',
     'supported_claim','scope','enterprise_scope','accounting_basis','period','state','metric_identity','currency',
     'display_value','reported_amount','reported_scale','normalised_amount','affected_attribute','dot_lineage','document_revisions'})
+STRUCTURED_FIELDS=(EVIDENCE_FIELDS-{'accounting_basis','metric_identity','currency','display_value','reported_amount','reported_scale','normalised_amount'}) | {'fact_identity','fact_kind','fact_value','unit','basis'}
 OBSERVATION_FIELDS=frozenset({'observation_id','observation_fingerprint','enterprise_id','observation_type','atomic_statement',
     'observation_date','collection_date','affected_attribute','supporting_evidence_ids','scope','effective_period','confidence','human_provenance'})
 DENIED='Automatic admission authority unavailable'
@@ -95,7 +97,7 @@ def _resolve_existing_source_admission(batch_sha,dependencies,claim_fingerprints
     return source_admission(batch_sha,dependencies,claim_fingerprints,record)
 
 
-def _source_decision(batch_sha,deps,claims,record):
+def _source_decision(batch_sha,deps,claims,record,structured=False):
     revisions=current_revisions()
     if not deps or any({r for u,r in revisions if u==url}!={rev} for url,rev in deps):
         raise AdmissionHold('hold_exact_owned_source_revision')
@@ -104,7 +106,7 @@ def _source_decision(batch_sha,deps,claims,record):
         or proof.dependencies!=frozenset(deps) or proof.claim_fingerprints!=frozenset(claims)
         or (proof.owner_id,proof.workspace_id,proof.enterprise_id)!=(record.owner_account,record.workspace_id,record.enterprise_id)
         or proof.complete_group is not True or proof.purpose!='owner_scoped_canonical_factual_admission'
-        or not REQUIRED_USES<=proof.permitted_uses or not HEX.fullmatch(proof.decision_revision)
+        or not (frozenset({'processing','structured_factual_reuse','canonical_factual_retention'}) if structured else REQUIRED_USES)<=proof.permitted_uses or not HEX.fullmatch(proof.decision_revision)
         or proof.expires_at.tzinfo is None or proof.expires_at<=datetime.now(timezone.utc)):
         raise AdmissionHold('hold_source_canonical_operation_or_complete_group')
     return proof
@@ -121,7 +123,7 @@ def _authority(db, credential):
     rows=db.execute('SELECT * FROM integration_promotion_policies WHERE credential_hash=?',(h,)).fetchall()
     if len(rows)!=1: raise PermissionError(DENIED)
     g=rows[0];now=time.time()
-    if (g['active']!=1 or g['operation']!=OPERATION or g['policy_version']!=POLICY
+    if (g['active']!=1 or g['operation']!=OPERATION or g['policy_version'] not in (POLICY,facts.POLICY)
         or any(not _id(g[k]) for k in ('policy_id','actor_id','owner_id','workspace_id','enterprise_id'))
         or db.execute('SELECT 1 FROM principals WHERE user_id=?',(g['actor_id'],)).fetchone()
         or not math.isfinite(g['not_before']) or not math.isfinite(g['expires'])
@@ -150,12 +152,12 @@ def _authority(db, credential):
     return g,r,{tuple(a) for a in axes}
 
 
-def _packet(package,rows,record,axes,max_atoms):
+def _packet(package,rows,record,axes,max_atoms,policy_version=POLICY):
     """Typed paired facts only. Entire staged batch either qualifies or holds."""
     if (not rows or len(rows)>2*max_atoms or len(rows)%2 or package.identity.enterprise_id!=record.enterprise_id
         or package.workspace_id!=record.workspace_id):
         raise AdmissionHold('hold_package_scope_or_batch_size')
-    evidence={};obs=[];deps=set();groups=set();claims=set();keys=set();attrs=set()
+    evidence={};obs=[];deps=set();groups=set();claims=set();keys=set();attrs=set();lanes=set()
     for row in rows:
         if (row.get('validation_status')!='accepted' or row.get('validation_findings')
             or row.get('source_package_ref')!=package.package_ref or row.get('source_package_sha256')!=package.package_sha256
@@ -169,13 +171,21 @@ def _packet(package,rows,record,axes,max_atoms):
         if p.get('contradiction_state','none')!='none' or p.get('lifecycle_state','accepted')!='accepted':
             raise AdmissionHold('hold_noncurrent_or_disputed_candidate')
         if cls=='evidence' and row.get('truth_class')=='evidence_backed':
-            if set(p)-EVIDENCE_FIELDS or p.get('scope')!=p.get('enterprise_scope'):
-                raise AdmissionHold('hold_unsupported_evidence_fields')
-            k,amount=claim_key(p);fingerprints(p)
+            structured='fact_identity' in p
+            lanes.add('structured' if structured else 'monetary')
+            if structured:
+                if policy_version!=facts.POLICY or set(p)-STRUCTURED_FIELDS:
+                    raise AdmissionHold('hold_unsupported_structured_fields_or_policy')
+                k=facts.validate(p)
+                start,end=k[4].split('/')[0],k[4].split('/')[-1]
+            else:
+                if set(p)-EVIDENCE_FIELDS or p.get('scope')!=p.get('enterprise_scope'):
+                    raise AdmissionHold('hold_unsupported_evidence_fields')
+                k,amount=claim_key(p);fingerprints(p)
+                start,end=k[4].split('/')
+                if p.get('reported_scale')!='million' or Decimal(str(p.get('reported_amount')))*1000000!=amount:
+                    raise AdmissionHold('hold_inconsistent_reported_amount')
             axis=(k[1],k[2],k[3],k[5],k[6])
-            start,end=k[4].split('/')
-            if p.get('reported_scale')!='million' or Decimal(str(p.get('reported_amount')))*1000000!=amount:
-                raise AdmissionHold('hold_inconsistent_reported_amount')
             if k[5]!='actual' or axis not in axes or date.fromisoformat(end)>date.today() or not source_key(p):
                 raise AdmissionHold('hold_semantic_axes_or_reported_state')
             lineage=p.get('dot_lineage',{})
@@ -193,7 +203,8 @@ def _packet(package,rows,record,axes,max_atoms):
                 deps.add((dep['url'],dep['sha256']))
             eid=p.get('evidence_id');attr=p.get('affected_attribute')
             if (not _id(eid) or eid!=row['original_source_id'] or eid in evidence or k in keys or attr in attrs
-                or attr!=f'financial_performance.metrics.{k[2]}.{start}_to_{end}.actual'):
+                or (structured and any(facts.overlaps(k,existing) for existing in keys))
+                or (not structured and attr!=f'financial_performance.metrics.{k[2]}.{start}_to_{end}.actual')):
                 raise AdmissionHold('hold_duplicate_identity_or_attribute')
             evidence[eid]=p;keys.add(k);attrs.add(attr);claims.add(_hash(p))
         elif cls=='observation' and row.get('truth_class')=='observed':
@@ -201,7 +212,7 @@ def _packet(package,rows,record,axes,max_atoms):
                 raise AdmissionHold('hold_unsupported_observation_fields')
             obs.append((row,p))
         else: raise AdmissionHold('hold_unsupported_record_or_truth_class')
-    if len(groups)!=1 or len(evidence)!=len(obs):
+    if len(groups)!=1 or len(lanes)!=1 or len(evidence)!=len(obs):
         raise AdmissionHold('hold_incomplete_or_mixed_research_group')
     seen=set();oids=set()
     for row,p in obs:
@@ -209,9 +220,11 @@ def _packet(package,rows,record,axes,max_atoms):
         if not isinstance(refs,list) or len(refs)!=1 or refs[0] not in evidence or refs[0] in seen:
             raise AdmissionHold('hold_unpaired_observation')
         e=evidence[refs[0]];seen.add(refs[0])
-        fp=stable_observation_fingerprint(record.enterprise_id,'financial_metric_reported',e['supported_claim'],e['affected_attribute'],e['period'].split('/')[1])
-        if (p.get('observation_type')!='financial_metric_reported' or p.get('atomic_statement')!=e['supported_claim']
-            or p.get('affected_attribute')!=e['affected_attribute'] or p.get('observation_date')!=e['period'].split('/')[1]
+        typ=facts.OBSERVATION_TYPE if 'fact_identity' in e else 'financial_metric_reported'
+        end=e['period'].split('/')[-1]
+        fp=stable_observation_fingerprint(record.enterprise_id,typ,e['supported_claim'],e['affected_attribute'],end)
+        if (p.get('observation_type')!=typ or p.get('atomic_statement')!=e['supported_claim']
+            or p.get('affected_attribute')!=e['affected_attribute'] or p.get('observation_date')!=end
             or p.get('scope')!=e['enterprise_scope'] or p.get('effective_period')!=e['period']
             or p.get('observation_fingerprint')!=fp or p.get('observation_id')!=stable_observation_id(fp)
             or p['observation_id']!=row['original_source_id'] or p['observation_id'] in oids
@@ -241,14 +254,30 @@ def _novelty(record,evidence,oids,keys,attrs):
         or {o.observation_id for o in own_obs}!={o.observation_id for o in obs}
         or set(model.attributes)&attrs or any(o.affected_attribute in attrs for o in own_obs)):
         raise AdmissionHold('hold_incomplete_or_existing_owner_attribute')
+    structured=all('fact_identity' in e for e in evidence.values())
+    predicates={k[2] for k in keys}
     for e in own_rows:
-        try: k,_=claim_key(e)
+        try:
+            k,_=facts.key(e) if 'fact_identity' in e else claim_key(e)
         except (ValueError,TypeError,KeyError,ArithmeticError):
-            if not e.get('affected_attribute') or e.get('affected_attribute') in attrs or e.get('metric_identity') in {k[2] for k in keys}:
+            # A legacy untyped statement may refer to any overlapping factual
+            # predicate. Never infer novelty from a missing typed identifier.
+            if (not e.get('affected_attribute') or e.get('affected_attribute') in attrs
+                or e.get('metric_identity') in predicates or e.get('fact_identity') in predicates
+                or (structured and facts.ambiguous_legacy(e.get('affected_attribute'),e.get('supported_claim'),predicates))):
                 raise AdmissionHold('hold_untyped_possible_canonical_match')
             continue
-        if k in keys or any(k[2]==c[2] and k[4]==c[4] for c in keys):
+        if k in keys or any((facts.overlaps(k,c) if structured else k[2]==c[2] and k[4]==c[4]) for c in keys):
             raise AdmissionHold('hold_duplicate_conflict_or_ambiguous_accounting_scope')
+    if structured:
+        if any(not a.startswith(facts.ATTRIBUTE_PREFIX) and facts.ambiguous_legacy(a,model.attributes[a].current_value,predicates)
+               for a in model.attributes):
+            raise AdmissionHold('hold_untyped_possible_canonical_match')
+        # Legacy identity/operation statements not encoded in the new vocabulary
+        # are ambiguous where the model/observation names touch the same fact.
+        for o in own_obs:
+            if not o.affected_attribute.startswith(facts.ATTRIBUTE_PREFIX) and facts.ambiguous_legacy(o.affected_attribute,o.atomic_statement,predicates):
+                raise AdmissionHold('hold_untyped_possible_canonical_match')
 
 
 def require_active_policy_execution(run_id,a,plan,package,actor,*,after_write=False):
@@ -262,8 +291,9 @@ def require_active_policy_execution(run_id,a,plan,package,actor,*,after_write=Fa
         or a.approval_kind!='standing_factual_policy' or _fp(plan)!=a.plan_fingerprint
         or any(e['effect_type']!='create' or e['record_class'] not in {'evidence','observation'} for e in plan['effects'])):
         raise BlueprintPromotionError(DENIED)
-    batch,deps,claims,_,_,_,_=packet
-    if _source_decision(batch,deps,claims,r)!=proof:
+    batch,deps,claims,evidence,_,_,_=packet
+    structured=all('fact_identity' in e for e in evidence.values())
+    if _source_decision(batch,deps,claims,r,structured)!=proof:
         raise AdmissionHold('hold_source_decision_changed')
     if not after_write: _novelty(record,*packet[3:])
     else:
@@ -274,7 +304,7 @@ def require_active_policy_execution(run_id,a,plan,package,actor,*,after_write=Fa
             raise AdmissionHold('hold_unexpected_model_change')
         for e in evidence.values():
             attr=model.attributes[e['affected_attribute']]
-            if (Decimal(str(attr.current_value))!=Decimal(str(e['normalised_amount']))
+            if ((attr.current_value!=e['supported_claim'] if structured else Decimal(str(attr.current_value))!=Decimal(str(e['normalised_amount'])))
                     or not set(attr.observation_ids)<=oids or set(attr.evidence_ids)!={e['evidence_id']}):
                 raise AdmissionHold('hold_projection_readback')
         if any(not ObservationRepository().get(oid) for oid in oids):
@@ -298,7 +328,7 @@ def run_standing_admission(credential,import_run_id):
             if len(packages)!=1: raise PermissionError(DENIED)
             package=packages[0]
             rows=service.staging.list_candidates(import_run_id)
-            packet=_packet(package,rows,r,axes,g['max_atoms'])
+            packet=_packet(package,rows,r,axes,g['max_atoms'],g['policy_version'])
             batch,deps,claims,*_=packet
             # Exact successful batch replay, still scoped to the active grant.
             receipt=db.execute('SELECT batch_sha256,result FROM integration_promotion_receipts WHERE policy_id=? AND import_run_id=?',(g['policy_id'],import_run_id)).fetchone()
@@ -310,7 +340,7 @@ def run_standing_admission(credential,import_run_id):
             # Preserve exact original immutable archive hash.
             if sha256_bytes(data_path(package.archive_path).read_bytes())!=package.package_sha256:
                 raise AdmissionHold('hold_package_checksum')
-            proof=_source_decision(batch,deps,claims,r)
+            proof=_source_decision(batch,deps,claims,r,all('fact_identity' in e for e in packet[3].values()))
             _novelty(r,*packet[3:])
             if service.reviews.latest_by_candidate(import_run_id) or service.mappings.list(import_run_id):
                 raise AdmissionHold('hold_existing_review_or_mapping')

@@ -67,6 +67,10 @@ def verify_proposal(before,after):
 def assert_promotion_owner_evolution(root,path,expected):
     assert path==PATH,'Unknown LI-5 protected owner'
     verify_proposal(expected,(root/path).read_bytes())
+    from . import groe_li8_owner_evolution as li8
+    if li8.present(root):
+        li8.assert_exact_successor(root)
+        return
     current=sha256((root/AUTOMATIC).read_bytes()).hexdigest()
     if current==COMPANIONS[AUTOMATIC]:
         accepted=COMPANIONS
@@ -167,7 +171,13 @@ def _verify_directory_successor(root,changes,read_before):
     for path,expected_sha in DIRECTORY_BEFORE.items():
         assert sha256(read_before(path)).hexdigest()==expected_sha,'Unreviewed historical directory owner: '+path
     current=sha256((root/AUTOMATIC).read_bytes()).hexdigest()
-    expected=DIRECTORY_AFTER if current==COMPANIONS[AUTOMATIC] else CURRENT_DIRECTORY_AFTER
+    from . import groe_li8_owner_evolution as li8
+    if li8.present(root):
+        # Same historical protected change set, exact approved successor
+        # bytes. The original directory/companion proof stays intact.
+        expected={path:li8.PINS[path] for path in DIRECTORY_AFTER}
+    else:
+        expected=DIRECTORY_AFTER if current==COMPANIONS[AUTOMATIC] else CURRENT_DIRECTORY_AFTER
     for path,expected_sha in expected.items():
         target=root/path
         assert target.is_file() and not target.is_symlink() and not target.stat().st_mode&0o111, 'Unreviewed LI-5 file type/mode: '+path

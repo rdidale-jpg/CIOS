@@ -106,10 +106,11 @@ def _policy(db, policy_id):
     return result
 
 
-def _offer_axes(axes):
+def _offer_axes(axes,policy_version=auto.POLICY,lane=None):
     _require(isinstance(axes,list) and 1<=len(axes)<=100)
     _require(all(isinstance(a,list) and len(a)==5 and all(isinstance(v,str) and 0<len(v)<=300 and '*' not in v for v in a)
-                 and a[3]=='actual' and a[4] in ('GBP','USD','EUR') for a in axes))
+                 and auto.facts.allowed_axis(a,policy_version)
+                 and (lane is None or (a[4] in ('GBP','USD','EUR'))==(lane=='monetary')) for a in axes))
     _require(len({tuple(a) for a in axes})==len(axes))
     return axes
 
@@ -129,8 +130,8 @@ def _decode(value, maximum):
 
 def _category_binding(directory,name,review,deps):
     """Both independent signed decisions are required before pending review."""
-    staging,stage,stage_until=delivery.source_receipt(directory,review,name,delivery.STAGE_PURPOSE,delivery.STAGE_USES,deps)
-    canonical_source,canon,canon_until=delivery.source_receipt(directory,review,name,delivery.CANONICAL_PURPOSE,delivery.CANONICAL_USES,deps)
+    staging,stage,stage_until=delivery.source_receipt(directory,review,name,delivery.STAGE_PURPOSE,delivery.source_uses(review,delivery.STAGE_PURPOSE),deps)
+    canonical_source,canon,canon_until=delivery.source_receipt(directory,review,name,delivery.CANONICAL_PURPOSE,delivery.source_uses(review,delivery.CANONICAL_PURPOSE),deps)
     categories={}
     for label,p in (('staging',staging),('canonical',canonical_source)):
         categories[label]=[list(v) for v in sorted({(d['category_id'],d['category_decision_revision']) for d in p['decisions']})]
@@ -203,7 +204,12 @@ def _verified_bundle(raw):
                 _require(len(data)<=delivery.MAX_RECEIPT_BYTES)
                 _privfile(directory,'offer.json',data)
                 offer,offer_until=delivery._signed(directory,'offer.json','review')
-                delivery._keys(offer,OFFER_FIELDS)
+                new='fact_lane' in reviewed
+                delivery._keys(offer,OFFER_FIELDS | ({'policy_version','max_groups_per_cycle','fact_lane'} if new else set()))
+                if new:
+                    _require(offer['policy_version']==auto.facts.POLICY and offer['fact_lane']==delivery.lane(reviewed)
+                             and type(offer['max_groups_per_cycle']) is int
+                             and 1<=offer['max_groups_per_cycle']<=auto.facts.MAX_GROUPS)
                 _require(offer['kind']=='standing_policy_offer' and offer['scope']==scope and
                          offer['policy_id']==reviewed['policy_id'] and
                          offer['complete_group_sha256']==reviewed['group_sha256'] and
@@ -212,7 +218,7 @@ def _verified_bundle(raw):
                          offer['repository']==delivery.REPO and offer['repository_id']==delivery.REPO_ID and
                          offer['research_pr']==delivery.RESEARCH_PR and type(offer['max_atoms']) is int and
                          len(claims)<=offer['max_atoms']<=auto.MAX_ATOMS)
-                _offer_axes(offer['allowed_axes'])
+                _offer_axes(offer['allowed_axes'],offer.get('policy_version',auto.POLICY),offer.get('fact_lane'))
                 now=datetime.now(timezone.utc)
                 end=delivery._time(offer['valid_until'])
                 _require(now<end and (end-now).total_seconds()<=auto.MAX_SECONDS)
@@ -226,7 +232,9 @@ def _verified_bundle(raw):
 
 def _group(b):
     p=b['review']
-    return digest(canonical([p[k] for k in ('checkpoint','group_id','group_sha256','archive_sha256','scope','dependencies','claim_fingerprints')]))
+    parts=[p[k] for k in ('checkpoint','group_id','group_sha256','archive_sha256','scope','dependencies','claim_fingerprints')]
+    if 'fact_lane' in p: parts.append(p['fact_lane'])
+    return digest(canonical(parts))
 
 
 def _proposal(b):
@@ -237,10 +245,13 @@ def _proposal(b):
         pins=b['pins'],categories=b['categories'],dependencies=[list(x) for x in b['deps']],group=_group(b),
         review_reference=o['review_reference'],offer_digest=delivery._digest(o),
         review_digest=delivery._digest(p),source_digests=b['source_digests'],priority=b['queue']['priority'])
+    if 'policy_version' in o:
+        record.update(policy_version=o['policy_version'],fact_lane=o['fact_lane'],
+                      max_groups_per_cycle=o['max_groups_per_cycle'])
     if b.get('keyless'):
         # Private existing policy store only; needed to re-read the exact
         # Source decision at human activation, even if no new machine POST.
-        record['source_binding']={k:p[k] for k in delivery._BIND_FIELDS|{'issued_at','expires_at'}}
+        record['source_binding']={k:p[k] for k in delivery.binding_fields(p)|{'issued_at','expires_at'}}
     return record | {'plan_digest':digest(canonical(record))}
 
 
@@ -254,11 +265,13 @@ def _record_offer(store,b,existing):
                 'state':'pending','promoted':0,'held':0,'replayed':0,'mutations':0,'last_outcome':'awaiting_owner'}
         with store.transaction() as db:
             _require(_get(db,record['policy_id']) is None)
-            # A pending proposal is not identity/rights/admission. One live
-            # pending proposal per exact twin and bounded owner queue.
+            # A pending proposal is not identity/rights/admission. At most
+            # one live proposal per exact twin and disjoint factual lane; a
+            # predecessor monetary grant is never reinterpreted as structured.
             for row in db.execute('SELECT value FROM meta WHERE key LIKE ?',(PREFIX+'%',)):
                 other=json.loads(row[0])
                 _require(other['scope']!=record['scope'] or other['state'] in ('revoked','expired') or
+                         other['proposal'].get('fact_lane','monetary')!=candidate.get('fact_lane','monetary') or
                          (other['state']=='pending' and other['proposal']['offer_expires']<=time.time()))
             _save(db,record)
             store.audit(db,'integration_control_proposed',policy_id=record['policy_id'],plan_digest=candidate['plan_digest'])
@@ -269,7 +282,7 @@ def _manifest(rec,actor):
     p=rec['proposal']; now=time.time()
     return dict(policy_id=p['policy_id'],actor_id='groe-native-'+secrets.token_hex(16),
         owner_id=actor.user_id,workspace_id=actor.workspace,enterprise_id=p['scope']['enterprise_id'],
-        operation=auto.OPERATION,policy_version=auto.POLICY,not_before=now,expires=p['expires'],
+        operation=auto.OPERATION,policy_version=p.get('policy_version',auto.POLICY),not_before=now,expires=p['expires'],
         max_atoms=p['max_atoms'],allowed_axes=p['axes'],approval_reference='groe-control-'+p['plan_digest'],
         operator=actor.user_id,approved=True)
 
@@ -288,8 +301,8 @@ def _assert_plan(rec,db):
         deps=delivery._pairs(binding['dependencies'])
         _require(deps==frozenset(map(tuple,p['dependencies'])))
         decisions=[resolve(binding,purpose,uses,deps,att.configured().source_pin)
-                   for purpose,uses in ((delivery.STAGE_PURPOSE,delivery.STAGE_USES),
-                                        (delivery.CANONICAL_PURPOSE,delivery.CANONICAL_USES))]
+                   for purpose,uses in ((purpose,delivery.source_uses(binding,purpose)) for purpose in
+                                        (delivery.STAGE_PURPOSE,delivery.CANONICAL_PURPOSE))]
         _require([delivery._digest(x) for x in decisions]==p['source_digests'])
 
 
@@ -305,8 +318,21 @@ def _provide(db,store,rec,actor):
     schema=operator._tables(db)
     scope=operator._scope(db,m)
     if schema=='current':
-        _require(not db.execute('SELECT 1 FROM integration_promotion_policies WHERE policy_id=? OR (owner_id=? AND workspace_id=? AND enterprise_id=? AND active=1)',
-            (m['policy_id'],m['owner_id'],m['workspace_id'],m['enterprise_id'])).fetchone())
+        _require(not db.execute('SELECT 1 FROM integration_promotion_policies WHERE policy_id=?',(m['policy_id'],)).fetchone())
+        target=rec['proposal'].get('fact_lane','monetary')
+        for existing in db.execute('SELECT * FROM integration_promotion_policies WHERE owner_id=? AND workspace_id=? AND enterprise_id=? AND active=1',
+                                  (m['owner_id'],m['workspace_id'],m['enterprise_id'])):
+            if existing['policy_version']==auto.POLICY:
+                lane='monetary'
+            else:
+                other=_get(db,existing['policy_id'])
+                _require(existing['policy_version']==auto.facts.POLICY and other is not None
+                         and other['proposal'].get('policy_version')==auto.facts.POLICY
+                         and other['scope']==rec['scope'] and other['state'] in ('proof','proved','recurring')
+                         and other['proposal']['axes']==json.loads(existing['allowed_axes']))
+                lane=other['proposal']['fact_lane']
+                _offer_axes(other['proposal']['axes'],auto.facts.POLICY,lane)
+            _require(lane!=target)
     else:
         db.execute(operator.POLICIES); db.execute(operator.RECEIPTS)
         db.execute('INSERT INTO meta(key,value) VALUES (?,?)',(operator.SCHEMA_KEY,operator.SCHEMA_VERSION))
@@ -356,6 +382,14 @@ def owner_action(headers,csrf,action,policy_id,plan_digest,cadence=None):
                        policy_version=row['policy_version'],not_before=row['not_before'],expires=row['expires'],
                        max_atoms=row['max_atoms'],allowed_axes=json.loads(row['allowed_axes']),
                        approval_reference='groe-resume-'+plan_digest,operator=actor.user_id,approved=True)
+                # A different active policy for the same lane cannot be
+                # displaced or made concurrent by resuming a paused grant.
+                for existing in db.execute('SELECT * FROM integration_promotion_policies WHERE owner_id=? AND workspace_id=? AND enterprise_id=? AND active=1 AND policy_id!=?',
+                                           (row['owner_id'],row['workspace_id'],row['enterprise_id'],policy_id)):
+                    other=_get(db,existing['policy_id'])
+                    lane=other['proposal'].get('fact_lane','monetary') if other else 'monetary'
+                    _require(existing['policy_version'] in (auto.POLICY,auto.facts.POLICY)
+                             and lane!=p.get('fact_lane','monetary'))
                 binding=operator._scope(db,m)
                 _require(all(row[k]==v for k,v in binding.items()))
                 db.execute('UPDATE integration_promotion_policies SET active=1,credential_hash=? WHERE policy_id=?',
@@ -379,15 +413,44 @@ def _start(store,rec,b):
     _require(rec['scope']==scope and p['pins']==b['pins'] and
              all(set(map(tuple,b['categories'][k]))<=set(map(tuple,p['categories'][k])) for k in ('staging','canonical')))
     _require(rec['state'] in ('proof','recurring') and (rec['state']!='proof' or group==p['group']))
+    v2=p.get('policy_version')==auto.facts.POLICY
+    _require(('fact_lane' in b['review'])==v2 and (not v2 or p['fact_lane']==delivery.lane(b['review'])))
+    if v2:
+        _require(p['plan_digest']==digest(canonical({k:v for k,v in p.items() if k!='plan_digest'})))
+    cycle=None
     if rec['state']=='recurring':
-        _require(rec.get('last_cycle',0)+rec['cadence_hours']*3600<=time.time())
+        now=time.time()
+        if not v2:
+            _require(rec.get('last_cycle',0)+rec['cadence_hours']*3600<=now)
+        else:
+            # Consume bounded capacity before the credential is issued; a
+            # process failure, replay, HOLD or alternate archive cannot reset it.
+            limit=p['max_groups_per_cycle']
+            _require(type(limit) is int and 1<=limit<=auto.facts.MAX_GROUPS)
+            old=rec.get('cycle')
+            if old and old['opened_at']<=now<old['opened_at']+auto.facts.WINDOW_SECONDS:
+                cycle={'opened_at':old['opened_at'],'groups':list(old['groups'])}
+            else:
+                prior=old['opened_at'] if old else rec.get('last_cycle',0)
+                _require(prior+rec['cadence_hours']*3600<=now)
+                cycle={'opened_at':now,'groups':[]}
+            identity=b['review']['group_sha256']
+            _require(identity not in cycle['groups'] and len(cycle['groups'])<limit)
+            cycle['groups'].append(identity)
     record_scope=_scope_for_record(scope)
     handoff._resolve(b['review']['checkpoint'],b['review']['group_id'],record_scope,policy_id)
     token=secrets.token_urlsafe(32)
     with store.transaction() as db:
         _require(_get(db,policy_id)==rec)
         row=_policy(db,policy_id)
-        _require(row['actor_id']==rec['policy_actor'] and row['active']==1 and row['expires']>time.time())
+        _require(row['actor_id']==rec['policy_actor'] and row['active']==1 and row['expires']>time.time()
+                 and row['policy_version']==p.get('policy_version',auto.POLICY))
+        if v2:
+            _require(json.loads(row['allowed_axes'])==p['axes'] and row['max_atoms']==p['max_atoms']
+                     and row['expires']==p['expires'])
+        if cycle is not None:
+            rec['cycle']=cycle
+            _save(db,rec)
         db.execute('UPDATE integration_promotion_policies SET credential_hash=? WHERE policy_id=?',(digest(token),policy_id))
         # Same actual existing machine authority resolver, not a shadow policy.
         grant,r,_=auto._authority(db,token)
@@ -479,7 +542,7 @@ def render(headers):
             if state=='pending' and p['offer_expires']>time.time() and ready and p['pins']==_pins():
                 controls=form(PATH+'/activate',csrf,fields,'Approve this exact policy and enable first proof')
             if state=='proved':
-                controls+=form(PATH+'/recurring',csrf,fields+'<label>Minimum interval between groups<select name="cadence"><option value="1">Hourly</option><option value="4">Every four hours</option><option value="24">Daily</option></select></label>','Enable recurring promotion')
+                controls+=form(PATH+'/recurring',csrf,fields+'<label>Minimum interval between cycles<select name="cadence"><option value="1">Hourly</option><option value="4">Every four hours</option><option value="24">Daily</option></select></label>','Enable recurring promotion')
             if state in ('proof','proved','recurring'):
                 controls+=form(PATH+'/pause',csrf,fields,'Pause integration')
             if state=='paused':
@@ -490,13 +553,15 @@ def render(headers):
                      'promoted_factual_increment':'New facts admitted','repeat_no_change':'Replay: no change'}.get(rec['last_outcome'],'Held for review')
             interval=rec.get('cadence_hours')
             cadence_label=f'Minimum interval: {interval} hours' if interval else 'Single proof mode'
+            if p.get('policy_version')==auto.facts.POLICY:
+                cadence_label+=f" · {p['max_groups_per_cycle']} distinct groups per 10-minute cycle · {p['fact_lane']} facts"
             chunks.append(f'<section><h2>{title}</h2><p>Status: <strong>{escape(state)}</strong> · valid until {expiry} · group cap {p["max_atoms"]} facts</p>'
                           f'<p>Last outcome: {escape(outcome)} · {escape(cadence_label)}</p>'
                           f'<p>Promoted: {rec["promoted"]} · Held: {rec["held"]} · Replayed: {rec["replayed"]} · Canonical increments: {rec["mutations"]}</p>'
                           f'<details><summary>Approved measurement axes</summary><ul>{axes}</ul></details>'
                           f'<details><summary>Independent Source decisions (revision prefixes)</summary><ul>{cats}</ul></details>{controls}</section>')
     return page('Intelligence Integration Control Centre',
-        '<p>One finite standing policy per exact owned twin. Only complete, independently reviewed new financial facts may be appended. '
+        '<p>One finite standing policy per exact owned twin and factual lane. Only complete, independently reviewed new facts within the exact approved factual lane may be appended. '
         'Source permissions, current revisions and conflict checks apply on every delivery.</p>'
         +('<p>Independent issuer trust pins configured.</p>' if ready else '<p><strong>HOLD:</strong> independent reviewer and Source trust anchors are not configured. No native promotion can run.</p>')
         +('<p>First proof and replay are required before recurring promotion. Priorities: certification gaps, industry breadth, freshness.</p>')

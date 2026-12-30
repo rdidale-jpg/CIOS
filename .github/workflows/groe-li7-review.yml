@@ -8,15 +8,26 @@ on:
       proposal:
         type: boolean
         default: false
+      portfolio:
+        type: boolean
+        default: false
+      window:
+        type: number
+        default: 0
+      identity_proof:
+        type: boolean
+        default: false
     secrets:
       operator_scope:
+        required: false
+      portfolio_catalogue:
         required: false
 permissions:
   contents: read
   id-token: write
 jobs:
   review:
-    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.identity_proof
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -57,6 +68,7 @@ jobs:
         shell: bash
         env:
           TRUSTED_SHA: ${{ steps.revision.outputs.sha }}
+          PORTFOLIO: ${{ inputs.portfolio }}
         run: |
           set -euo pipefail
           [[ "$TRUSTED_SHA" =~ ^[0-9a-f]{40}$ ]]
@@ -68,7 +80,12 @@ jobs:
           git sparse-checkout set cios tools/research
           git checkout --detach "$TRUSTED_SHA"
           test "$(git rev-parse HEAD)" = "$TRUSTED_SHA"
-          git fetch --depth=1 --filter=blob:none origin 71826956570d62ba979adc574ade2cb13b968aad
+          if [[ "$PORTFOLIO" == "true" ]]; then
+            git fetch --depth=1 --filter=blob:none origin 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
+            test "$(git rev-parse FETCH_HEAD)" = 187fbd9cd45ccec114af5f9e2c52cf483bbfdf79
+          else
+            git fetch --depth=1 --filter=blob:none origin 71826956570d62ba979adc574ade2cb13b968aad
+          fi
       - name: Install reviewed hash-pinned binary wheels only
         shell: bash
         working-directory: reviewer
@@ -77,6 +94,7 @@ jobs:
           python3 -m venv .venv
           .venv/bin/python -m pip --isolated install --index-url https://pypi.org/simple --require-hashes --only-binary=:all: -r tools/research/groe_li7_requirements.txt
       - name: Verify all issuer facts; optionally deliver only when expressly authorised
+        if: ${{ !inputs.portfolio }}
         shell: bash
         working-directory: reviewer
         env:
@@ -84,3 +102,93 @@ jobs:
           LI7_PROPOSAL: ${{ inputs.proposal }}
           LI7_OPERATOR_SCOPE: ${{ secrets.operator_scope }}
         run: .venv/bin/python -m tools.research.groe_li7_reviewer
+      - name: Portfolio independent complete-group review (aggregate results only)
+        if: inputs.portfolio
+        shell: bash
+        working-directory: reviewer
+        env:
+          LI8_DELIVER: ${{ inputs.deliver }}
+          LI8_PROPOSAL: ${{ inputs.proposal }}
+          LI8_WINDOW: ${{ inputs.window }}
+          LI8_OPERATOR_CATALOGUE: ${{ secrets.portfolio_catalogue }}
+        run: |
+          set -euo pipefail
+          if [[ "$LI8_DELIVER" != "true" ]]; then
+            test "$LI8_PROPOSAL" != "true"
+            export LI8_MODE=dry
+          elif [[ "$LI8_PROPOSAL" == "true" ]]; then
+            export LI8_MODE=proposal
+          else
+            export LI8_MODE=deliver
+          fi
+          .venv/bin/python -m tools.research.groe_factory_reviewer
+
+  identity-proof:
+    # Separate job: cannot receive production delivery inputs, secrets or
+    # research payload. A push is not an accepted production event.
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'push' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Resolve immutable identity-proof workflow directly from issuer
+        id: revision
+        shell: bash
+        run: |
+          python3 - <<'PYCODE'
+          import os,json,base64,re
+          from urllib.parse import urlsplit,urlencode
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): raise ValueError('Unexpected redirect')
+          endpoint=os.environ['ACTIONS_ID_TOKEN_REQUEST_URL']
+          location=urlsplit(endpoint)
+          assert location.scheme=='https' and location.hostname.endswith('.actions.githubusercontent.com')
+          assert not location.username and not location.password and location.port in (None,443) and not location.fragment
+          endpoint+=('&' if location.query else '?')+urlencode({'audience':'urn:groe:li8:identity-bootstrap'})
+          with build_opener(NoRedirect()).open(Request(endpoint,headers={'Authorization':'Bearer '+os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}),timeout=10) as response:
+              assert response.status==200 and response.geturl()==endpoint
+              raw=response.read(32769)
+          assert 0<len(raw)<=32768
+          part=json.loads(raw)['value'].split('.')[1]
+          claims=json.loads(base64.urlsafe_b64decode(part+'='*((-len(part))%4)))
+          sha=claims['job_workflow_sha']
+          assert re.fullmatch('[0-9a-f]{40}',sha)
+          assert claims['iss']=='https://token.actions.githubusercontent.com'
+          assert claims['aud']=='urn:groe:li8:identity-bootstrap'
+          assert claims['repository']=='rdidale-jpg/CIOS' and claims['repository_id']=='1283098632'
+          assert claims['repository_owner_id']=='297654141' and claims['ref']=='refs/heads/main'
+          assert claims['event_name']=='push' and claims['runner_environment']=='github-hosted'
+          assert claims['workflow_ref']=='rdidale-jpg/CIOS/.github/workflows/groe-li7-dispatch.yml@refs/heads/main'
+          assert claims['job_workflow_ref']=='rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@'+sha
+          assert claims['sha']==claims['workflow_sha']==os.environ['GITHUB_SHA']
+          assert claims['run_id']==os.environ['GITHUB_RUN_ID'] and claims['run_attempt']==os.environ['GITHUB_RUN_ATTEMPT']
+          with open(os.environ['GITHUB_OUTPUT'],'a') as output: output.write('sha='+sha+'\n')
+          PYCODE
+      - name: Fetch only immutable reviewer code; no research data
+        shell: bash
+        env:
+          TRUSTED_SHA: ${{ steps.revision.outputs.sha }}
+        run: |
+          set -euo pipefail
+          [[ "$TRUSTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git init reviewer
+          cd reviewer
+          git remote add origin https://github.com/rdidale-jpg/CIOS.git
+          git fetch --depth=1 --filter=blob:none origin "$TRUSTED_SHA"
+          git sparse-checkout init --cone
+          git sparse-checkout set cios tools/research
+          git checkout --detach "$TRUSTED_SHA"
+          test "$(git rev-parse HEAD)" = "$TRUSTED_SHA"
+      - name: Install existing reviewed hash-pinned binaries
+        shell: bash
+        working-directory: reviewer
+        run: |
+          python3 -c 'import sys,platform; assert sys.version_info[:2]==(3,12) and platform.machine()=="x86_64"'
+          python3 -m venv .venv
+          .venv/bin/python -m pip --isolated install --index-url https://pypi.org/simple --require-hashes --only-binary=:all: -r tools/research/groe_li7_requirements.txt
+      - name: Verify actual signed issuer identity without a delivery capability
+        shell: bash
+        working-directory: reviewer
+        env:
+          IDENTITY_REVIEWER_SHA: ${{ steps.revision.outputs.sha }}
+        run: .venv/bin/python -m tools.research.groe_factory_identity
