@@ -47,6 +47,8 @@ NEW_MARKERS=('tools/research/groe_factory_mixed.py',
 
 
 def present(root):
+    from . import groe_industry_owner_evolution as industry
+    if industry.present(root): return True
     root=Path(root)
     if any((root/path).exists() or (root/path).is_symlink() for path in NEW_MARKERS):
         return True
@@ -55,6 +57,10 @@ def present(root):
 
 
 def assert_exact_successor(root):
+    from . import groe_industry_owner_evolution as industry
+    if industry.present(root):
+        industry.assert_exact_successor(root)
+        return
     from . import groe_li8_owner_evolution as li8, groe_operational_owner_evolution as operational
     from . import groe_commissioning_owner_evolution as commissioning
     from . import groe_workload_handshake_evolution as handshake

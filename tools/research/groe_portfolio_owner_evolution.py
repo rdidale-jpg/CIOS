@@ -41,6 +41,8 @@ def present(root):
 
 def active_pins(root):
     from . import groe_joint_owner_evolution as joint
+    from . import groe_industry_owner_evolution as industry
+    if industry.present(root): return industry.PINS
     return joint.PINS if joint.present(root) else PINS
 
 
