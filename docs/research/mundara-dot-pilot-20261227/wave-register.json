@@ -9752,6 +9752,44 @@
       "typed_distinct_candidate_pointers_not_denominator": 75,
       "typed_held_metric_pointers": 7,
       "handover": "2026-12-31-run-84-technology-certification-handover.md"
+    },
+    "deep_partial_candidates_after_run_85": 68,
+    "wave7_run85": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 31,
+      "new_or_materially_extended_groups": 28,
+      "held_whole_group_records": 2,
+      "inference_only_groups": 1,
+      "revalidation_only_group_records": 0,
+      "new_groups_by_strand": {
+        "V3": {
+          "new_or_materially_extended_candidate": 9,
+          "held_whole_group": 1
+        },
+        "CITY": {
+          "new_or_materially_extended_candidate": 9,
+          "held_whole_group": 1
+        },
+        "UKTEL": {
+          "new_or_materially_extended_candidate": 10,
+          "analytical_inference_candidate": 1
+        }
+      },
+      "source_manifest": "2026-12-31-run-85-telecommunications-certification-source-manifest.json",
+      "retained_inventory": "2026-12-31-run-85-telecommunications-certification-retained-inventory.json",
+      "field_domains": 14,
+      "requirement_anchors": 140,
+      "total_planning_rows_not_denominator": 155,
+      "typed_distinct_candidate_pointers_not_denominator": 42,
+      "typed_held_metric_pointers": 0,
+      "handover": "2026-12-31-run-85-telecommunications-certification-handover.md"
     }
   },
   "waves": [
@@ -24684,9 +24722,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 84,
+  "run_index": 85,
   "latest_verified_main": "4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27",
-  "branch_expected_parent": "38fe505f357f8edee55e77650a6762fa685dacb9",
+  "branch_expected_parent": "90d10f7bcc3673c0958b174c146d0aa644ab576d",
   "run_history": [
     {
       "run_index": 1,
@@ -25810,6 +25848,20 @@
       "prior_run_status": "15:00 completed 2026-12-31T15:19:05.178767Z; current sole active at preflight",
       "capture_ledger": "2026-12-31-run-84-technology-certification-source-manifest.json",
       "allocation_index": 64
+    },
+    {
+      "run_index": 85,
+      "date": "2026-12-31",
+      "wave": 7,
+      "kind": "17:00 Telecommunications certification-led existing VodafoneThree and CityFibre profiles and industry ecosystem role gap depth",
+      "status": "research delivered candidate review pending upon verified exact ref lease",
+      "main_verified": "4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27",
+      "expected_parent": "90d10f7bcc3673c0958b174c146d0aa644ab576d",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "16:00 completed 2026-12-31T16:17:13.471784Z; current sole active at preflight",
+      "capture_ledger": "2026-12-31-run-85-telecommunications-certification-source-manifest.json",
+      "allocation_index": 65
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -26443,9 +26495,18 @@
         "allocated_sector": "Technology",
         "research_run_index": 84,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-31T16:17:13.471784Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "Arm, Microsoft and industry separate role/economic obligations; no certification"
+      },
+      {
+        "scheduled_for": "2026-12-31T17:00:00+00:00",
+        "allocated_sector": "Telecommunications",
+        "research_run_index": 85,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "collision": "none exposed at preflight; exact lease required",
+        "retained_candidate_depth": "VodafoneThree, CityFibre and industry separate role/economic obligations; no certification"
       }
     ],
     "table": [
@@ -26504,12 +26565,12 @@
       {
         "industry": "Telecommunications",
         "planned_window": 19,
-        "planned_due_as_of_current_slot": 10,
-        "candidate_delivered_in_slot": 10,
+        "planned_due_as_of_current_slot": 11,
+        "candidate_delivered_in_slot": 11,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 9
+        "future_planned": 8
       }
     ],
     "scheduler_delivery_exceptions": [

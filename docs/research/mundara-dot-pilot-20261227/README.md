@@ -796,3 +796,11 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 30 observation groups: 26 new or materially extended factual candidates, 3 whole-group holds, 1 inference-only, 0 revalidation-only; 75 distinct scoped metric pointers; 35 exact source pairs, 0 retained original revalidations.
 - Existing Arm and Microsoft deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 64, candidate deliveries 65 conditional on exact ref lease. Next 17:00 Telecom.
 - Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `38fe505f357f8edee55e77650a6762fa685dacb9`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
+
+### Run 85 · 31 December 2026 · 17:00 Europe/London · Telecommunications
+
+[Handover](2026-12-31-run-85-telecommunications-certification-handover.md) · [Source manifest](2026-12-31-run-85-telecommunications-certification-source-manifest.json) · [Gap matrix](2026-12-31-run-85-telecommunications-certification-requirements-and-field-gap-matrix.json) · [Deduplicated delta](2026-12-31-run-85-telecommunications-certification-deduplicated-delta.json) · [Economic/experience handoff](2026-12-31-run-85-telecommunications-certification-economic-experience-handoff.json)
+
+- 31 observation groups: 28 new or materially extended factual candidates, 2 whole-group holds, 1 inference-only, 0 revalidation-only; 42 distinct scoped metric pointers; 31 exact source pairs, 0 retained original revalidations.
+- Existing VodafoneThree and CityFibre deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 65, candidate deliveries 66 conditional on exact ref lease. Next 18:00 Banking.
+- Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `90d10f7bcc3673c0958b174c146d0aa644ab576d`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
