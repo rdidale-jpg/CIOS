@@ -515,3 +515,33 @@ These are routing inventories, not 73 verified twins or accepted facts.
 This remains an operational HOLD while Source and tenant authorities and
 actual delivery are unverified. The approved design avoids repeat owner
 claim reviews, not legitimate rights or security obligations.
+
+## Workload trust — separate from Source and tenant authority
+
+Actual push proof run 52851289560 verified the exact portfolio reviewer
+03f79e3d88ef77ed8a7f81129c67e3a2351d6e0f and GitHub subject
+repo:rdidale-jpg/CIOS:ref:refs/heads/main, on main 4942bb8fdce72bf8c969a53e90c4475e1b7f17b0.
+The proof was read-only; no delivery or production trust was activated.
+
+The direct manual-dispatch operation is unavailable through the current
+connected GitHub tool. The browser is not authenticated; personal
+credentials are not an automation dependency. Do not substitute a personal
+credential or bypass any approved production event/Source/tenant gate.
+
+A proposed additive proof-only Groe runtime operation accepts an issuer-signed
+whole-workload identity proof against the exact immutable reviewer, repository,
+owner, caller, subject, main ref, push event, exact deployed commit and bounded
+token lifetime. Its audience is incompatible with production delivery.
+It returns an aggregate proof receipt only and performs no Source, private
+tenant, permission, certificate, state or canonical operation. The existing
+protected production verifier, delivery route and Source checks remain intact.
+The existing non-writing push proof can call the explicit live endpoint; if
+the deployment has not reached that exact main, it holds. Following an
+approved exact release, the already-supported specific proof job rerun may
+be used to obtain a fresh signed token and receipt without interactive
+manual dispatch or personal credentials. No schedule or environment
+configuration is introduced. A successful receipt demonstrates recognition
+by actual Groe, not permission to promote, nor a proof of the manual or scheduled
+production event. Exact protected native route succession requires owner review
+and full hosted validation before release, and live proof requires independent
+deployment verification.

@@ -43,7 +43,7 @@ jobs:
       operator_scope: ${{ secrets.GROE_LI7_OPERATOR_SCOPE }}
   portfolio:
     if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.identity_proof && inputs.portfolio
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@03f79e3d88ef77ed8a7f81129c67e3a2351d6e0f
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@9b385ea591ee714f3185c8e5fa8591f49d283904
     with:
       portfolio: true
       deliver: ${{ inputs.deliver }}
@@ -53,6 +53,6 @@ jobs:
       portfolio_catalogue: ${{ secrets.GROE_LI8_OPERATOR_CATALOGUE }}
   identity-proof:
     if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio))
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@03f79e3d88ef77ed8a7f81129c67e3a2351d6e0f
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@9b385ea591ee714f3185c8e5fa8591f49d283904
     with:
       identity_proof: true
