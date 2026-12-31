@@ -272,15 +272,17 @@ def submit(packet):
         raise
 
 
-def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_original=None,submit_reviewed=None):
+def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_original=None,submit_reviewed=None,stable_origins=None,rotation=None):
     check(mode in ("dry","proposal","deliver") and type(budget) is int and 1<=budget<=10
-          and type(window) is int and 0<=window<=1000000)
+          and type(window) is int and 0<=window<=1000000
+          and (rotation is None or type(rotation) is int and 0<=rotation<=10**9))
     policies,bindings,legacy=legacy_catalogue(config)
     allowed={pair for _,pair in bindings}
     reader=read_original or (lambda u,h:_original(u,h,allowed))
     plans={};outcomes=Counter();sectors={s:Counter() for s in inv.SECTORS}
     for g in groups:
         if g.lane!="independent_review" or g.digest not in rows:continue
+        if stable_origins is not None and g.digest not in stable_origins:continue
         try:
             row,blob=rows[g.digest]
             plans[g.digest]=(legacy_plan_for(g,row,blob,legacy[g.digest],policies,bindings)
@@ -294,10 +296,12 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
         # identity, scope, priority or eligibility. No retry cursor is stored
         # here; receipt/reconciliation remains a deployment prerequisite.
         ordered=[g for g in inv.fair_queue(groups) if g.digest in plans]
+        if rotation is not None:
+            window=rotation % max(1,(len(ordered)+budget-1)//budget)
         picked=ordered[window*budget:(window+1)*budget]
         selected={g.digest for g in picked}
         result=factory.cycle([g for g in groups if g.digest not in plans or g.digest in selected],
-                             rows,plans,reader,submit_reviewed,checkpoint=checkpoint,budget=budget)
+                             rows,plans,reader,submit_reviewed,checkpoint=checkpoint,budget=budget,stable_origins=stable_origins)
         for g in ordered:
             if g.digest not in selected:
                 for counter in (result["outcomes"],result["sectors"][g.sector]):
@@ -308,19 +312,29 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
     # no arbitrary first group can activate or re-scope a policy.
     attempted=0; proposed=set()
     designated={p["policy_id"]:p["proposal_group"] for p in policies.values()}
+    selected=None
+    if mode=="proposal" and rotation is not None:
+        ordered=[g for g in inv.fair_queue(groups) if g.digest in plans
+                 and designated[plans[g.digest].policy_id]==g.digest]
+        window=rotation % max(1,(len(ordered)+budget-1)//budget)
+        selected={g.digest for g in ordered[window*budget:(window+1)*budget]}
     for g in inv.fair_queue(groups):
         def count(reason):
             outcomes[reason]+=1;sectors[g.sector][reason]+=1
         p=plans.get(g.digest)
         if g.lane!="independent_review":count("held_or_revalidation");continue
+        if stable_origins is not None and g.digest not in stable_origins:count("research_run_hold");continue
         if p is None:count("no_independent_semantic_plan");continue
         if mode=="proposal" and (designated[p.policy_id]!=g.digest or p.policy_id in proposed):
             count("not_designated_proof");continue
+        if selected is not None and g.digest not in selected:
+            count("deferred_cycle_capacity");continue
         if attempted>=budget:count("deferred_cycle_capacity");continue
         attempted+=1
         try:
             row,blob=rows[g.digest]
-            packet=factory.prepare(g,row,p,reader,checkpoint=checkpoint,blob=blob)
+            origin=checkpoint if stable_origins is None else stable_origins[g.digest]
+            packet=factory.prepare(g,row,p,reader,checkpoint=origin,blob=blob)
         except (ver.ReviewHold,KeyError):
             count("independent_review_hold");continue
         if mode=="dry":
@@ -339,29 +353,73 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
             "attempted":attempted,"authority":"independent review only; existing server decides"}
 
 
+def scheduled_configuration(raw):
+    """Standing operator configuration, never a candidate-supplied directive.
+
+    No catalogue implies read-only inventory. A configured schedule also
+    requires the independently armed matching mode in the live Source/owner
+    verifier before it can even submit a proposal or append a factual group.
+    """
+    if not raw:
+        return "dry",None
+    check(len(raw)<=2000000)
+    envelope=json.loads(raw,object_pairs_hook=ver.unique_keys)
+    keys(envelope,("schema","mode","catalogue"))
+    check(envelope["schema"]=="groe-scheduled-portfolio-v1"
+          and envelope["mode"] in ("proposal","deliver"))
+    legacy_catalogue(envelope["catalogue"])
+    return envelope["mode"],envelope["catalogue"]
+
+
 def main():
     try:
         mode=os.environ.get("LI8_MODE","dry")
-        check(mode in ("dry","proposal","deliver"))
-        groups,rows=factory.load_cycle_checkpoint(CHECKPOINT)
+        check(mode in ("dry","proposal","deliver","scheduled"))
+        checkpoint=CHECKPOINT
+        origins=None
+        rotation=None
         raw=os.environ.get("LI8_OPERATOR_CATALOGUE","")
+        config=None
+        # Only the separately reviewed scheduled reusable workflow selects
+        # this mode. No schedule/push impersonation or caller branch input.
+        if mode=="scheduled":
+            check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"
+                  and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
+                  and os.environ.get("GITHUB_REF")=="refs/heads/main")
+            mode,config=scheduled_configuration(raw)
+            number=os.environ.get("GITHUB_RUN_NUMBER","")
+            check(number.isascii() and number.isdigit() and 1<=int(number)<=10**9)
+            rotation=int(number)-1
+        living=os.environ.get("LI8_LIVING_FEED","false")
+        check(living in ("false","true") and (rotation is None or living=="true"))
+        if living=="true":
+            from . import groe_factory_research_feed as feed
+            checkpoint=feed.fetch_head()
+            reviewed_feed=feed.inspect(checkpoint)
+        groups,rows=factory.load_cycle_checkpoint(checkpoint)
+        if living=="true":
+            origins,_=feed.route(reviewed_feed,groups)
         if not raw:
             check(mode=="dry")
             print(json.dumps({"status":"catalogue_not_provisioned","groups":len(groups),"review_candidates":len(rows),
                               "sectors":dict(Counter(g.sector for g in groups)),"promoted_groups":0,
-                              "normalisation":normalise.inventory(groups,rows)}))
+                              "normalisation":normalise.inventory(groups,rows),"checkpoint":checkpoint,
+                              "stable_origins":None if origins is None else len(origins)}))
             return
         check(len(raw)<=2000000)
         if mode!="dry":
-            check(os.environ.get("GITHUB_EVENT_NAME")=="workflow_dispatch"
+            check(os.environ.get("GITHUB_EVENT_NAME")==("schedule" if rotation is not None else "workflow_dispatch")
                   and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
                   and os.environ.get("GITHUB_REF")=="refs/heads/main")
-        result=run(groups,rows,json.loads(raw,object_pairs_hook=ver.unique_keys),checkpoint=CHECKPOINT,
-                   mode=mode,window=int(os.environ.get("LI8_WINDOW","0")),submit_reviewed=submit if mode!="dry" else None)
+        result=run(groups,rows,config if config is not None else json.loads(raw,object_pairs_hook=ver.unique_keys),
+                   checkpoint=checkpoint,mode=mode,window=int(os.environ.get("LI8_WINDOW","0")),
+                   submit_reviewed=submit if mode!="dry" else None,stable_origins=origins,rotation=rotation)
         print(json.dumps(result,sort_keys=True))
-        # A successful workflow is not proof of production mutation.
+        # Exact zero-write replay is a legitimate recurring result. A
+        # scheduled run with no eligible group is NOT confirmed admission.
         if mode!="dry" and (result["outcomes"].get("uncertain_delivery") or
-            not result["outcomes"].get("promoted" if mode=="deliver" else "awaiting_owner_activation")):
+            not (result["outcomes"].get("promoted") or (rotation is not None and result["outcomes"].get("replayed"))
+                 if mode=="deliver" else result["outcomes"].get("awaiting_owner_activation"))):
             raise ValueError("No confirmed intended outcome")
     except Exception:
         raise SystemExit("Portfolio review/delivery held; no automatic retry") from None

@@ -292,6 +292,10 @@ def _environment_ok(storage, pilot_requested, commit):
 
 
 def run_if_armed(storage, *, pilot_requested):
+    # Same existing startup/Source-owner boundary; never arm two commands.
+    from . import standing_source_commission
+    if standing_source_commission.run_if_armed(storage, pilot_requested=pilot_requested):
+        return
     raw = os.getenv(ARM)
     if raw in (None, 'disabled'):
         return
