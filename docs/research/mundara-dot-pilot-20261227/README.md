@@ -768,3 +768,11 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 25 observation groups: 23 new or materially extended factual candidates (23 new; 0 revised subsets), 1 whole-group holds, 1 inference-only, 0 revalidation-only; 112 distinct scoped metric pointers; 24 exact URL/response digest pairs (including held error-response comparator, not document evidence), 0 retained original revalidations.
 - Existing easyJet and British Airways deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 61, candidate deliveries 62 conditional on exact ref lease. Next 14:00 Government.
 - Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `1e62cbe672a63df09fb2213c49237d9a1edc8670`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
+
+### Run 82 · 31 December 2026 · 14:00 Europe/London · Government
+
+[Handover](2026-12-31-run-82-government-certification-handover.md) · [Source manifest](2026-12-31-run-82-government-certification-source-manifest.json) · [Gap matrix](2026-12-31-run-82-government-certification-requirements-and-field-gap-matrix.json) · [Deduplicated delta](2026-12-31-run-82-government-certification-deduplicated-delta.json) · [Economic/experience handoff](2026-12-31-run-82-government-certification-economic-experience-handoff.json)
+
+- 31 observation groups: 28 new or materially extended factual candidates (28 new; 0 revised subsets), 2 whole-group holds, 1 inference-only, 0 revalidation-only; 305 distinct scoped metric pointers; 38 exact URL/response digest pairs (exact original/held status as separately enumerated), 1 retained original revalidations.
+- Existing Defra and HMRC deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 62, candidate deliveries 63 conditional on exact ref lease. Next 15:00 Energy.
+- Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `d5aafeb6ee39d137873bb497d2d79045c273583e`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
