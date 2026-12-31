@@ -277,7 +277,8 @@ def _verified_bundle(raw):
                 offer_until=min(offer_until,source_until)
             yield dict(review=reviewed,queue=item,offer=offer,offer_until=offer_until,
                        categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests,
-                       keyless=keyless,public_binding=public_binding)
+                       keyless=keyless,public_binding=public_binding,
+                       catalogue=att.catalogue_binding(verified.catalogue) if keyless and verified.catalogue is not None else None)
 
 
 def _group(b):
@@ -309,6 +310,8 @@ def _proposal(b):
         # at approval. No expired reviewer token is ever reused for delivery.
         record['public_binding']=b['public_binding']
         record['offer_expires']=record['expires']
+    if b.get('catalogue') is not None:
+        record['catalogue']=b['catalogue']
     return record | {'plan_digest':digest(canonical(record))}
 
 
@@ -321,9 +324,24 @@ def _record_offer(store,b,existing):
         _require(existing['state']=='pending')
         if candidate.get('public_binding'):
             volatile={'plan_digest','offer_digest','review_digest','source_binding'}
+            # Only an exact, still-unapproved managed proposal may refresh its
+            # independently accepted catalogue commitment. The policy, group,
+            # identity, Source decisions and all other stable terms must match.
+            refresh=(prior.get('catalogue') is not None and candidate.get('catalogue') is not None
+                     and prior['catalogue']!=candidate['catalogue'])
+            if refresh:
+                volatile.add('catalogue')
+                _require(candidate['catalogue']==att.catalogue_binding(att.catalogue_pin()))
             _require(prior.get('public_binding') and prior['offer_expires']>time.time()
                      and {k:v for k,v in prior.items() if k not in volatile}==
                          {k:v for k,v in candidate.items() if k not in volatile})
+            if refresh:
+                with store.transaction() as db:
+                    _require(_get(db,candidate['policy_id'])==existing)
+                    _require(candidate['catalogue']==att.catalogue_binding(att.catalogue_pin()))
+                    _save(db,dict(existing,proposal=candidate))
+                    store.audit(db,'integration_control_pending_catalogue_refreshed',policy_id=candidate['policy_id'],
+                                plan_digest=candidate['plan_digest'])
         else:
             _require(prior==candidate)
     if existing is None:
@@ -365,6 +383,9 @@ def _assert_plan(rec,db):
         from . import integration_subject_binding as subjects
         subjects.recheck(public_binding,p['scope'],p['policy_id'])
         _require(att.keyless_enabled())
+        current=att.catalogue_pin()
+        if current is not None or p.get('catalogue') is not None:
+            _require(current is not None and p.get('catalogue')==att.catalogue_binding(current))
     if att.keyless_enabled():
         from .research_intelligence.integration_source_authority import resolve
         binding=p.get('source_binding')

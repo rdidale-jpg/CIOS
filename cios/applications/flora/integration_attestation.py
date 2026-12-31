@@ -27,6 +27,9 @@ WORKFLOW_ENV = 'FLORA_LI7_REVIEW_WORKFLOW_SHA'
 SUBJECT_ENV = 'FLORA_LI7_REVIEW_SUBJECT'
 SOURCE_ENV = 'FLORA_LI7_SOURCE_AUTHORITY_SHA256'
 SCHEDULE_ENV = 'FLORA_GROE_PORTFOLIO_SCHEDULE_MODE'
+CATALOGUE_COMMIT_ENV = 'FLORA_GROE_PUBLIC_REVIEW_CATALOGUE_COMMIT'
+CATALOGUE_SHA_ENV = 'FLORA_GROE_PUBLIC_REVIEW_CATALOGUE_SHA256'
+CATALOGUE_BINDING = 'portfolio_catalogue'
 ISSUER = 'https://token.actions.githubusercontent.com'
 JWKS = ISSUER + '/.well-known/jwks'
 REPO = 'rdidale-jpg/CIOS'
@@ -65,6 +68,21 @@ def scheduled_mode():
     mode=os.getenv(SCHEDULE_ENV, 'disabled')
     require(mode in ('disabled','proposal','deliver'))
     return mode
+
+
+def catalogue_pin():
+    # A separate operator-approved immutable PUBLIC data revision; never a
+    # caller-selected URL, private target, reviewer identity or Source grant.
+    commit, sha = os.getenv(CATALOGUE_COMMIT_ENV, ''), os.getenv(CATALOGUE_SHA_ENV, '')
+    if not commit and not sha:
+        return None
+    require(hex_value(commit, 40) and hex_value(sha, 64))
+    return (commit, sha)
+
+
+def catalogue_binding(pin):
+    require(type(pin) is tuple and len(pin)==2 and hex_value(pin[0],40) and hex_value(pin[1],64))
+    return {'commit':pin[0], 'sha256':pin[1]}
 
 
 def keyless_enabled():
@@ -147,11 +165,13 @@ class Verified:
     event: str = 'workflow_dispatch'
     scheduled_authority: str = 'disabled'
     local_binding_guard: object = field(default=None, repr=False, compare=False)
+    catalogue: tuple | None = None
 
     def check(self, purpose, payload):
         require(time.time() < self.expires and configured()==self.trust)
         if self.event=='schedule':
-            require(scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled')
+            require(scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled'
+                    and catalogue_pin()==self.catalogue)
         if self.local_binding_guard is not None:
             self.local_binding_guard(purpose)
         expected={'review':self.review_digest,'queue':self.queue_digest,'offer':self.offer_digest}
@@ -179,12 +199,18 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
 
     event=claims.get('event_name')
     scheduled='disabled'
+    catalogue=None
     if event=='schedule':
         scheduled=scheduled_mode()
         require('fact_lane' in review and ((scheduled=='proposal' and offer is not None)
                 or (scheduled=='deliver' and offer is None)))
+        catalogue=catalogue_pin()
+        if catalogue is not None:
+            require('public_subject' in review and review.get(CATALOGUE_BINDING)==catalogue_binding(catalogue))
+        else:
+            require(CATALOGUE_BINDING not in review)
     else:
-        require(event=='workflow_dispatch')
+        require(event=='workflow_dispatch' and CATALOGUE_BINDING not in review)
     exact={'iss':ISSUER,'aud':audience(review,queue,offer),'sub':trust.subject,
            'repository':REPO,'repository_id':REPO_ID,'repository_owner_id':OWNER_ID,
            'ref':'refs/heads/main','ref_type':'branch','event_name':event,
@@ -199,7 +225,12 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     require(isinstance(claims.get('jti'),str) and 0<len(claims['jti'])<=128)
     require(all(type(claims.get(k)) is int for k in ('iat','nbf','exp')))
     iat,nbf,exp=(claims[k] for k in ('iat','nbf','exp'))
-    require(iat<=now+30 and nbf<=now+30 and now<exp and iat-60<=nbf<exp
+    # GitHub's documented OIDC JWT example backdates nbf by 600 seconds.
+    # Only the exact managed scheduled route accepts that issuer convention;
+    # issuance age, expiration, future clock skew and all signature/content
+    # predicates stay unchanged. This does not extend token usable lifetime.
+    nbf_backdate=600 if catalogue is not None else 60
+    require(iat<=now+30 and nbf<=now+30 and now<exp and iat-nbf_backdate<=nbf<exp
             and 0<exp-iat<=MAX_TOKEN_AGE and now-iat<=MAX_TOKEN_AGE)
     jwks=fetch_jwks() if keys is None else keys
     require(isinstance(jwks,dict) and isinstance(jwks.get('keys'),list) and len(jwks['keys'])<=64)
@@ -211,4 +242,4 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     require(2048<=modulus.bit_length()<=4096 and exponent==65537)
     rsa.RSAPublicNumbers(exponent,modulus).public_key().verify(
         _b64(encoded[2]), '.'.join(encoded[:2]).encode('ascii'),padding.PKCS1v15(),hashes.SHA256())
-    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled)
+    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled,catalogue=catalogue)

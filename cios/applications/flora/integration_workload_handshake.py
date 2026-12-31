@@ -12,6 +12,29 @@ REVIEWER_SHA = "9b385ea591ee714f3185c8e5fa8591f49d283904"
 DENIED = {"status": "identity_hold", "production_authority": False, "canonical_mutations": 0}
 _LOCK = Lock()
 
+def _configuration(packet, *, deployed_sha, keys=None, now=None):
+    # Same proof-only route and side-effect-free signature checking; a
+    # separate exact audience, actual schedule, production reviewer pin and
+    # live release. Return only an approved public catalogue commitment and
+    # current mode. This does NOT verify Source state or private owner scope.
+    c=packet["context"]
+    att.require(type(c) is dict and set(c)=={"reviewer_sha","main_sha","run_id","run_attempt","event"})
+    ctx=identity.ScheduledConfigurationContext(**c)
+    trust=att.configured()
+    att.require(ctx.reviewer_sha==trust.workflow_sha and ctx.main_sha==deployed_sha
+                and att.hex_value(deployed_sha,40))
+    receipt=identity.verify_identity(packet["token"],ctx,keys=keys,now=now)
+    att.require(receipt["subject"]==trust.subject and att.configured()==trust)
+    pin=att.catalogue_pin()
+    mode=att.scheduled_mode()
+    att.require(pin is not None and mode in ("proposal","deliver"))
+    return {"status":"workload_identity_verified","purpose":"portfolio_configuration",
+            "reviewer_sha":ctx.reviewer_sha,"deployment_sha":deployed_sha,
+            "run_id":ctx.run_id,"run_attempt":ctx.run_attempt,"mode":mode,
+            "catalogue":att.catalogue_binding(pin),
+            "production_authority":False,"canonical_mutations":0}
+
+
 def handshake(raw, *, deployed_sha, keys=None, now=None):
     """Return an aggregate proof receipt, without private storage or side effects.
 
@@ -24,7 +47,11 @@ def handshake(raw, *, deployed_sha, keys=None, now=None):
     try:
         att.require(type(raw) is bytes and 0 < len(raw) <= MAX_BODY)
         packet = att._json(raw)
-        att.require(type(packet) is dict and set(packet)=={"token","context"})
+        att.require(type(packet) is dict)
+        if set(packet)=={"token","context","purpose"}:
+            att.require(packet["purpose"]=="portfolio_configuration")
+            return _configuration(packet,deployed_sha=deployed_sha,keys=keys,now=now)
+        att.require(set(packet)=={"token","context"})
         c = packet["context"]
         att.require(type(c) is dict and set(c)=={"reviewer_sha","main_sha","run_id","run_attempt","event"})
         ctx = identity.Context(**c)

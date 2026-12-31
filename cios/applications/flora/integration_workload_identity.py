@@ -8,6 +8,7 @@ from cryptography.hazmat.primitives.asymmetric import padding, rsa
 from . import integration_attestation as att
 
 PROOF_PREFIX = "urn:groe:li8:identity-proof:"
+CONFIG_PREFIX = "urn:groe:portfolio-configuration:"
 # GitHub documents a 600-second nbf backdate (distinct from token age).
 # Keep proof freshness and expiration independently bounded; never widen
 # the existing production verifier. Only safe stage names enter the logs.
@@ -52,6 +53,23 @@ class Context:
                                         self.main_sha,self.run_id,self.run_attempt,self.event])
 
 
+@dataclass(frozen=True)
+class ScheduledConfigurationContext(Context):
+    """A distinct read-only configuration audience for the scheduled workload."""
+    event: str = "schedule"
+
+    def validate(self):
+        att.require(self.event=="schedule" and att.hex_value(self.reviewer_sha,40)
+                    and att.hex_value(self.main_sha,40)
+                    and all(isinstance(x,str) and x.isascii() and x.isdigit()
+                            and 0<len(x)<=24 for x in (self.run_id,self.run_attempt)))
+
+    def audience(self):
+        self.validate()
+        return CONFIG_PREFIX+att.digest([att.REPO_ID,att.OWNER_ID,att.CALLER,self.reviewer_sha,
+                                        self.main_sha,self.run_id,self.run_attempt,self.event])
+
+
 def verify_identity(token, context, *, keys=None, now=None):
     """Verify real signed workload claims with no Source or production policy.
 
@@ -60,7 +78,7 @@ def verify_identity(token, context, *, keys=None, now=None):
     only after checking the signature and every fixed/current context field.
     """
     with stage("context"):
-        att.require(type(context) is Context)
+        att.require(type(context) in (Context,ScheduledConfigurationContext))
         context.validate()
     now=time.time() if now is None else now
     with stage("token_structure"):
