@@ -1,0 +1,1057 @@
+{
+  "schema": "six_sector_independent_numeric_cell_review_v1",
+  "checkpoint": "79d1f4e08a9f2d0296302b14258137a592a7b8ac",
+  "reconciliation": "Exact independently chosen PDF cells selected by the existing verifier; this does not itself meet catalogue rule, full coverage, Source rights, owner scope, standing policy or canonical acceptance.",
+  "exact_cells": 45,
+  "groups": [
+    {
+      "sector": "banking",
+      "subject": "Barclays / Barclays Bank UK PLC",
+      "group_id": "R32-BUK-04",
+      "group_sha256": "79a3a79a7a487d708ae7b8b0cffe92207103259172bf7252f350b637208abd87",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-32-banking-certification-barclays-uk-observations.json",
+      "research_blob": "31ae2d2ce7e65391a376ec542c2b46b0458aaa08",
+      "source": {
+        "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/H12026Results/Q226-BBUKPLC-Results-Announcement.pdf",
+        "sha256": "94c3586185476ae0d0cfdc40ee210c4b6378daa2de9d002ce55cf44078605db9"
+      },
+      "source_scope": "Barclays Bank UK PLC consolidated ring-fenced legal group, unaudited half-year IAS 34 statement, GBP million. Cost and impairment are positive candidate magnitudes of signed expenses.",
+      "measurements": [
+        {
+          "candidate_pointer": [
+            "metrics",
+            0,
+            "value"
+          ],
+          "candidate_value": "4483",
+          "source_selector": [
+            "box",
+            24,
+            4583,
+            2241,
+            4788,
+            2344
+          ],
+          "exact_source_cell": "4,483",
+          "source_row_meaning": "Total income",
+          "source_column": "H1 2026",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            1,
+            "value"
+          ],
+          "candidate_value": "4258",
+          "source_selector": [
+            "box",
+            24,
+            5146,
+            2241,
+            5351,
+            2344
+          ],
+          "exact_source_cell": "4,258",
+          "source_row_meaning": "Total income",
+          "source_column": "H1 2025",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            2,
+            "value"
+          ],
+          "candidate_value": "3924",
+          "source_selector": [
+            "box",
+            24,
+            4583,
+            1641,
+            4788,
+            1744
+          ],
+          "exact_source_cell": "3,924",
+          "source_row_meaning": "Net interest income",
+          "source_column": "H1 2026",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            3,
+            "value"
+          ],
+          "candidate_value": "3775",
+          "source_selector": [
+            "box",
+            24,
+            5146,
+            1641,
+            5351,
+            1744
+          ],
+          "exact_source_cell": "3,775",
+          "source_row_meaning": "Net interest income",
+          "source_column": "H1 2025",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            4,
+            "value"
+          ],
+          "candidate_value": "2557",
+          "source_selector": [
+            "box",
+            24,
+            4522,
+            2841,
+            4788,
+            2944
+          ],
+          "exact_source_cell": "(2,557)",
+          "source_row_meaning": "Operating expenses, expense magnitude",
+          "source_column": "H1 2026",
+          "comparison": "explicit_credit_or_expense_magnitude",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            5,
+            "value"
+          ],
+          "candidate_value": "2460",
+          "source_selector": [
+            "box",
+            24,
+            5084,
+            2841,
+            5351,
+            2944
+          ],
+          "exact_source_cell": "(2,460)",
+          "source_row_meaning": "Operating expenses, expense magnitude",
+          "source_column": "H1 2025",
+          "comparison": "explicit_credit_or_expense_magnitude",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            6,
+            "value"
+          ],
+          "candidate_value": "337",
+          "source_selector": [
+            "box",
+            24,
+            4595,
+            3081,
+            4788,
+            3184
+          ],
+          "exact_source_cell": "(337)",
+          "source_row_meaning": "Credit impairment charges, expense magnitude",
+          "source_column": "H1 2026",
+          "comparison": "explicit_credit_or_expense_magnitude",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            7,
+            "value"
+          ],
+          "candidate_value": "234",
+          "source_selector": [
+            "box",
+            24,
+            5157,
+            3081,
+            5351,
+            3184
+          ],
+          "exact_source_cell": "(234)",
+          "source_row_meaning": "Credit impairment charges, expense magnitude",
+          "source_column": "H1 2025",
+          "comparison": "explicit_credit_or_expense_magnitude",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            8,
+            "value"
+          ],
+          "candidate_value": "1589",
+          "source_selector": [
+            "box",
+            24,
+            4583,
+            3201,
+            4788,
+            3304
+          ],
+          "exact_source_cell": "1,589",
+          "source_row_meaning": "Profit before tax",
+          "source_column": "H1 2026",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            9,
+            "value"
+          ],
+          "candidate_value": "1564",
+          "source_selector": [
+            "box",
+            24,
+            5146,
+            3201,
+            5351,
+            3304
+          ],
+          "exact_source_cell": "1,564",
+          "source_row_meaning": "Profit before tax",
+          "source_column": "H1 2025",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            10,
+            "value"
+          ],
+          "candidate_value": "1181",
+          "source_selector": [
+            "box",
+            24,
+            4583,
+            3441,
+            4788,
+            3544
+          ],
+          "exact_source_cell": "1,181",
+          "source_row_meaning": "Profit after tax",
+          "source_column": "H1 2026",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            11,
+            "value"
+          ],
+          "candidate_value": "1159",
+          "source_selector": [
+            "box",
+            24,
+            5146,
+            3441,
+            5351,
+            3544
+          ],
+          "exact_source_cell": "1,159",
+          "source_row_meaning": "Profit after tax",
+          "source_column": "H1 2025",
+          "comparison": "identity",
+          "source_token_verified": true
+        }
+      ],
+      "whole_group_status": "HOLD_not_full_semantic_coverage_or_approved_scope",
+      "hold_reason": "Whole-group narrative contains management-reported drivers; not all are represented by numeric atoms; no canonical novelty or approved Source operation verified."
+    },
+    {
+      "sector": "aviation",
+      "subject": "British Airways Plc",
+      "group_id": "R39-BA-07",
+      "group_sha256": "fd02fca10340fe2d6efc9563cf982be6bab6da796163c2e3febb2e2c1037199f",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-39-aviation-certification-british-airways-observations.json",
+      "research_blob": "0cbcf9ea38c2f1f4613a4271db77dc8e8da796a1",
+      "source": {
+        "url": "https://assets.publishing.service.gov.uk/media/6aba736a8cb3c0580e50129c/UT-2025-000052_-_HMRC_v_British_Airways_Final_Decision.pdf",
+        "sha256": "89bdd3255c1e497be6739631969d4553b4efca96212a3b226e70f3936052951a"
+      },
+      "source_scope": "Historic British Airways/HMRC case; both amounts are disputed amounts, not expenditure, liability or savings. Decision p20 dismisses the appeal.",
+      "measurements": [
+        {
+          "candidate_pointer": [
+            "metrics",
+            0,
+            "value"
+          ],
+          "candidate_value": "555916.92",
+          "source_selector": [
+            "box",
+            2,
+            3919,
+            2633,
+            4552,
+            2767
+          ],
+          "exact_source_cell": "\u00a3555,916.92.",
+          "source_row_meaning": "Agreed NIC sample dispute",
+          "source_column": "2018-04-06/2019-04-05",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            1,
+            "value"
+          ],
+          "candidate_value": "5.78",
+          "source_selector": [
+            "box",
+            2,
+            3120,
+            3047,
+            3391,
+            3181
+          ],
+          "exact_source_cell": "\u00a35.78",
+          "source_row_meaning": "Approximate aggregate amount in dispute, GBP million",
+          "source_column": "2016-04-06/2020-04-05",
+          "comparison": "identity",
+          "source_token_verified": true
+        }
+      ],
+      "whole_group_status": "HOLD_not_full_semantic_coverage_or_approved_scope",
+      "hold_reason": "Wrong for ordinary actual financial admission; regulatory/legal narrative needs an appropriate governed representation and exact Source decision."
+    },
+    {
+      "sector": "government",
+      "subject": "Cabinet Office",
+      "group_id": "D17-CO-09",
+      "group_sha256": "85810816a2acf32d05bb4e7ba4beeb383f693573f9d08df73bb94acd5d327817",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-17-government-enablers-cabinet-office-observations.json",
+      "research_blob": "55aaecc9eca098ac105c60ad02f0789fc4a23ea0",
+      "source": {
+        "url": "https://assets.publishing.service.gov.uk/media/6ad23dfae5db84746b47975c/46.36_CO_ARA_25-26_00-Book_v10_ELAY.pdf",
+        "sha256": "f9c6fc2bf92b488cb81832eb68ae707fa12581d08e7fda01b4c9a70746365f03"
+      },
+      "source_scope": "Cabinet Office statutory consolidated statement, GBP million. Distinguish core plus agency from departmental group; overlapping populations, not additive; signed credits are magnitudes in candidate.",
+      "measurements": [
+        {
+          "candidate_pointer": [
+            "metrics",
+            0,
+            "value"
+          ],
+          "candidate_value": "1173.2",
+          "source_selector": [
+            "box",
+            187,
+            3602,
+            1803,
+            4040,
+            1945
+          ],
+          "exact_source_cell": "(1,173.2)",
+          "source_row_meaning": "Total operating income, credit magnitude",
+          "source_column": "Departmental group FY2025-26",
+          "comparison": "explicit_credit_or_expense_magnitude",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            1,
+            "value"
+          ],
+          "candidate_value": "1099.3",
+          "source_selector": [
+            "box",
+            187,
+            5099,
+            1803,
+            5556,
+            1945
+          ],
+          "exact_source_cell": "(1,099.3)",
+          "source_row_meaning": "Total operating income, credit magnitude",
+          "source_column": "Departmental group FY2024-25 restated",
+          "comparison": "explicit_credit_or_expense_magnitude",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            2,
+            "value"
+          ],
+          "candidate_value": "4059.7",
+          "source_selector": [
+            "box",
+            187,
+            3645,
+            3495,
+            4040,
+            3636
+          ],
+          "exact_source_cell": "4,059.7",
+          "source_row_meaning": "Total operating expenditure",
+          "source_column": "Departmental group FY2025-26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            3,
+            "value"
+          ],
+          "candidate_value": "10250.4",
+          "source_selector": [
+            "box",
+            187,
+            5097,
+            3495,
+            5556,
+            3636
+          ],
+          "exact_source_cell": "10,250.4",
+          "source_row_meaning": "Total operating expenditure",
+          "source_column": "Departmental group FY2024-25 restated",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            4,
+            "value"
+          ],
+          "candidate_value": "2886.5",
+          "source_selector": [
+            "box",
+            187,
+            3634,
+            3654,
+            4040,
+            3796
+          ],
+          "exact_source_cell": "2,886.5",
+          "source_row_meaning": "Net operating expenditure",
+          "source_column": "Departmental group FY2025-26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            5,
+            "value"
+          ],
+          "candidate_value": "9151.1",
+          "source_selector": [
+            "box",
+            187,
+            5194,
+            3654,
+            5556,
+            3796
+          ],
+          "exact_source_cell": "9,151.1",
+          "source_row_meaning": "Net operating expenditure",
+          "source_column": "Departmental group FY2024-25 restated",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            6,
+            "value"
+          ],
+          "candidate_value": "2871.8",
+          "source_selector": [
+            "box",
+            187,
+            3647,
+            5202,
+            4040,
+            5343
+          ],
+          "exact_source_cell": "2,871.8",
+          "source_row_meaning": "Net expenditure",
+          "source_column": "Departmental group FY2025-26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            7,
+            "value"
+          ],
+          "candidate_value": "9055.7",
+          "source_selector": [
+            "box",
+            187,
+            5161,
+            5202,
+            5556,
+            5343
+          ],
+          "exact_source_cell": "9,055.7",
+          "source_row_meaning": "Net expenditure",
+          "source_column": "Departmental group FY2024-25 restated",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            8,
+            "value"
+          ],
+          "candidate_value": "3067.3",
+          "source_selector": [
+            "box",
+            187,
+            2830,
+            5202,
+            3218,
+            5343
+          ],
+          "exact_source_cell": "3,067.3",
+          "source_row_meaning": "Net expenditure",
+          "source_column": "Core department and agency FY2025-26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            9,
+            "value"
+          ],
+          "candidate_value": "1008.1",
+          "source_selector": [
+            "box",
+            187,
+            4362,
+            5202,
+            4748,
+            5343
+          ],
+          "exact_source_cell": "1,008.1",
+          "source_row_meaning": "Net expenditure",
+          "source_column": "Core department and agency FY2024-25 restated",
+          "comparison": "identity",
+          "source_token_verified": true
+        }
+      ],
+      "whole_group_status": "HOLD_not_full_semantic_coverage_or_approved_scope",
+      "hold_reason": "Two reporting populations and restated comparator must have independently normalized individual axes; group fallback scope/period alone is insufficient."
+    },
+    {
+      "sector": "energy",
+      "subject": "Octopus Energy Group",
+      "group_id": "D13-OCT-09",
+      "group_sha256": "18d81ebe66cb50c6fab8048568d6120c31c43d6f7465ce59d331cdbf4c61a6ad",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-13-energy-depth-octopus-observations.json",
+      "research_blob": "ab03579ed8fb6c976810e01927dfad39fc7a388a",
+      "source": {
+        "url": "https://octopusenergy.group/static/documents/OEL_Annual_Report_FY25.pdf",
+        "sha256": "cd55ccc558f5d5a98abb36a89e281ecc86f9fd66f0a2dedca135079cf9c3e277"
+      },
+      "source_scope": "Octopus Energy Limited standalone accounts, GBP million. FRS 101 transition and estimation change; not ordinary like-for-like financial performance or realised savings.",
+      "measurements": [
+        {
+          "candidate_pointer": [
+            "metrics",
+            0,
+            "value"
+          ],
+          "candidate_value": "99.4",
+          "source_selector": [
+            "box",
+            48,
+            4195,
+            4593,
+            4403,
+            4729
+          ],
+          "exact_source_cell": "99.4",
+          "source_row_meaning": "Shareholders equity, old FRS 102 basis",
+          "source_column": "FY ended 2024-04-30",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            1,
+            "value"
+          ],
+          "candidate_value": "-101.0",
+          "source_selector": [
+            "box",
+            48,
+            4638,
+            4593,
+            4970,
+            4729
+          ],
+          "exact_source_cell": "(101.0)",
+          "source_row_meaning": "Shareholders equity, effect of transition",
+          "source_column": "FY ended 2024-04-30",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            2,
+            "value"
+          ],
+          "candidate_value": "198",
+          "source_selector": [
+            "box",
+            48,
+            3924,
+            6477,
+            4191,
+            6613
+          ],
+          "exact_source_cell": "198.0",
+          "source_row_meaning": "Profit for financial year, FRS 102 counterfactual",
+          "source_column": "FY ended 2025-04-30",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            3,
+            "value"
+          ],
+          "candidate_value": "-26.2",
+          "source_selector": [
+            "box",
+            48,
+            4627,
+            6477,
+            4900,
+            6613
+          ],
+          "exact_source_cell": "(26.2)",
+          "source_row_meaning": "Profit for financial year, effect of transition",
+          "source_column": "FY ended 2025-04-30",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            4,
+            "value"
+          ],
+          "candidate_value": "127.1",
+          "source_selector": [
+            "box",
+            48,
+            3003,
+            4593,
+            3271,
+            4729
+          ],
+          "exact_source_cell": "127.1",
+          "source_row_meaning": "Shareholders equity, effect of transition",
+          "source_column": "FY ended 2025-04-30",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            5,
+            "value"
+          ],
+          "candidate_value": "17",
+          "source_selector": [
+            "box",
+            35,
+            4858,
+            2875,
+            5161,
+            3011
+          ],
+          "exact_source_cell": "\u00a317m.",
+          "source_row_meaning": "Financial impact of revised customer acquisition amortisation estimate",
+          "source_column": "FY ended 2025-04-30",
+          "comparison": "identity",
+          "source_token_verified": true
+        }
+      ],
+      "whole_group_status": "HOLD_not_full_semantic_coverage_or_approved_scope",
+      "hold_reason": "Counterfactual FRS 102 amount and extra narrative are not directly admissible actual scalar facts under ordinary actual-only policy. Maintain distinction, do not flatten."
+    },
+    {
+      "sector": "technology",
+      "subject": "Amazon Web Services (AWS)",
+      "group_id": "D15-AWS-06",
+      "group_sha256": "d45d235a873c1854456f4906c9f4daba0ce4268a9dfe8d2981e18685534dc4ab",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-15-technology-depth-aws-observations.json",
+      "research_blob": "e65c9cf4390e2dd0e4a06f72c6c2520d8cba7700",
+      "source": {
+        "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+        "sha256": "63196177ef83756ddfaff5aacda547f0eabac4669c0f6144bcee8401cd8cfbfc"
+      },
+      "source_scope": "Amazon.com consolidated sales country attribution, USD million; store geography and AWS selling-entity basis, not AWS-alone local revenue or UK production.",
+      "measurements": [
+        {
+          "candidate_pointer": [
+            "metrics",
+            0,
+            "value"
+          ],
+          "candidate_value": "33591",
+          "source_selector": [
+            "box",
+            80,
+            3806,
+            4976,
+            4073,
+            5105
+          ],
+          "exact_source_cell": "33,591",
+          "source_row_meaning": "UK-attributed consolidated Amazon sales",
+          "source_column": "CY2023",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            1,
+            "value"
+          ],
+          "candidate_value": "37855",
+          "source_selector": [
+            "box",
+            80,
+            4475,
+            4976,
+            4743,
+            5105
+          ],
+          "exact_source_cell": "37,855",
+          "source_row_meaning": "UK-attributed consolidated Amazon sales",
+          "source_column": "CY2024",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            2,
+            "value"
+          ],
+          "candidate_value": "43212",
+          "source_selector": [
+            "box",
+            80,
+            5144,
+            4976,
+            5412,
+            5105
+          ],
+          "exact_source_cell": "43,212",
+          "source_row_meaning": "UK-attributed consolidated Amazon sales",
+          "source_column": "CY2025",
+          "comparison": "identity",
+          "source_token_verified": true
+        }
+      ],
+      "whole_group_status": "HOLD_not_full_semantic_coverage_or_approved_scope",
+      "hold_reason": "Research target AWS must not be assigned Amazon consolidated country sales as AWS revenue; keep context cross-reference and resolve correct public/private identity."
+    },
+    {
+      "sector": "telecommunications",
+      "subject": "BT Group plc",
+      "group_id": "D18-BT-14",
+      "group_sha256": "34ceed91d5ad7f48497883028ab0bded8baeba268347f87f86eae537e309a648",
+      "research_path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-18-telecommunications-depth-bt-observations.json",
+      "research_blob": "72ec6bf5caaf647de74e217588459a6af94d526d",
+      "source": {
+        "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+        "sha256": "bb1bf3c2d3a921300e0762cab6725bc8d7299cdd88c02c241f9fdfa4c11fbc16"
+      },
+      "source_scope": "BT Business customer-facing unit, adjusted measures, half-years ended 30 September 2026 and 2025, GBP million. Negative cash flow is not a loss or contract-specific performance.",
+      "measurements": [
+        {
+          "candidate_pointer": [
+            "metrics",
+            0,
+            "value"
+          ],
+          "candidate_value": "2348",
+          "source_selector": [
+            "box",
+            8,
+            3928,
+            1265,
+            4165,
+            1366
+          ],
+          "exact_source_cell": "2,348",
+          "source_row_meaning": "Service revenue",
+          "source_column": "H1 FY27",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            1,
+            "value"
+          ],
+          "candidate_value": "2370",
+          "source_selector": [
+            "box",
+            8,
+            4377,
+            1265,
+            4603,
+            1366
+          ],
+          "exact_source_cell": "2,370",
+          "source_row_meaning": "Service revenue",
+          "source_column": "H1 FY26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            2,
+            "value"
+          ],
+          "candidate_value": "1973",
+          "source_selector": [
+            "box",
+            8,
+            3951,
+            1408,
+            4165,
+            1509
+          ],
+          "exact_source_cell": "1,973",
+          "source_row_meaning": "Operating costs",
+          "source_column": "H1 FY27",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            3,
+            "value"
+          ],
+          "candidate_value": "1942",
+          "source_selector": [
+            "box",
+            8,
+            4395,
+            1408,
+            4603,
+            1509
+          ],
+          "exact_source_cell": "1,942",
+          "source_row_meaning": "Operating costs",
+          "source_column": "H1 FY26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            4,
+            "value"
+          ],
+          "candidate_value": "401",
+          "source_selector": [
+            "box",
+            8,
+            4010,
+            1693,
+            4165,
+            1794
+          ],
+          "exact_source_cell": "401",
+          "source_row_meaning": "Depreciation and amortisation",
+          "source_column": "H1 FY27",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            5,
+            "value"
+          ],
+          "candidate_value": "372",
+          "source_selector": [
+            "box",
+            8,
+            4458,
+            1693,
+            4603,
+            1794
+          ],
+          "exact_source_cell": "372",
+          "source_row_meaning": "Depreciation and amortisation",
+          "source_column": "H1 FY26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            6,
+            "value"
+          ],
+          "candidate_value": "200",
+          "source_selector": [
+            "box",
+            8,
+            3996,
+            1835,
+            4165,
+            1936
+          ],
+          "exact_source_cell": "200",
+          "source_row_meaning": "Operating profit",
+          "source_column": "H1 FY27",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            7,
+            "value"
+          ],
+          "candidate_value": "275",
+          "source_selector": [
+            "box",
+            8,
+            4458,
+            1835,
+            4603,
+            1936
+          ],
+          "exact_source_cell": "275",
+          "source_row_meaning": "Operating profit",
+          "source_column": "H1 FY26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            8,
+            "value"
+          ],
+          "candidate_value": "318",
+          "source_selector": [
+            "box",
+            8,
+            4029,
+            1978,
+            4165,
+            2079
+          ],
+          "exact_source_cell": "318",
+          "source_row_meaning": "Capital expenditure",
+          "source_column": "H1 FY27",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            9,
+            "value"
+          ],
+          "candidate_value": "268",
+          "source_selector": [
+            "box",
+            8,
+            4450,
+            1978,
+            4603,
+            2079
+          ],
+          "exact_source_cell": "268",
+          "source_row_meaning": "Capital expenditure",
+          "source_column": "H1 FY26",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            10,
+            "value"
+          ],
+          "candidate_value": "-25",
+          "source_selector": [
+            "box",
+            8,
+            4026,
+            2120,
+            4206,
+            2221
+          ],
+          "exact_source_cell": "(25)",
+          "source_row_meaning": "Normalised free cash flow",
+          "source_column": "H1 FY27",
+          "comparison": "identity",
+          "source_token_verified": true
+        },
+        {
+          "candidate_pointer": [
+            "metrics",
+            11,
+            "value"
+          ],
+          "candidate_value": "164",
+          "source_selector": [
+            "box",
+            8,
+            4464,
+            2120,
+            4603,
+            2221
+          ],
+          "exact_source_cell": "164",
+          "source_row_meaning": "Normalised free cash flow",
+          "source_column": "H1 FY26",
+          "comparison": "identity",
+          "source_token_verified": true
+        }
+      ],
+      "whole_group_status": "HOLD_not_full_semantic_coverage_or_approved_scope",
+      "hold_reason": "Narrative contains attributed drivers and prior anchors not independently represented by typed value set; exact whole-group approval and current novelty not established."
+    }
+  ],
+  "production_authority": false,
+  "canonical_mutations": 0
+}
