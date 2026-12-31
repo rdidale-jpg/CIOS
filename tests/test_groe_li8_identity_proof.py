@@ -179,16 +179,20 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     from tools.research import groe_portfolio_owner_evolution as portfolio
     from tools.research import groe_joint_owner_evolution as joint
     from tools.research import groe_industry_owner_evolution as industry
+    from tools.research import groe_managed_activation_owner_evolution as managed
     from hashlib import sha256
     prior= subprocess.check_output(["git","show",commissioning.APPROVED_HEAD+":"+path]).decode()
     assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",prior)==[pins[0],commissioning.REVIEWER,commissioning.REVIEWER,pins[2]]
-    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],industry.REVIEWER,industry.REVIEWER,pins[2]]
+    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],managed.REVIEWER,managed.REVIEWER,pins[2]]
     historical=prior.replace(commissioning.REVIEWER,portfolio.REVIEWER)
     assert sha256(historical.encode()).hexdigest()==portfolio.PINS[path]
     joint_bytes=historical.replace(portfolio.REVIEWER,joint.REVIEWER)
     assert sha256(joint_bytes.encode()).hexdigest()==joint.PINS[path]
-    assert current==joint_bytes.replace(joint.REVIEWER,industry.REVIEWER)
-    assert sha256(current.encode()).hexdigest()==industry.PINS[path]
+    industry_bytes=joint_bytes.replace(joint.REVIEWER,industry.REVIEWER)
+    assert sha256(industry_bytes.encode()).hexdigest()==industry.PINS[path]
+    assert industry_bytes==subprocess.check_output(["git","show",managed.BASE+":"+path]).decode()
+    assert current==industry_bytes.replace(industry.REVIEWER,managed.REVIEWER)
+    assert sha256(current.encode()).hexdigest()==managed.PINS[path]
 
 def test_manual_event_is_bound_and_cannot_deliver(identity,monkeypatch):
     ctx,token,jwks,now=identity
