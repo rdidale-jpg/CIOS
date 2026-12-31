@@ -736,3 +736,11 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - Retained 874 exact pairs, 895 historic groups (24 unresolved bindings), 3,182 typed pointers, 1,725 requirement traces, 5,774 hold/no-repeat controls and 975 cross-sector comparators. Verified 185 authority rows and 68 incremental artifacts. No Source admission or automatic reuse.
 - Exact main updated after #848 merge, no production policy commissioning, private mapping, activation or delivery. Only independent candidate review. Existing Source and workbook hold, TPC-004 remain.
 - Two existing deep partial profiles, zero new names, no full-Twin assertion, no accepted intelligence or served coverage. 104 distinct profiles, 68 deep partial unchanged. 58/119 accelerated candidate deliveries conditional on exact lease; 57 prior completed opportunities independently seen. B/A/G/E 10/20, Technology 9/20, Telecom 9/19. Next 10:00 Technology; Energy next 15:00. Hard stop 2 Jan 22:00 GMT. No reliable usage/cost measurement.
+
+### Run 78 · 31 December 2026 · 10:00 Europe/London · Technology
+
+[Handover](2026-12-31-run-78-technology-certification-handover.md) · [Source manifest](2026-12-31-run-78-technology-certification-source-manifest.json) · [Gap matrix](2026-12-31-run-78-technology-certification-requirements-and-field-gap-matrix.json) · [Deduplicated delta](2026-12-31-run-78-technology-certification-deduplicated-delta.json) · [Economic/experience handoff](2026-12-31-run-78-technology-certification-economic-experience-handoff.json)
+
+- 48 observation groups: 43 new or materially extended factual candidates, 4 whole-group holds, 1 inference-only, 0 revalidation-only; 155 distinct scoped metric pointers; 76 exact source pairs, 0 retained original revalidations.
+- Existing Arm and Microsoft deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 58, candidate deliveries 59 conditional on exact ref lease. Next 11:00 Telecom.
+- Exact main `0ad20a686e22b8d866fe2fb4639311497fe3f843`, expected parent `70a767d0d997382262e6a23df2c776831f5f8efe`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
