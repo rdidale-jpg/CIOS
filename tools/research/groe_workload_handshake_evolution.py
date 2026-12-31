@@ -9,6 +9,8 @@ INSERTION = b"            if self.path == '/operations/integration/handshake':\n
 COMPANIONS = {'.github/workflows/groe-li7-dispatch.yml': '867324f6e634496e5ee9e19a869032dc58dcf4786f4cf382819c5ca3ec96d9eb', '.github/workflows/groe-li7-review.yml': '2fd7d368deb2f2d42f948eb2f3f20c2ee6a6e217901762f3bd42dc84197cff17', 'cios/applications/flora/integration_workload_handshake.py': '71b26edfa8b3e15614bab2e6d9a07d0a9f12afe0fe768522fbbdbfc96adf9b83', 'cios/applications/flora/integration_workload_identity.py': '0a431ca2d622daf7a1c161fc83033bf26b75d5b4c531c9618c0b2b6bc45e3413', 'tools/research/groe_factory_identity.py': 'be688b95f80a57b4045e21f2a8ef62c986fada9a8c36c8bbef9dc5859a341a08'}
 
 def predecessor(path, raw):
+    from .groe_operational_owner_evolution import native_predecessor
+    raw = native_predecessor(path, raw)
     if path != APP_PATH or sha256(raw).hexdigest()!=SUCCESSOR:
         return raw
     assert raw.count(INSERTION)==1

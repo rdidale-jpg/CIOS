@@ -161,3 +161,48 @@ def test_atomic_portfolio_two_disjoint_lanes_preserve_exact_axes(monkeypatch,iso
             rec=control._get(db,policy)
             assert rec['state']=='recurring' and rec['portfolio_approval']==plan
             assert all(axis[-1]==unit for axis in json.loads(control._policy(db,policy)['allowed_axes']))
+
+
+def test_portfolio_native_owner_route_requires_exact_authenticated_form(monkeypatch,isolated,bundle,keyless):
+    from contextlib import closing
+    from http.client import HTTPConnection
+    from http.server import ThreadingHTTPServer
+    from threading import Thread
+    from urllib.parse import urlencode
+    from cios.applications.flora.web.app import FloraWebHandler
+    from cios.applications.flora.security_web import CSRF_COOKIE
+    from cios.applications.flora.security_store import COOKIE
+    from cios.applications.flora.mundara_users import owner
+    from tests.test_groe_li5_automatic_promotion import login
+    monkeypatch.setenv('FLORA_PUBLIC_ORIGIN','https://groe.test')
+    packet,token,_,_=setup_policy(monkeypatch,keyless,'banking')
+    assert control.submit(raw(packet))['status']=='awaiting_owner_activation'
+    session,csrf=login(isolated[0])
+    human={'Cookie':f'{COOKIE}={session}; {CSRF_COOKIE}={csrf}'}
+    with isolated[0].transaction() as db:
+        actor=owner(human)
+        plan=control._portfolio_digest(actor,control._portfolio_candidates(db,actor,human))
+    before=snapshot()
+    native=control.PATH+'/activate-portfolio'
+    formheaders=human|{'Content-Type':'application/x-www-form-urlencoded','Origin':'https://groe.test'}
+    fields={'csrf':csrf,'plan':plan}
+    with ThreadingHTTPServer(('127.0.0.1',0),FloraWebHandler) as server:
+        thread=Thread(target=server.serve_forever,daemon=True); thread.start()
+        def req(method,path,body=None,headers=None):
+            with closing(HTTPConnection('127.0.0.1',server.server_port,timeout=20)) as conn:
+                conn.request(method,path,body=body,headers=headers or {})
+                response=conn.getresponse()
+                return response.status,response.read()
+        try:
+            assert req('POST',native,urlencode(fields),{'Content-Type':'application/x-www-form-urlencoded'})[0]==403
+            assert req('POST',native,urlencode(fields|{'csrf':'invalid'}),formheaders)[0]==403
+            assert req('POST',native,urlencode(fields|{'plan':'0'*64}),formheaders)[0]==403
+            assert req('POST',native,urlencode(fields|{'scope':'forged'}),formheaders)[0]==403
+            assert req('POST',native,urlencode(fields),formheaders|{'Origin':'https://other.test'})[0]==403
+            assert get(isolated,bundle)['state']=='pending' and snapshot()==before
+            status,body=req('GET',control.PATH,headers=human)
+            assert status==200 and native.encode() in body and plan.encode() in body
+            assert req('POST',native,urlencode(fields),formheaders)[0] in (302,303)
+            assert get(isolated,bundle)['state']=='proof' and snapshot()==before
+        finally:
+            server.shutdown();thread.join()

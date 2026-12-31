@@ -642,3 +642,31 @@ release; real broad portfolio admission/replay and industry QA readback.
 The existing hourly research automation is not changed. No actual Source,
 private-data, identity, permission, canonical, certification, scheduler,
 Render configuration or Pipeline mutations have been made.
+
+### Exact protected succession accepted for validation
+
+31 December 2026: Rob accepted the specific #847 protected code evolution
+in chat after presentation of the engineering candidate. The approved
+runtime candidate is `81ccf334fab1b0bc9eb6259dd7068568b544e02e`, parent
+`7dc4f660da4cb0215de103ab1f606dd59e6e18d1`, tree
+`8f1c7a5bce8ea62b41c6acfb13de6e1f46e2ae03`. This authorizes the precise
+protected successor and its fresh assurance, not a release or live
+authority. The reviewed runtime files remain byte-identical. The successor
+verifier checks the complete current runtime companion set, the immutable
+previous owner pins, and exact reversal of the one native owner route
+before invoking the existing proof-only handshake and LI-6 checks.
+Historical fixture tests still verify their exact immutable reviewed cut;
+new tests verify the actual complete operational cut and reject unknown,
+missing, mixed, symlink and executable companions. Existing security,
+comparators, frozen baselines, gate and historical pins are unchanged.
+
+The already-reviewed Source registration tests have been placed under the
+existing commercial workflow test glob, with an additional real native
+HTTP test for portfolio approval, anonymous/invalid-CSRF/wrong-digest/
+foreign-origin and unexpected-form-field denial. The shallow commercial
+checkout adds only the two exact immutable runtime cuts to its existing
+history fetch. No jobs or checks removed, no workload trigger change.
+Local focused owner, Source, and handshake regression: 113 passed.
+Hosted validation of the new candidate and exact R1.2 release decision
+remain required before any release; standing production permissions and
+activation remain independently unresolved.

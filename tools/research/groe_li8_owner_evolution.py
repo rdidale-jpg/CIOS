@@ -71,6 +71,8 @@ def present(root):
     acceptance. Exact earlier isolated contracts without any v2 marker
     retain their original verifier.
     """
+    from . import groe_operational_owner_evolution as operational
+    if operational.present(root): return True
     root=Path(root)
     marker=root/FACTS
     if marker.exists() or marker.is_symlink(): return True
@@ -85,7 +87,15 @@ def present(root):
             return True
     return False
 
+def active_pins(root):
+    from . import groe_operational_owner_evolution as operational
+    return operational.PINS if operational.present(root) else PINS
+
 def assert_exact_successor(root):
+    from . import groe_operational_owner_evolution as operational
+    if operational.present(root):
+        operational.assert_exact_successor(root)
+        return
     root=Path(root)
     for path,expected in PINS.items():
         relative=Path(path)
