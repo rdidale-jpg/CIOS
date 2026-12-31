@@ -5,6 +5,7 @@ import subprocess
 import pytest
 from tests.flora_f2_owner_contract import assert_owner_compatible
 from tools.research import groe_joint_owner_evolution as joint
+from tools.research import groe_industry_owner_evolution as industry
 from tools.research import groe_portfolio_owner_evolution as portfolio
 from tools.research import groe_li8_owner_evolution as li8
 from tools.research import groe_li5_owner_evolution as promotion
@@ -16,7 +17,7 @@ OLD='63edd9e9efbd774aec7d80e8d0930b3ee3d41e89'
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 
 
-def test_exact_joint_review_and_current_owner():
+def test_exact_joint_review_and_current_owner(exact):
     assert git('rev-parse',joint.APPROVED_HEAD+'^{tree}').decode().strip()==joint.APPROVED_TREE
     headers=git('cat-file','-p',joint.APPROVED_HEAD).split(b'\n\n',1)[0].splitlines()
     assert [line for line in headers if line.startswith(b'parent ')]==[b'parent '+joint.PARENT.encode()]
@@ -30,9 +31,9 @@ def test_exact_joint_review_and_current_owner():
             assert reviewed.count(portfolio.REVIEWER.encode())==2
             reviewed=reviewed.replace(portfolio.REVIEWER.encode(),joint.REVIEWER.encode())
         assert sha256(reviewed).hexdigest()==expected
-        assert (ROOT/path).read_bytes()==reviewed
-    assert joint.present(ROOT) and li8.active_pins(ROOT)==joint.PINS
-    li8.assert_exact_successor(ROOT)
+        assert (exact/path).read_bytes()==reviewed
+    assert joint.present(exact) and li8.active_pins(exact)==joint.PINS
+    li8.assert_exact_successor(exact)
     assert_owner_compatible(ROOT,promotion.PATH,git('show',OLD+':'+promotion.PATH))
     prior={p:git('show',OLD+':'+p) for p in promotion.DIRECTORY_BEFORE}
     promotion._verify_directory_successor(ROOT,promotion.DIRECTORY_CHANGES,prior.__getitem__)
@@ -45,7 +46,7 @@ def test_exact_joint_review_and_current_owner():
 def exact(tmp_path):
     for path in joint.PINS:
         target=tmp_path/path; target.parent.mkdir(parents=True,exist_ok=True)
-        target.write_bytes((ROOT/path).read_bytes())
+        target.write_bytes(git('show',industry.BASE+':'+path))
     return tmp_path
 
 
@@ -67,7 +68,7 @@ def test_single_new_companion_cannot_select_previous_owner(tmp_path,path):
         target=tmp_path/p; target.parent.mkdir(parents=True,exist_ok=True)
         target.write_bytes(git('show',joint.BASE+':'+p))
     target=tmp_path/path;target.parent.mkdir(parents=True,exist_ok=True)
-    target.write_bytes((ROOT/path).read_bytes())
+    target.write_bytes(git('show',industry.BASE+':'+path))
     assert joint.present(tmp_path)
     with pytest.raises(AssertionError,match='Unreviewed joint promotion'):
         li8.assert_exact_successor(tmp_path)

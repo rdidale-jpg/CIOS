@@ -15,6 +15,15 @@ import re
 from .groe_factory_inventory import canonical_digest, Group
 
 MAX_ORIGINAL = 16 * 1024 * 1024
+MAX_PDF_ORIGINAL = 32 * 1024 * 1024
+
+def original_size_allowed(raw, fmt):
+    # Only original PDFs may use the larger bounded envelope. No change to
+    # the byte/digest gate or compressed spreadsheet/HTML/JSON/CSV budgets.
+    if type(raw) is not bytes or not raw:
+        return False
+    limit = MAX_PDF_ORIGINAL if fmt == "pdf" and raw.startswith(b"%PDF") else MAX_ORIGINAL
+    return len(raw) <= limit
 
 
 class ReviewHold(ValueError):
@@ -29,7 +38,7 @@ MONEY_UNITS = {
     **{f"{c} {u}": (c, 9) for c in ("GBP", "USD", "EUR") for u in ("bn", "billion")},
     **{f"{c}m": (c, 6) for c in ("GBP", "USD", "EUR")},
     **{f"{c}bn": (c, 9) for c in ("GBP", "USD", "EUR")},
-    "£000": ("GBP", 3), "£m": ("GBP", 6), "£ million": ("GBP", 6), "£bn": ("GBP", 9),
+    "£000": ("GBP", 3), "£ 000": ("GBP", 3), "£m": ("GBP", 6), "£ million": ("GBP", 6), "£million": ("GBP", 6), "£ millions": ("GBP", 6), "£bn": ("GBP", 9),
     "US$000": ("USD", 3), "US$m": ("USD", 6), "US$bn": ("USD", 9),
     "€000": ("EUR", 3), "€m": ("EUR", 6), "€bn": ("EUR", 9),
 }
@@ -145,6 +154,9 @@ def source_select(raw, fmt, selector):
         rows = [r for r in reader if r.get(key) == value]
         require(len(rows) == 1 and None not in rows[0])
         return rows[0][column]
+    if fmt == "ods":
+        from . import groe_factory_ods
+        return groe_factory_ods.select(raw, selector)
     if fmt == "html":
         from . import groe_factory_html
         return groe_factory_html.select(raw, selector)
@@ -393,10 +405,11 @@ def verify(group, row, plan, read_original):
                 require({rule.subject, rule.scope, rule.period, rule.basis, rule.unit} <= context_values)
             if rule.source not in originals:
                 raw = read_original(*rule.source)
-                require(type(raw) is bytes and 0 < len(raw) <= MAX_ORIGINAL
+                require(original_size_allowed(raw, rule.format)
                         and hashlib.sha256(raw).hexdigest() == rule.source[1])
                 originals[rule.source] = raw
             raw = originals[rule.source]
+            require(original_size_allowed(raw, rule.format))
             def select(selector):
                 key = (rule.source, rule.format, selector)
                 if key not in selections:
