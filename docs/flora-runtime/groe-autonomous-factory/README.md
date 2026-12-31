@@ -789,3 +789,9 @@ policy installation, exact new workload trust and authorised schedule are
 not provisioned. No private inventory was read/exported, no canonical
 promotion, Source policy change, credentials, certification or Pipeline
 operation occurred. Industry QA and native user journey proof remain required.
+
+The later public-only reviewer candidate supersedes the earlier experimental
+reviewer pin for the portfolio manual/scheduled jobs:
+`b34a3c09db7d20f3471bc6cfdd549e4cd9e0b644`, tree
+`4031e56ddf19fd425cf9d85fbb772d1cde420a81`. The identity-only push path remains
+pinned to its previously approved reviewer; no new trust is claimed.
