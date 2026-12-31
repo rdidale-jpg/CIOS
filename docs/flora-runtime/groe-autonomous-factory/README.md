@@ -795,3 +795,20 @@ reviewer pin for the portfolio manual/scheduled jobs:
 `b34a3c09db7d20f3471bc6cfdd549e4cd9e0b644`, tree
 `4031e56ddf19fd425cf9d85fbb772d1cde420a81`. The identity-only push path remains
 pinned to its previously approved reviewer; no new trust is claimed.
+
+### Exact engineering acceptance, 31 December 2026
+
+Rob approved the exact published protected engineering candidate above:
+head `9a27a491e20abb9d70f83456b385ea589bf6d24d`, base
+`5583a76ebb1e33e96caa565690aacbe2184bae06`, tree
+`58e244615224f4c85da355103eee568c8f54b83b`. This accepts fresh validation
+of the bounded code evolution only. Historical pins remain byte-identical;
+the additional exact successor checker binds every changed runtime and
+reviewer/workflow companion to that immutable candidate, rejects unknown,
+missing, mixed, executable or aliased paths, and preserves the native
+proof-only route and historical memory/Blueprint contracts. The commercial
+workflow retains its existing tests and adds the exact immutable commits
+and new focused suites. The initial isolated historical/successor and
+handshake regression check passed 140 tests. Hosted R1.2, release, production
+Source policy, private mapping and actual event activation remain separate.
+No live configuration or research automation has changed.

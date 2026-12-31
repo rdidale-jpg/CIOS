@@ -2,6 +2,7 @@
 from dataclasses import replace
 import base64
 import time
+import subprocess
 from pathlib import Path
 import pytest
 from cryptography.hazmat.primitives import hashes
@@ -133,7 +134,13 @@ def test_real_identity_proof_cannot_be_repurposed_for_production(identity,monkey
 
 
 def test_reusable_identity_job_cannot_use_delivery_or_research():
-    workflow=Path(".github/workflows/groe-li7-review.yml").read_text()
+    from tools.research import groe_commissioning_owner_evolution as commissioning
+    # Preserve historical proof-only contract and verify the identity job
+    # remains byte-identical in the new exact scheduled counterpart.
+    path=".github/workflows/groe-li7-review.yml"
+    workflow=subprocess.check_output(["git","show",commissioning.PREDECESSOR+":"+path]).decode()
+    current=Path(path).read_text()
+    assert current.split("\n  identity-proof:\n")[1]==workflow.split("\n  identity-proof:\n")[1]
     review,identity_job=workflow.split("\n  identity-proof:\n")
     assert "github.event_name == 'workflow_dispatch' && !inputs.identity_proof" in review
     assert "(github.event_name == 'push' || github.event_name == 'workflow_dispatch') && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio" in identity_job
@@ -144,7 +151,9 @@ def test_reusable_identity_job_cannot_use_delivery_or_research():
 
 
 def test_caller_push_only_identity_path_and_immutable_pin():
-    workflow=Path(".github/workflows/groe-li7-dispatch.yml").read_text()
+    from tools.research import groe_commissioning_owner_evolution as commissioning
+    path=".github/workflows/groe-li7-dispatch.yml"
+    workflow=subprocess.check_output(["git","show",commissioning.PREDECESSOR+":"+path]).decode()
     import re
     pre,identity_job=workflow.split("\n  identity-proof:\n")
     assert "  push:\n    branches: [main]\n    paths:" in pre and "  schedule:" not in workflow
@@ -157,6 +166,17 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     pins=re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",workflow)
     assert len(pins)==3 and pins[0]=="c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d"
     assert pins[1]==pins[2]
+    current=Path(path).read_text()
+    pre_new,identity_new=current.split("\n  identity-proof:\n")
+    assert identity_new==identity_job
+    assert pre_new.count("github.event_name == 'workflow_dispatch'")==2
+    assert "  schedule:\n    - cron: \"20 * * * *\"" in pre_new
+    scheduled=pre_new.split("\n  scheduled-portfolio:\n")[1]
+    assert "github.event_name == 'schedule'" in scheduled
+    assert "portfolio: true" in scheduled
+    assert "inputs." not in scheduled
+    assert not any(x in scheduled for x in ("deliver:","proposal:","identity_proof:","operator_scope:"))
+    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],commissioning.REVIEWER,commissioning.REVIEWER,pins[2]]
 
 def test_manual_event_is_bound_and_cannot_deliver(identity,monkeypatch):
     ctx,token,jwks,now=identity
