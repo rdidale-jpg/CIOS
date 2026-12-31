@@ -18,6 +18,7 @@ import os
 import re
 import socket
 import ssl
+import subprocess
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener
@@ -462,6 +463,54 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
             "attempted":attempted,"authority":"independent review only; existing server decides"}
 
 
+def managed_schedule_configuration(*, request_token=None, opener=None, reviewer_sha=None):
+    """Exact read-only phase and public-data pin from the configured live Groe.
+
+    Never consume a caller URL, private policy, or research-branch catalogue.
+    A denied or unavailable readback cannot authorise either operation.
+    """
+    from dataclasses import asdict
+    from cios.applications.flora.integration_workload_identity import ScheduledConfigurationContext
+    from .groe_factory_identity import HANDSHAKE_URL
+    check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"
+          and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
+          and os.environ.get("GITHUB_REPOSITORY")==att.REPO
+          and os.environ.get("GITHUB_REF")=="refs/heads/main")
+    if reviewer_sha is None:
+        reviewer_sha=subprocess.check_output(["git","rev-parse","HEAD"],timeout=10).decode("ascii").strip()
+    ctx=ScheduledConfigurationContext(reviewer_sha,os.environ["GITHUB_SHA"],
+                       os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"])
+    token=(request_token or transport.request_token)(ctx.audience())
+    body=att.canonical({"token":token,"context":asdict(ctx),"purpose":"portfolio_configuration"})
+    client=opener or build_opener(att._NoRedirect())
+    try:
+        with client.open(Request(HANDSHAKE_URL,data=body,headers={"Content-Type":"application/json","Accept":"application/json"},method="POST"),timeout=15) as response:
+            check(response.status==200 and response.geturl()==HANDSHAKE_URL)
+            raw=response.read(4097)
+    except HTTPError as exc:
+        if exc.code==403:
+            return "dry",None,None
+        raise
+    check(0<len(raw)<=4096)
+    receipt=att._json(raw)
+    keys(receipt,("status","purpose","reviewer_sha","deployment_sha","run_id","run_attempt","mode","catalogue","production_authority","canonical_mutations"))
+    check(receipt["status"]=="workload_identity_verified" and receipt["purpose"]=="portfolio_configuration"
+          and receipt["reviewer_sha"]==ctx.reviewer_sha and receipt["deployment_sha"]==ctx.main_sha
+          and receipt["run_id"]==ctx.run_id and receipt["run_attempt"]==ctx.run_attempt
+          and receipt["production_authority"] is False and type(receipt["canonical_mutations"]) is int
+          and receipt["canonical_mutations"]==0 and receipt["mode"] in ("proposal","deliver"))
+    pin=receipt["catalogue"];keys(pin,("commit","sha256"))
+    check(att.hex_value(pin["commit"],40) and att.hex_value(pin["sha256"],64))
+    url="https://raw.githubusercontent.com/"+att.REPO+"/"+pin["commit"]+"/tools/research/groe_public_review_catalogue.json"
+    with client.open(Request(url,headers={"Accept-Encoding":"identity"}),timeout=25) as response:
+        check(response.status==200 and response.geturl()==url and response.getheader("Content-Encoding","identity")=="identity")
+        raw=response.read(2000001)
+    check(0<len(raw)<=2000000 and sha256(raw).hexdigest()==pin["sha256"])
+    config=json.loads(raw,object_pairs_hook=ver.unique_keys)
+    public_catalogue(config)
+    return receipt["mode"],config,pin
+
+
 def scheduled_configuration(raw):
     """Standing operator configuration, never a candidate-supplied directive.
 
@@ -492,6 +541,7 @@ def main():
         rotation=None
         raw=os.environ.get("LI8_OPERATOR_CATALOGUE","")
         config=None
+        catalogue_pin=None
         # An immutable reviewer may ship an independently reviewed public-only
         # catalogue. It contains no private identities or credentials. Do not
         # consult the research branch for a catalogue or execute its code.
@@ -507,7 +557,16 @@ def main():
             check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"
                   and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
                   and os.environ.get("GITHUB_REF")=="refs/heads/main")
-            mode,config=scheduled_configuration(raw)
+            mode,config,catalogue_pin=managed_schedule_configuration()
+            if config is not None:
+                # Prefer the independently configured live commitment even if
+                # a historical operator catalogue remains in the job config.
+                raw=att.canonical(config).decode("utf-8")
+            elif raw:
+                # Preserve the separate legacy configuration path. The live
+                # verifier rejects an unpinned schedule whenever a managed
+                # catalogue is selected; a denied readback grants no power.
+                mode,config=scheduled_configuration(raw)
             number=os.environ.get("GITHUB_RUN_NUMBER","")
             check(number.isascii() and number.isdigit() and 1<=int(number)<=10**9)
             rotation=int(number)-1
@@ -532,9 +591,13 @@ def main():
             check(os.environ.get("GITHUB_EVENT_NAME")==("schedule" if rotation is not None else "workflow_dispatch")
                   and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
                   and os.environ.get("GITHUB_REF")=="refs/heads/main")
+        def submit_managed(packet):
+            if catalogue_pin is not None:
+                packet["review"][att.CATALOGUE_BINDING]=catalogue_pin
+            return submit(packet)
         result=run(groups,rows,config if config is not None else json.loads(raw,object_pairs_hook=ver.unique_keys),
                    checkpoint=checkpoint,mode=mode,window=int(os.environ.get("LI8_WINDOW","0")),
-                   submit_reviewed=submit if mode!="dry" else None,stable_origins=origins,rotation=rotation)
+                   submit_reviewed=submit_managed if mode!="dry" else None,stable_origins=origins,rotation=rotation)
         print(json.dumps(result,sort_keys=True))
         # Exact zero-write replay is a legitimate recurring result. A
         # scheduled run with no eligible group is NOT confirmed admission.

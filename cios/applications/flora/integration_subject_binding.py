@@ -188,6 +188,11 @@ def bind(packet,verified,scope_check):
     entry,pin=_configured(binding); scope=entry['scope']; policy=entry['policy']; target=entry['policy_id']
     scope_check(scope)  # existing persisted owner ACL; never creates a scope
     mapped=deepcopy(packet); r=mapped['review'];del r[MARKER]
+    # The live catalogue commitment was content-bound to the original
+    # signature and is rechecked by verified.check (including guard below).
+    # Preserve the existing downstream private review/storage schema.
+    if att.CATALOGUE_BINDING in r:
+        require(verified.catalogue is not None and r.pop(att.CATALOGUE_BINDING)==att.catalogue_binding(verified.catalogue))
     d._keys(r,d._REVIEW_FIELDS|{'fact_lane'})
     queue=mapped['queue'];d._keys(queue,d._BASE_FIELDS|{'groups'})
     require(isinstance(queue['groups'],list) and len(queue['groups'])==1)
