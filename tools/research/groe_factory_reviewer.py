@@ -99,7 +99,7 @@ def catalogue(config):
                 "format","selector","context","publisher","published","retrieved","locator","label","review_ref"))
         for k in ("subject","field","scope","period","basis","unit","publisher","published","retrieved","locator","label"):
             text(b[k])
-        check(b["sector"] in inv.SECTORS and b["format"] in ("json","csv","pdf")
+        check(b["sector"] in inv.SECTORS and b["format"] in ("json","csv","pdf","html")
               and b["kind"] in ("decimal","label") and d._id(b["review_ref"])
               and isinstance(b["sha256"],str) and inv.SHA.fullmatch(b["sha256"]))
         _url(b["url"]);_selector(b["selector"])

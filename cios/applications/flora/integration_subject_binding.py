@@ -51,6 +51,9 @@ def public_scope(binding):
 def _configured(binding):
     raw=os.getenv(BINDINGS_ENV,'')
     pin=os.getenv(PIN_ENV,'')
+    if not raw and not pin:
+        from .integration_subject_commission import configured
+        return configured(binding)
     require(0<len(raw)<=1000000 and d._hex(pin) and sha256(raw.encode()).hexdigest()==pin)
     config=d._json(raw)
     d._keys(config,('schema','bindings'))
