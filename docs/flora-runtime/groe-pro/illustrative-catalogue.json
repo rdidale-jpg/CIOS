@@ -1,0 +1,52 @@
+{
+  "status": "illustrative_non_operational_not_approved_for_sale",
+  "version": "groe-pro-design-v0.1",
+  "currency": "GBP",
+  "tax_treatment": "to_be_confirmed",
+  "features": {
+    "atlas.explore": ["free", "standard", "premium"],
+    "news.read": ["free", "standard", "premium"],
+    "twins.public_explore": ["free", "standard", "premium"],
+    "store.browse": ["free", "standard", "premium"],
+    "intelligence.investigate_save": ["standard", "premium"],
+    "twins.compare": ["standard", "premium"],
+    "investment.workspace": ["standard", "premium"],
+    "sales.workspace": ["premium"],
+    "buying.workspace": ["premium"],
+    "pipeline.manage": ["premium"]
+  },
+  "tiers": {
+    "free": {"name": "Free", "monthly_price_minor": 0, "included_reports_per_month": 0},
+    "standard": {"name": "Standard", "monthly_price_minor": 6000, "included_reports_per_month": 3},
+    "premium": {"name": "Premium", "monthly_price_minor": 12000, "included_reports_per_month": 8}
+  },
+  "products": {
+    "enterprise_briefing": {
+      "name": "Enterprise briefing",
+      "price_minor_by_tier": {"free": 1900, "standard": 900, "premium": 900},
+      "allowance_eligible_tiers": ["standard", "premium"]
+    },
+    "investment_report": {
+      "name": "Investment report",
+      "price_minor_by_tier": {"free": 4900, "standard": 2900, "premium": 1500},
+      "allowance_eligible_tiers": ["standard", "premium"]
+    },
+    "ai_opportunity_report": {
+      "name": "AI opportunity report",
+      "price_minor_by_tier": {"free": 9900, "standard": 5900, "premium": 2900},
+      "allowance_eligible_tiers": ["premium"]
+    },
+    "ai_banking_blueprint": {
+      "name": "AI Banking Blueprint",
+      "price_minor_by_tier": {"free": 24900, "standard": 14900, "premium": 7900},
+      "allowance_eligible_tiers": []
+    }
+  },
+  "promotions": [],
+  "preview": {
+    "status": "proposed",
+    "tiers": ["free", "standard", "premium"],
+    "data": "eligible_public_and_clearly_labelled_isolated_demo",
+    "real_purchase_or_production_mutation": false
+  }
+}
