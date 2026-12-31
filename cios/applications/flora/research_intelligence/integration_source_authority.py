@@ -1,7 +1,7 @@
 """Resolve independently effective LI-7 operations under the existing Source owner.
 
-No new registry, writer or fallback. Existing Source-owned records are the
-only inputs besides strict owned lifecycle and immutable review binding. A
+No new registry or public fallback. Existing Source-owned metadata and
+the owner-pinned private registration decision are the only authority inputs. A
 positive ordinary factual-use determination alone is NOT canonical retention
 authority. The new optional operation fields must be set by the existing
 Source owner through a separately approved decision, never by research.
@@ -32,6 +32,26 @@ def _keys(value,keys):
     require(isinstance(value,dict) and set(value)==set(keys))
 
 
+def owned_records(structured_scope):
+    # Fixed Source-owner snapshot boundaries. Missing sectors do not become
+    # permissions; the helper reads no caller-controlled path or registry.
+    from . import model
+    from pathlib import Path
+    import json
+    owned=[(domain,record) for domain in ('banking','aviation') for record in source_import.current_source_records(domain)]
+    for domain in (('government','utilities','technology','telecommunications') if structured_scope else ()):
+        relative=Path('enterprise-knowledge')/domain/'research-model'/'Assessment-Overlay.json'
+        path=model.REPO/relative
+        require(not any((model.REPO/Path(*relative.parts[:i])).is_symlink() for i in range(1,len(relative.parts)+1)))
+        if not path.exists():
+            continue
+        require(path.is_file() and path.stat().st_size<=source_import.LIMIT)
+        records=json.loads(path.read_text())['sources']
+        require(isinstance(records,list) and all(isinstance(x,dict) for x in records))
+        owned.extend((domain,x) for x in records)
+    return owned
+
+
 def resolve(review, purpose, required, deps, authority_pin):
     """Current exact Source-owner metadata re-read for each operation.
 
@@ -44,46 +64,39 @@ def resolve(review, purpose, required, deps, authority_pin):
     require(purpose in purpose_map and frozenset(required)==purpose_map[purpose]
             and deps==d._pairs(review['dependencies']) and authority_pin==att.configured().source_pin)
     now=datetime.now(timezone.utc)
-    current=source_lifecycle.current_revisions()
+    current=source_lifecycle.integration_current_revisions() if 'fact_lane' in review else source_lifecycle.current_revisions()
     require(all({r for u,r in current if u==url}=={rev} for url,rev in deps))
-    # Fixed Source-owner snapshot boundaries. Missing sectors do not become
-    # permissions; the helper reads no caller-controlled path or registry.
-    from . import model
-    from pathlib import Path
-    import json
-    owned=[(domain,record) for domain in ('banking','aviation') for record in source_import.current_source_records(domain)]
-    for domain in (('government','utilities','technology','telecommunications') if 'fact_lane' in review else ()):
-        relative=Path('enterprise-knowledge')/domain/'research-model'/'Assessment-Overlay.json'
-        path=model.REPO/relative
-        require(not any((model.REPO/Path(*relative.parts[:i])).is_symlink() for i in range(1,len(relative.parts)+1)))
-        if not path.exists():
-            continue
-        require(path.is_file() and path.stat().st_size<=source_import.LIMIT)
-        records=json.loads(path.read_text())['sources']
-        require(isinstance(records,list) and all(isinstance(x,dict) for x in records))
-        owned.extend((domain,x) for x in records)
+    owned=owned_records('fact_lane' in review)
     decisions=[]; starts=[]; ends=[]; authority_refs=set()
     for url,revision in sorted(deps):
         found=[(domain,record) for domain,record in owned if record.get('url')==url]
-        require(len(found)==1)
-        domain,record=found[0]
-        # Preserve existing Source owner gates, including negative metadata
-        # and ordinary-use method. No record may expand rights by silence.
-        if domain in ('banking','aviation'):
-            source_import.document_use_allowed(record,domain)
+        require(len(found)<=1)
+        field='integration_structured_factual_operations' if d.lane(review)=='structured' else 'integration_factual_operations'
+        if found and field in found[0][1]:
+            domain,record=found[0]
+            # Preserve existing Source owner gates, including negative metadata
+            # and ordinary-use method. No record may expand rights by silence.
+            if domain in ('banking','aviation'):
+                source_import.document_use_allowed(record,domain)
+            else:
+                require(not source_import.working_restricted(record) and not record.get('restrictions')
+                        and record.get('verification') not in ('unverified','rejected','denied'))
+            require(record.get('verification')=='primary_retrieved' and record.get('retrieval_url')==url
+                    and record.get('document_identity',{}).get('url')==url
+                    and record.get('rights',{}).get('basis')=='ordinary_public_factual_analysis'
+                    and source_import.routine_factual_use(record)=='minimal_factual_analysis')
+            for exception in record['rights'].get('material_exceptions',[]):
+                if 'bulk_collection' in exception['operations']:
+                    require(not (exception.get('applicable') is True or exception.get('concrete_restriction') is True
+                        or exception.get('status') in {'restricted','prohibited','revoked','denied'}))
+            operation=record.get('integration_structured_factual_operations' if d.lane(review)=='structured'
+                                 else 'integration_factual_operations')
         else:
-            require(not source_import.working_restricted(record) and not record.get('restrictions')
-                    and record.get('verification') not in ('unverified','rejected','denied'))
-        require(record.get('verification')=='primary_retrieved' and record.get('retrieval_url')==url
-                and record.get('document_identity',{}).get('url')==url
-                and record.get('rights',{}).get('basis')=='ordinary_public_factual_analysis'
-                and source_import.routine_factual_use(record)=='minimal_factual_analysis')
-        for exception in record['rights'].get('material_exceptions',[]):
-            if 'bulk_collection' in exception['operations']:
-                require(not (exception.get('applicable') is True or exception.get('concrete_restriction') is True
-                    or exception.get('status') in {'restricted','prohibited','revoked','denied'}))
-        operation=record.get('integration_structured_factual_operations' if d.lane(review)=='structured'
-                             else 'integration_factual_operations')
+            from . import source_registration
+            # Positive authority comes only from existing owner-pinned
+            # automatic registration; an existing negative still wins.
+            require('fact_lane' in review and not source_registration._owned(owned,url,d.lane(review)))
+            operation=source_registration.operation(review,url,revision,purpose,authority_pin)
         _keys(operation,('authority_revision','original_sha256','lawful_acquisition_reference',
                          'cumulative_review_reference','operations','exceptions'))
         require(operation['authority_revision']==authority_pin and operation['original_sha256']==revision

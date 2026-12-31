@@ -32,7 +32,7 @@ def parse_revisions(document):
 
 
 
-def current_revisions(*, published=None):
+def current_revisions(*, published=None, private_integration=False):
     """Read the owner's state afresh, with an optional approved release snapshot."""
     path = lifecycle_path()
     try:
@@ -49,10 +49,31 @@ def current_revisions(*, published=None):
     except (OSError, UnicodeError):
         return set()
     try:
-        states = parse_revisions(json.loads(raw))
+        document = json.loads(raw)
+        states = parse_revisions(document)
     except ValueError:
         return set()
-    return {key for key, state in states.items() if state == 'current'}
+    # Automatically registered revisions are private integration dependencies,
+    # never a public release entitlement. Preserve all older current rows.
+    from datetime import datetime, timezone
+    from . import source_registration as registration
+    now = datetime.now(timezone.utc)
+    eligible = set()
+    for row in document['revisions']:
+        key = (row['url'], row['sha256'])
+        if states[key] != 'current':
+            continue
+        meta = row.get(registration.REGISTRATION)
+        if registration.REGISTRATION not in row or (isinstance(meta, dict) and meta.get('previously_current') is True):
+            eligible.add(key)
+        elif private_integration and registration.current_registration(document, row, now=now):
+            eligible.add(key)
+    return eligible
+
+
+def integration_current_revisions():
+    """Exact owner-private integration dependencies; no publication fallback."""
+    return current_revisions(private_integration=True)
 
 
 def revision_dependencies(row):
@@ -85,11 +106,16 @@ def apply_source_lifecycle(rows):
     """Project owner withdrawal into Evidence reads without rewriting facts."""
     dependencies = [revision_dependencies(row) for row in rows]
     current = current_revisions() if any(deps is not None for deps in dependencies) else set()
-    by_url = {}
-    for url, digest in current:
-        by_url.setdefault(url, set()).add(digest)
+    private = integration_current_revisions() if any('dot_lineage' in row for row in rows) else current
+    def index(pairs):
+        out = {}
+        for url, digest in pairs:
+            out.setdefault(url, set()).add(digest)
+        return out
+    public_by_url, private_by_url = index(current), index(private)
     result = []
     for row, deps in zip(rows, dependencies):
+        by_url = private_by_url if 'dot_lineage' in row else public_by_url
         if deps is not None and (
                 not isinstance(deps, list) or not deps
                 or not all(isinstance(dep, dict)

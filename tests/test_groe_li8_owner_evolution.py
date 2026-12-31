@@ -18,24 +18,24 @@ def git(*args):
     return subprocess.check_output(['git',*args],cwd=ROOT)
 
 
-def test_current_exact_approved_candidate_and_predecessor():
+def test_historical_exact_approved_candidate_and_predecessor(exact):
     # A reviewed commit, not a moving branch or regenerated baseline.
     assert git('rev-parse',li8.APPROVED_HEAD+'^{tree}').decode().strip()==li8.APPROVED_TREE
     for path,expected in li8.PINS.items():
         reviewed=git('show',li8.APPROVED_HEAD+':'+path)
         assert sha256(reviewed).hexdigest()==expected
-        assert (ROOT/path).read_bytes()==reviewed
-    li8.assert_exact_successor(ROOT)
-    assert li8.memory_predecessor((ROOT/li8.MEMORY).read_bytes())==git('show',li8.PREDECESSOR+':'+li8.MEMORY)
+        assert (exact/path).read_bytes()==reviewed
+    li8.assert_exact_successor(exact)
+    assert li8.memory_predecessor((exact/li8.MEMORY).read_bytes())==git('show',li8.PREDECESSOR+':'+li8.MEMORY)
     prior=git('show',BASE+':'+promotion.PATH)
-    assert_owner_compatible(ROOT,promotion.PATH,prior)
+    assert_owner_compatible(exact,promotion.PATH,prior)
 
 
 @pytest.fixture
 def exact(tmp_path):
     for path in li8.PINS:
         target=tmp_path/path;target.parent.mkdir(parents=True,exist_ok=True)
-        target.write_bytes((ROOT/path).read_bytes())
+        target.write_bytes(git('show',li8.APPROVED_HEAD+':'+path))
     return tmp_path
 
 

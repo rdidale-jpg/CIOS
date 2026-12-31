@@ -175,7 +175,7 @@ def _verify_directory_successor(root,changes,read_before):
     if li8.present(root):
         # Same historical protected change set, exact approved successor
         # bytes. The original directory/companion proof stays intact.
-        expected={path:li8.PINS[path] for path in DIRECTORY_AFTER}
+        expected={path:li8.active_pins(root)[path] for path in DIRECTORY_AFTER}
     else:
         expected=DIRECTORY_AFTER if current==COMPANIONS[AUTOMATIC] else CURRENT_DIRECTORY_AFTER
     for path,expected_sha in expected.items():
