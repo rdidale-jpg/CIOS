@@ -86,6 +86,9 @@ def source_select(raw, fmt, selector):
         rows = [r for r in reader if r.get(key) == value]
         require(len(rows) == 1 and None not in rows[0])
         return rows[0][column]
+    if fmt == "html":
+        from . import groe_factory_html
+        return groe_factory_html.select(raw, selector)
     if fmt == "pdf":
         # Bounded exact text rows; no OCR guess, semantic regex, arbitrary
         # code or researcher-supplied selector. One label, unique row.

@@ -945,6 +945,17 @@ class FloraWebHandler(BaseHTTPRequestHandler):
                 from cios.applications.flora.mundara_profile import save_request
                 save_request(self)
                 return
+            if self.path in {'/mundara/integration-control/bind-portfolio','/mundara/integration-control/revoke-bindings'}:
+                from cios.applications.flora import integration_subject_commission as commission, integration_control
+                from cios.applications.flora.mundara_users import owner
+                owner(self.headers)
+                _, values = read_form(self, 16384)
+                if set(values)!={'csrf','plan'} or any(len(v)!=1 for v in values.values()):
+                    raise PermissionError("Request verification failed")
+                operation=commission.approve if self.path.endswith('/bind-portfolio') else commission.revoke
+                operation(self.headers,one(values,'csrf'),one(values,'plan'))
+                self._redirect(integration_control.PATH)
+                return
             if self.path == '/mundara/integration-control/activate-portfolio':
                 from cios.applications.flora import integration_control
                 from cios.applications.flora.mundara_users import owner

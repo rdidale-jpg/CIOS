@@ -38,7 +38,7 @@ from .research_intelligence.source_lifecycle import integration_current_revision
 
 PATH = '/mundara/integration-control'
 SUBMIT = '/operations/integration/deliver'
-ACTIONS = {PATH+'/'+a for a in ('activate','recurring','pause','resume','revoke','activate-portfolio')}
+ACTIONS = {PATH+'/'+a for a in ('activate','recurring','pause','resume','revoke','activate-portfolio','bind-portfolio','revoke-bindings')}
 PREFIX = 'groe:li6:control:'
 # One entire group, capped by LI-5/6 limits; no request supplies a generic command.
 MAX_BODY = 900 * 1024
@@ -681,7 +681,21 @@ def submit(raw):
 def render(headers):
     actor=owner(headers)
     csrf=cookie_token(headers,CSRF_COOKIE)
-    chunks=[];portfolio=''
+    chunks=[];portfolio='';commissioning=''
+    from . import integration_subject_commission as subjects
+    try:
+        plan=subjects.preview(headers)
+        if plan['matched']:
+            labels=''.join('<li>'+escape(' · '.join(item))+'</li>' for item in plan['subjects'])
+            commissioning='<section><h2>Connect existing twins</h2><p>Approve the exact matched public identities once. This does not activate promotion or Source rights.</p><ul>'+labels+'</ul>'+form(PATH+'/bind-portfolio',csrf,f'<input type="hidden" name="plan" value="{plan["digest"]}">',f'Connect {plan["matched"]} existing twin lanes')+'</section>'
+    except (PermissionError,ValueError,KeyError,TypeError,OSError):
+        pass
+    try:
+        revocation=subjects.revocation_preview(headers)
+        if revocation['count']:
+            commissioning+=form(PATH+'/revoke-bindings',csrf,f'<input type="hidden" name="plan" value="{revocation["digest"]}">',f'Revoke {revocation["count"]} portfolio bindings')
+    except (PermissionError,ValueError,KeyError,TypeError,OSError):
+        pass
     try:
         ready=bool(_pins())
     except PermissionError:
@@ -738,5 +752,6 @@ def render(headers):
         +('<p>Independent issuer trust pins configured.</p>' if ready else '<p><strong>HOLD:</strong> independent reviewer and Source trust anchors are not configured. No native promotion can run.</p>')
         +('<p>First proof and replay are required before recurring promotion. Priorities: certification gaps, industry breadth, freshness.</p>')
         +(('<p>Portfolio approval covers only the current reviewed scopes, exact approved axes and independently effective standing Source categories at the existing pin.</p>'+portfolio) if portfolio else '')
+        +commissioning
         +(''.join(chunks) if chunks else '<p>No reviewed activation proposals for your authorised twins yet.</p>')
         +'<p><a href="/mundara/uk">Back to Groe</a></p>')
