@@ -31,6 +31,8 @@ NATIVE_BEFORE = '015302ce5ad1ed9304e699251c81e2b747aa32e75adc76596d16182dcc048b9
 INSERTION = b'            if self.path == \'/mundara/integration-control/activate-portfolio\':\n                from cios.applications.flora import integration_control\n                from cios.applications.flora.mundara_users import owner\n                owner(self.headers)\n                _, values = read_form(self, 16384)\n                if set(values)!={\'csrf\',\'plan\'} or any(len(v)!=1 for v in values.values()):\n                    raise PermissionError("Request verification failed")\n                integration_control.owner_activate_portfolio(self.headers,one(values,\'csrf\'),one(values,\'plan\'))\n                self._redirect(integration_control.PATH)\n                return\n'
 
 def present(root):
+    from . import groe_commissioning_owner_evolution as commissioning
+    if commissioning.present(root): return True
     root = Path(root)
     marker = root / REGISTRATION
     if marker.exists() or marker.is_symlink():
@@ -45,7 +47,16 @@ def present(root):
     return False
 
 
+def active_pins(root):
+    from . import groe_commissioning_owner_evolution as commissioning
+    return commissioning.PINS if commissioning.present(root) else PINS
+
+
 def assert_exact_successor(root):
+    from . import groe_commissioning_owner_evolution as commissioning
+    if commissioning.present(root):
+        commissioning.assert_exact_successor(root)
+        return
     root = Path(root)
     for path, expected in PINS.items():
         relative = Path(path)

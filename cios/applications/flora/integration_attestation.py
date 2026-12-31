@@ -8,7 +8,7 @@ No token or private input is logged or persisted. Absent/partial config holds.
 from __future__ import annotations
 
 import base64
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from hashlib import sha256
 import json
@@ -26,6 +26,7 @@ MODE = 'github_oidc_owned_source_v1'
 WORKFLOW_ENV = 'FLORA_LI7_REVIEW_WORKFLOW_SHA'
 SUBJECT_ENV = 'FLORA_LI7_REVIEW_SUBJECT'
 SOURCE_ENV = 'FLORA_LI7_SOURCE_AUTHORITY_SHA256'
+SCHEDULE_ENV = 'FLORA_GROE_PORTFOLIO_SCHEDULE_MODE'
 ISSUER = 'https://token.actions.githubusercontent.com'
 JWKS = ISSUER + '/.well-known/jwks'
 REPO = 'rdidale-jpg/CIOS'
@@ -57,6 +58,13 @@ def digest(value):
 
 def hex_value(value, n):
     return isinstance(value, str) and re.fullmatch('[a-f0-9]{'+str(n)+'}', value) is not None
+
+
+def scheduled_mode():
+    # Separate revocable production event permission; absent is a denial.
+    mode=os.getenv(SCHEDULE_ENV, 'disabled')
+    require(mode in ('disabled','proposal','deliver'))
+    return mode
 
 
 def keyless_enabled():
@@ -136,9 +144,16 @@ class Verified:
     review_digest: str
     queue_digest: str
     offer_digest: str | None
+    event: str = 'workflow_dispatch'
+    scheduled_authority: str = 'disabled'
+    local_binding_guard: object = field(default=None, repr=False, compare=False)
 
     def check(self, purpose, payload):
         require(time.time() < self.expires and configured()==self.trust)
+        if self.event=='schedule':
+            require(scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled')
+        if self.local_binding_guard is not None:
+            self.local_binding_guard(purpose)
         expected={'review':self.review_digest,'queue':self.queue_digest,'offer':self.offer_digest}
         require(purpose in expected and expected[purpose] is not None and digest(payload)==expected[purpose])
         return datetime.fromtimestamp(self.expires,timezone.utc)
@@ -161,9 +176,18 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
             and header.get('alg')=='RS256' and header.get('typ','JWT')=='JWT'
             and isinstance(header.get('kid'),str) and 0<len(header['kid'])<=256)
     require(isinstance(claims,dict))
+
+    event=claims.get('event_name')
+    scheduled='disabled'
+    if event=='schedule':
+        scheduled=scheduled_mode()
+        require('fact_lane' in review and ((scheduled=='proposal' and offer is not None)
+                or (scheduled=='deliver' and offer is None)))
+    else:
+        require(event=='workflow_dispatch')
     exact={'iss':ISSUER,'aud':audience(review,queue,offer),'sub':trust.subject,
            'repository':REPO,'repository_id':REPO_ID,'repository_owner_id':OWNER_ID,
-           'ref':'refs/heads/main','ref_type':'branch','event_name':'workflow_dispatch',
+           'ref':'refs/heads/main','ref_type':'branch','event_name':event,
            'runner_environment':'github-hosted','workflow_ref':CALLER,
            'job_workflow_ref':WORKFLOW+'@'+trust.workflow_sha,
            'job_workflow_sha':trust.workflow_sha}
@@ -187,4 +211,4 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     require(2048<=modulus.bit_length()<=4096 and exponent==65537)
     rsa.RSAPublicNumbers(exponent,modulus).public_key().verify(
         _b64(encoded[2]), '.'.join(encoded[:2]).encode('ascii'),padding.PKCS1v15(),hashes.SHA256())
-    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None)
+    return Verified(trust,exp,digest(review),digest(queue),digest(offer) if offer is not None else None,event,scheduled)

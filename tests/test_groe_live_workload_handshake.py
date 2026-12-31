@@ -86,8 +86,13 @@ def test_exact_additive_successor_and_reviewed_shared_reviewer_pin():
     assert evolution.predecessor(evolution.APP_PATH,current)==old
     tampered=current+b"\n# unreviewed modification\n"
     assert evolution.predecessor(evolution.APP_PATH,tampered)==tampered
+    from tools.research import groe_commissioning_owner_evolution as commissioning
     for p,h in evolution.COMPANIONS.items():
-        assert sha256(Path(p).read_bytes()).hexdigest()==h
-    caller=Path(".github/workflows/groe-li7-dispatch.yml").read_text()
+        assert sha256(check_output(["git","show",commissioning.PREDECESSOR+":"+p])).hexdigest()==h
+        assert sha256(Path(p).read_bytes()).hexdigest()==commissioning.PINS[p]
+    caller=check_output(["git","show",commissioning.PREDECESSOR+":.github/workflows/groe-li7-dispatch.yml"]).decode()
     assert caller.count("groe-li7-review.yml@"+hs.REVIEWER_SHA)==2
+    current=Path(".github/workflows/groe-li7-dispatch.yml").read_text()
+    assert current.split("\n  identity-proof:\n")[1]==caller.split("\n  identity-proof:\n")[1]
+    assert current.count("groe-li7-review.yml@"+hs.REVIEWER_SHA)==1
     assert hs.REVIEWER_SHA!="UNCONFIGURED"

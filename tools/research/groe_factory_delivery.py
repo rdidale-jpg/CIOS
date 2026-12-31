@@ -168,7 +168,7 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
         raise review.ReviewHold("Complete group cannot enter existing monetary delivery") from None
 
 
-def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, budget=10):
+def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, budget=10, stable_origins=None):
     """Bounded operator-side multi-twin cycle; whole groups and isolated holds.
 
     The submitter is the existing independently trusted, content-bound delivery
@@ -185,6 +185,8 @@ def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, bu
         if group.lane!="independent_review":
             count("held_or_revalidation");continue
         plan=plans.get(group.digest)
+        if stable_origins is not None and group.digest not in stable_origins:
+            count("research_run_hold");continue
         if not plan:
             count("no_independent_semantic_plan");continue
         try:
@@ -198,7 +200,8 @@ def cycle(groups, rows, plans, read_original, submit_reviewed, *, checkpoint, bu
         contracts[plan.policy_id]=contract
         try:
             row,blob=rows[group.digest]
-            packet=prepare(group,row,plan,read_original,checkpoint=checkpoint,blob=blob)
+            origin=checkpoint if stable_origins is None else stable_origins[group.digest]
+            packet=prepare(group,row,plan,read_original,checkpoint=origin,blob=blob)
         except (review.ReviewHold,KeyError):
             count("independent_review_hold");continue
         # Never retry a policy after ambiguous delivery, even if other groups

@@ -1,12 +1,15 @@
 name: Groe LI-7 controlled independent review
 on:
   # One-shot read-only identity receipt on a reviewed workflow change.
-  # No schedule, no delivery on push.
+  # Push remains strictly proof-only. The separate portfolio schedule
+  # can do no production work until independently commissioned on Groe.
   push:
     branches: [main]
     paths:
       - '.github/workflows/groe-li7-dispatch.yml'
       - '.github/workflows/groe-li7-review.yml'
+  schedule:
+    - cron: "20 * * * *"
   workflow_dispatch:
     inputs:
       identity_proof:
@@ -43,12 +46,28 @@ jobs:
       operator_scope: ${{ secrets.GROE_LI7_OPERATOR_SCOPE }}
   portfolio:
     if: github.repository_id == '1283098632' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.identity_proof && inputs.portfolio
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@9b385ea591ee714f3185c8e5fa8591f49d283904
+    concurrency:
+      group: groe-portfolio-independent-review
+      cancel-in-progress: false
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@b34a3c09db7d20f3471bc6cfdd549e4cd9e0b644
     with:
       portfolio: true
       deliver: ${{ inputs.deliver }}
       proposal: ${{ inputs.proposal }}
       window: ${{ inputs.window }}
+    secrets:
+      portfolio_catalogue: ${{ secrets.GROE_LI8_OPERATOR_CATALOGUE }}
+  scheduled-portfolio:
+    # No delivery inputs or bootstrap credentials from the triggering event.
+    # The trusted catalogue selects a bounded mode; the existing live verifier
+    # must independently authorise that exact event/mode and active Source/scope.
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'schedule'
+    concurrency:
+      group: groe-portfolio-independent-review
+      cancel-in-progress: false
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@b34a3c09db7d20f3471bc6cfdd549e4cd9e0b644
+    with:
+      portfolio: true
     secrets:
       portfolio_catalogue: ${{ secrets.GROE_LI8_OPERATOR_CATALOGUE }}
   identity-proof:

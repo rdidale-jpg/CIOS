@@ -89,7 +89,7 @@ def present(root):
 
 def active_pins(root):
     from . import groe_operational_owner_evolution as operational
-    return operational.PINS if operational.present(root) else PINS
+    return operational.active_pins(root) if operational.present(root) else PINS
 
 def assert_exact_successor(root):
     from . import groe_operational_owner_evolution as operational

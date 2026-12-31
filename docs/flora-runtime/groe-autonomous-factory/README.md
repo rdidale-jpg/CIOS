@@ -670,3 +670,145 @@ Local focused owner, Source, and handshake regression: 113 passed.
 Hosted validation of the new candidate and exact R1.2 release decision
 remain required before any release; standing production permissions and
 activation remain independently unresolved.
+
+### Operational commissioning candidate continuation (31 December 2026)
+
+Engineering working cut based on live #847 merge
+`5583a76ebb1e33e96caa565690aacbe2184bae06`. Existing workload proof,
+approved promotion owner, public design and Source/tenant controls are not
+treated as grants. **No production operation has taken place.**
+
+- Living research feed: fixed repository and dedicated research ref, exact
+  before/fetch/after readback, existing immutable anchor
+  `cf9dee44799ca6852ea03cca62307b4ecbb2dbbe`, linear ancestry, each
+  parent/child diff constrained to regular research handoff files, immutable
+  observation/Source manifests and bounded input. Only cumulative register
+  and README may change. Amendments of existing runs are held independently;
+  outside-path, rewrite, symlink, executable, deletion, or ref race holds the
+  feed. Every group uses its original run commit in the reviewer/archive,
+  preserving byte-identical replay across later head advances. Read-only real
+  check of research `14fc624a3273ffd7581e9162cca0edd78d091ccd` found ten
+  descendant research commits, 110 newly added regular files, 4,493 candidate
+  groups and 2,296 independently review-routed groups with stable origins
+  (zero amended runs). This is not source or semantic verification.
+- Proposed scheduler: hourly at minute 20, mutually exclusive portfolio
+  jobs, independently pinned reviewer, rotating bounded windows, no
+  production operation from push. Missing catalogue is read-only; a separate
+  exact approved schedule-mode setting in Groe defaults disabled, restricts
+  signed scheduled proposals versus delivery, and rechecks on each verified
+  use. The existing manual route remains and the existing proof-only push
+  stays pinned to its prior reviewer. The proposed trigger is not enabled in
+  production; a real new reviewer/event proof remains required.
+- Proposed existing Source-owner one-time commissioning extension:
+  same approved Render service, mounted lifecycle, exact release commit,
+  separately authorised standing policy object and digest, reviewer pin,
+  short-lived exact commissioning approval, no simultaneous legacy owner or
+  Source commissioning, private backup/intent/receipt. An absent lifecycle,
+  existing different policy, unresolved journal or tampered decision holds.
+  Only adds one exact approved policy object to the existing envelope;
+  preserves every Source revision/other field and confers no public
+  publication, tenant scope or canonical write. No real policy contents
+  or config changes have been made. The enablement environment name is
+  disabled/absent by default.
+
+151 focused local tests passed, including historical reviewer paths, actual
+isolated append/replay, real synthetic RSA token denial and new branch/source
+commissioning tests. Existing exact protected historical pins and release
+comparators have not been modified. This is an unmerged engineering candidate,
+not a hosted or release-ready cut. The dispatcher must pin the immutable
+reviewer commit `ef1b99ae647693e8abd97ef1a9b380420ded97f1`; no release,
+schedule or production config is authorised from this document.
+
+**Unresolved operational dependency:** the connected GitHub tool cannot
+securely provision `GROE_LI8_OPERATOR_CATALOGUE`, which depends on actual
+authenticated existing private scope and independent semantic review. Do not
+export private scope, infer IDs from public twins, use personal credentials,
+or put the catalogue in repository/public files. Recommend one further
+explicit protected-boundary decision to keep authenticated private target
+resolution in Groe, with independent reviewer attesting the complete facts
+and a server-owned approved plan binding, then the existing owner applying
+all Source/ACL/standing-policy/canonical checks. Return aggregate results
+only. The current short-lived proposal window also needs a standing-policy
+approval lifetime design with fresh Source/identity checks at real append,
+not expired proof reuse. This must be resolved as part of the same
+commissioning cut rather than a separate pilot. Actual authoritative
+certification inventory, real cross-portfolio append/replay, industry and
+native design QA all remain outstanding. No certification, Pipeline,
+financial run, actual identity/Source grant, new scheduled task, private
+access, or research #809 merge. Existing hourly research Dot unchanged.
+
+### Candidate: public-only reviewer and private server binding
+
+This supersedes the earlier requirement to export the private operator
+catalogue to GitHub for this new lane. The existing review path is unchanged.
+
+- Immutable reviewer may read `tools/research/groe_public_review_catalogue.json`
+  from its own reviewed commit (not the Dot data branch). The public
+  `groe-portfolio-public-review-v1` catalogue has the existing exact public
+  source/semantic rules and legacy whole-group review data, but the policies
+  omit private `scope` and `policy_id`. Deterministic synthetic identities are
+  only serialization placeholders. No real public catalogue has yet been
+  approved; none is seeded by this change.
+- Groe alone reads `FLORA_GROE_PUBLIC_SUBJECT_BINDINGS` and its byte SHA-256
+  `FLORA_GROE_PUBLIC_SUBJECT_BINDINGS_SHA256`. This is existing-server private
+  configuration, not a GitHub secret, a new identity or a rights grant.
+  Its exact schema is `groe-public-subject-v1`, with bindings containing the
+  complete reviewed public policy, its exact existing owner/workspace/twin
+  scope, and the existing intended policy ID. Absent, changed, ambiguous,
+  expired, unauthorised or unreviewed binding holds. The real mapping must be
+  established from an authenticated existing owner inventory and reviewed
+  public identity facts; public names alone cannot establish it.
+- Only after validating the actual signed public packet, the entire archive,
+  paired typed facts, exact claims/lineage and owner mapping, the server
+  replaces serialization identities deterministically. Values, source URLs,
+  revisions, scope/period/units, provenance and statements remain unchanged.
+  The rebound archive matches normal scoped serialization, not a new writer.
+  Its scoped authority is request-local and rechecks the original signature
+  binding/expiry, exact mapping and existing ACL. Existing Source registration,
+  effective staging/retention decisions, standing policy, actual novelty and
+  canonical transaction controls are not bypassed. Response stays aggregate.
+- For this lane only, a fully verified pending plan is reviewable throughout its
+  existing finite policy term, without reusing a short-lived JWT. Duplicate
+  fresh offers preserve the existing exact pending plan. Approval re-reads
+  current revisions and effective owned Source categories, their exact
+  decision digests, mapping and actual owner scope. Every actual delivery
+  still needs a fresh signed review and exact standing policy. No perpetual
+  authority or automatic owner approval is added.
+- Local proof uses synthetic existing owner stores and signed issuer tokens:
+  monetary and structured append/replay, zero-write hold, duplicate/changed
+  mapping, claim/archive/offer tampering, wrong scope, missing pin, and
+  post-transport-expiry Source revalidation. 181 focused tests passed across
+  the new path and existing review/Source/owner mechanisms. The previously
+  approved *exact* protected companion pins correctly rejected this candidate
+  (22 failures in that suite). Do not update pins or claim green validation
+  without explicit review of this successor.
+
+Production remains HOLD: the actual independently reviewed six-industry
+public semantic catalogue, private existing-owner bindings, approved Source
+policy installation, exact new workload trust and authorised schedule are
+not provisioned. No private inventory was read/exported, no canonical
+promotion, Source policy change, credentials, certification or Pipeline
+operation occurred. Industry QA and native user journey proof remain required.
+
+The later public-only reviewer candidate supersedes the earlier experimental
+reviewer pin for the portfolio manual/scheduled jobs:
+`b34a3c09db7d20f3471bc6cfdd549e4cd9e0b644`, tree
+`4031e56ddf19fd425cf9d85fbb772d1cde420a81`. The identity-only push path remains
+pinned to its previously approved reviewer; no new trust is claimed.
+
+### Exact engineering acceptance, 31 December 2026
+
+Rob approved the exact published protected engineering candidate above:
+head `9a27a491e20abb9d70f83456b385ea589bf6d24d`, base
+`5583a76ebb1e33e96caa565690aacbe2184bae06`, tree
+`58e244615224f4c85da355103eee568c8f54b83b`. This accepts fresh validation
+of the bounded code evolution only. Historical pins remain byte-identical;
+the additional exact successor checker binds every changed runtime and
+reviewer/workflow companion to that immutable candidate, rejects unknown,
+missing, mixed, executable or aliased paths, and preserves the native
+proof-only route and historical memory/Blueprint contracts. The commercial
+workflow retains its existing tests and adds the exact immutable commits
+and new focused suites. The initial isolated historical/successor and
+handshake regression check passed 140 tests. Hosted R1.2, release, production
+Source policy, private mapping and actual event activation remain separate.
+No live configuration or research automation has changed.

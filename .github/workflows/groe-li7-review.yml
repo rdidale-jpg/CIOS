@@ -27,7 +27,7 @@ permissions:
   id-token: write
 jobs:
   review:
-    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.identity_proof
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && inputs.portfolio && !inputs.deliver && !inputs.proposal)) && !inputs.identity_proof
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -59,7 +59,7 @@ jobs:
           assert claims['aud']=='urn:groe:li7:bootstrap'
           assert claims['repository']=='rdidale-jpg/CIOS' and claims['repository_id']=='1283098632'
           assert claims['repository_owner_id']=='297654141' and claims['ref']=='refs/heads/main'
-          assert claims['event_name']=='workflow_dispatch' and claims['runner_environment']=='github-hosted'
+          assert claims['event_name']==os.environ['GITHUB_EVENT_NAME'] and claims['event_name'] in ('workflow_dispatch','schedule') and claims['runner_environment']=='github-hosted'
           assert claims['workflow_ref']=='rdidale-jpg/CIOS/.github/workflows/groe-li7-dispatch.yml@refs/heads/main'
           assert claims['job_workflow_ref']=='rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@'+sha
           with open(os.environ['GITHUB_OUTPUT'],'a') as output: output.write('sha='+sha+'\n')
@@ -81,6 +81,8 @@ jobs:
           git checkout --detach "$TRUSTED_SHA"
           test "$(git rev-parse HEAD)" = "$TRUSTED_SHA"
           if [[ "$PORTFOLIO" == "true" ]]; then
+            # The trusted portfolio reviewer itself fetches and audits the
+            # fixed research ref as data; the old exact anchor remains in code.
             git fetch --depth=1 --filter=blob:none origin cf9dee44799ca6852ea03cca62307b4ecbb2dbbe
             test "$(git rev-parse FETCH_HEAD)" = cf9dee44799ca6852ea03cca62307b4ecbb2dbbe
           else
@@ -111,9 +113,13 @@ jobs:
           LI8_PROPOSAL: ${{ inputs.proposal }}
           LI8_WINDOW: ${{ inputs.window }}
           LI8_OPERATOR_CATALOGUE: ${{ secrets.portfolio_catalogue }}
+          LI8_LIVING_FEED: 'true'
         run: |
           set -euo pipefail
-          if [[ "$LI8_DELIVER" != "true" ]]; then
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
+            test "$LI8_DELIVER" != "true" -a "$LI8_PROPOSAL" != "true"
+            export LI8_MODE=scheduled
+          elif [[ "$LI8_DELIVER" != "true" ]]; then
             test "$LI8_PROPOSAL" != "true"
             export LI8_MODE=dry
           elif [[ "$LI8_PROPOSAL" == "true" ]]; then
