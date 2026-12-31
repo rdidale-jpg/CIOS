@@ -1,0 +1,547 @@
+{
+  "schema": "public_pdf_original_revision_screen_v1",
+  "checkpoint": "6501c3c816c7903c9454b0c6f9461ca965f1b1b5",
+  "run_at_utc": "2026-12-31T12:05:08.824149+00:00",
+  "limitations": "Front matter marker not permission or full document review; no actual Source grant, original document copying, private data or admission.",
+  "summary": {
+    "banking": {
+      "selected": 3,
+      "http200": 3,
+      "exact": 3,
+      "exact_with_ogl_marker": 0,
+      "exact_groups_touched": 4
+    },
+    "aviation": {
+      "selected": 3,
+      "http200": 3,
+      "exact": 3,
+      "exact_with_ogl_marker": 1,
+      "exact_groups_touched": 6
+    },
+    "government": {
+      "selected": 3,
+      "http200": 3,
+      "exact": 3,
+      "exact_with_ogl_marker": 3,
+      "exact_groups_touched": 45
+    },
+    "energy": {
+      "selected": 3,
+      "http200": 3,
+      "exact": 3,
+      "exact_with_ogl_marker": 0,
+      "exact_groups_touched": 21
+    },
+    "technology": {
+      "selected": 3,
+      "http200": 3,
+      "exact": 3,
+      "exact_with_ogl_marker": 3,
+      "exact_groups_touched": 7
+    },
+    "telecommunications": {
+      "selected": 3,
+      "http200": 3,
+      "exact": 3,
+      "exact_with_ogl_marker": 2,
+      "exact_groups_touched": 12
+    }
+  },
+  "records": [
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6835d049214f7f554cf6931d/Consolidated_directions_to_NatWest.pdf",
+      "expected_sha256": "19320d02b7b7d07f08cae07985a090206dda3a220ef2f33a09057564e60d0f8c",
+      "links": [
+        [
+          "banking",
+          [
+            "022a5f1bd75c4b3513c1faeaba4bdfae600bfd1b5ff4d38951d8e0bb1fa9d4f5",
+            "d9e0487e36c356351fb95222149103934ffce40043d736d0c0e8982fd8a5fbb0",
+            "1afcb58de422240b5123463f399648e8c7a6d394917ed9c2059432346f69b4cc",
+            "4f059cef788f313b60f0de172c4b01001f10b8bd2d453b0bf80f627fdfc2592e"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 228888,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "19320d02b7b7d07f08cae07985a090206dda3a220ef2f33a09057564e60d0f8c",
+      "pages": 15,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6836be3cc239ae3e866c0412/Varied_directions_to_NatWest.pdf",
+      "expected_sha256": "9c87fcafe5469d8e999e7b85bc841d85efa3e540b8de2520e37615b825689978",
+      "links": [
+        [
+          "banking",
+          [
+            "d9e0487e36c356351fb95222149103934ffce40043d736d0c0e8982fd8a5fbb0",
+            "4f059cef788f313b60f0de172c4b01001f10b8bd2d453b0bf80f627fdfc2592e"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 130844,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "9c87fcafe5469d8e999e7b85bc841d85efa3e540b8de2520e37615b825689978",
+      "pages": 5,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/630dceb4d3bf7f365dd48936/Directions_to_NatWest.pdf",
+      "expected_sha256": "9e493164741fb553ecf2c5570a4424ae8b6691550460ed858d0bd63bfcf590e7",
+      "links": [
+        [
+          "banking",
+          [
+            "4f059cef788f313b60f0de172c4b01001f10b8bd2d453b0bf80f627fdfc2592e"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 255057,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "9e493164741fb553ecf2c5570a4424ae8b6691550460ed858d0bd63bfcf590e7",
+      "pages": 18,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6569b5f3c842a1000d8d7a7c/dft-airport-slot-reform-consultation-impact-assessment.pdf",
+      "expected_sha256": "7b4d33227c01a9add0c031eb0ef48d9c8347b035f9962ea7317118d75f098efb",
+      "links": [
+        [
+          "aviation",
+          [
+            "380909d40816e791225db68c6754107ba5b76ae134cf805d13227bd64e6bd0ed",
+            "9d778cb8a2317e985b20738d824bf4d37d9f3c6b9808cce5369166e666d9ee3b",
+            "b190358acb4f860988d1d7972986ac7e20580f27a08a8cb7331aef280108dde5",
+            "0b0ae9742e973fb44dd01076b8bffa28d89b672210f852da25a0a4fd96d4e677",
+            "9f396b7dadae23f08c589b66e94191825b0e9e02226a7fdfdf2b90e9fd36b601"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 2424023,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "7b4d33227c01a9add0c031eb0ef48d9c8347b035f9962ea7317118d75f098efb",
+      "pages": 88,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/67ade2552c594609b38acd51/reach-for-the-sky-challenge-fund-monitoring-and-evaluation-2024.pdf",
+      "expected_sha256": "cb58f0265bdb25adfdb494afc1b54f395a9cd533aa460f6c91f949da1825e22c",
+      "links": [
+        [
+          "aviation",
+          [
+            "d2294bf47b101f76d8a48224f3d115564f84fabef7e4b356cec5c47f1e664f09"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 1706149,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "cb58f0265bdb25adfdb494afc1b54f395a9cd533aa460f6c91f949da1825e22c",
+      "pages": 44,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a15acc029bb11891b1cf150/transport-evaluation-programme-2026.pdf",
+      "expected_sha256": "a80ab0f7d66e99f457977ec9e99addaae085899e591122925779f52ae07187b9",
+      "links": [
+        [
+          "aviation",
+          [
+            "d2294bf47b101f76d8a48224f3d115564f84fabef7e4b356cec5c47f1e664f09"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 418564,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "a80ab0f7d66e99f457977ec9e99addaae085899e591122925779f52ae07187b9",
+      "pages": 40,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": true
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a992bc45a0c25165ae46825/nhs-england-annual-report-and-accounts-2025-2026.pdf",
+      "expected_sha256": "9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e",
+      "links": [
+        [
+          "government",
+          [
+            "e98b8afa4dfbf3d0c4b7559e30d9d5ab725d4c791fa0a671752ae2c355a36bfe",
+            "e6979612418c481ee65b582428d23d86db5c9773bf6aefb394d94843befc6344",
+            "bc15d9393726d3b91d019592f727e5045e35c1cae03ba7490df32efff1555432",
+            "4c7806a26b6c5110a1383eae457c923fca9d28a02f4ad5cb85d35ee67d691b06",
+            "8bde20e7d21129f03233f745284a73c0bdb5c25debb32541ec2d33c8ec1fd497",
+            "103cd2834f393f251904e9b206dde09c79736853310485de2e9d953285103ccb",
+            "9bd7c09dfe235f6cb15efdd80ba44e308f64e4f57d850747229747185ec74fd7",
+            "952e353c7ff3500bc9780cbcf71d0f7800300325c8d9d20812de50127cdd234c",
+            "7e6748ebdef9db1480caaf017c4118649f45931891ddffc9552350a1c2dd4180",
+            "2c5c50a6806633e79ea3a2d49625529ab4b17a2c7d13b36acc1cfab6aca4c5ac",
+            "937abb4faf4b471c0a646b67f526fbba61d8977386f6f0915b8989a44bbb1483",
+            "2ef14e8c297c8443ded3906afff62c61ba96b65a3208bd3f31034eb41f728d06",
+            "8b2888928155a9d52f1e415bc8a551b7dd10859404a61aed4aa94e699a8687f3",
+            "5a40a33567e9107eff5ad4aca39a743d16805a4fa6ce3b182794411b9683eea8",
+            "8652d7496384299b6623fa373285c3c2a07376ef0e93f15295a760222739a05c",
+            "eefc0def567bb3fee08dd65003963891075ece2ce326c194bb61e40b97f7fcd9",
+            "2a771d25edde22cbb39410cb21f741d794aecb8f18409d38b09b4731ce78543e",
+            "8f12c8b7167cc9b0aae7a7a137e201da093d51bd6d09862c78bb963ed8d6e6ce"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 2189473,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "9373fcef1ae303ae2e683269fc1703924c837e0edb81411e56a27e6fc9b4d22e",
+      "pages": 194,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": true
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf",
+      "expected_sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07",
+      "links": [
+        [
+          "government",
+          [
+            "72c11f4a8062e9f02e31466d42ddf5cda3c24ab7da00b0b767d815f3f33d1963",
+            "334abf8a9674d280ffc4d753f0696085f6dfb560a4b8278a505a3761c6d9741d",
+            "ef0465a6942c5925453123f65ed219bcf01309d92f08ba6cc8d3235a710d6b4a",
+            "dd619c7adde248238373a8c70a51d263542b9d6a8cab99abb39156795a9d442c",
+            "b0a77cf7560330e8f0afab04149843951125ba50a3d0559c3a1121e413a7857d",
+            "a8c4920b7d4397da8d87931ae980fc0ed52607e0183c14bba68f924398cc1509",
+            "40e55b1b97af4b10a3d99e7de3b1dac63a53c4774140e2f1bd3680ed82b4474e",
+            "e561aaf4a04f67e3532d3730f00af5613437e24efd168ce5322887d632419aad",
+            "b2aa77ea96064538d5f7a3df941d82c66d28d57dbbd9f249eec4452b7bb58f7e",
+            "ed7f351586b0330b5f863d8aa8c27379fc88359bae9a3384e987ac9f0db48fd7",
+            "b9f99ce689a2e496938b81c2070b384560da5a22323e3f14e688b53bb513433f",
+            "cb0c567fe7c8b3ca480fefb785488fdaee00391910dd90383d2a5b25412d5d73",
+            "10fb392a1ef2da19f5eb0d40ac6b70182d7d353c25627f7927c4790fd6cea059",
+            "1c016c4197537b8f16343fce1882cdd64d9f9d2a8139e98ae2bdd28b3db185b3",
+            "6dd58709c5d6b78962d26ba8e4dceab99adb72e7d2fcc2c510acd23da9806465",
+            "a38fd1d2c771794f9d2dabc841e09a56ef47a9b94b87603d0d83621552975ddc",
+            "60450ea8c5456c3c7ea53a91fcc6b43b665c0b94af7a5423d0ccb5f3f5d954c2"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 11329840,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "60c3bf382903629b2b0506fa6d1c130e1c54ec6d07c994b9c539fffc6bd1bb07",
+      "pages": 329,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": true
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a4e3a53895317eadc35459e/dwp_annual_report_and_accounts_2025_to_2026.pdf",
+      "expected_sha256": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817",
+      "links": [
+        [
+          "government",
+          [
+            "b43aa1fbddd70a4b2a3ac293a5f25a235c375c29c1e26d6bfad6d98c681f1672",
+            "f978dc005a91c837d72cf41a303a09dbb8a12e9a9d755e313f7c5a4c5e046113",
+            "ede3bc0258778e42b0f060e7d5eea4f4dd7f2639eca5d9d8bc05884ad3f0dd46",
+            "7180aac26cb11933102e3429a2c5188782b138054d5ca8250d4946db36ce210d",
+            "6a210d4580289c4773e0842f61cd8bef389bd4123efe36f11a5827100fb8dbbb",
+            "d932e7406c477c3b46217ee4c1d94f89b6651612f57c1829af232373d30aaba4",
+            "18d7945b987485eb36994343fd7f0d99b18f7289f373e534433bcffad5140a6e",
+            "4d6082ad3b2f8d3ac7505bd354d17655650b1548dc448bfa4c182561a8580ebf",
+            "6e76a835497c1ba14cfa2b9158d511be781205f261023e385a7d7acf871d30bc",
+            "c598bb78150e0ab5b54e20e4c89816bcb9902d77d505a2192088985dfd657755"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 4980025,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817",
+      "pages": 422,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": true
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-01/Annual_Report_ET_strategy.pdf",
+      "expected_sha256": "7007675219d5c42a94db8bfb94459670fa5645809867ea10b43308b058afb71d",
+      "links": [
+        [
+          "energy",
+          [
+            "055846366865134c56060839ff7a45e8bdee6922655c39ab72acb26a180eddb5",
+            "21fab869237bc2b29a5004139d06725f2cd80192fe2b070f19c21b7b95bbf853",
+            "b05c02f45a906706b34a12cfeff176b47cf68b36f1f7c73160ed0ffd21ae6a6a",
+            "a81bd23a58b2cf9850322a6618642cc2005b8dcf54a50738836995bf76235183",
+            "533fea62eb8eee02c18c9efef7e6fff80da1a249e83af21bb2e8e895dabdfa96",
+            "7c44fda9b6f4b923524f167e5880fe2d7584c4970d55720318b1b2e91b028e7d",
+            "20f18c818aaf1fbfe79945ad674c4f206be8f91b5771d845d1384ae45d1a321d",
+            "095ec3c55e69e3c9927465ac8920d3c3ae7b5f3ae0d9e5339b9ceb312e50767c"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 980598,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "7007675219d5c42a94db8bfb94459670fa5645809867ea10b43308b058afb71d",
+      "pages": 39,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6ada0fd1d798ae11e9bc5bd0/Water-industry-performance-insights-A-joint-water-regulator-report.pdf",
+      "expected_sha256": "10bd882a864ff7d2af2091a280f29903b5b5950d0d0b933d0ad5f0edc1c74606",
+      "links": [
+        [
+          "energy",
+          [
+            "ca7174ef9fb05ae0beef4300a4116822e677213a35373bddaa477134a63788c3",
+            "99b72f2b8458cd51667074a92a47c80542f3c84e8240852b2c12e92833e8a29e",
+            "13ce5a5fc78aa3e597fc530cd3baffdaae07f3ab2aec2b44cf55a749b146c595",
+            "761a00d87e7ead4dbc112d1eff181e5349d47f3d3f00a3b2f63ddf08460afe1e",
+            "008a7ba5ba2b900a8140d700f23894502ab5a6e7c880855ea2c2e34f7329983e",
+            "f09853321d1210e86534dd48402a4e25dd5c1bfc6f818542bbf13900bbf791b1",
+            "e512ba5bce850cc0a2bdbe208c315d470996774d666863a47042f1bfc1a56f9a"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 5644716,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "10bd882a864ff7d2af2091a280f29903b5b5950d0d0b933d0ad5f0edc1c74606",
+      "pages": 34,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-01/ED-annual-report-2024-2025.pdf",
+      "expected_sha256": "736a7b129d1e4315c065676a0e0e532679d99d4313c20f6a91b4fcf163956790",
+      "links": [
+        [
+          "energy",
+          [
+            "1047f728f668497c50b1478724f36eed860d1bf9b115fc0a6286590d9caa5f71",
+            "fbe570c5c02c3edba59f5b3b61b5573166e25f812212d9da3a0fa5c03ebf4878",
+            "3c100e43272dbfd6b788eb2c5ac716ce821f2fa269b6262fc49734186d0a26f8",
+            "666a190518716ef6cd0add15f7c04efdd49fc6156053e059fdd3a1a0f8c161e4",
+            "64ff38beccfd973512cb1afbbe9d921d0074628091486d56689ef5237cf5c8e0",
+            "0c668b32158e59a0b7b4517ef5335d18b0a508712b94f0a599f87739c9dd2787"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 1344239,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "736a7b129d1e4315c065676a0e0e532679d99d4313c20f6a91b4fcf163956790",
+      "pages": 43,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6ad1cb60e5db84746b4796d1/Update_on_cloud_actions_-_covering_March_to_October_2026.pdf",
+      "expected_sha256": "3cfb1f7e620b7ec44266b1a8c15fca0ebd5982a026b24a9020050bf93fd64a0a",
+      "links": [
+        [
+          "technology",
+          [
+            "9bcbe3c598018208e2efa2db3d0fa692ede005ee908361acbc8669fb16736afc",
+            "2169672f8f862f7ba9bcdaebdc8a71865cebca5aa5eb64baf050dd28bc887504",
+            "5c685d320e36fdaf94b72e1dc327999b84ab689cf17d6ddf9d45315815462497",
+            "6cbfa1a5513e6b49db28ea856c1073fc336753812b2ee493dbc2cf5066c19d12",
+            "11b600c0b449d94991635ee5ce1d803c25f7998f65bdd92052f6422c7c098d5b"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 343545,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "3cfb1f7e620b7ec44266b1a8c15fca0ebd5982a026b24a9020050bf93fd64a0a",
+      "pages": 23,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/688b8891fdde2b8f73469544/final_decision_report.pdf",
+      "expected_sha256": "c33adc90cded362a6921773b27680bfa4d5a884c19f33365b3035c7b5dc5702f",
+      "links": [
+        [
+          "technology",
+          [
+            "e9840572ff2927d46f51c99a7b5cfea49095958c1d5526f9faed6a5f39d5286a"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 5055795,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "c33adc90cded362a6921773b27680bfa4d5a884c19f33365b3035c7b5dc5702f",
+      "pages": 637,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69774e71276692606c0137fe/sia-annual-report-2024-25.pdf",
+      "expected_sha256": "de8af864649dc0afe4b00759d4f644a5d2ea2c357d96cd7855302b08deb62ed1",
+      "links": [
+        [
+          "technology",
+          [
+            "e8536c1daaedd43fc269758fabf50949092b2c806eaef50bec890ff86605ea6d"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 1114613,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "de8af864649dc0afe4b00759d4f644a5d2ea2c357d96cd7855302b08deb62ed1",
+      "pages": 116,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": true
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a2140758e85b4e5346abeea/DSIT_ACT_Sector_Study_2026_-_Final_Report.pdf",
+      "expected_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "2c2119c1abed30b1894410a73f430a4a2607b7ba2de922d1ebcfb52621e866b6",
+            "f6145f336e5a00f6baa4504138604d2054ec7981795deeebbef0eb178219bfbd",
+            "39d2a5427a932cb35fe8ccb9428be69067e77e9731058d8af24ec987f46cab77",
+            "6724560f701479ce25ee38d7710ffd7355c3bd108edd07bd5e7b0cb8ad3306e9",
+            "8506e90f7029638ba4236d2c11fb1b765c34313ac0b98233cef30fc9f1aff6e5",
+            "5c491b15e8796cf6072d27394346ad31aa12ca015e860b6eb6e1859833f96ce5",
+            "56d358d59a28a26fa416417503287a582ba162a15179a798726e303f76c6b651"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "no_explicit_ogl_in_frontmatter",
+      "http": 200,
+      "bytes": 1229563,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "3e58f2198940a4ec7781ff648411c42ca17dadfc3a205441dd575c06a78da7ce",
+      "pages": 36,
+      "ogl_mentioned_frontmatter": false,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
+      "expected_sha256": "f7547c5efff633aef57896fc6e2d4e6b52f1d7f125207ebe200e09526caff5ef",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "652bd38573467087ac24169785b61a00244c5727aeaf64a93adc89aaf8f83021",
+            "85398043f30ec7aacdf8c2f8dcec575d532f3846a3bf4111ce2f939650398a61",
+            "dab6e532177221dadf014aa76ac855f53ed5b67fca813cb46b2b92fd8edc8b8b"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 570105,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "f7547c5efff633aef57896fc6e2d4e6b52f1d7f125207ebe200e09526caff5ef",
+      "pages": 32,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": true,
+      "third_party_marker_frontmatter": false
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/686e3eb410d550c668de3cc3/section-400-licence-fees-and-penalties-accounts-2024-2025.pdf",
+      "expected_sha256": "3b58ec3666b480bbda0b448d817b61ba7da3f47c27d402b493824a1591b4e9db",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "19039584d380032d89a8908e564e771330b2352536244b5ea0ff3568290fd4f2",
+            "c3a8b20dba6790900717ab9cd56fbcfa228dbb3dd202aeda2633ed18571cfc69"
+          ]
+        ]
+      ],
+      "exact": true,
+      "licence_review": "explicit_ogl_marker",
+      "http": 200,
+      "bytes": 497380,
+      "content_encoding": "identity",
+      "content_type": "application/pdf",
+      "retrieved_sha256": "3b58ec3666b480bbda0b448d817b61ba7da3f47c27d402b493824a1591b4e9db",
+      "pages": 24,
+      "ogl_mentioned_frontmatter": true,
+      "crown_copyright_frontmatter": false,
+      "third_party_marker_frontmatter": true
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "schema": "public_original_revision_screen_v1",
+  "checkpoint": "6501c3c816c7903c9454b0c6f9461ca965f1b1b5",
+  "run_at_utc": "2026-12-31T12:03:46.288889+00:00",
+  "limitations": "All 29 public gov.uk HTML captures returned HTTP 200 identity bytes under 16 MiB; every independently calculated SHA-256 differed from research. Optional HTML marker parser unavailable; no licence determination. Not Source authority, semantics or admission. No original bytes retained.",
+  "summary": {
+    "banking": {
+      "total_candidate_revisions": 12,
+      "selected": 5,
+      "selected_groups_touched": 11,
+      "http200": 5,
+      "exact": 0,
+      "exact_group_touched": 0,
+      "licence_review": "not_performed"
+    },
+    "aviation": {
+      "total_candidate_revisions": 6,
+      "selected": 4,
+      "selected_groups_touched": 4,
+      "http200": 4,
+      "exact": 0,
+      "exact_group_touched": 0,
+      "licence_review": "not_performed"
+    },
+    "government": {
+      "total_candidate_revisions": 125,
+      "selected": 5,
+      "selected_groups_touched": 39,
+      "http200": 5,
+      "exact": 0,
+      "exact_group_touched": 0,
+      "licence_review": "not_performed"
+    },
+    "energy": {
+      "total_candidate_revisions": 27,
+      "selected": 5,
+      "selected_groups_touched": 23,
+      "http200": 5,
+      "exact": 0,
+      "exact_group_touched": 0,
+      "licence_review": "not_performed"
+    },
+    "technology": {
+      "total_candidate_revisions": 32,
+      "selected": 5,
+      "selected_groups_touched": 29,
+      "http200": 5,
+      "exact": 0,
+      "exact_group_touched": 0,
+      "licence_review": "not_performed"
+    },
+    "telecommunications": {
+      "total_candidate_revisions": 15,
+      "selected": 5,
+      "selected_groups_touched": 15,
+      "http200": 5,
+      "exact": 0,
+      "exact_group_touched": 0,
+      "licence_review": "not_performed"
+    }
+  },
+  "records": [
+    {
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026/commentary-individual-insolvency-statistics-november-2026",
+      "expected_sha256": "69e3e5bb309f32f1d557c59d23b2a698a6fac36249870cdebc42c4b1041f3f28",
+      "links": [
+        [
+          "banking",
+          [
+            "5ae8cc15e523cdeaadb9cb555fcdf2f5038a7246a57ba235379ac7078f9fe910",
+            "4532a5b1a2298350684cb5a46d9dc8068dcb072694f01d5eb889c35d4c524a52",
+            "73f942c3ec1b970af6981d30fb2add35eb98f2ef76c37e2b5c2ccf92b57496fd",
+            "903649c789a3e35c588e08c59ba5db726b44c29a9611f0e06deaf2d0f4c0e07c",
+            "4d9e263f56815e209584352c7d6a10c104b77d63059b67e3d75fc5b1cdf40a29",
+            "23c4807936c77f44202904f0104339a607bd99133e057a43e2dab93a9c38f493"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 186328,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "3ef9c30994c4592e64405e26b1c092be997c6a0ef9a013733f8b43129baa4f87",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-december-2025/commentary-individual-insolvency-statistics-december-2025",
+      "expected_sha256": "afa4b901c4fd3c6530f2d15aa8a9af9f22d84f8512fdcd31594f38e1e833d413",
+      "links": [
+        [
+          "banking",
+          [
+            "48c50c80a76463e1f0f668daa7be28d569110b1b0b0a66d6b0551c1c680c0b4d",
+            "73f942c3ec1b970af6981d30fb2add35eb98f2ef76c37e2b5c2ccf92b57496fd",
+            "903649c789a3e35c588e08c59ba5db726b44c29a9611f0e06deaf2d0f4c0e07c"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 204982,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "5efee0a910fedc5a57e4af5848b06c9f1544b1cf1a50735f3037d8dd7759fd36",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/individual-insolvencies-november-2026/methodology-and-quality-document-individual-insolvency-statistics-november-2026",
+      "expected_sha256": "ffd4bc211a424fbfd6c698f02782f4ff414fff7d8f5b9ff0831958638a3247a1",
+      "links": [
+        [
+          "banking",
+          [
+            "5ae8cc15e523cdeaadb9cb555fcdf2f5038a7246a57ba235379ac7078f9fe910",
+            "73f942c3ec1b970af6981d30fb2add35eb98f2ef76c37e2b5c2ccf92b57496fd"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 113533,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "77008e4dde6e39b14bcc685d4495e9b19357aeaff6cd2210a6e9e38bdd7eff7a",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/individual-voluntary-arrangements-outcomes-and-providers-2025/commentary-individual-voluntary-arrangements-outcomes-and-providers-2025",
+      "expected_sha256": "7fd5538e95dfdaf81f18de607746f6194df0c13524e077e580ed35a8829177bb",
+      "links": [
+        [
+          "banking",
+          [
+            "0bdd6f9d2f94767a2cf131f48a9a59bea9f20bd9c9634ab24fe20a44034db20e",
+            "0adc08ef3631a347ee1316490253c26afe9e34ca0565551a24c6703f86093a49"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 164227,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "290f83201da43def8b9930ab263d3f4aa049a1c5d79bffd9a3eae6c30e3ae9e8",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/workplace-pension-participation-and-savings-trends-2009-to-2025/workplace-pension-participation-and-savings-trends-of-employees-2009-to-2025",
+      "expected_sha256": "9550496d8d11a4c6d0b80f3af9ad1d9d8723b0f6da6b1a9d676840ab22510ed2",
+      "links": [
+        [
+          "banking",
+          [
+            "259cea2c50019610b360339f93f470e9a46175f8b1ee6c89200feab366cb5292",
+            "51550b3f825f2918449837ba55bb2b794658d64bc5c608c1b84c2bd694966a3a"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 95425,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "69ccdd4c7bb6fa17e8e0578733e269b586bda9897d6c7d9e954684ecf01da004",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/gender-pay-gap-reporting-guidance-for-employers/preparing-your-data",
+      "expected_sha256": "d1187ab86f94b052830921cf97575ee0c4dab6a4bb1b33d350f1f5ac3c6c3952",
+      "links": [
+        [
+          "aviation",
+          [
+            "cc1488e927a8c672be1cb22528b96fcc75a42c78b498cbfa9fb94b80f6b627aa",
+            "f3153bb06959e434c3b06ab9a854a41ed75e64ba1b8520826522655727a4be0f"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 134784,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "cb63232cb9188f8038247961a729e3e83a79b57107c92cb3a23b790b775d3e5f",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/gender-pay-gap-reporting-guidance-for-employers/who-needs-to-report",
+      "expected_sha256": "96eda57c62bf55ccd97cd415e1ba99324f7b9032b63707d0606b9db9db1f3631",
+      "links": [
+        [
+          "aviation",
+          [
+            "cc1488e927a8c672be1cb22528b96fcc75a42c78b498cbfa9fb94b80f6b627aa",
+            "f3153bb06959e434c3b06ab9a854a41ed75e64ba1b8520826522655727a4be0f"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 82089,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "9fcaa6e68435c8ac493e050ec485c1ebf71e6a075ced8d614ea11ff21aa5d76e",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/competition-act-1998-directions-and-commitments-register/ca98-register-of-directions-and-commitments-currently-in-force",
+      "expected_sha256": "a4899d52e7c9e48bfd611d7005196a32ad2c578a0737bc0886f4bc87727f0b14",
+      "links": [
+        [
+          "aviation",
+          [
+            "9a59193245bc4c17a3b960738a3dcf10fe84c9b35b4e88d0f3312ba2ebf83d53"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 107266,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "2dbccfe18db4967410c2f4037a46be6f4813bf6ceb2912f438cb9cb5c79d9700",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/complaint-to-uk-ncp-by-possible-about-british-airways-plc/initial-assessment-a-complaint-against-british-airways-plc-by-possible-the-1010-foundation",
+      "expected_sha256": "bc3941cd749f57f7c704753643f543326b36de0d7d64e8b09622012ccc368285",
+      "links": [
+        [
+          "aviation",
+          [
+            "445bcda896e2e46da0ef0910c83da854224ce2460e2c4e26fb77191e4c29efdc"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 210184,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "47dc65fe5cf2f35aeb8bae2d8cc79e63a891ddfce2976c3306961ea8f8654c65",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/gpa-annual-report-and-accounts/the-government-property-agency-annual-report-and-accounts-2025-to-2026",
+      "expected_sha256": "68f9d901348a752ba6e9f65cd0a4e9f8132de0f8d1a9f5e43cb920f92d439b32",
+      "links": [
+        [
+          "government",
+          [
+            "edd60e569643eb1c57029740a1fb9a6e4f8e58f0837bb460dc6d842bca60270e",
+            "2f3165fee4b4fd9f914837c3c12eb4884f0af0a1886e6aa32f80d09e1e2ff063",
+            "1f8b855a9ce6bfb12cc274399ac5310f3832c06ad614191f012158a0c727533b",
+            "7048fa15678ce3ead69860ccbfdf506e7efebd6fe61f09f42bf4a1cc79ae5039",
+            "abe1159532c1b573ef3d1df30d28f99479a38d725c5b7bc4354ac504f2804c15",
+            "ce563d7319a608eaf8accbd37ddf934b9aca323d1abb03d243ef089e8ea69f9c",
+            "1a32a3bdd630284dcc2e82bc5806a5877e65eff0a0112f003e61f97d676ff9b1",
+            "ccde6f22a1bca14922e6cd177ea083ab0d2c372734cb84e020f9d40f1b1e3898",
+            "ec2eb0b6e7c5845fe2b5ef668151fd1118b735472da61ddc185058b5ff005c91",
+            "78057dea3ef7846fae2456214c137de5730463c96ca898d036c44c9f7caaeb2d",
+            "6227851a32e77ffcb72417649a1f1c2fbb766d83964d4407d48840239df49bdc"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 1106361,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "7fe7c9813380780b4b46d18db768f702450254750cb22d7d2d642a64406d0090",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/hmrc-performance-update-2026-to-2027-quarter-2",
+      "expected_sha256": "882aa4fd5d2f42cdd97a1d6552d35073b0551c57c5198ee9fa02fc9f6210abe1",
+      "links": [
+        [
+          "government",
+          [
+            "a07356a5b7178c50ea776c04047dd34aaac182ff60672a984831f064687c4c0e",
+            "3198e6f0b45911a6824f74b40fcb8ca106d33869a9c152f763f024cf14eae56c",
+            "f6ef8d9301ca85d26a0c02d908df0589496391a08dc4c4e4c8ee5a27289720b7",
+            "7327d2f41bcdcfe1d764e714bf655e6e579b41dc7ff6280b569adba8f632b9b8",
+            "3c99f14962a842b30c2b8254c400a4b590b5ba45f64af1c4bcff94bfba0cc9e5",
+            "9b4265d00750279bf394befc26a42a5f41168338ce32a14755e5456fd15d299a",
+            "cf0cc02f2533e808c17db1c9352cdf26505194eeac68c02517294e8bde68173f",
+            "2fb8d50c7fc8f0fe1356bfa6bd656f30d2c0a334c16d3fdae5c34069de14e38e"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 94776,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "d6faabadc685b910ab40d9118ba35ed9d66e705df8fb8b1e5c85233e294a6399",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/framework-agreement-between-the-cabinet-office-and-government-commercial-agency/framework-agreement-between-the-cabinet-office-and-government-commercial-agency",
+      "expected_sha256": "4b2ab04bed49ea1e93e6840d8b8875f42df967a3140e3bd0f6bc97b1b7f248ad",
+      "links": [
+        [
+          "government",
+          [
+            "c70e12bc49e2414ecd002a7c6276c136e16049bb1cd6c9ae31753b262cebbe97",
+            "7d866e19cb1f6ecad44ceabb3d89f10549b491ffea79f3bb6fcda1e5051df55d",
+            "035fd91464b40ac7a6f6c5d76cf0f52e5c7f38e072869da0519358ce6ddd8c22",
+            "da17f2187e40b146a8f1b865217dbe66fcba33ebfba052eb070f44259a5089da",
+            "e676a1876315aa52bd2614b560a14a7048a196dc611ab6a7da7c01e152dc51cf",
+            "c891270aa714509a606d2052eb665b7ae963e7bc1cc0b61db1157cf63937dd78",
+            "df8ed98a240df792274909e43c8777dca46db08b78cd2263bb59f040f6821dd2"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 268478,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "1c291c1614699cff92aa5c9dba7edf257e7ae2323334728c46a6ace2d11a03b1",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026-technical-notes/large-business-compliance-technical-note",
+      "expected_sha256": "4c147484d66c92356f0da09ba67e4ac3a32bb21a38872fc2aa6e748237d5bec7",
+      "links": [
+        [
+          "government",
+          [
+            "6007c41c0ccae2b42b33f21d8cf26d817375cd3938cfe62997281e55fb857f6e",
+            "24aaa8a7ec6552413041aaee2816b442ac8b4da18566ea358261f28d17f5a2a1",
+            "dfe6e54c17e1b699b0d83fbc80658b4491f6f50961cd72288cfe5391d28fb3f1",
+            "7d0b754a05f7790c1121d738fe45f72d7bef860375492f5d87e21f9423e3c27a",
+            "7a53327cdea1162370bfd62e1fd3c9839a9f4bf1a64636dafb680a6a7b4789af",
+            "15f8e6c4325de52e57d755221771f2d615fab4f76938b3ca7b746165a1d05305",
+            "f9fb36f9c089f92dbae32addfaf4cd20a967d6cda4a32d5ce716100d5a4da03c"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 135096,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "0be1ecaf89f8243cb77552b78502124bafecf2c12022825f86225a14b3cb876e",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/alcohol-duty-reforms-evaluation-report/alcohol-duty-reforms-evaluation-report",
+      "expected_sha256": "8db3d667e454094431f2227587b1c32a1de1a54529bb60e6b6370924f5e97334",
+      "links": [
+        [
+          "government",
+          [
+            "e4ea2147c0ccbddeac5de9b9a069bc847921c3e491e5186783ef4780725d9ad0",
+            "37aa2d03dcafb94229867bc9e02e827aa1341aa93f528c237d3748a9924cb58d",
+            "972580b7ca737df99be366a82d66a0504c9429c9c294f1d7e0d1a0c00f6d622e",
+            "f28cf1395276ee6d23cef59f5d05b792c31be97cbf64680ff7887f61643ae87a",
+            "190ffd5ecb16de093d7160a37bc54dbc7b366af954548279ce10cf88b8de1f65",
+            "4d27a5f289cf9e49e710aa0e37ce746b29cf44dce407b75205e1bd2d802bdcf6"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 768058,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "d24a0bd63673b9facfd98f2c9983ad9d1a27d211ded3994c632287a98f728679",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026/backing-uk-industry-a-focused-approach-to-hydrogen",
+      "expected_sha256": "1d1b3776c082eb66fa524c8d47099a2a75415d95d7e50183742dd84323b4cf00",
+      "links": [
+        [
+          "energy",
+          [
+            "a39141ba257c0cf57866050e6bfd3787c97a3be94c91a8e9d8d87fef9e3fb896",
+            "836c7a499e74f4082a9760e0e6ced924facd2d740ea54ca37c2c9768968f4de9",
+            "af3ee8c91f69177ab4a1756483681e3950f6084f8ac82b4218ae0b5cc0b003f0",
+            "ddcde793935328673a6858f4594ff910e15300505b1f89ed75b6bdbb7a2a171d",
+            "401f5941960fce214a17124ff921bd90e577a7562bbfc6d8942a786fb22333ae",
+            "02b91affc825c4b6ec9182b2d5fb24239fcf2ade571a943a47da70010073d9f2",
+            "0b73bcb7145bbc450887520a943c13418affa8246ee01963c5f0b1070af981b9",
+            "5bab5f1c9014cd44c613df53c7bac80d0d25bcf495f5cf8a5c90f73f9c8d12f2",
+            "d96bf9eae890a545ea7a2ac1fa96f3d8cc009a7b147010cb3387addfa3ac9e1e"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 351808,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "d9892f8c771a75a4cfb4d773fac8f4765b15cdb1af69d8554758126c2fcbe688",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/water-and-sewerage-companies-in-england-environmental-performance-report-2025/united-utilities-epa-data-report-2025",
+      "expected_sha256": "b72cacb884f510e1ad22e646f58d7a7acb2caffef1426aaf6b6bffca944c49eb",
+      "links": [
+        [
+          "energy",
+          [
+            "f09853321d1210e86534dd48402a4e25dd5c1bfc6f818542bbf13900bbf791b1",
+            "b7e989136f1d3246901062582d3c11aa77b3e370555d7dea5acf2246c0d2e4d4",
+            "d294ab115360426a2abfb11c65f75bad915df3433c71ba7e09af3879389828bf",
+            "d524abb0813d0ed8fe641acd5243a68d7380fa2b24bcedb6787588676c1ad6bb",
+            "4fa722d67da52e2b6b37ecd1e959a85dca6333d467110027216c7a655d1cd35e",
+            "e512ba5bce850cc0a2bdbe208c315d470996774d666863a47042f1bfc1a56f9a",
+            "26f8c818fccff79843f8a757d4cd9bd5f279f77e8c6246ac06ce41516cca7a63",
+            "f71448c1b6d79f9f942ffd2bff081d0c51e5b00d01938f7ab01aea4b8c55b218"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 228751,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "7c756728bba5a2eeef96a3f05ac0be5d3d8c5898d802e17b1e6ec1355a3f441f",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/water-and-sewerage-companies-in-england-environmental-performance-report-2024/united-utilities-epa-data-report-2024",
+      "expected_sha256": "35906bc6fb2e8b0c946042549733950937f7edba50ac74a6c46e16f9534f4479",
+      "links": [
+        [
+          "energy",
+          [
+            "f09853321d1210e86534dd48402a4e25dd5c1bfc6f818542bbf13900bbf791b1",
+            "b7e989136f1d3246901062582d3c11aa77b3e370555d7dea5acf2246c0d2e4d4",
+            "d294ab115360426a2abfb11c65f75bad915df3433c71ba7e09af3879389828bf",
+            "d524abb0813d0ed8fe641acd5243a68d7380fa2b24bcedb6787588676c1ad6bb",
+            "26f8c818fccff79843f8a757d4cd9bd5f279f77e8c6246ac06ce41516cca7a63",
+            "f71448c1b6d79f9f942ffd2bff081d0c51e5b00d01938f7ab01aea4b8c55b218"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 230572,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "ee04248c24ff1db0e0034bb0e3a716f05fa311174b61058fd60c7d5063aba937",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/hydrogen-production-business-model-net-zero-hydrogen-fund-shortlisted-projects/hydrogen-production-business-model-net-zero-hydrogen-fund-har1-successful-projects",
+      "expected_sha256": "90a7d7cb681c224b803651dcb1421d63772cefe755a88bbb45745a824fc390e5",
+      "links": [
+        [
+          "energy",
+          [
+            "c66907c9f45d00397198ab70861f2ef0e6c6cb92840bcb8009690cbb093e1058",
+            "1c922be1ad361388ad6fac4c4b26dcdfa247e780913059ceb9af66a6718e84cc",
+            "2c628e6797ffddc0530c90cc4140cb84e821364c5d5c828267c70eb147faf682"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 79841,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "33d636fc6e57adf70039c7f3d1757f0fb0c09b30975619bbcb08a64981615399",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/estimates-of-residual-waste-and-municipal-residual-waste-in-england/estimates-of-residual-waste-excluding-major-mineral-wastes-and-municipal-residual-waste-in-england",
+      "expected_sha256": "61a3f7f4792ab9f585f053f2087d8cc9f36a783f8f69b485df7ac0dd43882592",
+      "links": [
+        [
+          "energy",
+          [
+            "4c909a46448bb30f805c0b04c59a26f13a4510552eed3123c6609f5f8682cf4d",
+            "21881d3638d39af28045491fcfa06c3ebbd438564644088bee68b57809439d03",
+            "621cd0b38084c51ee0b5fff14c66520153203f9289616a577bfee756888b5381"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 246937,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "af9ea85885135649f654442af8d34fef8ac016dc659eaf2d14c8895fb34308cd",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/size-and-health-of-the-uk-space-industry-2024/size-and-health-of-the-uk-space-industry-2024",
+      "expected_sha256": "054ac528dcf712b9e2c6ec51d533c6da292c2867f8f405540dd206517df13138",
+      "links": [
+        [
+          "technology",
+          [
+            "946e97e2f048618d77b668a4b954c62d9ba6745b06899031e785d656c629ccb7",
+            "3384c52e62dd0ea64e8efb0736a8aafc4aa11daeabe0ebd62a9dd96b483b6d97",
+            "3c45bd8542039ed9c110ad23e09f0d85d4af21e809b49a773519479d89fe0c3d",
+            "c2663d94f7e6f030a07740c2d248efef2a2398adf4f6cb8b25be8f3bef5adde0",
+            "411c978aeb907b88f603596351e143f8c78aef821d83a2a85d940091b7b61fdf",
+            "1e7109592e646b1df8d820ceb96864780b3a8027dbe203d9b12d4860d2ab54b2",
+            "8e1f3af2ec9bb3487f0ee5f324ebecaf3f69867544e2d8425c3554c93aa0e8e1",
+            "9b3d2b421b9eafb6eeb9086f936d353c26f76ddd5568072afa642d1f6a3c27b5",
+            "a2796c62f5340927f7c5f8b69e5ff34f061fdafef930b462659d1304e6448047",
+            "5e4c1ccbb426c1ed2d9675b1cbc458fa45772ebaecc04362e384d6c0f3610d62",
+            "0f6a9478d50d0d024918395ba7b5d96f5ad5c04f520ab6674cbe8ee6c25effdd",
+            "782d4d4ea5730f029c048b4395ed584ea5d15e93791dfc22605992d122797928",
+            "2fbdb4d0d3832b4dfd75c8c2d4d80de0533fe91cba32f963a99b14751e4363d3"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 683131,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "7b4e668d67df94e73b88335463618e8cf7dbfd5aa25bc91ea378af830c3bc2a8",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/cyber-security-sectoral-analysis-2026/cyber-security-sectoral-analysis-2026",
+      "expected_sha256": "b7f4eab5491df3e6ff0a44365c2c0ad14dbae944ca675c6cc5bec34e3fd01e07",
+      "links": [
+        [
+          "technology",
+          [
+            "8c458c5757094371ddc7c87d40af3f681aec4fa80f1255d075d9cb9dc7f0d50e",
+            "e1bb05099d2b04bc46b286f281e9b41dd98dba9db47be994de4ea20f03ee824f",
+            "6e5dd1d2fe0ae37f6b0f3aa4539a30b06154b662f5964bb2b18d1fca267794dd",
+            "46246205a75fa6be745046edc3a63357eddcf6f90112e1f9f7278b7d8045b1c4",
+            "10c0782e101d3e4b38f4816901dff35c4b132dde96de179346d5952da343ee9a",
+            "f152b4205ae29ae1a8b208665949b64ca09c9450c8e14e3f9966c324a469837b",
+            "5b3e738e466ded837ca62ef8c6b0a07c0c9361d124892769bc55695e7563a3ae",
+            "ea8c201e39968d0de31f7714daa6f1cd13e7a65d2ab13144c7db9f63bec4ba57",
+            "a903e4b3cc70fe5d8e273eeb8ff02a4b51e55a3cf559b8177c53fb977fc17dd6",
+            "6dbf3eb2495c2d04e6b46fa3dca9fc8737a62d94168591794963f1f95bf75e80",
+            "5c1b2a1685ac93e113cfdee66383a022e3a36189ab6210bfd1df244acf290514",
+            "ec6bf8691be44f0eb78be6907f65d00df5c8aa6128f464c51ef5be5a9a0d6b33"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 458213,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "7e8f5adddfe22b1a014d500cbb8ed788e73146e437f2d406a3fe4ed94a90eeb6",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/cyber-security-sectoral-analysis-2024/cyber-security-sectoral-analysis-2024",
+      "expected_sha256": "fa9d85883a278872f7e057ed4a5754d65784de1b775d08aec622f37c62cdb773",
+      "links": [
+        [
+          "technology",
+          [
+            "e1bb05099d2b04bc46b286f281e9b41dd98dba9db47be994de4ea20f03ee824f",
+            "5b3e738e466ded837ca62ef8c6b0a07c0c9361d124892769bc55695e7563a3ae",
+            "ea8c201e39968d0de31f7714daa6f1cd13e7a65d2ab13144c7db9f63bec4ba57",
+            "a903e4b3cc70fe5d8e273eeb8ff02a4b51e55a3cf559b8177c53fb977fc17dd6"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 353092,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "62ab8c42599958cb5ef9886ab34416256dc7474963fd94b4db5ea6866c368c13",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/cyber-security-sectoral-analysis-2025/cyber-security-sectoral-analysis-2025",
+      "expected_sha256": "a44e2436e1ec2c8fae5bb727c6a9d2bbe73586b2f8099197a9dc139fadd3d9e5",
+      "links": [
+        [
+          "technology",
+          [
+            "e1bb05099d2b04bc46b286f281e9b41dd98dba9db47be994de4ea20f03ee824f",
+            "6e5dd1d2fe0ae37f6b0f3aa4539a30b06154b662f5964bb2b18d1fca267794dd",
+            "5b3e738e466ded837ca62ef8c6b0a07c0c9361d124892769bc55695e7563a3ae",
+            "ea8c201e39968d0de31f7714daa6f1cd13e7a65d2ab13144c7db9f63bec4ba57"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 423075,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "02d4b8b428563a11ac7b8a81bd21bd19d96c7cfefa91046f10f2fa7821733388",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report",
+      "expected_sha256": "f84551951fed2f798fa49010cdc912c4f809b33e294f41b6649ba2aa5da237d8",
+      "links": [
+        [
+          "technology",
+          [
+            "3a5d581296c5d9eb559fca2f8ff5f68b5fd912a76b71acf0035210aeac84dbfb",
+            "5df185ad2af5751dbddd32bb86baf8b8cbd0a9dacd044368422113722e4aada8",
+            "c1cafaef26f44c85f4d3c61ec2a418e02e055c5d07bdfb0c7d8fc380e7b7dcaa",
+            "a1e8c92d02cf29dd7a3f69b33095a5830ae79514a86b36d8871c4832edff7c73"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 303671,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "d6ec94d00d6b40d541193f5aa5c73b191ff0c65f4fad3d137ec2464342adc500",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/27-july-2026-emergency-services-network-summary-business-case/27-july-2026-emergency-services-network-summary-business-case",
+      "expected_sha256": "2e11643dcc9e95efb5a27b83b2e48fa63de8112413491facf28620eb8fcf1df4",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "04403048c774ebe4cf3489e238c6b70fb9e7517331871e54ffdcb17a9cde3d0d",
+            "e664cecd7db547bbc8b696c092d6e92a68b4a47235345c32a44a7c567402ce91",
+            "82a0b6459c5a468a4f97d83405f09cb7d0b5eaa69f736a4b970c27d54a60d295",
+            "191396fdf1fa4f027edefe5a4f0b4fb0d825b8264f8ee57cdabf9fad3fc58aed",
+            "74d75e111ce709c1b2d5851e721cf125eaa37fb3db4a7218457bd3106f0b5ece",
+            "38eff7b39b5fe31a660c470d3411b75c32cbc3ea20450ad5e0e7b7bd9d2aabf7",
+            "fefac63b4ef7baf69feebf00463c3d45b34279832987e9174682fe38e1a44e1f"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 126865,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "5c9c8db5d60192e8063dd7a74bcbede38f04393fc952bc202e111dbfcf608704",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/home-office-major-programmes-accounting-officer-assessments/march-2026-emergency-services-mobile-communications-programme-esmcp-accounting-officer-memorandum",
+      "expected_sha256": "ddfc1946a4e191cf2d6ebd7f2c24036c11bbb0f2292b6cd97f344f3438e3aaf8",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "e664cecd7db547bbc8b696c092d6e92a68b4a47235345c32a44a7c567402ce91",
+            "82a0b6459c5a468a4f97d83405f09cb7d0b5eaa69f736a4b970c27d54a60d295",
+            "8b2b50b09c38d96d0b0fb38e8a3cd7e77a1fc3afa3a5d2635f734fac14f2d940"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 77593,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "221f5c2c9e0d589822646339e65420709e38a0b7f451f4d5462dc962fa3da75e",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added/economic-estimates-digital-sector-annual-2010-to-2024-and-regional-2010-to-2022-gross-value-added",
+      "expected_sha256": "d8630a3d09476aac92ec78ae954dee8364cd31f61b3cb618eed9619171d1f944",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "95648fb3eee8fea3849d52418908967c413ba8826d1ba88c2465891acd44fcc7",
+            "f4cf48a4c8ff0545954999602ddfc08c174c72f7d556d25d6271d1373d1c81aa",
+            "577dbc84a6baa42a98efa6abdd70bf2cf62e7a0a5f2fc7694961d375b2332eec"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 165823,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "b8bc803604b031380a3dcc639aa3a6f9d69afd9062d9018f879d630f7a4e0b3f",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/advanced-connectivity-technologies-sector-study-2026/advanced-connectivity-technologies-sector-study-2026",
+      "expected_sha256": "17a3bbfd9401ad1c5beca85446810c7a565d1a3a5f218fa6bb07a5dfec9d9285",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "2c2119c1abed30b1894410a73f430a4a2607b7ba2de922d1ebcfb52621e866b6",
+            "f6145f336e5a00f6baa4504138604d2054ec7981795deeebbef0eb178219bfbd"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 276002,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "bbd71344949c7f072a84797ac479dda183085b8f324ec8a028e17bcbb81b6216",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/local-full-fibre-networks-evaluation-work-package-one-report/case-study-2-cityfibre",
+      "expected_sha256": "780041c3a7eb501b606b2b9d3979025482bf99bed0059073ccd3d091d1e255ab",
+      "links": [
+        [
+          "telecommunications",
+          [
+            "3d62c89af2056ea9eb2f5512f1ddbb1344701bbe92f758e534869cd777897163",
+            "ed31a05bc05900c6df5330efbb984348e6c6bc7dadfb239f0c088fe615df343d"
+          ]
+        ]
+      ],
+      "http": 200,
+      "bytes": 141464,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "identity",
+      "retrieved_sha256": "b94935d2d170620bef3f1edb4f448a8afccd11cebafa3b0bf9128d09bee752e8",
+      "exact": false,
+      "hold": "exact_original_revision_mismatch",
+      "document_licence_review": "not_performed_optional_parser_unavailable"
+    }
+  ]
+}
