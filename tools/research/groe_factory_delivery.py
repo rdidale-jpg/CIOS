@@ -81,6 +81,7 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
         _policy_contract(plan)
         if plan.fact_lane=='structured':
             from . import groe_factory_facts as facts
+            review.require(all(r.money is None for r in plan.semantics.rules))
             fact_plan=facts.FactPlan(plan.semantics,plan.sources,plan.candidate_axes,
                                      plan.scope["enterprise_id"],plan.allowed_axes,plan.candidate_axis_values)
             return facts.prepare_envelope(group,row,fact_plan,read_original,checkpoint=checkpoint,blob=blob,
@@ -122,6 +123,7 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
                 review.candidate_axes_match(row,selectors,rule,source.label,
                                             plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
             else:
+                review.require(rule.money is None)
                 metric=metrics[rule.candidate_pointer[1]]
                 review.require(tuple(metric.get(k) for k in ("metric","scope","period","basis","unit"))==expected)
             axis=(rule.scope,rule.field,rule.basis,"actual",currency)
@@ -130,9 +132,11 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
                            and labels.get(rule.field,source.label)==source.label)
             labels[rule.field]=source.label
             axes.add(axis);attributes.add(attr)
-            amount=review.normal(review.pointer(row,rule.candidate_pointer),"decimal")
+            amount=review.candidate_amount(row,rule)
+            locator=review.money_locator(source.locator,rule)
+            review.require(len(locator)<=300)
             atoms.append(dict(metric=rule.field,scope=rule.scope,basis=rule.basis,period=rule.period,
-                currency=currency,amount=str(amount),locator=source.locator,
+                currency=currency,amount=format(amount,"f") if rule.money else str(amount),locator=locator,
                 url=source.pair[0],revision=source.pair[1],published=source.published,
                 retrieved=source.retrieved,publisher=source.publisher))
         review.require(axes <= allowed and len(allowed)==len(plan.allowed_axes))

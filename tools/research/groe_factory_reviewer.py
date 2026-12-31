@@ -66,6 +66,16 @@ def _url(value):
     return u
 
 
+def _money(binding):
+    value=binding.get("money_normalization")
+    if value is None:
+        check("money_normalization" not in binding)
+        return None
+    keys(value,("candidate_axes","source_axes","source_sign"))
+    check(type(value["candidate_axes"]) is list and type(value["source_axes"]) is list)
+    return ver.MoneyNormalization(tuple(value["candidate_axes"]),tuple(value["source_axes"]),value["source_sign"])
+
+
 def catalogue(config):
     """Validate independent operator config once; ambiguity is a hard HOLD."""
     keys(config,("schema","policies","bindings"))
@@ -95,8 +105,9 @@ def catalogue(config):
         policies[key]=p;ids.add(p["policy_id"])
     bindings={}
     for b in config["bindings"]:
+        optional=("money_normalization",) if "money_normalization" in b else ()
         keys(b,("sector","subject","field","scope","period","basis","unit","kind","url","sha256",
-                "format","selector","context","publisher","published","retrieved","locator","label","review_ref"))
+                "format","selector","context","publisher","published","retrieved","locator","label","review_ref")+optional)
         for k in ("subject","field","scope","period","basis","unit","publisher","published","retrieved","locator","label"):
             text(b[k])
         check(b["sector"] in inv.SECTORS and b["format"] in ("json","csv","pdf","html")
@@ -107,6 +118,13 @@ def catalogue(config):
         for item in b["context"]:
             check(type(item) is list and len(item)==2)
             _selector(item[0]);text(item[1])
+        if optional:
+            money=_money(b)
+            rule=ver.Rule(b["field"],b["subject"],b["scope"],b["period"],b["basis"],b["unit"],b["kind"],
+                          (b["url"],b["sha256"]),b["format"],_selector(b["selector"]),
+                          tuple((_selector(sel),v) for sel,v in b["context"]),(),money)
+            ver.require_money(rule)
+            check(b["label"]==money.source_axes[1] and b["unit"] in factory.prep.CURRENCIES)
         semantic=(b["sector"],b["subject"],b["field"],b["scope"],b["period"],b["basis"],b["unit"])
         pair=(b["url"],b["sha256"])
         check((semantic,pair) not in bindings)
@@ -132,7 +150,7 @@ def plan_for(group,row,policies,bindings):
         signature=(group.sector,group.subject,*axis)
         eligible=[bindings[signature,p] for p in group.pairs if (signature,p) in bindings]
         check(len(eligible)==1)
-        b=eligible[0];pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
+        b=eligible[0];check("money_normalization" not in b);pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
         lane="monetary" if unit in factory.prep.CURRENCIES else "structured"
         check((lane=="monetary" and b["kind"]=="decimal") or
               (field in vocabulary.PREDICATES and vocabulary.PREDICATES[field][1:]==(b["kind"],unit)))
@@ -204,7 +222,7 @@ def legacy_plan_for(group,row,blob,proof,policies,bindings):
         lanes.add(lane)
         rule=ver.Rule(b["field"],group.subject,b["scope"],b["period"],b["basis"],b["unit"],b["kind"],
                       pair,b["format"],_selector(b["selector"]),
-                      tuple((_selector(s),v) for s,v in b["context"]),pointer)
+                      tuple((_selector(s),v) for s,v in b["context"]),pointer,_money(b))
         source=factory.SourceBinding(pair,b["publisher"],b["published"],b["retrieved"],b["locator"],b["label"])
         # Validate raw aliases against independently reviewed source context.
         # The actual originals are still matched by factory.prepare.

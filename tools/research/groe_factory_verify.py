@@ -5,7 +5,7 @@ never constructed from a Dot payload. This module intentionally has no signer,
 network fetcher, private scope lookup, or canonical writer.
 """
 from dataclasses import dataclass
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal, InvalidOperation, localcontext
 import csv
 import hashlib
 import io
@@ -19,6 +19,34 @@ MAX_ORIGINAL = 16 * 1024 * 1024
 
 class ReviewHold(ValueError):
     pass
+
+
+# Finite exact unit spellings; no FX, inferred symbols, rounding or formulas.
+MONEY_UNITS = {
+    **{c: (c, 0) for c in ("GBP", "USD", "EUR")},
+    **{f"{c} thousand": (c, 3) for c in ("GBP", "USD", "EUR")},
+    **{f"{c} {u}": (c, 6) for c in ("GBP", "USD", "EUR") for u in ("m", "million")},
+    **{f"{c} {u}": (c, 9) for c in ("GBP", "USD", "EUR") for u in ("bn", "billion")},
+    **{f"{c}m": (c, 6) for c in ("GBP", "USD", "EUR")},
+    **{f"{c}bn": (c, 9) for c in ("GBP", "USD", "EUR")},
+    "£000": ("GBP", 3), "£m": ("GBP", 6), "£ million": ("GBP", 6), "£bn": ("GBP", 9),
+    "US$000": ("USD", 3), "US$m": ("USD", 6), "US$bn": ("USD", 9),
+    "€000": ("EUR", 3), "€m": ("EUR", 6), "€bn": ("EUR", 9),
+}
+
+
+@dataclass(frozen=True)
+class MoneyNormalization:
+    """Independent exact aliases, not an inference from a researcher row.
+
+    Source context labels are in order issuer, measure, scope, period, basis,
+    unit. Each must be checked against the exact original revision. Candidate
+    axes are the five original row strings. The independent reviewer establishes
+    the mapping to canonical semantics; code checks the mapping, not entailment.
+    """
+    candidate_axes: tuple
+    source_axes: tuple
+    source_sign: str
 
 
 @dataclass(frozen=True)
@@ -37,6 +65,7 @@ class Rule:
     selector: tuple
     context: tuple  # tuple of (selector, literal)
     candidate_pointer: tuple
+    money: MoneyNormalization | None = None
 
 
 @dataclass(frozen=True)
@@ -93,7 +122,31 @@ def source_select(raw, fmt, selector):
         # Bounded exact text rows; no OCR guess, semantic regex, arbitrary
         # code or researcher-supplied selector. One label, unique row.
         import fitz
-        require(len(selector) == 3 and raw.startswith(b"%PDF"))
+        require(raw.startswith(b"%PDF"))
+        if len(selector) == 6 and selector[0] == "box":
+            # Independently reviewed exact page rectangle in tenth-points.
+            # No OCR, fuzzy label, nearest-cell inference or partial words.
+            _, page, *coords = selector
+            require(type(page) is int and all(type(x) is int and 0 <= x <= 100000 for x in coords))
+            with fitz.open(stream=raw, filetype="pdf") as doc:
+                require(1 <= page <= doc.page_count)
+                p = doc[page - 1]
+                rect = fitz.Rect(*(x / 10 for x in coords))
+                require(not rect.is_empty and p.rect.contains(rect) and p.rotation == 0)
+                words = []
+                for word in p.get_text("words", sort=True):
+                    area = fitz.Rect(word[:4])
+                    # PDF font ascenders/descenders overlap adjacent lines.
+                    # Select complete horizontal words by their vertical
+                    # centre, never crop or infer partial text.
+                    middle = (area.y0 + area.y1) / 2
+                    if rect.y0 <= middle < rect.y1 and area.x0 < rect.x1 and area.x1 > rect.x0:
+                        require(rect.x0 <= area.x0 and area.x1 <= rect.x1)
+                        words.append(word[4])
+                result = " ".join(words)
+                require(0 < len(result) <= 300)
+                return result
+        require(len(selector) == 3)
         page, label, column = selector
         require(type(page) is int and type(column) is int and column >= 0 and isinstance(label, str) and label)
         with fitz.open(stream=raw, filetype="pdf") as doc:
@@ -119,6 +172,70 @@ def normal(value, kind):
     return value
 
 
+
+def require_money(rule):
+    m = rule.money
+    require(type(m) is MoneyNormalization and rule.kind == "decimal"
+            and type(m.candidate_axes) is tuple and len(m.candidate_axes) == 5
+            and type(m.source_axes) is tuple and len(m.source_axes) == 6
+            and all(isinstance(x, str) and 0 < len(x) <= 300 for x in (*m.candidate_axes, *m.source_axes)))
+    # Canonical monetary transport is always in millions. All three unit
+    # declarations must be the same currency and independently pinned.
+    canonical = MONEY_UNITS.get(rule.unit)
+    candidate = MONEY_UNITS.get(m.candidate_axes[4])
+    source = MONEY_UNITS.get(m.source_axes[5])
+    require(canonical is not None and canonical[1] == 6 and candidate is not None
+            and source is not None and canonical[0] == candidate[0] == source[0])
+    require(set(m.source_axes) <= {value for _, value in rule.context})
+    require(m.source_sign in ("signed", "credit_to_income_magnitude"))
+    if m.source_sign == "credit_to_income_magnitude":
+        # A negative ledger credit is not always positive income. Only an
+        # explicitly reviewed income-magnitude basis is eligible.
+        require((rule.field == "income" or rule.field.endswith("_income"))
+                and rule.basis.endswith("; income magnitude"))
+    return candidate[1], source[1]
+
+
+def _scale_million(value, exponent):
+    require(type(value) is Decimal and len(value.as_tuple().digits) <= 60 and abs(value.adjusted()) <= 60)
+    with localcontext() as ctx:
+        ctx.prec = 100
+        return value.scaleb(exponent - 6).normalize() if value else Decimal(0)
+
+
+def candidate_amount(row, rule):
+    amount = normal(pointer(row, rule.candidate_pointer), rule.kind)
+    if rule.money is None:
+        return amount
+    exponent, _ = require_money(rule)
+    return _scale_million(amount, exponent)
+
+
+def original_amount(value, rule):
+    if rule.money is None:
+        return normal(value, rule.kind)
+    _, exponent = require_money(rule)
+    # Accounting parentheses are a minus sign, never an absolute-value rule.
+    if isinstance(value, str) and value.startswith("(") and value.endswith(")"):
+        require(not value[1:-1].startswith("-"))
+        value = "-" + value[1:-1]
+    amount = normal(value, "decimal")
+    if rule.money.source_sign == "credit_to_income_magnitude":
+        require(amount < 0)
+        amount = amount.copy_negate()
+    return _scale_million(amount, exponent)
+
+
+def money_locator(locator, rule):
+    if rule.money is None:
+        return locator
+    require_money(rule)
+    # Preserve the original unit/sign alongside the immutable original and
+    # exact locator without changing the protected Evidence schema.
+    return (f"{locator}; source unit {rule.money.source_axes[5]}; "
+            f"candidate unit {rule.money.candidate_axes[4]}; sign {rule.money.source_sign}")
+
+
 def candidate_axes_match(row,selectors,rule,source_label,raw_axes=None):
     """Exact raw values and independently source-verified aliases only.
 
@@ -131,6 +248,11 @@ def candidate_axes_match(row,selectors,rule,source_label,raw_axes=None):
     expected=(rule.field,rule.scope,rule.period,rule.basis,rule.unit)
     require(len(selectors)==5)
     actual=tuple(pointer(row,p) for p in selectors)
+    if rule.money is not None:
+        require_money(rule)
+        require(raw_axes == rule.money.candidate_axes == actual
+                and source_label == rule.money.source_axes[1])
+        return
     if raw_axes is None:
         require(actual==expected)
         return
@@ -155,6 +277,7 @@ def verify(group, row, plan, read_original):
                 and len(plan.complete_claim_set) == len(pointers))
         require({r.source for r in plan.rules} == set(group.pairs))
         originals = {}
+        selections = {}
         for rule in plan.rules:
             require(all(isinstance(a, str) and a.strip() for a in
                         (rule.field, rule.subject, rule.scope, rule.period, rule.basis, rule.unit)))
@@ -162,17 +285,25 @@ def verify(group, row, plan, read_original):
             # Require explicit source-side evidence of each semantic axis, not
             # a bare number that happens to equal the candidate.
             context_values = {expected for _, expected in rule.context}
-            require({rule.subject, rule.scope, rule.period, rule.basis, rule.unit} <= context_values)
+            if rule.money is None:
+                require({rule.subject, rule.scope, rule.period, rule.basis, rule.unit} <= context_values)
+            else:
+                require_money(rule)
             if rule.source not in originals:
                 raw = read_original(*rule.source)
                 require(type(raw) is bytes and 0 < len(raw) <= MAX_ORIGINAL
                         and hashlib.sha256(raw).hexdigest() == rule.source[1])
                 originals[rule.source] = raw
             raw = originals[rule.source]
+            def select(selector):
+                key = (rule.source, rule.format, selector)
+                if key not in selections:
+                    selections[key] = source_select(raw, rule.format, selector)
+                return selections[key]
             for selector, expected in rule.context:
-                require(source_select(raw, rule.format, selector) == expected)
-            observed = normal(source_select(raw, rule.format, rule.selector), rule.kind)
-            expected = normal(pointer(row, rule.candidate_pointer), rule.kind)
+                require(select(selector) == expected)
+            observed = original_amount(select(rule.selector), rule)
+            expected = candidate_amount(row, rule)
             require(observed == expected)
         return {"status": "independently_matched_exact_fields", "group_digest": group.digest,
                 "semantic_review_ref": plan.semantic_review_ref, "matched_fields": len(plan.rules),
