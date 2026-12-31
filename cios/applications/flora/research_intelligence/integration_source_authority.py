@@ -32,6 +32,30 @@ def _keys(value,keys):
     require(isinstance(value,dict) and set(value)==set(keys))
 
 
+def operation_field(lane):
+    return {'monetary':'integration_factual_operations',
+            'structured':'integration_structured_factual_operations',
+            'mixed':'integration_mixed_factual_operations'}[lane]
+
+
+def _compatible_predecessors(record,revision,now):
+    # A joint operation must not supersede an explicit single-lane negative.
+    # No combination of existing single-lane positives creates joint consent.
+    from .. import integration_delivery as d
+    for lane in ('monetary','structured'):
+        old=record.get(operation_field(lane))
+        if operation_field(lane) not in record:
+            continue
+        require(isinstance(old,dict) and old.get('original_sha256')==revision and old.get('exceptions')==[])
+        for purpose in (d.STAGE_PURPOSE,d.CANONICAL_PURPOSE):
+            category=old['operations'][purpose]
+            require(category['decision_state']=='approved' and category['exceptions']==[]
+                    and category['purpose']==purpose and category['audience']==d.AUDIENCE
+                    and category['retained_form']==d.retained_form({'fact_lane':lane})
+                    and frozenset(category['permitted_uses'])==d.source_uses({'fact_lane':lane},purpose)
+                    and _time(category['valid_from'])<=now<_time(category['valid_until']))
+
+
 def owned_records(structured_scope):
     # Fixed Source-owner snapshot boundaries. Missing sectors do not become
     # permissions; the helper reads no caller-controlled path or registry.
@@ -71,7 +95,7 @@ def resolve(review, purpose, required, deps, authority_pin):
     for url,revision in sorted(deps):
         found=[(domain,record) for domain,record in owned if record.get('url')==url]
         require(len(found)<=1)
-        field='integration_structured_factual_operations' if d.lane(review)=='structured' else 'integration_factual_operations'
+        field=operation_field(d.lane(review))
         if found and field in found[0][1]:
             domain,record=found[0]
             # Preserve existing Source owner gates, including negative metadata
@@ -89,8 +113,9 @@ def resolve(review, purpose, required, deps, authority_pin):
                 if 'bulk_collection' in exception['operations']:
                     require(not (exception.get('applicable') is True or exception.get('concrete_restriction') is True
                         or exception.get('status') in {'restricted','prohibited','revoked','denied'}))
-            operation=record.get('integration_structured_factual_operations' if d.lane(review)=='structured'
-                                 else 'integration_factual_operations')
+            if d.lane(review)=='mixed':
+                _compatible_predecessors(record,revision,now)
+            operation=record[field]
         else:
             from . import source_registration
             # Positive authority comes only from existing owner-pinned

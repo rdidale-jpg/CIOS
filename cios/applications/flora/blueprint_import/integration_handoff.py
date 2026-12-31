@@ -92,7 +92,7 @@ def _verified_packet(batch,record,axes,max_atoms,package,rows,policy_version=aut
         raise auto.AdmissionHold('hold_candidate_archive_owner')
     packet=auto._packet(package,rows,record,axes,max_atoms,policy_version)
     _,deps,claims,evidence,*_=packet
-    if (batch.fact_lane!=('structured' if all('fact_identity' in e for e in evidence.values()) else 'monetary')
+    if (batch.fact_lane!=auto.facts.lane_for_evidence(evidence.values())
         or frozenset(deps)!=batch.dependencies or frozenset(claims)!=batch.claim_fingerprints or
         any((e['dot_lineage']['dot_checkpoint'],e['dot_lineage']['dot_group_id'],e['dot_lineage']['dot_group_sha256'])!=
             (batch.checkpoint,batch.group_id,batch.group_sha256) for e in evidence.values())):

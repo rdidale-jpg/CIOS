@@ -110,8 +110,8 @@ def _policy(db, policy_id):
 def _offer_axes(axes,policy_version=auto.POLICY,lane=None):
     _require(isinstance(axes,list) and 1<=len(axes)<=100)
     _require(all(isinstance(a,list) and len(a)==5 and all(isinstance(v,str) and 0<len(v)<=300 and '*' not in v for v in a)
-                 and auto.facts.allowed_axis(a,policy_version)
-                 and (lane is None or (a[4] in ('GBP','USD','EUR'))==(lane=='monetary')) for a in axes))
+                 and auto.facts.allowed_axis(a,policy_version) for a in axes))
+    _require(auto.facts.allowed_lanes(axes,policy_version,lane))
     _require(len({tuple(a) for a in axes})==len(axes))
     return axes
 
@@ -215,7 +215,7 @@ def _verified_bundle(raw):
                 new='fact_lane' in reviewed
                 delivery._keys(offer,OFFER_FIELDS | ({'policy_version','max_groups_per_cycle','fact_lane'} if new else set()))
                 if new:
-                    _require(offer['policy_version']==auto.facts.POLICY and offer['fact_lane']==delivery.lane(reviewed)
+                    _require(offer['policy_version']==auto.facts.policy_for_lane(delivery.lane(reviewed)) and offer['fact_lane']==delivery.lane(reviewed)
                              and type(offer['max_groups_per_cycle']) is int
                              and 1<=offer['max_groups_per_cycle']<=auto.facts.MAX_GROUPS)
                 _require(offer['kind']=='standing_policy_offer' and offer['scope']==scope and
@@ -337,7 +337,7 @@ def _record_offer(store,b,existing):
             for row in db.execute('SELECT value FROM meta WHERE key LIKE ?',(PREFIX+'%',)):
                 other=json.loads(row[0])
                 _require(other['scope']!=record['scope'] or other['state'] in ('revoked','expired') or
-                         other['proposal'].get('fact_lane','monetary')!=candidate.get('fact_lane','monetary') or
+                         not auto.facts.lanes_overlap(other['proposal'].get('fact_lane','monetary'),candidate.get('fact_lane','monetary')) or
                          (other['state']=='pending' and other['proposal']['offer_expires']<=time.time()))
             _save(db,record)
             store.audit(db,'integration_control_proposed',policy_id=record['policy_id'],plan_digest=candidate['plan_digest'])
@@ -401,13 +401,13 @@ def _provide(db,store,rec,actor):
                 lane='monetary'
             else:
                 other=_get(db,existing['policy_id'])
-                _require(existing['policy_version']==auto.facts.POLICY and other is not None
-                         and other['proposal'].get('policy_version')==auto.facts.POLICY
+                _require(existing['policy_version'] in auto.facts.STRUCTURED_POLICIES and other is not None
+                         and other['proposal'].get('policy_version')==existing['policy_version']
                          and other['scope']==rec['scope'] and other['state'] in ('proof','proved','recurring')
                          and other['proposal']['axes']==json.loads(existing['allowed_axes']))
                 lane=other['proposal']['fact_lane']
-                _offer_axes(other['proposal']['axes'],auto.facts.POLICY,lane)
-            _require(lane!=target)
+                _offer_axes(other['proposal']['axes'],existing['policy_version'],lane)
+            _require(not auto.facts.lanes_overlap(lane,target))
     else:
         db.execute(operator.POLICIES); db.execute(operator.RECEIPTS)
         db.execute('INSERT INTO meta(key,value) VALUES (?,?)',(operator.SCHEMA_KEY,operator.SCHEMA_VERSION))
@@ -435,7 +435,7 @@ def _portfolio_candidates(db,actor,headers):
         rec=json.loads(row[0])
         if (rec['state']!='pending' or rec['scope']['owner_id']!=actor.user_id or
                 rec['scope']['workspace_id']!=actor.workspace or
-                rec['proposal'].get('policy_version')!=auto.facts.POLICY):
+                rec['proposal'].get('policy_version') not in auto.facts.STRUCTURED_POLICIES):
             continue
         try:
             actor2,_=_owner_scope(rec['scope'],headers)
@@ -523,8 +523,8 @@ def owner_action(headers,csrf,action,policy_id,plan_digest,cadence=None):
                                            (row['owner_id'],row['workspace_id'],row['enterprise_id'],policy_id)):
                     other=_get(db,existing['policy_id'])
                     lane=other['proposal'].get('fact_lane','monetary') if other else 'monetary'
-                    _require(existing['policy_version'] in (auto.POLICY,auto.facts.POLICY)
-                             and lane!=p.get('fact_lane','monetary'))
+                    _require(existing['policy_version'] in {auto.POLICY,*auto.facts.STRUCTURED_POLICIES}
+                             and not auto.facts.lanes_overlap(lane,p.get('fact_lane','monetary')))
                 binding=operator._scope(db,m)
                 _require(all(row[k]==v for k,v in binding.items()))
                 db.execute('UPDATE integration_promotion_policies SET active=1,credential_hash=? WHERE policy_id=?',
@@ -562,8 +562,8 @@ def _start(store,rec,b):
     _require(rec['scope']==scope and p['pins']==b['pins'] and
              all(set(map(tuple,b['categories'][k]))<=set(map(tuple,approved[k])) for k in ('staging','canonical')))
     _require(rec['state'] in ('proof','recurring') and (rec['state']!='proof' or group==p['group']))
-    v2=p.get('policy_version')==auto.facts.POLICY
-    _require(('fact_lane' in b['review'])==v2 and (not v2 or p['fact_lane']==delivery.lane(b['review'])))
+    v2=p.get('policy_version') in auto.facts.STRUCTURED_POLICIES
+    _require(('fact_lane' in b['review'])==v2 and (not v2 or (p['fact_lane']==delivery.lane(b['review']) and p['policy_version']==auto.facts.policy_for_lane(p['fact_lane']))))
     if v2:
         _require(p['plan_digest']==digest(canonical({k:v for k,v in p.items() if k!='plan_digest'})))
     cycle=None
@@ -739,7 +739,7 @@ def render(headers):
                      'promoted_factual_increment':'New facts admitted','repeat_no_change':'Replay: no change'}.get(rec['last_outcome'],'Held for review')
             interval=rec.get('cadence_hours')
             cadence_label=f'Minimum interval: {interval} hours' if interval else 'Single proof mode'
-            if p.get('policy_version')==auto.facts.POLICY:
+            if p.get('policy_version') in auto.facts.STRUCTURED_POLICIES:
                 cadence_label+=f" · {p['max_groups_per_cycle']} distinct groups per 10-minute cycle · {p['fact_lane']} facts"
             chunks.append(f'<section><h2>{title}</h2><p>Status: <strong>{escape(state)}</strong> · valid until {expiry} · group cap {p["max_atoms"]} facts</p>'
                           f'<p>Last outcome: {escape(outcome)} · {escape(cadence_label)}</p>'

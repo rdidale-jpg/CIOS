@@ -99,7 +99,7 @@ def catalogue(config):
         check(p["sector"] in inv.SECTORS and d._id(p["policy_id"]) and p["policy_id"] not in ids)
         text(p["subject"]); keys(p["scope"],("owner_id","workspace_id","enterprise_id"))
         check(all(d._id(v) for v in p["scope"].values()) and p["scope"]["enterprise_id"]!="workspace-all")
-        check(p["version"]==vocabulary.POLICY and p["lane"] in ("monetary","structured")
+        check(p["lane"] in ("monetary","structured","mixed") and p["version"]==vocabulary.policy_for_lane(p["lane"])
               and type(p["max_atoms"]) is int and 1<=p["max_atoms"]<=20
               and type(p["confidence"]) is int and 0<=p["confidence"]<=100
               and type(p["max_groups_per_cycle"]) is int and 1<=p["max_groups_per_cycle"]<=10)
@@ -108,8 +108,8 @@ def catalogue(config):
         axes=p["allowed_axes"]
         check(type(axes) is list and 0<len(axes)<=100 and all(type(a) is list and len(a)==5 and
               all(isinstance(x,str) and 0<len(x)<=300 and "*" not in x for x in a)
-              and vocabulary.allowed_axis(a,p["version"]) and
-              ((p["lane"]=="monetary")==(a[4] in ("GBP","USD","EUR"))) for a in axes))
+              and vocabulary.allowed_axis(a,p["version"]) for a in axes))
+        check(vocabulary.allowed_lanes(axes,p["version"],p["lane"]))
         check(len({tuple(a) for a in axes})==len(axes))
         key=(p["sector"],p["subject"],p["lane"]);check(key not in policies)
         policies[key]=p;ids.add(p["policy_id"])
@@ -179,8 +179,8 @@ def plan_for(group,row,policies,bindings):
         selectors.append(tuple(("metrics",i,k) for k in AXES))
     # One complete group, one lane. A shared review reference is a catalogue
     # version, not a candidate assertion or a per-batch owner signature.
-    check(len(lanes)==len(refs)==1 and {r.source for r in rules}==set(group.pairs))
-    lane=next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
+    check(bool(lanes) and len(refs)==1 and {r.source for r in rules}==set(group.pairs))
+    lane="mixed" if len(lanes)==2 else next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
     semantic=ver.Plan(group.digest,group.id,next(iter(refs)),tuple(rules),tuple(r.candidate_pointer for r in rules))
     return factory.GroupPlan(semantic,tuple(sources),p["scope"],p["policy_id"],tuple(map(tuple,p["allowed_axes"])),
                  p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,p["max_groups_per_cycle"])
@@ -255,8 +255,8 @@ def _legacy_semantics(group,row,blob,proof,bindings):
 
 def legacy_plan_for(group,row,blob,proof,policies,bindings):
     semantic,sources,selectors,raw_values,lanes=_legacy_semantics(group,row,blob,proof,bindings)
-    check(len(lanes)==1)
-    lane=next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
+    check(bool(lanes))
+    lane="mixed" if len(lanes)==2 else next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
     return factory.GroupPlan(semantic,tuple(sources),p["scope"],p["policy_id"],tuple(map(tuple,p["allowed_axes"])),
                  p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,
                  p["max_groups_per_cycle"],tuple(raw_values))
@@ -265,9 +265,9 @@ def legacy_plan_for(group,row,blob,proof,policies,bindings):
 def mixed_review_preflight(group,row,blob,proof,policies,bindings,read_original):
     """Full mixed-group verified review only: never emit a packet or offer.
 
-    Both lane policies must independently cover each proposed axis and resolve
-    to the same explicit scope. Two single-lane approvals cannot authorize a
-    joint transaction; the server's mixed lane is intentionally still closed.
+    Both predecessor lane policies must independently cover each proposed axis
+    and resolve to the same explicit scope. Two single-lane approvals cannot
+    authorise a joint transaction; only an explicit V3 mixed policy can.
     """
     semantic,sources,selectors,raw_values,lanes=_legacy_semantics(group,row,blob,proof,bindings)
     check(lanes=={"monetary","structured"})

@@ -79,9 +79,9 @@ def _policy(document, *, now, trust=None):
                 and c["document_category"] in CATEGORIES
                 and isinstance(c["prefixes"], list) and 0 < len(c["prefixes"]) <= 100
                 and len(set(c["prefixes"])) == len(c["prefixes"])
-                and isinstance(c["lanes"], list) and 0 < len(c["lanes"]) <= 2
+                and isinstance(c["lanes"], list) and 0 < len(c["lanes"]) <= 3
                 and len(set(c["lanes"])) == len(c["lanes"])
-                and set(c["lanes"]) <= {"monetary", "structured"}
+                and set(c["lanes"]) <= {"monetary", "structured", "mixed"}
                 and _id(c["lawful_acquisition_reference"]) and _id(c["cumulative_review_reference"])
                 and _id(c["terms_review_reference"]) and c["exceptions"]==[]
                 and c["purpose_approval"]=="minimal_public_facts_owner_private_staging_and_retention"
@@ -126,7 +126,7 @@ def current_registration(document, row, *, now):
         require(policy is not None and isinstance(registration, dict))
         require(registration["authority_revision"] == att.digest(policy))
         lanes=registration["lanes"]
-        require(isinstance(lanes,list) and 0<len(lanes)<=2 and len(set(lanes))==len(lanes))
+        require(isinstance(lanes,list) and 0<len(lanes)<=3 and len(set(lanes))==len(lanes))
         require(all(_category(policy,row["url"],lane)["category_id"]==registration["category_id"]
                     for lane in lanes))
         return True
@@ -145,7 +145,10 @@ def _owned(records, url, lane):
             and record.get("verification") not in ("unverified", "rejected", "denied"))
     if sector in ("banking", "aviation"):
         source_import.document_use_allowed(record, sector)
-    field = "integration_structured_factual_operations" if lane == "structured" else "integration_factual_operations"
+    from .integration_source_authority import operation_field
+    field = operation_field(lane)
+    if lane=='mixed' and field not in record:
+        require(not any(operation_field(x) in record for x in ('monetary','structured')))
     if field in record:
         return True
     # An older record with incomplete rights/provenance or an actual

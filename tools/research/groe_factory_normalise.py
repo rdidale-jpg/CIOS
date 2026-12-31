@@ -109,10 +109,32 @@ def _value_paths(obj, path=()):
                 yield from _value_paths(value,path+(i,))
 
 
+def _verified_pointer_index(row):
+    """Recognise an exact redundant index, never an additional measurement.
+
+    The complete existing typed metric objects must have explicit unique
+    IDs, and the index must be a bijection. Missing, duplicate, foreign,
+    nested or malformed IDs retain the original whole-group hold. This is
+    structural equivalence only; every underlying position still needs its
+    independent source and semantic review.
+    """
+    refs=row.get('typed_metric_pointers')
+    metrics=row.get('metrics')
+    if not isinstance(refs,list) or not refs or not isinstance(metrics,list) or not metrics:
+        return False
+    ids=[m.get('metric_pointer_id') if isinstance(m,dict) else None for m in metrics]
+    valid=lambda v:isinstance(v,str) and 0<len(v)<=128 and not any(ord(c)<33 for c in v)
+    return (len(refs)==len(ids) and all(valid(v) for v in refs+ids)
+            and len(set(ids))==len(ids) and len(set(refs))==len(refs) and set(refs)==set(ids))
+
+
 def docket(group,row,blob):
     ver.require(type(group) is inv.Group and isinstance(row,dict) and inv.canonical_digest(row)==group.digest
                 and isinstance(blob,str) and len(blob)==40 and all(c in "0123456789abcdef" for c in blob))
-    fields=tuple(Field(k,inv.canonical_digest(v),_field_role(k)) for k,v in sorted(row.items()))
+    redundant_pointer_index=_verified_pointer_index(row)
+    fields=tuple(Field(k,inv.canonical_digest(v),
+        'routing' if k=='typed_metric_pointers' and redundant_pointer_index else _field_role(k))
+        for k,v in sorted(row.items()))
     blockers=set(); measures=[]
     if group.lane!="independent_review":blockers.add("inventory_not_reviewable")
     if not group.pairs:blockers.add("unresolved_source_dependencies")
@@ -122,6 +144,8 @@ def docket(group,row,blob):
         blockers.add("explicit_group_id_unresolved")
     if any(f.role=="substantive" for f in fields):blockers.add("complete_narrative_review_required")
     for container in sorted(MEASURES & row.keys()):
+        if container=='typed_metric_pointers' and redundant_pointer_index:
+            continue
         data=row[container]
         if data in (None,[],{},""):continue
         if container!="metrics" or not isinstance(data,list):

@@ -40,6 +40,57 @@ def normalized(rule):
     return domain,kind,unit
 
 
+def format_verified_pairs(group,row,plan,*,checkpoint,indices):
+    """Pure record construction for already verified positions; never a partial envelope."""
+    proposed=[];attributes=set();allowed={tuple(x) for x in plan.owner_axes}
+    for i in indices:
+        rule,source,selectors=plan.semantic.rules[i],plan.sources[i],plan.candidate_axes[i]
+        domain,kind,unit=normalized(rule)
+        verify.require(rule.subject==group.subject and type(source) is SourceBinding and source.pair==rule.source)
+        verify.candidate_axes_match(row,selectors,rule,source.label,
+                                    plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
+        if "/" in rule.period:
+            start,end=rule.period.split("/")
+            verify.require(date.fromisoformat(start)<date.fromisoformat(end)<=date.today())
+        else:
+            start=end=rule.period
+            verify.require(date.fromisoformat(end)<=date.today())
+        verify.require(date.fromisoformat(source.published)<=date.fromisoformat(source.retrieved)<=date.today())
+        v=verify.candidate_amount(row,rule)
+        value=format(v,"f") if isinstance(v,Decimal) else v
+        from cios.applications.flora.memory import structured_facts as vocabulary
+        vocabulary.validate_value(rule.field,value,rule.basis)
+        locator=verify.structured_locator(source.locator,rule)
+        verify.require(0<len(locator)<=300)
+        axis=(rule.scope,rule.field,rule.basis,"actual",unit)
+        verify.require(axis in allowed)
+        attr=f"{ATTRIBUTE_PREFIX}{domain}.{rule.field}.{start}_to_{end}.actual"
+        verify.require(attr not in attributes);attributes.add(attr)
+        # Fixed, minimal independently expressed atomic statement. In this
+        # proposed schema current model value is the exact atomic statement;
+        # the structured fact value is retained in Evidence for comparison.
+        statement=vocabulary.statement_for(rule.subject,rule.field,value,unit,kind,end)
+        verify.require(len(statement)<=400 and validate_atomic_statement(statement).atomic)
+        eid="EVID-FACT-"+inv.canonical_digest([plan.enterprise_id,axis,rule.period,source.pair,locator,value])[:24].upper()
+        fp=stable_observation_fingerprint(plan.enterprise_id,"reported_factual_attribute",statement,attr,end)
+        lineage=dict(dot_checkpoint=checkpoint,dot_file=group.path,dot_group_id=group.id,
+            dot_group_sha256=group.digest,source_url=source.pair[0],source_revision=source.pair[1],
+            source_locator=locator,source_reported_label=source.label,publisher=source.publisher,
+            published=source.published,retrieved_at=source.retrieved,scope=rule.scope,basis=rule.basis,
+            period_start=start,period_end=end,measurement_state="actual",reported_subject=rule.subject)
+        e=dict(evidence_id=eid,enterprise_id=plan.enterprise_id,source_url=source.pair[0],page_range=locator,
+            publication_date=source.published,retrieval_date=source.retrieved,supported_claim=statement,
+            scope=rule.scope,enterprise_scope=rule.scope,affected_attribute=attr,fact_identity=rule.field,
+            fact_kind=kind,fact_value=value,unit=unit,basis=rule.basis,period=rule.period,state="actual",dot_lineage=lineage)
+        o=dict(observation_id=stable_observation_id(fp),observation_fingerprint=fp,enterprise_id=plan.enterprise_id,
+            observation_type="reported_factual_attribute",atomic_statement=statement,observation_date=end,
+            collection_date=source.retrieved,affected_attribute=attr,supporting_evidence_ids=[eid],
+            scope=rule.scope,effective_period=rule.period,human_provenance=dict(dot_lineage=lineage,scope=rule.scope,
+                effective_period=rule.period))
+        proposed.append((e,o))
+    return proposed
+
+
 def prepare(group,row,plan,read_original,*,checkpoint):
     """Return only proposed paired records and exact axes for an owner review.
 
@@ -55,51 +106,7 @@ def prepare(group,row,plan,read_original,*,checkpoint):
                       and (not plan.candidate_axis_values or len(plan.candidate_axis_values)==len(plan.semantic.rules)))
         verify.verify(group,row,plan.semantic,read_original)
         verify.require(inv.first(row,"enterprise","subject","profile","entity","profile_key")==group.subject)
-        proposed=[];attributes=set();allowed={tuple(x) for x in plan.owner_axes}
-        for i,(rule,source,selectors) in enumerate(zip(plan.semantic.rules,plan.sources,plan.candidate_axes)):
-            domain,kind,unit=normalized(rule)
-            verify.require(rule.subject==group.subject and type(source) is SourceBinding and source.pair==rule.source)
-            verify.candidate_axes_match(row,selectors,rule,source.label,
-                                        plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
-            if "/" in rule.period:
-                start,end=rule.period.split("/")
-                verify.require(date.fromisoformat(start)<date.fromisoformat(end)<=date.today())
-            else:
-                start=end=rule.period
-                verify.require(date.fromisoformat(end)<=date.today())
-            verify.require(date.fromisoformat(source.published)<=date.fromisoformat(source.retrieved)<=date.today())
-            v=verify.candidate_amount(row,rule)
-            value=format(v,"f") if isinstance(v,Decimal) else v
-            from cios.applications.flora.memory import structured_facts as vocabulary
-            vocabulary.validate_value(rule.field,value,rule.basis)
-            locator=verify.structured_locator(source.locator,rule)
-            verify.require(0<len(locator)<=300)
-            axis=(rule.scope,rule.field,rule.basis,"actual",unit)
-            verify.require(axis in allowed)
-            attr=f"{ATTRIBUTE_PREFIX}{domain}.{rule.field}.{start}_to_{end}.actual"
-            verify.require(attr not in attributes);attributes.add(attr)
-            # Fixed, minimal independently expressed atomic statement. In this
-            # proposed schema current model value is the exact atomic statement;
-            # the structured fact value is retained in Evidence for comparison.
-            statement=vocabulary.statement_for(rule.subject,rule.field,value,unit,kind,end)
-            verify.require(len(statement)<=400 and validate_atomic_statement(statement).atomic)
-            eid="EVID-FACT-"+inv.canonical_digest([plan.enterprise_id,axis,rule.period,source.pair,locator,value])[:24].upper()
-            fp=stable_observation_fingerprint(plan.enterprise_id,"reported_factual_attribute",statement,attr,end)
-            lineage=dict(dot_checkpoint=checkpoint,dot_file=group.path,dot_group_id=group.id,
-                dot_group_sha256=group.digest,source_url=source.pair[0],source_revision=source.pair[1],
-                source_locator=locator,source_reported_label=source.label,publisher=source.publisher,
-                published=source.published,retrieved_at=source.retrieved,scope=rule.scope,basis=rule.basis,
-                period_start=start,period_end=end,measurement_state="actual",reported_subject=rule.subject)
-            e=dict(evidence_id=eid,enterprise_id=plan.enterprise_id,source_url=source.pair[0],page_range=locator,
-                publication_date=source.published,retrieval_date=source.retrieved,supported_claim=statement,
-                scope=rule.scope,enterprise_scope=rule.scope,affected_attribute=attr,fact_identity=rule.field,
-                fact_kind=kind,fact_value=value,unit=unit,basis=rule.basis,period=rule.period,state="actual",dot_lineage=lineage)
-            o=dict(observation_id=stable_observation_id(fp),observation_fingerprint=fp,enterprise_id=plan.enterprise_id,
-                observation_type="reported_factual_attribute",atomic_statement=statement,observation_date=end,
-                collection_date=source.retrieved,affected_attribute=attr,supporting_evidence_ids=[eid],
-                scope=rule.scope,effective_period=rule.period,human_provenance=dict(dot_lineage=lineage,scope=rule.scope,
-                    effective_period=rule.period))
-            proposed.append((e,o))
+        proposed=format_verified_pairs(group,row,plan,checkpoint=checkpoint,indices=range(len(plan.semantic.rules)))
         return {"status":"protected_owner_evolution_required","pairs":proposed,"authority":False}
     except (KeyError,TypeError,ValueError,AttributeError,ArithmeticError):
         return {"status":"HOLD","pairs":[],"authority":False}

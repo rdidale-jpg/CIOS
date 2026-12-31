@@ -70,6 +70,39 @@ LABELS = {"status": frozenset({"active", "dissolved", "in liquidation", "adminis
 OBSERVATION_TYPE = 'reported_factual_attribute'
 ATTRIBUTE_PREFIX = 'reported_facts.'
 POLICY = 'li8-factual-append-only-v2'
+JOINT_POLICY = 'li9-mixed-factual-append-only-v3'
+CURRENCIES = frozenset({'GBP','USD','EUR'})
+STRUCTURED_POLICIES = frozenset({POLICY,JOINT_POLICY})
+
+
+def policy_for_lane(lane):
+    return JOINT_POLICY if lane=='mixed' else POLICY if lane in ('monetary','structured') else None
+
+
+def axis_lane(axis):
+    return 'monetary' if axis[4] in CURRENCIES else 'structured'
+
+
+def allowed_lanes(axes, version, lane):
+    if not axes or not all(allowed_axis(a,version) for a in axes):
+        return False
+    if lane is None:
+        return version!=JOINT_POLICY
+    expected={'monetary','structured'} if lane=='mixed' else {lane}
+    return version==policy_for_lane(lane) and {axis_lane(a) for a in axes}==expected
+
+
+def lane_for_evidence(records):
+    lanes={'structured' if 'fact_identity' in e else 'monetary' for e in records}
+    require(bool(lanes))
+    return 'mixed' if len(lanes)==2 else next(iter(lanes))
+
+
+def lanes_overlap(left,right):
+    # Mixed policies accept only genuinely mixed groups, never single-lane
+    # groups. Distinct batch classes may coexist; global novelty still applies.
+    return left==right
+
 MAX_GROUPS = 10
 WINDOW_SECONDS = 600
 
@@ -82,7 +115,7 @@ def allowed_axis(axis, version):
         return False
     if axis[4] in ('GBP', 'USD', 'EUR'):
         return True
-    if not (version == POLICY and axis[1] in PREDICATES and PREDICATES[axis[1]][2] == axis[4]):
+    if not (version in STRUCTURED_POLICIES and axis[1] in PREDICATES and PREDICATES[axis[1]][2] == axis[4]):
         return False
     if axis[4] == "percent" and ("; denominator: " not in axis[2] or not axis[2].split("; denominator: ",1)[1].strip()):
         return False
