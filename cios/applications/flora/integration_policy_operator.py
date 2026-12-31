@@ -62,7 +62,7 @@ def _tables(db):
 def _scope(db,m):
     if (set(m)!=FIELDS or m['approved'] is not True or
             not all(auto._id(m[k]) for k in ('policy_id','actor_id','owner_id','workspace_id','enterprise_id','approval_reference','operator')) or
-            m['actor_id']==m['owner_id'] or m['operation']!=auto.OPERATION or m['policy_version'] not in (auto.POLICY,auto.facts.POLICY) or
+            m['actor_id']==m['owner_id'] or m['operation']!=auto.OPERATION or m['policy_version'] not in {auto.POLICY,*auto.facts.STRUCTURED_POLICIES} or
             db.execute('SELECT 1 FROM principals WHERE user_id=?',(m['actor_id'],)).fetchone() or
             type(m['max_atoms']) is not int or not 1<=m['max_atoms']<=auto.MAX_ATOMS):
         raise PermissionError(DENIED)
@@ -75,6 +75,8 @@ def _scope(db,m):
         not isinstance(a,list) or len(a)!=5 or not all(isinstance(v,str) and 0<len(v)<=300 and '*' not in v for v in a)
         or not auto.facts.allowed_axis(a,m['policy_version']) for a in axes)
         or len({tuple(a) for a in axes})!=len(axes)):
+        raise PermissionError(DENIED)
+    if m['policy_version']==auto.facts.JOINT_POLICY and not auto.facts.allowed_lanes(axes,m['policy_version'],'mixed'):
         raise PermissionError(DENIED)
     owner=db.execute('SELECT * FROM principals WHERE user_id=? AND enabled=1',(m['owner_id'],)).fetchone()
     mem=db.execute('SELECT * FROM memberships WHERE user_id=? AND workspace_id=? AND active=1',(m['owner_id'],m['workspace_id'])).fetchone()

@@ -1,0 +1,93 @@
+{
+  "status": "public_numeric_review_only",
+  "checkpoint": "6501c3c816c7903c9454b0c6f9461ca965f1b1b5",
+  "groups": [
+    {
+      "group": "D16-DWP-16",
+      "group_sha256": "18d7945b987485eb36994343fd7f0d99b18f7289f373e534433bcffad5140a6e",
+      "blob": "f6494cff04ef6da69de3c43e25e72850aabb68ad",
+      "source_sha256": "129acf333db1a90022d1b6528e89dc61b4d8402a0f5c8c4dbec35593b48fd817",
+      "direct_or_exact_unit_conversion": 8,
+      "derived_not_direct": 2,
+      "measure_checks": [
+        {
+          "position": 0,
+          "field": "incoming_calls",
+          "match": true,
+          "comparison": "scalar"
+        },
+        {
+          "position": 1,
+          "match": true,
+          "comparison": "derived_from_rounded_reported_difference_not_direct_fact"
+        },
+        {
+          "position": 2,
+          "field": "answered_calls",
+          "match": true,
+          "comparison": "scalar"
+        },
+        {
+          "position": 3,
+          "match": true,
+          "comparison": "derived_from_rounded_reported_difference_not_direct_fact"
+        },
+        {
+          "position": 4,
+          "field": "call_answer_rate",
+          "match": true,
+          "comparison": "scalar"
+        },
+        {
+          "position": 5,
+          "field": "call_answer_rate",
+          "match": true,
+          "comparison": "scalar"
+        },
+        {
+          "position": 6,
+          "field": "average_call_answer_wait",
+          "match": true,
+          "comparison": "duration_minutes_seconds"
+        },
+        {
+          "position": 7,
+          "field": "average_call_answer_wait",
+          "match": true,
+          "comparison": "duration_minutes_seconds"
+        },
+        {
+          "position": 8,
+          "field": "blocked_calls",
+          "match": true,
+          "comparison": "scalar"
+        },
+        {
+          "position": 9,
+          "field": "blocked_calls",
+          "match": true,
+          "comparison": "scalar"
+        }
+      ],
+      "whole_group_hold": "unrepresented blocked rates; derived comparisons; future rollout; qualifiers"
+    },
+    {
+      "group": "R44-NWG-02",
+      "group_sha256": "022a5f1bd75c4b3513c1faeaba4bdfae600bfd1b5ff4d38951d8e0bb1fa9d4f5",
+      "blob": "e75c7b6ad09e8f27bd67d79238c34eee4ef857cc",
+      "source_sha256": "19320d02b7b7d07f08cae07985a090206dda3a220ef2f33a09057564e60d0f8c",
+      "direct_or_exact_unit_conversion": 1,
+      "whole_group_hold": "conditional normative obligation and additional narrative; not current compliance"
+    },
+    {
+      "group": "R47-NG-12",
+      "group_sha256": "095ec3c55e69e3c9927465ac8920d3c3ae7b5f3ae0d9e5339b9ceb312e50767c",
+      "blob": "4c370cb425f1320f805a8376b4d699f081f064d4",
+      "source_sha256": "7007675219d5c42a94db8bfb94459670fa5645809867ea10b43308b058afb71d",
+      "reported_numeric_or_explicit_word_matches": 12,
+      "whole_group_hold": "table note contradicts unqualified active-project count; 90% normative cost mechanism; distinct funding streams; mixed joint owner/source transaction unavailable"
+    }
+  ],
+  "canonical_mutations": 0,
+  "production_authority": false
+}

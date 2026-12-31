@@ -30,11 +30,18 @@ INSERTION=b'            if self.path in {\'/mundara/integration-control/bind-por
 
 
 def present(root):
+    from . import groe_joint_owner_evolution as joint
+    if joint.present(root): return True
     root=Path(root)
     if any((root/path).exists() or (root/path).is_symlink() for path in NEW_MARKERS):
         return True
     return any((root/path).is_file() and sha256((root/path).read_bytes()).hexdigest()==digest
                for path,digest in CHANGES.items())
+
+
+def active_pins(root):
+    from . import groe_joint_owner_evolution as joint
+    return joint.PINS if joint.present(root) else PINS
 
 
 def native_predecessor(path,current):
@@ -47,6 +54,10 @@ def native_predecessor(path,current):
 
 
 def assert_exact_successor(root):
+    from . import groe_joint_owner_evolution as joint
+    if joint.present(root):
+        joint.assert_exact_successor(root)
+        return
     from . import groe_li8_owner_evolution as li8, groe_operational_owner_evolution as operational
     from . import groe_workload_handshake_evolution as handshake
     root=Path(root)

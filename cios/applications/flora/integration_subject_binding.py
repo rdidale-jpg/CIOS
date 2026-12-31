@@ -37,8 +37,8 @@ def require(ok):
 def marker(policy):
     d._keys(policy,POLICY_FIELDS)
     require(policy['sector'] in SECTORS and isinstance(policy['subject'],str)
-            and 0<len(policy['subject'])<=300 and policy['lane'] in ('monetary','structured')
-            and policy['version']==auto.facts.POLICY)
+            and 0<len(policy['subject'])<=300 and policy['lane'] in ('monetary','structured','mixed')
+            and policy['version']==auto.facts.policy_for_lane(policy['lane']))
     return dict(schema=SCHEMA,sector=policy['sector'],subject=policy['subject'],
                 lane=policy['lane'],policy_sha256=att.digest(policy))
 
@@ -99,7 +99,7 @@ def _eid(e, enterprise):
 
 
 def _manifest(review,files,count,enterprise):
-    prefix='li8-' if review['fact_lane']=='structured' else 'li6-'
+    prefix={'monetary':'li6-','structured':'li8-','mixed':'li9-'}[review['fact_lane']]
     return dict(package_id=prefix+d._digest([review['checkpoint'],review['group_id'],enterprise])[:24],
         package_version='1.0.0',enterprise_id=enterprise,profile_version='1.0',
         files=[dict(path=p,sha256=sha256(b).hexdigest(),required=True) for p,b in files.items()],
@@ -116,15 +116,18 @@ def _rows(rows,review,scope,policy):
         source_package_sha256=p.package_sha256,import_run_id=p.import_run_id,candidate_object_class=r['record_class'],
         truth_class=r['truth_class'],original_source_id=r['external_id'],payload=r['payload']) for r in rows]
     _,deps,claims,evidence,_,_,_=auto._packet(p,candidate,record,
-       {tuple(a) for a in policy['allowed_axes']},policy['max_atoms'],auto.facts.POLICY)
+       {tuple(a) for a in policy['allowed_axes']},policy['max_atoms'],policy['version'])
     require(set(deps)==set(d._pairs(review['dependencies'])) and claims==set(review['claim_fingerprints']))
+    require(auto.facts.lane_for_evidence(evidence.values())==review['fact_lane'])
     for e in evidence.values():
         line=e['dot_lineage']
         require(all(line[k]==review[v] for k,v in (('dot_checkpoint','checkpoint'),('dot_group_id','group_id'),
-                    ('dot_group_sha256','group_sha256'),('dot_file','research_path')))
-                and ('fact_identity' in e)==(review['fact_lane']=='structured')
-                and e['supported_claim'].startswith(policy['subject']+' reported ')
-                and _eid(e,scope['enterprise_id'])==e['evidence_id'])
+                    ('dot_group_sha256','group_sha256'),('dot_file','research_path'))))
+        if 'fact_identity' in e:
+            require(line['reported_subject']==policy['subject'])
+        else:
+            require(e['supported_claim'].startswith(policy['subject']+' reported '))
+        require(_eid(e,scope['enterprise_id'])==e['evidence_id'])
 
 
 def _rebind_archive(raw,review,scope,policy):

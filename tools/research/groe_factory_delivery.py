@@ -52,14 +52,60 @@ class GroupPlan:
 
 
 def _policy_contract(plan):
-    review.require(plan.policy_version in ('li5-factual-append-only-v1',vocabulary.POLICY)
-                   and plan.fact_lane in ('monetary','structured') and type(plan.max_groups_per_cycle) is int
+    review.require(plan.policy_version in {'li5-factual-append-only-v1',*vocabulary.STRUCTURED_POLICIES}
+                   and plan.fact_lane in ('monetary','structured','mixed') and type(plan.max_groups_per_cycle) is int
                    and 1<=plan.max_groups_per_cycle<=vocabulary.MAX_GROUPS
-                   and (plan.policy_version==vocabulary.POLICY or
-                        (plan.fact_lane=='monetary' and plan.max_groups_per_cycle==1)))
+                   and (plan.policy_version==vocabulary.policy_for_lane(plan.fact_lane) or
+                        (plan.policy_version=='li5-factual-append-only-v1' and plan.fact_lane=='monetary' and plan.max_groups_per_cycle==1)))
     return (tuple(sorted(plan.scope.items())),plan.policy_version,plan.fact_lane,plan.max_groups_per_cycle,
             tuple(sorted(tuple(x) for x in plan.allowed_axes)))
 
+
+
+def format_verified_money(row,group,plan,*,indices,metrics=None):
+    """Pure per-position normalization after complete independent review."""
+    allowed = {tuple(a) for a in plan.allowed_axes}
+    axes, attributes, labels, atoms = set(),set(),{},[]
+    for i in indices:
+        rule,source=plan.semantics.rules[i],plan.sources[i]
+        review.require(type(source) is SourceBinding and source.pair == rule.source
+                       and rule.kind == "decimal" and rule.unit in prep.CURRENCIES
+                       and rule.subject == group.subject
+                       and re.fullmatch(r"[a-z][a-z0-9_]{0,95}",rule.field))
+        currency=prep.CURRENCIES[rule.unit]
+        start,end = rule.period.split("/")
+        review.require(date.fromisoformat(start)<date.fromisoformat(end)<=date.today()
+                       and date.fromisoformat(source.published)<=date.fromisoformat(source.retrieved)<=date.today()
+                       and all(isinstance(x,str) and 0<len(x)<=300 and not any(ord(c)<32 for c in x)
+                               for x in (source.publisher,source.locator,source.label,rule.scope,rule.basis)))
+        # Ensure semantics also match the candidate's own explicitly
+        # reported axes, never just the coincidentally equal value.
+        # The trusted plan may bind a different original schema but
+        # the candidate must explicitly carry all five semantic axes.
+        expected=(rule.field,rule.scope,rule.period,rule.basis,rule.unit)
+        if plan.candidate_axes:
+            selectors=plan.candidate_axes[i]
+            review.candidate_axes_match(row,selectors,rule,source.label,
+                                        plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
+        else:
+            review.require(rule.money is None)
+            metric=metrics[rule.candidate_pointer[1]]
+            review.require(tuple(metric.get(k) for k in ("metric","scope","period","basis","unit"))==expected)
+        axis=(rule.scope,rule.field,rule.basis,"actual",currency)
+        attr=(rule.field,rule.period)
+        review.require(axis in allowed and attr not in attributes
+                       and labels.get(rule.field,source.label)==source.label)
+        labels[rule.field]=source.label
+        axes.add(axis);attributes.add(attr)
+        amount=review.candidate_amount(row,rule)
+        locator=review.money_locator(source.locator,rule)
+        review.require(len(locator)<=300)
+        atoms.append(dict(metric=rule.field,scope=rule.scope,basis=rule.basis,period=rule.period,
+            currency=currency,amount=format(amount,"f") if rule.money else str(amount),locator=locator,
+            url=source.pair[0],revision=source.pair[1],published=source.published,
+            retrieved=source.retrieved,publisher=source.publisher))
+    review.require(axes <= allowed and len(allowed)==len(plan.allowed_axes))
+    return atoms,labels
 
 
 def prepare(group, row, plan, read_original, *, checkpoint, blob):
@@ -79,8 +125,12 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
                        and type(plan.confidence) is int and 0 <= plan.confidence <= 100
                        and d._id(plan.semantics.semantic_review_ref))
         _policy_contract(plan)
+        if plan.fact_lane=='mixed':
+            from . import groe_factory_mixed
+            return groe_factory_mixed.prepare(group,row,plan,read_original,checkpoint=checkpoint,blob=blob)
         if plan.fact_lane=='structured':
             from . import groe_factory_facts as facts
+            review.require(all(r.money is None for r in plan.semantics.rules))
             fact_plan=facts.FactPlan(plan.semantics,plan.sources,plan.candidate_axes,
                                      plan.scope["enterprise_id"],plan.allowed_axes,plan.candidate_axis_values)
             return facts.prepare_envelope(group,row,fact_plan,read_original,checkpoint=checkpoint,blob=blob,
@@ -90,6 +140,7 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
         review.require(semantic["matched_fields"] == len(plan.semantics.rules))
         # Require all metrics in the original group. Whole-group completeness
         # (including supporting prose) still comes from independent review.
+        metrics=None
         if plan.candidate_axes:
             review.require(len(plan.candidate_axes)==len(plan.semantics.rules))
             review.require(not plan.candidate_axis_values or len(plan.candidate_axis_values)==len(plan.semantics.rules))
@@ -99,43 +150,7 @@ def prepare(group, row, plan, read_original, *, checkpoint, blob):
             review.require(isinstance(metrics,list) and len(metrics) == len(plan.semantics.rules)
                            and {r.candidate_pointer for r in plan.semantics.rules} ==
                                {("metrics", i, "value") for i in range(len(metrics))})
-        allowed = {tuple(a) for a in plan.allowed_axes}
-        axes, attributes, labels, atoms = set(),set(),{},[]
-        for i, (rule, source) in enumerate(zip(plan.semantics.rules, plan.sources)):
-            review.require(type(source) is SourceBinding and source.pair == rule.source
-                           and rule.kind == "decimal" and rule.unit in prep.CURRENCIES
-                           and rule.subject == group.subject
-                           and re.fullmatch(r"[a-z][a-z0-9_]{0,95}",rule.field))
-            currency=prep.CURRENCIES[rule.unit]
-            start,end = rule.period.split("/")
-            review.require(date.fromisoformat(start)<date.fromisoformat(end)<=date.today()
-                           and date.fromisoformat(source.published)<=date.fromisoformat(source.retrieved)<=date.today()
-                           and all(isinstance(x,str) and 0<len(x)<=300 and not any(ord(c)<32 for c in x)
-                                   for x in (source.publisher,source.locator,source.label,rule.scope,rule.basis)))
-            # Ensure semantics also match the candidate's own explicitly
-            # reported axes, never just the coincidentally equal value.
-            # The trusted plan may bind a different original schema but
-            # the candidate must explicitly carry all five semantic axes.
-            expected=(rule.field,rule.scope,rule.period,rule.basis,rule.unit)
-            if plan.candidate_axes:
-                selectors=plan.candidate_axes[i]
-                review.candidate_axes_match(row,selectors,rule,source.label,
-                                            plan.candidate_axis_values[i] if plan.candidate_axis_values else None)
-            else:
-                metric=metrics[rule.candidate_pointer[1]]
-                review.require(tuple(metric.get(k) for k in ("metric","scope","period","basis","unit"))==expected)
-            axis=(rule.scope,rule.field,rule.basis,"actual",currency)
-            attr=(rule.field,rule.period)
-            review.require(axis in allowed and attr not in attributes
-                           and labels.get(rule.field,source.label)==source.label)
-            labels[rule.field]=source.label
-            axes.add(axis);attributes.add(attr)
-            amount=review.normal(review.pointer(row,rule.candidate_pointer),"decimal")
-            atoms.append(dict(metric=rule.field,scope=rule.scope,basis=rule.basis,period=rule.period,
-                currency=currency,amount=str(amount),locator=source.locator,
-                url=source.pair[0],revision=source.pair[1],published=source.published,
-                retrieved=source.retrieved,publisher=source.publisher))
-        review.require(axes <= allowed and len(allowed)==len(plan.allowed_axes))
+        atoms,labels=format_verified_money(row,group,plan,indices=range(len(plan.semantics.rules)),metrics=metrics)
         data=dict(status="structurally_prepared_unsigned",metric_count=len(atoms),atoms=atoms,
                   dependencies=[{"url":u,"sha256":h} for u,h in sorted(group.pairs)])
         # Shared serializer binds the original entire row digest, never a

@@ -122,6 +122,40 @@ def build_unsigned(row,manifest,*,scope,checkpoint,path,blob,policy_id,allowed_a
         policy_id=policy_id,allowed_axes=allowed_axes,review_confidence=review_confidence,source_labels=source_labels)
 
 
+def monetary_records(atoms,*,owner,subject,group_id,group_hash,checkpoint,path,review_confidence,source_labels):
+    """Pure formatting of already independently verified whole-group money positions."""
+    records=[];claims=[]
+    for a in atoms:
+        start,end=a['period'].split('/');attr=f"financial_performance.metrics.{a['metric']}.{start}_to_{end}.actual"
+        statement=f"{subject} reported {a['metric'].replace('_',' ')} {a['currency']} {a['amount']} million for the period ended {end}."
+        if not validate_atomic_statement(statement).atomic:
+            raise ValueError('Non-atomic monetary statement')
+        eid='EVID-LI6-'+h([owner,a['scope'],a['basis'],attr,a['url'],a['revision'],a['locator'],a['amount']])[:24].upper()
+        fingerprint=stable_observation_fingerprint(owner,'financial_metric_reported',statement,attr,end)
+        oid=stable_observation_id(fingerprint)
+        lineage=dict(dot_checkpoint=checkpoint,dot_file=path,dot_group_id=group_id,dot_group_sha256=group_hash,
+            source_url=a['url'],source_revision=a['revision'],source_locator=a['locator'],source_reported_label=source_labels[a['metric']] if source_labels is not None else a['metric'],
+            publisher=a['publisher'],published=a['published'],retrieved_at=a['retrieved'],scope=a['scope'],
+            basis=a['basis'],period_start=start,period_end=end,measurement_state='actual')
+        amount=Decimal(a['amount'])
+        with localcontext() as ctx:
+            ctx.prec=220
+            normalized=amount.scaleb(6)
+        display={'GBP':'£','USD':'US$','EUR':'€'}[a['currency']]+_format(amount)+'m'
+        e=dict(evidence_id=eid,enterprise_id=owner,source_url=a['url'],page_range=a['locator'],publication_date=a['published'],
+            retrieval_date=a['retrieved'],supported_claim=statement,scope=a['scope'],enterprise_scope=a['scope'],
+            accounting_basis=a['basis'],period=a['period'],state='actual',metric_identity=a['metric'],currency=a['currency'],
+            display_value=display,reported_amount=a['amount'],reported_scale='million',
+            normalised_amount=str(normalized),affected_attribute=attr,dot_lineage=lineage)
+        o=dict(observation_id=oid,observation_fingerprint=fingerprint,enterprise_id=owner,observation_type='financial_metric_reported',
+            atomic_statement=statement,observation_date=end,collection_date=a['retrieved'],affected_attribute=attr,
+            supporting_evidence_ids=[eid],scope=a['scope'],effective_period=a['period'],confidence=review_confidence,
+            human_provenance=dict(dot_lineage=lineage,scope=a['scope'],effective_period=a['period']))
+        records.extend([('evidence','evidence_backed',eid,e),('observation','observed',oid,o)])
+        claims.append(h(e))
+    return records,claims
+
+
 def serialize_unsigned_atoms(row,result,*,scope,checkpoint,path,blob,policy_id,allowed_axes,review_confidence,source_labels=None,subject=None,group_id=None):
     """Shared deterministic archive formatting only; never verify or grant authority.
 
@@ -149,34 +183,11 @@ def serialize_unsigned_atoms(row,result,*,scope,checkpoint,path,blob,policy_id,a
     group_id=row.get('id') if group_id is None else group_id
     if not isinstance(subject,str) or not subject.strip() or not isinstance(group_id,str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,127}',group_id):
         raise ValueError('Explicit verified original subject and group identity required')
-    for a in result['atoms']:
-        start,end=a['period'].split('/');attr=f"financial_performance.metrics.{a['metric']}.{start}_to_{end}.actual"
-        statement=f"{subject} reported {a['metric'].replace('_',' ')} {a['currency']} {a['amount']} million for the period ended {end}."
-        if not validate_atomic_statement(statement).atomic:
-            return {'status':'hold_complete_group','reasons':['non_atomic_statement'],'metric_count':result['metric_count']},None
-        eid='EVID-LI6-'+h([owner,a['scope'],a['basis'],attr,a['url'],a['revision'],a['locator'],a['amount']])[:24].upper()
-        fingerprint=stable_observation_fingerprint(owner,'financial_metric_reported',statement,attr,end)
-        oid=stable_observation_id(fingerprint)
-        lineage=dict(dot_checkpoint=checkpoint,dot_file=path,dot_group_id=group_id,dot_group_sha256=group_hash,
-            source_url=a['url'],source_revision=a['revision'],source_locator=a['locator'],source_reported_label=source_labels[a['metric']] if source_labels is not None else a['metric'],
-            publisher=a['publisher'],published=a['published'],retrieved_at=a['retrieved'],scope=a['scope'],
-            basis=a['basis'],period_start=start,period_end=end,measurement_state='actual')
-        amount=Decimal(a['amount'])
-        with localcontext() as ctx:
-            ctx.prec=220
-            normalized=amount.scaleb(6)
-        display={'GBP':'£','USD':'US$','EUR':'€'}[a['currency']]+_format(amount)+'m'
-        e=dict(evidence_id=eid,enterprise_id=owner,source_url=a['url'],page_range=a['locator'],publication_date=a['published'],
-            retrieval_date=a['retrieved'],supported_claim=statement,scope=a['scope'],enterprise_scope=a['scope'],
-            accounting_basis=a['basis'],period=a['period'],state='actual',metric_identity=a['metric'],currency=a['currency'],
-            display_value=display,reported_amount=a['amount'],reported_scale='million',
-            normalised_amount=str(normalized),affected_attribute=attr,dot_lineage=lineage)
-        o=dict(observation_id=oid,observation_fingerprint=fingerprint,enterprise_id=owner,observation_type='financial_metric_reported',
-            atomic_statement=statement,observation_date=end,collection_date=a['retrieved'],affected_attribute=attr,
-            supporting_evidence_ids=[eid],scope=a['scope'],effective_period=a['period'],confidence=review_confidence,
-            human_provenance=dict(dot_lineage=lineage,scope=a['scope'],effective_period=a['period']))
-        records.extend([('evidence','evidence_backed',eid,e),('observation','observed',oid,o)])
-        claims.append(h(e))
+    try:
+        records,claims=monetary_records(result['atoms'],owner=owner,subject=subject,group_id=group_id,
+            group_hash=group_hash,checkpoint=checkpoint,path=path,review_confidence=review_confidence,source_labels=source_labels)
+    except ValueError:
+        return {'status':'hold_complete_group','reasons':['non_atomic_statement'],'metric_count':result['metric_count']},None
     files={}
     for rc in ('evidence','observation'):
         files[f'records/{rc}.ndjson']=b''.join(canonical_bytes(dict(external_id=i,record_class=r,truth_class=t,payload=p))+b'\n' for r,t,i,p in records if r==rc)

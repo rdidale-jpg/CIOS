@@ -49,10 +49,13 @@ AUDIENCE = 'owner_private_twin'
 FACT_STAGE_USES = frozenset({'processing', 'structured_factual_reuse', 'candidate_staging'})
 FACT_CANONICAL_USES = frozenset({'processing', 'structured_factual_reuse', 'canonical_factual_retention'})
 FACT_RETAINED_FORM = 'minimal_structured_facts_and_provenance'
+MIXED_RETAINED_FORM = 'minimal_measurements_structured_facts_and_provenance'
+MIXED_STAGE_USES = STAGE_USES | FACT_STAGE_USES
+MIXED_CANONICAL_USES = CANONICAL_USES | FACT_CANONICAL_USES
 
 def lane(review):
     value=review.get('fact_lane','monetary')
-    _require(value in ('monetary','structured'))
+    _require(value in ('monetary','structured','mixed'))
     return value
 
 def binding_fields(review):
@@ -60,12 +63,14 @@ def binding_fields(review):
 
 def source_uses(review, purpose):
     _require(purpose in (STAGE_PURPOSE,CANONICAL_PURPOSE))
+    if lane(review)=='mixed':
+        return MIXED_STAGE_USES if purpose==STAGE_PURPOSE else MIXED_CANONICAL_USES
     if lane(review)=='structured':
         return FACT_STAGE_USES if purpose==STAGE_PURPOSE else FACT_CANONICAL_USES
     return STAGE_USES if purpose==STAGE_PURPOSE else CANONICAL_USES
 
 def retained_form(review):
-    return FACT_RETAINED_FORM if lane(review)=='structured' else RETAINED_FORM
+    return {'mixed':MIXED_RETAINED_FORM,'structured':FACT_RETAINED_FORM,'monetary':RETAINED_FORM}[lane(review)]
 
 _SCOPE = ContextVar('li6_internal_handoff_scope', default=None)
 _NATIVE_INBOX = ContextVar('li6_native_signed_inbox', default=None)
