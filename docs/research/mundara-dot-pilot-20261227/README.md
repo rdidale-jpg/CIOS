@@ -760,3 +760,11 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 41 observation groups: 34 new or materially extended factual candidates (33 new; 1 revised subsets), 5 whole-group holds, 1 inference-only, 1 revalidation-only; 284 distinct scoped metric pointers; 36 exact URL/response digest pairs (including held error-response comparator, not document evidence), 1 retained original revalidations.
 - Existing Lloyds and NatWest deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior completed scheduled records: 60. R80 transient failed record observed, subsequently same opportunity resumed; recovered candidate delivery (61 total, conditional on exact lease) is not a completed scheduled-cycle claim. Next 13:00 Aviation.
 - Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `6501c3c816c7903c9454b0c6f9461ca965f1b1b5`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
+
+### Run 81 · 31 December 2026 · 13:00 Europe/London · Aviation
+
+[Handover](2026-12-31-run-81-aviation-certification-handover.md) · [Source manifest](2026-12-31-run-81-aviation-certification-source-manifest.json) · [Gap matrix](2026-12-31-run-81-aviation-certification-requirements-and-field-gap-matrix.json) · [Deduplicated delta](2026-12-31-run-81-aviation-certification-deduplicated-delta.json) · [Economic/experience handoff](2026-12-31-run-81-aviation-certification-economic-experience-handoff.json)
+
+- 25 observation groups: 23 new or materially extended factual candidates (23 new; 0 revised subsets), 1 whole-group holds, 1 inference-only, 0 revalidation-only; 112 distinct scoped metric pointers; 24 exact URL/response digest pairs (including held error-response comparator, not document evidence), 0 retained original revalidations.
+- Existing easyJet and British Airways deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 61, candidate deliveries 62 conditional on exact ref lease. Next 14:00 Government.
+- Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `1e62cbe672a63df09fb2213c49237d9a1edc8670`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
