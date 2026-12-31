@@ -8,7 +8,7 @@ No token or private input is logged or persisted. Absent/partial config holds.
 from __future__ import annotations
 
 import base64
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from hashlib import sha256
 import json
@@ -146,11 +146,14 @@ class Verified:
     offer_digest: str | None
     event: str = 'workflow_dispatch'
     scheduled_authority: str = 'disabled'
+    local_binding_guard: object = field(default=None, repr=False, compare=False)
 
     def check(self, purpose, payload):
         require(time.time() < self.expires and configured()==self.trust)
         if self.event=='schedule':
             require(scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled')
+        if self.local_binding_guard is not None:
+            self.local_binding_guard(purpose)
         expected={'review':self.review_digest,'queue':self.queue_digest,'offer':self.offer_digest}
         require(purpose in expected and expected[purpose] is not None and digest(payload)==expected[purpose])
         return datetime.fromtimestamp(self.expires,timezone.utc)

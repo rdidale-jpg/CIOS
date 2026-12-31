@@ -736,3 +736,56 @@ certification inventory, real cross-portfolio append/replay, industry and
 native design QA all remain outstanding. No certification, Pipeline,
 financial run, actual identity/Source grant, new scheduled task, private
 access, or research #809 merge. Existing hourly research Dot unchanged.
+
+### Candidate: public-only reviewer and private server binding
+
+This supersedes the earlier requirement to export the private operator
+catalogue to GitHub for this new lane. The existing review path is unchanged.
+
+- Immutable reviewer may read `tools/research/groe_public_review_catalogue.json`
+  from its own reviewed commit (not the Dot data branch). The public
+  `groe-portfolio-public-review-v1` catalogue has the existing exact public
+  source/semantic rules and legacy whole-group review data, but the policies
+  omit private `scope` and `policy_id`. Deterministic synthetic identities are
+  only serialization placeholders. No real public catalogue has yet been
+  approved; none is seeded by this change.
+- Groe alone reads `FLORA_GROE_PUBLIC_SUBJECT_BINDINGS` and its byte SHA-256
+  `FLORA_GROE_PUBLIC_SUBJECT_BINDINGS_SHA256`. This is existing-server private
+  configuration, not a GitHub secret, a new identity or a rights grant.
+  Its exact schema is `groe-public-subject-v1`, with bindings containing the
+  complete reviewed public policy, its exact existing owner/workspace/twin
+  scope, and the existing intended policy ID. Absent, changed, ambiguous,
+  expired, unauthorised or unreviewed binding holds. The real mapping must be
+  established from an authenticated existing owner inventory and reviewed
+  public identity facts; public names alone cannot establish it.
+- Only after validating the actual signed public packet, the entire archive,
+  paired typed facts, exact claims/lineage and owner mapping, the server
+  replaces serialization identities deterministically. Values, source URLs,
+  revisions, scope/period/units, provenance and statements remain unchanged.
+  The rebound archive matches normal scoped serialization, not a new writer.
+  Its scoped authority is request-local and rechecks the original signature
+  binding/expiry, exact mapping and existing ACL. Existing Source registration,
+  effective staging/retention decisions, standing policy, actual novelty and
+  canonical transaction controls are not bypassed. Response stays aggregate.
+- For this lane only, a fully verified pending plan is reviewable throughout its
+  existing finite policy term, without reusing a short-lived JWT. Duplicate
+  fresh offers preserve the existing exact pending plan. Approval re-reads
+  current revisions and effective owned Source categories, their exact
+  decision digests, mapping and actual owner scope. Every actual delivery
+  still needs a fresh signed review and exact standing policy. No perpetual
+  authority or automatic owner approval is added.
+- Local proof uses synthetic existing owner stores and signed issuer tokens:
+  monetary and structured append/replay, zero-write hold, duplicate/changed
+  mapping, claim/archive/offer tampering, wrong scope, missing pin, and
+  post-transport-expiry Source revalidation. 181 focused tests passed across
+  the new path and existing review/Source/owner mechanisms. The previously
+  approved *exact* protected companion pins correctly rejected this candidate
+  (22 failures in that suite). Do not update pins or claim green validation
+  without explicit review of this successor.
+
+Production remains HOLD: the actual independently reviewed six-industry
+public semantic catalogue, private existing-owner bindings, approved Source
+policy installation, exact new workload trust and authorised schedule are
+not provisioned. No private inventory was read/exported, no canonical
+promotion, Source policy change, credentials, certification or Pipeline
+operation occurred. Industry QA and native user journey proof remain required.

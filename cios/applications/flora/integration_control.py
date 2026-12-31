@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import base64
 from contextlib import contextmanager, nullcontext
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 from html import escape
 import json
@@ -129,14 +129,20 @@ def _decode(value, maximum):
     return raw
 
 
-def _category_binding(directory,name,review,deps):
+def _stable_source_digest(receipt):
+    # The category revision includes its own validity and operation. Strip
+    # only the receipt's short-lived transport window, not the decision.
+    return delivery._digest({k:v for k,v in receipt.items() if k not in ('issued_at','expires_at')})
+
+
+def _category_binding(directory,name,review,deps,*,durable=False):
     """Both independent signed decisions are required before pending review."""
     staging,stage,stage_until=delivery.source_receipt(directory,review,name,delivery.STAGE_PURPOSE,delivery.source_uses(review,delivery.STAGE_PURPOSE),deps)
     canonical_source,canon,canon_until=delivery.source_receipt(directory,review,name,delivery.CANONICAL_PURPOSE,delivery.source_uses(review,delivery.CANONICAL_PURPOSE),deps)
     categories={}
     for label,p in (('staging',staging),('canonical',canonical_source)):
         categories[label]=[list(v) for v in sorted({(d['category_id'],d['category_decision_revision']) for d in p['decisions']})]
-    return categories,min(stage_until,canon_until),[stage,canon]
+    return categories,min(stage_until,canon_until),([_stable_source_digest(x) for x in (staging,canonical_source)] if durable else [stage,canon])
 
 
 @contextmanager
@@ -150,6 +156,7 @@ def _verified_bundle(raw):
     packet=delivery._json(raw)
     pins=_pins()
     keyless=att.keyless_enabled()
+    public_binding=None
     if keyless:
         delivery._keys(packet,('attestation','queue','review','archive','offer'))
         p=packet['review']
@@ -157,6 +164,11 @@ def _verified_bundle(raw):
         # scope, policy or Source access. Never persist the provider JWT.
         verified=att.verify(packet['attestation'],p,packet['queue'],packet['offer'])
         _require(verified.trust.pins==pins)
+        from . import integration_subject_binding as subjects
+        if subjects.MARKER in p:
+            public_binding=subjects.binding_receipt(p[subjects.MARKER])
+            packet,verified=subjects.bind(packet,verified,_scope_for_record)
+            p=packet['review']
         context=delivery.keyless_review(verified)
     else:
         delivery._keys(packet,('review_pub','source_pub','queue','review','staging','canonical','archive','offer'))
@@ -244,7 +256,8 @@ def _verified_bundle(raw):
                     else:
                         _require(existing['scope']==scope and existing['proposal']['pins']==pins
                                  and existing['proposal'].get('fact_lane')==delivery.lane(reviewed)
-                                 and existing['state'] in ('pending','proof','recurring','proved'))
+                                 and existing['state'] in ('pending','proof','recurring','proved')
+                                 and existing['proposal'].get('public_binding')==public_binding)
                         if existing['state']=='pending':
                             _require(offer is not None)
                         elif existing['state']=='proved':
@@ -255,7 +268,7 @@ def _verified_bundle(raw):
                             _require(existing['proposal']['group']==_group({'review':reviewed}))
                 bound=None if existing is None or existing['state']=='pending' else _approved_categories(existing)
                 source_registration.register_verified_group(reviewed,verified,integration_source_authority.owned_records(True),category_bound=bound)
-            categories,source_until,source_digests=_category_binding(directory,name,reviewed,deps)
+            categories,source_until,source_digests=_category_binding(directory,name,reviewed,deps,durable=public_binding is not None)
             _privfile(directory,'archive-'+p['archive_sha256']+'.zip',archive)
             # No unowned/ambiguous/superseded source can reach even a proposal.
             revisions=current_revisions()
@@ -264,7 +277,7 @@ def _verified_bundle(raw):
                 offer_until=min(offer_until,source_until)
             yield dict(review=reviewed,queue=item,offer=offer,offer_until=offer_until,
                        categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests,
-                       keyless=keyless)
+                       keyless=keyless,public_binding=public_binding)
 
 
 def _group(b):
@@ -289,6 +302,13 @@ def _proposal(b):
         # Private existing policy store only; needed to re-read the exact
         # Source decision at human activation, even if no new machine POST.
         record['source_binding']={k:p[k] for k in delivery.binding_fields(p)|{'issued_at','expires_at'}}
+    if b.get('public_binding') is not None:
+        # The independent review was verified when the proposal was stored.
+        # Human approval can be later during the finite proposed standing
+        # term; all Source decisions and exact private mapping are re-read
+        # at approval. No expired reviewer token is ever reused for delivery.
+        record['public_binding']=b['public_binding']
+        record['offer_expires']=record['expires']
     return record | {'plan_digest':digest(canonical(record))}
 
 
@@ -296,7 +316,16 @@ def _record_offer(store,b,existing):
     candidate=_proposal(b)
     record_scope=_scope_for_record(candidate['scope'])
     handoff._resolve(b['review']['checkpoint'],b['review']['group_id'],record_scope,candidate['policy_id'])
-    _require(existing is None or (existing['state']=='pending' and existing['proposal']==candidate))
+    if existing is not None:
+        prior=existing['proposal']
+        _require(existing['state']=='pending')
+        if candidate.get('public_binding'):
+            volatile={'plan_digest','offer_digest','review_digest','source_binding'}
+            _require(prior.get('public_binding') and prior['offer_expires']>time.time()
+                     and {k:v for k,v in prior.items() if k not in volatile}==
+                         {k:v for k,v in candidate.items() if k not in volatile})
+        else:
+            _require(prior==candidate)
     if existing is None:
         record={'policy_id':candidate['policy_id'],'scope':candidate['scope'],'proposal':candidate,
                 'state':'pending','promoted':0,'held':0,'replayed':0,'mutations':0,'last_outcome':'awaiting_owner'}
@@ -331,16 +360,25 @@ def _assert_plan(rec,db):
              p['plan_digest']==digest(canonical({k:v for k,v in p.items() if k!='plan_digest'})))
     revisions=current_revisions()
     _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in p['dependencies']))
+    public_binding=p.get('public_binding')
+    if public_binding is not None:
+        from . import integration_subject_binding as subjects
+        subjects.recheck(public_binding,p['scope'],p['policy_id'])
+        _require(att.keyless_enabled())
     if att.keyless_enabled():
         from .research_intelligence.integration_source_authority import resolve
         binding=p.get('source_binding')
         _require(isinstance(binding,dict) and binding['scope']==p['scope'])
         deps=delivery._pairs(binding['dependencies'])
         _require(deps==frozenset(map(tuple,p['dependencies'])))
+        if public_binding is not None:
+            now=datetime.now(timezone.utc)
+            binding=dict(binding,issued_at=now.isoformat().replace('+00:00','Z'),
+                         expires_at=min(now+timedelta(minutes=10),datetime.fromtimestamp(p['expires'],timezone.utc)).isoformat().replace('+00:00','Z'))
         decisions=[resolve(binding,purpose,uses,deps,att.configured().source_pin)
                    for purpose,uses in ((purpose,delivery.source_uses(binding,purpose)) for purpose in
                                         (delivery.STAGE_PURPOSE,delivery.CANONICAL_PURPOSE))]
-        _require([delivery._digest(x) for x in decisions]==p['source_digests'])
+        _require([(_stable_source_digest(x) if public_binding is not None else delivery._digest(x)) for x in decisions]==p['source_digests'])
 
 
 def _provide(db,store,rec,actor):
@@ -517,6 +555,10 @@ def _start(store,rec,b):
     """Mint one in-memory credential only for an already activated exact policy."""
     scope=b['review']['scope']; p=rec['proposal']; policy_id=rec['policy_id']; group=_group(b)
     approved=_approved_categories(rec)
+    _require(p.get('public_binding')==b.get('public_binding'))
+    if p.get('public_binding') is not None:
+        from . import integration_subject_binding as subjects
+        subjects.recheck(p['public_binding'],scope,policy_id)
     _require(rec['scope']==scope and p['pins']==b['pins'] and
              all(set(map(tuple,b['categories'][k]))<=set(map(tuple,approved[k])) for k in ('staging','canonical')))
     _require(rec['state'] in ('proof','recurring') and (rec['state']!='proof' or group==p['group']))

@@ -7,6 +7,8 @@ The whole-group format admits no free prose or extra claims by construction.
 Rich legacy groups require exact independent whole-field coverage. No credentials are stored.
 """
 from collections import Counter
+from pathlib import Path
+from copy import deepcopy
 from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 import http.client
@@ -28,6 +30,8 @@ from . import groe_li7_reviewer as transport, groe_factory_normalise as normalis
 CHECKPOINT = "cf9dee44799ca6852ea03cca62307b4ecbb2dbbe"
 SCHEMA = "groe-portfolio-review-v1"
 LEGACY_SCHEMA = "groe-portfolio-review-v2"
+PUBLIC_SCHEMA = "groe-portfolio-public-review-v1"
+PUBLIC_CONFIG = Path(__file__).with_name("groe_public_review_catalogue.json")
 ROWS = {"id", "enterprise", "classification", "novelty", "metrics", "source_refs"}
 METRIC_KEYS = {"metric", "scope", "period", "basis", "unit", "value"}
 AXES = ("metric", "scope", "period", "basis", "unit")
@@ -272,10 +276,34 @@ def submit(packet):
         raise
 
 
+def public_catalogue(config):
+    """Public semantic rules only; the reviewer never receives private scope."""
+    from cios.applications.flora import integration_subject_binding as subject
+    keys(config,("schema","policies","bindings","legacy_reviews"))
+    check(config["schema"]==PUBLIC_SCHEMA and type(config["policies"]) is list)
+    converted=deepcopy(config);converted["schema"]=LEGACY_SCHEMA; markers={}
+    for p in converted["policies"]:
+        m=subject.marker(p)
+        scope,pid=subject.public_scope(m)
+        check(pid not in markers)
+        markers[pid]=m
+        p.update(scope=scope,policy_id=pid)
+    legacy_catalogue(converted)
+    return converted,markers
+
+
 def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_original=None,submit_reviewed=None,stable_origins=None,rotation=None):
     check(mode in ("dry","proposal","deliver") and type(budget) is int and 1<=budget<=10
           and type(window) is int and 0<=window<=1000000
           and (rotation is None or type(rotation) is int and 0<=rotation<=10**9))
+    if config.get("schema")==PUBLIC_SCHEMA:
+        config,markers=public_catalogue(config)
+        if submit_reviewed is not None:
+            original_submit=submit_reviewed
+            def submit_reviewed(packet):
+                from cios.applications.flora.integration_subject_binding import MARKER
+                packet["review"][MARKER]=markers[packet["review"]["policy_id"]]
+                return original_submit(packet)
     policies,bindings,legacy=legacy_catalogue(config)
     allowed={pair for _,pair in bindings}
     reader=read_original or (lambda u,h:_original(u,h,allowed))
@@ -367,7 +395,10 @@ def scheduled_configuration(raw):
     keys(envelope,("schema","mode","catalogue"))
     check(envelope["schema"]=="groe-scheduled-portfolio-v1"
           and envelope["mode"] in ("proposal","deliver"))
-    legacy_catalogue(envelope["catalogue"])
+    if envelope["catalogue"].get("schema")==PUBLIC_SCHEMA:
+        public_catalogue(envelope["catalogue"])
+    else:
+        legacy_catalogue(envelope["catalogue"])
     return envelope["mode"],envelope["catalogue"]
 
 
@@ -380,6 +411,15 @@ def main():
         rotation=None
         raw=os.environ.get("LI8_OPERATOR_CATALOGUE","")
         config=None
+        # An immutable reviewer may ship an independently reviewed public-only
+        # catalogue. It contains no private identities or credentials. Do not
+        # consult the research branch for a catalogue or execute its code.
+        if not raw and PUBLIC_CONFIG.is_file():
+            raw=PUBLIC_CONFIG.read_text(encoding="utf-8")
+            public_config=json.loads(raw,object_pairs_hook=ver.unique_keys)
+            check(public_config["catalogue"]["schema"]==PUBLIC_SCHEMA)
+            if mode!="scheduled":
+                raw=json.dumps(public_config["catalogue"])
         # Only the separately reviewed scheduled reusable workflow selects
         # this mode. No schedule/push impersonation or caller branch input.
         if mode=="scheduled":
