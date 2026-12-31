@@ -18,7 +18,13 @@ def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 
 def test_actual_candidate_is_exact_reviewed_cut_and_preserved_owners():
     assert git('rev-parse',current.APPROVED_HEAD+'^{tree}').decode().strip()==current.APPROVED_TREE
-    assert git('rev-parse',current.APPROVED_HEAD+'^').decode().strip()==current.PREDECESSOR
+    # The commercial workflow intentionally fetches exact immutable commits at
+    # depth one. A shallow boundary hides ancestry from rev-parse HEAD^ even
+    # when the exact parent object is fetched separately. Authenticate the
+    # immutable commit's raw parent header (exactly one), not shallow traversal.
+    headers=git('cat-file','-p',current.APPROVED_HEAD).split(b'\n\n',1)[0].splitlines()
+    assert [line for line in headers if line.startswith(b'parent ')]==[b'parent '+current.PREDECESSOR.encode()]
+    assert git('rev-parse',current.PREDECESSOR+'^{commit}').decode().strip()==current.PREDECESSOR
     changed=set(git('diff','--name-only',current.PREDECESSOR,current.APPROVED_HEAD,'--','cios','tools/research','.github/workflows').decode().splitlines())
     assert changed==set(current.RUNTIME)
     for path,expected in current.PINS.items():
