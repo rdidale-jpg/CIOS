@@ -68,15 +68,12 @@ def prepare(group,row,plan,read_original,*,checkpoint):
                 start=end=rule.period
                 verify.require(date.fromisoformat(end)<=date.today())
             verify.require(date.fromisoformat(source.published)<=date.fromisoformat(source.retrieved)<=date.today())
-            v=verify.normal(verify.pointer(row,rule.candidate_pointer),kind)
-            if unit=="company_number":
-                verify.require(bool(re.fullmatch(r"[A-Z0-9]{8}",v)))
-            elif unit=="status":
-                verify.require(v in LABELS[unit])
-            else:
-                verify.require(isinstance(v,Decimal) and v>=0 and abs(v.adjusted())<=12
-                               and (unit=="MW" or v==v.to_integral_value()))
+            v=verify.candidate_amount(row,rule)
             value=format(v,"f") if isinstance(v,Decimal) else v
+            from cios.applications.flora.memory import structured_facts as vocabulary
+            vocabulary.validate_value(rule.field,value,rule.basis)
+            locator=verify.structured_locator(source.locator,rule)
+            verify.require(0<len(locator)<=300)
             axis=(rule.scope,rule.field,rule.basis,"actual",unit)
             verify.require(axis in allowed)
             attr=f"{ATTRIBUTE_PREFIX}{domain}.{rule.field}.{start}_to_{end}.actual"
@@ -84,16 +81,16 @@ def prepare(group,row,plan,read_original,*,checkpoint):
             # Fixed, minimal independently expressed atomic statement. In this
             # proposed schema current model value is the exact atomic statement;
             # the structured fact value is retained in Evidence for comparison.
-            statement=f"{rule.subject} reported {rule.field.replace('_',' ')} {value}"+(f" {unit}" if kind=="decimal" else "")+f" at {end}."
+            statement=vocabulary.statement_for(rule.subject,rule.field,value,unit,kind,end)
             verify.require(len(statement)<=400 and validate_atomic_statement(statement).atomic)
-            eid="EVID-FACT-"+inv.canonical_digest([plan.enterprise_id,axis,rule.period,source.pair,source.locator,value])[:24].upper()
+            eid="EVID-FACT-"+inv.canonical_digest([plan.enterprise_id,axis,rule.period,source.pair,locator,value])[:24].upper()
             fp=stable_observation_fingerprint(plan.enterprise_id,"reported_factual_attribute",statement,attr,end)
             lineage=dict(dot_checkpoint=checkpoint,dot_file=group.path,dot_group_id=group.id,
                 dot_group_sha256=group.digest,source_url=source.pair[0],source_revision=source.pair[1],
-                source_locator=source.locator,source_reported_label=source.label,publisher=source.publisher,
+                source_locator=locator,source_reported_label=source.label,publisher=source.publisher,
                 published=source.published,retrieved_at=source.retrieved,scope=rule.scope,basis=rule.basis,
                 period_start=start,period_end=end,measurement_state="actual",reported_subject=rule.subject)
-            e=dict(evidence_id=eid,enterprise_id=plan.enterprise_id,source_url=source.pair[0],page_range=source.locator,
+            e=dict(evidence_id=eid,enterprise_id=plan.enterprise_id,source_url=source.pair[0],page_range=locator,
                 publication_date=source.published,retrieval_date=source.retrieved,supported_claim=statement,
                 scope=rule.scope,enterprise_scope=rule.scope,affected_attribute=attr,fact_identity=rule.field,
                 fact_kind=kind,fact_value=value,unit=unit,basis=rule.basis,period=rule.period,state="actual",dot_lineage=lineage)

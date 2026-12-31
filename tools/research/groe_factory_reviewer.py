@@ -76,6 +76,16 @@ def _money(binding):
     return ver.MoneyNormalization(tuple(value["candidate_axes"]),tuple(value["source_axes"]),value["source_sign"])
 
 
+def _structured(binding):
+    value=binding.get("structured_normalization")
+    if value is None:
+        check("structured_normalization" not in binding)
+        return None
+    keys(value,("candidate_axes","source_axes")+ (("source_encoding",) if "source_encoding" in value else ()))
+    check(type(value["candidate_axes"]) is list and type(value["source_axes"]) is list)
+    return ver.StructuredNormalization(tuple(value["candidate_axes"]),tuple(value["source_axes"]),value.get("source_encoding","scalar"))
+
+
 def catalogue(config):
     """Validate independent operator config once; ambiguity is a hard HOLD."""
     keys(config,("schema","policies","bindings"))
@@ -105,7 +115,8 @@ def catalogue(config):
         policies[key]=p;ids.add(p["policy_id"])
     bindings={}
     for b in config["bindings"]:
-        optional=("money_normalization",) if "money_normalization" in b else ()
+        optional=tuple(k for k in ("money_normalization","structured_normalization") if k in b)
+        check(len(optional)<=1)
         keys(b,("sector","subject","field","scope","period","basis","unit","kind","url","sha256",
                 "format","selector","context","publisher","published","retrieved","locator","label","review_ref")+optional)
         for k in ("subject","field","scope","period","basis","unit","publisher","published","retrieved","locator","label"):
@@ -123,8 +134,15 @@ def catalogue(config):
             rule=ver.Rule(b["field"],b["subject"],b["scope"],b["period"],b["basis"],b["unit"],b["kind"],
                           (b["url"],b["sha256"]),b["format"],_selector(b["selector"]),
                           tuple((_selector(sel),v) for sel,v in b["context"]),(),money)
-            ver.require_money(rule)
-            check(b["label"]==money.source_axes[1] and b["unit"] in factory.prep.CURRENCIES)
+            if money is not None:
+                ver.require_money(rule)
+                check(b["label"]==money.source_axes[1] and b["unit"] in factory.prep.CURRENCIES)
+            else:
+                structured=_structured(b)
+                from dataclasses import replace
+                rule=replace(rule,structured=structured)
+                ver.require_structured(rule)
+                check(b["label"]==structured.source_axes[1])
         semantic=(b["sector"],b["subject"],b["field"],b["scope"],b["period"],b["basis"],b["unit"])
         pair=(b["url"],b["sha256"])
         check((semantic,pair) not in bindings)
@@ -150,7 +168,7 @@ def plan_for(group,row,policies,bindings):
         signature=(group.sector,group.subject,*axis)
         eligible=[bindings[signature,p] for p in group.pairs if (signature,p) in bindings]
         check(len(eligible)==1)
-        b=eligible[0];check("money_normalization" not in b);pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
+        b=eligible[0];check(not {"money_normalization","structured_normalization"}&b.keys());pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
         lane="monetary" if unit in factory.prep.CURRENCIES else "structured"
         check((lane=="monetary" and b["kind"]=="decimal") or
               (field in vocabulary.PREDICATES and vocabulary.PREDICATES[field][1:]==(b["kind"],unit)))
@@ -192,7 +210,7 @@ def legacy_catalogue(config):
     return policies,bindings,reviewed
 
 
-def legacy_plan_for(group,row,blob,proof,policies,bindings):
+def _legacy_semantics(group,row,blob,proof,bindings):
     """Exact full-row semantic review, never an inferred or partial import."""
     check(group.lane=="independent_review" and group.digest==proof["group_sha256"]
           and group.id==proof["group_id"] and inv.canonical_digest(row)==group.digest)
@@ -222,7 +240,7 @@ def legacy_plan_for(group,row,blob,proof,policies,bindings):
         lanes.add(lane)
         rule=ver.Rule(b["field"],group.subject,b["scope"],b["period"],b["basis"],b["unit"],b["kind"],
                       pair,b["format"],_selector(b["selector"]),
-                      tuple((_selector(s),v) for s,v in b["context"]),pointer,_money(b))
+                      tuple((_selector(s),v) for s,v in b["context"]),pointer,_money(b),_structured(b))
         source=factory.SourceBinding(pair,b["publisher"],b["published"],b["retrieved"],b["locator"],b["label"])
         # Validate raw aliases against independently reviewed source context.
         # The actual originals are still matched by factory.prepare.
@@ -230,12 +248,54 @@ def legacy_plan_for(group,row,blob,proof,policies,bindings):
         rules.append(rule);sources.append(source);selectors.append(measure.axes);raw_values.append(tuple(axis_values))
     pointers=tuple(r.candidate_pointer for r in rules)
     normalise.require_coverage(docket_,group,row,proof["coverage"],pointers)
-    check(len(lanes)==1 and {r.source for r in rules}==set(group.pairs))
-    lane=next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
+    check({r.source for r in rules}==set(group.pairs))
     semantic=ver.Plan(group.digest,group.id,proof["review_ref"],tuple(rules),pointers)
+    return semantic,tuple(sources),tuple(selectors),tuple(raw_values),lanes
+
+
+def legacy_plan_for(group,row,blob,proof,policies,bindings):
+    semantic,sources,selectors,raw_values,lanes=_legacy_semantics(group,row,blob,proof,bindings)
+    check(len(lanes)==1)
+    lane=next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
     return factory.GroupPlan(semantic,tuple(sources),p["scope"],p["policy_id"],tuple(map(tuple,p["allowed_axes"])),
                  p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,
                  p["max_groups_per_cycle"],tuple(raw_values))
+
+
+def mixed_review_preflight(group,row,blob,proof,policies,bindings,read_original):
+    """Full mixed-group verified review only: never emit a packet or offer.
+
+    Both lane policies must independently cover each proposed axis and resolve
+    to the same explicit scope. Two single-lane approvals cannot authorize a
+    joint transaction; the server's mixed lane is intentionally still closed.
+    """
+    semantic,sources,selectors,raw_values,lanes=_legacy_semantics(group,row,blob,proof,bindings)
+    check(lanes=={"monetary","structured"})
+    money=policies.get((group.sector,group.subject,"monetary"))
+    structured=policies.get((group.sector,group.subject,"structured"))
+    check(money is not None and structured is not None and money["scope"]==structured["scope"]
+          and money["policy_id"]!=structured["policy_id"]
+          and len(semantic.rules)<=min(money["max_atoms"],structured["max_atoms"]))
+    for rule in semantic.rules:
+        monetary=rule.unit in factory.prep.CURRENCIES
+        policy=money if monetary else structured
+        unit=factory.prep.CURRENCIES[rule.unit] if monetary else rule.unit
+        check([rule.scope,rule.field,rule.basis,"actual",unit] in policy["allowed_axes"])
+        if not monetary:
+            value=ver.candidate_amount(row,rule)
+            value=format(value,"f") if rule.kind=="decimal" else value
+            try:
+                vocabulary.validate_value(rule.field,value,rule.basis)
+            except (ValueError,TypeError,KeyError,ArithmeticError):
+                raise ver.ReviewHold("Mixed group factual meaning held") from None
+    result=ver.verify(group,row,semantic,read_original)
+    check(result["matched_fields"]==len(semantic.rules))
+    return {"status":"mixed_group_verified_owner_transaction_hold",
+            "group_digest":group.digest,"matched_fields":result["matched_fields"],
+            "required_stage_uses":sorted(d.STAGE_USES|d.FACT_STAGE_USES),
+            "required_canonical_uses":sorted(d.CANONICAL_USES|d.FACT_CANONICAL_USES),
+            "canonical_mutations":0,"production_authority":False}
+
 
 
 def _original(url,digest,allowed):

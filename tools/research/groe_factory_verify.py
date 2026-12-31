@@ -50,6 +50,35 @@ class MoneyNormalization:
 
 
 @dataclass(frozen=True)
+class StructuredNormalization:
+    """Exact independently reviewed nonmonetary source/candidate aliases.
+
+    No percentage↔fraction, FTE↔people, annual-rate↔amount or scaled-count
+    conversion. Preserve the published precision and denominator.
+    """
+    candidate_axes: tuple
+    source_axes: tuple
+    source_encoding: str = "scalar"
+
+
+# Only exact aliases for the same unit. Semantic mapping separately requires
+# the independently reviewed original field, subject, period, basis and scope.
+STRUCTURED_ALIASES = {
+    "percent": frozenset({"percent", "%", "per cent", "percentage", "percent of assessment score", "% of assessment score"}),
+    "FTE": frozenset({"FTE", "full-time equivalent", "full-time equivalents", "whole-time equivalent persons"}),
+    "people": frozenset({"people", "persons"}),
+    "million calls": frozenset({"million calls", "calls (million)", "calls (millions)"}),
+    "seconds": frozenset({"seconds", "sec", "secs"}),
+    "months": frozenset({"months", "month"}),
+    "quarters": frozenset({"quarters", "quarter"}),
+    "calendar days": frozenset({"calendar days", "calendar day"}),
+    "working days": frozenset({"working days", "working day"}),
+    "bodies": frozenset({"bodies", "public bodies"}),
+    "sites": frozenset({"sites", "public sites"}),
+}
+
+
+@dataclass(frozen=True)
 class Rule:
     # The operator explicitly binds these semantics and selectors to the whole
     # group. Context selectors check subject, period, scope, basis and unit.
@@ -66,6 +95,7 @@ class Rule:
     context: tuple  # tuple of (selector, literal)
     candidate_pointer: tuple
     money: MoneyNormalization | None = None
+    structured: StructuredNormalization | None = None
 
 
 @dataclass(frozen=True)
@@ -123,7 +153,7 @@ def source_select(raw, fmt, selector):
         # code or researcher-supplied selector. One label, unique row.
         import fitz
         require(raw.startswith(b"%PDF"))
-        if len(selector) == 6 and selector[0] == "box":
+        if (len(selector) == 6 and selector[0] == "box") or (len(selector) == 10 and selector[0] == "two_boxes"):
             # Independently reviewed exact page rectangle in tenth-points.
             # No OCR, fuzzy label, nearest-cell inference or partial words.
             _, page, *coords = selector
@@ -131,20 +161,25 @@ def source_select(raw, fmt, selector):
             with fitz.open(stream=raw, filetype="pdf") as doc:
                 require(1 <= page <= doc.page_count)
                 p = doc[page - 1]
-                rect = fitz.Rect(*(x / 10 for x in coords))
-                require(not rect.is_empty and p.rect.contains(rect) and p.rotation == 0)
-                words = []
-                for word in p.get_text("words", sort=True):
-                    area = fitz.Rect(word[:4])
-                    # PDF font ascenders/descenders overlap adjacent lines.
-                    # Select complete horizontal words by their vertical
-                    # centre, never crop or infer partial text.
-                    middle = (area.y0 + area.y1) / 2
-                    if rect.y0 <= middle < rect.y1 and area.x0 < rect.x1 and area.x1 > rect.x0:
-                        require(rect.x0 <= area.x0 and area.x1 <= rect.x1)
-                        words.append(word[4])
-                result = " ".join(words)
-                require(0 < len(result) <= 300)
+                rects = [fitz.Rect(*(x / 10 for x in coords[i:i+4])) for i in range(0,len(coords),4)]
+                require(all(not rect.is_empty and p.rect.contains(rect) and p.rotation == 0 for rect in rects))
+                require(len(rects)==1 or not rects[0].intersects(rects[1]))
+                page_words=p.get_text("words", sort=True)
+                fragments=[]
+                for rect in rects:
+                    words=[]
+                    for word in page_words:
+                        area=fitz.Rect(word[:4])
+                        # Use complete horizontal words and vertical centres;
+                        # source selectors cannot crop text or guess columns.
+                        middle=(area.y0+area.y1)/2
+                        if rect.y0 <= middle < rect.y1 and area.x0 < rect.x1 and area.x1 > rect.x0:
+                            require(rect.x0 <= area.x0 and area.x1 <= rect.x1)
+                            words.append(word[4])
+                    require(bool(words))
+                    fragments.append(" ".join(words))
+                result=" ".join(fragments)
+                require(0<len(result)<=300)
                 return result
         require(len(selector) == 3)
         page, label, column = selector
@@ -175,7 +210,7 @@ def normal(value, kind):
 
 def require_money(rule):
     m = rule.money
-    require(type(m) is MoneyNormalization and rule.kind == "decimal"
+    require(rule.structured is None and type(m) is MoneyNormalization and rule.kind == "decimal"
             and type(m.candidate_axes) is tuple and len(m.candidate_axes) == 5
             and type(m.source_axes) is tuple and len(m.source_axes) == 6
             and all(isinstance(x, str) and 0 < len(x) <= 300 for x in (*m.candidate_axes, *m.source_axes)))
@@ -203,7 +238,65 @@ def _scale_million(value, exponent):
         return value.scaleb(exponent - 6).normalize() if value else Decimal(0)
 
 
+def require_structured(rule):
+    from cios.applications.flora.memory import structured_facts as vocabulary
+    m = rule.structured
+    require(rule.money is None and type(m) is StructuredNormalization
+            and type(m.candidate_axes) is tuple and len(m.candidate_axes) == 5
+            and type(m.source_axes) is tuple and len(m.source_axes) == 6
+            and all(isinstance(x, str) and 0 < len(x) <= 300 for x in (*m.candidate_axes, *m.source_axes))
+            and rule.field in vocabulary.PREDICATES
+            and vocabulary.PREDICATES[rule.field][1:] == (rule.kind, rule.unit)
+            and vocabulary.allowed_axis((rule.scope,rule.field,rule.basis,"actual",rule.unit),vocabulary.POLICY))
+    aliases = STRUCTURED_ALIASES.get(rule.unit, frozenset({rule.unit}))
+    require(m.candidate_axes[4] in aliases)
+    if m.source_encoding=="scalar":
+        if rule.unit=="million calls" and m.source_axes[5]=="million":
+            require(bool({"calls","calls,","blocked calls"} & {v for _,v in rule.context}))
+        else:
+            require(m.source_axes[5] in aliases)
+    elif m.source_encoding=="duration_minutes_seconds":
+        require(rule.field=="average_call_answer_wait" and rule.unit=="seconds"
+                and m.source_axes[5]=="minutes" and "seconds" in {v for _,v in rule.context})
+    elif m.source_encoding=="monthly_interval":
+        require(rule.field=="regulatory_reporting_interval" and rule.unit=="months"
+                and m.source_axes[5]=="monthly")
+    else:
+        raise ReviewHold("Unsupported structured source encoding")
+    require(set(m.source_axes) <= {value for _, value in rule.context})
+    # No target/forecast/approximation/lower-bound claim enters as an actual.
+    # This is conservative lexical rejection in addition to the independent
+    # whole-row semantic review, not a classifier proving factual status.
+    bad = r"\b(?:forecast|projected|estimated|estimate|proposed|target|approximate(?:ly)?|lower bound|upper bound)\b"
+    require(not any(re.search(bad, value, re.I) for value in (*m.candidate_axes, *m.source_axes, rule.basis)))
+
+
+def structured_amount(value, rule, *, original=False):
+    require_structured(rule)
+    if original and rule.structured.source_encoding=="duration_minutes_seconds":
+        match=re.fullmatch(r"(0|[1-9][0-9]{0,4}) minutes? (0|[1-9][0-9]?) seconds?",str(value))
+        require(match is not None and int(match[2])<60)
+        return Decimal(int(match[1])*60+int(match[2]))
+    if original and rule.structured.source_encoding=="monthly_interval":
+        require(value=="monthly")
+        return Decimal(1)
+    if rule.kind == "decimal" and rule.unit == "percent" and isinstance(value, str) and value.endswith("%"):
+        value = value[:-1]
+    return normal(value, rule.kind)
+
+
+def structured_locator(locator, rule):
+    if rule.structured is None:
+        return locator
+    require_structured(rule)
+    return (f"{locator}; source unit {rule.structured.source_axes[5]}; candidate unit {rule.structured.candidate_axes[4]}"
+            + (f"; encoding {rule.structured.source_encoding}" if rule.structured.source_encoding!="scalar" else ""))
+
+
+
 def candidate_amount(row, rule):
+    if rule.structured is not None:
+        return structured_amount(pointer(row, rule.candidate_pointer), rule)
     amount = normal(pointer(row, rule.candidate_pointer), rule.kind)
     if rule.money is None:
         return amount
@@ -212,6 +305,8 @@ def candidate_amount(row, rule):
 
 
 def original_amount(value, rule):
+    if rule.structured is not None:
+        return structured_amount(value, rule,original=True)
     if rule.money is None:
         return normal(value, rule.kind)
     _, exponent = require_money(rule)
@@ -248,6 +343,11 @@ def candidate_axes_match(row,selectors,rule,source_label,raw_axes=None):
     expected=(rule.field,rule.scope,rule.period,rule.basis,rule.unit)
     require(len(selectors)==5)
     actual=tuple(pointer(row,p) for p in selectors)
+    if rule.structured is not None:
+        require_structured(rule)
+        require(raw_axes == rule.structured.candidate_axes == actual
+                and source_label == rule.structured.source_axes[1])
+        return
     if rule.money is not None:
         require_money(rule)
         require(raw_axes == rule.money.candidate_axes == actual
@@ -285,10 +385,12 @@ def verify(group, row, plan, read_original):
             # Require explicit source-side evidence of each semantic axis, not
             # a bare number that happens to equal the candidate.
             context_values = {expected for _, expected in rule.context}
-            if rule.money is None:
-                require({rule.subject, rule.scope, rule.period, rule.basis, rule.unit} <= context_values)
-            else:
+            if rule.structured is not None:
+                require_structured(rule)
+            elif rule.money is not None:
                 require_money(rule)
+            else:
+                require({rule.subject, rule.scope, rule.period, rule.basis, rule.unit} <= context_values)
             if rule.source not in originals:
                 raw = read_original(*rule.source)
                 require(type(raw) is bytes and 0 < len(raw) <= MAX_ORIGINAL

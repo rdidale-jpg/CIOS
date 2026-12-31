@@ -27,21 +27,26 @@ def structured_packet(original, record, token, predicate, group_id, period='2025
     row['id']=group_id
     kind=vocabulary.PREDICATES[predicate][1]
     value={'registered_company_number':'01234567','legal_entity_status':'active'}.get(predicate,12)
-    row['metrics'][0].update(metric=predicate,unit=unit,period=period,value=value)
+    basis=row['metrics'][0]['basis']
+    if predicate in vocabulary.REGULATORY_REQUIREMENTS:
+        basis='stated regulatory requirement; '+basis
+    if unit=='percent':
+        basis+='; denominator: synthetic independently reviewed population'
+    row['metrics'][0].update(metric=predicate,unit=unit,period=period,value=value,basis=basis)
     # One immutable original contains all dated observations, so prior
     # Evidence remains current across the cycle; no fixture source withdrawal.
     orig={}
     base=json.loads(content)
     for year in (2022,2023,2024,2025):
         p0=f'{year}-01-01/{year}-12-31'
-        orig[p0]=dict(base,unit=unit,period=p0)
+        orig[p0]=dict(base,unit=unit,period=p0,basis=basis)
         orig[p0].pop('revenue');orig[p0][predicate]=value
     content=json.dumps(orig).encode()
     pair=(record['url'],sha256(content).hexdigest())
     g=replace(g,id=group_id,digest=inv.canonical_digest(row),pairs=(pair,))
     old=p.semantics.rules[0]
-    rule=replace(old,field=predicate,unit=unit,kind=kind,period=period,source=pair,selector=(period,predicate),
-                 context=tuple(((period,*sel),unit if sel==('unit',) else period if sel==('period',) else val) for sel,val in old.context))
+    rule=replace(old,field=predicate,unit=unit,kind=kind,period=period,basis=basis,source=pair,selector=(period,predicate),
+                 context=tuple(((period,*sel),unit if sel==('unit',) else period if sel==('period',) else basis if sel==('basis',) else val) for sel,val in old.context))
     semantic=replace(p.semantics,group_digest=g.digest,group_id=group_id,rules=(rule,))
     source=replace(p.sources[0],pair=pair,label=predicate)
     axis=(rule.scope,rule.field,rule.basis,'actual',unit)
