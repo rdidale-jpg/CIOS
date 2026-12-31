@@ -186,3 +186,24 @@ at readback. This candidate is local engineering, not R1.2-ready: fresh
 explicit protected boundary acceptance, exact successor review and hosted
 receipt are needed before release. No live configuration, Source rights,
 identity grant, canonical, schedule, certification or Pipeline changes.
+
+### Exact candidate validation acceptance (31 December 2026)
+
+Published owner-review cut `dfddb1acc99fd5ec4c3246b98152a2d075f4c831`,
+base `0ad20a686e22b8d866fe2fb4639311497fe3f843`, tree
+`25d2640d5aae0228f670a2d370b05b4d414ddced`. Rob replied “Ok” after the
+specific exact protected-code decision and subsequently asked whether hosted
+validation was still pending. This is treated only as acceptance to run
+fresh protected-code validation, not approval to merge, deploy, grant
+Source rights, install live configuration, access private scope or activate
+production. Local 125 focused + 388 strict security tests passed. The exact
+successor validation module recognises only the published runtime bytes and
+reverses the single added native route block to the identical prior owner.
+Earlier pins, historic comparison evidence and all protected rejection tests
+remain intact. The two existing portfolio jobs now point to the immutable
+reviewed candidate; manual legacy and proof-only push reviewer pins, triggers,
+secrets, permissions and schedules are unchanged. Commercial workflow only
+adds the two exact history commits to its existing fetch and presence checks.
+The protected exact-successor and public Atlas regression run passed 168
+cases and 5 subtests. Hosted R1.2 and separate exact release acceptance remain
+outstanding. None of the live commissioning prerequisites is inferred.

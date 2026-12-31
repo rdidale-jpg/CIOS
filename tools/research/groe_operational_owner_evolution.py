@@ -31,6 +31,8 @@ NATIVE_BEFORE = '015302ce5ad1ed9304e699251c81e2b747aa32e75adc76596d16182dcc048b9
 INSERTION = b'            if self.path == \'/mundara/integration-control/activate-portfolio\':\n                from cios.applications.flora import integration_control\n                from cios.applications.flora.mundara_users import owner\n                owner(self.headers)\n                _, values = read_form(self, 16384)\n                if set(values)!={\'csrf\',\'plan\'} or any(len(v)!=1 for v in values.values()):\n                    raise PermissionError("Request verification failed")\n                integration_control.owner_activate_portfolio(self.headers,one(values,\'csrf\'),one(values,\'plan\'))\n                self._redirect(integration_control.PATH)\n                return\n'
 
 def present(root):
+    from . import groe_portfolio_owner_evolution as portfolio
+    if portfolio.present(root): return True
     from . import groe_commissioning_owner_evolution as commissioning
     if commissioning.present(root): return True
     root = Path(root)
@@ -48,11 +50,17 @@ def present(root):
 
 
 def active_pins(root):
+    from . import groe_portfolio_owner_evolution as portfolio
+    if portfolio.present(root): return portfolio.PINS
     from . import groe_commissioning_owner_evolution as commissioning
     return commissioning.PINS if commissioning.present(root) else PINS
 
 
 def assert_exact_successor(root):
+    from . import groe_portfolio_owner_evolution as portfolio
+    if portfolio.present(root):
+        portfolio.assert_exact_successor(root)
+        return
     from . import groe_commissioning_owner_evolution as commissioning
     if commissioning.present(root):
         commissioning.assert_exact_successor(root)
@@ -70,6 +78,8 @@ def assert_exact_successor(root):
 
 
 def native_predecessor(path, current):
+    from . import groe_portfolio_owner_evolution as portfolio
+    current=portfolio.native_predecessor(path,current)
     if path != APP_PATH or sha256(current).hexdigest() != PINS[APP_PATH]:
         return current
     assert current.count(INSERTION) == 1, 'Unreviewed portfolio route'

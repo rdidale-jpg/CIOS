@@ -17,7 +17,7 @@ OLD='63edd9e9efbd774aec7d80e8d0930b3ee3d41e89'
 def git(*args): return subprocess.check_output(['git',*args],cwd=ROOT)
 
 
-def test_approved_tree_exact_current_runtime_and_workflows():
+def test_approved_tree_exact_current_runtime_and_workflows(exact):
     assert git('rev-parse',commissioning.APPROVED_HEAD+'^{tree}').decode().strip()==commissioning.APPROVED_TREE
     assert git('rev-parse',commissioning.REVIEWER+'^{tree}').decode().strip()==commissioning.REVIEWER_TREE
     names=set(git('diff','--name-only',commissioning.PREDECESSOR,commissioning.APPROVED_HEAD,
@@ -26,15 +26,15 @@ def test_approved_tree_exact_current_runtime_and_workflows():
     for path,expected in commissioning.PINS.items():
         reviewed=git('show',commissioning.APPROVED_HEAD+':'+path)
         assert sha256(reviewed).hexdigest()==expected
-        assert (ROOT/path).read_bytes()==reviewed
+        assert (exact/path).read_bytes()==reviewed
         if path!='.github/workflows/groe-li7-dispatch.yml':
             assert git('show',commissioning.REVIEWER+':'+path)==reviewed
-    assert commissioning.present(ROOT)
-    commissioning.assert_exact_successor(ROOT)
-    assert li8.active_pins(ROOT)==commissioning.PINS
-    assert_owner_compatible(ROOT,promotion.PATH,git('show',OLD+':'+promotion.PATH))
+    assert commissioning.present(exact)
+    commissioning.assert_exact_successor(exact)
+    assert li8.active_pins(exact)==commissioning.PINS
+    assert_owner_compatible(exact,promotion.PATH,git('show',OLD+':'+promotion.PATH))
     previous={path:git('show',OLD+':'+path) for path in promotion.DIRECTORY_BEFORE}
-    promotion._verify_directory_successor(ROOT,promotion.DIRECTORY_CHANGES,previous.__getitem__)
+    promotion._verify_directory_successor(exact,promotion.DIRECTORY_CHANGES,previous.__getitem__)
 
 
 @pytest.fixture
