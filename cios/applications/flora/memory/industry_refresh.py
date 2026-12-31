@@ -16,7 +16,7 @@ from . import twin_inventory as inv
 from .claim_reconciliation import claim_key
 from .financial_projection import typed_dot_projection, _format
 from .support import observation_active
-from ..research_intelligence.source_lifecycle import revision_dependencies, current_support, current_revisions
+from ..research_intelligence.source_lifecycle import revision_dependencies, current_support, integration_current_revisions as current_revisions
 
 
 SECTORS=frozenset({"banking","aviation","government","energy","technology","telecommunications"})

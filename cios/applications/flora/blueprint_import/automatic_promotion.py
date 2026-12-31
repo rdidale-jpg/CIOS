@@ -22,7 +22,7 @@ from ..memory import structured_facts as facts
 from ..memory.models import stable_observation_fingerprint, stable_observation_id
 from ..memory.repository import EvidenceRepository, ObservationRepository, EnterpriseModelRepository
 from ..memory.twin_inventory import _slice_for_authorized_record, fingerprints
-from ..research_intelligence.source_lifecycle import current_revisions, revision_dependencies
+from ..research_intelligence.source_lifecycle import integration_current_revisions as current_revisions, revision_dependencies
 from ..security_store import SecurityStore, canonical, digest
 from ..storage import data_path
 from .archive import sha256_bytes

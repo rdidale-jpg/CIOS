@@ -16,6 +16,7 @@ from html import escape
 import json
 import os
 from pathlib import Path
+from io import BytesIO
 import secrets
 import sqlite3
 from tempfile import TemporaryDirectory
@@ -33,11 +34,11 @@ from .enterprise_canvas.access import EnterpriseCanvasAccessRepository
 from .mundara_users import owner
 from .security_store import SecurityStore, canonical, digest, cookie_token
 from .security_web import CSRF_COOKIE, form, page
-from .research_intelligence.source_lifecycle import current_revisions
+from .research_intelligence.source_lifecycle import integration_current_revisions as current_revisions
 
 PATH = '/mundara/integration-control'
 SUBMIT = '/operations/integration/deliver'
-ACTIONS = {PATH+'/'+a for a in ('activate','recurring','pause','resume','revoke')}
+ACTIONS = {PATH+'/'+a for a in ('activate','recurring','pause','resume','revoke','activate-portfolio')}
 PREFIX = 'groe:li6:control:'
 # One entire group, capped by LI-5/6 limits; no request supplies a generic command.
 MAX_BODY = 900 * 1024
@@ -193,11 +194,6 @@ def _verified_bundle(raw):
             delivery._keys(item,('checkpoint','group_id','scope','policy_id','priority'))
             _require(all(item[k]==reviewed[k] for k in ('checkpoint','group_id','scope','policy_id')) and
                      type(item['priority']) is int and 1<=item['priority']<=3)
-            categories,source_until,source_digests=_category_binding(directory,name,reviewed,deps)
-            _privfile(directory,'archive-'+p['archive_sha256']+'.zip',archive)
-            # No unowned/ambiguous/superseded source can reach even a proposal.
-            revisions=current_revisions()
-            _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in deps))
             offer=None
             if packet['offer'] is not None:
                 data=delivery.canonical_bytes({'payload':packet['offer']} if keyless else packet['offer'])
@@ -222,9 +218,50 @@ def _verified_bundle(raw):
                 now=datetime.now(timezone.utc)
                 end=delivery._time(offer['valid_until'])
                 _require(now<end and (end-now).total_seconds()<=auto.MAX_SECONDS)
-                offer_until=min(offer_until,until,source_until,queue_until,end)
+                offer_until=min(offer_until,until,queue_until,end)
             else:
                 offer_until=None
+            # Standing Source registration is a separate, owned provenance
+            # operation. Require a fully verified review/queue/offer, exact
+            # existing ACL scope and bounded archive identity BEFORE calling it.
+            # It cannot initialise Source state or create any tenant grant.
+            if keyless and 'fact_lane' in reviewed:
+                from .research_intelligence import source_registration, integration_source_authority
+                from .blueprint_import.archive import inspect_zip_inventory
+                from .blueprint_import.manifest import read_identity
+                record=_scope_for_record(scope)
+                with zipfile.ZipFile(BytesIO(archive)) as z:
+                    members=z.infolist()
+                    _require(len(members)<=8 and sum(m.file_size for m in members)<=auto.MAX_PACKET_BYTES)
+                inventory=inspect_zip_inventory(archive)
+                _require(len(inventory)<=8 and sum(x.size_bytes for x in inventory)<=auto.MAX_PACKET_BYTES
+                         and len({x.path for x in inventory})==len(inventory)
+                         and read_identity(archive).enterprise_id==record.enterprise_id)
+                with SecurityStore().transaction() as db:
+                    existing=_get(db,reviewed['policy_id'])
+                    if existing is None:
+                        _require(offer is not None)
+                    else:
+                        _require(existing['scope']==scope and existing['proposal']['pins']==pins
+                                 and existing['proposal'].get('fact_lane')==delivery.lane(reviewed)
+                                 and existing['state'] in ('pending','proof','recurring','proved'))
+                        if existing['state']=='pending':
+                            _require(offer is not None)
+                        elif existing['state']=='proved':
+                            # Exact replay is already registered; no new Source
+                            # use may be consumed before recurring activation.
+                            _require(existing['proposal']['group']==_group({'review':reviewed}))
+                        elif existing['state']=='proof':
+                            _require(existing['proposal']['group']==_group({'review':reviewed}))
+                bound=None if existing is None or existing['state']=='pending' else _approved_categories(existing)
+                source_registration.register_verified_group(reviewed,verified,integration_source_authority.owned_records(True),category_bound=bound)
+            categories,source_until,source_digests=_category_binding(directory,name,reviewed,deps)
+            _privfile(directory,'archive-'+p['archive_sha256']+'.zip',archive)
+            # No unowned/ambiguous/superseded source can reach even a proposal.
+            revisions=current_revisions()
+            _require(all({r for u,r in revisions if u==url}=={rev} for url,rev in deps))
+            if offer_until is not None:
+                offer_until=min(offer_until,source_until)
             yield dict(review=reviewed,queue=item,offer=offer,offer_until=offer_until,
                        categories=categories,deps=sorted(deps),pins=pins,source_digests=source_digests,
                        keyless=keyless)
@@ -347,6 +384,66 @@ def _provide(db,store,rec,actor):
     db.execute("UPDATE meta SET value=CAST(value AS INTEGER)+1 WHERE key='generation'")
 
 
+
+# One owner decision for current, independently reviewed finite policies. The
+# existing individual owner route, ACL checks, evidence and revoke path remain.
+PORTFOLIO_LIMIT=160
+PORTFOLIO_CADENCE=1
+
+
+def _portfolio_candidates(db,actor,headers):
+    eligible=[]
+    for row in db.execute('SELECT value FROM meta WHERE key LIKE ? ORDER BY key',(PREFIX+'%',)):
+        rec=json.loads(row[0])
+        if (rec['state']!='pending' or rec['scope']['owner_id']!=actor.user_id or
+                rec['scope']['workspace_id']!=actor.workspace or
+                rec['proposal'].get('policy_version')!=auto.facts.POLICY):
+            continue
+        try:
+            actor2,_=_owner_scope(rec['scope'],headers)
+            _require(actor2.user_id==actor.user_id and actor2.workspace==actor.workspace)
+            _assert_plan(rec,db)
+        except (PermissionError,ValueError,KeyError,TypeError,OSError,delivery.DeliveryHold):
+            continue  # exceptions do not block other independently eligible scopes
+        eligible.append(rec)
+    _require(len(eligible)<=PORTFOLIO_LIMIT)
+    return eligible
+
+
+def _portfolio_digest(actor,eligible):
+    # Bound exact owner/workspace, every reviewed plan revision and cadence.
+    # Only server-computed membership is accepted; no caller-supplied IDs.
+    return digest(canonical({'purpose':'portfolio-first-proof-and-recurring','owner':actor.user_id,
+        'workspace':actor.workspace,'cadence_hours':PORTFOLIO_CADENCE,
+        'policies':[[r['policy_id'],r['proposal']['plan_digest']] for r in eligible]}))
+
+
+def owner_activate_portfolio(headers,csrf,plan_digest):
+    """One recent authenticated owner approval, all eligible existing scopes.
+
+    An exact current reviewed inventory is required. A changed/expired plan
+    cannot silently substitute another policy. No new ACL or Source permission,
+    no canonical operations here. First proof and exact replay are still
+    required for each policy before it becomes recurring automatically.
+    """
+    store=SecurityStore()
+    with store.mutation(headers,csrf,recent=True) as actor:
+        with store.transaction() as db:
+            eligible=_portfolio_candidates(db,actor,headers)
+            _require(bool(eligible) and _portfolio_digest(actor,eligible)==plan_digest)
+            for rec in eligible:
+                _provide(db,store,rec,actor)
+                rec['portfolio_approval']=plan_digest
+                rec['portfolio_cadence_hours']=PORTFOLIO_CADENCE
+                if att.keyless_enabled():
+                    from .research_intelligence.source_registration import approved_categories
+                    rec['portfolio_categories']=approved_categories(rec['proposal']['fact_lane'])
+                _save(db,rec)
+            store.audit(db,'integration_control_portfolio_activated',owner_id=actor.user_id,
+                        plan_digest=plan_digest,policy_count=len(eligible),cadence_hours=PORTFOLIO_CADENCE)
+            return {'activated_policies':len(eligible),'canonical_mutations':0}
+
+
 def owner_action(headers,csrf,action,policy_id,plan_digest,cadence=None):
     """Recent verified human, actual owner/ACL, CSRF and transactional exact plan."""
     store=SecurityStore()
@@ -407,11 +504,21 @@ def owner_action(headers,csrf,action,policy_id,plan_digest,cadence=None):
             db.execute("UPDATE meta SET value=CAST(value AS INTEGER)+1 WHERE key='generation'")
 
 
+def _approved_categories(rec):
+    p=rec['proposal']
+    result={k:list(p['categories'][k]) for k in ('staging','canonical')}
+    if rec.get('portfolio_approval'):
+        extra=rec.get('portfolio_categories',{})
+        for k in result:result[k]=[list(v) for v in sorted(set(map(tuple,result[k]+extra.get(k,[]))))]
+    return result
+
+
 def _start(store,rec,b):
     """Mint one in-memory credential only for an already activated exact policy."""
     scope=b['review']['scope']; p=rec['proposal']; policy_id=rec['policy_id']; group=_group(b)
+    approved=_approved_categories(rec)
     _require(rec['scope']==scope and p['pins']==b['pins'] and
-             all(set(map(tuple,b['categories'][k]))<=set(map(tuple,p['categories'][k])) for k in ('staging','canonical')))
+             all(set(map(tuple,b['categories'][k]))<=set(map(tuple,approved[k])) for k in ('staging','canonical')))
     _require(rec['state'] in ('proof','recurring') and (rec['state']!='proof' or group==p['group']))
     v2=p.get('policy_version')==auto.facts.POLICY
     _require(('fact_lane' in b['review'])==v2 and (not v2 or p['fact_lane']==delivery.lane(b['review'])))
@@ -477,6 +584,20 @@ def _finish(store,policy_id,token,result):
                 # policy/import/batch receipt, including recovery after a lost
                 # response between canonical commit and aggregate bookkeeping.
                 rec['state']='proved'
+                if (rec.get('portfolio_cadence_hours')==PORTFOLIO_CADENCE
+                        and rec.get('portfolio_approval') and row['active']==1
+                        and row['expires']>time.time()):
+                    # The original exact portfolio decision included recurring
+                    # use. Proof/replay is the machine QA condition, not a
+                    # second owner task. A changed pin cannot arm recurrence.
+                    try:
+                        ready=rec['proposal']['pins']==_pins()
+                    except PermissionError:
+                        ready=False
+                    if ready:
+                        rec['state']='recurring';rec['cadence_hours']=PORTFOLIO_CADENCE
+                        store.audit(db,'integration_control_portfolio_recurring',policy_id=policy_id,
+                                    portfolio_approval=rec['portfolio_approval'])
         else:
             rec['held']+=1
         _save(db,rec)
@@ -518,12 +639,21 @@ def submit(raw):
 def render(headers):
     actor=owner(headers)
     csrf=cookie_token(headers,CSRF_COOKIE)
-    chunks=[]
+    chunks=[];portfolio=''
     try:
         ready=bool(_pins())
     except PermissionError:
         ready=False
     with SecurityStore().transaction() as db:
+        if ready:
+            try:
+                eligible=_portfolio_candidates(db,actor,headers)
+                if eligible:
+                    plan=escape(_portfolio_digest(actor,eligible),quote=True)
+                    portfolio=form(PATH+'/activate-portfolio',csrf,f'<input type="hidden" name="plan" value="{plan}">',
+                                   f'Approve {len(eligible)} eligible policies and hourly recurrence after proof')
+            except (PermissionError,ValueError,TypeError,KeyError,OSError):
+                pass
         for row in db.execute('SELECT value FROM meta WHERE key LIKE ? ORDER BY key',(PREFIX+'%',)):
             rec=json.loads(row[0])
             if rec['scope']['owner_id']!=actor.user_id or rec['scope']['workspace_id']!=actor.workspace:
@@ -565,5 +695,6 @@ def render(headers):
         'Source permissions, current revisions and conflict checks apply on every delivery.</p>'
         +('<p>Independent issuer trust pins configured.</p>' if ready else '<p><strong>HOLD:</strong> independent reviewer and Source trust anchors are not configured. No native promotion can run.</p>')
         +('<p>First proof and replay are required before recurring promotion. Priorities: certification gaps, industry breadth, freshness.</p>')
+        +(('<p>Portfolio approval covers only the current reviewed scopes, exact approved axes and independently effective standing Source categories at the existing pin.</p>'+portfolio) if portfolio else '')
         +(''.join(chunks) if chunks else '<p>No reviewed activation proposals for your authorised twins yet.</p>')
         +'<p><a href="/mundara/uk">Back to Groe</a></p>')

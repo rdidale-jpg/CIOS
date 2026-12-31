@@ -24,7 +24,7 @@ from .models import PackageReceiptError
 from ..protected_storage import ProtectedJournal
 from ..security_store import SecurityStore
 from ..storage import data_path
-from ..research_intelligence.source_lifecycle import current_revisions
+from ..research_intelligence.source_lifecycle import integration_current_revisions as current_revisions
 
 STAGING_PURPOSE='owner_scoped_minimal_factual_candidate_staging'
 

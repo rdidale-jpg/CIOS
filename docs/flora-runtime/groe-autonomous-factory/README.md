@@ -44,6 +44,37 @@ revision review; no certification status inferred from a research label.
 Round-robin across sectors and subjects within each priority, holding complete
 groups rather than accepting selected rows.
 
+## Research direction — certification is the lifecycle switch
+
+Owner direction (30 December 2026): research is gap-oriented until a twin
+is certified, then change-oriented. This applies to both enterprises and
+industries. Research prioritisation uses the existing agreed atomic certification
+requirement inventory and its current assessment, not candidate counts or an
+invented maturity score.
+
+- Uncertified: commission only missing, incomplete, stale, contradictory or
+  unverified requirements, across the whole six-industry portfolio. Do not
+  repeatedly research already satisfied requirements. If the assessment inventory
+  itself is unavailable, commission its assessment first.
+- All applicable requirements met: submit to independent certification QA (not
+  automatic issuance); do not continue broad research just to increase volume.
+- Certified and current: check material change on a configurable monthly or
+  quarterly cycle; update financial intelligence on the actual reporting calendar,
+  not on an assumed uniform quarter. Significant events trigger affected
+  requirement assessment and targeted research without waiting for the cycle.
+- Reopened requirements: repair the affected intelligence only. Follow existing
+  authority for certificate validity rather than changing the certificate from
+  research. Enterprise changes should be assessed for impact on linked industry
+  insight, not automatically extrapolated to industry facts.
+
+The pure scheduler-facing planner in `tools/research/groe_twin_research_strategy.py`
+implements the lifecycle decision. It consumes trusted assessment and certificate
+readback; it does not create either, change the Dot schedule, or confer source
+permissions. The certificate owner currently has no accepted issuer connected.
+Planner tests exercise the two modes, reporting events and targeted reopening.
+Until authoritative readback exists, no twin may be treated as certified merely
+because its research has finished.
+
 ## Built and tested here
 
 - Exact checkpoint inventory, schema-aware source linkage, conservative routing,
@@ -545,3 +576,69 @@ by actual Groe, not permission to promote, nor a proof of the manual or schedule
 production event. Exact protected native route succession requires owner review
 and full hosted validation before release, and live proof requires independent
 deployment verification.
+
+## Operational activation candidate — portfolio before individual pilots
+
+This engineering candidate follows the read-only live workload handshake
+(main `7dc4f660da4cb0215de103ab1f606dd59e6e18d1`, proof run
+52913089992 attempt 2, production authority false, canonical mutations zero).
+It does not itself establish production delivery authority.
+
+The candidate adds a bounded **standing Source registration** mechanism
+within the existing lifecycle owner. An independently approved, expiring,
+exact-pinned category policy must exist before a signed, verified complete
+group can register missing current factual document dependencies. It
+preserves existing negative and ambiguous decisions, enforces HTTPS
+publisher/path categories, acquisition and cumulative-retention decision
+references and budgets, and writes all eligible dependencies together. New
+automatic registrations are private integration dependencies, not public
+publication authority. No policy is created from research data or from
+public availability. Mixed standing/individually decided dependencies hold
+rather than being partly registered. Policy revocation or expiry withdraws
+automatic-use eligibility; previously independently current revisions keep
+their original public lifecycle.
+
+The authenticated owner console can activate the exact reviewed eligible
+portfolio in one transaction, preserving existing private scope, Source,
+CSRF and recent-authentication checks. The server derives the plan, and the
+owner submits its digest rather than supplied scopes. With this standing
+approval, exact first append and no-change replay can transition each
+authorised plan to recurring eligibility; this is not a scheduler and does
+not activate a real delivery event. Revocation remains available. Native
+twin artwork, design templates and QA protected standards are unchanged.
+
+The gap planner only consumes an existing authoritative requirement
+inventory and certification readback. It closes incomplete requirements
+before certification; completed uncertified inventories go to independent
+certification review. Certified inventories use monthly/quarterly changes
+and reporting events; material changes reopen only affected requirements.
+The planner has no certification or scheduling authority.
+
+Research inventory, immutable #809 checkpoint
+`7c6f1053270eede208f67fbfac8400222203a71e`: 4,374 groups (2,233
+independent factual review, 59 revision review, 2,082 held), 1,981 distinct
+exact Source revisions (5 existing record decisions, 1,976 missing owner
+admissions), 4,160 edges, 73 subject queue entries across six industries.
+These are research candidates, not verified private scopes or canonical
+admissions. #809 is not merged.
+
+Local focused validation: 139 passed, including isolated signed complete
+groups, six synthetic Source categories, append/replay, negative Source
+and scope decisions, policy revocation, private/public separation, and
+multi-lane portfolio activation. An additional regression run passed 45
+checks and failed 22 exact historical protected-owner/native-route
+assertions because this candidate changes those owners. Those gates and
+historical baselines remain unchanged: fresh exact protected succession
+review is required before changing their acceptance contract; this is not
+a release-ready candidate. Synthetic tests do not prove live admission.
+
+Still required for operational completion (not performed here): independent
+effective category decisions and secure provisioning of the exact standing
+policy by the existing Source owner; authenticated actual owner/workspace/
+twin scope and semantic catalogue provisioning; an authorised real recurring
+workload delivery event (the push identity proof is read-only); current
+certification inventory feed; full exact successor validation and gated
+release; real broad portfolio admission/replay and industry QA readback.
+The existing hourly research automation is not changed. No actual Source,
+private-data, identity, permission, canonical, certification, scheduler,
+Render configuration or Pipeline mutations have been made.
