@@ -804,3 +804,11 @@ Priority VodafoneThree and CityFibre scoped detailed economics and dated technol
 - 31 observation groups: 28 new or materially extended factual candidates, 2 whole-group holds, 1 inference-only, 0 revalidation-only; 42 distinct scoped metric pointers; 31 exact source pairs, 0 retained original revalidations.
 - Existing VodafoneThree and CityFibre deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 65, candidate deliveries 66 conditional on exact ref lease. Next 18:00 Banking.
 - Exact main `4456ecc7eaa21e97ebb9ee2e3fd14fc3353e8f27`, expected parent `90d10f7bcc3673c0958b174c146d0aa644ab576d`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
+
+### Run 86 · 31 December 2026 · 18:00 Europe/London · Banking
+
+[Handover](2026-12-31-run-86-banking-certification-handover.md) · [Source manifest](2026-12-31-run-86-banking-certification-source-manifest.json) · [Gap matrix](2026-12-31-run-86-banking-certification-requirements-and-field-gap-matrix.json) · [Deduplicated delta](2026-12-31-run-86-banking-certification-deduplicated-delta.json) · [Economic/experience handoff](2026-12-31-run-86-banking-certification-economic-experience-handoff.json)
+
+- 33 observation groups: 29 new or materially extended factual candidates (29 new; 0 revised subsets), 3 whole-group holds, 1 inference-only, 0 revalidation-only; 129 distinct scoped metric pointers; 45 exact URL/response digest pairs (including held error-response comparator, not document evidence), 0 retained original revalidations.
+- Existing Lloyds and NatWest deep partial profiles revisited, industry obligations separate; no new unique profiles, admitted or certified claims. Prior slots completed: 66, candidate deliveries 67 conditional on exact ref lease. Next 19:00 Aviation.
+- Exact main `f444defb0bfdf2f47245342ea8f60cf764bcccb2`, expected parent `79d1f4e08a9f2d0296302b14258137a592a7b8ac`, proposed #829 `04b4a1768890c6d960af77c7a19c9c919ec271ce`. No merge/deploy; all review gates held.
