@@ -127,7 +127,10 @@ def monetary_records(atoms,*,owner,subject,group_id,group_hash,checkpoint,path,r
     records=[];claims=[]
     for a in atoms:
         start,end=a['period'].split('/');attr=f"financial_performance.metrics.{a['metric']}.{start}_to_{end}.actual"
-        statement=f"{subject} reported {a['metric'].replace('_',' ')} {a['currency']} {a['amount']} million for the period ended {end}."
+        # Preserve the canonical metric identity; use a precise display label
+        # for the statutory metric, not an assertion of a before/after change.
+        metric_label = {"profit_before_tax": "pre-tax profit"}.get(a["metric"], a["metric"].replace("_", " "))
+        statement=f"{subject} reported {metric_label} {a['currency']} {a['amount']} million for the period ended {end}."
         if not validate_atomic_statement(statement).atomic:
             raise ValueError('Non-atomic monetary statement')
         eid='EVID-LI6-'+h([owner,a['scope'],a['basis'],attr,a['url'],a['revision'],a['locator'],a['amount']])[:24].upper()

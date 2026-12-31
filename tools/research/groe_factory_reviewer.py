@@ -121,7 +121,7 @@ def catalogue(config):
                 "format","selector","context","publisher","published","retrieved","locator","label","review_ref")+optional)
         for k in ("subject","field","scope","period","basis","unit","publisher","published","retrieved","locator","label"):
             text(b[k])
-        check(b["sector"] in inv.SECTORS and b["format"] in ("json","csv","pdf","html")
+        check(b["sector"] in inv.SECTORS and b["format"] in ("json","csv","pdf","html","ods")
               and b["kind"] in ("decimal","label") and d._id(b["review_ref"])
               and isinstance(b["sha256"],str) and inv.SHA.fullmatch(b["sha256"]))
         _url(b["url"]);_selector(b["selector"])
@@ -322,8 +322,11 @@ def _original(url,digest,allowed):
         conn.request("GET",u.path+("?" + u.query if u.query else ""),headers={"Accept-Encoding":"identity"})
         with conn.getresponse() as response:
             check(response.status==200 and response.getheader("Content-Encoding","identity")=="identity")
-            data=response.read(ver.MAX_ORIGINAL+1)
-            check(0<len(data)<=ver.MAX_ORIGINAL and sha256(data).hexdigest()==digest)
+            prefix=response.read(4)
+            fmt="pdf" if prefix==b"%PDF" else "other"
+            limit=ver.MAX_PDF_ORIGINAL if fmt=="pdf" else ver.MAX_ORIGINAL
+            data=prefix+response.read(limit-len(prefix)+1)
+            check(ver.original_size_allowed(data,fmt) and sha256(data).hexdigest()==digest)
             return data
     finally:
         conn.close()
