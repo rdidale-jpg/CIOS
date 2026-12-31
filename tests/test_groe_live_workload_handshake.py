@@ -88,10 +88,15 @@ def test_exact_additive_successor_and_reviewed_shared_reviewer_pin():
     assert evolution.predecessor(evolution.APP_PATH,tampered)==tampered
     from tools.research import groe_commissioning_owner_evolution as commissioning
     from tools.research import groe_portfolio_owner_evolution as portfolio
+    from tools.research import groe_joint_owner_evolution as joint
     for p,h in evolution.COMPANIONS.items():
         assert sha256(check_output(["git","show",commissioning.PREDECESSOR+":"+p])).hexdigest()==h
         assert sha256(check_output(["git","show",commissioning.APPROVED_HEAD+":"+p])).hexdigest()==commissioning.PINS[p]
-        assert sha256(Path(p).read_bytes()).hexdigest()==portfolio.PINS[p]
+        historical=check_output(["git","show",portfolio.APPROVED_HEAD+":"+p])
+        if p==portfolio.DISPATCH:
+            historical=historical.replace(commissioning.REVIEWER.encode(),portfolio.REVIEWER.encode())
+        assert sha256(historical).hexdigest()==portfolio.PINS[p]
+        assert sha256(Path(p).read_bytes()).hexdigest()==joint.PINS[p]
     caller=check_output(["git","show",commissioning.PREDECESSOR+":.github/workflows/groe-li7-dispatch.yml"]).decode()
     assert caller.count("groe-li7-review.yml@"+hs.REVIEWER_SHA)==2
     current=Path(".github/workflows/groe-li7-dispatch.yml").read_text()

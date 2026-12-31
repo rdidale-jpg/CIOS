@@ -177,10 +177,14 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     assert "inputs." not in scheduled
     assert not any(x in scheduled for x in ("deliver:","proposal:","identity_proof:","operator_scope:"))
     from tools.research import groe_portfolio_owner_evolution as portfolio
+    from tools.research import groe_joint_owner_evolution as joint
+    from hashlib import sha256
     prior= subprocess.check_output(["git","show",commissioning.APPROVED_HEAD+":"+path]).decode()
     assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",prior)==[pins[0],commissioning.REVIEWER,commissioning.REVIEWER,pins[2]]
-    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],portfolio.REVIEWER,portfolio.REVIEWER,pins[2]]
-    assert current==prior.replace(commissioning.REVIEWER,portfolio.REVIEWER)
+    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],joint.REVIEWER,joint.REVIEWER,pins[2]]
+    historical=prior.replace(commissioning.REVIEWER,portfolio.REVIEWER)
+    assert sha256(historical.encode()).hexdigest()==portfolio.PINS[path]
+    assert current==historical.replace(portfolio.REVIEWER,joint.REVIEWER)
 
 def test_manual_event_is_bound_and_cannot_deliver(identity,monkeypatch):
     ctx,token,jwks,now=identity

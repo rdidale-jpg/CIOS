@@ -16,7 +16,7 @@ OLD='63edd9e9efbd774aec7d80e8d0930b3ee3d41e89'
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 
 
-def test_actual_candidate_is_exact_reviewed_cut_and_preserved_owners():
+def test_actual_candidate_is_exact_reviewed_cut_and_preserved_owners(exact):
     assert git('rev-parse',current.APPROVED_HEAD+'^{tree}').decode().strip()==current.APPROVED_TREE
     # The commercial workflow intentionally fetches exact immutable commits at
     # depth one. A shallow boundary hides ancestry from rev-parse HEAD^ even
@@ -34,13 +34,13 @@ def test_actual_candidate_is_exact_reviewed_cut_and_preserved_owners():
             assert reviewed.count(previous.REVIEWER.encode())==2
             reviewed=reviewed.replace(previous.REVIEWER.encode(),current.REVIEWER.encode())
         assert sha256(reviewed).hexdigest()==expected
-        assert (ROOT/path).read_bytes()==reviewed
-    assert current.present(ROOT) and li8.active_pins(ROOT)==current.PINS
-    li8.assert_exact_successor(ROOT)
-    assert_owner_compatible(ROOT,promotion.PATH,git('show',OLD+':'+promotion.PATH))
+        assert (exact/path).read_bytes()==reviewed
+    assert current.present(exact) and li8.active_pins(exact)==current.PINS
+    li8.assert_exact_successor(exact)
+    assert_owner_compatible(exact,promotion.PATH,git('show',OLD+':'+promotion.PATH))
     prior={p:git('show',OLD+':'+p) for p in promotion.DIRECTORY_BEFORE}
-    promotion._verify_directory_successor(ROOT,promotion.DIRECTORY_CHANGES,prior.__getitem__)
-    app=(ROOT/current.APP_PATH).read_bytes()
+    promotion._verify_directory_successor(exact,promotion.DIRECTORY_CHANGES,prior.__getitem__)
+    app=(exact/current.APP_PATH).read_bytes()
     assert current.native_predecessor(current.APP_PATH,app)==git('show',current.PREDECESSOR+':'+current.APP_PATH)
     assert sha256(handshake.predecessor(current.APP_PATH,app)).hexdigest()==handshake.PREDECESSOR
     altered=app+b'\n# not reviewed'
@@ -51,7 +51,10 @@ def test_actual_candidate_is_exact_reviewed_cut_and_preserved_owners():
 def exact(tmp_path):
     for path in current.PINS:
         target=tmp_path/path; target.parent.mkdir(parents=True,exist_ok=True)
-        target.write_bytes((ROOT/path).read_bytes())
+        reviewed=git('show',current.APPROVED_HEAD+':'+path)
+        if path==current.DISPATCH:
+            reviewed=reviewed.replace(previous.REVIEWER.encode(),current.REVIEWER.encode())
+        target.write_bytes(reviewed)
     return tmp_path
 
 
@@ -72,7 +75,10 @@ def test_mixed_new_owner_with_previous_cut_holds(tmp_path,path):
         target=tmp_path/p;target.parent.mkdir(parents=True,exist_ok=True)
         target.write_bytes(git('show',previous.APPROVED_HEAD+':'+p))
     target=tmp_path/path;target.parent.mkdir(parents=True,exist_ok=True)
-    target.write_bytes((ROOT/path).read_bytes())
+    raw=git('show',current.APPROVED_HEAD+':'+path)
+    if path==current.DISPATCH:
+        raw=raw.replace(previous.REVIEWER.encode(),current.REVIEWER.encode())
+    target.write_bytes(raw)
     assert current.present(tmp_path)
     with pytest.raises(AssertionError,match='Unreviewed portfolio readiness'):
         li8.assert_exact_successor(tmp_path)

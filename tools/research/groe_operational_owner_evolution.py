@@ -51,7 +51,7 @@ def present(root):
 
 def active_pins(root):
     from . import groe_portfolio_owner_evolution as portfolio
-    if portfolio.present(root): return portfolio.PINS
+    if portfolio.present(root): return portfolio.active_pins(root)
     from . import groe_commissioning_owner_evolution as commissioning
     return commissioning.PINS if commissioning.present(root) else PINS
 
