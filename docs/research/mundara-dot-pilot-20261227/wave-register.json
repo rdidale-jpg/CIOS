@@ -9302,6 +9302,138 @@
         "UKA": 24
       },
       "handover": "2026-12-31-run-75-aviation-certification-handover.md"
+    },
+    "deep_partial_candidates_after_run_76": 68,
+    "wave7_run76": {
+      "existing_profiles_revisited": 2,
+      "existing_unique_increment": 0,
+      "deep_partial_profiles_strengthened": 2,
+      "profiles_promoted_or_certificates_issued_by_research": 0,
+      "role_level_only": 0,
+      "new_names_or_routes": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "group_records": 50,
+      "new_or_materially_extended_groups": 44,
+      "held_whole_group_records": 5,
+      "inference_only_groups": 1,
+      "revalidation_only_group_records": 0,
+      "new_groups_by_strand": {
+        "DEF": 15,
+        "HMRC": 14,
+        "UKG": 15
+      },
+      "source_manifest": {
+        "unique_exact_original_url_sha256_pairs": 44,
+        "exact_retained_revalidated_pairs": 0,
+        "not_in_prior_pair_index": 44,
+        "same_literal_url_changed_revision_pairs": 0,
+        "held_source_alias_matches": 0,
+        "held_source_pairs": 0,
+        "exact_current_bundled_matches_not_eligibility": 0,
+        "source_pairs_with_candidate_group": 43,
+        "capture_attempt_rows": 70,
+        "http_200": 65,
+        "retained_local_original_rehash_rows": 0,
+        "unopened_rows": 0,
+        "local_or_no_retrieval_rows": 0,
+        "capture_attempt_http_status_breakdown": {
+          "200": 65,
+          "403": 4,
+          "503": 1
+        }
+      },
+      "retained_inventory": {
+        "R70_inherited_exact_candidate_pairs": 983,
+        "R70_manifest_exact_revision_pairs": 57,
+        "R70_exact_pair_matches": 3,
+        "R70_exact_pair_increments": 54,
+        "exact_retained_revision_pair_count": 1037,
+        "retained_exact_revision_pair_count": 1037,
+        "same_literal_url_other_digest_pair_count": 46,
+        "same_digest_other_literal_url_pair_count": 4,
+        "current_main_bundled_pair_lifecycle_counts": {
+          "not_listed": 953,
+          "current": 84
+        },
+        "current_main_all_bundled_source_lifecycle_counts": {
+          "current": 301,
+          "superseded": 3
+        },
+        "prior_group_records": 771,
+        "prior_group_records_by_run": {
+          "3": 59,
+          "16": 144,
+          "17": 132,
+          "22": 69,
+          "28": 49,
+          "34": 51,
+          "40": 45,
+          "46": 46,
+          "52": 44,
+          "58": 47,
+          "64": 43,
+          "70": 42
+        },
+        "historical_group_without_resolved_pair_refs": 49,
+        "prior_typed_metric_pointer_count": 4169,
+        "total_typed_metric_pointers": 4169,
+        "distinct_prior_typed_metric_pointer_ids": 4169,
+        "historical_typed_pointer_with_source_pair_ref": 1213,
+        "historical_typed_pointer_unmapped": 2956,
+        "R70_added_typed_metric_pointers": 263,
+        "prior_requirement_trace_rows": 1725,
+        "R70_added_native_requirement_trace_rows": 155,
+        "prior_requirement_trace_rows_without_exposed_historic_id": 408,
+        "R70_prior_government_artifact_paths_same_current_parent": 204,
+        "prior_government_artifact_paths_exact_parent_tree": 215,
+        "R76_current_local_repository_blob_reads": 68,
+        "R70_previous_download_ledger_nonmutable_rows_current_match": 66,
+        "R76_current_authority_rehash_rows": 140,
+        "R76_main_change_full_delta_paths": 26,
+        "R76_earlier_main_authority_unchanged": 78,
+        "R76_earlier_main_authority_changed_exact_read": 7,
+        "R70_75_capture_attempts_accounted_for": 588,
+        "all_prior_hold_or_nonreliance_pointer_rows": 5346,
+        "hold_comparator_rows_all": 5346,
+        "held_literal_urls_distinct": 1931,
+        "hold_comparator_classes": {
+          "held_or_nonclaim_no_reopen_pending_exact_review": 4393,
+          "no_repeat_or_reliance_comparator": 256,
+          "hard_lifecycle_hold": 3,
+          "carried_R61_telecom_older_hold_no_repeat_or_reliance_pending_exact_scope_review": 694
+        },
+        "hold_exact_pair_matches": 5,
+        "hold_exact_pair_no_repeat_matches": 5,
+        "hold_exact_pair_held_or_nonclaim_review_matches": 0,
+        "hold_literal_url_or_digest_matches": 313,
+        "intervening_R71_75_cross_sector_groups_screened": 301,
+        "intervening_R71_75_cross_sector_typed_pointers_screened": 906,
+        "intervening_R71_75_cross_sector_revision_rows_screened": 346,
+        "R53_57_R59_63_R65_69_R71_75_group_rows_screened": 970,
+        "R53_57_R59_63_R65_69_R71_75_typed_metric_pointers_screened": 3784,
+        "R53_57_R59_63_R65_69_R71_75_revision_rows_exact_compared": 1029,
+        "cross_sector_exact_pair_overlaps": 0,
+        "cross_sector_literal_url_or_digest_overlap_rows": 4,
+        "R71_75_related_context_group_rows": 8,
+        "live_eligibility_verified": 0,
+        "source_admissions": 0,
+        "new_claims_captured_this_strand": 0
+      },
+      "field_domains": 14,
+      "requirement_anchors": 140,
+      "additional_role_requirement_rows": 14,
+      "additional_industry_assurance_rows": 5,
+      "total_planning_rows_not_denominator": 155,
+      "typed_distinct_candidate_pointers_not_denominator": 244,
+      "typed_held_metric_pointers": 5,
+      "native_worklist_rows": {
+        "DEF": 58,
+        "HMRC": 58,
+        "UKG": 24
+      },
+      "handover": "2026-12-31-run-76-government-certification-handover.md"
     }
   },
   "waves": [
@@ -24234,9 +24366,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 75,
+  "run_index": 76,
   "latest_verified_main": "5583a76ebb1e33e96caa565690aacbe2184bae06",
-  "branch_expected_parent": "56a1ff14322f97003af133d42403bce4e70f4f3b",
+  "branch_expected_parent": "14fc624a3273ffd7581e9162cca0edd78d091ccd",
   "run_history": [
     {
       "run_index": 1,
@@ -25230,6 +25362,21 @@
       "capture_ledger": "2026-12-31-run-75-aviation-certification-source-manifest.json",
       "allocation_index": 55,
       "final_main_change_review": "Main advanced during R75 to merged #847 portfolio integration code. Exact new full tree diff has 19 changed blobs (no deletion); all 19 retrieved and rehashed. 85 earlier main ledger rows unchanged, six replaced; earlier 127 exact reads remain valid at start ref. Accepted production contract, certification/schedules, pilot lineage and bundled public revision inventory did not change. The new code supports separately approved standing Source registration under pinned authority, verified exact group dependencies and scope, but expressly requires actual independent production decisions and delivery proof. No evidence of activation, new Source eligibility, permissions, live canonical writes or research authority. Existing pilot controls and TPC-004 remain open; no operations invoked."
+    },
+    {
+      "run_index": 76,
+      "date": "2026-12-31",
+      "wave": 7,
+      "kind": "08:00 Central Government certification-led Defra EA flood/coastal protection service; HMRC pension tax administration; GPA office estate service, economics and supplier roles",
+      "status": "research_delivered_review_pending upon verified exact ref lease",
+      "expected_parent": "14fc624a3273ffd7581e9162cca0edd78d091ccd",
+      "main_verified": "5583a76ebb1e33e96caa565690aacbe2184bae06",
+      "research_start_main": "5583a76ebb1e33e96caa565690aacbe2184bae06",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only; full tree verification required",
+      "prior_run_status": "07:00 completed 2026-12-31T07:26:52.456226Z; current sole active at preflight.",
+      "capture_ledger": "2026-12-31-run-76-government-certification-source-manifest.json",
+      "allocation_index": 56
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -25782,9 +25929,18 @@
         "allocated_sector": "Commercial Aviation",
         "research_run_index": 75,
         "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
-        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2026-12-31T07:26:52.456226Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "easyJet service and trade channels, BA operational systems/dependencies and recovery; distinct regulatory skill/training/outreach roles, no certification"
+      },
+      {
+        "scheduled_for": "2026-12-31T08:00:00+00:00",
+        "allocated_sector": "Central Government",
+        "research_run_index": 76,
+        "research_delivery": "delivered_candidate_review_pending upon verified PR commit",
+        "scheduler_status_at_recording": "in_progress (current execution; no scheduler completion assumed)",
+        "collision": "none exposed at preflight; exact lease required",
+        "retained_candidate_depth": "Defra flood/coastal risk service, HMRC pension tax administration and GPA shared office estate operating roles; no certification"
       }
     ],
     "table": [
@@ -25811,12 +25967,12 @@
       {
         "industry": "Central Government",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 9,
-        "candidate_delivered_in_slot": 9,
+        "planned_due_as_of_current_slot": 10,
+        "candidate_delivered_in_slot": 10,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 11
+        "future_planned": 10
       },
       {
         "industry": "Energy & Utilities",
