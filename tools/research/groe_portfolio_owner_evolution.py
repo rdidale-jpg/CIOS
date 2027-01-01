@@ -43,7 +43,7 @@ def active_pins(root):
     from . import groe_joint_owner_evolution as joint
     from . import groe_industry_owner_evolution as industry
     from . import groe_managed_activation_owner_evolution as managed
-    if managed.present(root): return managed.PINS
+    if managed.present(root): return managed.active_pins(root)
     if industry.present(root): return industry.PINS
     return joint.PINS if joint.present(root) else PINS
 

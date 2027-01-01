@@ -5,6 +5,7 @@ import subprocess
 
 import pytest
 from tools.research import groe_managed_activation_owner_evolution as managed
+from tools.research import groe_reviewer_isolation_owner_evolution as isolation
 from tools.research import groe_industry_owner_evolution as industry
 from tools.research import groe_li8_owner_evolution as li8
 
@@ -33,12 +34,14 @@ def test_exact_managed_owner_and_current_cut():
     for path,expected in managed.PINS.items():
         data=approved_bytes(path)
         assert sha256(data).hexdigest()==expected
-        assert (ROOT/path).read_bytes()==data
+        assert git("show",isolation.BASE+":"+path)==data
+        if path not in isolation.CHANGES:
+            assert (ROOT/path).read_bytes()==data
         assert sha256(git("show",managed.BASE+":"+path)).hexdigest()==industry.PINS[path]
         if path not in managed.CHANGES:
             assert expected==industry.PINS[path]
     assert managed.present(ROOT)
-    assert li8.active_pins(ROOT)==managed.PINS
+    assert li8.active_pins(ROOT)==isolation.PINS
     li8.assert_exact_successor(ROOT)
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
 

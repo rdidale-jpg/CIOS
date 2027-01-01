@@ -27,6 +27,8 @@ PINS={**industry.PINS,**CHANGES}
 
 
 def present(root):
+    from . import groe_reviewer_isolation_owner_evolution as isolation
+    if isolation.present(root): return True
     root=Path(root)
     marker=root/NEW_MARKER
     if marker.exists() or marker.is_symlink():
@@ -37,14 +39,27 @@ def present(root):
                for path,digest in CHANGES.items())
 
 
+def active_pins(root):
+    from . import groe_reviewer_isolation_owner_evolution as isolation
+    return isolation.PINS if isolation.present(root) else PINS
+
+
 def assert_exact_successor(root):
+    from . import groe_reviewer_isolation_owner_evolution as isolation
+    if isolation.present(root):
+        isolation.assert_exact_successor(root)
+        return
+    _assert_pins(root,PINS)
+
+
+def _assert_pins(root,pins):
     from . import groe_li8_owner_evolution as li8
     from . import groe_operational_owner_evolution as operational
     from . import groe_portfolio_owner_evolution as portfolio
     from . import groe_commissioning_owner_evolution as commissioning
     from . import groe_workload_handshake_evolution as handshake
     root=Path(root)
-    for path,expected in PINS.items():
+    for path,expected in pins.items():
         relative=Path(path); target=root/relative
         assert (target.is_file() and not target.stat().st_mode&0o111 and
                 not any((root/Path(*relative.parts[:i])).is_symlink()
