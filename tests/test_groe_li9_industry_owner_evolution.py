@@ -7,6 +7,7 @@ import pytest
 from tools.research import groe_industry_owner_evolution as industry
 from tools.research import groe_managed_activation_owner_evolution as managed
 from tools.research import groe_reviewer_isolation_owner_evolution as isolation
+from tools.research import groe_renewable_portfolio_owner_evolution as renewable
 from tools.research import groe_joint_owner_evolution as joint
 from tools.research import groe_li8_owner_evolution as li8
 
@@ -41,11 +42,13 @@ def test_exact_industry_owner_and_current_cut():
         if path not in managed.CHANGES:
             assert git("show",isolation.BASE+":"+path)==data
             if path not in isolation.CHANGES:
-                assert (ROOT/path).read_bytes()==data
+                assert git("show",renewable.BASE+":"+path)==data
+                if path not in renewable.CHANGES:
+                    assert (ROOT/path).read_bytes()==data
         if path not in industry.CHANGES:
             assert sha256(data).hexdigest()==joint.PINS[path]
     assert industry.present(ROOT) and joint.present(ROOT)
-    assert li8.active_pins(ROOT)==isolation.PINS
+    assert li8.active_pins(ROOT)==renewable.PINS
     li8.assert_exact_successor(ROOT)
     # A non-executable public catalogue draft is not a live catalogue.
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
