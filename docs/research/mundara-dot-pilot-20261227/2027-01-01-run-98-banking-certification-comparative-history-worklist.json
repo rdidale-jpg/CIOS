@@ -1,0 +1,4823 @@
+{
+  "run_index": 98,
+  "wave": 7,
+  "slot_local": "2027-01-01T06:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "369c107328d929f87b54e06462b434cf61c15a22",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible operation expansion, canonical/model/served change, certification, integration, release or deployment.",
+  "prior_R92_matrix": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+    "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+    "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+    "json_pointer": "$"
+  },
+  "prior_R92_comparative_axes": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-lloyds-comparative-reuse.json",
+    "blob": "87ab039d8b20fc37a652dcffcf93d4c32943e098",
+    "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+    "json_pointer": "$"
+  },
+  "owner_authorised_PFI_comparator": {
+    "path": "enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json",
+    "blob": "a16f35b83722c1ad6dda5aba3e26af5a74770e22",
+    "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+    "document_identity": {
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf",
+      "publisher": "Lloyds Banking Group plc",
+      "title": "Lloyds Banking Group Q3 2026 Interim Management Statement",
+      "published": "2026-10-29",
+      "version": "LBG-2026-Q3-IMS-20261029"
+    },
+    "purpose": "attributed_analytical_working_views",
+    "audience": "flora_research_views",
+    "verified_by": "CIOS factual research; owner-authorised ordinary-use method",
+    "source_status": "existing owner-authorised ordinary-use working-fact record; minimal facts/provider version, no original byte digest; reuse only as working comparator not new exact-revision candidate or served eligibility",
+    "rights": {
+      "basis": "ordinary_public_factual_analysis",
+      "policy_reference": "https://github.com/rdidale-jpg/CIOS/pull/698/commits/9a7181fbcc43c23188c3f4ce7b7b1dea9d41977e",
+      "expression_reuse": false,
+      "contract_restriction_found": false,
+      "method_review": "Owner commission 27 November 2026: ordinary internal factual research and independent analysis; no per-number/document/publisher permission. Section 2 restricts reproduction/adaptation/storage of website material. This method retains independently restated facts and minimal provenance, not website expression or reports. No applicable prohibition identified for that distinct operation; no publisher licence or contractual waiver claimed.",
+      "operations": [
+        "read_public",
+        "independent_facts",
+        "minimal_numerical_retention",
+        "public_read_only"
+      ],
+      "attribution_url": "https://www.lloydsbankinggroup.com/",
+      "homepage_conditions_met": true,
+      "material_exceptions": [
+        {
+          "issue": "lloyds_section_2",
+          "operations": [
+            "independent_facts",
+            "minimal_numerical_retention",
+            "public_read_only"
+          ],
+          "status": "resolved_for_factual_method",
+          "basis": "Owner commission 27 November 2026: ordinary internal factual research and independent analysis; no per-number/document/publisher permission. Section 2 restricts reproduction/adaptation/storage of website material. This method retains independently restated facts and minimal provenance, not website expression or reports. No applicable prohibition identified for that distinct operation; no publisher licence or contractual waiver claimed.",
+          "source_version": "LBG-2026-Q3-IMS-20261029",
+          "applicable": false,
+          "resolved_by": "Existing Source owner implementing the explicit CIOS owner commission",
+          "resolved_on": "2026-11-27"
+        },
+        {
+          "issue": "lloyds_section_5_deep_links",
+          "operations": [
+            "public_deep_link"
+          ],
+          "status": "unresolved",
+          "basis": "Homepage attribution only; original PDF locator remains internal."
+        }
+      ]
+    },
+    "primary_content_sha256": null,
+    "facts_sha256": "ebc42ea373c7e8549478321693ba78f80cd12cd510d7546aec9455ae3a5a3ccc",
+    "fact_pointers": [
+      {
+        "key": "group_underlying_nii",
+        "pointer": "$.fact_bindings[0]",
+        "scope": "consolidated Group",
+        "metric": "group_underlying_nii",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "Printed page2; nine months ended30September2026 column; Group underlying net interest income"
+      },
+      {
+        "key": "banking_nim",
+        "pointer": "$.fact_bindings[1]",
+        "scope": "banking business; not a legal-bank allocation",
+        "metric": "banking_nim",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "issuer banking NIM alternative performance measure",
+        "location": "Printed page2; nine months ended30September2026 column; Banking net interest margin"
+      },
+      {
+        "key": "average_banking_assets",
+        "pointer": "$.fact_bindings[2]",
+        "scope": "banking business; not a legal-bank allocation",
+        "metric": "average_banking_assets",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "issuer period-average banking assets",
+        "location": "Printed page2; nine months ended30September2026 column; Average interest-earning banking assets"
+      },
+      {
+        "key": "group_underlying_nii-2025",
+        "pointer": "$.fact_bindings[3]",
+        "scope": "consolidated Group",
+        "metric": "group_underlying_nii",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Group underlying net interest income"
+      },
+      {
+        "key": "other_income-2026",
+        "pointer": "$.fact_bindings[4]",
+        "scope": "consolidated Group",
+        "metric": "other_income",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Underlying other income"
+      },
+      {
+        "key": "other_income-2025",
+        "pointer": "$.fact_bindings[5]",
+        "scope": "consolidated Group",
+        "metric": "other_income",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Underlying other income"
+      },
+      {
+        "key": "lease_depreciation-2026",
+        "pointer": "$.fact_bindings[6]",
+        "scope": "consolidated Group",
+        "metric": "lease_depreciation",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Operating lease depreciation"
+      },
+      {
+        "key": "lease_depreciation-2025",
+        "pointer": "$.fact_bindings[7]",
+        "scope": "consolidated Group",
+        "metric": "lease_depreciation",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Operating lease depreciation"
+      },
+      {
+        "key": "net_operating_income-2026",
+        "pointer": "$.fact_bindings[8]",
+        "scope": "consolidated Group",
+        "metric": "net_operating_income",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Underlying net income"
+      },
+      {
+        "key": "net_operating_income-2025",
+        "pointer": "$.fact_bindings[9]",
+        "scope": "consolidated Group",
+        "metric": "net_operating_income",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Underlying net income"
+      },
+      {
+        "key": "operating_costs-2026",
+        "pointer": "$.fact_bindings[10]",
+        "scope": "consolidated Group",
+        "metric": "operating_costs",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Operating costs"
+      },
+      {
+        "key": "operating_costs-2025",
+        "pointer": "$.fact_bindings[11]",
+        "scope": "consolidated Group",
+        "metric": "operating_costs",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Operating costs"
+      },
+      {
+        "key": "remediation-2026",
+        "pointer": "$.fact_bindings[12]",
+        "scope": "consolidated Group",
+        "metric": "remediation",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Remediation"
+      },
+      {
+        "key": "remediation-2025",
+        "pointer": "$.fact_bindings[13]",
+        "scope": "consolidated Group",
+        "metric": "remediation",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Remediation"
+      },
+      {
+        "key": "credit_impairment-2026",
+        "pointer": "$.fact_bindings[14]",
+        "scope": "consolidated Group",
+        "metric": "credit_impairment",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Underlying impairment charge"
+      },
+      {
+        "key": "credit_impairment-2025",
+        "pointer": "$.fact_bindings[15]",
+        "scope": "consolidated Group",
+        "metric": "credit_impairment",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Underlying impairment charge"
+      },
+      {
+        "key": "underlying_profit_before_tax-2026",
+        "pointer": "$.fact_bindings[16]",
+        "scope": "consolidated Group",
+        "metric": "underlying_profit_before_tax",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Underlying profit"
+      },
+      {
+        "key": "underlying_profit_before_tax-2025",
+        "pointer": "$.fact_bindings[17]",
+        "scope": "consolidated Group",
+        "metric": "underlying_profit_before_tax",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "underlying",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Underlying profit"
+      },
+      {
+        "key": "restructuring-2026",
+        "pointer": "$.fact_bindings[18]",
+        "scope": "consolidated Group",
+        "metric": "restructuring",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory reconciliation adjustments",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Restructuring adjustment"
+      },
+      {
+        "key": "restructuring-2025",
+        "pointer": "$.fact_bindings[19]",
+        "scope": "consolidated Group",
+        "metric": "restructuring",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory reconciliation adjustments",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Restructuring adjustment"
+      },
+      {
+        "key": "volatility-2026",
+        "pointer": "$.fact_bindings[20]",
+        "scope": "consolidated Group",
+        "metric": "volatility",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory reconciliation adjustments",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Volatility and other adjustment"
+      },
+      {
+        "key": "volatility-2025",
+        "pointer": "$.fact_bindings[21]",
+        "scope": "consolidated Group",
+        "metric": "volatility",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory reconciliation adjustments",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Volatility and other adjustment"
+      },
+      {
+        "key": "profit_before_tax-2026",
+        "pointer": "$.fact_bindings[22]",
+        "scope": "consolidated Group",
+        "metric": "profit_before_tax",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Statutory profit before tax"
+      },
+      {
+        "key": "profit_before_tax-2025",
+        "pointer": "$.fact_bindings[23]",
+        "scope": "consolidated Group",
+        "metric": "profit_before_tax",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Statutory profit before tax"
+      },
+      {
+        "key": "profit_after_tax-2026",
+        "pointer": "$.fact_bindings[24]",
+        "scope": "consolidated Group",
+        "metric": "profit_after_tax",
+        "period": {
+          "kind": "duration",
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Statutory profit after tax"
+      },
+      {
+        "key": "profit_after_tax-2025",
+        "pointer": "$.fact_bindings[25]",
+        "scope": "consolidated Group",
+        "metric": "profit_after_tax",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "statutory",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; consolidated Group; Statutory profit after tax"
+      },
+      {
+        "key": "banking_nim-2025",
+        "pointer": "$.fact_bindings[26]",
+        "scope": "banking business; not a legal-bank allocation",
+        "metric": "banking_nim",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "issuer banking NIM alternative performance measure",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; banking business; not a legal-bank allocation; Banking net interest margin"
+      },
+      {
+        "key": "average_banking_assets-2025",
+        "pointer": "$.fact_bindings[27]",
+        "scope": "banking business; not a legal-bank allocation",
+        "metric": "average_banking_assets",
+        "period": {
+          "kind": "duration",
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "fiscal_year_end": "12-31"
+        },
+        "basis": "issuer period-average banking assets",
+        "location": "LEI-1 S3; printed page 2; 2025 09-30; banking business; not a legal-bank allocation; Average interest-earning banking assets"
+      },
+      {
+        "key": "customer_deposits-2026",
+        "pointer": "$.fact_bindings[28]",
+        "scope": "consolidated Group",
+        "metric": "customer_deposits",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-09-30"
+        },
+        "basis": "statutory",
+        "location": "LEI-1 S3; printed page 5; 2026 09-30; consolidated Group; Customer deposits"
+      },
+      {
+        "key": "customer_deposits-2025",
+        "pointer": "$.fact_bindings[29]",
+        "scope": "consolidated Group",
+        "metric": "customer_deposits",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "basis": "statutory",
+        "location": "LEI-1 S3; printed page 5; 2025 12-31; consolidated Group; Customer deposits"
+      },
+      {
+        "key": "risk_weighted_assets-2026",
+        "pointer": "$.fact_bindings[30]",
+        "scope": "prudential consolidated Group",
+        "metric": "risk_weighted_assets",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-09-30"
+        },
+        "basis": "prudential reported",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; Risk-weighted assets"
+      },
+      {
+        "key": "risk_weighted_assets-2025",
+        "pointer": "$.fact_bindings[31]",
+        "scope": "prudential consolidated Group",
+        "metric": "risk_weighted_assets",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "basis": "prudential reported",
+        "location": "LEI-1 S3; printed page 2; 2025 12-31; consolidated Group; Risk-weighted assets"
+      },
+      {
+        "key": "cet1-2026",
+        "pointer": "$.fact_bindings[32]",
+        "scope": "prudential consolidated Group",
+        "metric": "cet1",
+        "period": {
+          "kind": "instant",
+          "as_at": "2026-09-30"
+        },
+        "basis": "prudential reported",
+        "location": "LEI-1 S3; printed page 2; 2026 09-30; consolidated Group; CET1 ratio"
+      },
+      {
+        "key": "cet1-2025",
+        "pointer": "$.fact_bindings[33]",
+        "scope": "prudential consolidated Group",
+        "metric": "cet1",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "basis": "prudential reported",
+        "location": "LEI-1 S3; printed page 2; 2025 12-31; consolidated Group; CET1 ratio"
+      },
+      {
+        "key": "cet1-proforma-2025",
+        "pointer": "$.fact_bindings[34]",
+        "scope": "prudential consolidated Group",
+        "metric": "cet1_proforma",
+        "period": {
+          "kind": "instant",
+          "as_at": "2025-12-31"
+        },
+        "basis": "prudential pro forma",
+        "location": "LEI-1 S3; printed page 11; 2025 12-31; consolidated Group; Pro forma CET1 after buyback"
+      }
+    ],
+    "comparison_pointers": [
+      {
+        "id": "net_operating_income-movement",
+        "pointer": "$.comparisons[0]"
+      },
+      {
+        "id": "operating_costs-movement",
+        "pointer": "$.comparisons[1]"
+      },
+      {
+        "id": "remediation-movement",
+        "pointer": "$.comparisons[2]"
+      },
+      {
+        "id": "credit_impairment-movement",
+        "pointer": "$.comparisons[3]"
+      },
+      {
+        "id": "profit_before_tax-movement",
+        "pointer": "$.comparisons[4]"
+      },
+      {
+        "id": "underlying_profit_before_tax-movement",
+        "pointer": "$.comparisons[5]"
+      },
+      {
+        "id": "nii-movement",
+        "pointer": "$.comparisons[6]"
+      },
+      {
+        "id": "customer_deposits-movement",
+        "pointer": "$.comparisons[7]"
+      },
+      {
+        "id": "risk_weighted_assets-movement",
+        "pointer": "$.comparisons[8]"
+      }
+    ],
+    "bridge_pointers": [
+      {
+        "id": "underlying-earnings",
+        "pointer": "$.bridges[0]"
+      },
+      {
+        "id": "statutory-earnings",
+        "pointer": "$.bridges[1]"
+      }
+    ],
+    "prior_axes": {
+      "count": 82,
+      "exact_candidate_pointer_reuse": 34,
+      "sample_unmatched": 48,
+      "qualification": "prior comparator pointers only; preserve unmatched"
+    }
+  },
+  "current_subject_routes": {
+    "LBG": {
+      "groups": [
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Statement of comprehensive income, printed p9 / PDF p10 (FY22 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 15
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Balance sheet, printed p10 / PDF p11 (FY22 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 6
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Note 15.1 Loans and advances to customers, printed p28 / PDF p29 (FY22 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 7
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-exposure",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[3]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Note 27.1 Maximum exposure, printed p38 / PDF p39 (31 December 2022)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F21",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-dividend",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[4]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Cash flow statement, printed p12/PDF p13; Note 11 printed p26/PDF p27 (FY22 nil cash paid, declared amount paid in FY23) (FY22 dividends paid)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 1
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Statement of comprehensive income, printed p9 / PDF p10 (FY23 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 13
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[6]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Statement of comprehensive income, printed p9 / PDF p10 (FY23 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 3
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Balance sheet, printed p10 / PDF p11 (FY23 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 6
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[8]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY23 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 5
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[9]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY23 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-exposure",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[10]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2023)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F21",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-dividend",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[11]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Statement of changes in equity, printed p11 / PDF p12 (FY23 dividends paid)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 1
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Statement of comprehensive income, printed p8 / PDF p9 (FY24 comparative column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 13
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[13]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Statement of comprehensive income, printed p8 / PDF p9 (FY24 comparative column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 3
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-balance",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[14]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Balance sheet, printed p9 / PDF p10 (FY24 comparative column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 5
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-funding-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[15]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Balance sheet, printed p9 / PDF p10 (FY24 comparative column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F08",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M20",
+            "R74-LBG-P02",
+            "R74-LBG-P05"
+          ],
+          "metric_count": 1
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[16]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY24 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 5
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[17]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY24 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-exposure",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[18]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2024)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F21",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-dividend",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[19]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Statement of changes in equity, printed p10 / PDF p11 (FY24 dividends paid)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 1
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Statement of comprehensive income, printed p8 / PDF p9 (FY25 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 13
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[21]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Statement of comprehensive income, printed p8 / PDF p9 (FY25 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 3
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-balance",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[22]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Balance sheet, printed p9 / PDF p10 (FY25 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 5
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-funding-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[23]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Balance sheet, printed p9 / PDF p10 (FY25 current column)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F08",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M20",
+            "R74-LBG-P02",
+            "R74-LBG-P05"
+          ],
+          "metric_count": 1
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[24]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY25 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 5
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit-reval",
+          "novelty": "revalidation_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[25]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY25 movement and closing stock)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F06",
+            "R74-LBG-F11",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-exposure",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[26]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2025)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F21",
+            "R74-LBG-M13",
+            "R74-LBG-P03",
+            "R74-LBG-P04"
+          ],
+          "metric_count": 2
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-dividend",
+          "novelty": "new_candidate",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[27]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Statement of changes in equity, printed p10 / PDF p11 (FY25 dividends paid)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-P02",
+            "R74-LBG-P03"
+          ],
+          "metric_count": 1
+        }
+      ],
+      "metrics": [
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[0]"
+          },
+          "metric": "interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "598.884"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[1]"
+          },
+          "metric": "interest_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-65.498"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[2]"
+          },
+          "metric": "fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "44.018"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[3]"
+          },
+          "metric": "fee_and_commission_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-27.748"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[4]"
+          },
+          "metric": "net_fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "16.27"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[5]"
+          },
+          "metric": "other_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "2.483"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[6]"
+          },
+          "metric": "other_operating_expenses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-86.171"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[7]"
+          },
+          "metric": "tax_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-41.318"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[8]"
+          },
+          "metric": "profit_for_year",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "175.615"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[9]"
+          },
+          "metric": "profit_from_continuing_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "175.647"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[10]"
+          },
+          "metric": "loss_from_discontinued_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-0.032"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[11]"
+          },
+          "metric": "regulatory_provision_charge",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-18.643"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[12]"
+          },
+          "metric": "net_interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "533.386"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[13]"
+          },
+          "metric": "loan_impairment_losses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-230.36"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[0].metrics[14]"
+          },
+          "metric": "profit_before_tax",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "216.965"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1].metrics[0]"
+          },
+          "metric": "total_assets",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2022",
+          "unit": "GBP million",
+          "value": "6384.879"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1].metrics[1]"
+          },
+          "metric": "total_liabilities",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2022",
+          "unit": "GBP million",
+          "value": "5714.835"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1].metrics[2]"
+          },
+          "metric": "total_equity",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2022",
+          "unit": "GBP million",
+          "value": "670.044"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1].metrics[3]"
+          },
+          "metric": "net_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2022",
+          "unit": "GBP million",
+          "value": "6067.059"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1].metrics[4]"
+          },
+          "metric": "cash_and_cash_equivalents",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2022",
+          "unit": "GBP million",
+          "value": "31.787"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[1].metrics[5]"
+          },
+          "metric": "borrowed_funds",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2022",
+          "unit": "GBP million",
+          "value": "5537.101"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[0]"
+          },
+          "metric": "stage_1_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2022",
+          "unit": "GBP million",
+          "value": "4935.226"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[1]"
+          },
+          "metric": "stage_2_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2022",
+          "unit": "GBP million",
+          "value": "1285.002"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[2]"
+          },
+          "metric": "stage_3_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2022",
+          "unit": "GBP million",
+          "value": "123.088"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[3]"
+          },
+          "metric": "customer_loan_write_offs",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "-189.803"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[4]"
+          },
+          "metric": "customer_loan_write_off_recoveries",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "49.385"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[5]"
+          },
+          "metric": "gross_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2022",
+          "unit": "GBP million",
+          "value": "6343.316"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[2].metrics[6]"
+          },
+          "metric": "impairment_loss_allowance",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported closing ECL stock at 31 December 2022, positive allowance magnitude",
+          "unit": "GBP million",
+          "value": "276.257"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[3].metrics[0]"
+          },
+          "metric": "commitments_to_lend",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported off-balance-sheet commitment exposure at 31 December 2022; not drawn principal",
+          "unit": "GBP million",
+          "value": "22056.066"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[3].metrics[1]"
+          },
+          "metric": "maximum_credit_risk_exposure",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported maximum exposure at 31 December 2022; net customer loans plus off-balance commitments",
+          "unit": "GBP million",
+          "value": "28123.125"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2022-dividend",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[4].metrics[0]"
+          },
+          "metric": "dividends_paid",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2022-01-01/2022-12-31",
+          "basis": "Reported annual shareholder distributions paid, positive magnitude; cash payment not approval date",
+          "unit": "GBP million",
+          "value": "0"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[0]"
+          },
+          "metric": "interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "699.364"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[1]"
+          },
+          "metric": "interest_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-209.777"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[2]"
+          },
+          "metric": "fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "49.611"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[3]"
+          },
+          "metric": "fee_and_commission_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-30.412"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[4]"
+          },
+          "metric": "net_fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "19.199"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[5]"
+          },
+          "metric": "other_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "2.179"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[6]"
+          },
+          "metric": "other_operating_expenses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-115.078"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[7]"
+          },
+          "metric": "tax_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-47.874"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[8]"
+          },
+          "metric": "profit_for_year",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "152.273"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[9]"
+          },
+          "metric": "profit_from_continuing_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "152.39"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[10]"
+          },
+          "metric": "loss_from_discontinued_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-0.117"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[11]"
+          },
+          "metric": "regulatory_provision_charge",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-6.326"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[5].metrics[12]"
+          },
+          "metric": "impairment_reversal_on_subsidiary_investment",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "0.131"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[6].metrics[0]"
+          },
+          "metric": "net_interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "489.587"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[6].metrics[1]"
+          },
+          "metric": "loan_impairment_losses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-189.428"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[6].metrics[2]"
+          },
+          "metric": "profit_before_tax",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "200.264"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7].metrics[0]"
+          },
+          "metric": "total_assets",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2023",
+          "unit": "GBP million",
+          "value": "6403.591"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7].metrics[1]"
+          },
+          "metric": "total_liabilities",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2023",
+          "unit": "GBP million",
+          "value": "6071.274"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7].metrics[2]"
+          },
+          "metric": "total_equity",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2023",
+          "unit": "GBP million",
+          "value": "332.317"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7].metrics[3]"
+          },
+          "metric": "net_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2023",
+          "unit": "GBP million",
+          "value": "6073.381"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7].metrics[4]"
+          },
+          "metric": "cash_and_cash_equivalents",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2023",
+          "unit": "GBP million",
+          "value": "41.057"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[7].metrics[5]"
+          },
+          "metric": "borrowed_funds",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2023",
+          "unit": "GBP million",
+          "value": "5877.676"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[8].metrics[0]"
+          },
+          "metric": "stage_1_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2023",
+          "unit": "GBP million",
+          "value": "5133.07"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[8].metrics[1]"
+          },
+          "metric": "stage_2_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2023",
+          "unit": "GBP million",
+          "value": "1099.452"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[8].metrics[2]"
+          },
+          "metric": "stage_3_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2023",
+          "unit": "GBP million",
+          "value": "125.217"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[8].metrics[3]"
+          },
+          "metric": "customer_loan_write_offs",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "-205.132"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[8].metrics[4]"
+          },
+          "metric": "customer_loan_write_off_recoveries",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "38.128"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[9].metrics[0]"
+          },
+          "metric": "gross_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2023",
+          "unit": "GBP million",
+          "value": "6357.739"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-credit-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[9].metrics[1]"
+          },
+          "metric": "impairment_loss_allowance",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported closing ECL stock at 31 December 2023, positive allowance magnitude",
+          "unit": "GBP million",
+          "value": "284.358"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[10].metrics[0]"
+          },
+          "metric": "commitments_to_lend",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported off-balance-sheet commitment exposure at 31 December 2023; not drawn principal",
+          "unit": "GBP million",
+          "value": "21190.189"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[10].metrics[1]"
+          },
+          "metric": "maximum_credit_risk_exposure",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported maximum exposure at 31 December 2023; net customer loans plus off-balance commitments",
+          "unit": "GBP million",
+          "value": "27263.57"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2023-dividend",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[11].metrics[0]"
+          },
+          "metric": "dividends_paid",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Reported annual shareholder distributions paid, positive magnitude; cash payment not approval date",
+          "unit": "GBP million",
+          "value": "490"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[0]"
+          },
+          "metric": "interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "713.363"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[1]"
+          },
+          "metric": "interest_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-256.466"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[2]"
+          },
+          "metric": "fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "51.811"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[3]"
+          },
+          "metric": "fee_and_commission_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-29.37"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[4]"
+          },
+          "metric": "net_fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "22.441"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[5]"
+          },
+          "metric": "other_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "2.154"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[6]"
+          },
+          "metric": "other_operating_expenses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-109.073"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[7]"
+          },
+          "metric": "tax_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-65.613"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[8]"
+          },
+          "metric": "profit_for_year",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "196.892"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[9]"
+          },
+          "metric": "profit_from_continuing_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "196.914"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[10]"
+          },
+          "metric": "loss_from_discontinued_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-0.022"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[11]"
+          },
+          "metric": "regulatory_provision_charge",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-0.324"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[12].metrics[12]"
+          },
+          "metric": "impairment_reversal_on_subsidiary_investment",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "0.086"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[13].metrics[0]"
+          },
+          "metric": "net_interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "456.897"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[13].metrics[1]"
+          },
+          "metric": "loan_impairment_losses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-109.654"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[13].metrics[2]"
+          },
+          "metric": "profit_before_tax",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "262.527"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[14].metrics[0]"
+          },
+          "metric": "total_assets",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2024",
+          "unit": "GBP million",
+          "value": "6127.984"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[14].metrics[1]"
+          },
+          "metric": "total_liabilities",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2024",
+          "unit": "GBP million",
+          "value": "5692.375"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[14].metrics[2]"
+          },
+          "metric": "total_equity",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2024",
+          "unit": "GBP million",
+          "value": "435.609"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[14].metrics[3]"
+          },
+          "metric": "net_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2024",
+          "unit": "GBP million",
+          "value": "5798.723"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[14].metrics[4]"
+          },
+          "metric": "cash_and_cash_equivalents",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2024",
+          "unit": "GBP million",
+          "value": "39.808"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-funding-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[15].metrics[0]"
+          },
+          "metric": "borrowed_funds",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2024",
+          "unit": "GBP million",
+          "value": "5543.054"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[16].metrics[0]"
+          },
+          "metric": "stage_1_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2024",
+          "unit": "GBP million",
+          "value": "5112.38"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[16].metrics[1]"
+          },
+          "metric": "stage_2_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2024",
+          "unit": "GBP million",
+          "value": "795.616"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[16].metrics[2]"
+          },
+          "metric": "stage_3_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2024",
+          "unit": "GBP million",
+          "value": "113.901"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[16].metrics[3]"
+          },
+          "metric": "customer_loan_write_offs",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "-227.546"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[16].metrics[4]"
+          },
+          "metric": "customer_loan_write_off_recoveries",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "56.578"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[17].metrics[0]"
+          },
+          "metric": "gross_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2024",
+          "unit": "GBP million",
+          "value": "6021.897"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-credit-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[17].metrics[1]"
+          },
+          "metric": "impairment_loss_allowance",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported closing ECL stock at 31 December 2024, positive allowance magnitude",
+          "unit": "GBP million",
+          "value": "223.174"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[18].metrics[0]"
+          },
+          "metric": "commitments_to_lend",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported off-balance-sheet commitment exposure at 31 December 2024; not drawn principal",
+          "unit": "GBP million",
+          "value": "20304.843"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[18].metrics[1]"
+          },
+          "metric": "maximum_credit_risk_exposure",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported maximum exposure at 31 December 2024; net customer loans plus off-balance commitments",
+          "unit": "GBP million",
+          "value": "26103.566"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2024-dividend",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[19].metrics[0]"
+          },
+          "metric": "dividends_paid",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Reported annual shareholder distributions paid, positive magnitude; cash payment not approval date",
+          "unit": "GBP million",
+          "value": "93.6"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[0]"
+          },
+          "metric": "interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "665.949"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[1]"
+          },
+          "metric": "interest_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-246.269"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[2]"
+          },
+          "metric": "fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "54.518"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[3]"
+          },
+          "metric": "fee_and_commission_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-32.419"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[4]"
+          },
+          "metric": "net_fee_and_commission_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "22.099"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[5]"
+          },
+          "metric": "other_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "2.457"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[6]"
+          },
+          "metric": "other_operating_expenses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-88.249"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[7]"
+          },
+          "metric": "tax_expense",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-46.933"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[8]"
+          },
+          "metric": "profit_for_year",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "139.574"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[9]"
+          },
+          "metric": "profit_from_continuing_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "139.583"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[10]"
+          },
+          "metric": "loss_from_discontinued_operations",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-0.009"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[11]"
+          },
+          "metric": "regulatory_provision_charge",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "0"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[20].metrics[12]"
+          },
+          "metric": "impairment_reversal_on_subsidiary_investment",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "0"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[21].metrics[0]"
+          },
+          "metric": "net_interest_income",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "419.68"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[21].metrics[1]"
+          },
+          "metric": "loan_impairment_losses",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "-169.471"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-flow-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[21].metrics[2]"
+          },
+          "metric": "profit_before_tax",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual income statement amount, signed as disclosed",
+          "unit": "GBP million",
+          "value": "186.516"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[22].metrics[0]"
+          },
+          "metric": "total_assets",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2025",
+          "unit": "GBP million",
+          "value": "6472.854"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[22].metrics[1]"
+          },
+          "metric": "total_liabilities",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2025",
+          "unit": "GBP million",
+          "value": "6269.671"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[22].metrics[2]"
+          },
+          "metric": "total_equity",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2025",
+          "unit": "GBP million",
+          "value": "203.183"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[22].metrics[3]"
+          },
+          "metric": "net_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2025",
+          "unit": "GBP million",
+          "value": "6219.743"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-balance",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[22].metrics[4]"
+          },
+          "metric": "cash_and_cash_equivalents",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2025",
+          "unit": "GBP million",
+          "value": "41.288"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-funding-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[23].metrics[0]"
+          },
+          "metric": "borrowed_funds",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end carrying amount at 31 December 2025",
+          "unit": "GBP million",
+          "value": "6148.04"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[24].metrics[0]"
+          },
+          "metric": "stage_1_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2025",
+          "unit": "GBP million",
+          "value": "5606.153"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[24].metrics[1]"
+          },
+          "metric": "stage_2_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2025",
+          "unit": "GBP million",
+          "value": "735.935"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[24].metrics[2]"
+          },
+          "metric": "stage_3_gross_customer_loans",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2025",
+          "unit": "GBP million",
+          "value": "112.135"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[24].metrics[3]"
+          },
+          "metric": "customer_loan_write_offs",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "-210.155"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[24].metrics[4]"
+          },
+          "metric": "customer_loan_write_off_recoveries",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported signed annual IFRS loan movement; not impairment P&L charge",
+          "unit": "GBP million",
+          "value": "55.906"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[25].metrics[0]"
+          },
+          "metric": "gross_loans_and_advances_to_customers",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported year-end gross principal balance at 31 December 2025",
+          "unit": "GBP million",
+          "value": "6454.223"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-credit-reval",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[25].metrics[1]"
+          },
+          "metric": "impairment_loss_allowance",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported closing ECL stock at 31 December 2025, positive allowance magnitude",
+          "unit": "GBP million",
+          "value": "234.48"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[26].metrics[0]"
+          },
+          "metric": "commitments_to_lend",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported off-balance-sheet commitment exposure at 31 December 2025; not drawn principal",
+          "unit": "GBP million",
+          "value": "18774.009"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-exposure",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[26].metrics[1]"
+          },
+          "metric": "maximum_credit_risk_exposure",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported maximum exposure at 31 December 2025; net customer loans plus off-balance commitments",
+          "unit": "GBP million",
+          "value": "24993.752"
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-2025-dividend",
+          "metric_pointer": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-observations.json",
+            "json_pointer": "$.records[27].metrics[0]"
+          },
+          "metric": "dividends_paid",
+          "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Reported annual shareholder distributions paid, positive magnitude; cash payment not approval date",
+          "unit": "GBP million",
+          "value": "372"
+        }
+      ],
+      "context": [
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C01",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[0]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Strategic report printed pp1–2/PDF pp2–3; notes 16, 26, 31 printed pp26,31,38/PDF pp27,32,39"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F01",
+            "R74-LBG-F02",
+            "R74-LBG-F03",
+            "R74-LBG-F04",
+            "R74-LBG-F08",
+            "R74-LBG-F10",
+            "R74-LBG-P01",
+            "R74-LBG-M01",
+            "R74-LBG-M02"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C02",
+          "kind": "analysis",
+          "classification": "analysis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[1]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P03"
+          ],
+          "group_ids": [
+            "R98-LBG-2022-flow",
+            "R98-LBG-2023-flow",
+            "R98-LBG-2024-flow",
+            "R98-LBG-2025-flow",
+            "R98-LBG-2023-flow-reval",
+            "R98-LBG-2024-flow-reval",
+            "R98-LBG-2025-flow-reval",
+            "R98-LBG-2022-balance",
+            "R98-LBG-2023-balance",
+            "R98-LBG-2024-balance",
+            "R98-LBG-2025-balance",
+            "R98-LBG-2022-credit",
+            "R98-LBG-2023-credit",
+            "R98-LBG-2024-credit",
+            "R98-LBG-2025-credit",
+            "R98-LBG-2023-credit-reval",
+            "R98-LBG-2024-credit-reval",
+            "R98-LBG-2025-credit-reval",
+            "R98-LBG-2022-dividend",
+            "R98-LBG-2023-dividend",
+            "R98-LBG-2024-dividend",
+            "R98-LBG-2025-dividend"
+          ]
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C03",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[2]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Note 27.1 Credit concentration and maximum exposure, printed p38/PDF p39"
+            },
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34"
+            },
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F04",
+            "R74-LBG-F11",
+            "R74-LBG-F12",
+            "R74-LBG-F21",
+            "R74-LBG-P04",
+            "R74-LBG-M03"
+          ],
+          "group_ids": [
+            "R98-LBG-2022-exposure",
+            "R98-LBG-2023-exposure",
+            "R98-LBG-2024-exposure",
+            "R98-LBG-2025-exposure",
+            "R98-LBG-2022-credit",
+            "R98-LBG-2023-credit",
+            "R98-LBG-2024-credit",
+            "R98-LBG-2025-credit"
+          ]
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C04",
+          "kind": "analysis",
+          "classification": "analysis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[3]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p37/PDF p38"
+            },
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p36/PDF p37"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F08",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-M20",
+            "R74-LBG-P02",
+            "R74-LBG-P05"
+          ],
+          "group_ids": [
+            "R98-LBG-2024-funding-reval",
+            "R98-LBG-2025-funding-reval",
+            "R98-LBG-2022-balance",
+            "R98-LBG-2023-balance",
+            "R98-LBG-2024-balance",
+            "R98-LBG-2025-balance"
+          ]
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C05",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[4]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S22",
+              "location": "Note 15.2 Securitisation transactions, printed p29/PDF p30; Note 1 accounting policy"
+            },
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 15.2 Securitisation transactions, printed p25/PDF p26; Note 1 accounting policy"
+            },
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 15.2 Securitisation transactions, printed p26/PDF p27; Note 1.15 accounting policy printed p16/PDF p17"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F02",
+            "R74-LBG-F08",
+            "R74-LBG-F18",
+            "R74-LBG-F19",
+            "R74-LBG-F20",
+            "R74-LBG-F29",
+            "R74-LBG-F30",
+            "R74-LBG-F31",
+            "R74-LBG-P02",
+            "R74-LBG-P05",
+            "R74-LBG-M02",
+            "R74-LBG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C06",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[5]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 26 Related party transactions printed p31/PDF p32, table and accompanying narrative"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F06",
+            "R74-LBG-F08",
+            "R74-LBG-F18",
+            "R74-LBG-F19",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M20",
+            "R74-LBG-P02",
+            "R74-LBG-P05"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C07",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[6]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S23",
+              "location": "Note 8 Staff costs printed p22/PDF p23; Note 18 Intangible assets printed pp27–28/PDF pp28–29"
+            },
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Notes 8,18,26 printed pp22,27–28,31/PDF pp23,28–29,32; Directors report printed p4/PDF p5"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F13",
+            "R74-LBG-F14",
+            "R74-LBG-F18",
+            "R74-LBG-F19",
+            "R74-LBG-F21",
+            "R74-LBG-F22",
+            "R74-LBG-M03",
+            "R74-LBG-M04",
+            "R74-LBG-M20",
+            "R74-LBG-P05",
+            "R74-LBG-P06"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C08",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[7]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-LBG-S25",
+              "location": "Note 27.3 Interest rate risk sensitivity, printed p36/PDF p37 (FY25/FY24)"
+            }
+          ],
+          "requirement_ids": [
+            "R74-LBG-F21",
+            "R74-LBG-F23",
+            "R74-LBG-F24",
+            "R74-LBG-M06",
+            "R74-LBG-M13",
+            "R74-LBG-M14",
+            "R74-LBG-P02",
+            "R74-LBG-P06"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C09",
+          "kind": "presentation",
+          "classification": "recommendation",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[8]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "R74-LBG-F01",
+            "R74-LBG-F02",
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F08",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M20",
+            "R74-LBG-P01",
+            "R74-LBG-P02",
+            "R74-LBG-P03",
+            "R74-LBG-P05"
+          ],
+          "group_ids": [
+            "R98-LBG-2022-flow",
+            "R98-LBG-2023-flow",
+            "R98-LBG-2024-flow",
+            "R98-LBG-2025-flow",
+            "R98-LBG-2023-flow-reval",
+            "R98-LBG-2024-flow-reval",
+            "R98-LBG-2025-flow-reval",
+            "R98-LBG-2022-balance",
+            "R98-LBG-2023-balance",
+            "R98-LBG-2024-balance",
+            "R98-LBG-2025-balance",
+            "R98-LBG-2022-credit",
+            "R98-LBG-2023-credit",
+            "R98-LBG-2024-credit",
+            "R98-LBG-2025-credit",
+            "R98-LBG-2023-credit-reval",
+            "R98-LBG-2024-credit-reval",
+            "R98-LBG-2025-credit-reval",
+            "R98-LBG-2022-exposure",
+            "R98-LBG-2023-exposure",
+            "R98-LBG-2024-exposure",
+            "R98-LBG-2025-exposure",
+            "R98-LBG-2022-dividend",
+            "R98-LBG-2023-dividend",
+            "R98-LBG-2024-dividend",
+            "R98-LBG-2025-dividend",
+            "R98-LBG-2024-funding-reval",
+            "R98-LBG-2025-funding-reval"
+          ]
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C10",
+          "kind": "industry_aggregation",
+          "classification": "industry synthesis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[9]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "R74-LBG-F01",
+            "R74-LBG-F02",
+            "R74-LBG-F03",
+            "R74-LBG-F08",
+            "R74-LBG-F29",
+            "R74-LBG-M02",
+            "R74-LBG-M05",
+            "R74-LBG-P01",
+            "R74-LBG-P07"
+          ],
+          "group_ids": [
+            "R98-LBG-2022-balance",
+            "R98-LBG-2023-balance",
+            "R98-LBG-2024-balance",
+            "R98-LBG-2025-balance",
+            "R98-LBG-2022-exposure",
+            "R98-LBG-2023-exposure",
+            "R98-LBG-2024-exposure",
+            "R98-LBG-2025-exposure"
+          ]
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C11",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[10]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "R74-LBG-F01",
+            "R74-LBG-F02",
+            "R74-LBG-F06",
+            "R74-LBG-F13",
+            "R74-LBG-F18",
+            "R74-LBG-F19",
+            "R74-LBG-F22",
+            "R74-LBG-F30",
+            "R74-LBG-F31",
+            "R74-LBG-P01",
+            "R74-LBG-P02",
+            "R74-LBG-P05",
+            "R74-LBG-P06"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "LBG",
+          "id": "R98-LBG-C12",
+          "kind": "recommendation",
+          "classification": "recommendation",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+            "json_pointer": "$.context_items[11]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "R74-LBG-F05",
+            "R74-LBG-F06",
+            "R74-LBG-F08",
+            "R74-LBG-F21",
+            "R74-LBG-M05",
+            "R74-LBG-M13",
+            "R74-LBG-P02",
+            "R74-LBG-P03",
+            "R74-LBG-P05"
+          ],
+          "group_ids": [
+            "R98-LBG-2022-flow",
+            "R98-LBG-2023-flow",
+            "R98-LBG-2024-flow",
+            "R98-LBG-2025-flow",
+            "R98-LBG-2023-flow-reval",
+            "R98-LBG-2024-flow-reval",
+            "R98-LBG-2025-flow-reval",
+            "R98-LBG-2022-balance",
+            "R98-LBG-2023-balance",
+            "R98-LBG-2024-balance",
+            "R98-LBG-2025-balance",
+            "R98-LBG-2022-credit",
+            "R98-LBG-2023-credit",
+            "R98-LBG-2024-credit",
+            "R98-LBG-2025-credit",
+            "R98-LBG-2023-credit-reval",
+            "R98-LBG-2024-credit-reval",
+            "R98-LBG-2025-credit-reval",
+            "R98-LBG-2024-funding-reval",
+            "R98-LBG-2025-funding-reval",
+            "R98-LBG-2022-exposure",
+            "R98-LBG-2023-exposure",
+            "R98-LBG-2024-exposure",
+            "R98-LBG-2025-exposure",
+            "R98-LBG-2022-dividend",
+            "R98-LBG-2023-dividend",
+            "R98-LBG-2024-dividend",
+            "R98-LBG-2025-dividend"
+          ]
+        }
+      ],
+      "remaining": "Resolve separate group/legal accounting scope, FY24/25 comparative and latest subsidiary interim, Wilmington receivables/funding hierarchy and restatements, ledger and legal vehicle binding, actual external suppliers and customer service outcome; retain §5 public deep-link hold. Independent review, Source and model acceptance."
+    },
+    "NWG": {
+      "groups": [],
+      "metrics": [],
+      "context": [
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C01",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[0]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-PSC",
+              "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F22",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-M02",
+            "R74-NWG-M03",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C02",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[1]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-TDSNOM",
+              "location": "Persons with significant control: active NWTDS entry; ceased RBS plc entry"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-M02",
+            "R74-NWG-M03"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C03",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[2]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-BOBNOM",
+              "location": "Persons with significant control: active NWTDS entry; ceased NatWest Markets plc and RBS plc entries"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-M02",
+            "R74-NWG-M03"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C04",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[3]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-ANWTDS",
+              "location": "Persons with significant control: active NWTDS entry; ceased Societe Generale entry"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P05",
+            "R74-NWG-M02",
+            "R74-NWG-M03",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C05",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[4]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-WGCT",
+              "location": "Persons with significant control: active NWTDS entry; ceased RBS plc and NW Markets plc entries"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-M02",
+            "R74-NWG-M03"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C06",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[5]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-LGPUT",
+              "location": "Persons with significant control: active NWTDS entry; ceased HSBC Bank plc and National Westminster Bank plc entries"
+            },
+            {
+              "source_id": "R98-NWG-S-LGOVER",
+              "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-M02",
+            "R74-NWG-M03"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C07",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[6]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-LIF1",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F03",
+            "R74-NWG-F04",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F11",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P05",
+            "R74-NWG-M02",
+            "R74-NWG-M03",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C08",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[7]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-LIF2",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F03",
+            "R74-NWG-F04",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F11",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P05",
+            "R74-NWG-M02",
+            "R74-NWG-M03",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C09",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[8]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-FILE",
+              "location": "Company results: PSC02 and PSC07 dated 13 May 2026; PSC05 filed 18 Jun 2026"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F22",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P07",
+            "R74-NWG-M03",
+            "R74-NWG-M19",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C10",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[9]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-FILE",
+              "location": "Company results: SH19, SH20, CAP-SS and RESOLUTIONS dated 19 Dec 2025"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F05",
+            "R74-NWG-F06",
+            "R74-NWG-F21",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P02",
+            "R74-NWG-P03",
+            "R74-NWG-M05",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C11",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[10]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-FILE",
+              "location": "Company results: AP01/TM01 dated 2 Dec 2026 and TM01 dated 12 Oct 2026"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F13",
+            "R74-NWG-F22",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P07",
+            "R74-NWG-M03",
+            "R74-NWG-M19"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C12",
+          "kind": "analysis",
+          "classification": "analysis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[11]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-PSC",
+              "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+            },
+            {
+              "source_id": "R98-NWG-S-TDSNOM",
+              "location": "Persons with significant control: active NWTDS entry; ceased RBS plc entry"
+            },
+            {
+              "source_id": "R98-NWG-S-BOBNOM",
+              "location": "Persons with significant control: active NWTDS entry; ceased NatWest Markets plc and RBS plc entries"
+            },
+            {
+              "source_id": "R98-NWG-S-ANWTDS",
+              "location": "Persons with significant control: active NWTDS entry; ceased Societe Generale entry"
+            },
+            {
+              "source_id": "R98-NWG-S-WGCT",
+              "location": "Persons with significant control: active NWTDS entry; ceased RBS plc and NW Markets plc entries"
+            },
+            {
+              "source_id": "R98-NWG-S-LGPUT",
+              "location": "Persons with significant control: active NWTDS entry; ceased HSBC Bank plc and National Westminster Bank plc entries"
+            },
+            {
+              "source_id": "R98-NWG-S-LIF1",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+            },
+            {
+              "source_id": "R98-NWG-S-LIF2",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F11",
+            "R74-NWG-F21",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P05",
+            "R74-NWG-M01",
+            "R74-NWG-M02",
+            "R74-NWG-M03",
+            "R74-NWG-M13",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C13",
+          "kind": "recommendation",
+          "classification": "recommendation",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[12]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-FILE",
+              "location": "Company results: rows 2 Dec 2026 AP01/TM01; 12 Oct 2026 TM01; 18 Jun 2026 PSC05; 13 May 2026 PSC02/PSC07; 19 Dec 2025 SH20/SH19/CAP-SS/RESOLUTIONS"
+            },
+            {
+              "source_id": "R98-NWG-S-PSC",
+              "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F05",
+            "R74-NWG-F06",
+            "R74-NWG-F18",
+            "R74-NWG-F19",
+            "R74-NWG-F21",
+            "R74-NWG-F22",
+            "R74-NWG-P01",
+            "R74-NWG-P02",
+            "R74-NWG-P03",
+            "R74-NWG-P05",
+            "R74-NWG-M05",
+            "R74-NWG-M13",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C14",
+          "kind": "presentation",
+          "classification": "recommendation",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[13]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-PSC",
+              "location": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry"
+            },
+            {
+              "source_id": "R98-NWG-S-FILE",
+              "location": "Company results: rows 2 Dec 2026 AP01/TM01; 12 Oct 2026 TM01; 18 Jun 2026 PSC05; 13 May 2026 PSC02/PSC07; 19 Dec 2025 SH20/SH19/CAP-SS/RESOLUTIONS"
+            },
+            {
+              "source_id": "R98-NWG-S-LIF1",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+            },
+            {
+              "source_id": "R98-NWG-S-LIF2",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+            },
+            {
+              "source_id": "R98-NWG-S-LGOVER",
+              "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F22",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-P05",
+            "R74-NWG-M02",
+            "R74-NWG-M03",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C15",
+          "kind": "industry_aggregation",
+          "classification": "industry synthesis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[14]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-LGOVER",
+              "location": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names"
+            },
+            {
+              "source_id": "R98-NWG-S-LIF1",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements"
+            },
+            {
+              "source_id": "R98-NWG-S-LIF2",
+              "location": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F02",
+            "R74-NWG-F03",
+            "R74-NWG-F05",
+            "R74-NWG-F06",
+            "R74-NWG-F08",
+            "R74-NWG-F29",
+            "R74-NWG-P01",
+            "R74-NWG-P05",
+            "R74-NWG-M02",
+            "R74-NWG-M05",
+            "R74-NWG-M08",
+            "R74-NWG-M09"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C16",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[15]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "R74-NWG-F04",
+            "R74-NWG-F05",
+            "R74-NWG-F06",
+            "R74-NWG-F08",
+            "R74-NWG-F10",
+            "R74-NWG-F12",
+            "R74-NWG-F18",
+            "R74-NWG-F19",
+            "R74-NWG-F20",
+            "R74-NWG-F21",
+            "R74-NWG-F25",
+            "R74-NWG-F26",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-F31",
+            "R74-NWG-P05",
+            "R74-NWG-P06",
+            "R74-NWG-M02",
+            "R74-NWG-M05",
+            "R74-NWG-M13",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "NWG",
+          "id": "R98-NWG-C17",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+            "json_pointer": "$.context_items[16]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-NWG-S-POLICY",
+              "location": "Service information: Disclaimer; Company search and disqualified directors search; Company information supplied by Companies House; Company accounts; Acceptable use of Companies House searchable databases; Terms and conditions (Find and update company information service); footer"
+            }
+          ],
+          "requirement_ids": [
+            "R74-NWG-F01",
+            "R74-NWG-F02",
+            "R74-NWG-F21",
+            "R74-NWG-F22",
+            "R74-NWG-F29",
+            "R74-NWG-F30",
+            "R74-NWG-P01",
+            "R74-NWG-M13",
+            "R74-NWG-M20"
+          ],
+          "group_ids": []
+        }
+      ],
+      "remaining": "Resolve exact NWTDS and contract/depositary/custody roles and actual appointment/migration/current state; independent source rights and legal identity, economics and comparable three annual periods and interim, exact customer/fee vs recognised income, named dependency/control/outcome evidence."
+    },
+    "UKB": {
+      "groups": [],
+      "metrics": [],
+      "context": [
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C01",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[0]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202223P",
+              "location": "Published; Documents: original report PDF"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202324P",
+              "location": "Published; Documents: original report PDF"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202425P",
+              "location": "Published; Documents: original report PDF"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202526P",
+              "location": "Published; Documents: original report PDF"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-06",
+            "UKB-22",
+            "UKB-23"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C02",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[1]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp8–10 paras 1.1–1.15 incl fn1; pp16–17 para2.12; p21 para2.33; p24 para2.42"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-01",
+            "UKB-02",
+            "UKB-07",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-15",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C03",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[2]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp15–16 Tables 2.A/B and fn3"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-12",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C04",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[3]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202425D",
+              "location": "pp13–14 Table 2.A total applications rejected FY24/25"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp15–16 para2.10, Table 2.A FY24/25 comparator"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-06",
+            "UKB-12",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C05",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[4]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp16–19 paras2.12–2.22 and Tables 2.C/D including footnotes"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-12",
+            "UKB-17",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C06",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[5]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp21–22 Table 2.G fn9; p21 paras2.33–2.34"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202223D",
+              "location": "pp25–26 paras2.39–2.40 and Table 2.A"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-14",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C07",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[6]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp22–24 paras2.35–2.41 and Table 2.H"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-15"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C08",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[7]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202324D",
+              "location": "HMRC risk assessment table 2.I pp21–22 FY23/24 proportions"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202425D",
+              "location": "HMRC risk assessment table 2.I pp21–22 FY24/25 proportions"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "p24 Table 2.I footnote 10"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-06",
+            "UKB-09",
+            "UKB-12",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C09",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[8]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp31–33 paras3.6–3.11, Table 3.A"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-14",
+            "UKB-17",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C10",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[9]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202324D",
+              "location": "pp30–32 para3.7 and Table3.A FY23/24 expenditure, original GBP45m"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202425D",
+              "location": "ch3 Table3.A comparator FY23/24"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "p32 Table3.A comparator FY23/24"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-05",
+            "UKB-06",
+            "UKB-09",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C11",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[10]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp33–35 paras3.12–3.16, Tables3.B/C"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-17",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C12",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[11]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202425D",
+              "location": "p37 Table 3.D footnote3: change in compliance assessment denominator; FY23/24 and FY24/25 figures"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "p33 para3.14 (small sample) and pp34–35 Table3.C"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-06",
+            "UKB-12",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C13",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[12]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp42–43 Table 3.I HMRC supervision activity including footnotes"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-17",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C14",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[13]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp45,50–54 para3.36 and Tables3.N/O; Annex A"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-14",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C15",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[14]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "p45 para3.36; pp52–54 Table3.O, footnotes23–27"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-05",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-14",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C16",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[15]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp57–61 paras4.5–4.10 and Tables4.B/D"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-09",
+            "UKB-12",
+            "UKB-15",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C17",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[16]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202223D",
+              "location": "pp47–48 Tables3.A/B original FY22/23 enforcement"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202324D",
+              "location": "p51 Table4.D FCA FY22/23 comparator"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202425D",
+              "location": "p63 Table4.D FCA FY22/23 comparator"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-05",
+            "UKB-06",
+            "UKB-12",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C18",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[17]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-REFORM2025",
+              "location": "Government response: preferred reform model, October 2025"
+            },
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp9–10 paras1.8–1.15 and footnote2"
+            },
+            {
+              "source_id": "R98-UKB-S-REFORM2026P",
+              "location": "Last updated: 18 June 2026 — consultation outcome added"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-07",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-15",
+            "UKB-16",
+            "UKB-19",
+            "UKB-21",
+            "UKB-22"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C19",
+          "kind": "fact_requiring_other_route",
+          "classification": "reported fact",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[18]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-REFORM2026",
+              "location": "Consultation original registration, supervisory duties, funding and transition proposals; historical status"
+            },
+            {
+              "source_id": "R98-UKB-S-REFORM2026OUT",
+              "location": "pp6–9 ch2 policy decisions; ch9 para9.5; ch10 paras10.12–10.15; ch11 paras11.1–11.8"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-05",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-15",
+            "UKB-16",
+            "UKB-17",
+            "UKB-19",
+            "UKB-20",
+            "UKB-21"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C20",
+          "kind": "industry_aggregation",
+          "classification": "industry synthesis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[19]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp8–10 remit; pp16–24 tables of supervisor applications/population; pp31–33,52–54 resources"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-01",
+            "UKB-02",
+            "UKB-03",
+            "UKB-05",
+            "UKB-07",
+            "UKB-08",
+            "UKB-09",
+            "UKB-10",
+            "UKB-11",
+            "UKB-12",
+            "UKB-13",
+            "UKB-14",
+            "UKB-18",
+            "UKB-24"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C21",
+          "kind": "analysis",
+          "classification": "analysis",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[20]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "pp21–24,31–35,45–54 and 9–10 supervisory/transition mechanisms"
+            },
+            {
+              "source_id": "R98-UKB-S-REFORM2026OUT",
+              "location": "ch2, ch6, ch9–11 policy state"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-14",
+            "UKB-15",
+            "UKB-16",
+            "UKB-17",
+            "UKB-18",
+            "UKB-19",
+            "UKB-21"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C22",
+          "kind": "presentation",
+          "classification": "recommendation",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[21]"
+          },
+          "source_refs": [
+            {
+              "source_id": "R98-UKB-S-HMT202526D",
+              "location": "Table2.G fn9; Table3.A; Table3.O; paras1.8–1.15"
+            },
+            {
+              "source_id": "R98-UKB-S-REFORM2026OUT",
+              "location": "ch2; ch9–11 policy response"
+            }
+          ],
+          "requirement_ids": [
+            "UKB-03",
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-07",
+            "UKB-09",
+            "UKB-11",
+            "UKB-12",
+            "UKB-15",
+            "UKB-17",
+            "UKB-18",
+            "UKB-19",
+            "UKB-21",
+            "UKB-22",
+            "UKB-23"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C23",
+          "kind": "exception",
+          "classification": "exception",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[22]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "UKB-03",
+            "UKB-04",
+            "UKB-06",
+            "UKB-08",
+            "UKB-10",
+            "UKB-13",
+            "UKB-14",
+            "UKB-17",
+            "UKB-18",
+            "UKB-20",
+            "UKB-22",
+            "UKB-24"
+          ],
+          "group_ids": []
+        },
+        {
+          "strand": "UKB",
+          "id": "R98-UKB-C24",
+          "kind": "recommendation",
+          "classification": "recommendation",
+          "record": {
+            "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+            "json_pointer": "$.context_items[23]"
+          },
+          "source_refs": [],
+          "requirement_ids": [
+            "UKB-01",
+            "UKB-02",
+            "UKB-03",
+            "UKB-04",
+            "UKB-05",
+            "UKB-06",
+            "UKB-07",
+            "UKB-08",
+            "UKB-09",
+            "UKB-10",
+            "UKB-11",
+            "UKB-12",
+            "UKB-13",
+            "UKB-14",
+            "UKB-15",
+            "UKB-16",
+            "UKB-17",
+            "UKB-18",
+            "UKB-19",
+            "UKB-20",
+            "UKB-21",
+            "UKB-22",
+            "UKB-23",
+            "UKB-24"
+          ],
+          "group_ids": []
+        }
+      ],
+      "remaining": "Reconcile official SIC K activities, role-level population and exclusions, geography/value chain overlap and actual production/intermediate consumption vs administrative balance, provisions or transactions; compare annual/most recent interim on same scope, maintain MoG and ONS workbook holds. No inferred GVA."
+    }
+  },
+  "qualification": "Three comparable annual periods plus latest applicable interim planning floor. Distinct scopes/stock vs flow, statutory vs underlying, currency, reporting change, account/custody/guarantee value vs revenue. No assumed completed series or historic claim recertification."
+}

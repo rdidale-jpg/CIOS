@@ -1,0 +1,1634 @@
+{
+  "run_index": 98,
+  "wave": 7,
+  "slot_local": "2027-01-01T06:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "369c107328d929f87b54e06462b434cf61c15a22",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible operation expansion, canonical/model/served change, certification, integration, release or deployment.",
+  "sources": [
+    {
+      "source_id": "R98-LBG-S22",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2022/full-year/2022-mbna-annual-report.pdf",
+      "sha256": "d2c243223820e79706c1fc415d090ff39b5c7c1999ba93f79031d5657f26f65e",
+      "publisher": "MBNA Limited, hosted by Lloyds Banking Group",
+      "title": "MBNA Limited Annual Report and Accounts, year ended 31 December 2022",
+      "document_date": "2023-06-15",
+      "document_date_basis": "Signed board approval / financial statements date, not website posting date",
+      "reporting_period": "2022-01-01/2022-12-31",
+      "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+      "locators": [
+        "Statement of comprehensive income, printed p9 / PDF p10 (FY22 current column)",
+        "Balance sheet, printed p10 / PDF p11 (FY22 current column)",
+        "Note 15.1 Loans and advances to customers, printed p28 / PDF p29 (FY22 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p38 / PDF p39 (31 December 2022)",
+        "Cash flow statement, printed p12/PDF p13; Note 11 printed p26/PDF p27 (FY22 nil cash paid, declared amount paid in FY23) (FY22 dividends paid)",
+        "Note 27.1 Credit concentration and maximum exposure, printed p38/PDF p39",
+        "Note 15.2 Securitisation transactions, printed p29/PDF p30; Note 1 accounting policy"
+      ],
+      "retrieval_date": "2027-01-01",
+      "raw_original_filename": "raw/mbna2022.pdf",
+      "bytes": 310670,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "status": "candidate_not_admitted",
+      "operation": "Research of clean public issuer original; proposed exact LINK evidence only, subject to independent Source-owner approval",
+      "rights": "Origin publicly accessible without login or signed query; public reading does not confer reuse, publication, licensing or Source eligibility. No raw source published.",
+      "lifecycle": "Current issuer-delivered revision retrieved; no Source-owner approved lifecycle, withdrawal or expiry verified. Do not infer validity merely from retrieval.",
+      "disposition": "new exact original candidate, subject to cumulative novelty check",
+      "limitations": "Historic signed issuer accounts; do not infer currentness, Group consolidated or UK GVA values.",
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": []
+      },
+      "strand": "LBG",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-LBG-S23",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2023/q4/2023-mbna-annual-report.pdf",
+      "sha256": "82c95dfb826df441a91e68949bb21ca04691a5aab75f297f49fbecc80014f0ea",
+      "publisher": "MBNA Limited, hosted by Lloyds Banking Group",
+      "title": "MBNA Limited Annual Report and Accounts, year ended 31 December 2023",
+      "document_date": "2024-06-18",
+      "document_date_basis": "Signed board approval / financial statements date, not website posting date",
+      "reporting_period": "2023-01-01/2023-12-31",
+      "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+      "locators": [
+        "Statement of comprehensive income, printed p9 / PDF p10 (FY23 current column)",
+        "Balance sheet, printed p10 / PDF p11 (FY23 current column)",
+        "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY23 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2023)",
+        "Statement of changes in equity, printed p11 / PDF p12 (FY23 dividends paid)",
+        "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34",
+        "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p37/PDF p38",
+        "Note 15.2 Securitisation transactions, printed p25/PDF p26; Note 1 accounting policy",
+        "Note 8 Staff costs printed p22/PDF p23; Note 18 Intangible assets printed pp27–28/PDF pp28–29"
+      ],
+      "retrieval_date": "2027-01-01",
+      "raw_original_filename": "raw/mbna2023.pdf",
+      "bytes": 350385,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "status": "candidate_not_admitted",
+      "operation": "Research of clean public issuer original; proposed exact LINK evidence only, subject to independent Source-owner approval",
+      "rights": "Origin publicly accessible without login or signed query; public reading does not confer reuse, publication, licensing or Source eligibility. No raw source published.",
+      "lifecycle": "Current issuer-delivered revision retrieved; no Source-owner approved lifecycle, withdrawal or expiry verified. Do not infer validity merely from retrieval.",
+      "disposition": "original-byte revalidation candidate of R92-LBG-S23 public locator; R92 byte-verification-only hold addressed locally, no authority or lifecycle release",
+      "limitations": "Historic signed issuer accounts; do not infer currentness, Group consolidated or UK GVA values.",
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [
+          {
+            "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+            "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+            "pointer": "$.new_original_locator_discovery_holds[0]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+            "source_id": "R92-LBG-S23",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          },
+          {
+            "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+            "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+            "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[133]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": "R92-LBG-S23",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": null
+          },
+          {
+            "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+            "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+            "pointer": "$.latest_direct_source_screen_positions.holds[257]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+            "source_id": "R92-LBG-S23",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          }
+        ]
+      },
+      "strand": "LBG",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [
+        {
+          "comparator": "holds",
+          "position": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+          "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+          "pointer": "$.new_original_locator_discovery_holds[0]",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "same_url": true,
+          "same_digest": false,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        },
+        {
+          "comparator": "holds",
+          "position": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+          "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[133]",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "same_url": true,
+          "same_digest": false,
+          "lifecycle": null
+        },
+        {
+          "comparator": "holds",
+          "position": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[0]",
+          "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+          "pointer": "$.latest_direct_source_screen_positions.holds[257]",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "same_url": true,
+          "same_digest": false,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        }
+      ],
+      "prior_R92_provisional_locator": {
+        "source_id": "R92-LBG-S23",
+        "strand": "LBG",
+        "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2023/q4/2023-mbna-annual-report.pdf",
+        "publisher": "MBNA Limited / Lloyds Banking Group",
+        "title": "Annual Report and Accounts 2023",
+        "document_date": "2024-06-18 (approved)",
+        "reporting_period": "2023-01-01/2023-12-31",
+        "location": "Strategic report pp1–2, income statement; p22 note 8",
+        "scope": "MBNA Limited standalone UK",
+        "retrieval_date": "2027-01-01",
+        "sha256": null,
+        "access": "original publisher indexed/web-readable text, not original-byte capture",
+        "source_status": "candidate_not_admitted; original revision byte digest HOLD",
+        "operation": "research discovery and candidate fact review only; no runtime use",
+        "rights": "No Source-owner permission, operation, purpose or audience verified; candidate only.",
+        "lifecycle": "not verified against exact original revision; do not promote",
+        "limitations": "No original-byte SHA-256; no closed row, no live/published use; original document not stored.",
+        "retained_same_literal_url_pairs": [],
+        "cross_sector_same_literal_refs": [],
+        "prior_hold_locator_refs": []
+      },
+      "comparison_disposition": "R92 provisional original-locator match; exact candidate recapture not fresh entity/claim; prior source/revision uncertainty independently revalidate",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-LBG-S25",
+      "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2025/q4/2025-mbnal-annual-report.pdf",
+      "sha256": "adeaaad687ce97ae257b81238591a8314b14558b1b77a9f949cd4c30642b319f",
+      "publisher": "MBNA Limited, hosted by Lloyds Banking Group",
+      "title": "MBNA Limited Annual Report and Accounts, year ended 31 December 2025",
+      "document_date": "2026-06-30",
+      "document_date_basis": "Signed board approval / financial statements date, not website posting date",
+      "reporting_period": "2025-01-01/2025-12-31",
+      "scope": "MBNA Limited (02783251), separate legal-entity UK accounts within Lloyds Banking Group, not consolidated",
+      "locators": [
+        "Statement of comprehensive income, printed p8 / PDF p9 (FY24 comparative column)",
+        "Balance sheet, printed p9 / PDF p10 (FY24 comparative column)",
+        "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY24 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2024)",
+        "Statement of changes in equity, printed p10 / PDF p11 (FY24 dividends paid)",
+        "Statement of comprehensive income, printed p8 / PDF p9 (FY25 current column)",
+        "Balance sheet, printed p9 / PDF p10 (FY25 current column)",
+        "Note 15.1 Loans and advances to customers, printed p25 / PDF p26 (FY25 movement and closing stock)",
+        "Note 27.1 Maximum exposure, printed p33 / PDF p34 (31 December 2025)",
+        "Statement of changes in equity, printed p10 / PDF p11 (FY25 dividends paid)",
+        "Strategic report printed pp1–2/PDF pp2–3; notes 16, 26, 31 printed pp26,31,38/PDF pp27,32,39",
+        "Note 27.1 Credit concentration and maximum exposure, printed p33/PDF p34",
+        "Note 27.2 Liquidity risk, contractual maturities of financial liabilities, printed p36/PDF p37",
+        "Note 15.2 Securitisation transactions, printed p26/PDF p27; Note 1.15 accounting policy printed p16/PDF p17",
+        "Note 26 Related party transactions printed p31/PDF p32, table and accompanying narrative",
+        "Notes 8,18,26 printed pp22,27–28,31/PDF pp23,28–29,32; Directors report printed p4/PDF p5",
+        "Note 27.3 Interest rate risk sensitivity, printed p36/PDF p37 (FY25/FY24)"
+      ],
+      "retrieval_date": "2027-01-01",
+      "raw_original_filename": "raw/mbna2025.pdf",
+      "bytes": 20723810,
+      "capture_http_status": 200,
+      "redirect_followed": false,
+      "status": "candidate_not_admitted",
+      "operation": "Research of clean public issuer original; proposed exact LINK evidence only, subject to independent Source-owner approval",
+      "rights": "Origin publicly accessible without login or signed query; public reading does not confer reuse, publication, licensing or Source eligibility. No raw source published.",
+      "lifecycle": "Current issuer-delivered revision retrieved; no Source-owner approved lifecycle, withdrawal or expiry verified. Do not infer validity merely from retrieval.",
+      "disposition": "original-byte revalidation candidate of R92-LBG-S25 public locator; R92 byte-verification-only hold addressed locally, no authority or lifecycle release",
+      "limitations": "FY24 comparatives are from FY25 signed accounts; not original standalone FY24 revision. FY25 PDF scanned; amounts visually checked and OCR used for navigation only.",
+      "retained_revision_screen": {
+        "pairs": [],
+        "cross": [],
+        "holds": [
+          {
+            "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+            "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+            "pointer": "$.new_original_locator_discovery_holds[2]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+            "source_id": "R92-LBG-S25",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          },
+          {
+            "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+            "blob": "7df1c4c2141a2d86185314afbf010172119acdb0",
+            "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[135]",
+            "ref": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+            "source_id": "R92-LBG-S25",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": null
+          },
+          {
+            "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+            "blob": "1484968c4eaf01994e62bb795a3f446e071612fa",
+            "pointer": "$.latest_direct_source_screen_positions.holds[259]",
+            "ref": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+            "source_id": "R92-LBG-S25",
+            "status": "candidate_not_admitted; original revision byte digest HOLD",
+            "pair_ref": null,
+            "lifecycle": "not verified against exact original revision; do not promote"
+          }
+        ]
+      },
+      "strand": "LBG",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [
+        {
+          "comparator": "holds",
+          "position": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+          "file": "2027-01-01-run-92-banking-certification-source-manifest.json",
+          "pointer": "$.new_original_locator_discovery_holds[2]",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "same_url": true,
+          "same_digest": false,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        },
+        {
+          "comparator": "holds",
+          "position": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+          "file": "2027-01-01-run-95-energy-certification-retained-inventory.json",
+          "pointer": "$.R89_to_R94_direct_comparator_pointers.hold[135]",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "same_url": true,
+          "same_digest": false,
+          "lifecycle": null
+        },
+        {
+          "comparator": "holds",
+          "position": "2027-01-01-run-92-banking-certification-source-manifest.json#$.new_original_locator_discovery_holds[2]",
+          "file": "2027-01-01-run-96-technology-certification-retained-inventory.json",
+          "pointer": "$.latest_direct_source_screen_positions.holds[259]",
+          "status": "candidate_not_admitted; original revision byte digest HOLD",
+          "same_url": true,
+          "same_digest": false,
+          "lifecycle": "not verified against exact original revision; do not promote"
+        }
+      ],
+      "prior_R92_provisional_locator": {
+        "source_id": "R92-LBG-S25",
+        "strand": "LBG",
+        "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2025/q4/2025-mbnal-annual-report.pdf",
+        "publisher": "MBNA Limited / Lloyds Banking Group",
+        "title": "Annual Report and Accounts 2025",
+        "document_date": "2026-06-30 (approved)",
+        "reporting_period": "2025-01-01/2025-12-31 and 2024 comparator",
+        "location": "Strategic report pp1–2; directors pp5–6; notes 1.15, 2 p17, 6, 8, 15.2, 16 p26, 18 pp27–28, 20 p29, 26 p31",
+        "scope": "MBNA Limited standalone UK",
+        "retrieval_date": "2027-01-01",
+        "sha256": null,
+        "access": "Original report indexed text; original byte digest unavailable",
+        "source_status": "candidate_not_admitted; original revision byte digest HOLD",
+        "operation": "research discovery and candidate fact review only; no runtime use",
+        "rights": "No Source-owner permission, operation, purpose or audience verified; candidate only.",
+        "lifecycle": "not verified against exact original revision; do not promote",
+        "limitations": "No original-byte SHA-256; no closed row, no live/published use; original document not stored.",
+        "retained_same_literal_url_pairs": [],
+        "cross_sector_same_literal_refs": [],
+        "prior_hold_locator_refs": []
+      },
+      "comparison_disposition": "R92 provisional original-locator match; exact candidate recapture not fresh entity/claim; prior source/revision uncertainty independently revalidate",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-PSC",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11194605/persons-with-significant-control",
+      "sha256": "a5659b5378df712291fb87c7f5d79124c468fd5f55417e93b0daaa02b4dde240",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "NATWEST TRUSTEE AND DEPOSITARY SERVICES LIMITED (11194605): persons with significant control",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2018-02-08 to 2027-01-01 snapshot; current notification/cessation 2026-05-13",
+      "scope": "NWTDS UK legal entity; corporate control filings from 2018 through latest register state",
+      "locators": "Persons with significant control: active NatWest Group plc entry; ceased Royal Bank of Scotland International (Holdings) Limited entry; ceased NatWest Group plc entry",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "nwgpsc.html",
+      "bytes": 45972,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-TDSNOM",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC173197/persons-with-significant-control",
+      "sha256": "968e102368578aaa963bb46568bc0d25911b024da6667e698ad0cd6397ee167d",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "TDS NOMINEE COMPANY LIMITED (SC173197): persons with significant control",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2016-04-06 to 2027-01-01 snapshot; NWTDS notification 2018-09-26; RBS cessation 2020-02-26",
+      "scope": "Named legal nominee company; corporate-control relationship only",
+      "locators": "Persons with significant control: active NWTDS entry; ceased RBS plc entry",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "tdsnom.html",
+      "bytes": 41773,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-BOBNOM",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/00220905/persons-with-significant-control",
+      "sha256": "0289dbaabc15f2d034528a8e2ec51ef20feae33adae974fca4e0ffb2b4d0d794",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "BRITISH OVERSEAS BANK NOMINEES LIMITED (00220905): persons with significant control",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2016-04-06 to 2027-01-01 snapshot; NWTDS notification 2018-09-25; NW Markets cessation 2018-09-26",
+      "scope": "Named legal nominee company; corporate-control relationship only",
+      "locators": "Persons with significant control: active NWTDS entry; ceased NatWest Markets plc and RBS plc entries",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "bobnom.html",
+      "bytes": 48564,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-ANWTDS",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11438081/persons-with-significant-control",
+      "sha256": "9d8a38a0fd7182b298d725118c65e5d93acc23ffc75f11519db7aa647e33a222",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "ANW TDS (NOMINEE 1) LIMITED (11438081): persons with significant control",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2018-06-28 to 2027-01-01 snapshot; transition notification/cessation 2022-04-01",
+      "scope": "Named legal nominee company; corporate-control relationship only",
+      "locators": "Persons with significant control: active NWTDS entry; ceased Societe Generale entry",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "anwtds.html",
+      "bytes": 42965,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-WGCT",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01255218/persons-with-significant-control",
+      "sha256": "a71800baae9d6ee73a2cb4501e0057908ecc3b28710561571274a89237b24d49",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "W G T C NOMINEES LIMITED (01255218): persons with significant control",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2016-04-06 to 2027-01-01 snapshot; NWTDS notification 2019-09-09; historical entries ceased 2018-09-25",
+      "scope": "Named legal nominee company; corporate-control relationship only",
+      "locators": "Persons with significant control: active NWTDS entry; ceased RBS plc and NW Markets plc entries",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "wgctnom.html",
+      "bytes": 45789,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-LGPUT",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09389098/persons-with-significant-control",
+      "sha256": "1e638dca6e553ef6d589f7b928973b7f7854fc06a4d08914cb96e689c39190d5",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "L&G PUT A LIMITED (09389098): persons with significant control",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2016-04-06 to 2027-01-01 snapshot; NWTDS notification 2018-09-01",
+      "scope": "Named corporate vehicle; corporate-control relationship only",
+      "locators": "Persons with significant control: active NWTDS entry; ceased HSBC Bank plc and National Westminster Bank plc entries",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "lgputa.html",
+      "bytes": 45944,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-LIF1",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OE011289/persons-with-significant-control",
+      "sha256": "fefe58646afcdd68919579f5b1aeb0037a1f9f3d51af1eb5e4e3f0c85277e26b",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "LIF PROPERTY (1) TRUSTEE 1 LIMITED (OE011289): beneficial owners",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2019-08-14 to 2027-01-01 snapshot; latest visible annual statements 2026-01-06",
+      "scope": "Overseas entity no. OE011289; legal trust-role disclosure only",
+      "locators": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 6 Jan 2026; withdrawn prior statements",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "lif1.html",
+      "bytes": 51395,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-LIF2",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OE011300/persons-with-significant-control",
+      "sha256": "cd261e4428de8f52f4c4166d725e8406f27324c073007dcb2bfc2a6e08a26318",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "LIF PROPERTY (1) TRUSTEE 2 LIMITED (OE011300): beneficial owners",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "2019-08-14 to 2027-01-01 snapshot; latest visible annual statements 2026-01-05",
+      "scope": "Separate overseas entity no. OE011300; legal trust-role disclosure only",
+      "locators": "Beneficial owners: active NWTDS and Mourant Fiduciary (Jersey) Limited entries; active statements dated 5 Jan 2026; withdrawn prior statements",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "lif2.html",
+      "bytes": 51395,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-POLICY",
+      "url": "https://www.gov.uk/guidance/searching-the-companies-house-register",
+      "sha256": "7ac3b6d169b197cdc6abec1f39d92a9e3e488efde7f9bac883ac3ba52ac13607",
+      "publisher": "Companies House (GOV.UK government guidance)",
+      "title": "Searching the Companies House register",
+      "document_date": "2026-06-09",
+      "document_date_basis": "Guidance last updated; first published 2019-06-19",
+      "reporting_period": "First published 2019-06-19; latest update 2026-06-09; retrieved 2027-01-01",
+      "scope": "Companies House guidance; public query service policy and limitations",
+      "locators": "Service information: Disclaimer; Company search and disqualified directors search; Company information supplied by Companies House; Company accounts; Acceptable use of Companies House searchable databases; Terms and conditions (Find and update company information service); footer",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "chpolicy.html",
+      "bytes": 102305,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Government guidance footer OGL v3.0 except otherwise stated; underlying filer-submitted register information distinct, no blanket OGL permission asserted. Public facts and link only, no raw document republication.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Generic service guidance is not identity/claim approval, source-owner admission authority or a licence over underlying third-party filings.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Government guidance footer OGL v3.0 except otherwise stated; underlying filer-submitted register information distinct, no blanket OGL permission asserted. Public facts and link only, no raw document republication.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-FILE",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11194605/filing-history",
+      "sha256": "e864a4e00040eeea935ee305cc4c4ea818d0bce479cd7d553a983accf3e0608b",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "NATWEST TRUSTEE AND DEPOSITARY SERVICES LIMITED (11194605): filing history",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "Visible first-page filing dates through 2026-12-02; 2025-12-19 capital statement and 2026 control/leadership disclosure dates",
+      "scope": "NWTDS UK legal entity; filing index metadata only, no linked documents acquired",
+      "locators": "Company results: rows 2 Dec 2026 AP01/TM01; 12 Oct 2026 TM01; 18 Jun 2026 PSC05; 13 May 2026 PSC02/PSC07; 19 Dec 2025 SH20/SH19/CAP-SS/RESOLUTIONS",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "nwgfile.html",
+      "bytes": 64492,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-NWG-S-LGOVER",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09389098",
+      "sha256": "3dfc691957152105594d58f81ac18843e24fafeb9befb8e25f8a59a62be222f2",
+      "publisher": "Companies House (UK Registrar); filer-supplied statutory register information",
+      "title": "L&G PUT A LIMITED (09389098): company overview",
+      "document_date": null,
+      "document_date_basis": "Undated dynamic register snapshot; use explicit underlying filing/notification/effective periods indicated, not invented publication date",
+      "reporting_period": "Former name 2015-01-14 to 2025-08-18; last accounts date 2025-12-31; snapshot 2027-01-01",
+      "scope": "UK legal entity; alias, registry classification and latest accounts index metadata only",
+      "locators": "Overview: Company status/type; Accounts; Nature of business (SIC); Previous company names",
+      "retrieval_date": "2027-01-01",
+      "revision_basis": "Exact direct HTTP 200 response bytes, URL unchanged; no query/fragment; SHA256 of original response bytes; HTML text extraction used locally only",
+      "raw_original_filename": "lgputoverview.html",
+      "bytes": 36506,
+      "status": "candidate_not_admitted — no owner-approved eligibility established",
+      "requested_candidate_operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights_assessment": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "lifecycle": "Candidate; no independent active/withdrawal clearance as source. Preserve active/ceased/withdrawn status of underlying registry entries separately; revalidate latest state before any use.",
+      "limitations": "Registrar reports submitted records, not independently certified accuracy; corporate registry categorical rights/role do not establish actual shareholding, ultimate beneficial economic ownership, accounting group consolidation, service mandates, customer contracts, asset values, actual revenue or effective transaction completion.",
+      "prior_screen": [],
+      "operation": "Limited public factual paraphrase/locator for research review only; not eligible LINK, STORE, extract, serve or owner grant",
+      "rights": "Register page Crown copyright footer; published statutory information available for public search. Exact official guidance R98-NWG-S-POLICY warns of incomplete/unverified records, allows individual searching, prohibits usage patterns denying/degrading service and rejects bulk downloads. No blanket OGL assumption for filer-supplied records. No personal addresses, personal identifiers, raw page or document copied into output. Independent owner/legal operation, audience, rights review required.",
+      "strand": "NWG",
+      "exact_original_sha256_rechecked": true,
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202223D",
+      "url": "https://assets.publishing.service.gov.uk/media/6630f2b4120ab0e20c4b9bdb/Final_annual_supervision_report_2022-23.pdf",
+      "sha256": "314be6b4fde68b836d064d3b14d6401cd379f2343fc9ec44d934390d6968c4ec",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2022-23",
+      "document_date": "2024-05-01",
+      "reporting_period": {
+        "start": "2022-04-06",
+        "end": "2023-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "pp26–27 Table 2.A HMRC supervised population; pp47–48 Tables 3.A/B all-supervisor and FCA enforcement",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Crown copyright; original states OGL v3.0 except identified third-party content requiring permission. Only factual paraphrase/locators, no third-party graphic/text or raw document in handoff.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Publisher date derived from same revision landing page. Estimates, reporting and denominator changes, risk-method differences, overlaps and comparators require review. Numerical context only; no canonical industry metric.",
+      "local_file": "r98-ind/raw/HMT202223D.raw",
+      "bytes": 559903,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202223P",
+      "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2022-23",
+      "sha256": "465721b4972bbe52c6c8403883fc187137c70d8211df5aaf24010e2b93327fc2",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2022-23 — publication landing page",
+      "document_date": "2024-05-01",
+      "reporting_period": {
+        "start": "2022-04-06",
+        "end": "2023-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "Publication heading, From, Published, Documents",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "GOV.UK public publication metadata, factual title/date/link only; no raw content delivered.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Landing page proves published date and link to original PDF, not a separate copy of the measured facts. CMS metadata updated 2026-12-29 without later public update date; no claim of substantive document change.",
+      "local_file": "r98-ind/raw/HMT202223P.raw",
+      "bytes": 72238,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202324D",
+      "url": "https://assets.publishing.service.gov.uk/media/67d04713dbe565b4fe307835/AML_Annual__Report.pdf",
+      "sha256": "94a72efe4439a469205a785b467457204fd4735cafc36fb39ef07c675de6bc19",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2023-24",
+      "document_date": "2025-03-13",
+      "reporting_period": {
+        "start": "2023-04-06",
+        "end": "2024-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "pp21–22 Table 2.I HMRC risk proportions and comparable population; pp30–32 Table 3.A supervisory spend; p51 Table 4.D FCA fines",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Crown copyright; original states OGL v3.0 except identified third-party content requiring permission. Only factual paraphrase/locators, no third-party graphic/text or raw document in handoff.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Publisher date derived from same revision landing page. Estimates, reporting and denominator changes, risk-method differences, overlaps and comparators require review. Numerical context only; no canonical industry metric.",
+      "local_file": "r98-ind/raw/HMT202324D.raw",
+      "bytes": 1041363,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202324P",
+      "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2023-24",
+      "sha256": "70355de1a8ed2ccaf9728790d0be1e292c88b7850553e6f0f499c13ba0a54acb",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2023-24 — publication landing page",
+      "document_date": "2025-03-13",
+      "reporting_period": {
+        "start": "2023-04-06",
+        "end": "2024-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "Publication heading, From, Published, Documents",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "GOV.UK public publication metadata, factual title/date/link only; no raw content delivered.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Landing page proves published date and link to original PDF, not a separate copy of the measured facts. CMS metadata updated 2026-12-29 without later public update date; no claim of substantive document change.",
+      "local_file": "r98-ind/raw/HMT202324P.raw",
+      "bytes": 71852,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202425D",
+      "url": "https://assets.publishing.service.gov.uk/media/693308125b5198836f304150/24-25_Annual_Report_.pdf",
+      "sha256": "22885bb096f0f812e610352e2a8bc6881c6d2da6175e84608a715a8687b2a443",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2024-25",
+      "document_date": "2025-12-08",
+      "reporting_period": {
+        "start": "2024-04-06",
+        "end": "2025-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "pp13–14 Tables 2.A/B gatekeeping; pp21–22 Table 2.I HMRC risk; pp33–37 Tables 3.A/B/D supervisory activity, compliance denominators; p63 Table 4.D FCA enforcement",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Crown copyright; original states OGL v3.0 except identified third-party content requiring permission. Only factual paraphrase/locators, no third-party graphic/text or raw document in handoff.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Publisher date derived from same revision landing page. Estimates, reporting and denominator changes, risk-method differences, overlaps and comparators require review. Numerical context only; no canonical industry metric.",
+      "local_file": "r98-ind/raw/HMT202425D.raw",
+      "bytes": 914158,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202425P",
+      "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2024-25",
+      "sha256": "8d59cb4f564592a71ee9bb9ec8464cf841d6b94a82a608e7f18a883689a12e20",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2024-25 — publication landing page",
+      "document_date": "2025-12-08",
+      "reporting_period": {
+        "start": "2024-04-06",
+        "end": "2025-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "Publication heading, From, Published, Documents",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "GOV.UK public publication metadata, factual title/date/link only; no raw content delivered.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Landing page proves published date and link to original PDF, not a separate copy of the measured facts. CMS metadata updated 2026-12-29 without later public update date; no claim of substantive document change.",
+      "local_file": "r98-ind/raw/HMT202425P.raw",
+      "bytes": 70694,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202526D",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2158bb963d6bb841d0c828/25-26_Annual_Report.pdf",
+      "sha256": "2eb5c484a15df6e62edbea05c177fd90bfed8eb2e5fcfdf9587b24c618f0ad47",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2025-26",
+      "document_date": "2026-12-15",
+      "reporting_period": {
+        "start": "2025-04-06",
+        "end": "2026-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "pp8–10 paras1.1–1.15; pp15–19 Tables2.A–D; pp21–24 Tables2.G–I; pp30–35 Tables3.A–C; pp42–45 Table3.I; pp45,51–54 Tables3.N/O; pp57–61 Tables4.B–D; Annex A",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Crown copyright; original states OGL v3.0 except identified third-party content requiring permission. Only factual paraphrase/locators, no third-party graphic/text or raw document in handoff.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Publisher date derived from same revision landing page. Estimates, reporting and denominator changes, risk-method differences, overlaps and comparators require review. Numerical context only; no canonical industry metric.",
+      "local_file": "r98-ind/raw/HMT202526D.raw",
+      "bytes": 814951,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-HMT202526P",
+      "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2025-26",
+      "sha256": "85af54dbe113ea97fa563513de9037dac38bc0dfcef77bc08e6f4faf13037614",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and countering the financing of terrorism: Supervision Report 2025-26 — publication landing page",
+      "document_date": "2026-12-15",
+      "reporting_period": {
+        "start": "2025-04-06",
+        "end": "2026-04-05",
+        "basis": "UK tax year; reported HMT supervisor annual returns"
+      },
+      "scope": "UK AML/CTF supervisory framework and reported registrations, resources, assessments and actions; includes nonfinancial activities and excludes firms outside supervision; not UK Banking output/GVA",
+      "retrieval_date": "2027-01-01",
+      "locator": "Publication heading, From, Published, Documents",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "GOV.UK public publication metadata, factual title/date/link only; no raw content delivered.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Landing page proves published date and link to original PDF, not a separate copy of the measured facts. CMS metadata updated 2026-12-29 without later public update date; no claim of substantive document change.",
+      "local_file": "r98-ind/raw/HMT202526P.raw",
+      "bytes": 70774,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-REFORM2025",
+      "url": "https://www.gov.uk/government/consultations/reforming-anti-money-laundering-and-counter-terrorism-financing-supervision/outcome/reform-of-the-anti-money-laundering-and-counter-terrorism-financing-supervision-regime-consultation-response",
+      "sha256": "f55ca2bb74edd58c5e75afe5f2d95f6e7b269ef04fd87a73132e469e473120e9",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Reform of the Anti-Money Laundering and Counter-Terrorism Financing Supervision Regime: Consultation Response",
+      "document_date": "2025-10-21",
+      "reporting_period": {
+        "basis": "announced policy October 2025"
+      },
+      "scope": "UK reform of AML/CTF supervision of legal/accountancy/trust and company service providers",
+      "retrieval_date": "2027-01-01",
+      "locator": "Outcome heading, government response and chosen single professional services supervisor model",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Public Crown government policy; factual paraphrase, no reproduced text.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Display/Public update date 21 October; first-published CMS metadata 24 October 2025. Treat as October 2025 actual policy announcement, not in-force rule or implementation.",
+      "local_file": "r98-ind/raw/REFORM2025.raw",
+      "bytes": 258979,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-REFORM2026",
+      "url": "https://www.gov.uk/government/consultations/anti-money-laundering-and-counter-terrorist-financing-supervision-reform-duties-powers-and-accountability-consultation/anti-money-launderingcounter-terrorist-financing-amlctf-supervision-reform-duties-powers-and-accountability-consultation",
+      "sha256": "dc95d3bbd74d5c113f7970f0da285549ed7f9e82b257419659762f394154fccb",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-Money Laundering/Counter Terrorist-Financing (AML/CTF) Supervision Reform: Duties, Powers, and Accountability Consultation",
+      "document_date": "2025-11-06",
+      "reporting_period": {
+        "basis": "consultation proposal issued 6 Nov 2025; public update 18 June 2026"
+      },
+      "scope": "Proposed UK supervision reform powers and accountability",
+      "retrieval_date": "2027-01-01",
+      "locator": "Consultation introduction, questions on registration, fee/funding, transition and information sharing",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Public Crown policy consultation; factual paraphrase only.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Historical proposal, not adopted position where later response differs; read as proposal, not in-force obligation.",
+      "local_file": "r98-ind/raw/REFORM2026.raw",
+      "bytes": 264639,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-REFORM2026P",
+      "url": "https://www.gov.uk/government/consultations/anti-money-laundering-and-counter-terrorist-financing-supervision-reform-duties-powers-and-accountability-consultation",
+      "sha256": "092867ee0eb41847de037b6d00feaba6e13b51176de7bf13700e6e0663b452a3",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-money laundering and counter-terrorist financing supervision reform: Duties, Powers and Accountability consultation — publication page",
+      "document_date": "2026-06-18",
+      "reporting_period": {
+        "basis": "outcome added 18 June 2026; original consultation 6 Nov 2025"
+      },
+      "scope": "UK HMT consultation/outcome publication metadata",
+      "retrieval_date": "2027-01-01",
+      "locator": "Published and last updated; 18 June 2026 consultation outcome document link",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "GOV.UK publication metadata, title/date/link only.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "Do not conflate metadata with policy text; PDF is original policy outcome.",
+      "local_file": "r98-ind/raw/REFORM2026P.raw",
+      "bytes": 84247,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    },
+    {
+      "source_id": "R98-UKB-S-REFORM2026OUT",
+      "url": "https://assets.publishing.service.gov.uk/media/6a33d34c6422bec01b117788/Powers_Consultation_Response.pdf",
+      "sha256": "ed98f96f00e2a0fdcd9114797328ee0e86755bf459bf5ab0f937235e0704a854",
+      "publisher": "HM Treasury (GOV.UK)",
+      "document_title": "Anti-Money Laundering/Counter Terrorist-Financing (AML/CTF) Supervision Reform: Duties, Powers, and Accountability Consultation Response",
+      "document_date": "2026-06-18",
+      "reporting_period": {
+        "basis": "government response June 2026"
+      },
+      "scope": "UK HMT reform policy intentions for supervisory duties, funding, information and handover",
+      "retrieval_date": "2027-01-01",
+      "locator": "pp6–9 chapter 2 policy; pp39–43 chapters 9–10; pp47–49 chapter 11 OPBAS; chapter 12 accountability",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Candidate public original read, research factual paraphrase/reference only; no LINK/admission, raw-document redistribution or canonical reuse authorised.",
+      "rights": "Crown copyright; original states OGL v3.0 except identified third-party content requiring permission. Only factual paraphrase/locators, no third-party graphic/text or raw document in handoff.",
+      "lifecycle": "Exact retrieved bytes; clean URL + SHA-256 screened against current retained revision pairs, cross-sector and hold pointers. Independent source owner must verify revision/currentness/withdrawals, rights operation, purpose and audience. No expiry or eligibility asserted.",
+      "purpose": "research-only banking industry control-point, population and reform candidate context",
+      "audience": "Rob and independent CIOS reviewers only (candidate handoff; no user-facing served claim)",
+      "limitations": "June 2026 PDF, publisher outcome date 18 June; announced positions and intentions not in-force/implemented system. Secondary law/operational details remain unresolved.",
+      "local_file": "r98-ind/raw/REFORM2026OUT.raw",
+      "bytes": 598553,
+      "strand": "UKB",
+      "exact_original_sha256_rechecked": true,
+      "prior_screen": [],
+      "prior_R92_provisional_locator": null,
+      "comparison_disposition": "no prior URL/digest screen hit; independent novelty remains open",
+      "independent_status": "candidate not admitted; exact scope/operation/rights/lifecycle/claim review open"
+    }
+  ],
+  "captured_exact_sources": 26,
+  "prior_url_or_digest_matches": 2,
+  "no_prior_url_or_digest_matches": 24,
+  "R92_provisional_revalidated_locators": 2,
+  "explicit_metadata_not_in_atomic_index": [],
+  "capture_and_hold_positions_as_supplied": [
+    {
+      "strand": "LBG",
+      "kind": "capture_attempts",
+      "detail": {
+        "source_id": "R98-LBG-S22",
+        "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2022/full-year/2022-mbna-annual-report.pdf",
+        "sha256": "d2c243223820e79706c1fc415d090ff39b5c7c1999ba93f79031d5657f26f65e",
+        "status": "candidate_not_admitted",
+        "http_status": 200,
+        "redirect_followed": false
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "capture_attempts",
+      "detail": {
+        "source_id": "R98-LBG-S23",
+        "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2023/q4/2023-mbna-annual-report.pdf",
+        "sha256": "82c95dfb826df441a91e68949bb21ca04691a5aab75f297f49fbecc80014f0ea",
+        "status": "candidate_not_admitted",
+        "http_status": 200,
+        "redirect_followed": false
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "capture_attempts",
+      "detail": {
+        "source_id": "R98-LBG-S25",
+        "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2025/q4/2025-mbnal-annual-report.pdf",
+        "sha256": "adeaaad687ce97ae257b81238591a8314b14558b1b77a9f949cd4c30642b319f",
+        "status": "candidate_not_admitted",
+        "http_status": 200,
+        "redirect_followed": false
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "detail": {
+        "id": "R98-LBG-H01",
+        "prior": "R92-LBG-S24",
+        "issue": "FY24 standalone issuer original not safely verified; signed Companies House redirect prior hold remains, no retrieval or bypass",
+        "status": "held_not_retrieved"
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "detail": {
+        "id": "R98-LBG-H02",
+        "prior": "R92-LBG-C05",
+        "issue": "Wilmington FY24 comparative receivable conflict",
+        "status": "held_contradiction"
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "detail": {
+        "id": "R98-LBG-H03",
+        "issue": "Latest applicable standalone interim economics and independent SPV amendment revision not verified",
+        "status": "held_missing"
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "detail": {
+        "id": "R98-LBG-H04",
+        "prior": "R92-LBG-SFIL; R92-LBG-C07",
+        "issue": "Current dated director appointment/cessation originals and accountable roles not verified",
+        "status": "held_missing"
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "detail": {
+        "id": "R98-LBG-H05",
+        "prior": "R92-LBG-C08",
+        "issue": "Headcount restatement and full unchanged-basis comparable series",
+        "status": "held_revalidation"
+      }
+    },
+    {
+      "strand": "LBG",
+      "kind": "held_metadata",
+      "detail": {
+        "id": "R98-LBG-H06",
+        "prior": "R92-LBG-C11; lloyds-q326",
+        "issue": "PFI public baseline only per owner-approved operation; held deep-link not recaptured",
+        "status": "held_unchanged"
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ASCOT-PAGE",
+        "url": "https://www.aberforth.co.uk/trusts-and-funds/aberforth-smaller-companies-trust-plc/documents/",
+        "sha256": "32d5f8300bab9edf56d5974afdd63f8950d9f638421864419fa2a05f6e27d738",
+        "bytes": 221618,
+        "publisher": "Aberforth Partners LLP publisher website / Aberforth Smaller Companies Trust plc reports",
+        "title": "ascot-page",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED_PUBLISHER_TERMS — metadata only; no claim or values adopted",
+        "reason": "Publisher legal terms discovered after direct original capture prohibit copying/reproduction/redistribution; no alternate access route used to circumvent. No substantive extract or original output.",
+        "rights_locator": "https://www.aberforth.co.uk/legal/",
+        "no_source_refs": true
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ASCOT23",
+        "url": "https://www.aberforth.co.uk/wp-content/uploads/2024/10/ascot1223annual.pdf",
+        "sha256": "3b476a6c4d26b3810e16f70a6546c6e2cf7d8917f7c2434716e6e0ce221f0109",
+        "bytes": 1446659,
+        "publisher": "Aberforth Partners LLP publisher website / Aberforth Smaller Companies Trust plc reports",
+        "title": "ascot23",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED_PUBLISHER_TERMS — metadata only; no claim or values adopted",
+        "reason": "Publisher legal terms discovered after direct original capture prohibit copying/reproduction/redistribution; no alternate access route used to circumvent. No substantive extract or original output.",
+        "rights_locator": "https://www.aberforth.co.uk/legal/",
+        "no_source_refs": true
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ASCOT24",
+        "url": "https://www.aberforth.co.uk/wp-content/uploads/2025/12/ASCoT-Annual-Report-Dec-24.pdf",
+        "sha256": "5f1e35822009f155a46417271910d7c5529c2d108ef8e4886fea3e13b9dc2c73",
+        "bytes": 1158941,
+        "publisher": "Aberforth Partners LLP publisher website / Aberforth Smaller Companies Trust plc reports",
+        "title": "ascot24",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED_PUBLISHER_TERMS — metadata only; no claim or values adopted",
+        "reason": "Publisher legal terms discovered after direct original capture prohibit copying/reproduction/redistribution; no alternate access route used to circumvent. No substantive extract or original output.",
+        "rights_locator": "https://www.aberforth.co.uk/legal/",
+        "no_source_refs": true
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ASCOT25",
+        "url": "https://www.aberforth.co.uk/wp-content/uploads/2026/02/ASCoT-Annual-Report-Dec-25.pdf",
+        "sha256": "3ce5e0e469b452dce37ddd15994b60dfa7075a8c0a9ebdbee82d96d84aabacba",
+        "bytes": 1496864,
+        "publisher": "Aberforth Partners LLP publisher website / Aberforth Smaller Companies Trust plc reports",
+        "title": "ascot25",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED_PUBLISHER_TERMS — metadata only; no claim or values adopted",
+        "reason": "Publisher legal terms discovered after direct original capture prohibit copying/reproduction/redistribution; no alternate access route used to circumvent. No substantive extract or original output.",
+        "rights_locator": "https://www.aberforth.co.uk/legal/",
+        "no_source_refs": true
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ASCOT26H1",
+        "url": "https://www.aberforth.co.uk/wp-content/uploads/2026/08/ASCoT-Interim-Report-2026-2.pdf",
+        "sha256": "43b62328222f857ec2db82925572b77c9a48d389d1e7fc43cba0cf96dcc684d7",
+        "bytes": 629874,
+        "publisher": "Aberforth Partners LLP publisher website / Aberforth Smaller Companies Trust plc reports",
+        "title": "ascot26h1",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED_PUBLISHER_TERMS — metadata only; no claim or values adopted",
+        "reason": "Publisher legal terms discovered after direct original capture prohibit copying/reproduction/redistribution; no alternate access route used to circumvent. No substantive extract or original output.",
+        "rights_locator": "https://www.aberforth.co.uk/legal/",
+        "no_source_refs": true
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ASCOTDISCLOSURE",
+        "url": "https://www.aberforth.co.uk/wp-content/uploads/2026/02/ASCOT-Investor-Disclosure-Document.pdf",
+        "sha256": "41c0f4b2c0b7a45bdd58e6c732396f3038d9b1f4a078b54765254dfef701160c",
+        "bytes": 241024,
+        "publisher": "Aberforth Partners LLP publisher website / Aberforth Smaller Companies Trust plc reports",
+        "title": "ascotdisclosure",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED_PUBLISHER_TERMS — metadata only; no claim or values adopted",
+        "reason": "Publisher legal terms discovered after direct original capture prohibit copying/reproduction/redistribution; no alternate access route used to circumvent. No substantive extract or original output.",
+        "rights_locator": "https://www.aberforth.co.uk/legal/",
+        "no_source_refs": true
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-ABLEGAL",
+        "url": "https://www.aberforth.co.uk/legal/",
+        "sha256": "5937077c587ad0b7f77f608425341c8a58c3ac0226b315f6a502c87c3bf7cd6a",
+        "bytes": 38253,
+        "publisher": "Aberforth website",
+        "title": "Legal terms",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_RESTRICTED — metadata only, no substantive reproduction"
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-SUNNICA-MADE",
+        "url": "https://www.legislation.gov.uk/uksi/2024/802/schedule/12/made/data.htm",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_ORIGINAL_ACCESS",
+        "transport": "503 https://www.legislation.gov.uk/uksi/2024/802/schedule/12/made/data.htm 74",
+        "reason": "Clean original returned non-200; no qualifying fact, no substitute path around restrictions."
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-SUNNICA-CURRENT",
+        "url": "https://www.legislation.gov.uk/uksi/2024/802/schedule/12",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_ORIGINAL_ACCESS",
+        "transport": "503 https://www.legislation.gov.uk/uksi/2024/802/schedule/12 74",
+        "reason": "Clean original returned non-200; no qualifying fact, no substitute path around restrictions."
+      }
+    },
+    {
+      "strand": "NWG",
+      "kind": "blocked_metadata",
+      "detail": {
+        "source_id": "R98-NWG-H-CH-TERMS",
+        "url": "https://find-and-update.company-information.service.gov.uk/help/terms",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD_ORIGINAL_ACCESS",
+        "transport": "404 https://find-and-update.company-information.service.gov.uk/help/terms 30477",
+        "reason": "Clean original returned non-200; no qualifying fact, no substitute path around restrictions."
+      }
+    },
+    {
+      "strand": "UKB",
+      "kind": "capture_attempts",
+      "detail": {
+        "key": "HMT202324A",
+        "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2023-24/anti-money-laundering-and-counter-terrorist-financing-supervision-report-2023-24-accessible",
+        "sha256": "b91a680eb7837198456f616cd841bd17f0fb8e2b04bf40c475c01ec9404e1f88",
+        "status": "duplicate_format_not_used",
+        "reason": "Accessible mirror of same original publication; no independent observation asserted, not in source index."
+      }
+    },
+    {
+      "strand": "UKB",
+      "kind": "capture_attempts",
+      "detail": {
+        "key": "HMT202526A",
+        "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2025-26/anti-money-laundering-and-counter-terrorist-financing-supervision-report-2025-26",
+        "sha256": "928ffda2f308ab77c3d5118023ed3f82c2d92f2598c99cdd9ac35c50561b0573",
+        "status": "duplicate_format_not_used",
+        "reason": "Accessible mirror of same original publication; no independent observation asserted, not in source index."
+      }
+    },
+    {
+      "strand": "UKB",
+      "kind": "capture_attempts",
+      "detail": {
+        "url": "https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/money-laundering-and-illicit-finance/suspicious-activity-reports",
+        "status": "HOLD_HTTP_403",
+        "reason": "Access failure at official URL; no substantive reliance, no alternate attempt."
+      }
+    }
+  ],
+  "exceptions": [
+    {
+      "strand": "LBG",
+      "id": "R98-LBG-C06",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-LBG-S25",
+          "location": "Note 26 Related party transactions printed p31/PDF p32, table and accompanying narrative"
+        }
+      ],
+      "requirement_ids": [
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F21",
+        "R74-LBG-M05",
+        "R74-LBG-M20",
+        "R74-LBG-P02",
+        "R74-LBG-P05"
+      ],
+      "group_ids": [],
+      "detail": "R92-LBG-C05 conflict confirmed visually in FY25 original: comparative FY24 amount due from Wilmington Cards 2021-1 plc is £146.226m in the table, £138.441m in narrative; no preference, correction or closed claim; independent original FY24 signed issuer revision/clarification needed. FY25 £135.151m agreement is prior R92 statement, not new axis here. FY24 standalone candidate remains held because signed redirect unavailable under controls. FY25 provides FY24 comparative date with exact same scope but must not be treated as FY24 document. No eligible Source claim inferred."
+    },
+    {
+      "strand": "LBG",
+      "id": "R98-LBG-C11",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-lloyds-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F06",
+        "R74-LBG-F13",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F22",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P05",
+        "R74-LBG-P06"
+      ],
+      "group_ids": [],
+      "detail": "Holds carried forward: exact standalone FY24 signed revision, latest applicable standalone interim economics, original SPV amendment/effective event and full legal counterparty role/state census, current director appointment/cessation originals, complete workforce comparator basis, software/apps/hosting supplier contract lifecycle, current regulated permissions/currentness, and Source-owner admission/lifecycle/operation/audience are unresolved. Prior R92 signed redirect not retried; no query-bearing source fetched. No retained eligible observation reused in new closed rows; R92-LBG-C11 PFI snapshot baseline preserved by exact pointer; do not recapture held §5 public deep-link or transfer eligibility."
+    },
+    {
+      "strand": "NWG",
+      "id": "R98-NWG-C16",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F12",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F20",
+        "R74-NWG-F21",
+        "R74-NWG-F25",
+        "R74-NWG-F26",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-F31",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-M02",
+        "R74-NWG-M05",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": [],
+      "detail": "Aberforth originals H-ASCOT-* and legal terms H-ABLEGAL metadata only, rights HOLD after original capture. No held values/claims were adopted or repeated; no alternative provider used to bypass terms. Sunnica statutory originals HTTP503; no statutory relationship assertion. Companies House filing PDFs remain unopened because prior query-bearing/signed-redirect Source restriction remains; no eligibility inferred. R92 prior original-byte holds remain unchanged. No current technical systems, resilience, actual service/KPI, commercial supplier/payment or contract state proved."
+    },
+    {
+      "strand": "NWG",
+      "id": "R98-NWG-C17",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-natwest-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-NWG-S-POLICY",
+          "location": "Service information: Disclaimer; Company search and disqualified directors search; Company information supplied by Companies House; Company accounts; Acceptable use of Companies House searchable databases; Terms and conditions (Find and update company information service); footer"
+        }
+      ],
+      "requirement_ids": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-P01",
+        "R74-NWG-M13",
+        "R74-NWG-M20"
+      ],
+      "group_ids": [],
+      "detail": "Public individual Companies House register searches are bounded. Official guidance updated 2026-06-09 explains records can be incomplete or inaccurate, not comprehensive legal evidence, and warns against bulk-download/degrading service. Crown copyright footer on register pages is not blanket OGL over filer records; candidate factual paraphrases only, owner admission and independent role/currentness confirmation required."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C04",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "pp13–14 Table 2.A total applications rejected FY24/25"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "pp15–16 para2.10, Table 2.A FY24/25 comparator"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "group_ids": [],
+      "detail": "Revalidation candidate, same period comparator: FY2024/25 originally stated 925 rejected applications for all supervisors, latest report comparator 933; no correction explanation established here. Do not overwrite an earlier value, trend chart, or treat as new-period append. Reconcile source owner/exact received returns and basis; 2025/26 count remains the latest period as reported."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C08",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202324D",
+          "location": "HMRC risk assessment table 2.I pp21–22 FY23/24 proportions"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "HMRC risk assessment table 2.I pp21–22 FY24/25 proportions"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p24 Table 2.I footnote 10"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-09",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "group_ids": [],
+      "detail": "Revalidation candidate: HMRC high/medium/low risk percentages FY23/24 originally 7/30/73 (sum 110; cannot reconcile), FY24/25 originally 8/17/75. FY25/26 original report explicitly corrects historic FY23/24 and FY24/25 data in footnote 10 to 7/15/77 each (also latest FY25/26 7/15/77, sum 99 due rounding/precision). Preserve predecessor values for review, never silently replace. Latest comparison revised, not additional new annual records. Risk proportions not a CIOS force score."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C10",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202324D",
+          "location": "pp30–32 para3.7 and Table3.A FY23/24 expenditure, original GBP45m"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "ch3 Table3.A comparator FY23/24"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p32 Table3.A comparator FY23/24"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-09",
+        "UKB-22"
+      ],
+      "group_ids": [],
+      "detail": "Revalidation candidate: FY23/24 all-supervisor expenditure on AML/CTF originally reported as estimated GBP45m, later reports use GBP46m comparator. No exact scope/rounding amendment found. Preserve as distinct reported comparator revisions; withhold clean trend of exact spend until source-owner clarification. Estimated expenditure not a canonical closed actual economic figure."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C12",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "p37 Table 3.D footnote3: change in compliance assessment denominator; FY23/24 and FY24/25 figures"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p33 para3.14 (small sample) and pp34–35 Table3.C"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-04",
+        "UKB-06",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "group_ids": [],
+      "detail": "Reporting break: FCA prior-year assessed-compliance percentages were based on assessments started, changed in FY24/25 to completed assessments. Original published values are not a like-for-like before/after effect; FY25/26 result visibility is limited by the small overall-outcome cohort. Keep these comparisons suppressed pending denominator alignment, no readiness score or causal conclusion."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C15",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202526D",
+          "location": "p45 para3.36; pp52–54 Table3.O, footnotes23–27"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-09",
+        "UKB-14",
+        "UKB-22"
+      ],
+      "group_ids": [],
+      "detail": "Reported comparator/scope conflict: FY25/26 PBS total spend estimated GBP23m in text versus GBP22m in Table3.O (FY24/25 GBP22m). Table estimate accountancy GBP17/18m, legal GBP5/4m; CIOT and ATT joint amount GBP0.694m duplicated in both entity rows, table totals adjusted; LSNI gave only 65% of relevant supervisory spend, no numerical amount; BSB and BAR NI no exact spend. Do not infer totals or double count joint expenditure. Hold rounded/conflicted figures for correction; expense estimates not closed row actuals."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C17",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R98-UKB-S-HMT202223D",
+          "location": "pp47–48 Tables3.A/B original FY22/23 enforcement"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202324D",
+          "location": "p51 Table4.D FCA FY22/23 comparator"
+        },
+        {
+          "source_id": "R98-UKB-S-HMT202425D",
+          "location": "p63 Table4.D FCA FY22/23 comparator"
+        }
+      ],
+      "requirement_ids": [
+        "UKB-05",
+        "UKB-06",
+        "UKB-12",
+        "UKB-22"
+      ],
+      "group_ids": [],
+      "detail": "Historical revalidation candidate: FY22/23 original all-supervisor enforcement table 1007 fines GBP196.559802m; FCA 7 fines GBP136.8231m within aggregate. Later FY23/24 and FY24/25 comparator FCA FY22/23 GBP139m; no explanation established in these captures. Keep original and revised values, do not substitute silently or treat as additional period, no chart until independent correction review."
+    },
+    {
+      "strand": "UKB",
+      "id": "R98-UKB-C23",
+      "kind": "exception",
+      "classification": "exception",
+      "record": {
+        "artifact": "2027-01-01-run-98-banking-certification-industry-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKB-03",
+        "UKB-04",
+        "UKB-06",
+        "UKB-08",
+        "UKB-10",
+        "UKB-13",
+        "UKB-14",
+        "UKB-17",
+        "UKB-18",
+        "UKB-20",
+        "UKB-22",
+        "UKB-24"
+      ],
+      "group_ids": [],
+      "detail": "Open scope/rights/access gaps: no qualifying latest applicable interim original found for this supervisory tax-year reporting; NCA SAR official public landing URL https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/money-laundering-and-illicit-finance/suspicious-activity-reports returned HTTP 403, no data carried and no alternate attempt. All new documents are candidates, no eligible retained reuse confirmed. Carry exact earlier R92 UK Finance/BBB restricted data, R52 DBT Machinery-of-Government metadata hold, source rights/withdrawals and query-bearing ONS workbook hold untouched; no retrieval or use. Missing official current economic denominator and role/SIC registry reconciliation, independent canonical subject/property scope, legal consolidation/in-force state, named customers/suppliers/contracts and complete ecosystem census. Do not label missing evidence non-applicable."
+    }
+  ],
+  "prior_R92_manifest": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-source-manifest.json",
+    "blob": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+    "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+    "json_pointer": "$"
+  },
+  "governance": "Source owner independent review required; no permission, adoption, runtime change, Source admission, public deep link or withdrawal bypass. Keep prior §5 Lloyds deep link hold, NatWest original-host commercial restriction, held ONS workbook, DBT MoG, UK Finance/BBB restrictions and TPC-004 gate. No raw originals persisted."
+}

@@ -1,0 +1,2301 @@
+{
+  "run_index": 98,
+  "wave": "Wave 7 banking certification depth; industry strand",
+  "slot_local": "2027-01-01T06:00:00+00:00",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "369c107328d929f87b54e06462b434cf61c15a22",
+  "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "scope": "UK Banking and wider Financial Services — existing role layer, AML/CTF cross-sector supervision; no new enterprise profile",
+  "requirements_crosswalk": {
+    "UKB": [
+      {
+        "requirement_id": "UKB-01",
+        "name": "Geographic/economic perimeter and exclusions",
+        "section": "I01",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[0]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C07"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R74-UKB-01",
+            "R74-UKB-19",
+            "R80-UKB-01",
+            "R80-UKB-02",
+            "R80-UKB-11",
+            "R86-UKB-01",
+            "R86-UKB-05"
+          ],
+          "held_refs": [
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C20",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Verify UK host and cross-sector supervisory scope; canonical references to FCA, HMT, HMRC and PBS roles; no equivalence to registered population. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I01",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-02",
+        "name": "Official classifications and overlap",
+        "section": "I01",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[1]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C07"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R68-UKB-13",
+            "R74-UKB-01",
+            "R74-UKB-15",
+            "R74-UKB-21",
+            "R80-UKB-02",
+            "R80-UKB-03",
+            "R80-UKB-06",
+            "R80-UKB-11",
+            "R86-UKB-01"
+          ],
+          "held_refs": [
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C20",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Obtain current approved formal role-to-SIC mapping and reconcile cross-sector duplicates, including digital payment roles. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I01",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-03",
+        "name": "Economic size and contribution",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[2]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "unchanged, carry forward prior exact row and gap",
+          "context_refs": [],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-13",
+            "R74-UKB-04",
+            "R74-UKB-19",
+            "R86-UKB-03",
+            "R86-UKB-05",
+            "R86-UKB-09"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Retain prior exact-row actions; no new findings this slot."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C20",
+            "R98-UKB-C22",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "carry-forward gap/context only",
+          "next": "No UK output/GVA denominator added; preserve workbook hold; independent permitted original output data required. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I02",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-04",
+        "name": "Demand and activity time series",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[3]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C02",
+            "R92-UKB-C06",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-13",
+            "R74-UKB-01",
+            "R74-UKB-02",
+            "R74-UKB-03",
+            "R74-UKB-06",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R80-UKB-01",
+            "R80-UKB-03",
+            "R80-UKB-11",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-08"
+          ],
+          "held_refs": [
+            "R74-UKB-16",
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C03",
+            "R98-UKB-C04",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C08",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C12",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16",
+            "R98-UKB-C22",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C04",
+            "R98-UKB-C08",
+            "R98-UKB-C12",
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Reconcile regulatory applications/rejection counts and intervention definitions; obtain latest applicable interim. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I02",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-05",
+        "name": "Economic mechanisms by major role",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[4]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C01",
+            "R92-UKB-C04",
+            "R92-UKB-C05",
+            "R92-UKB-C07"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-13",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-17",
+            "R74-UKB-18",
+            "R74-UKB-19",
+            "R80-UKB-04",
+            "R80-UKB-05",
+            "R80-UKB-06",
+            "R80-UKB-11",
+            "R86-UKB-01",
+            "R86-UKB-03",
+            "R86-UKB-05",
+            "R86-UKB-07",
+            "R86-UKB-09"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C09",
+            "R98-UKB-C10",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C15",
+            "R98-UKB-C16",
+            "R98-UKB-C17",
+            "R98-UKB-C19",
+            "R98-UKB-C20",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C10",
+            "R98-UKB-C15",
+            "R98-UKB-C17"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Separate regulator resources/fees/fines from financial output and operating economics; verify revised/estimated expenditures. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I02",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-06",
+        "name": "Historical comparable periods",
+        "section": "I02",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[5]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C02",
+            "R92-UKB-C06",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-13",
+            "R74-UKB-01",
+            "R74-UKB-02",
+            "R74-UKB-03",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-20",
+            "R80-UKB-01",
+            "R80-UKB-11",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-09"
+          ],
+          "held_refs": [
+            "R74-UKB-16",
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C01",
+            "R98-UKB-C03",
+            "R98-UKB-C04",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C08",
+            "R98-UKB-C09",
+            "R98-UKB-C10",
+            "R98-UKB-C11",
+            "R98-UKB-C12",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C15",
+            "R98-UKB-C16",
+            "R98-UKB-C17",
+            "R98-UKB-C22",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C01",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C04",
+            "R98-UKB-C08",
+            "R98-UKB-C10",
+            "R98-UKB-C12",
+            "R98-UKB-C15",
+            "R98-UKB-C17",
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Three latest annual tax-year comparators plus original fourth period for selected contexts; reconcile revision/denominator breaks and obtain interim. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I02",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-07",
+        "name": "Material participant population and tier approvals",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[6]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "unchanged, carry forward prior exact row and gap",
+          "context_refs": [],
+          "candidate_refs": [
+            "R68-UKB-02",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-13",
+            "R74-UKB-01",
+            "R74-UKB-02",
+            "R74-UKB-03",
+            "R74-UKB-06",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R74-UKB-21",
+            "R74-UKB-23",
+            "R80-UKB-01",
+            "R80-UKB-02",
+            "R80-UKB-07",
+            "R86-UKB-07"
+          ],
+          "held_refs": [
+            "R74-UKB-16",
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [],
+          "prior_next": "Retain prior exact-row actions; no new findings this slot."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C14",
+            "R98-UKB-C15",
+            "R98-UKB-C18",
+            "R98-UKB-C20",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C14",
+            "R98-UKB-C18"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C15"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Independent complete material role census with legal-entity/dedup; 25 supervisory roles distinct from whole ecosystem. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I03",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-08",
+        "name": "Core role profiles",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[7]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C05",
+            "R92-UKB-C06"
+          ],
+          "candidate_refs": [
+            "R68-UKB-03",
+            "R68-UKB-12",
+            "R74-UKB-01",
+            "R74-UKB-06",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-18",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R80-UKB-02",
+            "R80-UKB-03",
+            "R80-UKB-05",
+            "R80-UKB-06",
+            "R80-UKB-07",
+            "R86-UKB-01",
+            "R86-UKB-04",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C20",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "carry-forward gap/context only",
+          "next": "Underlying core enterprise profile work remains required; this sector context does not close a core Twin atom. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I03",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-09",
+        "name": "Enabling and oversight role profiles",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[8]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C02",
+            "R92-UKB-C03",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R68-UKB-13",
+            "R74-UKB-06",
+            "R74-UKB-15",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-07",
+            "R80-UKB-09",
+            "R86-UKB-01",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09",
+            "R86-UKB-10"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C08",
+            "R98-UKB-C09",
+            "R98-UKB-C10",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C15",
+            "R98-UKB-C16",
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C20",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16",
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C08",
+            "R98-UKB-C10",
+            "R98-UKB-C15"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Validate role/perimeter existing entities; small PBS estimates and oversight responsibilities require source review. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I03",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-10",
+        "name": "Competition and structure",
+        "section": "I03",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[9]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "unchanged, carry forward prior exact row and gap",
+          "context_refs": [],
+          "candidate_refs": [
+            "R68-UKB-03",
+            "R68-UKB-10",
+            "R68-UKB-12",
+            "R74-UKB-15",
+            "R74-UKB-17",
+            "R80-UKB-03",
+            "R80-UKB-07",
+            "R86-UKB-03"
+          ],
+          "held_refs": [
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [],
+          "prior_next": "Retain prior exact-row actions; no new findings this slot."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C20",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "carry-forward gap/context only",
+          "next": "No market share or competition series; supervisor population not market participant denominator. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I03",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-11",
+        "name": "Role value chains",
+        "section": "I04",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[10]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C01",
+            "R92-UKB-C02",
+            "R92-UKB-C03",
+            "R92-UKB-C05",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R68-UKB-13",
+            "R74-UKB-06",
+            "R74-UKB-15",
+            "R74-UKB-18",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R80-UKB-04",
+            "R80-UKB-06",
+            "R80-UKB-07",
+            "R86-UKB-01",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09",
+            "R86-UKB-10"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C20",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Map actual AML governance/control/value-chain vs economic value chain; verify scope and service flows. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I04",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-12",
+        "name": "Dependencies and control points",
+        "section": "I04",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[11]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C01",
+            "R92-UKB-C02",
+            "R92-UKB-C03"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R74-UKB-04",
+            "R74-UKB-06",
+            "R74-UKB-15",
+            "R74-UKB-17",
+            "R74-UKB-18",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-04",
+            "R80-UKB-07",
+            "R80-UKB-08",
+            "R80-UKB-09",
+            "R86-UKB-01",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-07",
+            "R86-UKB-09",
+            "R86-UKB-10"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C04",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C08",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C12",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16",
+            "R98-UKB-C17",
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C20",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C07",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16",
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C04",
+            "R98-UKB-C08",
+            "R98-UKB-C12",
+            "R98-UKB-C17"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Validate control-state linkage, revised data and responsible population; no extrapolation to enterprise implementation. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I04",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-13",
+        "name": "Customers and demand alternatives",
+        "section": "I05",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[12]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C01",
+            "R92-UKB-C05",
+            "R92-UKB-C06",
+            "R92-UKB-C07"
+          ],
+          "candidate_refs": [
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R74-UKB-02",
+            "R74-UKB-06",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-18",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R74-UKB-21",
+            "R80-UKB-05",
+            "R86-UKB-01",
+            "R86-UKB-04",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08"
+          ],
+          "held_refs": [
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C20",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "carry-forward gap/context only",
+          "next": "No named demand/customer claim; preserve all incumbent customer/demand gaps, distinguish supervision relation. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I05",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-14",
+        "name": "Suppliers and inter-industry dependencies",
+        "section": "I05",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[13]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C03"
+          ],
+          "candidate_refs": [
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R68-UKB-13",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R80-UKB-04",
+            "R80-UKB-06",
+            "R80-UKB-07",
+            "R86-UKB-01",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-07",
+            "R86-UKB-08"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C06",
+            "R98-UKB-C09",
+            "R98-UKB-C14",
+            "R98-UKB-C15",
+            "R98-UKB-C20",
+            "R98-UKB-C21",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C06",
+            "R98-UKB-C09",
+            "R98-UKB-C14"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C15",
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "No suppliers/contracts inferred; confirm actual service dependency and official classification. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I05",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-15",
+        "name": "Regulatory landscape and dated obligations",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[14]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C01",
+            "R92-UKB-C02",
+            "R92-UKB-C03",
+            "R92-UKB-C05",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-12",
+            "R74-UKB-01",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-06",
+            "R74-UKB-19",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-02",
+            "R80-UKB-05",
+            "R80-UKB-08",
+            "R80-UKB-09",
+            "R86-UKB-01",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-04",
+            "R86-UKB-10"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C07",
+            "R98-UKB-C16",
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C02",
+            "R98-UKB-C07",
+            "R98-UKB-C16",
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Obtain current consolidated MLR instruments and Bill status/secondary legislation; review current vs future regime independently. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I06",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-16",
+        "name": "Economic, societal and environmental forces",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[15]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C04",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-12",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-17",
+            "R74-UKB-18",
+            "R74-UKB-23",
+            "R80-UKB-04",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-06",
+            "R86-UKB-10"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C21",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "No outcome or fee burden quantified; evaluate policy mechanism after approved facts and evidence of impact. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I06",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-17",
+        "name": "Technology and competitive disruption",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[16]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C03"
+          ],
+          "candidate_refs": [
+            "R68-UKB-12",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-09"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C05",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C19",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C05",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Pilot data sharing only reported at authority level; validate technical dependencies, actual systems/vendors and dates. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I06",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-18",
+        "name": "PESTLE, Five Forces, SWOT synthesis",
+        "section": "I06",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[17]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "unchanged, carry forward prior exact row and gap",
+          "context_refs": [],
+          "candidate_refs": [
+            "R68-UKB-02",
+            "R68-UKB-11",
+            "R68-UKB-13",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-17",
+            "R74-UKB-18",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R74-UKB-23"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Retain prior exact-row actions; no new findings this slot."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C20",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "carry-forward gap/context only",
+          "next": "Independent force/model derivation from admitted facts, no scores or opportunities asserted. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I06",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-19",
+        "name": "Structural change and programmes",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[18]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C04"
+          ],
+          "candidate_refs": [
+            "R68-UKB-12",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-08",
+            "R80-UKB-09",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-10"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Separate announced October 2025 decision, June 2026 response, preparatory activities and conditional target; confirm enacted/operational state. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I07",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-20",
+        "name": "Disclosed contracts, partnerships and commercial questions",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[19]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C03"
+          ],
+          "candidate_refs": [
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C19",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "No partnerships/technology awards/contracts from policy or consultation; obtain disclosed amounts and counterparty state. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I07",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-21",
+        "name": "Scenarios and decision triggers",
+        "section": "I07",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[20]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C04"
+          ],
+          "candidate_refs": [
+            "R68-UKB-12",
+            "R74-UKB-23",
+            "R80-UKB-08",
+            "R80-UKB-09"
+          ],
+          "held_refs": [],
+          "revalidation_refs": [],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C18",
+            "R98-UKB-C19",
+            "R98-UKB-C21",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C18",
+            "R98-UKB-C19"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Use conditional legislation/transfer milestones as scenario triggers only; independently validate currentness. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I07",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-22",
+        "name": "Temporal revision and conflicts",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[21]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "source-held candidate context or linked retained review; no change at independent gates",
+          "context_refs": [
+            "R92-UKB-C01",
+            "R92-UKB-C02",
+            "R92-UKB-C03",
+            "R92-UKB-C04",
+            "R92-UKB-C05",
+            "R92-UKB-C06",
+            "R92-UKB-C07",
+            "R92-UKB-C08"
+          ],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R68-UKB-13",
+            "R74-UKB-01",
+            "R74-UKB-02",
+            "R74-UKB-03",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-06",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-17",
+            "R74-UKB-18",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-01",
+            "R80-UKB-02",
+            "R80-UKB-03",
+            "R80-UKB-11",
+            "R86-UKB-01",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09",
+            "R86-UKB-10"
+          ],
+          "held_refs": [
+            "R74-UKB-16",
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Read linked context, acquire exact original bytes/locator and verify scope/novelty/rights; then independently review all material atoms. Do not discard prior row obligations."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C01",
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C04",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C08",
+            "R98-UKB-C09",
+            "R98-UKB-C10",
+            "R98-UKB-C11",
+            "R98-UKB-C12",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C15",
+            "R98-UKB-C16",
+            "R98-UKB-C17",
+            "R98-UKB-C18",
+            "R98-UKB-C22",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C01",
+            "R98-UKB-C02",
+            "R98-UKB-C03",
+            "R98-UKB-C05",
+            "R98-UKB-C06",
+            "R98-UKB-C09",
+            "R98-UKB-C11",
+            "R98-UKB-C13",
+            "R98-UKB-C14",
+            "R98-UKB-C16",
+            "R98-UKB-C18"
+          ],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C04",
+            "R98-UKB-C08",
+            "R98-UKB-C10",
+            "R98-UKB-C12",
+            "R98-UKB-C15",
+            "R98-UKB-C17",
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Reconcile all documented comparator conflicts/dates/rounding/lifecycle. Continue exact retained dedup and withdrawal checks. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I08",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-23",
+        "name": "Industry user journey and provenance",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[22]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "unchanged, carry forward prior exact row and gap",
+          "context_refs": [],
+          "candidate_refs": [
+            "R68-UKB-01",
+            "R68-UKB-02",
+            "R68-UKB-03",
+            "R68-UKB-04",
+            "R68-UKB-05",
+            "R68-UKB-06",
+            "R68-UKB-07",
+            "R68-UKB-08",
+            "R68-UKB-09",
+            "R68-UKB-10",
+            "R68-UKB-11",
+            "R68-UKB-12",
+            "R68-UKB-13",
+            "R74-UKB-01",
+            "R74-UKB-02",
+            "R74-UKB-03",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-06",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-17",
+            "R74-UKB-18",
+            "R74-UKB-19",
+            "R74-UKB-20",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-11",
+            "R86-UKB-01",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09",
+            "R86-UKB-10"
+          ],
+          "held_refs": [
+            "R74-UKB-16",
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Retain prior exact-row actions; no new findings this slot."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C01",
+            "R98-UKB-C22",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [
+            "R98-UKB-C01"
+          ],
+          "held_revalidation_context_refs": [],
+          "closed_atomic_refs": [],
+          "status": "exactly sourced partial context",
+          "next": "Review proposed native displays and original revision drill-down; suppress invalid overlap/revised series. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I08",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      },
+      {
+        "requirement_id": "UKB-24",
+        "name": "Scope and independent release review",
+        "section": "I08",
+        "schedule_tier": "industry",
+        "prior_exact_row": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+          "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+          "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+          "json_pointer": "$.requirements_crosswalk.UKB[23]"
+        },
+        "applicability": "Applicable or conditional based on independently approved perimeter; non-access not non-applicability. Stable planning links; not certification denominator.",
+        "before": {
+          "status": "unchanged, carry forward prior exact row and gap",
+          "context_refs": [],
+          "candidate_refs": [
+            "R74-UKB-01",
+            "R74-UKB-03",
+            "R74-UKB-04",
+            "R74-UKB-05",
+            "R74-UKB-07",
+            "R74-UKB-08",
+            "R74-UKB-09",
+            "R74-UKB-10",
+            "R74-UKB-11",
+            "R74-UKB-12",
+            "R74-UKB-13",
+            "R74-UKB-14",
+            "R74-UKB-15",
+            "R74-UKB-17",
+            "R74-UKB-19",
+            "R74-UKB-21",
+            "R74-UKB-22",
+            "R74-UKB-23",
+            "R80-UKB-11",
+            "R86-UKB-01",
+            "R86-UKB-02",
+            "R86-UKB-03",
+            "R86-UKB-04",
+            "R86-UKB-05",
+            "R86-UKB-06",
+            "R86-UKB-07",
+            "R86-UKB-08",
+            "R86-UKB-09",
+            "R86-UKB-10"
+          ],
+          "held_refs": [
+            "R74-UKB-16",
+            "R80-UKB-10"
+          ],
+          "revalidation_refs": [
+            "R80-UKB-11"
+          ],
+          "prior_next": "Retain prior exact-row actions; no new findings this slot."
+        },
+        "after": {
+          "context_refs": [
+            "R98-UKB-C20",
+            "R98-UKB-C23",
+            "R98-UKB-C24"
+          ],
+          "research_ready_context_refs": [],
+          "held_revalidation_context_refs": [
+            "R98-UKB-C23"
+          ],
+          "closed_atomic_refs": [],
+          "status": "carry-forward gap/context only",
+          "next": "Independent admission, canonical model, served QA and certification stages all pending; no readiness score or gate. Preserve prior exact-row obligations."
+        },
+        "target_native_view": "I08",
+        "stages": {
+          "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+          "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+          "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+          "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+          "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+          "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+          "certification": "independent review required; no gate passed or seal asserted"
+        }
+      }
+    ]
+  },
+  "industry_before_after_fields": [
+    {
+      "domain": "identity and legal/reporting perimeter",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C01",
+        "R92-UKB-C05",
+        "R92-UKB-C07"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C02",
+        "R98-UKB-C06",
+        "R98-UKB-C18",
+        "R98-UKB-C20",
+        "R98-UKB-C23"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Existing industry perimeter/roles and overlaps only. No new entity IDs or classification assignment. Carry all previous gap obligations forward.",
+      "native_target": "Landscape",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    },
+    {
+      "domain": "multi-period economics and reconciliations",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C02",
+        "R92-UKB-C04"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C03",
+        "R98-UKB-C04",
+        "R98-UKB-C05",
+        "R98-UKB-C06",
+        "R98-UKB-C08",
+        "R98-UKB-C09",
+        "R98-UKB-C10",
+        "R98-UKB-C11",
+        "R98-UKB-C13",
+        "R98-UKB-C14",
+        "R98-UKB-C15",
+        "R98-UKB-C16",
+        "R98-UKB-C17",
+        "R98-UKB-C20"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Hold comparative anomalies, estimates and overlap, missing output/interim and independently eligible economic series. Carry all previous gap obligations forward.",
+      "native_target": "Inside",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    },
+    {
+      "domain": "functions/customer and service flows",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C01",
+        "R92-UKB-C03",
+        "R92-UKB-C05"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C02",
+        "R98-UKB-C05",
+        "R98-UKB-C06",
+        "R98-UKB-C07",
+        "R98-UKB-C18",
+        "R98-UKB-C20"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Role flow, gatekeeping and regulation; no complete value-chain, market demand or customer routes. Carry all previous gap obligations forward.",
+      "native_target": "Inside",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    },
+    {
+      "domain": "leadership and accountability",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C03"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C02",
+        "R98-UKB-C18",
+        "R98-UKB-C19"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Current supervisory powers/accountability vs proposed statutory change; current leadership and legal binding verification pending. Carry all previous gap obligations forward.",
+      "native_target": "Inside",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    },
+    {
+      "domain": "technology and dependencies",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C03"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C07",
+        "R98-UKB-C09",
+        "R98-UKB-C11",
+        "R98-UKB-C18",
+        "R98-UKB-C19",
+        "R98-UKB-C21"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Only authority-side data-sharing and risk-monitoring mechanisms; firm systems/vendor dependencies still not evidenced. Carry all previous gap obligations forward.",
+      "native_target": "Inside",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    },
+    {
+      "domain": "supplier/customer/contract role and state",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C01",
+        "R92-UKB-C03",
+        "R92-UKB-C05",
+        "R92-UKB-C06"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C02",
+        "R98-UKB-C14",
+        "R98-UKB-C18",
+        "R98-UKB-C19",
+        "R98-UKB-C20",
+        "R98-UKB-C23"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Named supervisory roles are not suppliers/customers, no contracts; complete evidenced relationship graph outstanding. Carry all previous gap obligations forward.",
+      "native_target": "Inside",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    },
+    {
+      "domain": "dated strategy/forces/mechanisms, measured outcomes and uncertainty",
+      "subject": "UK Banking and wider Financial Services",
+      "scope": "UK industry supervisory role overlay, not whole financial market or enterprise output",
+      "prior_exact_field": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-requirements-and-field-gap-matrix.json",
+        "blob": "3f3f58aab45925e218562bc6196b3a7153f11cdf",
+        "ref": "369c107328d929f87b54e06462b434cf61c15a22",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "before": "Context only; original SHA HOLD, carry all applicable prior gaps; no new independent coverage",
+      "prior_context_refs": [
+        "R92-UKB-C04",
+        "R92-UKB-C05",
+        "R92-UKB-C07"
+      ],
+      "after_context_refs": [
+        "R98-UKB-C18",
+        "R98-UKB-C19",
+        "R98-UKB-C21",
+        "R98-UKB-C22"
+      ],
+      "after": "Original-backed partial candidate context only; no independent coverage change.",
+      "remaining_action": "Conditional transition, no in-force claim, score or causal outcome; independent scenario/model QA required. Carry all previous gap obligations forward.",
+      "native_target": "Forces",
+      "presentation": "C22 proposed explanatory display; review only, no graphic served.",
+      "stages": {
+        "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+        "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+        "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+        "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+        "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+        "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+        "certification": "independent review required; no gate passed or seal asserted"
+      }
+    }
+  ],
+  "stages": {
+    "research": "exact-original captured context only, no qualifying typed group; prior obligations retained",
+    "original_revision_verification": "12 clean exact candidate revisions captured and hashed (4 content PDF, 4 publication metadata, reform decision/consultation/outcome metadata and outcome PDF); independent verification pending",
+    "source_admission": "independent Source-owner explicit operation/rights/purpose/audience/currentness pending",
+    "canonical_binding": "independent subject/role/population/metric/novelty and classification review pending",
+    "analytical_model": "independent causal and completeness review pending; policy intent not actual outcomes",
+    "served_coverage": "independent native presentation/provenance QA pending; no served graphics",
+    "certification": "independent review required; no gate passed or seal asserted"
+  },
+  "qualification": "Context observations are source-revision-backed candidate claims, not eligibility or atom admissions. No full Twin, denominator, readiness or approval status. Prior scope/holds and all missing independent stages remain."
+}

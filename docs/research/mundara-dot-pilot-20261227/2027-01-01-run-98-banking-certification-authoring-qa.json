@@ -1,0 +1,793 @@
+{
+  "run_index": 98,
+  "wave": 7,
+  "slot_local": "2027-01-01T06:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "369c107328d929f87b54e06462b434cf61c15a22",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible operation expansion, canonical/model/served change, certification, integration, release or deployment.",
+  "pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "linter_git_blob": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+  "inventory_git_blob": "92199c39956067d21ee090a6894f64ca5467631b",
+  "structured_predicates_git_blob": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+  "reports": [
+    {
+      "candidate_factual_groups": 28,
+      "candidate_lanes": {
+        "monetary": 28
+      },
+      "candidate_measure_positions": 127,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "exception": 2,
+        "fact_requiring_other_route": 5,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 3,
+      "linked_context_items": 12,
+      "mission_id": "R98-LBG-MBNA-gap-closure",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R74-LBG-F01",
+        "R74-LBG-F02",
+        "R74-LBG-F03",
+        "R74-LBG-F04",
+        "R74-LBG-F05",
+        "R74-LBG-F06",
+        "R74-LBG-F08",
+        "R74-LBG-F10",
+        "R74-LBG-F11",
+        "R74-LBG-F12",
+        "R74-LBG-F13",
+        "R74-LBG-F14",
+        "R74-LBG-F18",
+        "R74-LBG-F19",
+        "R74-LBG-F20",
+        "R74-LBG-F21",
+        "R74-LBG-F22",
+        "R74-LBG-F23",
+        "R74-LBG-F24",
+        "R74-LBG-F29",
+        "R74-LBG-F30",
+        "R74-LBG-F31",
+        "R74-LBG-M01",
+        "R74-LBG-M02",
+        "R74-LBG-M03",
+        "R74-LBG-M04",
+        "R74-LBG-M05",
+        "R74-LBG-M06",
+        "R74-LBG-M13",
+        "R74-LBG-M14",
+        "R74-LBG-M20",
+        "R74-LBG-P01",
+        "R74-LBG-P02",
+        "R74-LBG-P03",
+        "R74-LBG-P04",
+        "R74-LBG-P05",
+        "R74-LBG-P06",
+        "R74-LBG-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R74-LBG-F07",
+        "R74-LBG-F09",
+        "R74-LBG-F15",
+        "R74-LBG-F16",
+        "R74-LBG-F17",
+        "R74-LBG-F25",
+        "R74-LBG-F26",
+        "R74-LBG-F27",
+        "R74-LBG-F28",
+        "R74-LBG-M07",
+        "R74-LBG-M08",
+        "R74-LBG-M09",
+        "R74-LBG-M10",
+        "R74-LBG-M11",
+        "R74-LBG-M12",
+        "R74-LBG-M15",
+        "R74-LBG-M16",
+        "R74-LBG-M17",
+        "R74-LBG-M18",
+        "R74-LBG-M19"
+      ],
+      "production_authority": false,
+      "sector": "banking",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "candidate_factual_groups": 0,
+      "candidate_lanes": {},
+      "candidate_measure_positions": 0,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 2,
+        "fact_requiring_other_route": 11,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 11,
+      "linked_context_items": 17,
+      "mission_id": "R98-NWG-gap-closure",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R74-NWG-F01",
+        "R74-NWG-F02",
+        "R74-NWG-F03",
+        "R74-NWG-F04",
+        "R74-NWG-F05",
+        "R74-NWG-F06",
+        "R74-NWG-F08",
+        "R74-NWG-F10",
+        "R74-NWG-F11",
+        "R74-NWG-F12",
+        "R74-NWG-F13",
+        "R74-NWG-F18",
+        "R74-NWG-F19",
+        "R74-NWG-F20",
+        "R74-NWG-F21",
+        "R74-NWG-F22",
+        "R74-NWG-F25",
+        "R74-NWG-F26",
+        "R74-NWG-F29",
+        "R74-NWG-F30",
+        "R74-NWG-F31",
+        "R74-NWG-M01",
+        "R74-NWG-M02",
+        "R74-NWG-M03",
+        "R74-NWG-M05",
+        "R74-NWG-M08",
+        "R74-NWG-M09",
+        "R74-NWG-M13",
+        "R74-NWG-M19",
+        "R74-NWG-M20",
+        "R74-NWG-P01",
+        "R74-NWG-P02",
+        "R74-NWG-P03",
+        "R74-NWG-P05",
+        "R74-NWG-P06",
+        "R74-NWG-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R74-NWG-F07",
+        "R74-NWG-F09",
+        "R74-NWG-F14",
+        "R74-NWG-F15",
+        "R74-NWG-F16",
+        "R74-NWG-F17",
+        "R74-NWG-F23",
+        "R74-NWG-F24",
+        "R74-NWG-F27",
+        "R74-NWG-F28",
+        "R74-NWG-M04",
+        "R74-NWG-M06",
+        "R74-NWG-M07",
+        "R74-NWG-M10",
+        "R74-NWG-M11",
+        "R74-NWG-M12",
+        "R74-NWG-M14",
+        "R74-NWG-M15",
+        "R74-NWG-M16",
+        "R74-NWG-M17",
+        "R74-NWG-M18",
+        "R74-NWG-P04"
+      ],
+      "production_authority": false,
+      "sector": "banking",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "candidate_factual_groups": 0,
+      "candidate_lanes": {},
+      "candidate_measure_positions": 0,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 7,
+        "fact_requiring_other_route": 13,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 12,
+      "linked_context_items": 24,
+      "mission_id": "R98-UKB-gap-closure",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "UKB-01",
+        "UKB-02",
+        "UKB-03",
+        "UKB-04",
+        "UKB-05",
+        "UKB-06",
+        "UKB-07",
+        "UKB-08",
+        "UKB-09",
+        "UKB-10",
+        "UKB-11",
+        "UKB-12",
+        "UKB-13",
+        "UKB-14",
+        "UKB-15",
+        "UKB-16",
+        "UKB-17",
+        "UKB-18",
+        "UKB-19",
+        "UKB-20",
+        "UKB-21",
+        "UKB-22",
+        "UKB-23",
+        "UKB-24"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "banking",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    }
+  ],
+  "exact_source_rehash_count": 26,
+  "unique_ids": 81,
+  "unique_sources": 26,
+  "unique_exact_pairs": 26,
+  "authority_read_ledger": [
+    {
+      "path": "README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "chars": 3778,
+      "treeSize": 3778
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "chars": 1586,
+      "treeSize": 1610
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "chars": 6791,
+      "treeSize": 6795
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "chars": 6016,
+      "treeSize": 6019
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "chars": 19182,
+      "treeSize": 19182
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "chars": 18847,
+      "treeSize": 18993
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "chars": 7944,
+      "treeSize": 7950
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "chars": 15154,
+      "treeSize": 15255
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "chars": 13601,
+      "treeSize": 13678
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "chars": 15477,
+      "treeSize": 15496
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "chars": 7819,
+      "treeSize": 7823
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "chars": 13859,
+      "treeSize": 13871
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "chars": 8092,
+      "treeSize": 8094
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "chars": 68675,
+      "treeSize": 68675
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "chars": 34436,
+      "treeSize": 34456
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "chars": 5531,
+      "treeSize": 5535
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "chars": 12373,
+      "treeSize": 12381
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Lloyds-Q326-reuse-review-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "6e4c4510bd59f9dfcc6e65896ec3badd5ecaff9a",
+      "chars": 12567,
+      "treeSize": 12575
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "chars": 11896,
+      "treeSize": 11902
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "chars": 12818,
+      "treeSize": 12818
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "chars": 11606,
+      "treeSize": 11606
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "tree": 3,
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "chars": 12802,
+      "treeSize": 12802
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "chars": 23832,
+      "treeSize": 23870
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "chars": 7736,
+      "treeSize": 7743
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "chars": 44600,
+      "treeSize": 44661
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprise_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3c62e4fb0eebefd4e9819d8c6711cf983a3cdc13",
+      "chars": 2914,
+      "treeSize": 2926
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "chars": 30467,
+      "treeSize": 30505
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "chars": 14608,
+      "treeSize": 14615
+    },
+    {
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "chars": 14893,
+      "treeSize": 14902
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/managed-activation-configuration.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f6651a6d5909fa7420447282efad3fe11ccea9da",
+      "chars": 5918,
+      "treeSize": 5920
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "chars": 450894,
+      "treeSize": 451240
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "9ab767b87ec239388a8dd2e067d5483d55d63dfa",
+      "chars": 17183,
+      "treeSize": 17238
+    },
+    {
+      "path": "tests/test_mundara_p61_economics.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3500e00cfcc3326a8cce963731d1dcf48f1ec844",
+      "chars": 7949,
+      "treeSize": 7949
+    },
+    {
+      "path": "tests/test_mundara_p6_enterprises.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "90bb6a5bafbacee474bf44913634e964f6bee200",
+      "chars": 9283,
+      "treeSize": 9293
+    },
+    {
+      "path": "tests/test_mundara_p6_taxonomy.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "0bb1b9170c34c0d52048abb885c052f63962edab",
+      "chars": 6354,
+      "treeSize": 6354
+    },
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "chars": 33838,
+      "treeSize": 34032
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "chars": 18330,
+      "treeSize": 18341
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/lloyds-q3-disposition.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "4f5e4b2a720dd0465f1aa8624639195604a83036",
+      "chars": 14330,
+      "treeSize": 14349
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/LL-LANDSCAPE-ANNUAL.txt",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "8fba75dc65269bebf564b1c2d115e43cfff0b997",
+      "chars": 51,
+      "treeSize": 51
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/PFI-Lloyds-Q326.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "a16f35b83722c1ad6dda5aba3e26af5a74770e22",
+      "chars": 52892,
+      "treeSize": 52894
+    },
+    {
+      "path": "enterprise-knowledge/banking/research-model/source-snapshots/PR-LBG-AR25.txt",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "e933eedc1bff82368002f42fdc4613cc93ddf579",
+      "chars": 147,
+      "treeSize": 148
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "chars": 102108,
+      "treeSize": 102114
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "tree": 2,
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "chars": 32362,
+      "treeSize": 32364
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "chars": 129805,
+      "treeSize": 130117
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "chars": 24211,
+      "treeSize": 24234
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "chars": 139451,
+      "treeSize": 139559
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "chars": 87861,
+      "treeSize": 87964
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "chars": 4285,
+      "treeSize": 4288
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "chars": 5357,
+      "treeSize": 5369
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "chars": 6100,
+      "treeSize": 6102
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/banking-aviation-audit.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "chars": 11123,
+      "treeSize": 11197
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/government-energy-audit.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "dbf68c9c2158354b1838b5b272926b96a5d22bff",
+      "chars": 13024,
+      "treeSize": 13159
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "chars": 23729,
+      "treeSize": 23903
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "chars": 11488
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "chars": 7351
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/economic-composition.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "28b885f3c8339f477a1cb8bbf820d77d4247b1a9",
+      "chars": 8355
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/enterprise-depth.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "ea6cbd15628c3a3a6898b4ea292f191adc9a68fc",
+      "chars": 6627
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "chars": 19315
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "chars": 44399
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "b7f3ef963d33aed62ee8438dc2cbaffb51bb55bc",
+      "chars": 8017
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "chars": 9387
+    },
+    {
+      "path": "docs/product/flora-delivery-acceleration/Human-Understanding-Standard-v1.0.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "92a8c6084e0f1aad4b1ca39e91aecac52dd9c522",
+      "chars": 8654
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "chars": 8749
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Owner-Decisions.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "tree": 0,
+      "sha": "31fe2a6a2e05076a8d70f893e206a363e7346d8e",
+      "chars": 4941
+    }
+  ],
+  "draft_context_read_ledger": [
+    {
+      "path": "docs/flora-runtime/mundara-p62/banking-aviation-audit.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "expected": "892405e2b27e7fbc94cbda24dcc50eaac8809cd5",
+      "chars": 11123,
+      "authority": "draft planning only"
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p73/README.md",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "expected": "50e6c26dbfeb9289b248120ae9cb1165f7c5059a",
+      "chars": 7935,
+      "authority": "draft planning only"
+    },
+    {
+      "path": "cios/applications/flora/mundara_p73_depth.py",
+      "ref": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "sha": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "expected": "3f4120288f9f4c7d169905210511e3aa5f14546c",
+      "chars": 14893,
+      "authority": "draft planning only"
+    }
+  ],
+  "context_prs": [
+    {
+      "number": 808,
+      "merged": true,
+      "state": "closed",
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c",
+      "base": "e89114b9fd070b0e9c2da1db265705203b56ea67"
+    },
+    {
+      "number": 816,
+      "merged": true,
+      "state": "closed",
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7",
+      "base": "8b3ea34ced3470b8512db6619acb03ab3331261a"
+    },
+    {
+      "number": 817,
+      "merged": false,
+      "state": "open",
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "base": "8b3ea34ced3470b8512db6619acb03ab3331261a"
+    }
+  ],
+  "scope": "shape check only; no independent actual novelty, source eligibility, model, publication or certification; no production authorization"
+}
