@@ -1,0 +1,844 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R97-V3",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R97-V3-C-CONTRACTPERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M08",
+        "R73-V3-P01",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp 1,4,12,44; preamble; clauses 3.1–3.5"
+        },
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "Overview; What is out of scope; Who is this available to"
+        },
+        {
+          "source_id": "R97-V3-S-AWARD23",
+          "location": "Award announcement 2023-04-13"
+        }
+      ],
+      "text": "Reported contract design: SP-22-005 is between Scottish Ministers acting through Scottish Procurement and Vodafone Ltd for Scottish public bodies. It is a single-supplier, multi-user framework, not a promise of exclusivity or minimum work. Each public body is a separate legal person; Scottish Ministers are not automatically liable for another body's obligations. Fixed telephony and WAN are excluded, as are NHS organisations according to current buyer guidance. Date of execution is not populated in publicly available contract copy (p44); supplier award is evidenced separately. This is a legacy Vodafone Ltd legal relationship, not a VodafoneThree-wide contract value, SIC definition, current end-customer relationship or instruction to transfer legal party."
+    },
+    {
+      "id": "R97-V3-C-FRAMEWORKTIMELINE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F09",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M18",
+        "R73-V3-M19",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-AWARD20",
+          "location": "Opening award announcement"
+        },
+        {
+          "source_id": "R97-V3-S-SGFOI",
+          "location": "Response items 1–6"
+        },
+        {
+          "source_id": "R97-V3-S-EXT21",
+          "location": "Opening extension announcement"
+        },
+        {
+          "source_id": "R97-V3-S-AWARD23",
+          "location": "Initial period and award paragraph"
+        },
+        {
+          "source_id": "R97-V3-S-EXT26",
+          "location": "Opening extension and pricing paragraphs"
+        },
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "Contract status, dates, All updates"
+        },
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF p12 clause 4"
+        }
+      ],
+      "text": "Scottish Procurement announced the first national MVD framework 2020-03-25; FOI dates actual award 2020-03-20. December 2021 announcement set an expiry of 2023-03-16. The second generation was awarded after standstill, announced 2023-04-13, commenced 2023-04-15 for 36 months and allowed a 12-month extension; 2026-02-09 announcement reports extension to 2027-04-14 with final-year pricing unchanged. Guidance updated 2026-02-05 confirms the term and labels it live at that revision. Public copy sets initial expiry 2026-04-14 and extension up to four years. The apparent gap between prior stated expiry and new commencement is not proof no services/no intervening extension. Award, commencement, expiry and extension are separate events; current status and actual buyer call-off extension require fresh evidence."
+    },
+    {
+      "id": "R97-V3-C-CONTRACTECONOMICS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F26",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp13,70–81,82 clause 7; Schedule 2 redacted pricing and Schedule 3 §2.5"
+        },
+        {
+          "source_id": "R97-V3-S-AWARD20",
+          "location": "Pricing benefit paragraph"
+        },
+        {
+          "source_id": "R97-V3-S-AWARD23",
+          "location": "Average tariff comparison"
+        },
+        {
+          "source_id": "R97-V3-S-EXT26",
+          "location": "Pricing paragraph"
+        },
+        {
+          "source_id": "R97-V3-S-GUIDEUSE",
+          "location": "Pricing"
+        }
+      ],
+      "text": "Public contracting facts distinguish tariff control and actual receipts. Clause 7 sets prices without unilateral increases during the framework; parties can agree lower call-off prices. Schedule 3 §2.5 applies agreed pricing to the call-off duration including optional extensions. 2020 announcement claimed 30–40% savings against then public-sector prices; 2023 announcement reported average core voice/data tariff savings of 50–60% against previous framework rates. These have different baselines and are neither measured realized savings, audited Vodafone income/cost, margin, nor ARPU; do not compound them. The 2026 extension announces unchanged prices for final year. Exact tariff cells are redacted in public agreement; guide states some services individually priced on agreement. No buyer-level price or operator economics inferred."
+    },
+    {
+      "id": "R97-V3-C-CALLOFFMECHANICS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F19",
+        "R73-V3-F26",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M07",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp12–14 clauses 4,8–9; pp82–89 Schedule 3 and Annex A"
+        },
+        {
+          "source_id": "R97-V3-S-GUIDEINFO",
+          "location": "Framework and call-off contract period"
+        },
+        {
+          "source_id": "R97-V3-S-GUIDEUSE",
+          "location": "Ordering; Devices and accessories; Equipment credit/tech fund"
+        }
+      ],
+      "text": "Buyer-specific call-off requires direct award against Schedule 5 and jointly agreed/signed order form (Annex A of Schedule 3). The framework can no longer create new call-offs after expiry or during relevant suspension, but existing call-offs may continue after framework expiry/termination; guidance gives 24–48 months, cap 48 months in Schedule 3. Individual connections can be cancelled independently without minimum duration except pro-rata equipment-credit recovery if terminated within 24 months. A higher monthly tariff may offer a GBP 50 equipment credit; unused credit void at expiry, with advance notification requirement. Credit is product/offer term, not borrowing or booked revenue. Guide outlines outright purchase, financing without stated interest, leasing or lifecycle alternatives; actual take-up/contract volume unknown."
+    },
+    {
+      "id": "R97-V3-C-CHANGE_CONTROL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P05",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp26–27 clause 30; p37 clauses 43.2–43.3; p14 clause 9"
+        },
+        {
+          "source_id": "R97-V3-S-EXT26",
+          "location": "Extension announcement supplier and dates"
+        }
+      ],
+      "text": "Framework clauses 30 and 43 impose written consent before assignment, notice when control changes are proposed/likely and immediately after change, and notification for changes to tender-named subcontractor. Authority may terminate within six months of notification or becoming aware of change if not notified, except where authority gave approval notice. This contractual mechanism is material for legal continuity during the 2025 merger; it does NOT establish the actual notification, approval, novation, termination, breach, or meaning of control in a specific restructuring. 2026 published extension names Vodafone Ltd, not a new legal party. Review corporate identity and applicable variation/notice separately; no legal interpretation or unsupported claim of consent."
+    },
+    {
+      "id": "R97-V3-C-PUBLIC_SERVICE_SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-P03",
+        "R73-V3-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "Scope; exclusions; eligibility"
+        },
+        {
+          "source_id": "R97-V3-S-GUIDEINFO",
+          "location": "Framework scope"
+        },
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp45–54 Schedule 1a Specification; pp84–86 Annex A order form"
+        }
+      ],
+      "text": "Framework specification covers mobile voice/SMS, individual/shared/aggregated data and international use, devices, Wi-Fi calling, lone-worker and remote-worker support, mobile-device management and disposal, insurance, 5G, IoT, APN, converged and managed services and mobility apps. These are service capabilities under this contracting route, not actual services taken by every public buyer or an inventory of deployed VodafoneThree enterprise platforms. Guide requires independent eligibility confirmation per buyer; excludes fixed telephony/WAN and NHS. No prices or customer assignments transferred into other perimeter."
+    },
+    {
+      "id": "R97-V3-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-GUIDEINFO",
+          "location": "Support for framework public bodies; transition planning"
+        },
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF p55 Schedule 1a §7.2–7.6; pp92–95 Schedule 4 §§2–6"
+        }
+      ],
+      "text": "Buyer guide and framework require accountable roles: framework account manager manages Authority relationship, consolidates MI, attends reviews and allocates a named account manager for each public body, supported by deputy/senior escalation and named transition/implementation manager for each call-off. Schedule 1a requires implementation plan within 10 working days of call-off award or agreed timetable and minimum eight hours support per 200 connections; escalation and agreed delay remediation. These are contractual controls and role responsibilities, not confirmed named current executives, staffing, deployed workflow or measured achievement. Preserve named role types, no unnecessary personal contact details."
+    },
+    {
+      "id": "R97-V3-C-COVERAGE_MOBILISATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F15",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp55–56 Schedule 1a §§7–8, especially §§8.1–8.6"
+        },
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "Framework benefits (alternative networks conditional)"
+        }
+      ],
+      "text": "Public framework requires buyer estate coverage survey before implementation, report of achievable voice and data service at operating locations, identification of deficient coverage and development plans/solutions; if primary network coverage is insufficient, alternate mobile network(s) provision is required where possible. Buyer can avoid migration or cancel affected service without charge when coverage is not fit for purpose. These are conditional coverage and continuity mechanisms, not measured network footprint, actual specific alternative carrier, shared network agreement, resilience outcome or post-merger integration milestone."
+    },
+    {
+      "id": "R97-V3-C-SLA_DESIGN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-M03",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp56–58 Schedule 1a §9.4–9.5, Table MVD001–007; pp63–64 §§17–21"
+        }
+      ],
+      "text": "Schedule 1a service levels/KPI target design: urgent enquiry acknowledgement within 3 hours (buyer agrees urgent definition), enquiries/issues resolved within 3 working days or agree action/timescale for complex case, and 7 KPIs MVD001–007. Targets: MI timely 100%, annual pricing benchmark completion within six weeks of anniversary 100%, subcontractor/third-party supplier invoices paid within 30 calendar days 100%, invoice accuracy 95% (100 − disputed invoice fraction×100), sustainability agreed outcomes delivered 99%, incident resolution within buyer time limits 100%, complaint acknowledgement within 2 working days 100%. These are target denominators/design, not actual achieved outcomes or operator scores. Independent retrieval of quarterly scorecards and actual cohorts is the exact evidence gap; avoid private complaint/user details."
+    },
+    {
+      "id": "R97-V3-C-REPORTING_AND_BILLING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp63–64 Schedule 1a §§17–19; pp93–94 Schedule 4 §4"
+        }
+      ],
+      "text": "Schedule 4 requires quarterly balanced scorecard within 10 working days after each quarter unless agreed otherwise (Apr–Jun, Jul–Sep, Oct–Dec, Jan–Mar), with buyer/call-off scope, dates, service and device spend/use, updated contract value, subcontractor spend/location/SME status, KPIs, complaints, sustainability and annual contract review. Schedule 1a §§17–19 requires online reporting and billing breakdown by account hierarchy/tariff and exportable management reports; data access boundaries apply by role and account. This is a documented system capability requirement, not a named actual software stack or verified data governance. Seek appropriately authorized aggregated management reports, not private account/sensitive connection data."
+    },
+    {
+      "id": "R97-V3-C-APPROVED_SUBCONTRACTORS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F08",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M07",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF p238 Schedule 10 table; pp27–28 clause 31; p85 Annex A service option"
+        }
+      ],
+      "text": "Five approved subcontractor identities as listed in public Schedule 10 p238: Orbis Protect Limited (02476859), VMware International Unlimited (402208), Blackberry UK Limited (04022422), Samsung Electronics (UK) Limited (03086621), Apple (UK) Limited (01591116). All relevant-obligation cells are explicitly redacted, so only approval status for this framework is supported; no current engagement, specific workload, volume, SLA, spend, product delivery or legal alias established. Clause 31 requires prior written consent for other subcontracting and keeps Vodafone responsible for subcontractors, with flow-down payment terms. Annex order template lists a lone-worker service named Orbis Protect among options; it does not prove which named legal subcontractor supplied an actual call-off. Current approved population and post-merger changes held for independent evidence."
+    },
+    {
+      "id": "R97-V3-C-FINANCIAL_CONTINUITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp38–40 clauses 43A–44; pp65–66 Schedule 1a §§24–27"
+        }
+      ],
+      "text": "Contract requires monitoring of provider/key-subcontractor financial distress; Clause 43A defines threshold conditions for new or extended key subcontracts and notification/remedial-plan process following financial distress events. Public credit rating figures and some names are redacted; do not infer actual ratings, creditworthiness, distress or compliance. Clause 44 requires maintained exit plan to support retender and transition; Schedule 1a §§25–27 requires supply-chain risk management and auditable tested continuity/disaster-recovery plans. These are control obligations, not actual risk scores, tested-plan results or evidence of live service continuity."
+    },
+    {
+      "id": "R97-V3-C-FIRSTGEN_SPEND",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F26",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-SGFOI",
+          "location": "Response items 1–6"
+        },
+        {
+          "source_id": "R97-V3-S-AWARD20",
+          "location": "Named supplier announcement"
+        }
+      ],
+      "text": "Scottish Government response FOI/202100216945 (response 2021-07-12, published 2021-07-14) gives aggregate recorded buyer framework spend of c. GBP 6.8m from 2020-03-20 to 2021-03-31. Framework was not lotted, no membership fee or buyer/supplier levy. Approximate, combined period spanning 12 days before FY2020–21 plus full year; VAT/accrual/revenue recognition unspecified. Not separate annual amounts, not VodafoneThree consolidated revenue, not UK GVA. FOI uses name Vodafone UK Limited while procurement award uses Vodafone Ltd: exact legal identifier is held pending independent reconciliation. No closed actual candidate row because buyer-side aggregate and approximate basis."
+    },
+    {
+      "id": "R97-V3-C-PARTICIPANTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M08",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P03",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-SGFOI",
+          "location": "Annex A participant table, valid up to 2021-03-31"
+        },
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "Who can access; eligibility"
+        }
+      ],
+      "text": "FOI/202100216945 Annex A names historical participating public bodies, accurate to 2021-03-31. Examples of distinct roles: Scottish Government and Scottish Parliament (central/public institutions); Glasgow City Council and Shetland Islands Council (local authorities); Scottish Courts & Tribunals Service (justice), University of Glasgow (higher education), British Red Cross Scotland and Aberlour Childcare Trust (third sector). The table includes Scottish Ambulance Service, whereas 2026 second-generation guidance excludes NHS. Do not reconcile by assumption: historical participant/eligibility difference, review agency classification and generation. No individual current contract, exact spend/volumes, legal endpoints, present membership or all 2027 buyer population inferred; full participant list remains in exact original Annex."
+    },
+    {
+      "id": "R97-V3-C-EDUCATION_CALLOFF",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M05",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-EDFOI",
+          "location": "Response: Network provider, Annual Average spend, Number of connections, Duration and start/expiry/review; Managed contract and status answers"
+        }
+      ],
+      "text": "Education Scotland FOI/202400409856 reported Vodafone as its mobile network provider, award 2023-04-13 under Scottish Government MVD framework, 320 connections and GBP 10,000 annual average spend, initial 2023-04-15 to 2026-04-14 (three years) plus optional one-year extension and review January 2026. As of response 2024-05-03 the buyer stated award not then open to tender and unexpired. This is a named actual buyer–provider call-off as of dated response, not a current contract or confirmation of extension/review outcome. Spend basis window/VAT unknown; connection count snapshot date unspecified beyond response; no annualizing, deriving ARPU, operator revenue, or asserting post-April 2026 status. No closed actual row because buyer reporting subject."
+    },
+    {
+      "id": "R97-V3-C-CONNECTING_ACTUAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONNECT",
+          "location": "Commercial case §§5.3–5.7,5.9–5.10,5.12.2.4"
+        }
+      ],
+      "text": "Connecting Scotland's 2023-09-07 published commercial business case documents historic digital inclusion flow: SCVO delivery partner procured connectivity and devices through distinct framework suppliers Vodafone (connectivity MiFi/SIM and management) and XMA (device supply/support), onboarded users and coordinated local partners including 32 local authorities. Section 5.5 reports prior program benefiting from reduced unlimited-data tariff and free MiFi devices, not quantified realized savings; §5.12.2.4 describes SCVO/Vodafone onboarding and Vodafone Corporate Online connection-management tool plus dedicated Vodafone service manager. Program grants and device counts elsewhere are not Vodafone revenues, user cohort coverage or current contract. Case mixes then-current historical arrangements and future proposals; no operator platform-wide deployment, actual private data, or current combined entity service inferred."
+    },
+    {
+      "id": "R97-V3-C-CONNECTING_STRATEGY",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F20",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M04",
+        "R73-V3-M06",
+        "R73-V3-M14",
+        "R73-V3-M15",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONNECT",
+          "location": "Commercial case §§5.5,5.7,5.11,5.12.2.1–5.12.2.4"
+        }
+      ],
+      "text": "Business case describes an earlier one-to-many community connectivity trial and future exploration of fixed enterprise-grade 4G routing, alternate coverage and aggregation, and planned access to connection-management facilities. Vodafone was reported able to offer relevant router hardware via frameworks. These are buyer-side proposals/options or supplier-reported capability, not signed rollout, firm current customer intentions, or actual outcome. Date and reporting break: Sept 2023 publication contains earlier expected March 2023 replacement reference; use later framework revision for dates. Do not turn discussion into scored force or commercial opportunity."
+    },
+    {
+      "id": "R97-V3-C-GOVERNANCE_BOUNDARY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-GUIDEUSE",
+          "location": "Ordering; Framework and contract management"
+        },
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF p17 clauses 15.7–15.8; pp92–95 Schedule 4"
+        },
+        {
+          "source_id": "R97-V3-S-CROWN",
+          "location": "Re-using Crown copyright material; Re-using third party material; Linking"
+        }
+      ],
+      "text": "Actual governance architecture stated: Scottish Procurement manages strategic supplier performance, quarterly reviews and MI/escalation; local public bodies manage call-offs/day-to-day issues; signed order can tailor variable supporting schedules. Contract clause 15.7–8 defines transparency information and obtains supplier consent to public publication after consultation/redactions at Authority discretion. Scottish Government's Crown copyright policy permits information reuse under OGL subject to terms and explicitly excludes identified third-party material; link permission does not confer CIOS operational Source admission. Only public open-contracting factual paraphrase and source locators captured, no sensitive or redacted material, raw contract, private customer data, or Knowledge Hub access. Co-authored material independent rights still open."
+    },
+    {
+      "id": "R97-V3-C-ECONOMIC_RECONCILIATION",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F08",
+        "R73-V3-F26",
+        "R73-V3-M05",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-SGFOI",
+          "location": "Response aggregate recorded spend"
+        },
+        {
+          "source_id": "R97-V3-S-EDFOI",
+          "location": "Annual Average spend and connections"
+        },
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp12–13 clauses 3,7; p85–86 Annex A product categories"
+        }
+      ],
+      "text": "Inference for approved reviewer only: procurement route pricing, commercial state and buyer usage provide meaningful role/relationship evidence, not accounting allocation of supplier revenue. Do not aggregate historical c. GBP 6.8m prior-gen spend with Education Scotland's GBP 0.010m annual average second-gen spend; scope/time differ, possible overlap cannot be established, VAT and entity recognition missing. Vodafone legacy party is not consolidated VodafoneThree, no separate operating margin. P6.1 may consider telecom mobile access, managed connectivity, device financing/distribution and enabling partner roles, cross-sector public service purchasers and voluntary organisations distinct. Role classification is not official SIC; no GVA or economic partition amounts approved."
+    },
+    {
+      "id": "R97-V3-C-MODEL_USE",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F07",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F17",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M10",
+        "R73-V3-M11",
+        "R73-V3-M12",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M15",
+        "R73-V3-M18",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp12–14,26–27,37,55–58,82–83,92–95; framework and call-off mechanisms"
+        },
+        {
+          "source_id": "R97-V3-S-EXT26",
+          "location": "Dated extension"
+        }
+      ],
+      "text": "Candidate mechanism: procurement authority controls framework terms and escalation; customer-specific call-off determines product/access/contract term; service/implementation manager coordinates delivery, network coverage and approved supply chain; quarterly MI and annual benchmarks provide a potential feedback/control loop. Actual customer behavior and outcomes absent. Contract/extension events and change-of-control clause are dated governance facts, not automatically a PESTLE force, buyer power score, SWOT strength/weakness, or pipeline opportunity. Independent model owner should test alternatives, competitive evidence, actual service and spend data, resolution outcomes, and current merger scope before any model/Forces use."
+    },
+    {
+      "id": "R97-V3-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp12–14,26–27,37,55–58,82–95,238"
+        },
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "Framework scope and term"
+        },
+        {
+          "source_id": "R97-V3-S-EDFOI",
+          "location": "Response call-off and period"
+        },
+        {
+          "source_id": "R97-V3-S-CONNECT",
+          "location": "Commercial Case"
+        }
+      ],
+      "text": "Proposed native Landscape panel: Scottish mobile public-sector framework relationship map with authority, eligible buyer roles, one dated Education Scotland call-off and separate historical SCVO/XMA/Vodafone delivery flow. Label edges ‘framework approved’, ‘historical call-off as of 2024-05-03’, ‘approved subcontractor; role redacted’, and ‘reported delivery as described 2023’; no new shells, no current edge for expired/unknown term. Inside: swimlane authority → local buyer order → named role implementation → service/reporting/escalation; distinct contractual SLA target table with outcome column blank/held, not scored graphics. Forces timeline award/extension/contractual transition and independent change-control action, not opportunity. Draw only after Source/model/experience review; no financial chart comparing incompatible buyer scope or displaying global UK GVA. Each item drills into exact revision and clause/FOI response plus as-of and Unknown currentness."
+    },
+    {
+      "id": "R97-V3-C-RIGHTS_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F06",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp38,70–81,238–243 redaction boundaries"
+        },
+        {
+          "source_id": "R97-V3-S-FRAME",
+          "location": "More information (controlled Knowledge Hub)"
+        },
+        {
+          "source_id": "R97-V3-S-CROWN",
+          "location": "Third-party material policy"
+        }
+      ],
+      "text": "Hold blocked and protected evidence: exact clean Find a Tender URL https://www.find-tender.service.gov.uk/Notice/050204-2026 returned HTTP 403, no body evidence; separate query-bearing Public Contracts Scotland locator (notice OCT566044) was not requested, stripped or reconstructed. The Scottish Government framework FAQ/pricing detail and Knowledge Hub controlled docs were not accessed. Agreement redacted prices, relevant obligations, financial ratings and specific assurance responses remain unknown; no redaction recovery. Initial exact gov.scot copyright guess /copyright/ gave 404 and was not used; actual official footer /crown-copyright/ retrieved. R91 Vodafone Group/UK website restrictions and GSMA holds retained; no fetch or eligible inference. Parent R91 comparative three-year plus latest interim requirements still unmet in this slot; no UK statutory/combined income reconstruction, no currentness/Source/lifecycle/withdrawal claims. No query-bearing workbook access."
+    },
+    {
+      "id": "R97-V3-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F12",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R97-V3-S-CONTRACT",
+          "location": "PDF pp26–27,37,58,82–95,238"
+        },
+        {
+          "source_id": "R97-V3-S-EDFOI",
+          "location": "Contract review/initial expiry dates"
+        },
+        {
+          "source_id": "R97-V3-S-SGFOI",
+          "location": "Response supplier naming and aggregate spend"
+        }
+      ],
+      "text": "Independent next action: retrieve exact clean published procurement change-control approval/notification or lawful authenticated variation, current 2026–27 Education Scotland call-off/contract register and current replacement/extension state; reconcile Vodafone Ltd versus FOI Vodafone UK Limited via official legal identity and permitted company records before relation binding. Request aggregate public framework quarterly/annual MI and actual KPI outcomes through permitted public routes only, including customer/device/coverage/tariff cohorts and exact period/VAT basis. Verify current approved subcontractor names/roles and actual order schedule, leaving redactions/private evidence held. Preserve parent reporting history floor and merger comparability break, current leadership/technology/financial gaps, regulatory/resilience roles, full group economics and all analysis obligations. No blanket NA or certificate; Source owner, identity, model/experience and independent review remain separate."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "run_index": 97,
+  "wave": 7,
+  "slot_local": "2027-01-01T05:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible use extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Current main P6.1 economic composition: telecommunications SIC 2007 J61 within section J, shared with technology contextual Section J and wider DSIT Digital Sector. No defensible finer National Accounts J61 split established. Provider turnover, access availability, premises/usage, contracts and buyer payments not additive weights or UK GVA. ONS workbook remains held.",
+    "role_partitions": [
+      {
+        "role": "Retail/mobile network and public/enterprise communications buyers",
+        "scope": "Existing VodafoneThree route: combined operations after June 2025; distinct Vodafone Limited, legacy Three entities, brand, government/enterprise buyers and service framework. Procurement and buyer payments not combined operator revenue, GVA, or contract scope inferred.",
+        "guidance": "Distinct underlying MNOs, combined operator group, procurement framework and actual purchaser spending. Separate service and device supply, wholesale and retail flows. Buyer payments not operator-recognised revenue or value added."
+      },
+      {
+        "role": "Fixed wholesale infrastructure, local public buyer and retail/managed service roles",
+        "scope": "Existing CityFibre route: CFIH consolidated group vs named legal counterparties CityFibre Limited, Metro Networks and the wholesale/retail distinction; local contract register, actual buyer expenditure, dates/extension and supplier identity kept separate. No new group accounting claim, UK GVA, or inferred contract fulfilment.",
+        "guidance": "Do not confuse network build/operate, legal counterparty, managed services and buyer-side expenditure. Award/extension dates and actual payment period distinct."
+      },
+      {
+        "role": "UK telecom industry enabling and regulatory roles",
+        "scope": "UK Telecommunications industry obligations separately: statutory business rating/occupation of network properties, jurisdiction and valuation-list revisions distinct from operator ownership, service economics, production and realised bills. Official economic host J61 in J vs service/device/access, infrastructure and enabling roles. Distinct official denominators and reporting breaks; no additive telecom/technology GVA or provider-market share inferred.",
+        "guidance": "Activity-defined roles and official SIC distinct; separate centrally rated designated hereditament/occupation and jurisdiction-specific valuation/billing bases from UK production and operator costs. Rateable value and gross modeled bills are not receipts, group expenditure or GVA; no inferred allocation."
+      }
+    ],
+    "additive_candidate_GVA": "none; independently approved domestic geographic/official classification, evidence and eligible National Accounts measures needed."
+  },
+  "P6_2": {
+    "HUS": "Plain wording, exact subject/scope/period and basis, direct source drill-down and preserved unknowns; no new shell or change to existing artwork/production.",
+    "existing_route_candidates": {
+      "V3": "/mundara/uk/technology/vodafonethree",
+      "CITY": "/mundara/uk/technology/cityfibre",
+      "UKTEL": "/mundara/uk/telecommunications"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "V3",
+        "id": "R97-V3-C-PRESENTATION",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-97-telecommunications-certification-vodafonethree-context.json",
+          "json_pointer": "$.context_items[20]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R97-V3-S-CONTRACT",
+            "location": "PDF pp12–14,26–27,37,55–58,82–95,238"
+          },
+          {
+            "source_id": "R97-V3-S-FRAME",
+            "location": "Framework scope and term"
+          },
+          {
+            "source_id": "R97-V3-S-EDFOI",
+            "location": "Response call-off and period"
+          },
+          {
+            "source_id": "R97-V3-S-CONNECT",
+            "location": "Commercial Case"
+          }
+        ],
+        "requirement_ids": [
+          "R73-V3-F01",
+          "R73-V3-F03",
+          "R73-V3-F04",
+          "R73-V3-F05",
+          "R73-V3-F06",
+          "R73-V3-F08",
+          "R73-V3-F10",
+          "R73-V3-F11",
+          "R73-V3-F12",
+          "R73-V3-F17",
+          "R73-V3-F18",
+          "R73-V3-F19",
+          "R73-V3-F20",
+          "R73-V3-F21",
+          "R73-V3-F22",
+          "R73-V3-F24",
+          "R73-V3-F26",
+          "R73-V3-F30",
+          "R73-V3-F31",
+          "R73-V3-M01",
+          "R73-V3-M02",
+          "R73-V3-M03",
+          "R73-V3-M04",
+          "R73-V3-M05",
+          "R73-V3-M13",
+          "R73-V3-M19",
+          "R73-V3-M20",
+          "R73-V3-P01",
+          "R73-V3-P02",
+          "R73-V3-P03",
+          "R73-V3-P04",
+          "R73-V3-P05",
+          "R73-V3-P06",
+          "R73-V3-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "CITY",
+        "id": "R97-CF-C-PRESENT",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+          "json_pointer": "$.context_items[14]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R97-CF-S-REGISTER",
+            "location": "PDF p.8 DN228938"
+          },
+          {
+            "source_id": "R97-CF-S-SPENDINDEX",
+            "location": "January–October 2026 CSV/TXT listing"
+          }
+        ],
+        "requirement_ids": [
+          "R55-CITY-F04",
+          "R55-CITY-F08",
+          "R55-CITY-F19",
+          "R55-CITY-F21",
+          "R55-CITY-F30",
+          "R55-CITY-F31",
+          "R55-CITY-P03",
+          "R55-CITY-P06",
+          "R55-CITY-M02",
+          "R55-CITY-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKTEL",
+        "id": "R97-UKTEL-C-VIEWS",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-97-telecommunications-certification-industry-context.json",
+          "json_pointer": "$.context_items[24]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R97-UKTEL-S-COLLECTION",
+            "location": "Central/local list remit and payments"
+          },
+          {
+            "source_id": "R97-UKTEL-S-SCOT2023WB",
+            "location": "2.3 row15"
+          },
+          {
+            "source_id": "R97-UKTEL-S-SCOT2026WB",
+            "location": "2.5 row23; 3.5 row23"
+          },
+          {
+            "source_id": "R97-UKTEL-S-FIXED",
+            "location": "§5.2 occupancy"
+          }
+        ],
+        "requirement_ids": [
+          "UKTEL-01",
+          "UKTEL-03",
+          "UKTEL-05",
+          "UKTEL-06",
+          "UKTEL-07",
+          "UKTEL-11",
+          "UKTEL-12",
+          "UKTEL-15",
+          "UKTEL-18",
+          "UKTEL-21",
+          "UKTEL-22",
+          "UKTEL-23"
+        ],
+        "group_ids": []
+      }
+    ],
+    "held_graphics": "No numeric visualization for incomparable scopes, projections or conflicted data; no unsupported buyer intent, commercial offer, contract status or service outcomes."
+  },
+  "separate_workstreams": "Research handoff only; no implementation or other PR mutation."
+}

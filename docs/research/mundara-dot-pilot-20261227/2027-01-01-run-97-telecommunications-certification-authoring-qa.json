@@ -1,0 +1,681 @@
+{
+  "run_index": 97,
+  "wave": 7,
+  "slot_local": "2027-01-01T05:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible use extension, canonical/model/served change, certification, integration, release or deployment.",
+  "linter_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "exact_linter_git_blob": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+  "inventory_git_blob": "92199c39956067d21ee090a6894f64ca5467631b",
+  "structured_predicates_git_blob": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+  "validation_reports": [
+    {
+      "candidate_factual_groups": 0,
+      "candidate_lanes": {},
+      "candidate_measure_positions": 0,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "context": 1,
+        "exception": 1,
+        "fact_requiring_other_route": 17,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 12,
+      "linked_context_items": 23,
+      "mission_id": "R97-V3",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M10",
+        "R73-V3-M11",
+        "R73-V3-M12",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M15",
+        "R73-V3-M16",
+        "R73-V3-M18",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R73-V3-F25",
+        "R73-V3-F28",
+        "R73-V3-M17"
+      ],
+      "production_authority": false,
+      "sector": "telecommunications",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "candidate_factual_groups": 0,
+      "candidate_lanes": {},
+      "candidate_measure_positions": 0,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 1,
+        "exception": 4,
+        "fact_requiring_other_route": 9,
+        "industry_aggregation": 1,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 25,
+      "linked_context_items": 17,
+      "mission_id": "R97-CF",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F04",
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F12",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F26",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M05",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P06",
+        "R55-CITY-P07"
+      ],
+      "planned_requirements_without_candidate": [
+        "R55-CITY-F07",
+        "R55-CITY-F09",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F15",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F27",
+        "R55-CITY-F28",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M06",
+        "R55-CITY-M07",
+        "R55-CITY-M10",
+        "R55-CITY-M11",
+        "R55-CITY-M12",
+        "R55-CITY-M14",
+        "R55-CITY-M15",
+        "R55-CITY-M16",
+        "R55-CITY-M17",
+        "R55-CITY-M18",
+        "R55-CITY-P05"
+      ],
+      "production_authority": false,
+      "sector": "telecommunications",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    },
+    {
+      "candidate_factual_groups": 0,
+      "candidate_lanes": {},
+      "candidate_measure_positions": 0,
+      "canonical_mutations": 0,
+      "context_kinds": {
+        "analysis": 2,
+        "exception": 1,
+        "fact_requiring_other_route": 18,
+        "hypothesis": 1,
+        "industry_aggregation": 2,
+        "presentation": 1,
+        "recommendation": 1
+      },
+      "exact_candidate_source_pairs": 20,
+      "linked_context_items": 26,
+      "mission_id": "R97-UKTEL-industry-gap",
+      "mode": "gap_closure",
+      "planned_requirements_addressed_by_candidates": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "planned_requirements_without_candidate": [],
+      "production_authority": false,
+      "sector": "telecommunications",
+      "status": "candidate_handoff_shape_valid_not_reviewed",
+      "verified_gap_closure": false
+    }
+  ],
+  "raw_capture_sha256_rechecked": 57,
+  "unique_group_context_ids": 66,
+  "unique_source_aliases": 57,
+  "unique_source_pairs": 57,
+  "prior_comparator_pointer_sets": {
+    "pairs": 994,
+    "cross": 2012,
+    "holds": 8553
+  },
+  "no_raw_documents_persisted": true,
+  "review_gate": "Shape only; not independent factual, Source, actual novelty, model, served or certification review. Scope and predicate choices candidate.",
+  "authority_ledger": [
+    {
+      "path": "docs/architecture/enterprise-twin-production/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3ed7d39c3e8a96a02f624bab7d1049eb0d72c1c6",
+      "bytes": 6016
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/enterprise-intelligence-standard-v2.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f91698be029db3b01efed62e0655bc9e0ffd4f4c",
+      "bytes": 15154
+    },
+    {
+      "path": "README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "dc41335353a9f91a6e254e4c26eb0a39bccdce2b",
+      "bytes": 3778
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ee743cf46cea5974af46c94d3f827fadbcd51a4c",
+      "bytes": 1586
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/industry-schedules.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5ff80b18488996436bbbe93539fde4778e6a9e28",
+      "bytes": 7944
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/analytical-models.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "75f59abc00856b3da8afdd4af261623f40b101c4",
+      "bytes": 18847
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/factual-contract.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5de809e2e5f2e8a2bf1837c2234518f49161f33e",
+      "bytes": 19182
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/presentation-and-quality.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "a5a96b42b8dab5df5e2b256077ba58e5f191054d",
+      "bytes": 7819
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc/Certification-Standard-v0.1.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f73012364b3defb5e0601e9e7e5f6cde841408e8",
+      "bytes": 13859
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Register.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "3359f9ff71f7671db0f4844d62e357af2b59beb2",
+      "bytes": 8749
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/source_lifecycle.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "425600963abd775abd95d847b429baf55d472df3",
+      "bytes": 6463
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/authority-and-factual-use.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "2bc64201943af7be54f8fdc9bc542ae7a630946d",
+      "bytes": 13601
+    },
+    {
+      "path": "docs/flora-runtime/f3-646/Source-Use-Policy.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f4a44944055fab3ac4c8824cdbff1040b116e636",
+      "bytes": 8092
+    },
+    {
+      "path": "architecture/reference-architecture/CIOS-Design-Doctrine.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "c762456b5fd921d06f390bbcb6caa08fc3955484",
+      "bytes": 6791
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "bytes": 4285
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "71905fbeb2af5a8894dee258da11b9be24cf494d",
+      "bytes": 7351
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ee0cd28d3ad20bb5870e16cad4912180395b32c7",
+      "bytes": 6100
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p61/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f157e8c4e17a4f592a91668086f40b7b9fc04021",
+      "bytes": 5357
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "bytes": 9387
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/lloyds-reference.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "53412bf6a2a1c5c70bc05a3f5a958b2fd2cb0b8d",
+      "bytes": 15477
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/economic-composition.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "28b885f3c8339f477a1cb8bbf820d77d4247b1a9",
+      "bytes": 8355
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p510/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "c85cfd820718df14aba4c4021e1b41fa5ec6f205",
+      "bytes": 9117
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p59/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "be6af1288962d3602714cf2faf68f0f071cd76e8",
+      "bytes": 11488
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "629614390b3e58f70b21e25726e77f727e366567",
+      "bytes": 19315
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p6/enterprise-depth.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ea6cbd15628c3a3a6898b4ea292f191adc9a68fc",
+      "bytes": 6627
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-profile-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "18456a38fcf1d200a64fb97d887346cccf8f428a",
+      "bytes": 95896
+    },
+    {
+      "path": "cios/applications/flora/mundara_p58.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+      "bytes": 18698
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "bytes": 44399
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/route-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "e4bcb2bbd637d811b9e2798eb05dff81fc1505ff",
+      "bytes": 150107
+    },
+    {
+      "path": "cios/applications/flora/mundara_p59.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "e6c381d568df437f16c4b56496748e2292e859dd",
+      "bytes": 6406
+    },
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "bytes": 33838
+    },
+    {
+      "path": "cios/applications/flora/mundara_p62_enterprise_plans.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "8bdb95bcd3fdcdb3d8e99586a8e417e3ecf9eb3c",
+      "bytes": 44600
+    },
+    {
+      "path": "cios/applications/flora/mundara_p510.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "43b59f1d5c516f97afaa5ab92a8f0718cb6cdacc",
+      "bytes": 10494
+    },
+    {
+      "path": "docs/flora-runtime/groe-p74-p75/DOT-enrichment.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "e133c981f6825668ded3487f89ed81284a9ba3f8",
+      "bytes": 13213
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "bytes": 450894
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economic_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "834244ad67a2031b5a18ca455f1f853e94395edd",
+      "bytes": 23832
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "cc877272ae5b558bc4362543d50428a4c082c3ed",
+      "bytes": 4545
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Calibration-inventories-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "4fac140545e0b883d15a9239c8286a2179c67cdc",
+      "bytes": 34436
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_services.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9306b1ca81bae306d9a64779e4e04745a4179125",
+      "bytes": 129805
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "bytes": 87861
+    },
+    {
+      "path": "docs/flora-runtime/groe-autonomous-factory/atomic-research-handoff/README.md",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e72195259ec0c11afa9e084a1986fa1f3951baa2",
+      "bytes": 11896
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "bytes": 139451
+    },
+    {
+      "path": "tools/research/groe_factory_inventory.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "92199c39956067d21ee090a6894f64ca5467631b",
+      "bytes": 11606
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "ec831035c311a3db7f8ccd13fea89269d16a34c8",
+      "bytes": 102108
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-reconciliation-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "69dd10f8fcfd66190d975a74f648789ab4f22e37",
+      "bytes": 8204
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Industry-population-calibration-20261228.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "4a658c8b7d2ce16babe0f961783b08e40bdf1d6f",
+      "bytes": 12373
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Nonfinancial-review-worklist-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "29769ac8e3551c6da0d54595cfda8b744e8f9273",
+      "bytes": 32362
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Live-evidence-pointer-snapshot-20261228.json",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "a163777bb82ce2da185f861639489dfb52e41ee2",
+      "bytes": 65392
+    },
+    {
+      "path": "docs/flora-runtime/groe-p8-tc2/Comparative-history-worklist-v0.1.md",
+      "ref": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "sha": "a2efc8d10fd50876086c967cd733e0703fa86071",
+      "bytes": 5531
+    },
+    {
+      "path": "cios/applications/flora/mundara_p61_economics.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "8aa0d1a89ec664e38844983a69626d79b100cf47",
+      "bytes": 7736
+    },
+    {
+      "path": "tools/research/groe_atomic_research_handoff.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "32993b98efaa2b8c5d9d06e428a1fc39f330761a",
+      "bytes": 12818
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "bytes": 23729
+    },
+    {
+      "path": "cios/applications/flora/research_intelligence/mundara_public_revisions.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9461f04a000c4e00094a9b2179533cc58a01d74c",
+      "bytes": 68675
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_taxonomy.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5dd04642d50cf1954b55c77d6f826253cee1890e",
+      "bytes": 14608
+    },
+    {
+      "path": "cios/applications/flora/memory/structured_facts.py",
+      "ref": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "sha": "e04a3b4e65f1db309441a35b096820d543b3a29f",
+      "bytes": 12802
+    },
+    {
+      "path": "cios/applications/flora/mundara_p6_enterprises.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "9580c6308662cb4c0d949586ff55a8c44a4c2edf",
+      "bytes": 30467
+    },
+    {
+      "path": "enterprise-knowledge/telecommunications/README.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "550ae1b7a66dc6a50043623bdaeb154f733fbbb9",
+      "bytes": 1003
+    },
+    {
+      "path": "docs/evidence/Telecommunications-Media-Sport-Executive-Research-Commission.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "6f10beed1a71f662df9c17776a68217aec472f1b",
+      "bytes": 15997
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "bytes": 24211
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_platforms.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "ee64a41bbd0c173762249d461f93b8e09e27f1b3",
+      "bytes": 139451
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_customers.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "a6dd2323cbe620fe52a2b95192654cc1bd205f5b",
+      "bytes": 24211
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p62/technology-telecom-audit.md",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "afd9c611ec3fa6655b3f3fa69e9b5ed6d9a5ea82",
+      "bytes": 23729
+    },
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "bytes": 33838
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_breadth.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "62bcdf0a88dc8fcff67b64df6b333f3d0043a289",
+      "bytes": 87861
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+      "bytes": 44399
+    },
+    {
+      "path": "cios/applications/flora/mundara_r2_economics.py",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "dc6cfb3e9e04a05602bae9ff3a401fe53bd7fce0",
+      "bytes": 17903
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p70/dot-candidate-source-reconciliation.json",
+      "ref": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "sha": "37fb0ec83165781befd550bc336b3a2494356065",
+      "bytes": 450894
+    }
+  ],
+  "context_prs": [
+    {
+      "number": 808,
+      "head": "f143f8ac7682df6d6e63a209866a5045f3cf477c",
+      "merged": true,
+      "draft": false,
+      "state": "closed",
+      "qualification": "Gap context only; no unmerged policy authority."
+    },
+    {
+      "number": 816,
+      "head": "68994445737d9bab4ba73ff5d7ef60bc71f696f7",
+      "merged": true,
+      "draft": false,
+      "state": "closed",
+      "qualification": "Gap context only; no unmerged policy authority."
+    },
+    {
+      "number": 817,
+      "head": "c8cf6f7d60d978cff036964bcedebaf0a80fbbc7",
+      "merged": false,
+      "draft": true,
+      "state": "open",
+      "qualification": "Gap context only; no unmerged policy authority."
+    },
+    {
+      "number": 829,
+      "state": "proposed planning only",
+      "head": "04b4a1768890c6d960af77c7a19c9c919ec271ce"
+    }
+  ]
+}

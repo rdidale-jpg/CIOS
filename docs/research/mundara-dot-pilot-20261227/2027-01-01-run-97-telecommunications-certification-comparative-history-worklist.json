@@ -1,0 +1,807 @@
+{
+  "run_index": 97,
+  "wave": 7,
+  "slot_local": "2027-01-01T05:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "b5d9aa9f38099a0fd2ded7864c4c18881841a616",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible use extension, canonical/model/served change, certification, integration, release or deployment.",
+  "source_exact_R91_worklist": {
+    "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-comparative-history-worklist.json",
+    "blob": "98a7543fcdac57b6b73bcb853e73992a0da4d938",
+    "ref": "b5d9aa9f38099a0fd2ded7864c4c18881841a616"
+  },
+  "qualification": "Prior exact route pointers, not independently reverified claims. Latest applicable interim and three comparable annual periods are proposed planning floor; no scope/perimeter collapse.",
+  "subjects": {
+    "V3": {
+      "retained_routes": {
+        "requirements": [
+          "R73-V3-F06",
+          "R73-V3-M05"
+        ],
+        "retained_rows": [
+          {
+            "group_id": "R25-V3-05",
+            "scope": "Vodafone UK predecessor reportable segment (before Three consolidation)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[449]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "TEL-RP-91ea2b7e1d1e07fcc2c1c8",
+                "locator": "PDF pp144–145 (printed pp139–140), Note 2 revenue disaggregation & segment analysis; UK rows for FY25, FY24, FY23; supplementary asset/additions table",
+                "exact_original_sha256": "4bcd1269fd96f56bf8080387869f3650c7c8f5e0ce0d9d069795fe127e9a11bb",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[68]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R25-V3-06",
+            "scope": "Vodafone UK predecessor reportable segment (before Three consolidation)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[450]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "TEL-RP-5d59128016c62dbf645bdb",
+                "locator": "PDF p6, geographic segment performance, UK row, FY24/FY23",
+                "exact_original_sha256": "2322e9d2641c30234af749aa6342fd611401a2e6355af34d46075c17c49e8526",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2024/vodafone-fy24-results-announcement.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[67]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "TEL-RP-91ea2b7e1d1e07fcc2c1c8",
+                "locator": "PDF p25 printed p20, geographic performance summary UK row, capital additions and footnote 3",
+                "exact_original_sha256": "4bcd1269fd96f56bf8080387869f3650c7c8f5e0ce0d9d069795fe127e9a11bb",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[68]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "TEL-RP-91ea2b7e1d1e07fcc2c1c8",
+                "locator": "PDF p145 printed p140, Note 2 UK rows for FY25–23 capital additions",
+                "exact_original_sha256": "4bcd1269fd96f56bf8080387869f3650c7c8f5e0ce0d9d069795fe127e9a11bb",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[68]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R25-V3-07",
+            "scope": "CKHGT UK predecessor operating segment; Jan–Dec calendar year",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[451]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "TEL-RP-057a4df3e336822620255d",
+                "locator": "PDF slide 12, UK key financial/operating statistics; footnotes to margin, ARPU, AMPU and CAPEX",
+                "exact_original_sha256": "15548976ec83d0254b040d6b0605589cff7970b644f0be7ddbd8f44eebdeddee",
+                "original_url": "https://www.ckhutchisontelecom.com/en/ir/pdf/pre250320.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-02.json#$.records[137]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R25-V3-08",
+            "scope": "VodafoneThree UK operating segment within Vodafone Group reporting; consolidated boundaries not statutory accounts",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[452]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "TEL-RP-27ff100fe490ccfc4527a5",
+                "locator": "PDF p8 UK geographic segment performance; p4 footnote 1 defines operating free cash flow as EBITDAaL less capital additions",
+                "exact_original_sha256": "fcbbae4a196bb396051b3afd77826af24d0f216d2ad7da671a259cee0218cf58",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[69]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R25-V3-09",
+            "scope": "Vodafone Group accounting, UK tax assets (not standalone VodafoneThree entity tax expense)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[453]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "TEL-RP-27ff100fe490ccfc4527a5",
+                "locator": "PDF p36 Note 4 Taxation; derecognition and non-recognition of deferred UK tax assets",
+                "exact_original_sha256": "fcbbae4a196bb396051b3afd77826af24d0f216d2ad7da671a259cee0218cf58",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[69]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R25-V3-10",
+            "scope": "Vodafone Group equity accounting",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[454]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "TEL-RP-27ff100fe490ccfc4527a5",
+                "locator": "PDF p41 Note 9 – transactions with non-controlling interests",
+                "exact_original_sha256": "fcbbae4a196bb396051b3afd77826af24d0f216d2ad7da671a259cee0218cf58",
+                "original_url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-04.json#$.records[69]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          }
+        ],
+        "comparability_limit": "Vodafone predecessor FY23–25 and separately CKHGT calendar year; June 2025 acquisition creates discontinuity. Latest reported H1 UK segment not combined statutory perimeter. Obtain any later exact applicable results, standalone entity accounts and reconciliation; no synthetic pro forma or GVA."
+      },
+      "current_group_routes": [],
+      "current_context_holds": [
+        {
+          "id": "R97-V3-C-RIGHTS_HOLD",
+          "strand": "V3",
+          "issue": "Hold blocked and protected evidence: exact clean Find a Tender URL https://www.find-tender.service.gov.uk/Notice/050204-2026 returned HTTP 403, no body evidence; separate query-bearing Public Contracts Scotland locator (notice OCT566044) was not requested, stripped or reconstructed. The Scottish Government framework FAQ/pricing detail and Knowledge Hub controlled docs were not accessed. Agreement redacted prices, relevant obligations, financial ratings and specific assurance responses remain unknown; no redaction recovery. Initial exact gov.scot copyright guess /copyright/ gave 404 and was not used; actual official footer /crown-copyright/ retrieved. R91 Vodafone Group/UK website restrictions and GSMA holds retained; no fetch or eligible inference. Parent R91 comparative three-year plus latest interim requirements still unmet in this slot; no UK statutory/combined income reconstruction, no currentness/Source/lifecycle/withdrawal claims. No query-bearing workbook access.",
+          "source_refs": [
+            {
+              "source_id": "R97-V3-S-CONTRACT",
+              "location": "PDF pp38,70–81,238–243 redaction boundaries"
+            },
+            {
+              "source_id": "R97-V3-S-FRAME",
+              "location": "More information (controlled Knowledge Hub)"
+            },
+            {
+              "source_id": "R97-V3-S-CROWN",
+              "location": "Third-party material policy"
+            }
+          ],
+          "context_pointer": {
+            "artifact": "2027-01-01-run-97-telecommunications-certification-vodafonethree-context.json",
+            "json_pointer": "$.context_items[21]"
+          }
+        }
+      ],
+      "remaining": "Independently bind exact operator entity and buyer framework/call-off, lawful use, performance dates, delivered/SLA state, and latest applicable interim/three comparable statutory and segment periods. Never treat awarded framework, payment or forecast as recognised revenue. Preserve prior integration and rights holds."
+    },
+    "CITY": {
+      "retained_routes": {
+        "requirements": [
+          "R55-CITY-F06",
+          "R55-CITY-M05"
+        ],
+        "retained_rows": [
+          {
+            "group_id": "R31-CITY-01",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[505]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "pp60–61 Note 12 prepaid incentive table",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "pp61–62 Note 12 contract asset table",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R31-CITY-02",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[506]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "p71 Note 22 credit risk table",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "p70 Note 23 credit risk table",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R31-CITY-03",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[507]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "p56 Note 7 taxation; p61 Note 13 deferred tax",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "p62 Note 13 deferred tax",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R31-CITY-04",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[508]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "p57 Note 8 PPE, network cost and impairment",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R31-CITY-05",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[509]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "pp58–59 Note 9 intangible table and CGU valuation",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "p59 Note 9 intangible table",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R31-CITY-06",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[510]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "pp67–68 Note 19 lease classes and liabilities",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "pp66–67 Note 20 lease classes and liabilities",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R31-CITY-07",
+            "scope": "CityFibre Infrastructure Holdings Limited (CFIH; 08772997) consolidated group, UK wholesale platform; not CityFibre Limited (09759465) standalone or Connect Infrastructure Topco group.",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-prior-group-index-01.json",
+              "blob": "1c8d7af66d09929b639cdcca3771ae398196feb4",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.records[511]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "p17 interest rate risk mitigation; p71 Note 22",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "p70 Note 23 interest rate risk",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R55-CITY-01",
+            "scope": "CityFibre Infrastructure Holdings Limited consolidated reporting group (company 08772997)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+              "blob": "2f578b90363bd76b71641ee936d1f0d28e43ec24",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.groups[11]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-beb37ad34d39c5d0e96be3",
+                "locator": "printed p59 Note 17",
+                "exact_original_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+                "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[29]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "printed p65 Note 17",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "printed p65 Note 16",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R55-CITY-02",
+            "scope": "CityFibre Infrastructure Holdings Limited consolidated reporting group (company 08772997)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+              "blob": "2f578b90363bd76b71641ee936d1f0d28e43ec24",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.groups[12]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-beb37ad34d39c5d0e96be3",
+                "locator": "printed p51 Notes 5–6",
+                "exact_original_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+                "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[29]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "printed pp55–56 Notes 5–6",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "printed p55 Notes 5–6",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R55-CITY-03",
+            "scope": "CityFibre Infrastructure Holdings Limited consolidated reporting group (company 08772997)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+              "blob": "2f578b90363bd76b71641ee936d1f0d28e43ec24",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.groups[13]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-beb37ad34d39c5d0e96be3",
+                "locator": "printed p49 Note 3",
+                "exact_original_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+                "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[29]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "printed p54 Note 3",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "printed p53 Note 3",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R55-CITY-04",
+            "scope": "CityFibre Infrastructure Holdings Limited consolidated reporting group (company 08772997)",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+              "blob": "2f578b90363bd76b71641ee936d1f0d28e43ec24",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.groups[14]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-beb37ad34d39c5d0e96be3",
+                "locator": "printed p68 Note 25",
+                "exact_original_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+                "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[29]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "printed p75 Note 26",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "printed p75 Note 25",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R55-CITY-05",
+            "scope": "CityFibre Infrastructure Holdings Limited separate parent-company financial statements (company 08772997); not CityFibre Limited",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+              "blob": "2f578b90363bd76b71641ee936d1f0d28e43ec24",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.groups[15]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-beb37ad34d39c5d0e96be3",
+                "locator": "printed p72 Company cash-flow statement",
+                "exact_original_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+                "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[29]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "printed p79 Company cash-flow statement",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "printed p81 Company cash-flow statement (visually verified finance-cost row)",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          },
+          {
+            "group_id": "R55-CITY-06",
+            "scope": "CityFibre Infrastructure Holdings Limited separate parent-company financial statements (company 08772997); not CityFibre Limited",
+            "exact_parent_pointer": {
+              "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-deduplicated-delta.json",
+              "blob": "2f578b90363bd76b71641ee936d1f0d28e43ec24",
+              "ref": "234bf7cba14293b603a1d537940646aa4ed47345",
+              "json_pointer": "$.groups[16]"
+            },
+            "source_pair_pointers": [
+              {
+                "pair_ref": "RP-beb37ad34d39c5d0e96be3",
+                "locator": "printed p73 Note C4/C5",
+                "exact_original_sha256": "2389981d270b473e760acaa018544f3de7b06b6b044d2457a48ac669f4a99f47",
+                "original_url": "https://cdn.cityfibre.com/reports/CityFibre-2023-Annual-Report.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[29]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-0635e690116f4fa25b64fe",
+                "locator": "printed p80 Note C4/C5",
+                "exact_original_sha256": "3e22d8541183f560951f8010e3cacf0690a05c0acda3ac8d2a1c0e9711e45b81",
+                "original_url": "https://cdn.cityfibre.com/Documents/CFIH-Group-2024-Accounts.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[26]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              },
+              {
+                "pair_ref": "RP-333d36a9c8e5ce0e8ec4a7",
+                "locator": "printed pp82–83 Note C4/C5; p81 company cash flow impairment line",
+                "exact_original_sha256": "851992a0b1ec304a6cab12e3b8f28487997b3ed2fd138ee48e4d6aacb7a0119b",
+                "original_url": "https://cdn.cityfibre.com/reports/CFIH-Group-2025-Signed.pdf",
+                "held_literal_locator_sha256": null,
+                "retained_pair_record_ref": "2026-12-30-run-55-telecommunications-certification-retained-exact-revision-pairs-01.json#$.records[28]",
+                "static_main_lifecycle": "not_listed",
+                "Source_status": "retained candidate; no independently established live eligibility"
+              }
+            ],
+            "disposition": "Retained planning pointer; not new or accepted claim. Reconcile exact source and claim equivalent before independent review."
+          }
+        ],
+        "comparability_limit": "CFIH consolidated FY23–25 annual history includes scope changes, not CityFibre Ltd standalone or acquisition vehicle. Retain separate parent-only investment/cash, contract liability, financing and cost composition. Latest applicable interim or updated filings not established; scope and review remain open."
+      },
+      "current_group_routes": [],
+      "current_context_holds": [
+        {
+          "id": "R97-CF-C-M03-ABSENCE",
+          "strand": "CITY",
+          "issue": "Bounded search/exception, not an actual zero. In published 2026-03-01/2026-03-31 CSV, searched 3467 nonblank supplier-name rows with case/space-normalised substring cityfibre; no matching row. This cannot establish no spend, no contract, no service or zero CityFibre revenue: threshold, alternate legal/payee name, date shifts, suppressed data, missing/revised entries and population remain possible. Keep missing or held, never impute zero or use in a monthly total.",
+          "source_refs": [
+            {
+              "source_id": "R97-CF-S-M03CSV",
+              "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. All 3467 nonblank supplier-name lines; no match under bounded literal filter."
+            },
+            {
+              "source_id": "R97-CF-S-M03META",
+              "location": "Text attributes; transaction threshold, date range, net amount and licence"
+            }
+          ],
+          "context_pointer": {
+            "artifact": "2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+            "json_pointer": "$.context_items[4]"
+          }
+        },
+        {
+          "id": "R97-CF-C-M04-ABSENCE",
+          "strand": "CITY",
+          "issue": "Bounded search/exception, not an actual zero. In published 2026-04-01/2026-04-30 CSV, searched 3121 nonblank supplier-name rows with case/space-normalised substring cityfibre; no matching row. This cannot establish no spend, no contract, no service or zero CityFibre revenue: threshold, alternate legal/payee name, date shifts, suppressed data, missing/revised entries and population remain possible. Keep missing or held, never impute zero or use in a monthly total.",
+          "source_refs": [
+            {
+              "source_id": "R97-CF-S-M04CSV",
+              "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. All 3121 nonblank supplier-name lines; no match under bounded literal filter."
+            },
+            {
+              "source_id": "R97-CF-S-M04META",
+              "location": "Text attributes; transaction threshold, date range, net amount and licence"
+            }
+          ],
+          "context_pointer": {
+            "artifact": "2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+            "json_pointer": "$.context_items[5]"
+          }
+        },
+        {
+          "id": "R97-CF-C-M10-ABSENCE",
+          "strand": "CITY",
+          "issue": "Bounded search/exception, not an actual zero. In published 2026-10-01/2026-10-31 CSV, searched 3438 nonblank supplier-name rows with case/space-normalised substring cityfibre; no matching row. This cannot establish no spend, no contract, no service or zero CityFibre revenue: threshold, alternate legal/payee name, date shifts, suppressed data, missing/revised entries and population remain possible. Keep missing or held, never impute zero or use in a monthly total.",
+          "source_refs": [
+            {
+              "source_id": "R97-CF-S-M10CSV",
+              "location": "CSV: Supplier name field normalized only for case and spaces, CityFibre match; payment date, transaction number, net amount, directorate, service category code, purpose. All 3438 nonblank supplier-name lines; no match under bounded literal filter."
+            },
+            {
+              "source_id": "R97-CF-S-M10META",
+              "location": "Text attributes; transaction threshold, date range, net amount and licence"
+            }
+          ],
+          "context_pointer": {
+            "artifact": "2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+            "json_pointer": "$.context_items[11]"
+          }
+        },
+        {
+          "id": "R97-CF-C-PROCUREMENT-HOLD",
+          "strand": "CITY",
+          "issue": "Source-governance hold. Council ModernGov discovery surfaced an extension decision and supporting material via query/fragment-bearing links (including potentially confidential/restricted underlying report); no such URL requested, resolved, stripped or used as evidence. Search snippets were not used. Obtain a clean, public, authorised and non-confidential decision/instrument directly from owner. FTS Nynet notice lead 044625-2026 direct original HTML/PDF access returned HTTP 403; no facts captured or used and no alternate host/rights workaround. CityFibre own site remains restricted from prior run; no use or fetch. Query-bearing Companies House accounts links remain held; no underlying accounts sought.",
+          "source_refs": [
+            {
+              "source_id": "R97-CF-S-REGISTER",
+              "location": "PDF p.8 DN228938: extension and dates"
+            }
+          ],
+          "context_pointer": {
+            "artifact": "2027-01-01-run-97-telecommunications-certification-cityfibre-context.json",
+            "json_pointer": "$.context_items[13]"
+          }
+        }
+      ],
+      "remaining": "Independently bind buyer, contracting supplier legal company and group/role, original award, variation and actual extension exercise; confirm payment attribution by contract and invoices/accounting perimeter, actual service delivery/SLAs, standalone group annual/interim financials and rights. Do not re-query held accounts or publisher terms."
+    },
+    "UKTEL": {
+      "retained_routes": [],
+      "current_group_routes": [],
+      "current_context_holds": [
+        {
+          "id": "R97-UKTEL-C-NI-PAUSE",
+          "strand": "UKTEL",
+          "issue": "NI Department of Finance page notes ministerial pause on 2026-01-29, promises updates, yet retains planned April 2026 billing milestones; hold final implementation/valuation-currentness. Prior revaluation in 2023 references October 2021 rental values. Confirm current ministerial/valuation-roll decision independently, do not infer 2026 commencement or numbers from stale schedule. Crown factual reuse terms permit accurate attribution subject to exemptions, no Source owner grant. No draft list opened or adopted.",
+          "source_refs": [
+            {
+              "source_id": "R97-UKTEL-S-NI2026",
+              "location": "Opening pause notice; last revaluation and Key dates"
+            },
+            {
+              "source_id": "R97-UKTEL-S-NIRIGHTS",
+              "location": "Re-using Crown copyright material; Exemptions"
+            }
+          ],
+          "context_pointer": {
+            "artifact": "2027-01-01-run-97-telecommunications-certification-industry-context.json",
+            "json_pointer": "$.context_items[20]"
+          }
+        }
+      ],
+      "remaining": "Independent role and denominator reconciliation, exact geographic/activity and policy scope, measured outcome versus target, licence/obligation dates, dependencies, overlap and authoritative comparable history; verify approved official economic measures before any contribution attribution."
+    }
+  }
+}
