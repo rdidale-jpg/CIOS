@@ -29,6 +29,7 @@ SOURCE_ENV = 'FLORA_LI7_SOURCE_AUTHORITY_SHA256'
 SCHEDULE_ENV = 'FLORA_GROE_PORTFOLIO_SCHEDULE_MODE'
 ON_DEMAND_ENV = 'FLORA_GROE_PORTFOLIO_ON_DEMAND'
 ON_DEMAND_EVENT = 'issue_comment'
+ON_DEMAND_REVIEWER = 'ea3791315ae26f5f5cdeda8423c205a233e58bcb'
 ON_DEMAND_ISSUE = 841
 ON_DEMAND_COMMAND = 'Groe operator request: execute one bounded governed cycle.'
 MANAGED_EVENTS = ('schedule', ON_DEMAND_EVENT)
@@ -227,7 +228,8 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
             # authenticated owner/operator trigger into the exact managed
             # commission; never the legacy manual or unpinned paths.
             from . import integration_operator_commission as commission
-            require(claims.get('actor_id')==OWNER_ID and commission.armed()
+            require(claims.get('actor_id')==OWNER_ID and trust.workflow_sha==ON_DEMAND_REVIEWER
+                    and commission.armed()
                     and catalogue_pin() is not None)
         scheduled=scheduled_mode()
         require('fact_lane' in review and ((scheduled=='proposal' and offer is not None)

@@ -10,6 +10,8 @@ on:
       - '.github/workflows/groe-li7-review.yml'
   schedule:
     - cron: "20 * * * *"
+  issue_comment:
+    types: [created]
   workflow_dispatch:
     inputs:
       identity_proof:
@@ -65,11 +67,22 @@ jobs:
     concurrency:
       group: groe-portfolio-independent-review
       cancel-in-progress: false
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@bcd2955cebcd50e3203a76c9b5ab9e2dd4dc780b
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@ea3791315ae26f5f5cdeda8423c205a233e58bcb
     with:
       portfolio: true
     secrets:
       portfolio_catalogue: ${{ secrets.GROE_LI8_OPERATOR_CATALOGUE }}
+  on-demand-portfolio:
+    # Actual created issue comment from the connected owner/operator only.
+    # The immutable reviewer and server repeat the checks; no caller secrets,
+    # arbitrary commands, scopes, or delivery inputs.
+    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'issue_comment' && github.event.action == 'created' && github.event.issue.number == 841 && !github.event.issue.pull_request && github.actor_id == '297654141' && github.event.comment.user.id == 297654141 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'Groe operator request: execute one bounded governed cycle.'
+    concurrency:
+      group: groe-portfolio-independent-review
+      cancel-in-progress: false
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@ea3791315ae26f5f5cdeda8423c205a233e58bcb
+    with:
+      portfolio: true
   identity-proof:
     if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.identity_proof && !inputs.deliver && !inputs.proposal && !inputs.portfolio))
     uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@9b385ea591ee714f3185c8e5fa8591f49d283904
