@@ -1,0 +1,616 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R101-SSE",
+  "group_links": [
+    {
+      "group_id": "R101-SSE-G-GI-2015",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R101-SSE-G-ISLAND-2015",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R101-SSE-G-ISLAND-THERMAL-2015",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R101-SSE-G-ISLAND-WIND-2015",
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ]
+    },
+    {
+      "group_id": "R101-SSE-G-TEG-2025",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F12",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R101-SSE-C-GI-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-SSE-G-GI-2015",
+        "R101-SSE-G-ISLAND-2015",
+        "R101-SSE-G-ISLAND-THERMAL-2015",
+        "R101-SSE-G-ISLAND-WIND-2015"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Opening commissioning and subsequent contractor/acquisition/retirement paragraphs"
+        },
+        {
+          "source_id": "R101-SSE-S-GI-SITE",
+          "location": "Facility description"
+        }
+      ],
+      "text": "Reported historic facts: SSE acquired the project from Endesa Ireland in October 2012 and reported first commercial grid export on 2015-04-17. DCI was identified as lead construction contractor and Mitsubishi Heavy Industries as turbine manufacturer in the historic commissioning release. The old 240MW oil-fired plant was retired as the CCGT entered service. The undated issuer asset page corroborates 464MW rating and 2015 operational entry; undated revision cannot establish present output or supplier term. SSE Airtricity domestic-equivalence language is not evidence of named off-taker, customers, actual customer count or PPA. Distinct dates/scopes: four groups are a historical project and all-island portfolio with components, not additive to one another or UK-only."
+    },
+    {
+      "id": "R101-SSE-C-TEG-ROLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-SSE-G-TEG-2025"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F20",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-2023",
+          "location": "Proposal technology, approval and emergency-use paragraphs"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "TEG commissioning paragraph"
+        },
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF pp1–3 programme, service, exchange and market operation"
+        }
+      ],
+      "text": "Temporary Emergency Generation is a separate plant and commercial mechanism at Tarbert. Original February 2023 announcement described 150MW distillate-fuel emergency plant as subject to approval, with proposed 500 running hours per year maximum. SSE reported commissioning in January 2025. EirGrid documented four TEG plants under two tranches; Tarbert is TEG2. Under EirGrid, Electricity and Turf (Amendment) Act 2022 the TEG2 arrangement initially runs through 2027-03-31, with extension no later than 2028-03-31 subject to ministerial order. These are permitted service bounds, not actual dispatch or extension proof."
+    },
+    {
+      "id": "R101-SSE-C-TEG-MEC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-SSE-G-TEG-2025"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-CONN",
+          "location": "PDF p6 TG558 row, 220kV node, MEC 160.0MW, Oct 2023 signed"
+        },
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF p2 Tarbert 150MW procured capacity"
+        }
+      ],
+      "text": "EirGrid contracted connection register dated 2025-02-26 lists TG558 Tarbert 220kV, TEG2 open-cycle gas turbine, 160.0MW MEC, signing October 2023 (month only). EirGrid’s emergency-generation note and SSE release both report 150MW. These are different published bases (connection MEC versus emergency generation capacity), not interchangeable or additive. Hold actual export/availability, capacity conversion/derating and connection contract terms absent exact signed evidence."
+    },
+    {
+      "id": "R101-SSE-C-TEG-FLOW",
+      "kind": "analysis",
+      "group_ids": [
+        "R101-SSE-G-TEG-2025"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF pp2–4 requirements; market/operational treatment"
+        }
+      ],
+      "text": "Inference: unlike ordinary capacity-market-backed CCGT and HVO stations, the TEG2 role supports security-of-supply emergency dispatch. EirGrid says these units cannot participate in ex-ante or capacity auctions or receive ordinary capacity/ancillary-services payments; they appear in balancing market under special non-energy security dispatch, with any inframarginal rent transferred to EirGrid for system users. Operational role is only enabled when market measures insufficient; control-room tools and margin calculation handle risk separately. This makes three distinct economic/dispatch models; no individual TEG income, actual volumes, costs, profitability or contract price inferred."
+    },
+    {
+      "id": "R101-SSE-C-TNG-FID",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "Opening FID, technology, capex, consent and selected suppliers"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-SITE",
+          "location": "Project description and dates"
+        },
+        {
+          "source_id": "R101-SSE-S-OEM-ORDER",
+          "location": "PDF p1 supplier award and engineering scope"
+        }
+      ],
+      "text": "SSE’s 2025-02-04 FID announcement specifies a new 300MW HVO plant in County Kerry, up to EUR 300m investment, planning consent October 2024, 10-year capacity award in 2023, HVO waste-feedstock ambition and possible conversion to hydrogen. All capacity/capex and future fuel design remain project plan, not realised financial or operational metrics. Ansaldo independently announced supply of AE94.3A turbine and associated generator; Atlantic Projects Company (APC) selected for balance-of-plant/EPC work. Neither vendor term, price, award contract documents nor ongoing maintenance/fuel supplier is evidenced. Undated project page repeats earlier enabling-works chronology; later dated sources supersede for status. Do not infer hydrogen conversion commitment or use renewables as signed offtake."
+    },
+    {
+      "id": "R101-SSE-C-TNG-PROGRESS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F13",
+        "R77-SSE-F15",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TNG-WINTER",
+          "location": "PDF pp1–2 construction, timeline, named manager and partners"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-TURB",
+          "location": "Dated 2026-08-20 construction, turbine logistics and leadership paragraphs"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 installed equipment, civil and mechanical/electrical activities; p2 partners"
+        }
+      ],
+      "text": "Dated issuer progress chain: winter 2025/26 issue first enabling works completed and foundation/civil activity under way. Aug 2026 release confirms construction began December 2025 and turbine delivered (335 tonnes). Autumn 2026 newsletter reports turbine plus generator stator delivered (628 tonnes combined), installed on foundations, tank erection and stack construction, and central control room under construction. It targets further rotor and transformer delivery, substation and electrical grid connection, then commissioning and first power in 2027. Different combined mass versus component mass, not contradictory. Construction teams include SSE, APC and Ansaldo; Steve Lynch project/site manager, Charlie Cryans construction director (dated publication), Tim Riordan APC project director. Around 200 construction jobs and 14 expected permanent jobs are qualified/forecast and not workforce actuals. Do not assert plant commissioned or operational."
+    },
+    {
+      "id": "R101-SSE-C-TNG-TIMELINE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "Initial provisional award and proposed September 2026 operation"
+        },
+        {
+          "source_id": "R101-SSE-S-SEM-EXT",
+          "location": "PDF p3 item 7 SFC/CQEDT extension approval"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "FID and expected late 2027 completion"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-WINTER",
+          "location": "PDF p2 planned first power summer 2027, testing autumn, final handover early 2028"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-TURB",
+          "location": "Aug 2026 delivery and late-2027 completion"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 look-ahead milestones"
+        }
+      ],
+      "text": "2023-04-05 provisional tender targeted operation by September 2026; on 2024-08-29 SEM Committee approved SSE Tarbert OCGT substantial financial completion and capacity quantity end date/time extension request. No exact amendment dates or conditions given. Issuer then planned late-2027 completion, and winter timeline separately forecast first power summer 2027, testing autumn and final project handover early 2028. Dated August/autumn 2026 accounts confirm physical delivery progress; they do not establish revised live contractual commencement, completion or full commercial operation. Preserve distinction between first generation, commercial operation, final handover and auction deadlines."
+    },
+    {
+      "id": "R101-SSE-C-GI-CAPACITY-AUCTIONS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-SSE-G-GI-2015"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F07",
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-F31",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "2026/27 Great Island 383MW and price terms"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-28",
+          "location": "2027/28 Great Island 347MW and general clearing price"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-30",
+          "location": "2029/30 Great Island five-year agreement 342MW at €142,620/MW"
+        }
+      ],
+      "text": "Three reported provisional auction cohorts for the same existing 464MW-rated Great Island facility: 2026/27 one year 383MW de-rated at €83,050/MW (2023-04-05); 2027/28 347MW de-rated and general clearing price €106,666/MW (2023-11-09); 2029/30 five-year 342MW de-rated at €142,620/MW (2026-04-15). These are distinct auction cohorts and qualification factors, not comparable annual actual financial or operating outcomes; price units and common clearing price preserved without multiplying or annualising modelled revenues. Final determinations, executed contract dates, availability obligations, charges, settlement, capex, actual dispatch still missing. No inference that change reflects asset physical deterioration."
+    },
+    {
+      "id": "R101-SSE-C-TNG-CAPACITY-AUCTION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F23",
+        "R77-SSE-F30",
+        "R77-SSE-F31",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "Tarbert unit 260MW de-rated at €129,000/MW, 10 years, provisional 2026/27"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "Issuer describes 10-year capacity agreement"
+        },
+        {
+          "source_id": "R101-SSE-S-SEM-EXT",
+          "location": "PDF p3 section 7 extension request approval"
+        }
+      ],
+      "text": "Tarbert Next Generation provisional 2026/27 capacity agreement (reported 2023-04-05) is 260MW de-rated at €129,000/MW over 10 years; separate 300MW design rating. FID release later refers to holding the 10-year agreement and Committee approved extension request. Current signed amendment, actual payment commencement, total revenue, penalties and delivery milestones not established. Keep de-rated obligation and project design as two senses, and both distinct from TEG emergency 150MW or 160MW MEC."
+    },
+    {
+      "id": "R101-SSE-C-TNG-TECH-MODEL",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M16",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-OEM-ORDER",
+          "location": "PDF p1 HVO turbine and generator roles"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 physical installation and central control room progress"
+        }
+      ],
+      "text": "Analysis: evidence supports a partial physical capability and supplier chain (HVO procurement role unbound → open-cycle turbine and generator → transformer/substation → grid; operator control room under construction). No digital application estate, data/AI, hosting, cyber controls, control-system vendors, approved technical design or actual safety/availability performance. Physical technology does not establish IT maturity, emissions reduction or validated resilience. Verify fuel traceability, turbine performance, monitoring and data interfaces independently."
+    },
+    {
+      "id": "R101-SSE-C-PERIMETER-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P05",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [],
+      "text": "HOLD: clean exact originals from Irish EPA direct endpoint refused 403/503; no bytes or SHA-256 captured and no source facts from snippets promoted. Specific locators: P0607-03 Tarbert final licence (25 March 2026 reported in discovery) https://leap.epa.ie/docs/ced77cff-56c1-4583-9793-c169d6cf1ff3.pdf; review/objection/meeting in detailed held manifest; Great Island P0606-04 licensing and commissioned groundwater work similarly held. Irish CRO number, formal licensee, permit conditions, legal perimeter, amendment and current lawful operation remain unverified. Required clean source-owner-acceptable route to exact official revision; no attempt to bypass access restriction or construct digest. No admitted relationship from this lead."
+    },
+    {
+      "id": "R101-SSE-C-HISTORY-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F13",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P02",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [],
+      "text": "HOLD comparable history. Original Great Island AER 2022/23/24 public LEAP URLs identified but exact byte retrieval denied; latest 2025 AER and 2026 interim operating evidence not located in clean exact form. No annual actual environmental cells, workforce, output/availability, revenue, capex, margins, financing, costs, taxes or scoped comparable series claimed. Obtain signed SSE Generation Ireland original legal statements for latest three available comparable annual periods and latest applicable interim (not merely group global values), actual generation, fuel/emissions, site capacity-payment cashflows and bridge to group reporting, distinguishing annual AER operational evidence from IFRS financials."
+    },
+    {
+      "id": "R101-SSE-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R101-SSE-G-GI-2015",
+        "R101-SSE-G-ISLAND-2015",
+        "R101-SSE-G-ISLAND-THERMAL-2015",
+        "R101-SSE-G-ISLAND-WIND-2015",
+        "R101-SSE-G-TEG-2025"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-GI-2015",
+          "location": "Historic all-island ownership/thermal/wind generation and Great Island operation"
+        },
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF pp2–3 non-market security role"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-FID",
+          "location": "Republic of Ireland development"
+        }
+      ],
+      "text": "P6.1 handoff: Great Island, Tarbert TEG and Next Generation are Republic of Ireland physical activity; not UK domestic generation or GVA. All-island Ireland portfolio has cross-jurisdiction scope; do not attribute any to UK/NI without measured geographic partition. Separate merchant generation, emergency non-market service, grid connection, equipment/EPC and development roles; a role is not official SIC. Contract payments, rated/de-rated MW and equipment capex are not GVA; no numeric UK allocation and query-bearing ONS hold untouched."
+    },
+    {
+      "id": "R101-SSE-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R101-SSE-G-GI-2015",
+        "R101-SSE-G-TEG-2025"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F12",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05",
+        "R77-SSE-P06",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-SSE-S-TEG-MARKET",
+          "location": "PDF p2–3 emergency market/service treatment"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-26",
+          "location": "De-rated awards"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-28",
+          "location": "De-rated awards and clearing price"
+        },
+        {
+          "source_id": "R101-SSE-S-AUCTION-30",
+          "location": "2029/30 award"
+        },
+        {
+          "source_id": "R101-SSE-S-TNG-AUTUMN",
+          "location": "PDF p1 construction and next milestones"
+        }
+      ],
+      "text": "P6.2 research concept only: a native Landscape panel separates operating Great Island, emergency capacity TEG2 and developing Tarbert HVO project by geography and evidence state. Inside shows the distinct dispatch/commercial paths and connections as a role-flow diagram with actual 150MW historical installed/procured versus 160MW connection MEC labels and explicit missing prices; no mixed capacity sum. Forces shows dated auction, extension, FID and equipment delivery timeline, with dashed non-actual milestones and separate first-power/final-handover semantics. Historical 2015 portfolio breakdown labelled historic all-island only. Drill to exact source alias, URL, digest, locator, date, scope, unit/basis and open Source/currentness; no unsupported scores/graphics for missing comparable financials."
+    },
+    {
+      "id": "R101-SSE-C-STAGES",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-P07",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M05",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M16",
+        "R77-SSE-M17",
+        "R77-SSE-M18",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-F07",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F27",
+        "R77-SSE-F28"
+      ],
+      "source_refs": [],
+      "text": "All independent gates remain open: source-owner purpose/audience/operation/lifecycle, canonical project/legal bindings, factual-model assurance including original/cell/novelty and material population, authorised served coverage, architect/owner certification. No analytical model accepted: do not turn published supplier/vendor rationale into PESTLE/SWOT causal evidence or a score; no buyer intent, market power or opportunity asserted. Further independent materiality, outcomes, industry comparators and counter-evidence required."
+    }
+  ]
+}

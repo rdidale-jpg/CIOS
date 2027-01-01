@@ -1,0 +1,620 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R101-NG",
+  "group_links": [
+    {
+      "group_id": "R101-NG-G-AC23",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R101-NG-G-PROPEL23",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R101-NG-G-LIABILITY23",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R101-NG-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F08",
+        "R77-NG-M01",
+        "R77-NG-M08",
+        "R77-NG-P01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-OVERVIEW",
+          "location": "Opening; What Sets Us Apart"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF pp1–2 para2 and footnote4"
+        },
+        {
+          "source_id": "R101-NG-S-SETTLE25",
+          "location": "PDF p2 fn3"
+        }
+      ],
+      "text": "Reported facts: NY Transco LLC is a New York high-voltage transmission owner/developer, separate from NYISO operational control. Parent-group ownership disclosed as Con Edison, National Grid, Avangrid and CH Energy Group; exact affiliate names in filings are Consolidated Edison Transmission LLC, Grid NY LLC, Avangrid Networks New York TransCo LLC and Central Hudson Electric Transmission LLC. Do not infer National Grid percentage, control, consolidation, whole JV ownership or exact Grid NY LLC-to-NG plc chain from a four-party list. Existing National Grid route and separate proposed affiliate/partner relationship binding only."
+    },
+    {
+      "id": "R101-NG-C-TARIFF",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F24",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M05",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-SERVICES",
+          "location": "Transmission Services; Revenue Requirement Determination"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF pp1–2 para2"
+        }
+      ],
+      "text": "Reported facts: NY Transco recovers regulated revenue requirements through formula rate Attachment DD and the facilities charge Schedule 13 of NYISO OATT; NYISO bills the next calendar-year requirement to New York load-serving entities. NY Transco determinations are described as made in September. Separate regulatory cost recovery, tariff billing and actual end-customer prices or company earnings; no exact named load-serving customer established."
+    },
+    {
+      "id": "R101-NG-C-REGULATORY-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F11",
+        "R77-NG-F13",
+        "R77-NG-F17",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F24",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-FERC",
+          "location": "Affiliate Market Function Employees; Transfer of Transmission/Marketing Employees; Transmission Function Employee Information; Shared Facilities"
+        }
+      ],
+      "text": "Reported facts: disclosure lists National Grid USA Service Company Inc as affiliate with market-function employees. NY Transco reports contracted transmission and/or marketing functions with National Grid, Consolidated Edison of NY, Orange and Rockland, Central Hudson and NYSEG; exact entity/signatory, allocation, terms, expenses and dates not disclosed. No FERC Order 717 transmission-function employees reported on this page, not absence of a workforce; separate affiliate outsourcing, offshore UK operations and NYISO operational authority. Do not imply direct procurement by NG plc."
+    },
+    {
+      "id": "R101-NG-C-LEADERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F13",
+        "R77-NG-F22",
+        "R77-NG-F10",
+        "R77-NG-F17",
+        "R77-NG-M03",
+        "R77-NG-M13",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-TEAM",
+          "location": "Our Officers; Directors & Department Leads"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "President NY Transco and CEO NYPA statements"
+        }
+      ],
+      "text": "Reported facts: Joris Veldhoven president since March 2026 with P&L and strategic responsibility; Vincent Zuccarelli VP finance with capital/rate framework remit; bio describes Thomas Schram General Counsel from June 2026 and Peter Rooney joining 2024 for project management and construction. Display proximity of latter role labels may be ambiguous; rely on explicit bio prose. IT/OT cybersecurity manager role and reliability/compliance, O&M, project-controls and contracts lead roles listed. Approx 40 professionals is qualified and not a dated FTE measure. NYPA CEO Justin E. Driscoll cited by Nov release. Titles are responsibility evidence, not purchasing authority or NG leadership."
+    },
+    {
+      "id": "R101-NG-C-PROJECT-OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F03",
+        "R77-NG-F04",
+        "R77-NG-F08",
+        "R77-NG-F09",
+        "R77-NG-F11",
+        "R77-NG-F15",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F30",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M18",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-ENERGIZED",
+          "location": "Dover Station; New York Energy Solution; Rock Tavern to Sugarloaf; Fraser to Coopers Corners; Ramapo to Rock Tavern; Staten Island Unbottling"
+        }
+      ],
+      "text": "Reported facts: Dover station entered service Dec 2025; phase-angle regulators allow NYISO remote power-flow control, operator states. NY Energy Solution modernised 55 route miles through 11 towns, new 345/115 kV lines on over 200 fewer structures, energised summer 2023 six months early per operator. Rock Tavern–Sugarloaf 12 miles also in service summer 2023 six months early. Fraser–Coopers Corners 21 reconductored miles, 240 MVAR bank, transferred from NYSEG May 2016, commissioned June; Ramapo–Rock Tavern 27 miles new 345 kV lines, ConEd developed, transferred May 2016. Staten Island feeder separation is 2.3 miles, conditional capability up to 480 MW from NJ generator (not generation or realized throughput). Whole project engineering quantities, months/seasons not invented exact dates."
+    },
+    {
+      "id": "R101-NG-C-PROPEL-APPROVAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F24",
+        "R77-NG-F29",
+        "R77-NG-F30",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M18",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P04",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Opening; approval paragraph; construction scheduling; EM&CP Phase 1/2"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF p3 para5"
+        }
+      ],
+      "text": "Reported facts: NYPA and NY Transco announced selection of initial contractors/suppliers 2026-11-20 after PSC approval of phases 1 and 2 construction plans on 2026-11-19; separate PSC permit dated Sept 17 per sponsor. Underground and submarine project spans 90 route miles through parts of NY metro. Initial vegetation management and horizontal-directional-drilling landfall works are limited regional packages; new underground asset type recognized in formula-rate filing. Anticipated discrete start early 2027, substantial construction mid-2027 and delivery 2030 are sponsor expectations only, subject to further approvals. No current operational project capacity."
+    },
+    {
+      "id": "R101-NG-C-SUPPLIERS-P1",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F31",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "EM&CP Phase 1"
+        }
+      ],
+      "text": "Reported fact: Sponsors selected Burns & McDonnell as prime for three Long Island substations (Shore Road, Ruland Road, Barrett); Haugland Group and Hitachi Energy as key subcontractors; critical long-lead equipment procured from SGB-SMIT Group and Hitachi. Announced 2026-11-20; no contract price, legal signatory, term, options, expiry or start proof; scope association belongs to project, not direct NG group contract."
+    },
+    {
+      "id": "R101-NG-C-SUPPLIERS-P2",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F31",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "EM&CP Phase 2 and Transmission Cable"
+        }
+      ],
+      "text": "Reported fact: Crossing Group selected for horizontal directional drilling landfall from New Rochelle to Glen Head, partnered with Hallen Integrated Construction Services. LS Cable & System and Taihan selected for terrestrial cable supply; LS Cable & System selected for submarine cable supply/install too. Different roles, phases and current selected status; local contractor installation/splicing role described, identities beyond named entities unknown. No speculative prices, scope expansion, tender opportunities, or contract lifecycles."
+    },
+    {
+      "id": "R101-NG-C-RATE-2023",
+      "kind": "analysis",
+      "group_ids": [
+        "R101-NG-G-AC23",
+        "R101-NG-G-PROPEL23",
+        "R101-NG-G-LIABILITY23"
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-M13",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 lines1–2 notes A–F"
+        }
+      ],
+      "text": "Observation/interpretation: 2023 closing CWIP differs from revenue requirement calculated from 13-month average, AFUDC recorded June to 26 Dec then formula-rate CWIP recovery from 27 Dec. AC row AFUDC dash is not asserted as numerical zero; note D explicitly supports company no regulatory liability. Do not sum opening/closing positions, equate requirement to actual revenue, or compare funding allowances to profit. 2023 data is not the latest annual; 2024–26 actual regulated/measured series and accounts held."
+    },
+    {
+      "id": "R101-NG-C-RATE-PROPEL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-PROPEL24",
+          "location": "PDF pp1–3; Section I, II; notes1,3,5"
+        },
+        {
+          "source_id": "R101-NG-S-SETTLE25",
+          "location": "PDF p4 fn12"
+        }
+      ],
+      "text": "Reported regulatory terms (not actual earned returns): as per dated 2025-01-17 compliance filing, FERC approved settlement 2024-12-19; Propel-specific 10.3% base return with 75bp risks/challenges and 25bp grid enhancement additions. This differs from original 10.7% subject-to-refund acceptance. Project capital structure used to calculate allowed recovery 53% equity/47% debt per 2025 statement; neither observed shareholder capital structure nor realized outcome. Formula terms scoped NY Transco investment only."
+    },
+    {
+      "id": "R101-NG-C-RATE-COMPANY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-SETTLE25",
+          "location": "PDF pp4–5 Arts3.2,3.3,3.5; pp2–3 earlier procedure"
+        },
+        {
+          "source_id": "R101-NG-S-ROE25",
+          "location": "Opening, approval and compliance filing order"
+        }
+      ],
+      "text": "Reported terms: 2025-10-02 proposed settlement filed with 9.99% companywide base rate excluding Propel, 54% equity/46% debt for formula recovery, effective from 2025-03-12 through 2030-05-31 and continuation unless later modified. Original proposed 10.9% was subject to refund; FERC approved uncontested settlement on 2025-12-22 and directed compliance records. Settlement no general precedent; ongoing effective tariff and refund reconciliation need independent check. No realized return or debt/equity balance inferred."
+    },
+    {
+      "id": "R101-NG-C-DEPR",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF pp1–3 paras1–7; ordering paragraphs pp7–8"
+        }
+      ],
+      "text": "Reported fact: 2026-03-23 order accepted/suspended depreciation-rate revisions effective June 1 subject to refund and hearing/settlement. Operator asserts 2024 study supports approximate USD1.442122m yearly depreciation increase; this is proposal estimate, not actual or eligible factual row. Underground conductor account 358 proposed for weighted depreciation of intangible transmission plant as Propel introduces underground assets. Later hearing outcome and actual expense unknown."
+    },
+    {
+      "id": "R101-NG-C-COST-AND-STALE",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M19",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-FAQ",
+          "location": "Benefits: cost and cost allocation; process scheduling"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Estimated employment/economic effect; construction paragraph"
+        }
+      ],
+      "text": "Reported forward estimates and conflict: undated FAQ quotes approx USD3.2bn whole project investment and 2026 construction start; dated Nov 2026 announcement says early 2027 site work conditional and main construction mid-2027. Later announcement is more recent dated evidence, no live progress asserted. Sponsor estimates 2,000 jobs annually for anticipated 4-year construction and USD2.4bn regional economic boost, not actual, UK GVA, employer headcount, or project owner financial performance. Cost estimate, spend and earned revenue are distinct."
+    },
+    {
+      "id": "R101-NG-C-FORCES",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F07",
+        "R77-NG-F09",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F29",
+        "R77-NG-M06",
+        "R77-NG-M07",
+        "R77-NG-M08",
+        "R77-NG-M10",
+        "R77-NG-M11",
+        "R77-NG-M12",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M15",
+        "R77-NG-M18",
+        "R77-NG-M20",
+        "R77-NG-P03",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-FAQ",
+          "location": "Why needed; how advance; who pays"
+        },
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF paras1–7"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Approval and material procurement paragraphs"
+        }
+      ],
+      "text": "Analytical inference for independent model review: NY public-policy transmission need, reliability constraints, NYISO tariff cost allocation and FERC formula-rate proceedings plausibly transmit investment timing, cost recovery and supply-chain pressures into the NY Transco affiliate. Supplier selection on critical long-lead equipment packages is a dependency signal, not proof of concentration/power or shortage. No quantified NG group exposure, verified savings, comparative advantage, scoring, recommendation to buy, or confirmed opportunity."
+    },
+    {
+      "id": "R101-NG-C-P6-BOUNDARY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R101-NG-G-AC23",
+        "R101-NG-G-PROPEL23",
+        "R101-NG-G-LIABILITY23"
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F05",
+        "R77-NG-F08",
+        "R77-NG-F29",
+        "R77-NG-M05",
+        "R77-NG-M08",
+        "R77-NG-M09",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-OVERVIEW",
+          "location": "Opening; ownership"
+        },
+        {
+          "source_id": "R101-NG-S-SERVICES",
+          "location": "Transmission Services; Revenue Requirement Determination"
+        },
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 lines1–2 and notes"
+        }
+      ],
+      "text": "P6.1 boundary: overseas electricity transmission affiliate and United States market operator, not UK domestic output. Candidate activity/role chain only (asset owner, regulator, independent operator, regional load-serving entities, engineering/equipment contractor), not SIC allocation, GVA, UK domestic turnover or summed affiliate revenue; avoid double counting underlying assets, project JV whole-value, proportionate interest and ultimate group consolidation. UK industry role census/economic host remains distinct."
+    },
+    {
+      "id": "R101-NG-C-VIEW",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F18",
+        "R77-NG-F20",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-DEP26",
+          "location": "PDF p1–2 para2/fn4"
+        },
+        {
+          "source_id": "R101-NG-S-NYPA26",
+          "location": "Phase1/2; Transmission Cable"
+        },
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 table"
+        },
+        {
+          "source_id": "R101-NG-S-ROE25",
+          "location": "Approval and compliance paragraph"
+        }
+      ],
+      "text": "Proposed only: Landscape affiliate boundary and US-versus-UK labelled role diagram; scope chip for 2023 regulatory CWIP/requirement side-by-side (not revenue chart), stock vs flow marked; click source table notes. Inside tiered award-state graph (whole Propel sponsor → prime, subcontractor, equipment supplier, landfall/cable role), link dated source and unknown term; separate existing energized assets and NYISO control. Forces timeline of regulator decisions, approved vs conditional vs anticipated milestones, no unsupported score or causal certainty. Use own labels and no graphic until admitted scope, native review and independently verified evidence."
+    },
+    {
+      "id": "R101-NG-C-HOLDS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F19",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-M13",
+        "R77-NG-M16",
+        "R77-NG-M17",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "source_refs": [],
+      "text": "HOLD: current FY2024/25 and latest 2026 interim original entity financial accounts, annual formula-rate true-ups, NG ownership %/equity method, provider legal IDs and signed terms unverified. FY25 Niagara Mohawk issuer exact URL 403; distinct regulated entity not bound. Investor ConEd original reports blocked and SEC exact retrieval incomplete. NY regulator document locators contain query parameters not acquired. No retained eligible reuse, no Source admission, no proof of complete material population. Unknown remains applicable, not exempt. No raw copyrighted documents published."
+    },
+    {
+      "id": "R101-NG-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F12",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F19",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-M07",
+        "R77-NG-M09",
+        "R77-NG-M12",
+        "R77-NG-M13",
+        "R77-NG-M16",
+        "R77-NG-M17",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "source_refs": [],
+      "text": "Next actions: seek independently approved queryless original FERC Forms 1 (2023–25) and Q3 2026, partner legal/financial statements, NY Transco annual tariff true-ups and later FERC depreciation resolution. Reconcile owner share, consolidation, US GAAP versus regulatory data, ISO billing and operational volumes/quality. Confirm all contract parties, award/start/expiry values, technology/IT/OT application and hosting estate, resilience, control performance, leaders/mandates and native role model. Preserve current standards, retention and independent approval; no integration or release."
+    }
+  ]
+}

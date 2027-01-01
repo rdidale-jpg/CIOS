@@ -1,0 +1,875 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "run-101-energy-certification-industry",
+  "group_links": [
+    {
+      "group_id": "R101-UKE-CCL-FY2022",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-CCL-FY2023",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-CCL-FY2024",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-CCL-FY2025",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-CCL-M202502",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-CCL-M202602",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-LFT-FY2022",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-LFT-FY2023",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-LFT-FY2024",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-LFT-FY2025",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-LFT-M202502",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-LFT-M202602",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-AGL-FY2022",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-AGL-FY2023",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-AGL-FY2024",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-AGL-FY2025",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-AGL-M202502",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    },
+    {
+      "group_id": "R101-UKE-AGL-M202602",
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R101-UKE-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A1:A12"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2.1–2.4 and 3.3 coverage; LFT devolution and absent regional/sector breakdown"
+        },
+        {
+          "source_id": "R101-UKE-S-rates",
+          "location": "Section 2 Table 3 notes, CPS Northern Ireland exclusion"
+        }
+      ],
+      "text": "The fiscal system overlays different populations. HMRC combined CCL/CPF and AGL series cover UK in this March 2026 release; HMRC LFT applies to England and Northern Ireland only from April 2018 (Scotland devolved April 2015, Wales April 2018). CPS rates within CPF do not apply in Northern Ireland. No HMRC payer sector attribution or regional allocation of CCL/CPF or AGL is available from these returns. Source amounts exclude VAT. CCL/CPF rows are government receipt flows, not supplier income or market value."
+    },
+    {
+      "id": "R101-UKE-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-15",
+        "UKE-16"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2.1–2.2, 3.3 quality; coverage and payment mechanisms"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 4 CCL and CPF, scope and split caution"
+        }
+      ],
+      "text": "CCL reaches eligible non-domestic energy supplies (electricity, gas, solid/liquid fuels); household consumers and charities for non-business use are outside remit. Energy-intensive businesses can obtain reduced rates under Climate Change Agreements conditional on energy/emissions targets. CPF introduced 1 Apr 2013 on fossil-fuel electricity generation via CPS rates. CCL+CPF cash is paid together. Aggregate receipts are observed; the separate components are estimated using payer returns and kept outside closed rows. A tax on energy supply is not equivalent to utility output, a named buyer contract, or causal decarbonisation outcome."
+    },
+    {
+      "id": "R101-UKE-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!B32:H34, notes A3:A9"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1, 3.3 quality and limitations"
+        }
+      ],
+      "text": "Separate FY ended 2023 / 2024 / 2025 combined declarations (£m, rounded): electricity 796 / 811 / 794; gas 1,134 / 952 / 989; solid/other fuels 109 / 8 / 9; total 2,039 / 1,771 / 1,792. Estimated CCL cash component FY25 £1,371m and estimated CPF cash £421m; not exact disaggregated receipts, never add together with combined cash. Declarations relate to liabilities notified, not payment dates or physical energy quantities. Basis and historic source revision preserved."
+    },
+    {
+      "id": "R101-UKE-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Section 2.3 Landfill Tax; payer, gate fee, scope, exemptions"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 5 Landfill Tax receipts and declarations"
+        }
+      ],
+      "text": "Landfill operators pay LFT based on material weight/type and pass cost into landfill gate fees for businesses/local authorities per HMRC. Standard/lower rates and reliefs differ; from 1 Apr 2018 authorised and unauthorised disposals brought into scope under specified conditions. Tax categories do not correspond directly to waste-collection/recycling operator revenue or all material recycled. No named operator, supplier, customer, contract or legal entity inferred."
+    },
+    {
+      "id": "R101-UKE-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-08",
+        "UKE-13",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A35:H37, notes A3:A7"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 5 Fig 5 analytical commentary"
+        }
+      ],
+      "text": "England and Northern Ireland FY23 / FY24 / FY25 declarations in thousand tonnes (rounded actual tax-return data): total 22,356 / 20,207 / 19,312; standard 6,432 / 4,630 / 4,673; lower 8,242 / 8,454 / 6,918; exempt 7,681 / 7,123 / 7,722. Net tax declared was £617.6m / £672.5m / £468.7m (nearest £0.1m); cash receipts were instead £626m / £489m / £486m. Credits declared £31.2m / £24.5m / £24.6m. Rounding components can differ from totals; no inference of landfill market share or whole waste volume, no addition of declarations and cash."
+    },
+    {
+      "id": "R101-UKE-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-05",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Section 2.4 Aggregates Levy"
+        },
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 6 liability triggers and tonnage definitions"
+        }
+      ],
+      "text": "AGL applies to eligible commercial extraction, dredging or import of aggregates (rock, sand and gravel) as a mechanism to internalise environmental costs and encourage recycled/alternative materials. Quarry/dredging/import roles link infrastructure engineering supply to resource/waste flows but they are distinct from D35/E utility activity. Taxable and exempt tonnage make the aggregate total; relieved tonnage is a subset of taxable and cannot be added again. No known purchaser, named supplier or material enterprise contract."
+    },
+    {
+      "id": "R101-UKE-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-08",
+        "UKE-13",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "AGL_statistics_tables!A29:G31, notes A3:A7"
+        }
+      ],
+      "text": "UK FY23 / FY24 / FY25 AGL declarations, thousand tonnes rounded: taxable 207,481 / 199,948 / 206,065; of which relieved 22,235 / 25,529 / 29,012; exempt 25,046 / 32,395 / 38,077; total 232,526 / 232,343 / 244,141. Levy on trader returns (£m) £373.4m / £349.5m / £360.5m; actual cash receipts rounded £378m / £350m / £359m. Distinct bases and rounding. No aggregate national utility activity or gross output derivable."
+    },
+    {
+      "id": "R101-UKE-C08",
+      "kind": "analysis",
+      "group_ids": [
+        "R101-UKE-CCL-M202502",
+        "R101-UKE-CCL-M202602",
+        "R101-UKE-LFT-M202502",
+        "R101-UKE-LFT-M202602",
+        "R101-UKE-AGL-M202502",
+        "R101-UKE-AGL-M202602"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!H336:H346,H348:H358; LFT_statistics_tables!H396:H406,H408:H418; AGL_statistics_tables!G322:G332,G334:G344; Cover_sheet!A9:A12"
+        }
+      ],
+      "text": "Comparable month-window check: analyst sums Apr 2024–Feb 2025 vs Apr 2025–Feb 2026 inclusive from exact monthly cells before rounding, GBP million rounded to one decimal: UK CCL/CPF 1757.1 versus 1764.0; E+NI LFT 471.8 versus 598.0; UK AGL 342.9 versus 353.7. All latter period months are provisional. Derived arithmetic not reported totals, no closed factual group; excludes each next March and not the latest FY26/27. Do not annualize or compare year-to-date to full year; receipt dates can lag liability and exhibit quarterly filing seasonality."
+    },
+    {
+      "id": "R101-UKE-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-06",
+        "UKE-09",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-rates",
+          "location": "Sections 1–4, Tables 1,2,4,5 and notes; rows effective 1 Apr 2023–2025"
+        }
+      ],
+      "text": "Historical rate changes within captured periods: main CCL electricity rate £0.00775/kWh from Apr 2023–Apr 2025; gas £0.00672/kWh Apr 2023, £0.00775/kWh Apr 2024 and 2025; 2025 reduced qualifying CCA rates from 8% electricity and 11% gas of main rates. LFT standard/lower £103.70/£3.30 per tonne from 1 Apr 2024 and £126.15/£4.05 from Apr 2025; AGL £2.03/t and £2.08/t. Historical rates only, not later current liability rates. Rates per unit are contextual, not monetary totals. Do not claim causality from changes in receipts alongside changes in rates."
+    },
+    {
+      "id": "R101-UKE-C10",
+      "kind": "exception",
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025"
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-commentary",
+          "location": "Section 1 Headlines; Section 3 Table 1 rows 2022–23,2023–24,2024–25"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "CCL_and_CPF_statistics_tables!H32:H34, LFT_statistics_tables!H35:H37, AGL_statistics_tables!G29:G31"
+        }
+      ],
+      "text": "Heading 1 of HMRC March 2026 commentary states FY25 changes £35m / £3m / +£9m relative to financial year ending 2023, but Table 1 and ODS annual rows show those are FY24 comparisons: £1,827→£1,792m, £489→£486m and £350→£359m. Do not encode the contradictory narrative comparison. CCL/CPF commentary section 4 also infers pandemic-demand effects; no causal model admitted. Publisher correction and independent original review needed. Annual table data are preserved with conservative revalidation status where original row says revised; no asserted previous canonical value or withdrawal."
+    },
+    {
+      "id": "R101-UKE-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Introduction; Main points; Analysis Fig 2 and Table 2"
+        }
+      ],
+      "text": "In Wales WRA administers LDT, government sets rates, and the release identifies 17 authorised landfill site operators spanning 21 sites; top five accounted for nearly all tax due in Jul–Sep 2026, influenced by temporary disposal suspensions, and share has exceeded 90% since Oct–Dec 2023. This is top-five tax due, not volume share or market share, names absent. From 2025/26 Wales lower LDT rate became 5% of standard, then 6.6% in 2026/27; rate £8.65/t in Jul–Sep 2026. Devolved regime cannot be silently folded into HMRC E+NI data."
+    },
+    {
+      "id": "R101-UKE-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-13",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis Tables 2–3, rows 2022 to 2023 to FY26/27 to date, notes [p]/[r] and note 4; Methods, quarter estimation process"
+        }
+      ],
+      "text": "WRA annual tax due for authorised Welsh disposals GBPm: FY2022/23 standard/low/total 40.5/1.6/42.1; FY23/24 27.8/1.6/29.4; FY24/25 29.5/1.4/30.8; FY25/26 [revised] 28.9/2.9/31.8; FY26/27 Apr–Sep [provisional] 15.1/1.7/16.8. Relief tax amount 0.7/0.5/0.3/1.3/0.7 respectively. Annual totals and components rounded separately. Jul–Sep 2025/2026 total 10.7/9.8 (latter provisional); standard 10.1/9.2, lower 0.7/0.7, relieved 0.7/0.6. WRA allocates staggered returns by disposal period and uplifts partial returns by day counts for latest quarter, then revises, so amounts are contextual reported statistical estimates/allocated tax due, not actual receipt amounts nor closed factual additions. No UK summing or latest quarter treated as final cash."
+    },
+    {
+      "id": "R101-UKE-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-16",
+        "UKE-20",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis, Unauthorised disposals; Table 1; Table 4 and notes; Fig 3"
+        }
+      ],
+      "text": "WRA Jul–Sep 2026 provisional 214,000 tonnes authorised disposals (prior-year 301,000); standard 70,000 (80,000); lower 76,000 (107,000); relieved/discounted 68,000 (115,000). Lower-rate material includes fines 27,000t, soil/stones 16,000t, concrete/bricks/tiles/ceramics 12,000t and other 21,000t; rounded. Relief/discount categories include site restoration, mine/quarry refill, dredging, material from quarry/mining and water removal. 23 finalised investigations to May 2026: 12 closed with tax due (some unpaid), five warnings, six no further action. £0.3m collected from fully paid/no appeal concluded unauthorised-disposal cases 2022/23–2025/26; not annual authorised tax income. Real enforcement mechanism, no invented contractor or technology."
+    },
+    {
+      "id": "R101-UKE-C14",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-07",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A1:A10; latest period labels"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1–3.3 comparability"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Methods used in this release; Table 3"
+        }
+      ],
+      "text": "Latest full HMRC FY26 and FY27 current interim split-series cannot be established from March 2026 bulletin (receipts only to Feb 2026, declarations Jan 2026). December general HMRC monthly bulletin has prior held and exact revision entries in cumulative screens, not reopened. Scotland Q2 2026/27 publication and methodology exact clean locators returned 429 at original endpoint; no figures adopted from search snippets. Wales report is not equivalent to E+NI cash series; missing matching Scotland/Wales/England-NI boundary-basis time series remains material. Ofwat PR24 Delivery/WCOPR and PackUK/waste-statistics candidates were held or overlapping before fetch, not revisited. Preserve ONS query-bearing workbook hold."
+    },
+    {
+      "id": "R101-UKE-C15",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-14",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2.1–2.4; 3.3 coverage/limitations"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A3; per-table notes A3:A7"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Intro and Methods"
+        }
+      ],
+      "text": "P6.1 candidate ontology only: core D35 supply/generation and E38 waste disposal/recycling; E36/E37 water and sewerage remain separate and not covered by these figures. Adjacent B quarrying, import/trade and F infrastructure construction may share supply flows; government tax administration is separate. Check principal economic activity of establishments and boundary weights against actual accepted classification schedule. HMRC receipts are fiscal transfers (no VAT here), tax declarations are liabilities, Welsh allocated tax due is distinct. None is GVA, industry output, capex, total revenue or household demand (CCL excludes domestic). Avoid double counting relieved tonnage as additive, taxes across devolved boundaries, CCL/CPF estimated components and combined total, and core and enabling roles. No additive P6.1 partition value proposed."
+    },
+    {
+      "id": "R101-UKE-C16",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-05",
+        "UKE-10",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "LFT_statistics_tables!A35:H37; CCL_and_CPF_statistics_tables!A32:H34"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 3.1–3.3 timing and limitations"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis Figure 2 and Methods"
+        }
+      ],
+      "text": "Inference for later independent model review: tax rates, reported taxable mix, exempt material, returns timing, seasonality, repayment lag and policy shifts can alter reported fiscal amounts. Aggregate annual LFT receipts FY24 and FY25 nearly flat despite reported total tonnage decrease; different rate mix and liability/cash periods prevent identifying cause or elasticity. WRA concentration measure is liable-tax due in a small scoped population; tax concentration is not disposal-market competition. No numeric SWOT ratings, causal PESTLE force, forecasts, counterfactuals or opportunity scores. Test actual sector-specific physical denominator and legal relevance before accepting analyses."
+    },
+    {
+      "id": "R101-UKE-C17",
+      "kind": "presentation",
+      "group_ids": [
+        "R101-UKE-CCL-FY2022",
+        "R101-UKE-CCL-FY2023",
+        "R101-UKE-CCL-FY2024",
+        "R101-UKE-CCL-FY2025",
+        "R101-UKE-LFT-FY2022",
+        "R101-UKE-LFT-FY2023",
+        "R101-UKE-LFT-FY2024",
+        "R101-UKE-LFT-FY2025",
+        "R101-UKE-AGL-FY2022",
+        "R101-UKE-AGL-FY2023",
+        "R101-UKE-AGL-FY2024",
+        "R101-UKE-AGL-FY2025",
+        "R101-UKE-CCL-M202502",
+        "R101-UKE-CCL-M202602",
+        "R101-UKE-LFT-M202502",
+        "R101-UKE-LFT-M202602",
+        "R101-UKE-AGL-M202502",
+        "R101-UKE-AGL-M202602"
+      ],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet and three annual/monthly tables"
+        },
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Sections 2–3"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Analysis Tables 1–3; Methods"
+        }
+      ],
+      "text": "Native proposals, not served output. Landscape: three small-multiple fiscal cash lines with unit, boundary, receipt basis, FY24–25 revision markers and separate same-Feb comparator; context YTD derived panel clearly labelled; Welsh liability panel distinct dashed style for allocated/provisional. Inside: directional roles HMRC / devolved revenue body ← liable business/landfill operator ← gate-fee customer; CCL/CPF combined return; no named supplier links. Forces: dated rate and tax-scope changes with measured context, no causality arrows or scored pressure. Each point drill-down exact source alias/revision, locator, period scope, basis, limitations and status. If independent source or model review fails, hide graphic or explicitly show unavailable rather than substitute an unsupported zero."
+    },
+    {
+      "id": "R101-UKE-C18",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-02",
+        "UKE-03",
+        "UKE-06",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14",
+        "UKE-15",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-UKE-S-background",
+          "location": "Section 3.3 limitations; sector and regional disclosure"
+        },
+        {
+          "source_id": "R101-UKE-S-wales",
+          "location": "Methods; operator concentration"
+        },
+        {
+          "source_id": "R101-UKE-S-tables",
+          "location": "Cover_sheet!A3:A10"
+        }
+      ],
+      "text": "Before model review: independently verify latest exact originals, owner-approved operation/rights/audience/lifecycle, source revisions and semantic duplicate claim atoms; reconcile Scottish/Welsh/HMRC full-period cash/declaration basis and actual country tax scope following fiscal changes. Verify material legal-entity populations, named suppliers, customer contracts, technology dependencies and tax pass-through evidence; no named commercial counterparty from aggregate tax return. Map accepted 31/20 enterprise schedules separately; these 24 retained industry requirements are not a certification denominator. No Source admission, policy, binding, model/served coverage, proof, certification, maturity change, or P6 delivery authorised. TPC-004 integration gates and ONS workbook hold untouched."
+    }
+  ]
+}

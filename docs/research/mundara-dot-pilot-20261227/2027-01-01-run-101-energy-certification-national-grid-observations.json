@@ -1,0 +1,94 @@
+{
+  "records": [
+    {
+      "id": "R101-NG-G-AC23",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "construction_work_in_progress",
+          "scope": "New York Transco LLC AC Transmission Projects (Segment B facilities and additions, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "NY Transco regulatory CWIP at 2023-12-31, 100% closing balance for stated project portfolio; reported USD converted to million",
+          "unit": "USD million",
+          "value": "45.241671"
+        },
+        {
+          "metric": "pretax_cwip_revenue_requirement",
+          "scope": "New York Transco LLC AC Transmission Projects (Segment B facilities and additions, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "NY Transco pre-tax revenue requirement on 13-month average CWIP included in 2023 rate year; reported USD converted to million",
+          "unit": "USD million",
+          "value": "18.574158"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 line 1 columns A,D; notes A,B,E"
+        }
+      ]
+    },
+    {
+      "id": "R101-NG-G-PROPEL23",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "construction_work_in_progress",
+          "scope": "New York Transco LLC Propel New York Energy Solution Project regulatory schedule (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "NY Transco regulatory CWIP at 2023-12-31, 100% closing balance for stated project portfolio; reported USD converted to million",
+          "unit": "USD million",
+          "value": "10.168303"
+        },
+        {
+          "metric": "allowance_for_funds_used_during_construction",
+          "scope": "New York Transco LLC Propel New York Energy Solution Project regulatory schedule (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "NY Transco reported AFUDC on Propel from June award through 2023-12-26; no full-year accrual asserted; reported USD converted to million",
+          "unit": "USD million",
+          "value": "0.113305"
+        },
+        {
+          "metric": "pretax_cwip_revenue_requirement",
+          "scope": "New York Transco LLC Propel New York Energy Solution Project regulatory schedule (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "NY Transco pre-tax revenue requirement on 13-month average CWIP included in 2023 rate year; reported USD converted to million",
+          "unit": "USD million",
+          "value": "0.087229"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 line 2 columns A,B,D; notes B,C,E,F"
+        }
+      ]
+    },
+    {
+      "id": "R101-NG-G-LIABILITY23",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "afudc_regulatory_liability",
+          "scope": "New York Transco LLC company 2023 regulatory CWIP schedule (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "No AFUDC regulatory liability recorded for the company in the 2023 rate year per note D; USD converted to million",
+          "unit": "USD million",
+          "value": "0"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R101-NG-S-CWIP23",
+          "location": "PDF p1 note D, column C; no regulatory liability recorded by the company"
+        }
+      ]
+    }
+  ]
+}

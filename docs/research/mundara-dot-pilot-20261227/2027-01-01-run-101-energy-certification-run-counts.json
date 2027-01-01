@@ -1,0 +1,106 @@
+{
+  "run_index": 101,
+  "wave": 7,
+  "slot_local": "2027-01-01T09:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4addf4a3b894dc3acf4937b3cde2a641826c1044",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "factual_groups": 26,
+  "new_candidate_groups": 22,
+  "revalidation_candidate_groups": 4,
+  "typed_metric_positions": 29,
+  "contextual_items": 51,
+  "reported_fact_context_items": 30,
+  "held_exception_items": 6,
+  "context_kinds": {
+    "fact_requiring_other_route": 30,
+    "analysis": 6,
+    "context": 1,
+    "industry_aggregation": 3,
+    "presentation": 3,
+    "exception": 6,
+    "recommendation": 2
+  },
+  "exact_source_revisions": 32,
+  "raw_source_revisions_rehashed": 32,
+  "exact_original_url_and_digest_no_prior_match": 32,
+  "retained_source_revisions_screened": 1090,
+  "retained_group_pointers_inherited": 1002,
+  "R95_groups_re_read": 29,
+  "retained_typed_pointers_inherited": 3519,
+  "R95_typed_pointers_re_read": 80,
+  "retained_requirement_traces_inherited": 2447,
+  "R95_group_requirement_id_positions_re_read": 195,
+  "comparator_pointer_positions_overlapping": {
+    "pairs": 1090,
+    "cross": 17484,
+    "holds": 29116
+  },
+  "eligible_retained_claim_reuse": 0,
+  "existing_profiles_revisited": 2,
+  "partial_context_depth_strengthened": 2,
+  "role_level_only_new_profiles": 0,
+  "additional_industry_role_enrichments": 1,
+  "new_unique_profiles": 0,
+  "accepted_new_claims": 0,
+  "new_source_admissions": 0,
+  "new_rendered_coverage": 0,
+  "requirement_anchors": 140,
+  "assurance_positions": 15,
+  "field_domains": 14,
+  "industry_field_domains": 7,
+  "total_planning_rows_not_denominator": 155,
+  "counts_by_mission": {
+    "NG": {
+      "subject": "National Grid",
+      "groups": 3,
+      "new_candidate": 3,
+      "revalidation_candidate": 0,
+      "metric_positions": 6,
+      "context_items": 18,
+      "reported_fact_context": 11,
+      "held_context": 1,
+      "exact_source_revisions": 12,
+      "strand_artifacts": {
+        "2027-01-01-run-101-energy-certification-national-grid-requirements-and-field-gap-matrix.json": "2027-01-01-run-101-energy-certification-national-grid-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-101-energy-certification-national-grid-summary.json": "2027-01-01-run-101-energy-certification-national-grid-summary.json",
+        "2027-01-01-run-101-energy-certification-national-grid-handover.md": "2027-01-01-run-101-energy-certification-national-grid-handover.md"
+      }
+    },
+    "SSE": {
+      "subject": "SSE",
+      "groups": 5,
+      "new_candidate": 5,
+      "revalidation_candidate": 0,
+      "metric_positions": 5,
+      "context_items": 15,
+      "reported_fact_context": 8,
+      "held_context": 3,
+      "exact_source_revisions": 15,
+      "strand_artifacts": {
+        "2027-01-01-run-101-energy-certification-sse-requirements-and-field-gap-matrix.json": "2027-01-01-run-101-energy-certification-sse-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-101-energy-certification-sse-handover.md": "2027-01-01-run-101-energy-certification-sse-handover.md",
+        "2027-01-01-run-101-energy-certification-sse-summary.json": "2027-01-01-run-101-energy-certification-sse-summary.json"
+      }
+    },
+    "UKE": {
+      "subject": "UK Energy & Utilities",
+      "groups": 18,
+      "new_candidate": 14,
+      "revalidation_candidate": 4,
+      "metric_positions": 18,
+      "context_items": 18,
+      "reported_fact_context": 11,
+      "held_context": 2,
+      "exact_source_revisions": 5,
+      "strand_artifacts": {
+        "2027-01-01-run-101-energy-certification-industry-handover.md": "2027-01-01-run-101-energy-certification-industry-handover.md",
+        "2027-01-01-run-101-energy-certification-industry-summary.json": "2027-01-01-run-101-energy-certification-industry-summary.json",
+        "2027-01-01-run-101-energy-certification-industry-requirements-and-field-gap-matrix.json": "2027-01-01-run-101-energy-certification-industry-requirements-and-field-gap-matrix.json"
+      }
+    }
+  }
+}

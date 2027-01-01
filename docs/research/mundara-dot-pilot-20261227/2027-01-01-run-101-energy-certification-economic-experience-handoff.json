@@ -1,0 +1,218 @@
+{
+  "run_index": 101,
+  "wave": 7,
+  "slot_local": "2027-01-01T09:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "4addf4a3b894dc3acf4937b3cde2a641826c1044",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "P6_1": {
+    "accepted_context": "Exact current main P6 economic composition D/E existing rounded UK 2024 3.1% presentation, not refreshed; selected host sections not the whole ecosystem; presentation fingerprint not original source digest. SIC as reported, no reclassification implied.",
+    "role_partitions": [
+      {
+        "role": "Transmission asset owner/operator, affiliate, regulator, construction supplier",
+        "scope": "Existing National Grid group route; New York Transco affiliate owned by subsidiaries of four investors; separate NYPA/Transco project, asset/service, regulated tariff, project suppliers, US geography. No equity percentage, group consolidation or UK GVA inferred.",
+        "guidance": "US affiliate/project, not UK value added; financing vs transmission service, tariff revenue, investment and supplier spend separate; D host role vs C/F/M equipment/works/professional services."
+      },
+      {
+        "role": "Thermal electricity generation, temporary reserve, replacement plant, OEM, EPC",
+        "scope": "Existing SSE group route; Republic of Ireland SSE Thermal Great Island CCGT, retired Tarbert oil plant, separate temporary emergency generator and Next Generation HVO development; distinguish commissioned vs proposed capacity, grid export vs nameplate, capital intent vs actual spend. Not UK GVA.",
+        "guidance": "Irish projects, not UK GVA. D host operating role distinct from C/F/M supply chains, actual operating output distinct from grid/design capacity and planned capex."
+      },
+      {
+        "role": "Energy and waste fiscal mechanisms, tax administration and regulated operator",
+        "scope": "Distinct UK industry schedule; environmental fiscal instruments (CCL/CPF UK, landfill tax England and Northern Ireland since April 2018, Aggregates Levy UK for pre-April-2026 periods, separate devolved Welsh LDT context, Scottish release held) across role chains and adjacent hosts. Administrative receipts/declarations not firm revenue, output, GVA or UK-wide landfill volume.",
+        "guidance": "D/E operating hosts vs adjacent B/C/F/G/J/M/O. UK CCL/CPF and pre-April-2026 aggregates tax scope separate from England/NI landfill and devolved Welsh allocated tax due. Scottish release held, no combined UK total. Taxes, physical declarations, taxable base, receipts and GVA distinct; no adding devolved scopes without compatible series."
+      }
+    ],
+    "additive_candidate_GVA": "none; eligible National Accounts partitions and exact geographic/classification basis missing. ONS query workbook remains held."
+  },
+  "P6_2": {
+    "HUS": "Only candidate explanation; no automatic native rendering. Use source, exact period, perimeter, distinction of planned vs actual, and drilldown. Preserve existing visual identity.",
+    "existing_routes": {
+      "NG": "/mundara/uk/energy/national-grid",
+      "SSE": "/mundara/uk/energy/sse",
+      "UKE": "/mundara/uk/energy"
+    },
+    "mission_linked_presentations": [
+      {
+        "strand": "NG",
+        "id": "R101-NG-C-VIEW",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-101-energy-certification-national-grid-context.json",
+          "json_pointer": "$.context_items[15]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R101-NG-S-DEP26",
+            "location": "PDF p1–2 para2/fn4"
+          },
+          {
+            "source_id": "R101-NG-S-NYPA26",
+            "location": "Phase1/2; Transmission Cable"
+          },
+          {
+            "source_id": "R101-NG-S-CWIP23",
+            "location": "PDF p1 table"
+          },
+          {
+            "source_id": "R101-NG-S-ROE25",
+            "location": "Approval and compliance paragraph"
+          }
+        ],
+        "requirement_ids": [
+          "R77-NG-F01",
+          "R77-NG-F02",
+          "R77-NG-F05",
+          "R77-NG-F08",
+          "R77-NG-F10",
+          "R77-NG-F18",
+          "R77-NG-F20",
+          "R77-NG-F24",
+          "R77-NG-F30",
+          "R77-NG-M01",
+          "R77-NG-M02",
+          "R77-NG-M03",
+          "R77-NG-M04",
+          "R77-NG-M05",
+          "R77-NG-M19",
+          "R77-NG-M20",
+          "R77-NG-P01",
+          "R77-NG-P02",
+          "R77-NG-P03",
+          "R77-NG-P04",
+          "R77-NG-P06",
+          "R77-NG-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "SSE",
+        "id": "R101-SSE-C-NATIVE",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-101-energy-certification-sse-context.json",
+          "json_pointer": "$.context_items[13]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R101-SSE-S-TEG-MARKET",
+            "location": "PDF p2–3 emergency market/service treatment"
+          },
+          {
+            "source_id": "R101-SSE-S-AUCTION-26",
+            "location": "De-rated awards"
+          },
+          {
+            "source_id": "R101-SSE-S-AUCTION-28",
+            "location": "De-rated awards and clearing price"
+          },
+          {
+            "source_id": "R101-SSE-S-AUCTION-30",
+            "location": "2029/30 award"
+          },
+          {
+            "source_id": "R101-SSE-S-TNG-AUTUMN",
+            "location": "PDF p1 construction and next milestones"
+          }
+        ],
+        "requirement_ids": [
+          "R77-SSE-F03",
+          "R77-SSE-F04",
+          "R77-SSE-F05",
+          "R77-SSE-F08",
+          "R77-SSE-F10",
+          "R77-SSE-F12",
+          "R77-SSE-F18",
+          "R77-SSE-F19",
+          "R77-SSE-F20",
+          "R77-SSE-F21",
+          "R77-SSE-F23",
+          "R77-SSE-F24",
+          "R77-SSE-F29",
+          "R77-SSE-M01",
+          "R77-SSE-M02",
+          "R77-SSE-M04",
+          "R77-SSE-M13",
+          "R77-SSE-M19",
+          "R77-SSE-M20",
+          "R77-SSE-P02",
+          "R77-SSE-P03",
+          "R77-SSE-P04",
+          "R77-SSE-P05",
+          "R77-SSE-P06",
+          "R77-SSE-P07"
+        ],
+        "group_ids": [
+          "R101-SSE-G-GI-2015",
+          "R101-SSE-G-TEG-2025"
+        ]
+      },
+      {
+        "strand": "UKE",
+        "id": "R101-UKE-C17",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-101-energy-certification-industry-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R101-UKE-S-tables",
+            "location": "Cover_sheet and three annual/monthly tables"
+          },
+          {
+            "source_id": "R101-UKE-S-background",
+            "location": "Sections 2–3"
+          },
+          {
+            "source_id": "R101-UKE-S-wales",
+            "location": "Analysis Tables 1–3; Methods"
+          }
+        ],
+        "requirement_ids": [
+          "UKE-01",
+          "UKE-03",
+          "UKE-04",
+          "UKE-05",
+          "UKE-06",
+          "UKE-10",
+          "UKE-11",
+          "UKE-12",
+          "UKE-15",
+          "UKE-16",
+          "UKE-22",
+          "UKE-23"
+        ],
+        "group_ids": [
+          "R101-UKE-CCL-FY2022",
+          "R101-UKE-CCL-FY2023",
+          "R101-UKE-CCL-FY2024",
+          "R101-UKE-CCL-FY2025",
+          "R101-UKE-LFT-FY2022",
+          "R101-UKE-LFT-FY2023",
+          "R101-UKE-LFT-FY2024",
+          "R101-UKE-LFT-FY2025",
+          "R101-UKE-AGL-FY2022",
+          "R101-UKE-AGL-FY2023",
+          "R101-UKE-AGL-FY2024",
+          "R101-UKE-AGL-FY2025",
+          "R101-UKE-CCL-M202502",
+          "R101-UKE-CCL-M202602",
+          "R101-UKE-LFT-M202502",
+          "R101-UKE-LFT-M202602",
+          "R101-UKE-AGL-M202502",
+          "R101-UKE-AGL-M202602"
+        ]
+      }
+    ],
+    "held_graphics": "No unsupported graph, comparison of unaligned basis or currentness, speculative relationship, opportunity or causal claim."
+  },
+  "separate_workstreams": "Research handoff only, no P6.1/P6.2 implementation."
+}
