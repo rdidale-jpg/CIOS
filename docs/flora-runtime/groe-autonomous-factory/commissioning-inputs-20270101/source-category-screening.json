@@ -1,0 +1,363 @@
+{
+  "schema": "groe-source-category-screening-NOT-A-POLICY",
+  "production_authority": false,
+  "worklist_commit": "98d8984df6a334fb7e703a4ce693c215080cc12d",
+  "existing_live_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "reviewer": "bcd2955cebcd50e3203a76c9b5ab9e2dd4dc780b",
+  "source_owner_decision": "not supplied or installed",
+  "purpose": "Independent rights/identity preparation for six-industry activation; no policy approval, new Source revision, native identity or canonical mutation. Per-family screening requires exact dataset-specific lawful-acquisition, cumulative retention, terms, attribution, currentness/withdrawal, exception and finite budget decisions from existing Source owner. Generic website terms are not effective authorisation of Groe operations.",
+  "families": [
+    {
+      "family": "hmrc-apd",
+      "decision_state": "proposed_not_effective",
+      "publisher": "HM Revenue & Customs",
+      "terms": [
+        "https://www.gov.uk/government/statistics/air-passenger-duty-bulletin",
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: exact original HMRC official statistical release; 11 groups previously independently prepared unsigned; source-owner decision still required.",
+      "scope": "UK chargeable aircraft departures, receipts versus declared liabilities, provisional/revised periods preserved.",
+      "groups": 13,
+      "new_research_candidates": 11,
+      "revalidation_candidates": 2,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+          "sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "lloyds-mbna",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Lloyds Banking Group / MBNA",
+      "terms": [
+        "https://www.lloydsbankinggroup.com/site-terms-and-conditions.html"
+      ],
+      "state": "HOLD source-owner factual retention decision; restriction on website material copying/storage; exact minimal facts vs protected material must be assessed (not blanket commercial inclusion).",
+      "scope": "MBNA subsidiary, never group consolidated.",
+      "groups": 28,
+      "new_research_candidates": 20,
+      "revalidation_candidates": 8,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2022/full-year/2022-mbna-annual-report.pdf",
+          "sha256": "d2c243223820e79706c1fc415d090ff39b5c7c1999ba93f79031d5657f26f65e"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2023/q4/2023-mbna-annual-report.pdf",
+          "sha256": "82c95dfb826df441a91e68949bb21ca04691a5aab75f297f49fbecc80014f0ea"
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/other-subsidiaries/2025/q4/2025-mbnal-annual-report.pdf",
+          "sha256": "adeaaad687ce97ae257b81238591a8314b14558b1b77a9f949cd4c30642b319f"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "desnz-spend",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Department for Energy Security and Net Zero",
+      "terms": [
+        "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero/about/publication-scheme",
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: departmental spend disclosures; independently match exact monthly publication and terms, exclude personal data and non-public/third-party items, never infer supplier revenue.",
+      "scope": "Thresholded DESNZ buyer expense by disclosed lines.",
+      "groups": 17,
+      "new_research_candidates": 17,
+      "revalidation_candidates": 0,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/68133ae178c6bd18cfbba7e4/DESNZ_-_April_2024.csv",
+          "sha256": "85cc1f08285b7a9d04e99e78c35cd572cc37eb564fe3bb1f67201a3cd0d7d9ac"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/68133b5e78c6bd18cfbba7e5/DESNZ_-_May_2024.csv",
+          "sha256": "9be71f672a746ec7671e585ed12dc1776c0ff28e0ed5c93f0c0959a7ac0b24d1"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/696659c296e60a090ce20026/DESNZ-October-2024-spend-over-25k.csv",
+          "sha256": "840eebc507bb61cad86cd4cb3ce3f78ed170d69fd81ffc4ed7014690a234576f"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/696659dd8d599f4c09e2000e/DESNZ-November-2024-spend-over-25k.csv",
+          "sha256": "f391f21614721bd1f41c578ff8f5fffb1ebb3fa104a43cd76f00b18a8f55f296"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/696659f596e60a090ce20027/DESNZ-December-2024-spend-over-25k.csv",
+          "sha256": "6c33f3b3b0b6fbe375d43674dbcf317a65bd94543cfbeba682d432893e911db6"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/69665a10e8b93f59c3aecdae/DESNZ-January-2025-spend-over-25k.csv",
+          "sha256": "87093e3aac392a3d1d63c977e181861bdefad8b7f784ce95fcc9f8caaa5b992c"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/69665a265534c732221e0e30/DESNZ-February-2025-spend-over-25k.csv",
+          "sha256": "48a433c2cc6611912bbb3d32c21a4b8fec5fc23ad8961753fc3f69346a19e8a3"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/69665a3b99fbdc498faecdb3/DESNZ-March-2025-spend-over-25k.csv",
+          "sha256": "3aa84abac596a71d25212dec5f59d66d160fc50fce50dc439202a3ab94095c9c"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/69665a558d599f4c09e2000f/DESNZ-April-2025-spend-over-25k.csv",
+          "sha256": "001007a7399869235e206f8fe4c005c0ebc825927dc3bb5c9a0b911434666c89"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/69665b9a2e4f5edd0ca1e822/DESNZ-May-2025-spend-over-25k.csv",
+          "sha256": "f1f36c36b40253c1d44a40d4228522db3d32d635a7c86d6ed16257327e1c152c"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6ad62d8067af5c09d047983c/DESNZ_monthly_spend_data_March_2026_-_published_version.csv",
+          "sha256": "656394f8723fe40e389d6f25d943c434a765a9cde8742d6c4513078d02b3b8e6"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6b118297fa2e7c5afc3d1917/DESNZ_monthly_spend_June_2026_-_published_version.csv",
+          "sha256": "ee6809d8165f4d2b85a873781f6499e63eced704c4fd6c365489c07da96be783"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "elia",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Elia Group",
+      "terms": [
+        "https://investor.eliagroup.eu/en/disclaimer"
+      ],
+      "state": "HOLD issuer-specific acquisition/retention decision; general information purpose does not establish licence for protected material.",
+      "scope": "Elia/Nemo linked company, not National Grid consolidated.",
+      "groups": 2,
+      "new_research_candidates": 2,
+      "revalidation_candidates": 0,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://investor.eliagroup.eu/-/media/project/elia/shared/documents/elia-group/investor-relations/reports-and-results/2026/20260729_h1-2026-elia-group-interim-financial-report_en.pdf",
+          "sha256": "bc03a6442cf7913296806fe6cdcf7728df357151ad90cabc94ac3df3497bb136"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "cefas",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Centre for Environment, Fisheries and Aquaculture Science",
+      "terms": [
+        "https://www.gov.uk/government/publications/cefas-annual-report-and-accounts-2025-26",
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: prior commissioning receipt reports annual accounts Crown/OGL except where stated; exact document terms and agency scope required.",
+      "scope": "Cefas agency accounts, not Defra consolidated.",
+      "groups": 17,
+      "new_research_candidates": 8,
+      "revalidation_candidates": 9,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/66a771dd0808eaf43b50d88e/_HC38__Annual_Report_and_Accounts_of_the_Centre_for_Environment__Fisheries_and_Aquaculture_Science_2023-2024.pdf",
+          "sha256": "d15bf9a96e179a93b45b43d7625df5b1f3df1bb5e7184ba21202c163cac5822a"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6a54ae7d9e9c95844ae64d41/Annual_Report_and_Accounts_of_the_Centre_for_Environment_Fisheries_and_Aquaculture_Science_2025-2026.pdf",
+          "sha256": "495034c634485d21cc0f5ee9efcfd266836c2bd4ff1e1f5ea852e22c8234b7a5"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "hmrc-other-statistical-workbook",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Unconfirmed until exact original checked",
+      "terms": [],
+      "state": "HOLD: all matched groups are revalidation only; establish actual publisher, scope and licence separately.",
+      "scope": "No append or silent correction.",
+      "groups": 29,
+      "new_research_candidates": 0,
+      "revalidation_candidates": 29,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6b28f573963d6bb841d0cb3c/NS_Table.ods",
+          "sha256": "92c80b4bd1ff822463b10ef02a5f6b2689286544d0ab9bcd53b9d78980e723e7"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "hmrc-charity-statistics",
+      "decision_state": "proposed_not_effective",
+      "publisher": "HM Revenue & Customs",
+      "terms": [
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: exact publication/terms, unit and reported charity tax relief scope still required.",
+      "scope": "Tax relief statistics, not HMRC revenue or budget.",
+      "groups": 9,
+      "new_research_candidates": 9,
+      "revalidation_candidates": 0,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "forest-research",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Forest Research",
+      "terms": [
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: prior commissioning receipt reports annual accounts expressly Crown/OGL except where stated; verify exact table and any third-party exceptions; no assumption of Defra consolidated scope.",
+      "scope": "Agency-specific accounts and periods.",
+      "groups": 36,
+      "new_research_candidates": 28,
+      "revalidation_candidates": 8,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/67377008a804531e2f499a53/E03120380_HC_268_Forest_Research_Annual_Report_and_Accounts_2023-24_Web_Accessible.pdf",
+          "sha256": "8bca89986c0695ad357ee2e66393bf8496c1e1ee3c105ef00d427ee0b032781c"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/688b84bdfc784fa12a089086/E03305939_Forest_Research_ARA_2024-25_Accessible.pdf",
+          "sha256": "1feff57a685ffa4440f969bcccebe36453758be9b62af3fba14ceb386e640437"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6a6b1c8fcceb23e8678976e0/E03570888_-_Forest_Research_Annual_Report_and_Accounts_2025-26_Accessible.pdf",
+          "sha256": "c2741160fd10d0b21ca6f41828a867a2a49de137bf8acc99af2f8cc2b1cde5ae"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "dcms-games-gva",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Department for Culture, Media and Sport",
+      "terms": [
+        "https://www.gov.uk/government/statistics/dcms-economic-estimates-gva-2024-provisional",
+        "https://www.gov.uk/government/statistics/dcms-economic-estimates-gva-2024-provisional/dcms-sectors-economic-estimates-gross-value-added-2024-provisional",
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: official publication states games subsector separately, provisional estimates and overlap; exact ODS original verified in prior receipt. Do not split legacy group. Verify independent full semantics, applicability of source-specific terms and complete-group normalization.",
+      "scope": "Games subset, CVM GVA in 2023 prices, not UK Technology total, no additive overlap.",
+      "groups": 2,
+      "new_research_candidates": 1,
+      "revalidation_candidates": 0,
+      "held": 1,
+      "exact_source_pairs": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6a4f6a0343f694ee291df87b/DCMS_Sector_Economic_Estimates_Annual_GVA_2024__provisional__-_All_sectors.ods",
+          "sha256": "3a17f36bd45eec2516a5b7134f374275c77693ddc2f8aa9c472e054483c2e562"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    },
+    {
+      "family": "orr",
+      "decision_state": "proposed_not_effective",
+      "publisher": "Office of Rail and Road",
+      "terms": [
+        "https://www.orr.gov.uk/terms-and-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "state": "Candidate category review: ORR website Crown information is OGL unless excluded; confirm actual source-specific exclusions/third-party, and exact operator/expenditure context.",
+      "scope": "Scoped ORR expenditure, not whole telecommunications market.",
+      "groups": 2,
+      "new_research_candidates": 2,
+      "revalidation_candidates": 0,
+      "held": 0,
+      "exact_source_pairs": [
+        {
+          "url": "https://www.orr.gov.uk/media/26170/download",
+          "sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684"
+        }
+      ],
+      "proposed_private_operations": [
+        "candidate_staging_minimal_public_facts",
+        "canonical_factual_retention_only_after_existing_source_owner_decision"
+      ],
+      "no_public_publication_grant": true,
+      "effective_operations": false
+    }
+  ],
+  "alternate_banking_route": {
+    "publisher": "Bank of England",
+    "source_evidence": "Prior #841 notes recaptured regulatory capital workbook; Bank Database OGL terms may apply to exact covered series. No unique fully matched atomic group found in inspected candidate subset; use independent actual group selection rather than defaulting to Lloyds restricted material.",
+    "terms": [
+      "https://www.bankofengland.co.uk/legal/"
+    ]
+  },
+  "activation_blockers": [
+    "Actual independently verified whole-group semantic rules beyond prior unsigned APD cohort",
+    "Valid Source-authority policy and lawful/retention decision references, exact policy SHA-256",
+    "Existing live uniquely matched governed public identities and native owner routing approval",
+    "Exact catalogue file and public commissioning plan pins, separately approved production configuration, real scheduled event",
+    "Actual eligible portfolio standing approval, append, replay-zero, scoped/industry readback"
+  ]
+}
