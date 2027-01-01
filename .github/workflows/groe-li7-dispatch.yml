@@ -67,7 +67,7 @@ jobs:
     concurrency:
       group: groe-portfolio-independent-review
       cancel-in-progress: false
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@ea3791315ae26f5f5cdeda8423c205a233e58bcb
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@00e6231dabba3e5092c90dc44f67c1f645bd6a73
     with:
       portfolio: true
     secrets:
@@ -76,11 +76,12 @@ jobs:
     # Actual created issue comment from the connected owner/operator only.
     # The immutable reviewer and server repeat the checks; no caller secrets,
     # arbitrary commands, scopes, or delivery inputs.
-    if: github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'issue_comment' && github.event.action == 'created' && github.event.issue.number == 841 && !github.event.issue.pull_request && github.actor_id == '297654141' && github.event.comment.user.id == 297654141 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'Groe operator request: execute one bounded governed cycle.'
+    if: >-
+      github.repository_id == '1283098632' && github.repository == 'rdidale-jpg/CIOS' && github.ref == 'refs/heads/main' && github.event_name == 'issue_comment' && github.event.action == 'created' && github.event.issue.number == 841 && !github.event.issue.pull_request && github.actor_id == '297654141' && github.event.comment.user.id == 297654141 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'Groe operator request: execute one bounded governed cycle.'
     concurrency:
       group: groe-portfolio-independent-review
       cancel-in-progress: false
-    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@ea3791315ae26f5f5cdeda8423c205a233e58bcb
+    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@00e6231dabba3e5092c90dc44f67c1f645bd6a73
     with:
       portfolio: true
   identity-proof:
