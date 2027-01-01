@@ -1,0 +1,94 @@
+{
+  "records": [
+    {
+      "id": "R113-UKB-NATIVE-FY2024-BANK-TAX",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "bank_levy_receipts",
+          "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "unit": "GBP million",
+          "value": "1428"
+        },
+        {
+          "metric": "bank_surcharge_receipts",
+          "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "unit": "GBP million",
+          "value": "1446"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A (Table 1A), A3 Amounts in £ millions; E5 2023-24; E9 Bank Levy (BL) 1,428; E10 Bank Surcharge (BS) 1,446"
+        }
+      ]
+    },
+    {
+      "id": "R113-UKB-NATIVE-FY2025-BANK-TAX",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "bank_levy_receipts",
+          "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "unit": "GBP million",
+          "value": "1320"
+        },
+        {
+          "metric": "bank_surcharge_receipts",
+          "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "period": "2024-04-01/2025-03-31",
+          "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "unit": "GBP million",
+          "value": "974"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A (Table 1A), A3 Amounts in £ millions; F5 2024-25; F9 Bank Levy (BL) 1,320; F10 Bank Surcharge (BS) 974"
+        }
+      ]
+    },
+    {
+      "id": "R113-UKB-NATIVE-FY2026-BANK-TAX",
+      "enterprise": "UK Banking",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "bank_levy_receipts",
+          "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "unit": "GBP million",
+          "value": "1442"
+        },
+        {
+          "metric": "bank_surcharge_receipts",
+          "scope": "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+          "period": "2025-04-01/2026-03-31",
+          "basis": "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+          "unit": "GBP million",
+          "value": "1170"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R110-UKB-S-HMRC-CT-ODS",
+          "location": "Table_1A (Table 1A), A3 Amounts in £ millions; G5 2025-26; G9 Bank Levy (BL) 1,442; G10 Bank Surcharge (BS) 1,170"
+        }
+      ]
+    }
+  ]
+}
