@@ -49,7 +49,8 @@ def test_exact_managed_owner_and_current_cut():
         if path not in managed.CHANGES:
             assert expected==industry.PINS[path]
     assert managed.present(ROOT)
-    assert li8.active_pins(ROOT)==syntax.PINS
+    from tools.research import groe_twin_commissioner_evolution as tc
+    assert li8.active_pins(ROOT)==tc.PINS
     li8.assert_exact_successor(ROOT)
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
 
