@@ -20,6 +20,12 @@ def _configuration(packet, *, deployed_sha, keys=None, now=None):
     c=packet["context"]
     att.require(type(c) is dict and set(c)=={"reviewer_sha","main_sha","run_id","run_attempt","event"})
     ctx=identity.ScheduledConfigurationContext(**c)
+    # Independently armed inventory-only mode uses this exact signed scheduled
+    # caller. It cannot return inventory or enable delivery to GitHub.
+    from . import integration_inventory_receipt as inventory
+    if inventory.armed():
+        inventory.recover(packet,deployed_sha=deployed_sha,keys=keys,now=now)
+        return dict(DENIED)
     trust=att.configured()
     att.require(ctx.reviewer_sha==trust.workflow_sha and ctx.main_sha==deployed_sha
                 and att.hex_value(deployed_sha,40))

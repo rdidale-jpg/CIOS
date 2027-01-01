@@ -8,6 +8,7 @@ from tools.research import groe_managed_activation_owner_evolution as managed
 from tools.research import groe_reviewer_isolation_owner_evolution as isolation
 from tools.research import groe_renewable_portfolio_owner_evolution as renewable
 from tools.research import groe_operator_commission_owner_evolution as operator
+from tools.research import groe_inventory_receipt_evolution as inventory
 from tools.research import groe_industry_owner_evolution as industry
 from tools.research import groe_li8_owner_evolution as li8
 
@@ -41,12 +42,12 @@ def test_exact_managed_owner_and_current_cut():
             assert git("show",renewable.BASE+":"+path)==data
             if path not in renewable.CHANGES:
                 assert git('show',operator.BASE+':'+path)==data
-                if path not in operator.CHANGES: assert (ROOT/path).read_bytes()==data
+                if path not in operator.CHANGES: assert inventory.predecessor(path,(ROOT/path).read_bytes())==data
         assert sha256(git("show",managed.BASE+":"+path)).hexdigest()==industry.PINS[path]
         if path not in managed.CHANGES:
             assert expected==industry.PINS[path]
     assert managed.present(ROOT)
-    assert li8.active_pins(ROOT)==operator.PINS
+    assert li8.active_pins(ROOT)==inventory.PINS
     li8.assert_exact_successor(ROOT)
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()
 
