@@ -1,0 +1,235 @@
+{
+  "run_index": 107,
+  "wave": 7,
+  "slot_local": "2027-01-01T15:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "exact_expected_parent": "e555bcae28cecbb8eafc5d10e2fe9b9aa49fdd9d",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate, no admission, canonical, served, independent certification, integration, release or deployment.",
+  "research_start_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "P6_1": {
+    "existing_taxonomy": "current main Energy, water and waste: D/E selected host sections, not whole ecosystem. B extraction and C manufacturing adjacent, F works and other supporting service roles distinct. Existing GVA presentation not refreshed.",
+    "role_partitions": [
+      {
+        "scope": "Existing National Grid group route; Massachusetts Electric Company and Nantucket Electric Company, US regulated subsidiaries, own legal regulatory returns and operating economics. Distinguish each licensee, return basis, rate recovery and group equity/financial perimeter. No UK GVA or consolidated results implied.",
+        "next": "Confirm exact current ownership chain and canonical licensed entity, most recent applicable interim, legal-account/regulated return reconciliation and tariff actual settlement; verify current technology, leadership, named supplier/customer contract states, measured outcomes, independent Source/model/served assessment. Carry R101 New York Transco affiliate unresolved actions.",
+        "guidance": "Foreign D-like distribution activity distinct from UK contribution; capex, plant and regulatory collections do not establish UK value added.",
+        "strand": "NG"
+      },
+      {
+        "scope": "Existing SSE group route; Clyde Windfarm (Scotland) Ltd investee/project operating and legal economics, distinguish entire windfarm from SSE share and third-party equity, gross physical output vs accounting, current service/PPA/O&M relationships.",
+        "next": "Resolve exact annual and latest applicable interim investee and group consolidation history, legal share and reporting changes, full current contract scope/price/service obligations and physical output/performance. Carry previous Irish thermal constraints and other group scope gaps.",
+        "guidance": "Scotland operating generation role vs ownership and financing, C/F/M equipment/maintenance/works. Own investee results, cash distributions and proportionate group results not additive and not equivalent to UK GVA.",
+        "strand": "SSE"
+      },
+      {
+        "scope": "Distinct industry enabling role: UK offshore oil/gas decommissioning and upstream cessation programme, B06/B09 upstream extraction/support plus supplier C/F/M works and equipment adjacent to D/E core. Tax returns, removal spend and future cost estimates are distinct.",
+        "next": "Verify actual scope, year/cohort/cost definitions and reconciliation, current operator/licence and delivery chain population with exact regulator and independent source/admission review; retain forecast/actual distinction and statutory tax relief limits. Reconcile independently accepted UK GVA partitions; no source hold change. Resolve NSTA July 2025 original timeout and figure price-label discrepancy, nonbinding charter count conflict, removal/disposal/recycling cohort and tonnage inconsistencies. R41 nuclear and R65 CO2 fund separated.",
+        "guidance": "Upstream B extraction and supporting activity not included in selected D/E host; project disposal/remediation spend and relief tax receipts not value added. No additive cross-sector total without matched official sector/accounting classifications.",
+        "strand": "UKE"
+      }
+    ],
+    "additive_candidate_GVA": "none; no foreign affiliate or JV own/group amounts, expenditure, taxes or forecasts as UK GVA. Official classification/contribution requires independent accepted source and matched activity perimeter. ONS workbook held."
+  },
+  "P6_2": {
+    "existing_routes": {
+      "NG": "/mundara/uk/energy/national-grid",
+      "SSE": "/mundara/uk/energy/sse",
+      "UKE": "/mundara/uk/energy"
+    },
+    "presentation_candidates": [
+      {
+        "strand": "NG",
+        "id": "R107-NG-C-VIEW",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-107-energy-certification-national-grid-context.json",
+          "json_pointer": "$.context_items[19]"
+        },
+        "group_ids": [],
+        "requirement_ids": [
+          "R77-NG-F01",
+          "R77-NG-F02",
+          "R77-NG-F05",
+          "R77-NG-F08",
+          "R77-NG-F10",
+          "R77-NG-F14",
+          "R77-NG-F18",
+          "R77-NG-F20",
+          "R77-NG-F21",
+          "R77-NG-F24",
+          "R77-NG-F30",
+          "R77-NG-M01",
+          "R77-NG-M02",
+          "R77-NG-M03",
+          "R77-NG-M04",
+          "R77-NG-M05",
+          "R77-NG-M19",
+          "R77-NG-M20",
+          "R77-NG-P01",
+          "R77-NG-P02",
+          "R77-NG-P03",
+          "R77-NG-P04",
+          "R77-NG-P06",
+          "R77-NG-P07"
+        ],
+        "source_refs": [
+          {
+            "source_id": "R107-NG-S-MECO23",
+            "location": "PDF pp24–32 annual financial statements"
+          },
+          {
+            "source_id": "R107-NG-S-NANT25",
+            "location": "PDF pp3–4 annual financial statements"
+          },
+          {
+            "source_id": "R107-NG-S-DPU2674",
+            "location": "PDF pp1–2"
+          },
+          {
+            "source_id": "R107-NG-S-UPA800",
+            "location": "Milestone and stated goal"
+          }
+        ]
+      },
+      {
+        "strand": "SSE",
+        "id": "R107-SSE-C-NATIVE",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-107-energy-certification-sse-context.json",
+          "json_pointer": "$.context_items[10]"
+        },
+        "group_ids": [
+          "R107-SSE-G-JV-2023",
+          "R107-SSE-G-SSE-INTEREST-2023",
+          "R107-SSE-G-SSE-TRADE-2023",
+          "R107-SSE-G-JV-2024",
+          "R107-SSE-G-SSE-INTEREST-2024",
+          "R107-SSE-G-SSE-TRADE-2024",
+          "R107-SSE-G-JV-2025",
+          "R107-SSE-G-SSE-INTEREST-2025",
+          "R107-SSE-G-SSE-TRADE-2025",
+          "R107-SSE-G-JV-2026",
+          "R107-SSE-G-SSE-INTEREST-2026",
+          "R107-SSE-G-SSE-TRADE-2026",
+          "R107-SSE-G-DISPOSAL-2016",
+          "R107-SSE-G-DISPOSAL-2017",
+          "R107-SSE-G-DISPOSAL-2018",
+          "R107-SSE-G-EXTENSION-COD",
+          "R107-SSE-G-SITE-COD"
+        ],
+        "requirement_ids": [
+          "R77-SSE-F01",
+          "R77-SSE-F02",
+          "R77-SSE-F04",
+          "R77-SSE-F05",
+          "R77-SSE-F06",
+          "R77-SSE-F08",
+          "R77-SSE-F09",
+          "R77-SSE-F19",
+          "R77-SSE-F20",
+          "R77-SSE-F21",
+          "R77-SSE-F22",
+          "R77-SSE-F29",
+          "R77-SSE-M01",
+          "R77-SSE-M02",
+          "R77-SSE-M03",
+          "R77-SSE-M04",
+          "R77-SSE-M05",
+          "R77-SSE-M13",
+          "R77-SSE-M19",
+          "R77-SSE-M20",
+          "R77-SSE-P04",
+          "R77-SSE-P06",
+          "R77-SSE-P07"
+        ],
+        "source_refs": [
+          {
+            "source_id": "R107-SSE-S-FY24",
+            "location": "PDF pp106–108"
+          },
+          {
+            "source_id": "R107-SSE-S-FY26",
+            "location": "PDF pp87–89"
+          },
+          {
+            "source_id": "R107-SSE-S-OM22",
+            "location": "Named roles"
+          },
+          {
+            "source_id": "R107-SSE-S-GC25",
+            "location": "PDF p17 term table"
+          }
+        ]
+      },
+      {
+        "strand": "UKE",
+        "id": "R107-UKE-C21",
+        "kind": "presentation",
+        "disposition": "context_other",
+        "record": {
+          "artifact": "2027-01-01-run-107-energy-certification-industry-context.json",
+          "json_pointer": "$.context_items[20]"
+        },
+        "group_ids": [
+          "R107-UKE-DECOM-CY2023",
+          "R107-UKE-DECOM-CY2024",
+          "R107-UKE-DECOM-CY2025",
+          "R107-UKE-TAX-FY2021",
+          "R107-UKE-TAX-FY2022",
+          "R107-UKE-TAX-FY2023",
+          "R107-UKE-TAX-FY2024",
+          "R107-UKE-TAX-FY2025",
+          "R107-UKE-TAX-FY2026",
+          "R107-UKE-TECH-CY2022",
+          "R107-UKE-TECH-CY2023",
+          "R107-UKE-TECH-CY2024",
+          "R107-UKE-TECH-CY2025"
+        ],
+        "requirement_ids": [
+          "UKE-01",
+          "UKE-03",
+          "UKE-04",
+          "UKE-05",
+          "UKE-06",
+          "UKE-08",
+          "UKE-09",
+          "UKE-10",
+          "UKE-11",
+          "UKE-12",
+          "UKE-13",
+          "UKE-14",
+          "UKE-15",
+          "UKE-16",
+          "UKE-17",
+          "UKE-19",
+          "UKE-20",
+          "UKE-22",
+          "UKE-23"
+        ],
+        "source_refs": [
+          {
+            "source_id": "R107-UKE-S-decom26",
+            "location": "PDF pp6,10,20–28,35,37 scope and actuals"
+          },
+          {
+            "source_id": "R107-UKE-S-hmrctables",
+            "location": "Table_1 units, annual dates and cells"
+          },
+          {
+            "source_id": "R107-UKE-S-charterpdf",
+            "location": "PDF pp2–4 commitment and signatories"
+          }
+        ]
+      }
+    ],
+    "HUS": "Show reporting perimeter, exact basis, actual vs forward, clear labels and native drilldown; no graphic implying unsupported comparison or admitted claim."
+  },
+  "separate_workstreams": "Research handoff only; no implementation."
+}

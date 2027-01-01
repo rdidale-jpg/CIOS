@@ -11901,7 +11901,111 @@
       "qualification": "Pinned research shapes validated; independent review pending. Existing unique/deep partial totals unchanged; no certificate or current assessment readback.",
       "next": "1 January 15:00 Energy & Utilities; Government returns 20:00. No fixed end."
     },
-    "deep_partial_candidates_after_run_106": 68
+    "deep_partial_candidates_after_run_106": 68,
+    "wave7_run107": {
+      "run_index": 107,
+      "wave": 7,
+      "slot_local": "2027-01-01T15:00:00+00:00",
+      "retrieval_date": "2027-01-01",
+      "main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "exact_expected_parent": "e555bcae28cecbb8eafc5d10e2fe9b9aa49fdd9d",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research-only candidate, no admission, canonical, served, independent certification, integration, release or deployment.",
+      "research_start_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+      "factual_groups": 63,
+      "new_candidate_groups": 54,
+      "revalidation_candidate_groups": 9,
+      "metric_positions": 255,
+      "context_items": 60,
+      "context_kinds": {
+        "fact_requiring_other_route": 36,
+        "analysis": 5,
+        "exception": 10,
+        "industry_aggregation": 4,
+        "presentation": 3,
+        "recommendation": 2
+      },
+      "reported_fact_context_items": 36,
+      "held_exception_items": 10,
+      "exact_source_revisions": 46,
+      "source_no_exact_url_or_digest_match": 45,
+      "retained_inventory": "2027-01-01-run-107-energy-certification-retained-inventory.json",
+      "all_historic_energy_files_reread": 54,
+      "all_historic_energy_group_positions": 1045,
+      "all_historic_energy_metric_axes": 4017,
+      "existing_partial_profiles_strengthened": 2,
+      "additional_industry_role_enrichments": 1,
+      "new_unique_profiles": 0,
+      "full_scope_proven": 0,
+      "role_only_new_profiles": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 15,
+      "enterprise_field_domains": 14,
+      "industry_field_domains": 7,
+      "counts_by_mission": {
+        "NG": {
+          "enterprise": "National Grid",
+          "factual_groups": 33,
+          "new_candidate_groups": 33,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 105,
+          "context_items": 22,
+          "reported_fact_context_items": 14,
+          "exception_items": 2,
+          "exact_sources": 12,
+          "files": [
+            "2027-01-01-run-107-energy-certification-national-grid-handover.md",
+            "2027-01-01-run-107-energy-certification-national-grid-lint.json",
+            "2027-01-01-run-107-energy-certification-national-grid-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-107-energy-certification-national-grid-summary.json"
+          ]
+        },
+        "SSE": {
+          "enterprise": "SSE",
+          "factual_groups": 17,
+          "new_candidate_groups": 8,
+          "revalidation_candidate_groups": 9,
+          "metric_positions": 103,
+          "context_items": 15,
+          "reported_fact_context_items": 8,
+          "exception_items": 4,
+          "exact_sources": 16,
+          "files": [
+            "2027-01-01-run-107-energy-certification-sse-handover.md",
+            "2027-01-01-run-107-energy-certification-sse-lint.json",
+            "2027-01-01-run-107-energy-certification-sse-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-107-energy-certification-sse-summary.json"
+          ]
+        },
+        "UKE": {
+          "enterprise": "UK Energy & Utilities",
+          "factual_groups": 13,
+          "new_candidate_groups": 13,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 47,
+          "context_items": 23,
+          "reported_fact_context_items": 14,
+          "exception_items": 4,
+          "exact_sources": 18,
+          "files": [
+            "2027-01-01-run-107-energy-certification-industry-handover.md",
+            "2027-01-01-run-107-energy-certification-industry-lint.json",
+            "2027-01-01-run-107-energy-certification-industry-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-107-energy-certification-industry-summary.json"
+          ]
+        }
+      },
+      "handover": "2027-01-01-run-107-energy-certification-handover.md",
+      "source_manifest": "2027-01-01-run-107-energy-certification-source-manifest.json",
+      "requirements_matrix": "2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-01-run-107-energy-certification-candidate-delta-index.json",
+      "authoring_qa": "2027-01-01-run-107-energy-certification-authoring-qa.json",
+      "qualification": "Independent review pending; research-only no certified completion; existing profile count unchanged",
+      "next": "16:00 Technology; Energy returns 21:00"
+    },
+    "deep_partial_candidates_after_run_107": 68
   },
   "waves": [
     {
@@ -26829,13 +26933,13 @@
       ]
     }
   ],
-  "next_wave": "Wave 7 ongoing — 1 January 15:00 Energy & Utilities. Hourly sector rotation, no fixed end; gap-led until independently current certified.",
+  "next_wave": "Wave 7 ongoing — 1 January 16:00 Technology; hourly sector rotation, no fixed end.",
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 106,
-  "latest_verified_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
-  "branch_expected_parent": "97562e4a317a39a47508938bb1fc3192a78d93a1",
+  "run_index": 107,
+  "latest_verified_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "branch_expected_parent": "e555bcae28cecbb8eafc5d10e2fe9b9aa49fdd9d",
   "run_history": [
     {
       "run_index": 1,
@@ -28290,6 +28394,23 @@
       "capture_ledger": "2027-01-01-run-106-government-certification-source-manifest.json",
       "allocation_index": 86,
       "ongoing_owner_direction": true
+    },
+    {
+      "run_index": 107,
+      "date": "2027-01-01",
+      "wave": 7,
+      "kind": "15:00 Energy & Utilities certification-led depth: National Grid, SSE and industry role research",
+      "status": "candidate research delivered upon verified exact lease; 3 pinned shape validations; independent review pending",
+      "main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+      "research_start_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+      "expected_parent": "e555bcae28cecbb8eafc5d10e2fe9b9aa49fdd9d",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "14:00 completed 2027-01-01T14:27:24.942351Z; current sole exposed active preflight",
+      "capture_ledger": "2027-01-01-run-107-energy-certification-source-manifest.json",
+      "allocation_index": 87,
+      "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -29449,6 +29570,68 @@
             ]
           }
         }
+      },
+      {
+        "scheduled_for": "2027-01-01T15:00:00+00:00",
+        "allocated_sector": "Energy & Utilities",
+        "research_run_index": 107,
+        "research_delivery": "candidate research delivery upon verified exact PR lease; independent review pending; 3 pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress; current scheduler completion not assumed",
+        "collision": "none exposed at preflight; exact expected-head lease required",
+        "current_certification_assessment": "Trusted accepted independent current readback unavailable; gap-led; no certification inference",
+        "counts_by_mission": {
+          "NG": {
+            "enterprise": "National Grid",
+            "factual_groups": 33,
+            "new_candidate_groups": 33,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 105,
+            "context_items": 22,
+            "reported_fact_context_items": 14,
+            "exception_items": 2,
+            "exact_sources": 12,
+            "files": [
+              "2027-01-01-run-107-energy-certification-national-grid-handover.md",
+              "2027-01-01-run-107-energy-certification-national-grid-lint.json",
+              "2027-01-01-run-107-energy-certification-national-grid-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-107-energy-certification-national-grid-summary.json"
+            ]
+          },
+          "SSE": {
+            "enterprise": "SSE",
+            "factual_groups": 17,
+            "new_candidate_groups": 8,
+            "revalidation_candidate_groups": 9,
+            "metric_positions": 103,
+            "context_items": 15,
+            "reported_fact_context_items": 8,
+            "exception_items": 4,
+            "exact_sources": 16,
+            "files": [
+              "2027-01-01-run-107-energy-certification-sse-handover.md",
+              "2027-01-01-run-107-energy-certification-sse-lint.json",
+              "2027-01-01-run-107-energy-certification-sse-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-107-energy-certification-sse-summary.json"
+            ]
+          },
+          "UKE": {
+            "enterprise": "UK Energy & Utilities",
+            "factual_groups": 13,
+            "new_candidate_groups": 13,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 47,
+            "context_items": 23,
+            "reported_fact_context_items": 14,
+            "exception_items": 4,
+            "exact_sources": 18,
+            "files": [
+              "2027-01-01-run-107-energy-certification-industry-handover.md",
+              "2027-01-01-run-107-energy-certification-industry-lint.json",
+              "2027-01-01-run-107-energy-certification-industry-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-107-energy-certification-industry-summary.json"
+            ]
+          }
+        }
       }
     ],
     "table": [
@@ -29482,8 +29665,8 @@
       },
       {
         "industry": "Energy & Utilities",
-        "planned_due_as_of_current_slot": 14,
-        "candidate_delivered_in_slot": 14,
+        "planned_due_as_of_current_slot": 15,
+        "candidate_delivered_in_slot": 15,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0
@@ -29520,6 +29703,12 @@
         "scheduled_for": "2027-01-01T13:00:00Z",
         "scheduler_status": "completed",
         "completed_at": "2027-01-01T13:14:15.938990Z"
+      },
+      {
+        "run_index": 106,
+        "scheduled_for": "2027-01-01T14:00:00+00:00",
+        "scheduler_status": "completed",
+        "completed_at": "2027-01-01T14:27:24.942351Z"
       }
     ]
   }

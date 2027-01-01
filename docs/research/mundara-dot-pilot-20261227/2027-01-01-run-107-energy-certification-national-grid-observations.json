@@ -1,0 +1,1306 @@
+{
+  "records": [
+    {
+      "id": "R107-NG-G-MECO23-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Operating Revenues",
+          "unit": "USD million",
+          "value": "2782.658254"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2148.904055"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "115.784935"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "175.601774"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2559.469381"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "223.188873"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "77.069578"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "161.232508"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO23",
+          "location": "PDF pp30–32 (FERC Form 1 pp114–117; annual total utility income, expense and net income)"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO23-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "7954.520046"
+        },
+        {
+          "metric": "net_utility_plant",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "5363.475513"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "3289.063754"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1 regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "1798.560708"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO23",
+          "location": "PDF pp24–27 (FERC Form 1 pp110–113; comparative balance sheet year-end current column)"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO23-BILLED-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_sales_revenue",
+          "scope": "Massachusetts Electric Company legal utility (US) – sales to ultimate consumers subset",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "S12 or equivalent total revenue from sales to ultimate consumers; reported USD converted to million",
+          "unit": "USD million",
+          "value": "539.590684"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO23",
+          "location": "PDF p215 FERC sales to ultimate consumers, total, current year"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO24-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Operating Revenues",
+          "unit": "USD million",
+          "value": "2826.666027"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2136.132162"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "221.312484"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "195.703722"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2651.904913"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Net Operating Revenues (DPU)",
+          "unit": "USD million",
+          "value": "174.761114"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Total Interest Charges (DPU)",
+          "unit": "USD million",
+          "value": "98.832051"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "99.547865"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO24",
+          "location": "PDF p2 condensed financial return: income statement current-year column"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO24-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "8703.665628"
+        },
+        {
+          "metric": "net_utility_plant",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "5791.69999"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "3638.747982"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2198.118071"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "97.489064"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "209.825943"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO24",
+          "location": "PDF p3 condensed financial return: balance sheet closing balance"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO24-BILLED-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_sales_revenue",
+          "scope": "Massachusetts Electric Company legal utility (US) – sales to ultimate consumers subset",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S12 or equivalent total revenue from sales to ultimate consumers; reported USD converted to million",
+          "unit": "USD million",
+          "value": "417.555425"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO24",
+          "location": "PDF p20 S12 sales to ultimate consumers, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO25-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Operating Revenues",
+          "unit": "USD million",
+          "value": "2988.194792"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2147.001229"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "287.049134"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "212.287609"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2718.568448"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Net Operating Revenues (DPU)",
+          "unit": "USD million",
+          "value": "269.626344"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Total Interest Charges (DPU)",
+          "unit": "USD million",
+          "value": "102.084396"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "181.823178"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO25",
+          "location": "PDF p3 condensed financial return: income statement current-year column; p5 net income corroboration"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO25-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "9420.210333"
+        },
+        {
+          "metric": "net_utility_plant",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "6437.652274"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "3834.50026"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2198.199555"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "19.84919"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Massachusetts Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "642.080567"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO25",
+          "location": "PDF p4 condensed financial return: balance sheet closing balance"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO25-BILLED-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_sales_revenue",
+          "scope": "Massachusetts Electric Company legal utility (US) – sales to ultimate consumers subset",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S12 or equivalent total revenue from sales to ultimate consumers; reported USD converted to million",
+          "unit": "USD million",
+          "value": "280.646723"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO25",
+          "location": "PDF p21 S12 sales to ultimate consumers, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT23-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Operating Revenues",
+          "unit": "USD million",
+          "value": "36.219926"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "22.488894"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "1.802738"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "3.189408"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "29.580658"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "6.639268"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2.615049"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "7.612132"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT23",
+          "location": "PDF pp13–14 FERC Form 1-F income statement current-year column"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT23-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "229.378324"
+        },
+        {
+          "metric": "net_utility_plant",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "103.624402"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "100.248632"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "FERC Form 1-F regulatory annual return, closing balance at 2023-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "51.3"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT23",
+          "location": "PDF pp9–11 FERC Form 1-F balance sheet closing balance"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT23-BILLED-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_sales_revenue",
+          "scope": "Nantucket Electric Company legal utility (US) – sales to ultimate consumers subset",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "S12 or equivalent total revenue from sales to ultimate consumers; reported USD converted to million",
+          "unit": "USD million",
+          "value": "4.593524"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT23",
+          "location": "PDF p73 FERC sales to ultimate consumers, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Operating Revenues",
+          "unit": "USD million",
+          "value": "36.313787"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "20.992232"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2.264305"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "3.410759"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "29.157089"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Net Operating Revenues (DPU)",
+          "unit": "USD million",
+          "value": "7.156698"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Total Interest Charges (DPU)",
+          "unit": "USD million",
+          "value": "2.800449"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "8.549199"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p2 condensed financial return: income statement current-year column"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "242.355414"
+        },
+        {
+          "metric": "net_utility_plant",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "108.203496"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "110.798777"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "51.3"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "109.280229"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2024-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "1.833581"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p3 condensed financial return: balance sheet closing balance"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-BILLED-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_sales_revenue",
+          "scope": "Nantucket Electric Company legal utility (US) – sales to ultimate consumers subset",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S12 or equivalent total revenue from sales to ultimate consumers; reported USD converted to million",
+          "unit": "USD million",
+          "value": "3.591629"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p18 S12 sales to ultimate consumers, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Operating Revenues",
+          "unit": "USD million",
+          "value": "40.337037"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "21.89789"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2.465204"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "4.061658"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "31.323502"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Net Operating Revenues (DPU)",
+          "unit": "USD million",
+          "value": "9.013535"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million; source label Total Interest Charges (DPU)",
+          "unit": "USD million",
+          "value": "2.441012"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, full calendar year actual, current-year column, reported USD converted to million",
+          "unit": "USD million",
+          "value": "10.262815"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p3 condensed financial return: income statement current-year column"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "261.550049"
+        },
+        {
+          "metric": "net_utility_plant",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "128.949542"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "122.4955"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "51.3"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "103.415469"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Nantucket Electric Company legal utility (US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory annual return, closing balance at 2025-12-31, reported USD converted to million",
+          "unit": "USD million",
+          "value": "2.714638"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p4 condensed financial return: balance sheet closing balance"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-BILLED-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "electricity_sales_revenue",
+          "scope": "Nantucket Electric Company legal utility (US) – sales to ultimate consumers subset",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S12 or equivalent total revenue from sales to ultimate consumers; reported USD converted to million",
+          "unit": "USD million",
+          "value": "3.545524"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p19 S12 sales to ultimate consumers, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO24-AFFILIATE-SVC",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Massachusetts Electric Company legal utility (US) – service company total charges",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18 total affiliate service-company charges assigned to accounts; not all cash expense or intercompany eliminations; reported USD converted to million",
+          "unit": "USD million",
+          "value": "465.490551"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO24",
+          "location": "PDF pp29–33 S18 affiliate service costs; total charges"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO25-AFFILIATE-SVC",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Massachusetts Electric Company legal utility (US) – service company total charges",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18 total affiliate service-company charges assigned to accounts; not all cash expense or intercompany eliminations; reported USD converted to million",
+          "unit": "USD million",
+          "value": "512.122617"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO25",
+          "location": "PDF p34 S18 affiliate service costs; line196 total charges"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-AFFILIATE-SVC",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – service company total charges",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18 total affiliate service-company charges assigned to accounts; not all cash expense or intercompany eliminations; reported USD converted to million",
+          "unit": "USD million",
+          "value": "5.863878"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF pp24–27 S18 affiliate service company costs; total charges"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-AFFILIATE-SVC",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – service company total charges",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18 total affiliate service-company charges assigned to accounts; not all cash expense or intercompany eliminations; reported USD converted to million",
+          "unit": "USD million",
+          "value": "4.90948"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF pp25–28 S18 affiliate service company costs; total charges"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-OUTSIDE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_plant_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – S18D outside providers",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18D charges by outside providers, assigned to plant accounts or operation accounts, not contract value, reported USD converted to million",
+          "unit": "USD million",
+          "value": "5.944334"
+        },
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – S18D outside providers",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18D charges by outside providers, assigned to plant accounts or operation accounts, not contract value, reported USD converted to million",
+          "unit": "USD million",
+          "value": "5.228635"
+        },
+        {
+          "metric": "outside_provider_total_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – S18D outside providers",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18D charges by outside providers, assigned to plant accounts or operation accounts, not contract value, reported USD converted to million",
+          "unit": "USD million",
+          "value": "11.172969"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p28 S18D services performed by others, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-OUTSIDE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_plant_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – S18D outside providers",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18D charges by outside providers, assigned to plant accounts or operation accounts, not contract value, reported USD converted to million",
+          "unit": "USD million",
+          "value": "5.851869"
+        },
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – S18D outside providers",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18D charges by outside providers, assigned to plant accounts or operation accounts, not contract value, reported USD converted to million",
+          "unit": "USD million",
+          "value": "3.071095"
+        },
+        {
+          "metric": "outside_provider_total_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – S18D outside providers",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18D charges by outside providers, assigned to plant accounts or operation accounts, not contract value, reported USD converted to million",
+          "unit": "USD million",
+          "value": "8.922964"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p29 S18D services performed by others, total"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-LANDIS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – Landis & Gyr Technology Inc S18D row",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18D provider charge assigned to operations account; reported USD converted to million; not revenue, contract value or payment date",
+          "unit": "USD million",
+          "value": "0.02943"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p28 S18D supplier rows; Landis & Gyr Technology Inc"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-ENERGYHUB",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – EnergyHub Inc S18D row",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18D provider charge assigned to operations account; reported USD converted to million; not revenue, contract value or payment date",
+          "unit": "USD million",
+          "value": "0.03995"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p28 S18D supplier rows; EnergyHub Inc"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT24-VERIZON",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – Verizon S18D row",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "S18D provider charge assigned to operations account; reported USD converted to million; not revenue, contract value or payment date",
+          "unit": "USD million",
+          "value": "0.055477"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT24",
+          "location": "PDF p28 S18D supplier rows; Verizon"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-LANDIS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – Landis & Gyr Technology Inc S18D row",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18D provider charge assigned to operations account; reported USD converted to million; not revenue, contract value or payment date",
+          "unit": "USD million",
+          "value": "0.033989"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p29 S18D supplier rows; Landis & Gyr Technology Inc"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-ENERGYHUB",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – EnergyHub Inc S18D row",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18D provider charge assigned to operations account; reported USD converted to million; not revenue, contract value or payment date",
+          "unit": "USD million",
+          "value": "0.070073"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p29 S18D supplier rows; EnergyHub Inc"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-NANT25-VERIZON",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "outside_provider_operation_charges",
+          "scope": "Nantucket Electric Company legal utility (US) – Verizon S18D row",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "S18D provider charge assigned to operations account; reported USD converted to million; not revenue, contract value or payment date",
+          "unit": "USD million",
+          "value": "0.079305"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-NANT25",
+          "location": "PDF p29 S18D supplier rows; Verizon"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO23-REIMBURSEMENT",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_operating_support_reimbursement",
+          "scope": "Massachusetts Electric Company legal utility (US) – Nantucket Electric Company operating support",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "2023 payment pursuant to 1996 credit and operating support agreement; reported USD million precision",
+          "unit": "USD million",
+          "value": "7.9"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO23",
+          "location": "PDF p51 Note 13 related-party transactions; Nantucket agreement"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO23-TRANSMISSION",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_transmission_service_charges",
+          "scope": "Massachusetts Electric Company legal utility (US) – New England Power Company",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "2023 NEP regional and local network service charges reported as expense; reported USD million precision",
+          "unit": "USD million",
+          "value": "505.7"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO23",
+          "location": "PDF p51 Note 13 related-party transactions; NEP transmission charges"
+        }
+      ]
+    },
+    {
+      "id": "R107-NG-G-MECO23-SERVICE-TIERS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_allocated_costs",
+          "scope": "Massachusetts Electric Company legal utility (US) – allocated second and third tier National Grid service company costs",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "2023 second and third tier service costs allocated, not S18 total charges; reported USD million precision",
+          "unit": "USD million",
+          "value": "498.2"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R107-NG-S-MECO23",
+          "location": "PDF p51 Note 13 related-party transactions; affiliated service companies"
+        }
+      ]
+    }
+  ]
+}
