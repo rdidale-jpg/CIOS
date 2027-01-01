@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import pytest
 from tools.research import groe_inventory_receipt_evolution as inv
+from tools.research import groe_on_demand_owner_evolution as on_demand
 from tools.research import groe_li8_owner_evolution as li8
 from tools.research import groe_operator_commission_owner_evolution as op
 
@@ -18,11 +19,11 @@ def test_exact_runtime_candidate_and_base_history():
     assert set(git('diff','--name-only',inv.BASE,inv.CANDIDATE).decode().splitlines())==set(inv.CHANGES)|{inv.REGRESSION,inv.DOC}
     for path,hash in inv.PINS.items():
         assert sha256(git('show',inv.CANDIDATE+':'+path)).hexdigest()==hash
-        assert (ROOT/path).read_bytes()==git('show',inv.CANDIDATE+':'+path)
+        assert on_demand.predecessor(path,(ROOT/path).read_bytes())==git('show',inv.CANDIDATE+':'+path)
         if path in op.PINS:
             assert sha256(git('show',inv.BASE+':'+path)).hexdigest()==op.PINS[path]
-            assert inv.predecessor(path,(ROOT/path).read_bytes())==git('show',inv.BASE+':'+path)
-    assert li8.active_pins(ROOT)==inv.PINS
+            assert inv.predecessor(path,on_demand.predecessor(path,(ROOT/path).read_bytes()))==git('show',inv.BASE+':'+path)
+    assert li8.active_pins(ROOT)==on_demand.PINS
     li8.assert_exact_successor(ROOT)
 
 @pytest.fixture
@@ -30,7 +31,7 @@ def exact(tmp_path):
     for path in inv.PINS:
         target=tmp_path/path
         target.parent.mkdir(parents=True,exist_ok=True)
-        target.write_bytes((ROOT/path).read_bytes())
+        target.write_bytes(on_demand.predecessor(path,(ROOT/path).read_bytes()))
     return tmp_path
 
 @pytest.mark.parametrize('path',inv.PINS)
