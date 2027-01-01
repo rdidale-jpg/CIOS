@@ -1,0 +1,830 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R96-MS",
+  "group_links": [
+    {
+      "group_id": "R96-MS-G-Q2FY25",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ]
+    },
+    {
+      "group_id": "R96-MS-G-Q2FY24",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ]
+    },
+    {
+      "group_id": "R96-MS-G-H1FY25",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ]
+    },
+    {
+      "group_id": "R96-MS-G-H1FY24",
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R96-MS-C-ECONHIST",
+      "kind": "analysis",
+      "group_ids": [
+        "R96-MS-G-Q2FY25",
+        "R96-MS-G-Q2FY24",
+        "R96-MS-G-H1FY25",
+        "R96-MS-G-H1FY24"
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F21",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Note 17 p30, Gaming row; Item 2 More Personal Computing 3/6 months"
+        }
+      ],
+      "text": "Distinct reporting windows: fiscal Q2 FY25 $6,581m vs $7,111m FY24; H1 $12,202m vs $11,030m. H1 includes Q2, never add; October 13 2023 acquisition means FY24 H1 contains only post-acquisition Activision consolidation, a real perimeter break. The issuer attributes Q2 decline to lower hardware volume while subscriptions/content partly offset it; H1 content/services increased 24% including acquisition, hardware declined 29%. Reported attribution, not causal proof; no UK allocation, margin, cloud-only revenue or growth-rate atom."
+    },
+    {
+      "id": "R96-MS-C-PPA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F09",
+        "R72-MS-F20",
+        "R72-MS-F30",
+        "R72-MS-M05",
+        "R72-MS-M19",
+        "R72-MS-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Note 7 pp18–20, Activision Blizzard purchase-price allocation and intangible table"
+        },
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 7 Business Combinations, Activision Blizzard"
+        }
+      ],
+      "text": "Acquisition completed 13 October 2023 and final purchase-price allocation completed 30 September 2024. Reported purchase price USD75,408m = cash/equivalents acquired 12,976 + goodwill 51,001 + intangibles 21,969 + other assets 2,503 minus long-term debt 2,799, long-term income taxes 1,946, deferred taxes 4,676 and other liabilities 3,620. Intangibles USDm: marketing 11,619 (24-year weighted life), technology 9,689 (4 years), customer-related 661 (4 years); $21,969m total (15-year weighted life). These are measurement-date allocation values, not recurring flow or a period amount; no fabricated start/end date in atomic records. Goodwill represents issuer expected integration benefits, not realized synergy. Earlier More Personal Computing replaced by Devices and Consumer in FY27 recast; no PPA amount changed in these two originals."
+    },
+    {
+      "id": "R96-MS-C-RECAST",
+      "kind": "context",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 1 Accounting Policies; Note 18 significant product/service table; Note 7"
+        }
+      ],
+      "text": "Retained D15-MS-08 (exact pointer in manifest) already contains FY24, FY25, FY26 Xbox product revenues USDm 21,503 / 23,455 / 21,790. New dated FY26 Form 8-K Exhibit 99.1 reproduces the same observations under revised FY27 management reporting. Reuse as a historical candidate comparator only; no duplicate groups or claims that prior material is eligible. More Personal Computing and Devices and Consumer are not identical reporting segments: FY27 recast reorganizes group categories, and product-line Xbox cannot be summed again into the encompassing segment. Global consolidated revenue is not UK GVA."
+    },
+    {
+      "id": "R96-MS-C-RECENTMETRIC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F21",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-Q1METRICS",
+          "location": "Devices and Consumer, XBOX content and services revenue growth row; GAAP/constant currency; Q1 26–Q1 27 columns"
+        },
+        {
+          "source_id": "R96-MS-S-Q4FY26",
+          "location": "Business highlights More Personal Computing and growth reconciliation"
+        }
+      ],
+      "text": "Issuer reported Xbox content/services y/y GAAP/constant currency growth (%) Q1 FY26 +1/0, Q2 -5/-6, Q3 -5/-7, Q4 -10/-10, FY26 -5/-6, Q1 FY27 -2/-1. July 29 FY26 Q4 release independently corroborates -10/-10. These are actual rounded rates for a subset, not total Xbox revenue or standalone UK results. Pinned structured vocabulary does not support revenue growth ratios; kept in context not fake metric. Latest interim total absolute Xbox revenue source URLs are existing held/incomplete records; not requested and level remains held."
+    },
+    {
+      "id": "R96-MS-C-PLAYERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F07",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-AGM26",
+          "location": "Satya Nadella remarks on Devices and Consumer/Xbox, 8 Dec 2026"
+        }
+      ],
+      "text": "CEO described annual Xbox play across console, PC, cloud streaming and mobile as more than one billion players. Management remark with undefined unique-user basis, time horizon and paid subset; no UK count, actual precise number or inferred subscriber base."
+    },
+    {
+      "id": "R96-MS-C-CONSENT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F07",
+        "R72-MS-F09",
+        "R72-MS-F20",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F30",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M08",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-CONSENT",
+          "location": "pp1–3 paras 1,4–12 and fn6; pp6–7 paras 26–31"
+        },
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "pp1–2 final acceptance decision opening"
+        },
+        {
+          "source_id": "R96-MS-S-CMACASE",
+          "location": "Case outcome, last updated 13 Oct 2023"
+        }
+      ],
+      "text": "CMA originally rejected the acquisition of the whole of Activision in its 26 April 2023 report and issued Final Order 22 August 2023. The restructured transaction was consented 13 October 2023 under the prior order conditional upon divestiture of specified non-EEA streaming rights first; separate acceptance of undertakings addressed residual vertical foreclosure risk. UK legal competition determination dated 2023 only. Case page latest update displayed 13 Oct 2023; no current effectiveness or compliance finding."
+    },
+    {
+      "id": "R96-MS-C-RIGHTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F11",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F24",
+        "R72-MS-F26",
+        "R72-MS-F29",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M07",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "Recital b, Schedule 1 pp18–19 paras 1–9; Term p15; acceptance p17"
+        },
+        {
+          "source_id": "R96-MS-S-UBICLOSE",
+          "location": "p1 paragraphs 1–3"
+        },
+        {
+          "source_id": "R96-MS-S-CONSENT",
+          "location": "p3 fn6"
+        }
+      ],
+      "text": "Rights chain: Activision transferred specified PC/console games (and defined downloadable content) cloud streaming rights to PJSC LLC (Cloud Newco); Ubisoft acquired all Cloud Newco equity. Ubisoft declared completed transfer on 13 October 2023. Outside EEA (including UK), exclusive perpetual rights subject to specified existing commitments; EEA nonexclusive rights. The 15-year term defines the new game release window, not expiry of rights. Microsoft retains the limited nonexclusive licence needed for existing agreements and EU commitments, not unrestricted UK streaming ownership. No verified licence list after 2023."
+    },
+    {
+      "id": "R96-MS-C-COMMERCIAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F05",
+        "R72-MS-F08",
+        "R72-MS-F11",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F24",
+        "R72-MS-F26",
+        "R72-MS-F29",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M07",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "pp3–5 paras 6(c–h), 7, 11–12"
+        },
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "cl2.1(b,d,g,h,j,k,l), pp3–5; Schedule 1"
+        }
+      ],
+      "text": "The CMA says financing of rights includes one-time acquisition consideration and wholesale charging with usage option; no one-off amount disclosed. Wholesale ceilings tied to lower digital download / retail PC/console wholesale price; Ubisoft has discretion on its retail/subscription/commercial model and Microsoft cannot receive exclusive licence or discriminatory preferential terms subject to existing-agreement exception. Annual audit and dispute route provided. No actual wholesale rate, cash paid, retail billing entity, revenue or current contract state inferred."
+    },
+    {
+      "id": "R96-MS-C-TECH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F11",
+        "R72-MS-F12",
+        "R72-MS-F14",
+        "R72-MS-F15",
+        "R72-MS-F17",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F24",
+        "R72-MS-F29",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M16",
+        "R72-MS-M20",
+        "R72-MS-P04",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "pp2–4 cl2.1(a–f); Schedule 1 para3"
+        },
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "p3 para6(d–f)"
+        }
+      ],
+      "text": "Rights are operationalised through standard executable versions, localization, material feature/quality parity, release-date parity, documentation/support and non-Windows ports or Proton-compatible technical changes on Ubisoft request; reasonable-cost charging for ports/support where specified. Runtime remote-access data flow is server-rendered audio/video and player controls. No actual port delivery, cloud hosting vendor/region, utilization, availability, uptime, data protection or independent security assurance proven."
+    },
+    {
+      "id": "R96-MS-C-AGREEMENTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F08",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F26",
+        "R72-MS-F29",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M07",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "Schedule 2, p20 numbered existing agreements 1–5; Schedule 1 para8"
+        }
+      ],
+      "text": "Named existing Microsoft agreements at 13 Oct 2023: NVIDIA GeForce NOW listing (Feb 2023); Boosteroid and Ubitus cloud gaming licences (Mar 2023); Cloudware S.L. cloud licence (Apr 2023); Sony Interactive Entertainment Inc, LLC and Europe Ltd publishing agreement (Jul 2023). Exact days, commercial clauses and amounts redacted. Named entities and roles at historical agreement state only; Sony publishing agreement not reclassified as cloud supplier, no current renewal or pricing inferred."
+    },
+    {
+      "id": "R96-MS-C-MONITOR",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F17",
+        "R72-MS-F19",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F26",
+        "R72-MS-F30",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "cl3 and 5 trustee; cl8.1; cl9.7 p10; cl16.1–2 p12"
+        },
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "p4 para7; p5 para12"
+        }
+      ],
+      "text": "CMA may appoint independent monitoring trustee as specified, and parties must submit annual compliance reports by 31 March (working-day exception) while undertakings in force; first due 31 March 2024. 10-year restriction on reacquiring rights without prior CMA written consent is separate from perpetual rights and release-window term. Undertakings remain until formally varied, released or superseded under Act; no Source lifecycle expiry or current trustee/compliance report inferred. Fast-track dispute and arbitration mechanisms are controls, not evidence of a dispute."
+    },
+    {
+      "id": "R96-MS-C-DELIVERY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F11",
+        "R72-MS-F12",
+        "R72-MS-F14",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F29",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NVIDIA25",
+          "location": "opening paragraphs; Auto Sign-In, Auto Win; Dec 2 title list"
+        },
+        {
+          "source_id": "R96-MS-S-UBI26",
+          "location": "opening and All Activision and Blizzard Games on Ubisoft+ section"
+        }
+      ],
+      "text": "NVIDIA in December 2025 reported that select Activision games (e.g. Modern Warfare II and III) could be streamed through Ubisoft+ Premium on GeForce NOW; Battle.net account sign-in supported. Ubisoft February 18 2026 reported expanded availability of Diablo and Diablo II: Resurrected and previous January Prototype additions through NVIDIA. Dated counterparty operational evidence of title/channel delivery, not proof of each licensed market or contract, paid users, sustained SLAs, all titles or current availability."
+    },
+    {
+      "id": "R96-MS-C-JULRESET",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F13",
+        "R72-MS-F18",
+        "R72-MS-F20",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F27",
+        "R72-MS-F30",
+        "R72-MS-M03",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-RESETJUL",
+          "location": "6 July executive message: opening; portfolio, platform and operating-model resets"
+        }
+      ],
+      "text": "July 6 management announced approx 3,200 FY27 role reductions incl approx 1,600 announced that day and plans for studio exits; Ninja Theory and Undead Labs had entered terms for new ownership. Named new global COO Helen Chiang promoted to end-to-end content, hardware, platform and services P&L with report to Xbox leadership. Proposed flatter management, code/shared-service simplification and targeted 50% reduced vendor spend are plans only, no audited realised savings, full headcount or actual UK legal divestment."
+    },
+    {
+      "id": "R96-MS-C-SEPTRESET",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F13",
+        "R72-MS-F20",
+        "R72-MS-F22",
+        "R72-MS-F24",
+        "R72-MS-F30",
+        "R72-MS-M03",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "22 Sept executive update: First roles, Second studio reorganization, Third divestitures"
+        }
+      ],
+      "text": "22 Sept company reported elimination of 268 roles across named global functions; approximate three-quarters restructuring progress included divestitures and cannot be treated as precise progress or additive to July measures. Compulsion and Double Fine had returned to management in August; Undead Labs transitioned. Two Ninja Theory transactions fell through; consultation on proposed closure was announced with other paths still explored. Activision remit expanded to Rare/World’s Edge, with separate Halo development team; King remit expanded to Microsoft Casual Games; Bethesda to Obsidian; Playground and Turn 10 combined studio direction. Operational org changes stated, not legal entity transfer/UK staffing confirmation."
+    },
+    {
+      "id": "R96-MS-C-NINJA",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F13",
+        "R72-MS-F20",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F30",
+        "R72-MS-M08",
+        "R72-MS-M13",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "corporate overview 05240956: status, type, dates, SIC"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAPSC",
+          "location": "active corporate PSC entry"
+        },
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "Third studio divestitures"
+        }
+      ],
+      "text": "Ninja Theory Limited 05240956 is a UK private limited company incorporated 24 Sep 2004; register at retrieval says active, reported SIC 62011 interactive leisure/entertainment software development. Corporate PSC Microsoft Corporation shown active, notified 31 Aug 2018, shares and votes 75% or more and director appointment/removal right. Exact stake not disclosed; no atom for threshold. Registry active legal status and reported Sept proposed closure are different states; no concluded closure, divestment, workforce or trading-consequence assumption. Last accounts made up to 30 Jun 2025; FY26 accounts due March 2027 per registry, no accounts accessed. UK standalone candidate identity for separate verification, not new Twin."
+    },
+    {
+      "id": "R96-MS-C-XPLEAD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F13",
+        "R72-MS-F22",
+        "R72-MS-F29",
+        "R72-MS-F30",
+        "R72-MS-M01",
+        "R72-MS-M03",
+        "R72-MS-M19",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-LEAD",
+          "location": "8 Oct executive message: appointment paragraphs and XP remit"
+        }
+      ],
+      "text": "Oct 8 management announced Kayleen Walters would lead new XP division and Maria Angelidou-Smith would become Mojang/Minecraft CEO (start announced 19 Oct), both reporting to author Xbox leadership. XP remit includes media adaptation, merchandise/licensing, sponsor/brand partnerships and in-person/broadcast location experiences. Organizational plan/additional revenue roles, no current confirmation of actual start or separate legal entity."
+    },
+    {
+      "id": "R96-MS-C-SUBPLAN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F09",
+        "R72-MS-F11",
+        "R72-MS-F12",
+        "R72-MS-F20",
+        "R72-MS-F24",
+        "R72-MS-F26",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M13",
+        "R72-MS-M19",
+        "R72-MS-P03",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-CLOUDPLAN",
+          "location": "3 Sept opening plan, Cloud Gaming Without a Game Pass Subscription section, pricing caveat"
+        }
+      ],
+      "text": "As of 3 Sept issuer said eligible Game Pass subscribers lacked monthly cloud usage caps; from November proposed Ultimate/Premium/Essential allowances 15/10/5h, extra hours via store or owned-game hours without subscription. Management expected 4% subscribers affected; market and pricing vary. We did not verify actual November implementation, current UK subscription offers, hours, user base or outcomes. Proposal and estimate excluded from factual groups."
+    },
+    {
+      "id": "R96-MS-C-FORCES",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F07",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F26",
+        "R72-MS-F27",
+        "R72-MS-F29",
+        "R72-MS-F30",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M08",
+        "R72-MS-M10",
+        "R72-MS-M11",
+        "R72-MS-M12",
+        "R72-MS-M13",
+        "R72-MS-M14",
+        "R72-MS-M15",
+        "R72-MS-M16",
+        "R72-MS-M18",
+        "R72-MS-M20",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-CONSENT",
+          "location": "paras 5,26–31 competition rationale"
+        },
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "cl2.1 and Schedule 1"
+        },
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "executive update"
+        },
+        {
+          "source_id": "R96-MS-S-Q1METRICS",
+          "location": "Xbox content/services y/y row"
+        }
+      ],
+      "text": "Research interpretation only: separating content rights from vertically integrated cloud delivery creates a distinct supplier/platform bargaining boundary; signed non-discrimination and parity rules create possible constraints on Microsoft distribution choice. Impact on competition, margins and actual consumer/supplier outcomes not established. Xbox reported negative recent content/services growth and management restructuring should not be conflated with evidence of regulatory causation. Independent model owner must test alternatives, market populations/denominator, observed outcomes and uncertainty. No SWOT, force score, commercial intent or strategic opportunity asserted."
+    },
+    {
+      "id": "R96-MS-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [
+        "R96-MS-G-Q2FY25",
+        "R96-MS-G-Q2FY24",
+        "R96-MS-G-H1FY25",
+        "R96-MS-G-H1FY24"
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F24",
+        "R72-MS-F30",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "Schedule 1, cl2.1 and 8.1"
+        },
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "studio updates"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "company overview"
+        },
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Note 17 p30"
+        },
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 18"
+        }
+      ],
+      "text": "Potential native Landscape: global Xbox product revenue retained FY24–26 bars, marked 13 Oct 2023 acquisition/perimeter break, and separate quarterly same-quarter/H1 comparisons; no sum or UK financial chart. Inside: plain directional role diagram Activision content → rights via Cloud Newco/Ubisoft → licensee/NVIDIA streaming → subscriber; UK/non-EEA vs EEA branches, third-party historical agreements dashed, no monetary arrows. Forces: dated CMA orders/undertakings and management restructuring timeline; Ninja Theory July terms→Sept failure/proposed closure→Jan register active, no closed label. Drill-through exact source, location, period, scope, claim class; no graphic for unavailable UK shares, price or unsupported performance. Render only after independent review and authorised served QA."
+    },
+    {
+      "id": "R96-MS-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F25",
+        "R72-MS-F29",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-P01",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "Nature of business SIC"
+        },
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "divestment and existing agreement schedules"
+        },
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 18 product/service offerings"
+        }
+      ],
+      "text": "UK technology ecosystem distinguishes game development (Ninja Theory company self-reported SIC 62011), publishing/content licensing, cloud platform service, network hosting and subscription distribution. These are material value-chain roles, not official industry totals or SIC equivalences. Global Xbox revenues, global/EEA licensing rights, one-off acquisition and UK legal company turnover have incompatible scopes. Industry Twin economic partition needs official UK GVA data and overlap controls, not summing Microsoft/NVIDIA/Ubisoft flow. No P6.1 measure or Source change proposed."
+    },
+    {
+      "id": "R96-MS-C-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F30",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-M13",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "Accounts status and dates"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAPSC",
+          "location": "corporate PSC threshold"
+        }
+      ],
+      "text": "Existing held or incomplete Q1 2026-09-30 SEC two differing-byte original candidates and issuer earnings release locator not requested, no new facts from snippets. Separate issuer metrics original supports only reported rates. Standalone UK company accounts not accessed (prior signed-query document route remains held); no expiry or current Source eligibility. Ninja Theory proposed closure/current status, exact shareholding and audited stated financials, current Microsoft UK audited economics/related-party flows and signed accounts remain exact gaps. Preserve prior Source holds (ONS workbook, TPC-004, R90 signed query). No replacing by similar URL or one of conflicting hashes."
+    },
+    {
+      "id": "R96-MS-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F13",
+        "R72-MS-F14",
+        "R72-MS-F15",
+        "R72-MS-F16",
+        "R72-MS-F17",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F26",
+        "R72-MS-F27",
+        "R72-MS-F28",
+        "R72-MS-F29",
+        "R72-MS-F30",
+        "R72-MS-F31",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-M10",
+        "R72-MS-M11",
+        "R72-MS-M12",
+        "R72-MS-M13",
+        "R72-MS-M14",
+        "R72-MS-M15",
+        "R72-MS-M16",
+        "R72-MS-M17",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P04",
+        "R72-MS-P05",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "monitoring and final status clauses"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "legal register"
+        },
+        {
+          "source_id": "R96-MS-S-Q1METRICS",
+          "location": "latest interim metrics"
+        },
+        {
+          "source_id": "R96-MS-S-CLOUDPLAN",
+          "location": "pricing and future market caveat"
+        }
+      ],
+      "text": "Next slot: independent Source reviewer revalidate exact admitted original revision/operation/audience and compare held interim before any append; obtain authoritative actual UK reporting entity perimeter/three-year accounts/related-parties, current Ninja Theory lawful disposition evidence, UK actual cloud offers and current sublicense/operating legal parties; CMA annual compliance report/public decision if lawful and current. Obtain security, service QoS/availability, transparent workforce and supplier/customer lifecycle data where available. Model and served coverage separate; no full-Twin or opportunity claim."
+    }
+  ]
+}

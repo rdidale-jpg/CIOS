@@ -1,0 +1,3158 @@
+{
+  "run_index": 96,
+  "wave": 7,
+  "slot_local": "2027-01-01T04:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "5689d3153b90c2a291e551ad8c74be0f74843e52",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only candidate; no Source admission, eligible use extension, canonical/model/served change, certification, integration, release or deployment.",
+  "disposition": "Independent research/architecture/Source review candidate; not admitted, eligible, accepted, published or integration-ready in the sense of independent gate pass.",
+  "group_records": [
+    {
+      "strand": "MS",
+      "id": "R96-MS-G-Q2FY25",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Part I Item 1, Note 17 p30, revenue classified by significant product and service offerings, Gaming row, exact period column"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-G-Q2FY24",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Part I Item 1, Note 17 p30, revenue classified by significant product and service offerings, Gaming row, exact period column"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-G-H1FY25",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Part I Item 1, Note 17 p30, revenue classified by significant product and service offerings, Gaming row, exact period column"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-G-H1FY24",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Part I Item 1, Note 17 p30, revenue classified by significant product and service offerings, Gaming row, exact period column"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "metrics": 1
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "MS",
+      "group_id": "R96-MS-G-Q2FY25",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "gaming_revenue",
+      "scope": "Microsoft Corporation worldwide consolidated Gaming significant product and service offering",
+      "period": "2024-10-01/2024-12-31",
+      "basis": "US GAAP actual revenue as reported in FY25 Form 10-Q Note 17; unaudited",
+      "unit": "USD million",
+      "value": "6581"
+    },
+    {
+      "strand": "MS",
+      "group_id": "R96-MS-G-Q2FY24",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "gaming_revenue",
+      "scope": "Microsoft Corporation worldwide consolidated Gaming significant product and service offering",
+      "period": "2023-10-01/2023-12-31",
+      "basis": "US GAAP actual revenue as reported in FY25 Form 10-Q Note 17; unaudited",
+      "unit": "USD million",
+      "value": "7111"
+    },
+    {
+      "strand": "MS",
+      "group_id": "R96-MS-G-H1FY25",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "gaming_revenue",
+      "scope": "Microsoft Corporation worldwide consolidated Gaming significant product and service offering",
+      "period": "2024-07-01/2024-12-31",
+      "basis": "US GAAP actual revenue as reported in FY25 Form 10-Q Note 17; unaudited",
+      "unit": "USD million",
+      "value": "12202"
+    },
+    {
+      "strand": "MS",
+      "group_id": "R96-MS-G-H1FY24",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "gaming_revenue",
+      "scope": "Microsoft Corporation worldwide consolidated Gaming significant product and service offering",
+      "period": "2023-07-01/2023-12-31",
+      "basis": "US GAAP actual revenue as reported in FY25 Form 10-Q Note 17; unaudited",
+      "unit": "USD million",
+      "value": "11030"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-LICENSE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICPDF",
+          "location": "PDF p.1, agreement statement, platform and Arm executive statement"
+        },
+        {
+          "source_id": "R96-ARM-S-ARMBLOG",
+          "location": "Innovation Inside: SiPearl paragraph; June 8 2021"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline April 2020; Among our technological partnerships"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-IDENTITY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "SiPearl designing European CPUs; Timeline; ecosystem"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF pp.1–3: company and investor/operations"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "PDF pp.1–2: SiPearl SAS and about"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F08",
+        "R72-ARM-F13",
+        "R72-ARM-F18",
+        "R72-ARM-P01",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P07",
+        "R72-ARM-M02",
+        "R72-ARM-M08"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-INVESTOR",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "5 Apr 2023, investors and financing"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline Apr 2023 and Dec 2023"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF pp.2–3: investor names; final tranche"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F19",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-M01",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-FINANCE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Opening: initial €90m including up to €25m convertible debt; total funding"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF pp.1–2: final €32m tranche, completed Series A €130m"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.12: initial €75m, extension €23m, final €32m; seed separate"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F09",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F30",
+        "R72-ARM-P02",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-FINANCE-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline Apr 2023: €90m announced, up to €25m EIB, €10m ultimately subscribed"
+        },
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Original 5 Apr 2023 announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.12 financing stage reconciliation"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1 final total"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F09",
+        "R72-ARM-F19",
+        "R72-ARM-P02",
+        "R72-ARM-M05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-FAB",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1: Rhea1 tape-out and Taiwan TSMC handoff"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.13: June 2025 tape-out and N6P foundry"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Among our technological partnerships"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-POWER",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF pp.1–2: May 13 power-on, 12-week validation plan"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Introduction and Current software ecosystem tested on Rhea1"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F11",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-SPEC",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FLY",
+          "location": "PDF p.1 Key features and p.2 diagram/about"
+        },
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF p.2: memory, computing, I/O"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Key features and ISA & architecture"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F11",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F24",
+        "R72-ARM-F29",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-SPEC-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FLY",
+          "location": "PDF p.1 High-Speed I/O: 96 (6 x16) lanes PCIe Gen5/CCIX2.0"
+        },
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF p.2: 104 lanes (6 x16 + 2 x4)"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Key features: 104 lanes PCIe Gen5"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-PROC",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "Contract award, ownership and co-funding paragraphs"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "JUPITER at a Glance: total budget, acquisition/operating costs"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-BULL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "PDF p.1: first samples delivered and XH3000 integration; p.2 first order and significant revenue"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F05",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-JUP-STAGE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "JUPITER Cluster, Booster, management and last update"
+        },
+        {
+          "source_id": "R96-ARM-S-JUP",
+          "location": "System description as at 17 Sep 2026"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "18 Nov: JUPITER is expanding"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-JUP-PERFORMANCE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "JUPITER at a Glance and Booster: HPL FP64 benchmark 1 ExaFLOP/s"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "Opening performance, energy-efficiency and project-allocation paragraphs; 17 Nov certification event"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F07",
+        "R72-ARM-F12",
+        "R72-ARM-F15",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F29",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M16",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-JUP-CONFLICT",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPPAGE",
+          "location": "19 Jun Infrastructure: >1,300 Cluster nodes, Europe manufacture"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "26 Jun Cluster: 162 Rhea nodes + 582 AMD nodes"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "18 Nov JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-EURO",
+          "location": "JUPITER CPU entry present tense"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1 TSMC Taiwan hand-off"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F11",
+        "R72-ARM-F15",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-ALICE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "18 Nov 2025: consortium, project investment, CEA host and dedicated scalar partition"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F04",
+        "R72-ARM-F05",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M05",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-MOBIUS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF pp.1–2: strategic co-operation and investment agreements, M100 architecture, InPsytech, later Rhea2"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F22",
+        "R72-ARM-F24",
+        "R72-ARM-F28",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-RHEA2-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.28: JUPITER award Oct 2022, Rhea1 and Rhea2 installation 2027"
+        },
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "3 Oct 2023 JUPITER signed procurement announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "18 Nov 2025 project installation start 2026"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.2: M100 engineering sample/production then Rhea2 launch conditional"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-SKYE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "PDF p.1: signed nonbinding MOU, proposed 51/49 JV, licence and approval conditions"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-F31",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M13",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-CUBE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-CUBE",
+          "location": "PDF pp.1–2: HPE lab unit delivery, test state and partner roles"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F14",
+        "R72-ARM-F15",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M16",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-FORTH",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FORTH",
+          "location": "PDF pp.1–2: integration at Grenoble, three goals, completion; grant 101092993"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F14",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F27",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M16",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-AXELERA",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-AXEL",
+          "location": "PDF pp.1–2: combined server announcement, forward delivery, 2027 availability"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F16",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F24",
+        "R72-ARM-F27",
+        "R72-ARM-F28",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M04",
+        "R72-ARM-M08",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-FLOWS",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICPDF",
+          "location": "PDF p.1: licence grant announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "PDF pp.1–2: first samples and order"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-FORTH",
+          "location": "PDF p.1: prototype validation"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF pp.1–2: V3 and chiplets"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F07",
+        "R72-ARM-F08",
+        "R72-ARM-F10",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F27",
+        "R72-ARM-F29",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-M01",
+        "R72-ARM-M02",
+        "R72-ARM-M03",
+        "R72-ARM-M04",
+        "R72-ARM-M07",
+        "R72-ARM-M08",
+        "R72-ARM-M09",
+        "R72-ARM-M12",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-FORCES",
+      "kind": "hypothesis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "Co-funding and EU procurement goals"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "Project sovereignty goals and architecture"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.1 international collaboration"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "PDF p.1 conditional license and export approvals"
+        },
+        {
+          "source_id": "R96-ARM-S-FORTH",
+          "location": "PDF p.1 complementary Arm/RISC-V prototype"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F07",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-F27",
+        "R72-ARM-F28",
+        "R72-ARM-F29",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M08",
+        "R72-ARM-M10",
+        "R72-ARM-M11",
+        "R72-ARM-M12",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M15",
+        "R72-ARM-M16",
+        "R72-ARM-M17",
+        "R72-ARM-M18",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-P62",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[23]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICPDF",
+          "location": "PDF p.1 licence event"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "PDF pp.1–2 first customer sample stage"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "Dedicated Rhea2 scalar partition"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.2 conditional later roadmap"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F04",
+        "R72-ARM-F08",
+        "R72-ARM-F09",
+        "R72-ARM-F11",
+        "R72-ARM-F12",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F20",
+        "R72-ARM-F21",
+        "R72-ARM-F29",
+        "R72-ARM-F30",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M02",
+        "R72-ARM-M04",
+        "R72-ARM-M13",
+        "R72-ARM-M19",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-P61",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[24]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "EUR 273m expected specified procurement"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "EUR 500m wider operation/acquisition"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "EUR 554m over five years project"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "SiPearl financing, TSMC Taiwan manufacture"
+        },
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "SiPearl geo/roles"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F08",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P07",
+        "R72-ARM-M02",
+        "R72-ARM-M05",
+        "R72-ARM-M08",
+        "R72-ARM-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-REMAIN",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[25]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R72-ARM-F01",
+        "R72-ARM-F02",
+        "R72-ARM-F03",
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F13",
+        "R72-ARM-F14",
+        "R72-ARM-F17",
+        "R72-ARM-F18",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F22",
+        "R72-ARM-F23",
+        "R72-ARM-F24",
+        "R72-ARM-F25",
+        "R72-ARM-F26",
+        "R72-ARM-P01",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P04",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-P07",
+        "R72-ARM-M05",
+        "R72-ARM-M06",
+        "R72-ARM-M07",
+        "R72-ARM-M09",
+        "R72-ARM-M13",
+        "R72-ARM-M14",
+        "R72-ARM-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "ARM",
+      "id": "R96-ARM-C-ATOMIC-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[26]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Financing event and maximum component"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "Financing event; company-reported workforce"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "First order and significant revenue, no figure"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "System performance and approximate/lower-bound outcomes"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "Future JV ownership targets"
+        }
+      ],
+      "requirement_ids": [
+        "R72-ARM-F05",
+        "R72-ARM-F06",
+        "R72-ARM-F13",
+        "R72-ARM-F19",
+        "R72-ARM-F21",
+        "R72-ARM-F24",
+        "R72-ARM-F30",
+        "R72-ARM-P02",
+        "R72-ARM-P03",
+        "R72-ARM-P05",
+        "R72-ARM-P06",
+        "R72-ARM-M05",
+        "R72-ARM-M09",
+        "R72-ARM-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-ECONHIST",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Note 17 p30, Gaming row; Item 2 More Personal Computing 3/6 months"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F21",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "group_ids": [
+        "R96-MS-G-Q2FY25",
+        "R96-MS-G-Q2FY24",
+        "R96-MS-G-H1FY25",
+        "R96-MS-G-H1FY24"
+      ]
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-PPA",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Note 7 pp18–20, Activision Blizzard purchase-price allocation and intangible table"
+        },
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 7 Business Combinations, Activision Blizzard"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F09",
+        "R72-MS-F20",
+        "R72-MS-F30",
+        "R72-MS-M05",
+        "R72-MS-M19",
+        "R72-MS-P02"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-RECAST",
+      "kind": "context",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 1 Accounting Policies; Note 18 significant product/service table; Note 7"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F21",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-RECENTMETRIC",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-Q1METRICS",
+          "location": "Devices and Consumer, XBOX content and services revenue growth row; GAAP/constant currency; Q1 26–Q1 27 columns"
+        },
+        {
+          "source_id": "R96-MS-S-Q4FY26",
+          "location": "Business highlights More Personal Computing and growth reconciliation"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F07",
+        "R72-MS-F21",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-P02",
+        "R72-MS-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-PLAYERS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-AGM26",
+          "location": "Satya Nadella remarks on Devices and Consumer/Xbox, 8 Dec 2026"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F07",
+        "R72-MS-F21",
+        "R72-MS-M01",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-CONSENT",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-CONSENT",
+          "location": "pp1–3 paras 1,4–12 and fn6; pp6–7 paras 26–31"
+        },
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "pp1–2 final acceptance decision opening"
+        },
+        {
+          "source_id": "R96-MS-S-CMACASE",
+          "location": "Case outcome, last updated 13 Oct 2023"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F07",
+        "R72-MS-F09",
+        "R72-MS-F20",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F30",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M08",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-RIGHTS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "Recital b, Schedule 1 pp18–19 paras 1–9; Term p15; acceptance p17"
+        },
+        {
+          "source_id": "R96-MS-S-UBICLOSE",
+          "location": "p1 paragraphs 1–3"
+        },
+        {
+          "source_id": "R96-MS-S-CONSENT",
+          "location": "p3 fn6"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F11",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F24",
+        "R72-MS-F26",
+        "R72-MS-F29",
+        "R72-MS-F31",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M07",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-COMMERCIAL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "pp3–5 paras 6(c–h), 7, 11–12"
+        },
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "cl2.1(b,d,g,h,j,k,l), pp3–5; Schedule 1"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F05",
+        "R72-MS-F08",
+        "R72-MS-F11",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F24",
+        "R72-MS-F26",
+        "R72-MS-F29",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M07",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-TECH",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "pp2–4 cl2.1(a–f); Schedule 1 para3"
+        },
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "p3 para6(d–f)"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F11",
+        "R72-MS-F12",
+        "R72-MS-F14",
+        "R72-MS-F15",
+        "R72-MS-F17",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F24",
+        "R72-MS-F29",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M16",
+        "R72-MS-M20",
+        "R72-MS-P04",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-AGREEMENTS",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "Schedule 2, p20 numbered existing agreements 1–5; Schedule 1 para8"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F08",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F26",
+        "R72-MS-F29",
+        "R72-MS-F31",
+        "R72-MS-M02",
+        "R72-MS-M04",
+        "R72-MS-M07",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-MONITOR",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "cl3 and 5 trustee; cl8.1; cl9.7 p10; cl16.1–2 p12"
+        },
+        {
+          "source_id": "R96-MS-S-ACCEPT",
+          "location": "p4 para7; p5 para12"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F17",
+        "R72-MS-F19",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F26",
+        "R72-MS-F30",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-DELIVERY",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NVIDIA25",
+          "location": "opening paragraphs; Auto Sign-In, Auto Win; Dec 2 title list"
+        },
+        {
+          "source_id": "R96-MS-S-UBI26",
+          "location": "opening and All Activision and Blizzard Games on Ubisoft+ section"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F11",
+        "R72-MS-F12",
+        "R72-MS-F14",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F29",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M20",
+        "R72-MS-P03",
+        "R72-MS-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-JULRESET",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-RESETJUL",
+          "location": "6 July executive message: opening; portfolio, platform and operating-model resets"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F13",
+        "R72-MS-F18",
+        "R72-MS-F20",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F27",
+        "R72-MS-F30",
+        "R72-MS-M03",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-SEPTRESET",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "22 Sept executive update: First roles, Second studio reorganization, Third divestitures"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F13",
+        "R72-MS-F20",
+        "R72-MS-F22",
+        "R72-MS-F24",
+        "R72-MS-F30",
+        "R72-MS-M03",
+        "R72-MS-M13",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-NINJA",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "corporate overview 05240956: status, type, dates, SIC"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAPSC",
+          "location": "active corporate PSC entry"
+        },
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "Third studio divestitures"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F13",
+        "R72-MS-F20",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F30",
+        "R72-MS-M08",
+        "R72-MS-M13",
+        "R72-MS-M19",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-XPLEAD",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-LEAD",
+          "location": "8 Oct executive message: appointment paragraphs and XP remit"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F09",
+        "R72-MS-F10",
+        "R72-MS-F13",
+        "R72-MS-F22",
+        "R72-MS-F29",
+        "R72-MS-F30",
+        "R72-MS-M01",
+        "R72-MS-M03",
+        "R72-MS-M19",
+        "R72-MS-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-SUBPLAN",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-CLOUDPLAN",
+          "location": "3 Sept opening plan, Cloud Gaming Without a Game Pass Subscription section, pricing caveat"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F09",
+        "R72-MS-F11",
+        "R72-MS-F12",
+        "R72-MS-F20",
+        "R72-MS-F24",
+        "R72-MS-F26",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M13",
+        "R72-MS-M19",
+        "R72-MS-P03",
+        "R72-MS-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-FORCES",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-CONSENT",
+          "location": "paras 5,26–31 competition rationale"
+        },
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "cl2.1 and Schedule 1"
+        },
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "executive update"
+        },
+        {
+          "source_id": "R96-MS-S-Q1METRICS",
+          "location": "Xbox content/services y/y row"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F07",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F26",
+        "R72-MS-F27",
+        "R72-MS-F29",
+        "R72-MS-F30",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M08",
+        "R72-MS-M10",
+        "R72-MS-M11",
+        "R72-MS-M12",
+        "R72-MS-M13",
+        "R72-MS-M14",
+        "R72-MS-M15",
+        "R72-MS-M16",
+        "R72-MS-M18",
+        "R72-MS-M20",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-PRESENT",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "Schedule 1, cl2.1 and 8.1"
+        },
+        {
+          "source_id": "R96-MS-S-RESETSEP",
+          "location": "studio updates"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "company overview"
+        },
+        {
+          "source_id": "R96-MS-S-SEC25Q2",
+          "location": "Note 17 p30"
+        },
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 18"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F08",
+        "R72-MS-F10",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F20",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F24",
+        "R72-MS-F30",
+        "R72-MS-M01",
+        "R72-MS-M02",
+        "R72-MS-M03",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06"
+      ],
+      "group_ids": [
+        "R96-MS-G-Q2FY25",
+        "R96-MS-G-Q2FY24",
+        "R96-MS-G-H1FY25",
+        "R96-MS-G-H1FY24"
+      ]
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "Nature of business SIC"
+        },
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "divestment and existing agreement schedules"
+        },
+        {
+          "source_id": "R96-MS-S-SEC26RECAST",
+          "location": "Note 18 product/service offerings"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F04",
+        "R72-MS-F08",
+        "R72-MS-F25",
+        "R72-MS-F29",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-P01",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-HOLD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "Accounts status and dates"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAPSC",
+          "location": "corporate PSC threshold"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F30",
+        "R72-MS-M05",
+        "R72-MS-M09",
+        "R72-MS-M13",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P05",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "MS",
+      "id": "R96-MS-C-NEXT",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-UIL",
+          "location": "monitoring and final status clauses"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "legal register"
+        },
+        {
+          "source_id": "R96-MS-S-Q1METRICS",
+          "location": "latest interim metrics"
+        },
+        {
+          "source_id": "R96-MS-S-CLOUDPLAN",
+          "location": "pricing and future market caveat"
+        }
+      ],
+      "requirement_ids": [
+        "R72-MS-F01",
+        "R72-MS-F02",
+        "R72-MS-F03",
+        "R72-MS-F05",
+        "R72-MS-F06",
+        "R72-MS-F13",
+        "R72-MS-F14",
+        "R72-MS-F15",
+        "R72-MS-F16",
+        "R72-MS-F17",
+        "R72-MS-F18",
+        "R72-MS-F19",
+        "R72-MS-F21",
+        "R72-MS-F22",
+        "R72-MS-F23",
+        "R72-MS-F24",
+        "R72-MS-F25",
+        "R72-MS-F26",
+        "R72-MS-F27",
+        "R72-MS-F28",
+        "R72-MS-F29",
+        "R72-MS-F30",
+        "R72-MS-F31",
+        "R72-MS-M04",
+        "R72-MS-M05",
+        "R72-MS-M06",
+        "R72-MS-M07",
+        "R72-MS-M08",
+        "R72-MS-M09",
+        "R72-MS-M10",
+        "R72-MS-M11",
+        "R72-MS-M12",
+        "R72-MS-M13",
+        "R72-MS-M14",
+        "R72-MS-M15",
+        "R72-MS-M16",
+        "R72-MS-M17",
+        "R72-MS-M18",
+        "R72-MS-M19",
+        "R72-MS-M20",
+        "R72-MS-P01",
+        "R72-MS-P02",
+        "R72-MS-P03",
+        "R72-MS-P04",
+        "R72-MS-P05",
+        "R72-MS-P06",
+        "R72-MS-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-SW-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Sections 2.1/2.2; Table 1; Figure 2; Appendix Glass.AI discovery/validation"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-SW-POPULATION",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Section 2.3, headline findings and Figure 4 taxonomy table; Figures 5 and 7; Figure 9"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-SW-RECONCILIATION",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Executive summary Market overview; section 2.3 headline findings; Figures 4, 5, 7, 9 and footnote 3"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-10",
+        "UKT-18",
+        "UKT-19",
+        "UKT-21",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-SW-FLOW",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Sections 3, 4, 5, 6 Inter-relationships; 7 Software security; section 2.4 methodology; 9 Appendix"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-08",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-SW-SECURITY",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Section 2.4 survey and interview method; section 7 Software security, Code of Practice response chart and conclusions"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-12",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-GEO-PERIMETER",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Background; Size of the market, Parent companies; Annex A Methodology and Data"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-GEO-ECONOMIC-METHOD",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Turnover and Employment; Figures 2 and 3; End notes; Annex A Table A.1"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-07",
+        "UKT-10",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-GEO-INTERPRETATION",
+      "kind": "industry_aggregation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Executive summary and End notes; Annex A method"
+        },
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Section 2.1–2.2; Table 1"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OS-IDENTITY-GOVERNANCE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.34–36 Strategic Report, Company status and shareholding, and governance; p.21 group entities"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OS-SEGMENT-FLOW",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.112 Note 2 trading revenue by channel and segment; FY24"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed pp.109–110 Note 2 channel and segment; FY25"
+        },
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.120–121 Note 2 FY26 channel, segment and geography; pp.115–116 Note 1.14 recognition"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OS-NAMED-EDGE",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.112 Note 2"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.110 Note 2 geographical revenue and major customer"
+        },
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.19–22 group and acquisition, 115–116 licence recognition, p.121 Note 2 major customer"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-05",
+        "UKT-07",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-17",
+        "UKT-19",
+        "UKT-20",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OS-ECON-COMPARABILITY",
+      "kind": "analysis",
+      "disposition": "inference",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 and Note 2 p.112"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed pp.89 and 109–110"
+        },
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.20–22, 96 and 120–121"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-10",
+        "UKT-11",
+        "UKT-13",
+        "UKT-18",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OS-REVENUE-CONTRADICTION",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 P&L FY24 revenue; p.112 Note 2 FY24 total"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.89 P&L comparative FY24 revenue; p.109 Note 2 FY24 comparative total"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-19",
+        "UKT-22",
+        "UKT-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OS-PRESENTATION",
+      "kind": "presentation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.115–116 note 1.14; pp.120–121 note 2"
+        },
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Sections 2.1–2.3, Table 1 & Figures 2, 4, 5, 7"
+        },
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Background, End notes and Annex A"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-19",
+        "UKT-22",
+        "UKT-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-OPEN-GATES",
+      "kind": "recommendation",
+      "disposition": "context_other",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-05",
+        "UKT-06",
+        "UKT-07",
+        "UKT-08",
+        "UKT-09",
+        "UKT-10",
+        "UKT-11",
+        "UKT-12",
+        "UKT-13",
+        "UKT-14",
+        "UKT-15",
+        "UKT-16",
+        "UKT-17",
+        "UKT-18",
+        "UKT-19",
+        "UKT-20",
+        "UKT-21",
+        "UKT-22",
+        "UKT-23",
+        "UKT-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS24-PNL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91; consolidated statement of profit/loss or comprehensive income; FY24 current-year column"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-13",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS24-UK-TRADING",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed pp.112; Note 2 Revenue and Segmental Reporting, Geography, United Kingdom, FY24 current-year column"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS25-PNL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.89; consolidated statement of profit/loss or comprehensive income; FY25 current-year column"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-13",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS25-UK-TRADING",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed pp.109–110; Note 2 Revenue and Segmental Reporting, Geography, United Kingdom, FY25 current-year column"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS26-PNL",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed p.96; consolidated statement of profit/loss or comprehensive income; FY26 current-year column"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-09",
+        "UKT-13",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS26-UK-TRADING",
+      "kind": "fact_requiring_other_route",
+      "disposition": "contextual",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS26",
+          "location": "Printed pp.120–121; Note 2 Revenue and Segmental Reporting, Geography, United Kingdom, FY26 current-year column"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-01",
+        "UKT-02",
+        "UKT-03",
+        "UKT-04",
+        "UKT-05",
+        "UKT-06",
+        "UKT-09",
+        "UKT-10",
+        "UKT-13",
+        "UKT-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKT",
+      "id": "R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE",
+      "kind": "exception",
+      "disposition": "held",
+      "record": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 consolidated statement of profit/loss, FY24 revenue; p.112 Note 2 corroborates original"
+        }
+      ],
+      "requirement_ids": [
+        "UKT-03",
+        "UKT-04",
+        "UKT-06",
+        "UKT-19",
+        "UKT-22"
+      ],
+      "group_ids": []
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "id": "R96-ARM-C-FINANCE-HOLD",
+      "strand": "ARM",
+      "issue": "Reconciliation/held measurement basis: EUR 90m announced less EUR 15m difference between maximum EIB convertible tranche (25m) and ultimately subscribed (10m) equals the later EUR 75m first-close basis; EUR 75m + 23m + 32m = EUR 130m. This derived bridge explains disclosed stage totals but is not verified cash receipt, balance sheet equity, original share/instrument mix or Arm economics. Initial EUR 110.5m including grants is not comparable to Series A-only totals; no addition across overlapping periods. If independently retained same-period financing is affected, route as revalidation, not a new append. Obtain instrument-level signed/financial statements and Arm-specific investment disclosure before use.",
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-LICENSE",
+          "location": "Timeline Apr 2023: €90m announced, up to €25m EIB, €10m ultimately subscribed"
+        },
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Original 5 Apr 2023 announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.12 financing stage reconciliation"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1 final total"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[4]"
+      }
+    },
+    {
+      "id": "R96-ARM-C-SPEC-HOLD",
+      "strand": "ARM",
+      "issue": "Hold inconsistent I/O descriptions: F1.0 public flyer lists 96 (6 × 16) PCIe Gen5/CCIX2.0 lanes; May power-on and October engineering article state 104 PCIe Gen5 lanes with additional 2 × 4 in May. Could reflect connectivity subset or revision, but no authorised mapping or reconciled product datasheet establishes which count applies to which configuration. Do not present a single number or treat it as installed hardware. Seek normative exact revision, external/internal interface denominator and final system configuration.",
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-FLY",
+          "location": "PDF p.1 High-Speed I/O: 96 (6 x16) lanes PCIe Gen5/CCIX2.0"
+        },
+        {
+          "source_id": "R96-ARM-S-POWER",
+          "location": "PDF p.2: 104 lanes (6 x16 + 2 x4)"
+        },
+        {
+          "source_id": "R96-ARM-S-BRINGUP",
+          "location": "Key features: 104 lanes PCIe Gen5"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[8]"
+      }
+    },
+    {
+      "id": "R96-ARM-C-JUP-CONFLICT",
+      "strand": "ARM",
+      "issue": "Held currentness/contradictions: broad 19 Jun Jülich project overview describes >1,300 Cluster nodes and Rhea manufacture in Europe, but 26 Jun more detailed/17 Sep status describe 582 AMD + 162 planned Rhea nodes; 18 Nov operator explicitly dates Rhea addition to 2027. EuroHPC undated directory describes Cluster using Rhea1 in present tense; it is architecture, not installed proof. SiPearl identifies Taiwan TSMC foundry, inconsistent with broad geography statement. No conflation: different planned designs/dates and chip design vs manufacturing geography possible, but exact scope or specific fab location not reconciled. Retain all revisions, use dated stage narrative conditional on independent review, seek accepted as-built inventory, actual chip fabrication scope and operator acceptance before any current factual binding.",
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-JUPPAGE",
+          "location": "19 Jun Infrastructure: >1,300 Cluster nodes, Europe manufacture"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTECH",
+          "location": "26 Jun Cluster: 162 Rhea nodes + 582 AMD nodes"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "18 Nov JUPITER is expanding"
+        },
+        {
+          "source_id": "R96-ARM-S-EURO",
+          "location": "JUPITER CPU entry present tense"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "PDF p.1 TSMC Taiwan hand-off"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[13]"
+      }
+    },
+    {
+      "id": "R96-ARM-C-RHEA2-HOLD",
+      "strand": "ARM",
+      "issue": "Held roadmap comparability: June 2026 kit p.28 projects Rhea2 installation in 2027; October 2026 M100 architecture announcement targets sample 2027, volume H2 2028 and later Rhea2 launch. CEA’s 2026 installation start is whole-system, not Rhea2 availability. Kit labels JUPITER award Oct 2022, while Oct 2023 procurer announcement and company timeline describe signed system contract in 2023; design-win vs contract stage not proven. Do not assume schedule revision, delay/cancellation, installation or exact ordering between distinct events. Seek updated partition-specific delivery/commissioning plan, underlying award and actual qualification evidence.",
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-SIKIT",
+          "location": "Printed p.28: JUPITER award Oct 2022, Rhea1 and Rhea2 installation 2027"
+        },
+        {
+          "source_id": "R96-ARM-S-PROC",
+          "location": "3 Oct 2023 JUPITER signed procurement announcement"
+        },
+        {
+          "source_id": "R96-ARM-S-CEA",
+          "location": "18 Nov 2025 project installation start 2026"
+        },
+        {
+          "source_id": "R96-ARM-S-MOB",
+          "location": "PDF p.2: M100 engineering sample/production then Rhea2 launch conditional"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[16]"
+      }
+    },
+    {
+      "id": "R96-ARM-C-ATOMIC-HOLD",
+      "strand": "ARM",
+      "issue": "Atomic handoff route decision: no factual closed group proposed for this mission. Sources support qualitative facts and dates, technology design specifications outside finite structured predicates, project budgets/conditional future states, reported external financing events without exact Arm accounting interval or value and unquantified order/revenue. Workforce boilerplate is not exact Arm workforce or a stated reporting census; no unsupported group or imputed time period. All material evidence is preserved in linked context/exception, including numeric distinctions. Independent reviewer decides novelty, canonical binding and other route; not an admission hold waiver.",
+      "source_refs": [
+        {
+          "source_id": "R96-ARM-S-EIB",
+          "location": "Financing event and maximum component"
+        },
+        {
+          "source_id": "R96-ARM-S-SIA",
+          "location": "Financing event; company-reported workforce"
+        },
+        {
+          "source_id": "R96-ARM-S-BULL",
+          "location": "First order and significant revenue, no figure"
+        },
+        {
+          "source_id": "R96-ARM-S-JUPTOP",
+          "location": "System performance and approximate/lower-bound outcomes"
+        },
+        {
+          "source_id": "R96-ARM-S-SKY",
+          "location": "Future JV ownership targets"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-arm-context.json",
+        "json_pointer": "$.context_items[26]"
+      }
+    },
+    {
+      "id": "R96-MS-C-HOLD",
+      "strand": "MS",
+      "issue": "Existing held or incomplete Q1 2026-09-30 SEC two differing-byte original candidates and issuer earnings release locator not requested, no new facts from snippets. Separate issuer metrics original supports only reported rates. Standalone UK company accounts not accessed (prior signed-query document route remains held); no expiry or current Source eligibility. Ninja Theory proposed closure/current status, exact shareholding and audited stated financials, current Microsoft UK audited economics/related-party flows and signed accounts remain exact gaps. Preserve prior Source holds (ONS workbook, TPC-004, R90 signed query). No replacing by similar URL or one of conflicting hashes.",
+      "source_refs": [
+        {
+          "source_id": "R96-MS-S-NINJAREG",
+          "location": "Accounts status and dates"
+        },
+        {
+          "source_id": "R96-MS-S-NINJAPSC",
+          "location": "corporate PSC threshold"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-microsoft-context.json",
+        "json_pointer": "$.context_items[20]"
+      }
+    },
+    {
+      "id": "R96-UKT-C-SW-RECONCILIATION",
+      "strand": "UKT",
+      "issue": "Publication's 62,339 overall population vs 62,338 classified count (difference 1) requires publisher reconciliation; the size and geography denominators are lower (56,927 and 48,512) because relevant fields are missing; do not impute missing roles/locations. Figure 7's twelve listed regional counts sum to 49,212 (arithmetic), 700 above its stated 48,512 base. Do not calculate regional shares, choose a corrected denominator or render a region chart without publisher reconciliation. Executive overview describes 70% micro, section 2.3/Figure 5 69% (39,545/56,927, rounded); preserve denominator and wording rather than repair. Forecast proxy for software development market reports roughly GBP 30bn in 2024, 2030 GBP 46bn in section 2.3 versus GBP 47bn in summary, with projected growth 7%; these are third-party estimates/forecast, not reported actual UK economic output or GVA. Hold market trend/rendering until model, period and publisher differences reviewed.",
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-SW",
+          "location": "Executive summary Market overview; section 2.3 headline findings; Figures 4, 5, 7, 9 and footnote 3"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      }
+    },
+    {
+      "id": "R96-UKT-C-GEO-ECONOMIC-METHOD",
+      "strand": "UKT",
+      "issue": "The thematic study's GBP ~6bn annual turnover is a method-dependent lower estimate from just 215 of 2,606 companies with reporting: 92 FY2022 reporters contribute GBP 3.4bn and 123 separate FY2023 reporters GBP 2.7bn; months and periods differ, diversified multinational attribution omitted. 2,063 companies report employment (551 in 2022, 1,512 in 2023), yielding a similarly mixed-period estimate of ~37,500 people. Turnover is not GVA, employee counts not UK hours or productivity, and the two-period cohort sum not an annual observed industry total. Exact ISO dates are not reported; no closed row. The 2024 data cannot be a latest-current or three-year comparable industry series.",
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-GEO",
+          "location": "Turnover and Employment; Figures 2 and 3; End notes; Annex A Table A.1"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      }
+    },
+    {
+      "id": "R96-UKT-C-OS-REVENUE-CONTRADICTION",
+      "strand": "UKT",
+      "issue": "FY24 original P&L and Note 2 give GBP186.842m total consolidated revenue; FY25 P&L comparative also GBP186.842m; FY25 note 2 comparative total prints GBP186.841m while its constituents 183.740 + 2.650 + 0.452 = 186.842m (arithmetic, not another reported assertion). GBP0.001m / GBP1,000 conflict preserved as revalidation, no auto replacement and no unqualified revenue trend. Request issuer/Financial owner reconcile source table or approved non-materiality; independent reviewer determines canonical novelty and disposition. Related exact reported role-evidence context IDs (not closed Observation groups): R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE.",
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 P&L FY24 revenue; p.112 Note 2 FY24 total"
+        },
+        {
+          "source_id": "R96-UKT-S-OS25",
+          "location": "Printed p.89 P&L comparative FY24 revenue; p.109 Note 2 FY24 comparative total"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      }
+    },
+    {
+      "id": "R96-UKT-C-ROLE-OS24-REVENUE-REVALIDATE",
+      "strand": "UKT",
+      "issue": "Same-period factual revalidation/hold; the conflicting reported amounts remain unresolved, see R96-UKT-C-OS-REVENUE-CONTRADICTION. No verified OS canonical industry/enterprise identity: not industry aggregate, not an admitted financial position or append; no closed factual row. Exact source-reported measures: revenue | subject/scope: Technology role evidence: Ordnance Survey Limited consolidated group (not industry aggregate) | reporting period: 2023-04-01/2024-03-31 | basis: Statutory consolidated statement; reported GBP thousand converted exactly to GBP million | value: 186.842 GBP million",
+      "source_refs": [
+        {
+          "source_id": "R96-UKT-S-OS24",
+          "location": "Printed p.91 consolidated statement of profit/loss, FY24 revenue; p.112 Note 2 corroborates original"
+        }
+      ],
+      "context_pointer": {
+        "artifact": "2027-01-01-run-96-technology-certification-industry-context.json",
+        "json_pointer": "$.context_items[21]"
+      }
+    }
+  ],
+  "independent_stages": {
+    "source_admission": "open; independent Source-owner exact original/revision, permitted operation, purpose, audience, rights and lifecycle",
+    "canonical_binding": "open; approved material scope and exact existing objects",
+    "independent_original_review": "open; independent original, claim, basis, currentness, conflict and novelty checks",
+    "model_acceptance": "open; independent factual & analytical reconciliation, not researcher-generated proof",
+    "served_coverage": "unchanged/unverified; independent native view experience and HUS QA",
+    "certification_review": "open; independent authority, all material obligations, current proof, no seal"
+  },
+  "deduplication": "Separate coherent original subject/scope/period groups; independent canonical novelty; same-period correction/revalidation only. No legacy reconstructed rows."
+}
