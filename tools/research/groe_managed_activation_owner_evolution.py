@@ -45,6 +45,8 @@ def active_pins(root):
     from . import groe_reviewer_isolation_owner_evolution as isolation
     from . import groe_renewable_portfolio_owner_evolution as renewable
     from . import groe_operator_commission_owner_evolution as operator
+    from . import groe_inventory_receipt_evolution as inventory
+    if inventory.present(root):return inventory.PINS
     if operator.present(root):return operator.PINS
     if renewable.present(root):return renewable.PINS
     return isolation.PINS if isolation.present(root) else PINS
@@ -54,6 +56,10 @@ def assert_exact_successor(root):
     from . import groe_reviewer_isolation_owner_evolution as isolation
     from . import groe_renewable_portfolio_owner_evolution as renewable
     from . import groe_operator_commission_owner_evolution as operator
+    from . import groe_inventory_receipt_evolution as inventory
+    if inventory.present(root):
+        inventory.assert_exact_successor(root)
+        return
     if operator.present(root):
         operator.assert_exact_successor(root)
         return
