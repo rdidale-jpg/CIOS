@@ -167,6 +167,11 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     assert len(pins)==3 and pins[0]=="c9fcf17c7e7bec34006ed1d2ecd06950921f6b1d"
     assert pins[1]==pins[2]
     current=Path(path).read_text()
+    from tools.research import groe_on_demand_owner_evolution as on_demand
+    from hashlib import sha256 as sha256_current
+    assert sha256_current(current.encode()).hexdigest() == on_demand.PINS[path]
+    assert current.split("\n  identity-proof:\n")[1]==identity_job
+    current=on_demand.predecessor(path,current.encode()).decode()
     pre_new,identity_new=current.split("\n  identity-proof:\n")
     assert identity_new==identity_job
     assert pre_new.count("github.event_name == 'workflow_dispatch'")==2

@@ -282,7 +282,7 @@ def check_request(verified,review,offer):
     if not armed() or (binding.MARKER not in review and verified.event=='workflow_dispatch'):
         return
     state=_current()
-    require(state['mode'] in ('proposal','deliver') and verified.event=='schedule'
+    require(state['mode'] in ('proposal','deliver') and att.managed_event(verified.event)
             and verified.main_sha==state['plan']['commit']
             and verified.scheduled_authority==state['mode']
             and verified.catalogue==att.catalogue_pin())
@@ -308,7 +308,7 @@ def activate_offer(store,b):
     from . import integration_control as control
     state=_current()
     verified=b['verified']
-    require(verified is not None and verified.event=='schedule'
+    require(verified is not None and att.managed_event(verified.event)
             and verified.main_sha==state['plan']['commit']
             and verified.scheduled_authority=='proposal' and state['mode']=='proposal'
             and b['offer'] is not None and b['catalogue']==state['plan']['catalogue'])
@@ -347,7 +347,7 @@ def check_delivery(store,rec,b):
         return
     state=_current()
     require(state['mode']=='deliver' and rec['operator_commission']==state['pin']
-            and b['verified'] is not None and b['verified'].event=='schedule'
+            and b['verified'] is not None and att.managed_event(b['verified'].event)
             and b['verified'].scheduled_authority=='deliver'
             and b['verified'].main_sha==state['plan']['commit']
             and b['catalogue']==state['plan']['catalogue'])

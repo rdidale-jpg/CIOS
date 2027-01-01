@@ -5,6 +5,7 @@ import subprocess
 import pytest
 from tools.research import groe_operator_commission_owner_evolution as operator
 from tools.research import groe_inventory_receipt_evolution as inventory
+from tools.research import groe_on_demand_owner_evolution as on_demand
 from tools.research import groe_renewable_portfolio_owner_evolution as renewable
 from tools.research import groe_li8_owner_evolution as li8
 
@@ -21,13 +22,13 @@ def test_exact_operator_successor():
     assert set(git('diff','--name-only',operator.BASE,operator.APPROVED_HEAD).decode().splitlines())==set(operator.CHANGES)|{operator.REGRESSION,operator.DOC}
     for path,digest in operator.PINS.items():
         assert sha256(reviewed(path)).hexdigest()==digest
-        assert inventory.predecessor(path,(ROOT/path).read_bytes())==reviewed(path)
+        assert inventory.predecessor(path,on_demand.predecessor(path,(ROOT/path).read_bytes()))==reviewed(path)
         if path in renewable.PINS:
             assert sha256(git('show',operator.BASE+':'+path)).hexdigest()==renewable.PINS[path]
         if path not in operator.CHANGES: assert digest==renewable.PINS[path]
     assert operator.native_predecessor(operator.APP_PATH,reviewed(operator.APP_PATH))==git('show',operator.BASE+':'+operator.APP_PATH)
     assert operator.REVIEWER==renewable.REVIEWER
-    assert li8.active_pins(ROOT)==inventory.PINS
+    assert li8.active_pins(ROOT)==on_demand.PINS
     li8.assert_exact_successor(ROOT)
 
 @pytest.fixture
