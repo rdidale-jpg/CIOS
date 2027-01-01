@@ -143,8 +143,8 @@ def test_dispatch_cannot_activate_and_changed_scope_holds(setup):
     assert snapshot()==before
 
 
-@pytest.mark.parametrize('portfolio',[False,True],ids=['aviation-only','aviation-then-six'])
-def test_real_aviation_original_through_reviewer_operator_append_and_next_cycle(setup,keyless,isolated,monkeypatch,portfolio):
+@pytest.mark.parametrize(('portfolio','batch'),[(False,False),(True,False),(True,True)],ids=['aviation-only','aviation-then-six','aviation-batch-then-six'])
+def test_real_aviation_original_through_reviewer_operator_append_and_next_cycle(setup,keyless,isolated,monkeypatch,portfolio,batch):
     """Optional immutable public input proof, isolated owner/Source decisions.
 
     Supply the four external inputs assembled from the reviewed data branch,
@@ -171,6 +171,7 @@ def test_real_aviation_original_through_reviewer_operator_append_and_next_cycle(
     assert blob(files['manifest.json'])=='5356f67c7c33262686d8833d0af068f76ed4d352'
     config=json.loads(files['catalogue.json'])
     policy,=config['policies']
+    if batch: policy['max_groups_per_cycle']=10
     # Isolated fixture target ID, not an assertion about production identity.
     entry={'policy':policy,'identity':baseline(isolated,policy)}
     entry['identity']['type']='industry'
@@ -307,3 +308,14 @@ def test_real_aviation_original_through_reviewer_operator_append_and_next_cycle(
         with store.transaction() as db:
             for pid in op._runtime['receipt']['specs']:
                 assert control._get(db,pid)['state']=='recurring'
+        if batch:
+            assert att.scheduled_mode()=='deliver'
+            rest=[g for g in groups if g.lane=='independent_review' and g not in (first,second)]
+            assert len(rest)==9
+            result=reviewer.run(rest,rows,config,mode=att.scheduled_mode(),
+                checkpoint='2ce0a803875bc8b45abbe7b05c2cc45625e30981',read_original=read,submit_reviewed=send)
+            assert result['outcomes']=={'promoted':9}
+            with store.transaction() as db:
+                rec=control._get(db,private['policy_id'])
+                assert rec['promoted']==11 and rec['mutations']==22
+                assert len(rec['cycle']['groups'])==10

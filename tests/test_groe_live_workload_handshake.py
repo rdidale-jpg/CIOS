@@ -93,6 +93,7 @@ def test_exact_additive_successor_and_reviewed_shared_reviewer_pin():
     from tools.research import groe_managed_activation_owner_evolution as managed
     from tools.research import groe_reviewer_isolation_owner_evolution as isolation
     from tools.research import groe_renewable_portfolio_owner_evolution as renewable
+    from tools.research import groe_operator_commission_owner_evolution as operator
     for p,h in evolution.COMPANIONS.items():
         assert sha256(check_output(["git","show",commissioning.PREDECESSOR+":"+p])).hexdigest()==h
         assert sha256(check_output(["git","show",commissioning.APPROVED_HEAD+":"+p])).hexdigest()==commissioning.PINS[p]
@@ -104,7 +105,8 @@ def test_exact_additive_successor_and_reviewed_shared_reviewer_pin():
         assert sha256(check_output(["git","show",managed.BASE+":"+p])).hexdigest()==industry.PINS[p]
         assert sha256(check_output(["git","show",isolation.BASE+":"+p])).hexdigest()==managed.PINS[p]
         assert sha256(check_output(["git","show",renewable.BASE+":"+p])).hexdigest()==isolation.PINS[p]
-        assert sha256(Path(p).read_bytes()).hexdigest()==renewable.PINS[p]
+        assert sha256(check_output(['git','show',operator.BASE+':'+p])).hexdigest()==renewable.PINS[p]
+        assert sha256(Path(p).read_bytes()).hexdigest()==operator.PINS[p]
     caller=check_output(["git","show",commissioning.PREDECESSOR+":.github/workflows/groe-li7-dispatch.yml"]).decode()
     assert caller.count("groe-li7-review.yml@"+hs.REVIEWER_SHA)==2
     current=Path(".github/workflows/groe-li7-dispatch.yml").read_text()
