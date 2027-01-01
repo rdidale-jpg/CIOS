@@ -1,0 +1,393 @@
+{
+  "schema": "groe-native-commission-inputs-v1",
+  "owner_instruction": "CIOS-841-8291540720",
+  "reviewer_sha": "00e6231dabba3e5092c90dc44f67c1f645bd6a73",
+  "source_authority_sha256": "7bf66615fb50e5a19df776e434878fe8aef7941c36003052eea00764756db307",
+  "source_preparation_commit": "0573cf4a94a55cbb70eff953602b82d412e2963e",
+  "catalogue_sha256": "a015590314929cdccadfc3fca1e2752703dc02003a4f6aeb951e2ccd9bc44c26",
+  "banking_data_commit": "876c4988b3e2d007db3b0cf712968dacd45aa99d",
+  "scope": "Initial six industry identity-only subjects; declared product perimeters, no claim of completeness, no relabelling existing native identity. Adjacent facts retain their own actual scopes.",
+  "identities": [
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-aviation",
+        "name": "UK Commercial Aviation",
+        "type": "industry",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+        "evidence_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Commercial Aviation"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-telecommunications",
+        "name": "UK Telecommunications",
+        "type": "industry",
+        "scope": "UK telecommunications connectivity market; network operators, service providers, infrastructure, regulatory and material enabling roles; adjacent media, sport or digital programmes only with explicit telecom relevance.",
+        "evidence_url": "https://www.orr.gov.uk/media/26170/download",
+        "evidence_sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Telecommunications",
+        "UK Telecommunications Industry Twin"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-energy",
+        "name": "UK Energy & Utilities",
+        "type": "industry",
+        "scope": "UK energy and utilities; energy supply, networks, utilities infrastructure, regulators and materially relevant enabling markets and programmes; preserve geography, asset class and distinct adjacent-sector reporting scope.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+        "evidence_sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Energy & Utilities"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-technology",
+        "name": "UK Technology",
+        "type": "industry",
+        "scope": "Eight overlapping role groups; SIC J is incomplete (hardware/manufacturing and professionalservices crossboundaries). Global issuer results never become UK market totals.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/PB_publication_tables.ods",
+        "evidence_sha256": "182df098b5c58e38cd95bbc56b4245e1c9e1f888c3cf154b1fa195439f639033"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Technology"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-central-government",
+        "name": "UK Central Government",
+        "type": "industry",
+        "scope": "UK central government; central departments, agencies and selected national delivery bodies materially shaping demand or delivery; other public bodies only through central programmes, routes or national platforms.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+        "evidence_sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "Central Government"
+      ]
+    },
+    {
+      "identity": {
+        "public_subject_id": "groe-industry-gb-banking",
+        "name": "UK Banking",
+        "type": "industry",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+        "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21"
+      },
+      "parent_public_subject_id": null,
+      "aliases": [
+        "UK Banking and wider Financial Services",
+        "UK Banking Industry Twin"
+      ]
+    }
+  ],
+  "subject_entries": [
+    {
+      "policy": {
+        "allowed_axes": [
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_liabilities_declared",
+            "liabilities declared on APD trader returns; published provisional; rounded to nearest million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_liabilities_declared",
+            "liabilities declared on APD trader returns; published; rounded to nearest million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_receipts",
+            "cash received into HMRC bank accounts; published provisional; rounded to nearest million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK Air Passenger Duty administered by HMRC; nationwide chargeable aircraft departures",
+            "air_passenger_duty_receipts",
+            "cash received into HMRC bank accounts; published; rounded to nearest million",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "confidence": 100,
+        "lane": "monetary",
+        "max_atoms": 1,
+        "max_groups_per_cycle": 10,
+        "proposal_group": "2c5be48859947f2d456b213b45bcd2ccc4a198c8018f2fef50c8306ef2082e7c",
+        "sector": "aviation",
+        "subject": "UK Commercial Aviation",
+        "valid_until": "2027-01-08T23:59:59Z",
+        "version": "li8-factual-append-only-v2"
+      },
+      "identity": {
+        "public_subject_id": "groe-industry-gb-aviation",
+        "name": "UK Commercial Aviation",
+        "type": "industry",
+        "scope": "Passenger/cargo airlines, airports, airspace, manufacturing/engine services, leasing/handling/distribution. Not whole SIC H and not a single UKissuer perimeter.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+        "evidence_sha256": "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8"
+      }
+    },
+    {
+      "policy": {
+        "sector": "telecommunications",
+        "subject": "UK Telecommunications",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "Network Rail; East Coast Digital enhancement scheme (ORR FY24 label)",
+            "rail_enhancement_programme_expenditure",
+            "Actual scheme expenditure, regulatory cash prices, not telecom-only",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Network Rail; East Coast Digital enhancement scheme (ORR FY24 label)",
+            "rail_enhancement_programme_expenditure",
+            "Actual cumulative CP6 scheme expenditure, regulatory cash prices; includes FY24",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 1,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "cdcafc73804e46a6fec89c1677a2e28328a3e20165482f2f065cc547d8f62b6f"
+      },
+      "identity": {
+        "public_subject_id": "groe-industry-gb-telecommunications",
+        "name": "UK Telecommunications",
+        "type": "industry",
+        "scope": "UK telecommunications connectivity market; network operators, service providers, infrastructure, regulatory and material enabling roles; adjacent media, sport or digital programmes only with explicit telecom relevance.",
+        "evidence_url": "https://www.orr.gov.uk/media/26170/download",
+        "evidence_sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684"
+      }
+    },
+    {
+      "policy": {
+        "sector": "energy",
+        "subject": "UK Energy & Utilities",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "England and Northern Ireland HMRC Landfill Tax; excludes devolved Scottish and Welsh taxes",
+            "landfill_tax_cash_receipts",
+            "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK HMRC Aggregates Levy as covered by March 2026 bulletin; pre-April-2026 observation period",
+            "aggregates_levy_cash_receipts",
+            "Cleared cash receipts during financial year, net of repayments, excluding VAT; nominal, rounded to nearest GBP million per bulletin methodology; March 2026 release",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 1,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "9cebec0baac56910932ce340cbe0d6d80706af0e8df0d8f96e1e4636ddd129c5"
+      },
+      "identity": {
+        "public_subject_id": "groe-industry-gb-energy",
+        "name": "UK Energy & Utilities",
+        "type": "industry",
+        "scope": "UK energy and utilities; energy supply, networks, utilities infrastructure, regulators and materially relevant enabling markets and programmes; preserve geography, asset class and distinct adjacent-sector reporting scope.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+        "evidence_sha256": "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7"
+      }
+    },
+    {
+      "policy": {
+        "sector": "technology",
+        "subject": "UK Technology",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "UK all-sector Patent Box fiscal comparator; not technology-sector totals",
+            "patent_box_tax_relief",
+            "Patent Box tax relief derived by HMRC from company corporation tax returns for accounting periods ending in financial year, nominal; published nearest GBP million; September 2026 release",
+            "actual",
+            "GBP"
+          ],
+          [
+            "UK all-sector Patent Box fiscal comparator; not technology-sector totals",
+            "patent_box_eligible_profits",
+            "Profits eligible for Patent Box relief from corporation tax returns for accounting periods ending in financial year, nominal, published nearest GBP million; September 2026 release",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 2,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "3792249a6f05a5f8751b6ba405a6683e0ca4ed6dc141ed26566b0cc229e6d145"
+      },
+      "identity": {
+        "public_subject_id": "groe-industry-gb-technology",
+        "name": "UK Technology",
+        "type": "industry",
+        "scope": "Eight overlapping role groups; SIC J is incomplete (hardware/manufacturing and professionalservices crossboundaries). Global issuer results never become UK market totals.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/PB_publication_tables.ods",
+        "evidence_sha256": "182df098b5c58e38cd95bbc56b4245e1c9e1f888c3cf154b1fa195439f639033"
+      }
+    },
+    {
+      "policy": {
+        "sector": "government",
+        "subject": "UK Central Government",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+            "net_cash_from_operating_activities",
+            "cash-flow statement; signed flow as printed; GBP000 converted to million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+            "net_cash_from_financing_activities",
+            "cash-flow statement; signed flow as printed; GBP000 converted to million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+            "grant_in_aid_from_sponsor",
+            "sponsor grant-in-aid credited to general reserve; financing not revenue; GBP000 converted to million",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 3,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "c818ab6dfaeabade3a5abe49c9089c1aa09717cead4e4aed923e2c19acffd345"
+      },
+      "identity": {
+        "public_subject_id": "groe-industry-gb-central-government",
+        "name": "UK Central Government",
+        "type": "industry",
+        "scope": "UK central government; central departments, agencies and selected national delivery bodies materially shaping demand or delivery; other public bodies only through central programmes, routes or national platforms.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+        "evidence_sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b"
+      }
+    },
+    {
+      "policy": {
+        "sector": "banking",
+        "subject": "UK Banking",
+        "lane": "monetary",
+        "version": "li8-factual-append-only-v2",
+        "allowed_axes": [
+          [
+            "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "bank_levy_receipts",
+            "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "actual",
+            "GBP"
+          ],
+          [
+            "United Kingdom; aggregate receipts of the Bank Levy and Bank Surcharge tax types",
+            "bank_surcharge_receipts",
+            "HMRC financial-year cash receipts by tax type, gross of company tax credits; published integer in £ million",
+            "actual",
+            "GBP"
+          ]
+        ],
+        "max_atoms": 2,
+        "confidence": 100,
+        "valid_until": "2027-01-08T23:59:59Z",
+        "max_groups_per_cycle": 10,
+        "proposal_group": "174b8f98d730111161cc9548fe824fab486c3d8cf8e36d3bc155f096b1a290d7"
+      },
+      "identity": {
+        "public_subject_id": "groe-industry-gb-banking",
+        "name": "UK Banking",
+        "type": "industry",
+        "scope": "Deposit-taking/credit/payment intermediation; excludes whole SIC K insurance/pensions/asset management and distinguishes UK-regulated entity from global Group.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+        "evidence_sha256": "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21"
+      }
+    }
+  ],
+  "perimeter_references": {
+    "aviation": {
+      "product_taxonomy": "cios/applications/flora/mundara_growth.py:INDUSTRY_KEYS",
+      "perimeter_review": "docs/flora-runtime/research-enrich-all-w2-685/Priority-Industry-Analyses.json",
+      "official_fact_source": [
+        "https://assets.publishing.service.gov.uk/media/6a8ead8e5a0c25165ae46501/2026_Jul_APD_Tables.ods",
+        "81750558575ce800ec9ce96c8be10b30cde64d03d8ebc54d6399235933aad1b8"
+      ]
+    },
+    "telecommunications": {
+      "product_taxonomy": "cios/applications/flora/mundara_growth.py:INDUSTRY_KEYS",
+      "perimeter_review": "docs/architecture/Executive-Experience-to-Twin-Object-Reconciliation.md; product scope and role composition, precise factual scopes remain separate",
+      "official_fact_source": [
+        "https://www.orr.gov.uk/media/26170/download",
+        "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684"
+      ]
+    },
+    "energy": {
+      "product_taxonomy": "cios/applications/flora/mundara_growth.py:INDUSTRY_KEYS",
+      "perimeter_review": "docs/architecture/Executive-Experience-to-Twin-Object-Reconciliation.md; product scope and role composition, precise factual scopes remain separate",
+      "official_fact_source": [
+        "https://assets.publishing.service.gov.uk/media/69ca4948b66990e31f67e8e3/2026_March_env_tabs_test.ods",
+        "e996ff3cd4d6c543ef1bd9d436f0f89f1210941600b4759fd4f2ab2cf2356ae7"
+      ]
+    },
+    "technology": {
+      "product_taxonomy": "cios/applications/flora/mundara_growth.py:INDUSTRY_KEYS",
+      "perimeter_review": "docs/flora-runtime/research-enrich-all-w2-685/Priority-Industry-Analyses.json",
+      "official_fact_source": [
+        "https://assets.publishing.service.gov.uk/media/6a9fc6ca6beb520655555639/PB_publication_tables.ods",
+        "182df098b5c58e38cd95bbc56b4245e1c9e1f888c3cf154b1fa195439f639033"
+      ]
+    },
+    "government": {
+      "product_taxonomy": "cios/applications/flora/mundara_growth.py:INDUSTRY_KEYS",
+      "perimeter_review": "enterprise-knowledge/UKCG_Industry_Twin_Completion_Segment.txt §1.1",
+      "official_fact_source": [
+        "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+        "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b"
+      ]
+    },
+    "banking": {
+      "product_taxonomy": "cios/applications/flora/mundara_growth.py:INDUSTRY_KEYS",
+      "perimeter_review": "docs/flora-runtime/research-enrich-all-w2-685/Priority-Industry-Analyses.json",
+      "official_fact_source": [
+        "https://assets.publishing.service.gov.uk/media/6aabc7c52f29b38884818639/corporation_tax_data_tables_2026.ods",
+        "d1a1ea0e9ae5c8e3045c99d5b1aad242b659d955d9569df4d202feac9b24aa21"
+      ]
+    }
+  }
+}
