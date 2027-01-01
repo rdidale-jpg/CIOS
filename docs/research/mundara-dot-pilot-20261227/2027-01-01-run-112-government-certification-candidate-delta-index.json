@@ -1,0 +1,4412 @@
+{
+  "run_index": 112,
+  "wave": 7,
+  "slot_local": "2027-01-01T20:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "research_start_main": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "publication_main_verified": "652b5470c7cd117a928e24c27e1ea4dc527e1292",
+  "exact_expected_parent": "9c162696c87dff29d152fe37353522d9715ba2b3",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "group_records": [
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY24-PROGRAMME",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Tables 7–12 pp14–18/PDF15–19 FY24 column and total-spend bullets; £million as displayed: programme 2136, direct 1098, ELM 806, animal 56, productivity 137, technical 40"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY26-PROGRAMME",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Tables 7–12 pp14–18/PDF15–19 FY26 column and total-spend bullets; £million as displayed: programme 2322, direct 265, ELM 1819, animal 77, productivity 114, technical 48"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY25-STABLE-PROGRAMME",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 pp14,16–17/PDF15,17–18 Tables 7,9,11 FY25 column/summary; £million direct 813, animal health 83, technical 40"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 3
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY25-ORIGINAL",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "Tables 2,4,6 pp14–15/PDF14–15 original FY25; £million programme 2604, ELM 1394, productivity 274, water 54, protected landscapes 49, innovation 29"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY25-REVISED",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex tables 8,10,12 pp14–18/PDF15–19 FY25 restated; £million programme 2614, ELM 1396, productivity 283, water 51, protected landscapes 54, innovation 38"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY24-ELM-DETAIL",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "revalidation_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Table 8 pp14–15/PDF15–16 FY24 Total Spend column (£million): agri-environment 687, SFI 30, landscape recovery 6, protected landscapes 27, pilots 16, advice 16"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 6
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY25-ELM-DETAIL",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Table 8 pp14–15/PDF15–16 FY25 Total Spend column (£million): agri-environment 906, SFI 305, landscape recovery 15, slurry 10, pilots 19"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 5
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY26-ELM-DETAIL",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Table 8 pp14–15/PDF15–16 FY26 Total Spend column (£million): agri-environment 887, SFI 738, landscape recovery 25, slurry 13, water 96, protected landscapes 22, pilots 3, advice 16"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 8
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY26-ANIMAL-DETAIL",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p12/PDF13 Table 3 Total Spend (£million) Animal Health & Welfare grants 22; Livestock Information Service 56"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 2
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY26-INNOVATION-DETAIL",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p12/PDF13 Table 4 Total Spend (£million) Farming Innovation Programme 43; Institute for Agriculture and Horticulture 1; Common Market Organisation Support 40"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "metrics": 3
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-FY26-WATER-FLOW",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp6–7/PDF7–8 Water management grants narrative; displayed £million: IDB Fund 46 and Somerset farmer flooding support 50"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-M05"
+      ],
+      "metrics": 2
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-F001",
+      "enterprise": "HM Revenue & Customs",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (083723-2025): .bids.statistics[0] (measure=bids, relatedLot=1, value=3, JSON integer); .awards[0] (id 083723-2025-CW104397-1, relatedLots=[1], status=active, sole entry); .contracts[0].awardID and .dateSigned=2025-12-16"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M07",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04"
+      ],
+      "metrics": 2
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2024-ACCRUAL",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "22.1 Statement of comprehensive net expenditure year ended 31 March 2024, current-year column (£000): staff 17,378, operational 8,056, total operating 25,434, revenue (6,784), net operating before financing 18,650"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 5
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2024-GIA",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "22.1 Statement of cash flows for year ended 31 March 2024, cash flows from financing activities, Grant-in-Aid from HM Treasury current year £000 18,125"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2024-FTE",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "19.2 Staff numbers and related costs (audited) table, total current-year Staff numbers row 158; note: average monthly FTE, permanent and FTA includes NEDs"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2025-ACCRUAL",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "22.1 Statement of comprehensive net expenditure year ended 31 March 2025, current-year column (£000): staff 18,482, operational 8,240, total operating 26,722, revenue (7,398), net operating before financing 19,324"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 5
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2025-GIA",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "22.1 Statement of cash flows for year ended 31 March 2025, cash flows from financing activities, Grant-in-Aid from HM Treasury current year £000 18,600"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2025-FTE",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "19.4 Staff numbers and related costs (audited) table, total current-year Staff numbers row 155; note: average monthly FTE, permanent and FTA includes NEDs"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2026-ACCRUAL",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Financial Statements Statement of comprehensive net expenditure year ended 31 March 2026, current-year column (£000): staff 18,976, operational 3,690, total operating 22,666, revenue (5,879), net operating expenditure 16,787"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 5
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2026-GIA",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Financial Statements Statement of cash flows for year ended 31 March 2026, cash flows from financing activities, Grant-in-Aid from HM Treasury current year £000 18,000"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 1
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-G-FY2026-FTE",
+      "enterprise": "UK Central Government",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Staff numbers and related costs (audited) Staff numbers and related costs (audited) table, total current-year Staff numbers row 158; note: average monthly FTE, permanent and FTA includes NEDs"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "metrics": 1
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "total_farming_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "2136"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "direct_payments_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "1098"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "environmental_land_management_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "806"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0].metrics[3]"
+      },
+      "metric": "animal_health_and_welfare_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "56"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0].metrics[4]"
+      },
+      "metric": "productivity_and_innovation_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "137"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[0].metrics[5]"
+      },
+      "metric": "technical_assistance_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "40"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "total_farming_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "2322"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1].metrics[1]"
+      },
+      "metric": "direct_payments_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "265"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1].metrics[2]"
+      },
+      "metric": "environmental_land_management_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "1819"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1].metrics[3]"
+      },
+      "metric": "animal_health_and_welfare_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "77"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1].metrics[4]"
+      },
+      "metric": "productivity_and_innovation_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "114"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[1].metrics[5]"
+      },
+      "metric": "technical_assistance_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "48"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "direct_payments_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "813"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[2].metrics[1]"
+      },
+      "metric": "animal_health_and_welfare_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "83"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[2].metrics[2]"
+      },
+      "metric": "technical_assistance_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "40"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "total_farming_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+      "unit": "GBP million",
+      "value": "2604"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3].metrics[1]"
+      },
+      "metric": "environmental_land_management_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+      "unit": "GBP million",
+      "value": "1394"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3].metrics[2]"
+      },
+      "metric": "productivity_and_innovation_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+      "unit": "GBP million",
+      "value": "274"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3].metrics[3]"
+      },
+      "metric": "water_management_grants_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+      "unit": "GBP million",
+      "value": "54"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3].metrics[4]"
+      },
+      "metric": "farming_in_protected_landscapes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+      "unit": "GBP million",
+      "value": "49"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[3].metrics[5]"
+      },
+      "metric": "farming_innovation_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+      "unit": "GBP million",
+      "value": "29"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-REVISED",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "total_farming_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+      "unit": "GBP million",
+      "value": "2614"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-REVISED",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4].metrics[1]"
+      },
+      "metric": "environmental_land_management_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+      "unit": "GBP million",
+      "value": "1396"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-REVISED",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4].metrics[2]"
+      },
+      "metric": "productivity_and_innovation_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+      "unit": "GBP million",
+      "value": "283"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-REVISED",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4].metrics[3]"
+      },
+      "metric": "water_management_grants_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+      "unit": "GBP million",
+      "value": "51"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-REVISED",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4].metrics[4]"
+      },
+      "metric": "farming_in_protected_landscapes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+      "unit": "GBP million",
+      "value": "54"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-REVISED",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[4].metrics[5]"
+      },
+      "metric": "farming_innovation_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+      "unit": "GBP million",
+      "value": "38"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "agri_environment_schemes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+      "unit": "GBP million",
+      "value": "687"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5].metrics[1]"
+      },
+      "metric": "sustainable_farming_incentive_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+      "unit": "GBP million",
+      "value": "30"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5].metrics[2]"
+      },
+      "metric": "landscape_recovery_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+      "unit": "GBP million",
+      "value": "6"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5].metrics[3]"
+      },
+      "metric": "farming_in_protected_landscapes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+      "unit": "GBP million",
+      "value": "27"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5].metrics[4]"
+      },
+      "metric": "pilots_tests_and_trials_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+      "unit": "GBP million",
+      "value": "16"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[5].metrics[5]"
+      },
+      "metric": "environmental_advice_and_facilitation_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+      "unit": "GBP million",
+      "value": "16"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "agri_environment_schemes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "906"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[6].metrics[1]"
+      },
+      "metric": "sustainable_farming_incentive_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "305"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[6].metrics[2]"
+      },
+      "metric": "landscape_recovery_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "15"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[6].metrics[3]"
+      },
+      "metric": "slurry_management_grants_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "10"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY25-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[6].metrics[4]"
+      },
+      "metric": "pilots_tests_and_trials_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "19"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[0]"
+      },
+      "metric": "agri_environment_schemes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "887"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[1]"
+      },
+      "metric": "sustainable_farming_incentive_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "738"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[2]"
+      },
+      "metric": "landscape_recovery_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "25"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[3]"
+      },
+      "metric": "slurry_management_grants_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "13"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[4]"
+      },
+      "metric": "water_management_grants_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "96"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[5]"
+      },
+      "metric": "farming_in_protected_landscapes_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "22"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[6]"
+      },
+      "metric": "pilots_tests_and_trials_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "3"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[7].metrics[7]"
+      },
+      "metric": "environmental_advice_and_facilitation_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "16"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ANIMAL-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[8].metrics[0]"
+      },
+      "metric": "animal_health_and_welfare_grants_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "22"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-ANIMAL-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[8].metrics[1]"
+      },
+      "metric": "livestock_information_service_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "56"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[9].metrics[0]"
+      },
+      "metric": "farming_innovation_programme_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "43"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[9].metrics[1]"
+      },
+      "metric": "institute_for_agriculture_and_horticulture_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "1"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[9].metrics[2]"
+      },
+      "metric": "common_market_organisation_support_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+      "unit": "GBP million",
+      "value": "40"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-WATER-FLOW",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[10].metrics[0]"
+      },
+      "metric": "internal_drainage_boards_fund_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual spend components of water management grants programme; rounded GBP million; not contract value",
+      "unit": "GBP million",
+      "value": "46"
+    },
+    {
+      "strand": "DEF",
+      "enterprise": "Department for Environment, Food and Rural Affairs",
+      "group_id": "R112-D-FY26-WATER-FLOW",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-observations.json",
+        "json_pointer": "$.records[10].metrics[1]"
+      },
+      "metric": "somerset_flood_support_spend",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported actual spend components of water management grants programme; rounded GBP million; not contract value",
+      "unit": "GBP million",
+      "value": "50"
+    },
+    {
+      "strand": "HMRC",
+      "enterprise": "HM Revenue & Customs",
+      "group_id": "R112-HMRC-F001",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "procurement_bids_received",
+      "scope": "HMRC Trader Support Service procurement CW104397, lot 1, award-notice published snapshot",
+      "period": "2025-12-17",
+      "basis": "Published award notice reports total bids received for lot 1 in bids statistics measure bids; snapshot of the procurement, not annual HMRC bids or award date",
+      "unit": "bids",
+      "value": "3"
+    },
+    {
+      "strand": "HMRC",
+      "enterprise": "HM Revenue & Customs",
+      "group_id": "R112-HMRC-F001",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "contract_awards",
+      "scope": "HMRC Trader Support Service procurement CW104397, lot 1, award-notice published snapshot",
+      "period": "2025-12-17",
+      "basis": "Count of award entries in the published 083723-2025 notice for lot 1, reported award entry status active and linked signed contract; publication-date snapshot, not decision-date or whole HMRC awards",
+      "unit": "contracts",
+      "value": "1"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "staff_costs",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "17.378"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[1]"
+      },
+      "metric": "operational_costs",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "8.056"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[2]"
+      },
+      "metric": "total_operating_expenditure",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "25.434"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[3]"
+      },
+      "metric": "revenue",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "-6.784"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[4]"
+      },
+      "metric": "net_operating_expenditure_before_financing",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "18.650"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-GIA",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[1].metrics[0]"
+      },
+      "metric": "grant_in_aid_from_hm_treasury",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Actual grant-in-aid cash financing from HM Treasury, original GBP thousands converted exactly to million; not revenue or accrual expense",
+      "unit": "GBP million",
+      "value": "18.125"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2024-FTE",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[2].metrics[0]"
+      },
+      "metric": "workforce_fte",
+      "scope": "UK Government Investments Limited audited staff statistics; includes permanent and fixed-term staff, inward secondees and non-executive board members",
+      "period": "2023-04-01/2024-03-31",
+      "basis": "Reported annual average monthly full-time equivalent; non-executive board members included; not year-end headcount",
+      "unit": "FTE",
+      "value": "158"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[0]"
+      },
+      "metric": "staff_costs",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "18.482"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[1]"
+      },
+      "metric": "operational_costs",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "8.240"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[2]"
+      },
+      "metric": "total_operating_expenditure",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "26.722"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[3]"
+      },
+      "metric": "revenue",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "-7.398"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[3].metrics[4]"
+      },
+      "metric": "net_operating_expenditure_before_financing",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "19.324"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-GIA",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[4].metrics[0]"
+      },
+      "metric": "grant_in_aid_from_hm_treasury",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Actual grant-in-aid cash financing from HM Treasury, original GBP thousands converted exactly to million; not revenue or accrual expense",
+      "unit": "GBP million",
+      "value": "18.600"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2025-FTE",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[5].metrics[0]"
+      },
+      "metric": "workforce_fte",
+      "scope": "UK Government Investments Limited audited staff statistics; includes permanent and fixed-term staff, inward secondees and non-executive board members",
+      "period": "2024-04-01/2025-03-31",
+      "basis": "Reported annual average monthly full-time equivalent; non-executive board members included; not year-end headcount",
+      "unit": "FTE",
+      "value": "155"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[0]"
+      },
+      "metric": "staff_costs",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "18.976"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[1]"
+      },
+      "metric": "operational_costs",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "3.690"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[2]"
+      },
+      "metric": "total_operating_expenditure",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "22.666"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[3]"
+      },
+      "metric": "revenue",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "-5.879"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-ACCRUAL",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[6].metrics[4]"
+      },
+      "metric": "net_operating_expenditure",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Statutory accrual accounts, income credit negative as displayed; original GBP thousands converted exactly to million",
+      "unit": "GBP million",
+      "value": "16.787"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-GIA",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[7].metrics[0]"
+      },
+      "metric": "grant_in_aid_from_hm_treasury",
+      "scope": "UK Government Investments Limited standalone statutory accounts; government corporate-finance and governance enabling role",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Actual grant-in-aid cash financing from HM Treasury, original GBP thousands converted exactly to million; not revenue or accrual expense",
+      "unit": "GBP million",
+      "value": "18.000"
+    },
+    {
+      "strand": "UKG",
+      "enterprise": "UK Central Government",
+      "group_id": "R112-UKG-G-FY2026-FTE",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-observations.json",
+        "json_pointer": "$.records[8].metrics[0]"
+      },
+      "metric": "workforce_fte",
+      "scope": "UK Government Investments Limited audited staff statistics; includes permanent and fixed-term staff, inward secondees and non-executive board members",
+      "period": "2025-04-01/2026-03-31",
+      "basis": "Reported annual average monthly full-time equivalent; non-executive board members included; not year-end headcount",
+      "unit": "FTE",
+      "value": "158"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-MANDATE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Agriculture Act 2020 s5 annual reporting duty on Secretary of State. Fourth/fifth statutory reports cover England agricultural transition since 2021 away from CAP land-based subsidies; legal remits and actual farming assistance distinct from whole Defra accounting group, devolved agricultural systems, and national output. Source describes other powers (legacy EU law, NERC Act, Flood and Water Management Act); no independent legal or canonical determination.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p6/PDF6 Introduction and policy context"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 Introduction and policy context; p13/PDF14 legal basis"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F04",
+        "R76-DEF-F22",
+        "R76-DEF-M01",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FUNDING-STRUCTURE",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Reported whole programme FY24 £2,136m, FY25 revised £2,614m, FY26 £2,322m. Direct support fell from £1,098m to £813m to £265m, ELM increased from £806m to revised £1,396m to £1,819m. Not a profitability or subsidy recipient revenue measure. FY25–26 whole programme £4,936m against £5bn government commitment (report states 99%); commitment is not actual, no target candidate. Published independently rounded components do not necessarily sum to total, e.g. FY26 £265m + £1,819m + £77m + £114m + £48m = £2,323m vs £2,322m. No invented reconciliation, retain original totals.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex Tables 7–12 pp14–18/PDF15–19; p10/PDF11 financial commentary"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY24-PROGRAMME",
+        "R112-D-FY25-STABLE-PROGRAMME",
+        "R112-D-FY25-REVISED",
+        "R112-D-FY26-PROGRAMME"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FY25-REVISIONS",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "FY26 reports year-end revisions to FY25: water management £54m→£51m; protected landscapes £49m→£54m; ELM total £1,394m→£1,396m; FIP £29m→£38m; productivity total £274m→£283m; farming total £2,604m→£2,614m. Keep historical and revised grouped candidates as revalidation. Revised components and original total need reporting reconciliation, not a new-period record. No analyst correction of legal split or totals.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "Tables 2,4,6 pp14–15/PDF14–15"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Tables 8,10,12 pp15,17–18/PDF16,18–19 notes and FY25 values"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FY25-ADVICE-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY25 advice original table says £18m; later Annex Table 8 prints £19m, and accompanying restatement note says reduction from £19m to £18m. Ambiguous current total component; no atomic row or implied correction. Obtain authoritative corrected table, verify exact revised amount and its impact on FY25 legal and category breakdown.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p14/PDF14 Table 2 Environmental advice and facilitation 18; p17/PDF17 Annex Table 8 FY25 18"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p15/PDF16 Annex Table 8 FY25 19 and note says 19→18"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FY26-LEGAL-SPLIT-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY26 narrative says £1,466m under Agriculture Act and £856m other powers of total £2,322m, but Table 6 prints £1,201m and £1,121m respectively. Difference exactly £265m opposite-signed, numerically matching Delinked Payments under Agriculture Act in Table 1; a causal explanation is not established. Hold entire statutory-power split; no choice of figure, no invented correction. FY25 original Table 6 £1,771m/£833m also historical only because revised total is £2,614m and revised split not disclosed. Independent publisher reconciliation needed.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p11/PDF12 financial commentary and Table 1; p13/PDF14 Table 6"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-DETAIL-CONFLICTS-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY26 Nature for Climate tree/biodiversity narrative £18m vs Table 2 £19m; FIF narrative £30m (£9m small, £21m large grants) vs Table 4 £31m. Scope or rounding could differ, not established. FY25 Livestock Information Service Table 3 £63m vs Annex Table 9 £60m; FY26 Annex comparative £63m. Keep contradictions in review path, no atomic value for affected rows, no invented adjustment. Top-level animal FY25 £83m and FY26 £77m remain original reported totals.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p6/PDF7 Nature for Climate narrative vs p11/PDF12 Table2; pp8–9/PDF9–10 FIF narrative vs p12/PDF13 Table4"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p14/PDF14 Table3; p18/PDF18 Annex Table9 FY25"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY25-STABLE-PROGRAMME",
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY26-INNOVATION-DETAIL",
+        "R112-D-FY26-ANIMAL-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FY24-RECLASS",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "FY25 report notes £13m reclassification of FY24 Catchment Sensitive Farming from agri-environment category into environmental advice/facilitation. FY26 Annex presents FY24 adjusted history. We have not obtained the prior pre-adjustment FY24 original; no reconstruction. Compare FY24 adjusted total/rows with compatible periods, preserve category-level break and confirm independent novelty before any correction.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p17/PDF17 Table 8 classification note"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp14–15/PDF15–16 Annex Table8 FY24"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY24-ELM-DETAIL",
+        "R112-D-FY24-PROGRAMME"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-PAYMENT-JOURNEY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "FY26 approximately 82,000 recipients (99.1% of eligible businesses) received Delinked Payments for 2025 scheme; prior scheme approximately 82,000 recipients (99.8%). These are rounded recipient counts not unique population trend or contractual customer count. By 31 March 2026, 30,801 CS revenue payments (98.2%) and 5,368 ES payments (98.8%) made; new CS Higher Tier launched Sept 2025, 1,855 pre-application respondents and 610 active applications. Six named standalone grant routes; popular Capital Grants offer opened 3 July and closed 1 Aug 2025. Do not treat payments as customers or application conversion.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp4–5/PDF5–6 Delinked Payments, CS, ES and Higher Tier"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p6/PDF6 Direct Payments, Lump Sum Exit Scheme"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04"
+      ],
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY26-ELM-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-SFI-LAND-OUTCOMES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "November 2025 snapshot 44,500 live SFI agreements (25,200 SFI23, 19,300 expanded), 35,600 farming businesses in SFI, 52,000 businesses in agri-environment schemes; 36% or 3.2m hectares actively managed under SFI plus 11% or 1m hectares covered by assessment/plans. Source reports 977,000 hectares arable without insecticides, 371,400 hectares low-input grassland, 168,600 km hedgerows protected/restored. Different populations/measure bases; no unique customer sum or causal, independently verified environmental improvement. 71% favourable farmer rating vs 2021 pilot is cited from Feb 2025; verify sample/denominator and survey report. Keep counts/area/percentages contextual unless independent exact structured vocabulary and comparable evidence established.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p5/PDF6 SFI agreements, coverage and outcome metrics"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F30",
+        "R76-DEF-M03",
+        "R76-DEF-M09",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-P04",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-ELM-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-LANDSCAPE-DELIVERY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Following two-year funded development, three Landscape Recovery projects entered implementation and three exited; other Round 1/2 plans continue assurance, Round 3 learning. FY26 slurry support £6m infrastructure to 73 livestock farmers and £7m equipment to over 600 farmers; grant recipients are beneficiaries not buyer/procurement awards. Protected Landscapes supports over 1,600 projects, 4,500+ farmers/land managers in and around 44 English Protected Landscapes; reported hedgerow/tree/pond/flood risk/path/wall/education outcomes but survey or audited outcome confirmation needed. No forecast or target as fact.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp5–7/PDF6–8 Landscape Recovery, slurry, Farming in Protected Landscapes"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F30",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-ELM-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-WATER-DELIVERY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "£46m paid to IDB Fund and £50m Somerset support; IDB Fund delivered 277 projects July 2024–March 2026 (multi-year), report attributes benefit to >450,000 ha and >307,000 homes/businesses, average asset life extension 27 years. Avoided future damages >£10bn estimated, NOT actual or atomic. Somerset Council will work with local partners (future role, not proof of award, beneficiary/payment or completion). No named underlying contracts, project census, individual counterparties or causal claims; independent outcome methodology needed.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp6–7/PDF7–8 water management grants narrative"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M13",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-WATER-FLOW",
+        "R112-D-FY26-ELM-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-DATA-TRANSFORMATION",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "FY25 described iPad app ready for pilot with Defra/APHA inspection users; FY26 LUIS 2.0 launched enabling future Bovine Electronic ID compliance, ministerial endorsement of low-frequency BEID standard; nearly 9,000 CPH cases resolved, records adjusted for close to 1m animals; validation prompts for markets. Central Animal Database Alpha proof-of-concept, potential cross-GB data-sharing scale not proven production operation. Animal health/welfare funding service adapted to claim multiple herds/flocks; rates increased with inflation. Architecture, security controls, hosting, access, processing agreements, vendor identity and actual deployment readback remain gaps.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p11/PDF11 Livestock Information Transformation; p13/PDF13 communications technology"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p8/PDF9 livestock traceability, BEID, CPH and CAD alpha"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F14",
+        "R76-DEF-F15",
+        "R76-DEF-F16",
+        "R76-DEF-F17",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M16",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-ANIMAL-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-INNOVATION-ROLE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Farming Investment Fund targets farmers, growers, foresters and contractors via equipment, automation, robotics, solar or water infrastructure grants; no suppliers named. FIP ADOPT fund opened with £20m made available, separately £12m planned competition budgets each precision breeding and low-emission research; not actual spending rows. TIAH and Agricultural Universities Council UK co-developed Farming Matters modules, TIAH moved LMS and CPD, scheduled grant end 31 March 2026; board options not contract/continuation evidence. Support hub service role only; application trials and dissemination not proof of achieved productivity gains.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp8–9/PDF9–10 Farming Investment Fund, Farming Innovation and TIAH"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F09",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F14",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M02",
+        "R76-DEF-M04",
+        "R76-DEF-M16",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P05",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-INNOVATION-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-NAMED-ROLES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Named official delivery/partner roles: Forestry Commission area team promotes tree grants and nursery expansion; CSF received 119 Environment Agency and two Forestry Commission referrals, 5,568 advisory engagements and 871 audits. APHA National Bee Unit delivers apiculture (£0.3m as described); school milk supports 135 claimants/11,095 England schools (£1.9m); producer organisations receive £38m and legacy scheme ends FY26. Named Somerset Council future delivery partner and AUC UK learning collaboration; no supplier/customer completeness, procurement/contract lifecycle, spend allocation by firm or specific named legal customer. Verify current actors, accountability and overlap with agency-specific research before linking.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp6–10/PDF7–11 NCF, IDB/Somerset, CSF, TIAH, apiculture, school milk and producer organisations"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F13",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-F26",
+        "R76-DEF-F29",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M20",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P04",
+        "R76-DEF-P05"
+      ],
+      "group_ids": [
+        "R112-D-FY26-WATER-FLOW",
+        "R112-D-FY26-INNOVATION-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FORCES-AND-EVIDENCE",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Observed policy transition CAP to domestic powers, scheme lifecycle and reporting dates; FY25 hedgerow regulation effective 23 May 2024 and work on Farming 2050 roadmap; FY26 capital grant claims and agreement change-of-circumstance are stated underspend reasons. Plausible analytical force is agricultural subsidy design shifting toward environmental outcomes, but effects on producer profitability, labour, output, nature or distribution need measured counterevidence and peer review; no PESTLE/SWOT score, market opportunity or intent. Scheme closure/expiration, budget commitment and estimates are separate from actual results.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp4–12/PDF5–13 policy context, delivery, scheme end and financial commentary"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "pp6,13/PDF6,13 policy context, hedgerow regulation and roadmap"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F09",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M06",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-P04",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-REVISED"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-INDUSTRY-PARTITION",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "Separate central-government programme fiscal flows from land-manager and farm production activity. Direct payment, grants, delivery administration, legacy powers and environmental recovery mechanisms are distinct role/transfer categories, not exclusive SICs, GDP/GVA or UK-wide sector output. Do not add programme outturn to Defra Group or RPA cash payment marginal totals, or allocate beneficiary turnover, or extrapolate to Scotland/Wales/NI. Independent economic crosswalk needs programme ledger reconciliation, delivery partner census, transfer/subsidy versus government consumption basis, geographic and overlap controls, official statistical sector/category mapping. ONS query-bearing workbook remains held and untouched.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 England policy remit; p11/PDF12 expenditure; Annex 1 tables 7–12 pp14–18/PDF15–19"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F08",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P04"
+      ],
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-REVISED",
+        "R112-D-FY24-PROGRAMME"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-NATIVE-DESIGN",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Landscape: England programme reporting boundary, state funding→scheme→farm/land-manager beneficiaries with delivery partner roles; separate departmental group and national economic view. Inside: three annual reported totals plus direct/ELM shifts in aligned bars, explicit FY25 revised marker and original vs revised inset; independently rounded totals not stacked components; legal split HELD, no pie. Dated operational milestones and LUIS 2.0 workflow; distinguish policy delivery from latent outcomes, proposed/estimated vs actual. Forces: evidence-labelled transition, funding uptake uncertainty, scheme lifecycle, and demand/pressure as analysis only. Drill from each mark to exact scope, period, source SHA/URI, row/column, rounding and exception, independent source and served checks. No current UI mutation.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp4–13/PDF5–14 statutory remit, service and amounts; Annex Tables 7–12 pp14–18/PDF15–19"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "pp14–15/PDF14–15 FY25 original totals"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F04",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F14",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-F23",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY24-PROGRAMME",
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED",
+        "R112-D-FY26-PROGRAMME"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-LATEST-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY26 latest captured annual statutory report plus FY25 original/revised and FY24 comparison. No compatible FY27 interim financial assistance report or accepted current assessment readback obtained in this run; absence is blocker not non-applicability or complete evidence. Verify current statutory source correction notices and actual later interim/reconciliation; workforce, accountability, full service and supplier/contract coverage remain incomplete. Continue gap-led research, no certificate inferred.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 report period and p10/PDF11 financial commentary"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F07",
+        "R76-DEF-F09",
+        "R76-DEF-F13",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-AUTHORITY-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact R106 previous matrix and current retained comparator used for planning; no verified eligible Source reuse. Held prior AOSS and Defra ARA source controls preserved; ONS query workbook not accessed. MMO26/25 and APHA26 prior exact/url matches not fetched; two non-overlapping historical MMO24/APHA24 originals only inspected in source discovery, not retained as candidate scope and no further work here. No independent approval, Source grant, canonical entity change, model/served changes, release, merge, deploy, schedule or certification. Prior register scope and current independent assessment unavailable beyond exact repository pointers.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C001",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "HMRC TSS is a public, free-to-user support service for goods moving between Great Britain and Northern Ireland, linked to Windsor Framework compliance. Roles include micro to large traders, import/export businesses, customs intermediaries and carriers, contact centre support. GDS characterises service as covering most GB-to-NI freight and a lesser reverse-direction share, without numeric denominator. This is a departmental subfunction, not a legal subsidiary or UK-wide customs coverage.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Service description; Service users"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Service description; Service users"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Who can use this service; What you can use the Trader Support Service to do"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F02",
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-P01",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C002",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "EORI eligibility (XI, GB, or EU issued) and public trader registration role. Service supports declarations and declaration assistance, duty balance/payment, organisation details, customs authorisations, representation permissions and organisation user roles. Registration guidance revised 3 Dec 2026 removes requirement to supply parent organisation EORI. No private customer or user-level data captured.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Who can register; What you’ll need; Next steps"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Who can use this service; What you can use the Trader Support Service to do"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C003",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Exact procurement buyer HM Revenue & Customs (FTS identifier GB-FTS-140123) and award supplier Netcompany UK Limited (Companies House identifier GB-COH-08568559), named provider role only pending canonical binding. Procurement id CW104397; award/contract id 083723-2025-CW104397-1, linked contract signed 16 Dec 2025. Active recorded at 17 Dec publication, not current actual state. The award allows subcontracting (hasSubcontracting=true), but no subcontractor identity or allocation established.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).buyer; .awards[0].suppliers[0]; .contracts[0]"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F01",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M07",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C004",
+      "classification": "context",
+      "kind": "context",
+      "text": "Contract recorded GBP 245,186,136 (GBP million 245.186136, original JSON integer, GBP). Initial tender value in 17 Feb 2025 release GBP 370,000,000 (GBP million 370); this is not a spend result or comparable awarded value. Neither source establishes realized payment, current committed value, VAT basis, lifetime resource cost or savings. Retain native amounts as context, not financial statements or monetary interval facts.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).contracts[0].value.amount and .currency; $.records[0].releases[1] (id 005479-2025).tender.value"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F26",
+        "R76-HMRC-F31",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C005",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD contract lifecycle and options reconciliation: award and contract in December 2025 notice are active but same release lot 1 says cancelled and hasOptions=false (initial tender same flag). September 2026 HMRC narrative describes a five-year Netcompany contract and two potential one-year extensions. Seek exact rectification/amendment and signed terms, confirm if those flags are publication artifacts or legally material. No current award state, actual extension, effective option date or savings inferred. Counts in F001 are bounded to notice entries and original bids statistic, not an assertion of active portfolio or legal lifecycle.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).tender.lots[0].status and .hasOptions; .awards[0].status; .contracts[0].status; $.records[0].releases[1].tender.lots[0].hasOptions"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F26",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C006",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "HMRC 22 Sep 2026 names Gill Evans as Director of Customs Services and Operations for the migration announcement (role at disclosure; current leadership and contracting ownership not established). HMRC identifies incumbent Fujitsu-led consortium with Fujitsu as main provider since 2020 and new provider Netcompany. Supplier transition evidence, no legal identity assumption for Fujitsu consortium or subcontractor names.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Date, lead and Further Information; quoted role attribution"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F22",
+        "R76-HMRC-F29",
+        "R76-HMRC-F30",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C007",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "GDS service assessment dated 23 Apr 2026 (published 29 May) overall Alpha Amber; points 1,2,4,5 amber: incomplete insight into contact-centre-reliant users due third-party contractual access constraints, limited consideration of alternatives/user journeys, clarity and accessibility testing gaps. It permitted private beta conditionally. 28 Aug 2026 alpha assessment (published 12 Oct) overall Green, all 14 points Green. Comparison shows documented alpha-stage assessment change, not proof of accessibility, beta/live acceptance, realized KPI, or independent CIOS certification.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Result; decisions 1, 2, 4, 5 and Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Date; Result; decisions 1–14"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M06",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C008",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Public GDS reports describe new TSS using configurable COTS platform ERMIS with bespoke frontend, performance analytics and user research to inform iteration. Intended improvements to accuracy, accessibility, usability, changing regulations and reduced contact-centre strain are objectives, not measured outcomes. No inferred vendor of ERMIS beyond source, application dependencies, private topology or model inventory. GOV.UK One Login integration was recommended; actual go-live not established.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Problem to be solved; Things the service team has done well"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Problem to be solved; Things the service team has done well; points 3, 10–13"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F14",
+        "R76-HMRC-F16",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M16",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C009",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Public alpha review reports multidisciplinary skills and specialist expertise within HMRC and external bodies; no named individual workforce allocation or FTE. GDS recommendations on privacy, security assessment, reliability and service measurement remain distinct from completion. HMRC reports GOV.UK-hosted platform, not actual infrastructure, underlying host/provider, cloud estate or security control readback; omit security implementation details.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Things the service team has done well; decisions 6–11, 14"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "HMRC programme description"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C010",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Dated migration: HMRC Sep announcement proposed new-movement switch 20 Oct; registration guidance update dated 22 Oct confirms requirement for new movements from 20 Oct and legacy handling for pre-switch movements. 30 Nov updates to registration and declaration guides report outgoing service closed and all movements to be completed using the new service. Exact closure instant, transaction success, actual complete migration and post-transition incident/availability readback not disclosed.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Announcement 22 September; enrolment and private beta paragraphs"
+        },
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Updates 22 October and 30 November 2026"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Update 30 November 2026"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F30",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C011",
+      "classification": "context",
+      "kind": "context",
+      "text": "22 Sep HMRC release says more than 66,000 registered businesses were contacted and hundreds of successful declarations occurred during private beta begun July. Lower-bound and imprecise claims; not customer_count, exact declaration_count, retention, actual migration fraction or service-volume denominator; 5–30 minute account-update indication not measured average or sustained productivity. Preserve original scope without forcing atomic predicate.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "66,000 business contact, beta and profile update paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F30",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M19",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C012",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Remaining economic/KPI gap: latest interim and three comparable annual periods of actual TSS spending, supplier invoice/payment evidence, resource and unit costs, declarations and service-channel outcomes, complaints, accessibility, volumes and staff. Contract amount, lower-bound business contact, and GDS assessment do not meet annual or performance evidence. Existing whole-HMRC and prior WMBC/SDIL reconciliations remain unchanged.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Announcement and Further Information"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).contracts[0].value"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C013",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No independent current live service, operational SLA/readback, privacy/hosting assurance, full inventory, permissioned data provenance, named subcontractor, actual handover/exit plan, production change validation or CIOS independent requirement-level assessment available. The public alpha Green cannot switch to maintenance mode or award certification.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Decision 1; Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Decisions 9–14"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C014",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Alternate exact FTS release package /api/1.0/ocdsReleasePackages/083723-2025 returned HTTP 200 twice with different SHA-256; exclude T12. FTS notice/PDF and Contracts Finder routes returned access failures, redirect or wrong endpoint; preserve as held metadata, never claim exact revision. The separately published stable record-package URL T13 matched twice and is the sole procurement source used.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.publisher; $.license; records release chain"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M13",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C015",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Customs declarants/declaration volumes FY2025 landing/table and separate commentary/methodology had prior exact held or retained hits, R52/R100 entries. No recapture/recount included. Landing was reached on reconnaissance before overlap check; no values extracted or evidence relied upon. Reconcile prior eligible operation/purpose and actual metrics independently; ONS query-bearing workbook remains held.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C016",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Interpretation: dependency on supplier handover and insight into contact-centre user needs is a plausible material risk mechanism supported by documented alpha observations, not an evidenced current deficiency, supplier-power score, causal realized benefit or commercial opportunity. A different supplier and Green alpha review do not prove supplier exit and knowledge transfer complete.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Decision 1 and Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Decision 1 and ongoing advice"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information and migration"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F24",
+        "R76-HMRC-F26",
+        "R76-HMRC-F29",
+        "R76-HMRC-M04",
+        "R76-HMRC-M06",
+        "R76-HMRC-M07",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C017",
+      "classification": "hypothesis",
+      "kind": "hypothesis",
+      "text": "Testable hypothesis (not result): if the redesigned journey reduces avoidable assisted service while maintaining access and declaration accuracy, assisted-contact rates per eligible movement may decline without deterioration in acceptance/correction rates. Need comparable baseline/after denominators, accessibility, case mix, staffing and independently reported benefits. No metric invented or target set.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Problem to be solved; point 10"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Migration and beta paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F09",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-M03",
+        "R76-HMRC-M13",
+        "R76-HMRC-M14",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C018",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "Central Government industry Twin service/value-chain candidate: HMRC statutory administrative role, supplier outsourced platform support, traders and logistics actors as beneficiaries/participants. Tax duties are administered trust receipts, not HMRC output; contract recorded value is not supplier UK GVA or government annual intermediate consumption; no cross-sector addition or SIC classification inferred. Role edges non-exhaustive, named suppliers separate from public body identity.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Free-to-use service and duty payment functions"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).buyer; .awards[0].suppliers; .contracts[0].value"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F23",
+        "R76-HMRC-F24",
+        "R76-HMRC-F29",
+        "R76-HMRC-M02",
+        "R76-HMRC-M05",
+        "R76-HMRC-M06",
+        "R76-HMRC-M08",
+        "R76-HMRC-M09",
+        "R76-HMRC-P01",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C019",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Proposed Inside/Forces native view: non-weighted dated supplier transition and assurance timeline — award notice, Apr Amber, Aug Green (alpha labels), Sep announcement, Oct rule confirmed, Nov closure reported. Different encoding for intended vs reported actual, source drill-down and open option/current-state exception. No unlabeled maturity score, market-size chart or assumed benefits realization.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Assessment date and result"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Assessment date and result"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Migration announcement"
+        },
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Updates"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Updates"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).date; .contracts[0].dateSigned; .awards[0]; .bids.statistics[0]"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F14",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F30",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M19",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C020",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Proposed Inside/Evidence service-flow explanation: roles trader/intermediary/carrier → TSS digital/contact-centre channel → declaration and duty/payment functions → HMRC customs role; provider edge to Netcompany as named but independently unbound, historical Fujitsu consortium separate. No infrastructure topology, personal records, customer names or unverified data permissions. Offer accessible textual explanation and drill-down.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Who can register; What you need"
+        },
+        {
+          "source_id": "R112-HMRC-T08",
+          "location": "Who can use this service; service functions"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Service users; technology description"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F08",
+        "R76-HMRC-F10",
+        "R76-HMRC-F11",
+        "R76-HMRC-F12",
+        "R76-HMRC-F14",
+        "R76-HMRC-F18",
+        "R76-HMRC-F29",
+        "R76-HMRC-M01",
+        "R76-HMRC-M02",
+        "R76-HMRC-M03",
+        "R76-HMRC-M04",
+        "R76-HMRC-M20",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C021",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent reviewer actions: recapture six exact revisions and verify licence, purpose, audience, operation and current lifecycle; check binding to existing HMRC scope and supplier named identifiers, count nature/lot and canonical novelty; reconcile cancelled-lot/active-award/options discrepancy using current procurement variation notices and official contract; seek actual cost/payment, three annual/most recent interim service cohorts and outcomes, named accountability, data permission, security and current model/served assessment. Keep earlier requirements open and no integration activation.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).tender.lots[0]; .awards[0]; .contracts[0]"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Points 9–14"
+        },
+        {
+          "source_id": "R112-HMRC-T07",
+          "location": "Guidance revision"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F13",
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-F31",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05",
+        "R76-HMRC-P07"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C022",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Competitive/strategic analytical obligations remain unresolved: three bids from one procurement and supplier selection cannot establish market share, rivalry score, supplier concentration, strategic options, AI-native entrants, substitution or advantage. Independent applicability and material population decisions remain open; no unsupported commercial opportunity, buyer intent or readiness score.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R76-HMRC-F07",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F27",
+        "R76-HMRC-F28",
+        "R76-HMRC-M07",
+        "R76-HMRC-M08",
+        "R76-HMRC-M10",
+        "R76-HMRC-M11",
+        "R76-HMRC-M12",
+        "R76-HMRC-M15",
+        "R76-HMRC-M16",
+        "R76-HMRC-M17",
+        "R76-HMRC-M18",
+        "R76-HMRC-P01",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-REMIT",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Framework identifies UKGI as a central government organisation for institutional classification, Cabinet Office NDPB, incorporated company limited by shares; HM Treasury sole shareholder. It acts for sponsor departments in shareholder representation, corporate finance, significant transactions and contingent liabilities advice, rather than itself owning or consolidating the portfolio assets. UKGI FY26 reports corporate governance, corporate finance and FInTAG objectives (transactions capability folded into corporate finance), not an official SIC mapping or CIOS scope approval.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "Printed pp6–7 §§2–4; pp10–19 §§6–22"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Overview / Our mission and objectives; Directors’ report and governance statement"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-FINANCE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Standalone accrual cost and internal fee recovery: FY24/25/26 gross operating expense £25.434m/26.722m/22.666m, revenue credits £6.784m/7.398m/5.879m; net operating expense before financing FY24 £18.650m, FY25 £19.324m, FY26 final net operating expense £16.787m; FY24 final statutory expense £18.651m including £0.001m finance expense. Note 5 positive revenue composition (£m in FY24/FY25/FY26): staff recovery 0.229/0.534/0.265; other department revenue 5.175/5.994/5.610; other recharges 1.380/0.870/0.004. Grant-in-aid cash financing £18.125m/18.600m/18.000m is separate, not operating revenue. Internal transactions not independent additive public expenditure or GVA.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "§22.1 Statement of comprehensive net expenditure; §23.5 Revenue"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§22.1 Statement of comprehensive net expenditure; §23.5 Revenue"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Financial Statements and Note 5 Revenue"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": [
+        "R112-UKG-G-FY2024-ACCRUAL",
+        "R112-UKG-G-FY2025-ACCRUAL",
+        "R112-UKG-G-FY2026-ACCRUAL",
+        "R112-UKG-G-FY2024-GIA",
+        "R112-UKG-G-FY2025-GIA",
+        "R112-UKG-G-FY2026-GIA"
+      ]
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-WORKFORCE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "FY24/FY25/FY26 annual-average FTE 158/155/158, of which 142/137/146 permanent and fixed-term (including non-executive directors), and 16/18/12 inward secondees. FY26 31 March separate people table reports 152 staff plus 11 non-executive board members (163 total); not mixed with annual FTE. Do not infer whole portfolio staff, unique public-sector employment, pay or productivity.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "§19.2 staff table and FTE note"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§19.4 staff table and FTE note"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Staff numbers and related costs (audited), average FTE note; diversity table 31 March 2026"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": [
+        "R112-UKG-G-FY2024-FTE",
+        "R112-UKG-G-FY2025-FTE",
+        "R112-UKG-G-FY2026-FTE"
+      ]
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-PORTFOLIO",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKGI reported acting as shareholder representative for 24 organisations on behalf of eight departments at 31 March 2026. Population ranges from ministerial departments to private companies (not 24 statutory public bodies); reported portfolio aggregates exceed 126,000 people and £261bn assets, with around £32bn gross income. These are portfolio estimates, not UKGI balance sheet or legal consolidation, not UK GVA or comparable to a financial investment portfolio. No atomic predicate for mixed organisational count or approximate totals.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance, shareholder representation as at 31 March 2026 and Developments across portfolio"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-NEIGHBOURS",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKGI reports mandate on NatWest ended May 2025 following government’s final sale, and Octric mandate ended December 2025; DfT Operator Limited NED supplied in FY26; support to departments establishing Great British Energy, National Housing Bank and Great British Railways. Distinct policy sponsors and boards remain accountable. Prior NESO framework D12-GOV-NES02 (UKGI shareholder rep, DESNZ sponsor, Ofgem regulator) and R88-UKG-C03 GIAA internal audit client relationship preserved as contextual pointers, not reissued or duplicate eligible claims. No mandate continuation, company sale price, named new contract or ownership inference.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance / Developments across portfolio, Chair’s foreword and governance hub; Corporate Finance / Case study NatWest"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-ACCOUNTABILITY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Board and CEO/accounting officer accountable within HM Treasury shareholder and policy-sponsorship roles; reserved matters include key appointments and approvals, framework describes delegated spending and procurement. FY26 Charles Donald resigned and Harry Hampson appointed 29 January 2026; Vindi Banga chaired during FY26. UKGI reports Leeds office opened February 2026 and governance hub transition, specialism team supporting shareholder NEDs. No independent current role-holders or measured hub outcomes proven.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "Printed pp10–19 §§6–22; pp22–24 §§24–28"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Directors’ report / Governance statement, Board members table, chair foreword; Corporate Governance Hub"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-FINANCIAL-RISK",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "FInTAG analysts and advisers support departments and ALBs with pricing and structuring guarantees, contingent liabilities, loans and equity. FY26 report describes more than £15bn contingent-liability exposures across 59 proposals and 19 further unlimited-exposure proposals, not actual cash or liability provision. 88% departmental respondent positive feedback, denominator/count not provided here. First Financial Investment Report at Budget 2025 assessed £203bn loans/equity portfolio; scope differs from FY26 GAD summary below. No model score, risk value, unlimited exposure aggregation or invented outcome.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "FInTAG / financial assets and liabilities; supporting departments to develop contingent liability proposals; oversight of contingent liabilities and financial transactions"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-GAD-LINK",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "GAD 22 December 2026 states actuarial secondments assisted UKGI report. It describes a government financial investment portfolio worth £51.9bn at 31 March 2026 excluding student loans, 54% loans/46% equity, £6.6bn new commitments over the year substantially offset by repayments, sales and valuation changes; £0.3bn growth. This is secondary official summary, not the original report table; retain context only. Not comparable with £203bn inaugural portfolio without full inclusion reconciliation, not actual UKGI assets, revenue, realized profit or UK GVA.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-gad",
+          "location": "Main body Financial Investment Report 2026 and portfolio growth; GAD secondments"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "FInTAG / monitoring and reporting financial transactions"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-TECH",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Reported project/portfolio risk monitoring process and internal staffing, finance, IT, data protection and management risks, escalation to HM Treasury; FInTAG multidisciplinary credit risk, actuarial, data and policy expertise. No current technology supplier/system inventory, contract or independently measured mitigation. Specific audit fee payable to NAO FY26 £70k plus VAT (note 4); statutory assurance relationship, not general supplier award.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "How We Manage Our Risk / internal operational and strategic risks; governance and FInTAG"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-ACCOUNTING-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY25 original HTML professional-services row has punctuation 5.741 under £000; FY26 comparative prints 5,741. Do not convert or silently correct first revision; retain as revalidation/clarification path, independent original and comparative reconciliation needed. Gross operating expense headline is clear. No unsupported extrapolation of FY26 operational decrease or supplier change.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§23.4 Note 4 Operational Costs current-year professional services prints 5.741 in £000"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Note 4 Operational Costs comparative FY25 prints 5,741; current 520, £000"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-POPULATION-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Independent current assessment unavailable. Exact current full portfolio-by-sponsor census, counterparties and geography/industry overlap, latest applicable FY27 actuals, FInTAG source report and methodology (including inclusion/exclusion student loans), devolved scope, actual UK economic contribution, role-level expenditure consolidation and supplier contract scope remain unresolved. No full Twin or model/readback evidence.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance portfolio estimates, FInTAG, going concern"
+        },
+        {
+          "source_id": "R112-UKG-S-gad",
+          "location": "GAD summary of Financial Investment Report 2026 excluding student loans"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-ANALYSIS",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "UKGI is a shared specialised advisory and shareholder-control node, distinct from operating delivery and financial asset ownership. Interdepartmental recharges require elimination if central government expenses aggregated; portfolio totals span sectors and cannot be summed beside individual twins. Financial commitments and exposures are risk and stock/flow concepts, not procurement pipeline, GVA or guaranteed future expenditure. Target actual accountability and scope links before using any commercial or forces model.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Overview; Corporate Governance, Corporate Finance, FInTAG; Note 5 Revenue"
+        },
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "Printed pp6–7 and pp10–19"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": [
+        "R112-UKG-G-FY2024-ACCRUAL",
+        "R112-UKG-G-FY2025-ACCRUAL",
+        "R112-UKG-G-FY2026-ACCRUAL",
+        "R112-UKG-G-FY2024-GIA",
+        "R112-UKG-G-FY2025-GIA",
+        "R112-UKG-G-FY2026-GIA",
+        "R112-UKG-G-FY2024-FTE",
+        "R112-UKG-G-FY2025-FTE",
+        "R112-UKG-G-FY2026-FTE"
+      ]
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-PRESENTATION",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Candidate Landscape: distinguish central finance policy/owner, external operators/asset holders and UKGI representative roles, with scope-specific dated edges. Inside: standalone gross expense/revenue credit/net expense bridge and distinct grant-in-aid financing, plus FTE annual-average chart. Forces: dated mandate ending, CEO transition, governance hub and FInTAG oversight, not inferred benefit or buyer intent. Display original title/locator, actual period and caveats, hold professional services conflict; no mosaic area or aggregated portfolio metric.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Financial statements, staff costs and numbers, Corporate Governance and FInTAG"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§22.1 statements"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "§22.1 statements"
+        },
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "§§2–4, 6–22"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": [
+        "R112-UKG-G-FY2024-ACCRUAL",
+        "R112-UKG-G-FY2025-ACCRUAL",
+        "R112-UKG-G-FY2026-ACCRUAL",
+        "R112-UKG-G-FY2024-GIA",
+        "R112-UKG-G-FY2025-GIA",
+        "R112-UKG-G-FY2026-GIA",
+        "R112-UKG-G-FY2024-FTE",
+        "R112-UKG-G-FY2025-FTE",
+        "R112-UKG-G-FY2026-FTE"
+      ]
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independently verify exact Source owner operation, purpose/audience, original and novelty, entity/role binding; compare current annual/interim originals; establish complete role-by-sponsor census and financial investment report primary source, accounting eliminations, actual controls/outcomes/supplier relationships; preserve R106 archival role, R100 recruitment and earlier GIAA/GAD. Independent model, served view and current accepted certification remain open.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FY25-ADVICE-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY25 advice original table says £18m; later Annex Table 8 prints £19m, and accompanying restatement note says reduction from £19m to £18m. Ambiguous current total component; no atomic row or implied correction. Obtain authoritative corrected table, verify exact revised amount and its impact on FY25 legal and category breakdown.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p14/PDF14 Table 2 Environmental advice and facilitation 18; p17/PDF17 Annex Table 8 FY25 18"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p15/PDF16 Annex Table 8 FY25 19 and note says 19→18"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-FY26-LEGAL-SPLIT-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY26 narrative says £1,466m under Agriculture Act and £856m other powers of total £2,322m, but Table 6 prints £1,201m and £1,121m respectively. Difference exactly £265m opposite-signed, numerically matching Delinked Payments under Agriculture Act in Table 1; a causal explanation is not established. Hold entire statutory-power split; no choice of figure, no invented correction. FY25 original Table 6 £1,771m/£833m also historical only because revised total is £2,614m and revised split not disclosed. Independent publisher reconciliation needed.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p11/PDF12 financial commentary and Table 1; p13/PDF14 Table 6"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-DETAIL-CONFLICTS-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY26 Nature for Climate tree/biodiversity narrative £18m vs Table 2 £19m; FIF narrative £30m (£9m small, £21m large grants) vs Table 4 £31m. Scope or rounding could differ, not established. FY25 Livestock Information Service Table 3 £63m vs Annex Table 9 £60m; FY26 Annex comparative £63m. Keep contradictions in review path, no atomic value for affected rows, no invented adjustment. Top-level animal FY25 £83m and FY26 £77m remain original reported totals.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p6/PDF7 Nature for Climate narrative vs p11/PDF12 Table2; pp8–9/PDF9–10 FIF narrative vs p12/PDF13 Table4"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p14/PDF14 Table3; p18/PDF18 Annex Table9 FY25"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "group_ids": [
+        "R112-D-FY25-STABLE-PROGRAMME",
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY26-INNOVATION-DETAIL",
+        "R112-D-FY26-ANIMAL-DETAIL"
+      ]
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-LATEST-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY26 latest captured annual statutory report plus FY25 original/revised and FY24 comparison. No compatible FY27 interim financial assistance report or accepted current assessment readback obtained in this run; absence is blocker not non-applicability or complete evidence. Verify current statutory source correction notices and actual later interim/reconciliation; workforce, accountability, full service and supplier/contract coverage remain incomplete. Continue gap-led research, no certificate inferred.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 report period and p10/PDF11 financial commentary"
+        }
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F07",
+        "R76-DEF-F09",
+        "R76-DEF-F13",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "DEF",
+      "id": "R112-D-C-AUTHORITY-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact R106 previous matrix and current retained comparator used for planning; no verified eligible Source reuse. Held prior AOSS and Defra ARA source controls preserved; ONS query workbook not accessed. MMO26/25 and APHA26 prior exact/url matches not fetched; two non-overlapping historical MMO24/APHA24 originals only inspected in source discovery, not retained as candidate scope and no further work here. No independent approval, Source grant, canonical entity change, model/served changes, release, merge, deploy, schedule or certification. Prior register scope and current independent assessment unavailable beyond exact repository pointers.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-defra-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C005",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD contract lifecycle and options reconciliation: award and contract in December 2025 notice are active but same release lot 1 says cancelled and hasOptions=false (initial tender same flag). September 2026 HMRC narrative describes a five-year Netcompany contract and two potential one-year extensions. Seek exact rectification/amendment and signed terms, confirm if those flags are publication artifacts or legally material. No current award state, actual extension, effective option date or savings inferred. Counts in F001 are bounded to notice entries and original bids statistic, not an assertion of active portfolio or legal lifecycle.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).tender.lots[0].status and .hasOptions; .awards[0].status; .contracts[0].status; $.records[0].releases[1].tender.lots[0].hasOptions"
+        },
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Further Information"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F09",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F26",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": [
+        "R112-HMRC-F001"
+      ]
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C012",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Remaining economic/KPI gap: latest interim and three comparable annual periods of actual TSS spending, supplier invoice/payment evidence, resource and unit costs, declarations and service-channel outcomes, complaints, accessibility, volumes and staff. Contract amount, lower-bound business contact, and GDS assessment do not meet annual or performance evidence. Existing whole-HMRC and prior WMBC/SDIL reconciliations remain unchanged.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T10",
+          "location": "Announcement and Further Information"
+        },
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.records[0].releases[2] (id 083723-2025, published 2025-12-17).contracts[0].value"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F05",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F13",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-M13",
+        "R76-HMRC-P02",
+        "R76-HMRC-P03",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C013",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "No independent current live service, operational SLA/readback, privacy/hosting assurance, full inventory, permissioned data provenance, named subcontractor, actual handover/exit plan, production change validation or CIOS independent requirement-level assessment available. The public alpha Green cannot switch to maintenance mode or award certification.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T05",
+          "location": "Decision 1; Next Steps"
+        },
+        {
+          "source_id": "R112-HMRC-T06",
+          "location": "Decisions 9–14"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F14",
+        "R76-HMRC-F15",
+        "R76-HMRC-F16",
+        "R76-HMRC-F17",
+        "R76-HMRC-F20",
+        "R76-HMRC-F21",
+        "R76-HMRC-F22",
+        "R76-HMRC-M04",
+        "R76-HMRC-M13",
+        "R76-HMRC-M20",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C014",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Alternate exact FTS release package /api/1.0/ocdsReleasePackages/083723-2025 returned HTTP 200 twice with different SHA-256; exclude T12. FTS notice/PDF and Contracts Finder routes returned access failures, redirect or wrong endpoint; preserve as held metadata, never claim exact revision. The separately published stable record-package URL T13 matched twice and is the sole procurement source used.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-HMRC-T13",
+          "location": "$.publisher; $.license; records release chain"
+        }
+      ],
+      "requirement_ids": [
+        "R76-HMRC-F06",
+        "R76-HMRC-F08",
+        "R76-HMRC-F18",
+        "R76-HMRC-F19",
+        "R76-HMRC-F21",
+        "R76-HMRC-F31",
+        "R76-HMRC-M04",
+        "R76-HMRC-M05",
+        "R76-HMRC-M13",
+        "R76-HMRC-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C015",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Customs declarants/declaration volumes FY2025 landing/table and separate commentary/methodology had prior exact held or retained hits, R52/R100 entries. No recapture/recount included. Landing was reached on reconnaissance before overlap check; no values extracted or evidence relied upon. Reconcile prior eligible operation/purpose and actual metrics independently; ONS query-bearing workbook remains held.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R76-HMRC-F03",
+        "R76-HMRC-F04",
+        "R76-HMRC-F06",
+        "R76-HMRC-F12",
+        "R76-HMRC-F21",
+        "R76-HMRC-M05",
+        "R76-HMRC-M09",
+        "R76-HMRC-P03",
+        "R76-HMRC-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "HMRC",
+      "id": "R112-HMRC-C022",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Competitive/strategic analytical obligations remain unresolved: three bids from one procurement and supplier selection cannot establish market share, rivalry score, supplier concentration, strategic options, AI-native entrants, substitution or advantage. Independent applicability and material population decisions remain open; no unsupported commercial opportunity, buyer intent or readiness score.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-hmrc-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R76-HMRC-F07",
+        "R76-HMRC-F25",
+        "R76-HMRC-F26",
+        "R76-HMRC-F27",
+        "R76-HMRC-F28",
+        "R76-HMRC-M07",
+        "R76-HMRC-M08",
+        "R76-HMRC-M10",
+        "R76-HMRC-M11",
+        "R76-HMRC-M12",
+        "R76-HMRC-M15",
+        "R76-HMRC-M16",
+        "R76-HMRC-M17",
+        "R76-HMRC-M18",
+        "R76-HMRC-P01",
+        "R76-HMRC-P04",
+        "R76-HMRC-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-ACCOUNTING-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY25 original HTML professional-services row has punctuation 5.741 under £000; FY26 comparative prints 5,741. Do not convert or silently correct first revision; retain as revalidation/clarification path, independent original and comparative reconciliation needed. Gross operating expense headline is clear. No unsupported extrapolation of FY26 operational decrease or supplier change.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§23.4 Note 4 Operational Costs current-year professional services prints 5.741 in £000"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Note 4 Operational Costs comparative FY25 prints 5,741; current 520, £000"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKG",
+      "id": "R112-UKG-C-POPULATION-HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Independent current assessment unavailable. Exact current full portfolio-by-sponsor census, counterparties and geography/industry overlap, latest applicable FY27 actuals, FInTAG source report and methodology (including inclusion/exclusion student loans), devolved scope, actual UK economic contribution, role-level expenditure consolidation and supplier contract scope remain unresolved. No full Twin or model/readback evidence.",
+      "record": {
+        "artifact": "2027-01-01-run-112-government-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance portfolio estimates, FInTAG, going concern"
+        },
+        {
+          "source_id": "R112-UKG-S-gad",
+          "location": "GAD summary of Financial Investment Report 2026 excluding student loans"
+        }
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "historical_exact_metric_axis_matches": [],
+  "deduplication": "Unique group and context IDs, metric axes, source aliases across run; original pair dedup with aliases preserved; exact historical axes require revalidation. Semantic novelty independent.",
+  "independent_stages": {
+    "source_admission": "open; verify independent Source owner identity, exact revision, permitted operation, purpose/audience, rights, lifecycle and withdrawal",
+    "canonical_binding": "open; independent verification against existing Twin/material scope/reporting object, not guessed IDs",
+    "independent_original_review": "open; exact original locator, values, units, period, reporting basis, conflicts, novelty and material caveats",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native experience readback and QA",
+    "certification_review": "trusted accepted current assessment not exposed; independent certification authority, complete material requirements and proof required"
+  }
+}

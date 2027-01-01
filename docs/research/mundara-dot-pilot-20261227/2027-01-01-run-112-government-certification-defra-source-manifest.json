@@ -1,0 +1,840 @@
+{
+  "run_index": 112,
+  "mission_id": "R112-D",
+  "retrieval_date": "2027-01-01",
+  "authority": "Candidate only; no owner permission, admission, runtime operation, release or canonical mutation",
+  "sources": [
+    {
+      "source_id": "R112-D-S-FCP25",
+      "url": "https://assets.publishing.service.gov.uk/media/68c28099eeb238b20672a973/Defra_Farming_and_Countryside_Programme_annual_report_2024_to_2025.pdf",
+      "sha256": "a0f57aa7ec21ceabda81298fcf993567823be06e89bfc8b3b2c8d3d91b5952e9",
+      "byte_length": 232247,
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_title": "Farming and Countryside Programme annual report 1 April 2024 to 31 March 2025; ISBN 978-1-5286-5955-0",
+      "document_date": "2025-09 (month printed on title page; no exact signature date stated)",
+      "publication_date": "2025-09-10",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T20:03:02.805263+00:00",
+      "recheck_retrieved_at": "2027-01-01T20:03:07.137333+00:00",
+      "recheck_sha256": "a0f57aa7ec21ceabda81298fcf993567823be06e89bfc8b3b2c8d3d91b5952e9",
+      "reporting_period": "2024-04-01/2025-03-31",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "original_locator": "PDF4 licence; pp6–13 delivery/financial commentary; pp13–15 tables 1–6; pp16–19 Annex 1 tables 7–12",
+      "status": "candidate_not_admitted",
+      "operation": "Two direct public GETs to exact source URI, HTTP 200 application/pdf; no redirect, query or credentials; identical SHA. Candidate paraphrased factual research only. No owner-approved operation, exact live grant, release, storage rights or canonical admission inferred.",
+      "rights": "Printed copyright page states Crown copyright and Open Government Licence v3.0 except where otherwise stated, and separately requires third-party permission where identified. Tables and programme commentary are official Crown material; legal terms subject to independent rights review. No raw PDF reproduction, redistribution or served content.",
+      "lifecycle": "Immutable observed byte revision; source owner independently determines eligibility, purpose, audience, operation, rights, retention, currentness, supersession and withdrawal. No expiry or permission asserted.",
+      "limitations": "Displayed amounts rounded to GBP million; expenditure not budget allocations, procurement awards, audited entity accounts, recipient turnover, UK GVA or market size. FY25 original historical superseded totals and inconsistencies retained on revalidation/hold paths. FY26 narrative and table discrepancies not reconciled by researcher. No current FY27 interim comparable original found.",
+      "canonical_binding": "Existing Defra route, England farming programme within existing department only; source and exact reporting/delivery perimeter need independent acceptance. No additional Twin or live canonical identity asserted.",
+      "selectors": [
+        {
+          "group_id": "R112-D-FY25-ORIGINAL",
+          "metric": "total_farming_programme_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+          "location": "p15/PDF15 Table 6 total farming budget spend row, total column; displayed £million 2604",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "2604",
+          "canonical_unit": "GBP million",
+          "canonical_value": "2604"
+        },
+        {
+          "group_id": "R112-D-FY25-ORIGINAL",
+          "metric": "environmental_land_management_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+          "location": "p14/PDF14 Table 2 summary ELM total; displayed £million 1394",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "1394",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1394"
+        },
+        {
+          "group_id": "R112-D-FY25-ORIGINAL",
+          "metric": "productivity_and_innovation_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+          "location": "p15/PDF15 Table 4 summary Productivity and Innovation total; displayed £million 274",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "274",
+          "canonical_unit": "GBP million",
+          "canonical_value": "274"
+        },
+        {
+          "group_id": "R112-D-FY25-ORIGINAL",
+          "metric": "water_management_grants_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+          "location": "p14/PDF14 Table 2 Water Management Grants (IDBs) total column; displayed £million 54",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "54",
+          "canonical_unit": "GBP million",
+          "canonical_value": "54"
+        },
+        {
+          "group_id": "R112-D-FY25-ORIGINAL",
+          "metric": "farming_in_protected_landscapes_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+          "location": "p14/PDF14 Table 2 Farming in Protected Landscapes total column; displayed £million 49",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "49",
+          "canonical_unit": "GBP million",
+          "canonical_value": "49"
+        },
+        {
+          "group_id": "R112-D-FY25-ORIGINAL",
+          "metric": "farming_innovation_programme_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Historical FY25 original programme expenditure presentation; superseded totals by subsequent year-end restatement; rounded GBP million",
+          "location": "p15/PDF15 Table 4 Farming Innovation Programme total column; displayed £million 29",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "29",
+          "canonical_unit": "GBP million",
+          "canonical_value": "29"
+        }
+      ]
+    },
+    {
+      "source_id": "R112-D-S-FCP26",
+      "url": "https://assets.publishing.service.gov.uk/media/6aa8119ca378ca4ee34ee26c/Defra_Farming_and_Countryside_Programme_annual_report_2025_to_2026.pdf",
+      "sha256": "d3586440aaf4d6cd4a001bf8ffbbc9976798086936a8efb41c0d4908d6c5ea91",
+      "byte_length": 375317,
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "document_title": "Farming Annual Report 1 April 2025 to 31 March 2026; ISBN 978-1-5286-6789-0",
+      "document_date": "2026-09 (month printed on title page; no exact signature date stated)",
+      "publication_date": "2026-09-15",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T20:03:02.805818+00:00",
+      "recheck_retrieved_at": "2027-01-01T20:03:06.971392+00:00",
+      "recheck_sha256": "d3586440aaf4d6cd4a001bf8ffbbc9976798086936a8efb41c0d4908d6c5ea91",
+      "reporting_period": "2025-04-01/2026-03-31",
+      "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+      "original_locator": "PDF3 licence; pp4–10 delivery/financial commentary (PDF5–11); pp11–13 tables 1–6 (PDF12–14); pp14–18 Annex 1 tables 7–12 (PDF15–19)",
+      "status": "candidate_not_admitted",
+      "operation": "Two direct public GETs to exact source URI, HTTP 200 application/pdf; no redirect, query or credentials; identical SHA. Candidate paraphrased factual research only. No owner-approved operation, exact live grant, release, storage rights or canonical admission inferred.",
+      "rights": "Printed copyright page states Crown copyright and Open Government Licence v3.0 except where otherwise stated, and separately requires third-party permission where identified. Tables and programme commentary are official Crown material; legal terms subject to independent rights review. No raw PDF reproduction, redistribution or served content.",
+      "lifecycle": "Immutable observed byte revision; source owner independently determines eligibility, purpose, audience, operation, rights, retention, currentness, supersession and withdrawal. No expiry or permission asserted.",
+      "limitations": "Displayed amounts rounded to GBP million; expenditure not budget allocations, procurement awards, audited entity accounts, recipient turnover, UK GVA or market size. FY25 original historical superseded totals and inconsistencies retained on revalidation/hold paths. FY26 narrative and table discrepancies not reconciled by researcher. No current FY27 interim comparable original found.",
+      "canonical_binding": "Existing Defra route, England farming programme within existing department only; source and exact reporting/delivery perimeter need independent acceptance. No additional Twin or live canonical identity asserted.",
+      "selectors": [
+        {
+          "group_id": "R112-D-FY24-PROGRAMME",
+          "metric": "total_farming_programme_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p18/PDF19 Table 12 total farming budget spend row, FY column; 2023 to 2024; £million 2136",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "2136",
+          "canonical_unit": "GBP million",
+          "canonical_value": "2136"
+        },
+        {
+          "group_id": "R112-D-FY24-PROGRAMME",
+          "metric": "direct_payments_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 7 summary direct payments FY bullet; 2023 to 2024; £million 1098",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "1098",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1098"
+        },
+        {
+          "group_id": "R112-D-FY24-PROGRAMME",
+          "metric": "environmental_land_management_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 summary ELM FY bullet; 2023 to 2024; £million 806",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "806",
+          "canonical_unit": "GBP million",
+          "canonical_value": "806"
+        },
+        {
+          "group_id": "R112-D-FY24-PROGRAMME",
+          "metric": "animal_health_and_welfare_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p16/PDF17 Table 9 summary Animal Health and Welfare FY bullet; 2023 to 2024; £million 56",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "56",
+          "canonical_unit": "GBP million",
+          "canonical_value": "56"
+        },
+        {
+          "group_id": "R112-D-FY24-PROGRAMME",
+          "metric": "productivity_and_innovation_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p17/PDF18 Table 10 summary Productivity and Innovation FY bullet; 2023 to 2024; £million 137",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "137",
+          "canonical_unit": "GBP million",
+          "canonical_value": "137"
+        },
+        {
+          "group_id": "R112-D-FY24-PROGRAMME",
+          "metric": "technical_assistance_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p17/PDF18 Table 11 technical assistance row FY column; 2023 to 2024; £million 40",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "40",
+          "canonical_unit": "GBP million",
+          "canonical_value": "40"
+        },
+        {
+          "group_id": "R112-D-FY26-PROGRAMME",
+          "metric": "total_farming_programme_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p18/PDF19 Table 12 total farming budget spend row, FY column; 2025 to 2026; £million 2322",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "2322",
+          "canonical_unit": "GBP million",
+          "canonical_value": "2322"
+        },
+        {
+          "group_id": "R112-D-FY26-PROGRAMME",
+          "metric": "direct_payments_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 7 summary direct payments FY bullet; 2025 to 2026; £million 265",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "265",
+          "canonical_unit": "GBP million",
+          "canonical_value": "265"
+        },
+        {
+          "group_id": "R112-D-FY26-PROGRAMME",
+          "metric": "environmental_land_management_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 summary ELM FY bullet; 2025 to 2026; £million 1819",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "1819",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1819"
+        },
+        {
+          "group_id": "R112-D-FY26-PROGRAMME",
+          "metric": "animal_health_and_welfare_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p16/PDF17 Table 9 summary Animal Health and Welfare FY bullet; 2025 to 2026; £million 77",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "77",
+          "canonical_unit": "GBP million",
+          "canonical_value": "77"
+        },
+        {
+          "group_id": "R112-D-FY26-PROGRAMME",
+          "metric": "productivity_and_innovation_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p17/PDF18 Table 10 summary Productivity and Innovation FY bullet; 2025 to 2026; £million 114",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "114",
+          "canonical_unit": "GBP million",
+          "canonical_value": "114"
+        },
+        {
+          "group_id": "R112-D-FY26-PROGRAMME",
+          "metric": "technical_assistance_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p17/PDF18 Table 11 technical assistance row FY column; 2025 to 2026; £million 48",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "48",
+          "canonical_unit": "GBP million",
+          "canonical_value": "48"
+        },
+        {
+          "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+          "metric": "direct_payments_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 7 summary direct payments FY bullet; 2024 to 2025; £million 813",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "813",
+          "canonical_unit": "GBP million",
+          "canonical_value": "813"
+        },
+        {
+          "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+          "metric": "animal_health_and_welfare_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p16/PDF17 Table 9 summary Animal Health and Welfare FY bullet; 2024 to 2025; £million 83",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "83",
+          "canonical_unit": "GBP million",
+          "canonical_value": "83"
+        },
+        {
+          "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+          "metric": "technical_assistance_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p17/PDF18 Table 11 technical assistance row FY column; 2024 to 2025; £million 40",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "40",
+          "canonical_unit": "GBP million",
+          "canonical_value": "40"
+        },
+        {
+          "group_id": "R112-D-FY25-REVISED",
+          "metric": "total_farming_programme_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+          "location": "p18/PDF19 Table 12 total farming budget spend row FY25; displayed £million 2614",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "2614",
+          "canonical_unit": "GBP million",
+          "canonical_value": "2614"
+        },
+        {
+          "group_id": "R112-D-FY25-REVISED",
+          "metric": "environmental_land_management_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+          "location": "p15/PDF16 Table 8 summary ELM FY25 total; displayed £million 1396",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "1396",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1396"
+        },
+        {
+          "group_id": "R112-D-FY25-REVISED",
+          "metric": "productivity_and_innovation_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+          "location": "p17/PDF18 Table 10 summary Productivity and Innovation FY25 total; displayed £million 283",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "283",
+          "canonical_unit": "GBP million",
+          "canonical_value": "283"
+        },
+        {
+          "group_id": "R112-D-FY25-REVISED",
+          "metric": "water_management_grants_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+          "location": "p15/PDF16 Table 8 Water Management Grants FY25 column; displayed £million 51",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "51",
+          "canonical_unit": "GBP million",
+          "canonical_value": "51"
+        },
+        {
+          "group_id": "R112-D-FY25-REVISED",
+          "metric": "farming_in_protected_landscapes_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+          "location": "p15/PDF16 Table 8 Farming in Protected Landscapes FY25 column; displayed £million 54",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "54",
+          "canonical_unit": "GBP million",
+          "canonical_value": "54"
+        },
+        {
+          "group_id": "R112-D-FY25-REVISED",
+          "metric": "farming_innovation_programme_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY25 revised actual programme expenditure in FY26 annual annex; retrospective year-end figures; rounded GBP million",
+          "location": "p16/PDF17 Table 10 Farming Innovation Programme FY25 column; displayed £million 38",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "38",
+          "canonical_unit": "GBP million",
+          "canonical_value": "38"
+        },
+        {
+          "group_id": "R112-D-FY24-ELM-DETAIL",
+          "metric": "agri_environment_schemes_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+          "location": "p14/PDF15 Table 8 Agri-environment schemes (ES, CS and capital) row; 2023 to 2024 Total Spend (£million) 687",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "687",
+          "canonical_unit": "GBP million",
+          "canonical_value": "687"
+        },
+        {
+          "group_id": "R112-D-FY24-ELM-DETAIL",
+          "metric": "sustainable_farming_incentive_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+          "location": "p14/PDF15 Table 8 Sustainable Farming Incentive row; 2023 to 2024 Total Spend (£million) 30",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "30",
+          "canonical_unit": "GBP million",
+          "canonical_value": "30"
+        },
+        {
+          "group_id": "R112-D-FY24-ELM-DETAIL",
+          "metric": "landscape_recovery_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+          "location": "p14/PDF15 Table 8 Landscape Recovery row; 2023 to 2024 Total Spend (£million) 6",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "6",
+          "canonical_unit": "GBP million",
+          "canonical_value": "6"
+        },
+        {
+          "group_id": "R112-D-FY24-ELM-DETAIL",
+          "metric": "farming_in_protected_landscapes_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+          "location": "p15/PDF16 Table 8 Farming in Protected Landscapes row; 2023 to 2024 Total Spend (£million) 27",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "27",
+          "canonical_unit": "GBP million",
+          "canonical_value": "27"
+        },
+        {
+          "group_id": "R112-D-FY24-ELM-DETAIL",
+          "metric": "pilots_tests_and_trials_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+          "location": "p15/PDF16 Table 8 Pilots and Tests and Trials row; 2023 to 2024 Total Spend (£million) 16",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "16",
+          "canonical_unit": "GBP million",
+          "canonical_value": "16"
+        },
+        {
+          "group_id": "R112-D-FY24-ELM-DETAIL",
+          "metric": "environmental_advice_and_facilitation_spend",
+          "period": "2023-04-01/2024-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "FY24 comparison as presented after prior classification adjustment; reported actual scheme expenditure; rounded GBP million",
+          "location": "p15/PDF16 Table 8 Environmental advice and facilitation row; 2023 to 2024 Total Spend (£million) 16",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "16",
+          "canonical_unit": "GBP million",
+          "canonical_value": "16"
+        },
+        {
+          "group_id": "R112-D-FY25-ELM-DETAIL",
+          "metric": "agri_environment_schemes_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 8 Agri-environment schemes (ES, CS and capital) row; 2024 to 2025 Total Spend (£million) 906",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "906",
+          "canonical_unit": "GBP million",
+          "canonical_value": "906"
+        },
+        {
+          "group_id": "R112-D-FY25-ELM-DETAIL",
+          "metric": "sustainable_farming_incentive_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 8 Sustainable Farming Incentive row; 2024 to 2025 Total Spend (£million) 305",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "305",
+          "canonical_unit": "GBP million",
+          "canonical_value": "305"
+        },
+        {
+          "group_id": "R112-D-FY25-ELM-DETAIL",
+          "metric": "landscape_recovery_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 8 Landscape Recovery row; 2024 to 2025 Total Spend (£million) 15",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "15",
+          "canonical_unit": "GBP million",
+          "canonical_value": "15"
+        },
+        {
+          "group_id": "R112-D-FY25-ELM-DETAIL",
+          "metric": "slurry_management_grants_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Slurry Management Grants row; 2024 to 2025 Total Spend (£million) 10",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "10",
+          "canonical_unit": "GBP million",
+          "canonical_value": "10"
+        },
+        {
+          "group_id": "R112-D-FY25-ELM-DETAIL",
+          "metric": "pilots_tests_and_trials_spend",
+          "period": "2024-04-01/2025-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Pilots and Tests and Trials row; 2024 to 2025 Total Spend (£million) 19",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "19",
+          "canonical_unit": "GBP million",
+          "canonical_value": "19"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "agri_environment_schemes_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 8 Agri-environment schemes (ES, CS and capital) row; 2025 to 2026 Total Spend (£million) 887",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "887",
+          "canonical_unit": "GBP million",
+          "canonical_value": "887"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "sustainable_farming_incentive_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 8 Sustainable Farming Incentive row; 2025 to 2026 Total Spend (£million) 738",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "738",
+          "canonical_unit": "GBP million",
+          "canonical_value": "738"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "landscape_recovery_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p14/PDF15 Table 8 Landscape Recovery row; 2025 to 2026 Total Spend (£million) 25",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "25",
+          "canonical_unit": "GBP million",
+          "canonical_value": "25"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "slurry_management_grants_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Slurry Management Grants row; 2025 to 2026 Total Spend (£million) 13",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "13",
+          "canonical_unit": "GBP million",
+          "canonical_value": "13"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "water_management_grants_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Water Management Grants (Somerset Flooding and IDBs) row; 2025 to 2026 Total Spend (£million) 96",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "96",
+          "canonical_unit": "GBP million",
+          "canonical_value": "96"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "farming_in_protected_landscapes_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Farming in Protected Landscapes row; 2025 to 2026 Total Spend (£million) 22",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "22",
+          "canonical_unit": "GBP million",
+          "canonical_value": "22"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "pilots_tests_and_trials_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Pilots and Tests and Trials row; 2025 to 2026 Total Spend (£million) 3",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "3",
+          "canonical_unit": "GBP million",
+          "canonical_value": "3"
+        },
+        {
+          "group_id": "R112-D-FY26-ELM-DETAIL",
+          "metric": "environmental_advice_and_facilitation_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p15/PDF16 Table 8 Environmental advice and facilitation row; 2025 to 2026 Total Spend (£million) 16",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "16",
+          "canonical_unit": "GBP million",
+          "canonical_value": "16"
+        },
+        {
+          "group_id": "R112-D-FY26-ANIMAL-DETAIL",
+          "metric": "animal_health_and_welfare_grants_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p12/PDF13 Table 3 Animal Health & Welfare grants row, Total Spend (£million) 22",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "22",
+          "canonical_unit": "GBP million",
+          "canonical_value": "22"
+        },
+        {
+          "group_id": "R112-D-FY26-ANIMAL-DETAIL",
+          "metric": "livestock_information_service_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p12/PDF13 Table 3 Livestock Information Service row, Total Spend (£million) 56",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "56",
+          "canonical_unit": "GBP million",
+          "canonical_value": "56"
+        },
+        {
+          "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+          "metric": "farming_innovation_programme_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p12/PDF13 Table 4 Farming Innovation Programme row, Total Spend (£million) 43",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "43",
+          "canonical_unit": "GBP million",
+          "canonical_value": "43"
+        },
+        {
+          "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+          "metric": "institute_for_agriculture_and_horticulture_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p12/PDF13 Table 4 Institute for Agriculture and Horticulture row, Total Spend (£million) 1",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "1",
+          "canonical_unit": "GBP million",
+          "canonical_value": "1"
+        },
+        {
+          "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+          "metric": "common_market_organisation_support_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual scheme expenditure, all legislative powers; rounded as displayed to GBP million; not allocation or procurement",
+          "location": "p12/PDF13 Table 4 Common Market Organisation Support row, Total Spend (£million) 40",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "40",
+          "canonical_unit": "GBP million",
+          "canonical_value": "40"
+        },
+        {
+          "group_id": "R112-D-FY26-WATER-FLOW",
+          "metric": "internal_drainage_boards_fund_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual spend components of water management grants programme; rounded GBP million; not contract value",
+          "location": "p6/PDF7 Water management grants first bullet: £46million to IDB Fund",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "46",
+          "canonical_unit": "GBP million",
+          "canonical_value": "46"
+        },
+        {
+          "group_id": "R112-D-FY26-WATER-FLOW",
+          "metric": "somerset_flood_support_spend",
+          "period": "2025-04-01/2026-03-31",
+          "scope": "Defra Farming and Countryside Programme, England, statutory farming financial assistance and related schemes; not Defra Group or UK GVA",
+          "basis": "Reported actual spend components of water management grants programme; rounded GBP million; not contract value",
+          "location": "p6/PDF7 second Water management grants bullet: £50million for Somerset farmer support",
+          "original_displayed_unit": "£million",
+          "original_displayed_integer": "50",
+          "canonical_unit": "GBP million",
+          "canonical_value": "50"
+        }
+      ]
+    }
+  ],
+  "retained_screen": {
+    "exact_parent": "9c162696c87dff29d152fe37353522d9715ba2b3",
+    "checked_sets": {
+      "pairs": 1201,
+      "cross": 33061,
+      "holds": 37057
+    },
+    "exact_url_sha_hits": 0,
+    "prior_semantic_screen": {
+      "government_observation_context_files": 67,
+      "parsed_typed_axes": 8874,
+      "exact_keyword_hits": 0,
+      "searched": "Farming and Countryside Programme / FCP financial assistance",
+      "qualification": "Root verified exact current historical screen, 0 keyword hits; independent semantic novelty remains open."
+    },
+    "result": "No exact URI or SHA hit in current Government pairs and cross/held comparators (also pre-screened 106/111); actual same-revision bytes checked twice. Candidate new/revalidation status only; independent source/semantic novelty, lifecycle and role binding remain open. No held URI fetched. R106 exact matrix planning, not eligible reuse."
+  },
+  "source_discovery_exclusions": [
+    {
+      "alias": "MMO26",
+      "url": "https://assets.publishing.service.gov.uk/media/6b117f502554ec7bae0446ff/E03602389_Marine_Management_ARA_2025-26_Accessible.pdf",
+      "disposition": "prior exact/url hold comparator; not requested",
+      "prior": [
+        [
+          "r106-screen-pairs",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r106-screen-cross",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r106-screen-cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r111-screen-cross",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r111-screen-cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ]
+      ]
+    },
+    {
+      "alias": "MMO25",
+      "url": "https://assets.publishing.service.gov.uk/media/6b180ec1d5f90bc2c6ae2562/E03368390_HC_1509_Marine_Management_Organisation_ARA_1_April_2024_to_31_March_2025_Web_Accessible.pdf",
+      "disposition": "prior exact/url hold comparator; not requested",
+      "prior": [
+        [
+          "r106-screen-pairs",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r106-screen-cross",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r106-screen-cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r111-screen-cross",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r111-screen-cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ]
+      ]
+    },
+    {
+      "alias": "MMO24",
+      "url": "https://assets.publishing.service.gov.uk/media/6afedd3bd367b3459e423f7a/E03131389_MMO_ARA_2023-24_Accessible.pdf",
+      "final_url": "https://assets.publishing.service.gov.uk/media/6afedd3bd367b3459e423f7a/E03131389_MMO_ARA_2023-24_Accessible.pdf",
+      "status": 200,
+      "ctype": "application/pdf",
+      "bytes": 6102377,
+      "sha256": "f35f4fe068435f7711100c53ce69314835c6d3aeb2a4bddd7104393f77809cce",
+      "retrieved": "2027-01-01T20:00:39.274072+00:00",
+      "second_retrieved": "2027-01-01T20:00:44.492895+00:00",
+      "second_sha256": "f35f4fe068435f7711100c53ce69314835c6d3aeb2a4bddd7104393f77809cce",
+      "sha_screen_hits": []
+    },
+    {
+      "alias": "APHA26",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae47a9216c8facc203ad9a6/Animal_and_Plant_Health_Agency_annual_report_and_accounts_2025_to_2026.pdf",
+      "disposition": "prior exact/url hold comparator; not requested",
+      "prior": [
+        [
+          "r106-screen-pairs",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r106-screen-cross",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r106-screen-cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r111-screen-cross",
+          "2027-01-01-run-94-government-certification-retained-exact-revision-pairs-01.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ],
+        [
+          "r111-screen-cross",
+          "2027-01-01-run-100-government-certification-retained-inventory.json",
+          "retained_candidate_not_admitted_or_live_verified"
+        ]
+      ]
+    },
+    {
+      "alias": "APHA24",
+      "url": "https://assets.publishing.service.gov.uk/media/67a0a7aa172b438fbf16a3be/E03162272-APHA_ARA_2023-24_printer_friendly.pdf",
+      "final_url": "https://assets.publishing.service.gov.uk/media/67a0a7aa172b438fbf16a3be/E03162272-APHA_ARA_2023-24_printer_friendly.pdf",
+      "status": 200,
+      "ctype": "application/pdf",
+      "bytes": 943721,
+      "sha256": "5f237f27b42e5dd6a4be862da71e5575c26a7c7287b083c90898d26d48c398d3",
+      "retrieved": "2027-01-01T20:01:50.266952+00:00",
+      "second_retrieved": "2027-01-01T20:01:55.170011+00:00",
+      "second_sha256": "5f237f27b42e5dd6a4be862da71e5575c26a7c7287b083c90898d26d48c398d3",
+      "sha_screen_hits": []
+    }
+  ],
+  "prior_matrix": {
+    "ref": "9c162696c87dff29d152fe37353522d9715ba2b3",
+    "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-106-government-certification-defra-requirements-and-field-gap-matrix.json",
+    "blob": "64eae8340746679d4720e3a32bd3c7b3cca620d5"
+  }
+}

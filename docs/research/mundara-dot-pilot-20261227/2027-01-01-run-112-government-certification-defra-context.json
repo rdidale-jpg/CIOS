@@ -1,0 +1,781 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R112-D",
+  "group_links": [
+    {
+      "group_id": "R112-D-FY24-PROGRAMME",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY26-PROGRAMME",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY25-STABLE-PROGRAMME",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY25-ORIGINAL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY25-REVISED",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY24-ELM-DETAIL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY25-ELM-DETAIL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY26-ELM-DETAIL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY26-ANIMAL-DETAIL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY26-INNOVATION-DETAIL",
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ]
+    },
+    {
+      "group_id": "R112-D-FY26-WATER-FLOW",
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-M05"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R112-D-C-MANDATE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F04",
+        "R76-DEF-F22",
+        "R76-DEF-M01",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p6/PDF6 Introduction and policy context"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 Introduction and policy context; p13/PDF14 legal basis"
+        }
+      ],
+      "text": "Agriculture Act 2020 s5 annual reporting duty on Secretary of State. Fourth/fifth statutory reports cover England agricultural transition since 2021 away from CAP land-based subsidies; legal remits and actual farming assistance distinct from whole Defra accounting group, devolved agricultural systems, and national output. Source describes other powers (legacy EU law, NERC Act, Flood and Water Management Act); no independent legal or canonical determination."
+    },
+    {
+      "id": "R112-D-C-FUNDING-STRUCTURE",
+      "kind": "analysis",
+      "group_ids": [
+        "R112-D-FY24-PROGRAMME",
+        "R112-D-FY25-STABLE-PROGRAMME",
+        "R112-D-FY25-REVISED",
+        "R112-D-FY26-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex Tables 7–12 pp14–18/PDF15–19; p10/PDF11 financial commentary"
+        }
+      ],
+      "text": "Reported whole programme FY24 £2,136m, FY25 revised £2,614m, FY26 £2,322m. Direct support fell from £1,098m to £813m to £265m, ELM increased from £806m to revised £1,396m to £1,819m. Not a profitability or subsidy recipient revenue measure. FY25–26 whole programme £4,936m against £5bn government commitment (report states 99%); commitment is not actual, no target candidate. Published independently rounded components do not necessarily sum to total, e.g. FY26 £265m + £1,819m + £77m + £114m + £48m = £2,323m vs £2,322m. No invented reconciliation, retain original totals."
+    },
+    {
+      "id": "R112-D-C-FY25-REVISIONS",
+      "kind": "analysis",
+      "group_ids": [
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "Tables 2,4,6 pp14–15/PDF14–15"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "Annex 1 Tables 8,10,12 pp15,17–18/PDF16,18–19 notes and FY25 values"
+        }
+      ],
+      "text": "FY26 reports year-end revisions to FY25: water management £54m→£51m; protected landscapes £49m→£54m; ELM total £1,394m→£1,396m; FIP £29m→£38m; productivity total £274m→£283m; farming total £2,604m→£2,614m. Keep historical and revised grouped candidates as revalidation. Revised components and original total need reporting reconciliation, not a new-period record. No analyst correction of legal split or totals."
+    },
+    {
+      "id": "R112-D-C-FY25-ADVICE-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p14/PDF14 Table 2 Environmental advice and facilitation 18; p17/PDF17 Annex Table 8 FY25 18"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p15/PDF16 Annex Table 8 FY25 19 and note says 19→18"
+        }
+      ],
+      "text": "FY25 advice original table says £18m; later Annex Table 8 prints £19m, and accompanying restatement note says reduction from £19m to £18m. Ambiguous current total component; no atomic row or implied correction. Obtain authoritative corrected table, verify exact revised amount and its impact on FY25 legal and category breakdown."
+    },
+    {
+      "id": "R112-D-C-FY26-LEGAL-SPLIT-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p11/PDF12 financial commentary and Table 1; p13/PDF14 Table 6"
+        }
+      ],
+      "text": "FY26 narrative says £1,466m under Agriculture Act and £856m other powers of total £2,322m, but Table 6 prints £1,201m and £1,121m respectively. Difference exactly £265m opposite-signed, numerically matching Delinked Payments under Agriculture Act in Table 1; a causal explanation is not established. Hold entire statutory-power split; no choice of figure, no invented correction. FY25 original Table 6 £1,771m/£833m also historical only because revised total is £2,614m and revised split not disclosed. Independent publisher reconciliation needed."
+    },
+    {
+      "id": "R112-D-C-DETAIL-CONFLICTS-HOLD",
+      "kind": "exception",
+      "group_ids": [
+        "R112-D-FY25-STABLE-PROGRAMME",
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY26-INNOVATION-DETAIL",
+        "R112-D-FY26-ANIMAL-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p6/PDF7 Nature for Climate narrative vs p11/PDF12 Table2; pp8–9/PDF9–10 FIF narrative vs p12/PDF13 Table4"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p14/PDF14 Table3; p18/PDF18 Annex Table9 FY25"
+        }
+      ],
+      "text": "FY26 Nature for Climate tree/biodiversity narrative £18m vs Table 2 £19m; FIF narrative £30m (£9m small, £21m large grants) vs Table 4 £31m. Scope or rounding could differ, not established. FY25 Livestock Information Service Table 3 £63m vs Annex Table 9 £60m; FY26 Annex comparative £63m. Keep contradictions in review path, no atomic value for affected rows, no invented adjustment. Top-level animal FY25 £83m and FY26 £77m remain original reported totals."
+    },
+    {
+      "id": "R112-D-C-FY24-RECLASS",
+      "kind": "analysis",
+      "group_ids": [
+        "R112-D-FY24-ELM-DETAIL",
+        "R112-D-FY24-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F21",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p17/PDF17 Table 8 classification note"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp14–15/PDF15–16 Annex Table8 FY24"
+        }
+      ],
+      "text": "FY25 report notes £13m reclassification of FY24 Catchment Sensitive Farming from agri-environment category into environmental advice/facilitation. FY26 Annex presents FY24 adjusted history. We have not obtained the prior pre-adjustment FY24 original; no reconstruction. Compare FY24 adjusted total/rows with compatible periods, preserve category-level break and confirm independent novelty before any correction."
+    },
+    {
+      "id": "R112-D-C-PAYMENT-JOURNEY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY26-ELM-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp4–5/PDF5–6 Delinked Payments, CS, ES and Higher Tier"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p6/PDF6 Direct Payments, Lump Sum Exit Scheme"
+        }
+      ],
+      "text": "FY26 approximately 82,000 recipients (99.1% of eligible businesses) received Delinked Payments for 2025 scheme; prior scheme approximately 82,000 recipients (99.8%). These are rounded recipient counts not unique population trend or contractual customer count. By 31 March 2026, 30,801 CS revenue payments (98.2%) and 5,368 ES payments (98.8%) made; new CS Higher Tier launched Sept 2025, 1,855 pre-application respondents and 610 active applications. Six named standalone grant routes; popular Capital Grants offer opened 3 July and closed 1 Aug 2025. Do not treat payments as customers or application conversion."
+    },
+    {
+      "id": "R112-D-C-SFI-LAND-OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-ELM-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F30",
+        "R76-DEF-M03",
+        "R76-DEF-M09",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-P04",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p5/PDF6 SFI agreements, coverage and outcome metrics"
+        }
+      ],
+      "text": "November 2025 snapshot 44,500 live SFI agreements (25,200 SFI23, 19,300 expanded), 35,600 farming businesses in SFI, 52,000 businesses in agri-environment schemes; 36% or 3.2m hectares actively managed under SFI plus 11% or 1m hectares covered by assessment/plans. Source reports 977,000 hectares arable without insecticides, 371,400 hectares low-input grassland, 168,600 km hedgerows protected/restored. Different populations/measure bases; no unique customer sum or causal, independently verified environmental improvement. 71% favourable farmer rating vs 2021 pilot is cited from Feb 2025; verify sample/denominator and survey report. Keep counts/area/percentages contextual unless independent exact structured vocabulary and comparable evidence established."
+    },
+    {
+      "id": "R112-D-C-LANDSCAPE-DELIVERY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-ELM-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F30",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp5–7/PDF6–8 Landscape Recovery, slurry, Farming in Protected Landscapes"
+        }
+      ],
+      "text": "Following two-year funded development, three Landscape Recovery projects entered implementation and three exited; other Round 1/2 plans continue assurance, Round 3 learning. FY26 slurry support £6m infrastructure to 73 livestock farmers and £7m equipment to over 600 farmers; grant recipients are beneficiaries not buyer/procurement awards. Protected Landscapes supports over 1,600 projects, 4,500+ farmers/land managers in and around 44 English Protected Landscapes; reported hedgerow/tree/pond/flood risk/path/wall/education outcomes but survey or audited outcome confirmation needed. No forecast or target as fact."
+    },
+    {
+      "id": "R112-D-C-WATER-DELIVERY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-WATER-FLOW",
+        "R112-D-FY26-ELM-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M13",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp6–7/PDF7–8 water management grants narrative"
+        }
+      ],
+      "text": "£46m paid to IDB Fund and £50m Somerset support; IDB Fund delivered 277 projects July 2024–March 2026 (multi-year), report attributes benefit to >450,000 ha and >307,000 homes/businesses, average asset life extension 27 years. Avoided future damages >£10bn estimated, NOT actual or atomic. Somerset Council will work with local partners (future role, not proof of award, beneficiary/payment or completion). No named underlying contracts, project census, individual counterparties or causal claims; independent outcome methodology needed."
+    },
+    {
+      "id": "R112-D-C-DATA-TRANSFORMATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-ANIMAL-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F12",
+        "R76-DEF-F14",
+        "R76-DEF-F15",
+        "R76-DEF-F16",
+        "R76-DEF-F17",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M16",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "p11/PDF11 Livestock Information Transformation; p13/PDF13 communications technology"
+        },
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p8/PDF9 livestock traceability, BEID, CPH and CAD alpha"
+        }
+      ],
+      "text": "FY25 described iPad app ready for pilot with Defra/APHA inspection users; FY26 LUIS 2.0 launched enabling future Bovine Electronic ID compliance, ministerial endorsement of low-frequency BEID standard; nearly 9,000 CPH cases resolved, records adjusted for close to 1m animals; validation prompts for markets. Central Animal Database Alpha proof-of-concept, potential cross-GB data-sharing scale not proven production operation. Animal health/welfare funding service adapted to claim multiple herds/flocks; rates increased with inflation. Architecture, security controls, hosting, access, processing agreements, vendor identity and actual deployment readback remain gaps."
+    },
+    {
+      "id": "R112-D-C-INNOVATION-ROLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-INNOVATION-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F09",
+        "R76-DEF-F10",
+        "R76-DEF-F11",
+        "R76-DEF-F14",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M02",
+        "R76-DEF-M04",
+        "R76-DEF-M16",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P03",
+        "R76-DEF-P05",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp8–9/PDF9–10 Farming Investment Fund, Farming Innovation and TIAH"
+        }
+      ],
+      "text": "Farming Investment Fund targets farmers, growers, foresters and contractors via equipment, automation, robotics, solar or water infrastructure grants; no suppliers named. FIP ADOPT fund opened with £20m made available, separately £12m planned competition budgets each precision breeding and low-emission research; not actual spending rows. TIAH and Agricultural Universities Council UK co-developed Farming Matters modules, TIAH moved LMS and CPD, scheduled grant end 31 March 2026; board options not contract/continuation evidence. Support hub service role only; application trials and dissemination not proof of achieved productivity gains."
+    },
+    {
+      "id": "R112-D-C-NAMED-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-D-FY26-WATER-FLOW",
+        "R112-D-FY26-INNOVATION-DETAIL"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F04",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F13",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-F26",
+        "R76-DEF-F29",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M20",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P04",
+        "R76-DEF-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp6–10/PDF7–11 NCF, IDB/Somerset, CSF, TIAH, apiculture, school milk and producer organisations"
+        }
+      ],
+      "text": "Named official delivery/partner roles: Forestry Commission area team promotes tree grants and nursery expansion; CSF received 119 Environment Agency and two Forestry Commission referrals, 5,568 advisory engagements and 871 audits. APHA National Bee Unit delivers apiculture (£0.3m as described); school milk supports 135 claimants/11,095 England schools (£1.9m); producer organisations receive £38m and legacy scheme ends FY26. Named Somerset Council future delivery partner and AUC UK learning collaboration; no supplier/customer completeness, procurement/contract lifecycle, spend allocation by firm or specific named legal customer. Verify current actors, accountability and overlap with agency-specific research before linking."
+    },
+    {
+      "id": "R112-D-C-FORCES-AND-EVIDENCE",
+      "kind": "analysis",
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-REVISED"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F09",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F23",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M06",
+        "R76-DEF-M13",
+        "R76-DEF-M19",
+        "R76-DEF-P04",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp4–12/PDF5–13 policy context, delivery, scheme end and financial commentary"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "pp6,13/PDF6,13 policy context, hedgerow regulation and roadmap"
+        }
+      ],
+      "text": "Observed policy transition CAP to domestic powers, scheme lifecycle and reporting dates; FY25 hedgerow regulation effective 23 May 2024 and work on Farming 2050 roadmap; FY26 capital grant claims and agreement change-of-circumstance are stated underspend reasons. Plausible analytical force is agricultural subsidy design shifting toward environmental outcomes, but effects on producer profitability, labour, output, nature or distribution need measured counterevidence and peer review; no PESTLE/SWOT score, market opportunity or intent. Scheme closure/expiration, budget commitment and estimates are separate from actual results."
+    },
+    {
+      "id": "R112-D-C-INDUSTRY-PARTITION",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R112-D-FY26-PROGRAMME",
+        "R112-D-FY25-REVISED",
+        "R112-D-FY24-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F08",
+        "R76-DEF-F21",
+        "R76-DEF-M01",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 England policy remit; p11/PDF12 expenditure; Annex 1 tables 7–12 pp14–18/PDF15–19"
+        }
+      ],
+      "text": "Separate central-government programme fiscal flows from land-manager and farm production activity. Direct payment, grants, delivery administration, legacy powers and environmental recovery mechanisms are distinct role/transfer categories, not exclusive SICs, GDP/GVA or UK-wide sector output. Do not add programme outturn to Defra Group or RPA cash payment marginal totals, or allocate beneficiary turnover, or extrapolate to Scotland/Wales/NI. Independent economic crosswalk needs programme ledger reconciliation, delivery partner census, transfer/subsidy versus government consumption basis, geographic and overlap controls, official statistical sector/category mapping. ONS query-bearing workbook remains held and untouched."
+    },
+    {
+      "id": "R112-D-C-NATIVE-DESIGN",
+      "kind": "presentation",
+      "group_ids": [
+        "R112-D-FY24-PROGRAMME",
+        "R112-D-FY25-ORIGINAL",
+        "R112-D-FY25-REVISED",
+        "R112-D-FY26-PROGRAMME"
+      ],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F03",
+        "R76-DEF-F04",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F08",
+        "R76-DEF-F10",
+        "R76-DEF-F12",
+        "R76-DEF-F14",
+        "R76-DEF-F18",
+        "R76-DEF-F19",
+        "R76-DEF-F20",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-F23",
+        "R76-DEF-F24",
+        "R76-DEF-F30",
+        "R76-DEF-M01",
+        "R76-DEF-M02",
+        "R76-DEF-M03",
+        "R76-DEF-M04",
+        "R76-DEF-M05",
+        "R76-DEF-M09",
+        "R76-DEF-M19",
+        "R76-DEF-M20",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P04",
+        "R76-DEF-P05",
+        "R76-DEF-P06",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "pp4–13/PDF5–14 statutory remit, service and amounts; Annex Tables 7–12 pp14–18/PDF15–19"
+        },
+        {
+          "source_id": "R112-D-S-FCP25",
+          "location": "pp14–15/PDF14–15 FY25 original totals"
+        }
+      ],
+      "text": "Landscape: England programme reporting boundary, state funding→scheme→farm/land-manager beneficiaries with delivery partner roles; separate departmental group and national economic view. Inside: three annual reported totals plus direct/ELM shifts in aligned bars, explicit FY25 revised marker and original vs revised inset; independently rounded totals not stacked components; legal split HELD, no pie. Dated operational milestones and LUIS 2.0 workflow; distinguish policy delivery from latent outcomes, proposed/estimated vs actual. Forces: evidence-labelled transition, funding uptake uncertainty, scheme lifecycle, and demand/pressure as analysis only. Drill from each mark to exact scope, period, source SHA/URI, row/column, rounding and exception, independent source and served checks. No current UI mutation."
+    },
+    {
+      "id": "R112-D-C-LATEST-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F02",
+        "R76-DEF-F05",
+        "R76-DEF-F06",
+        "R76-DEF-F07",
+        "R76-DEF-F09",
+        "R76-DEF-F13",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-M09",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-D-S-FCP26",
+          "location": "p4/PDF5 report period and p10/PDF11 financial commentary"
+        }
+      ],
+      "text": "FY26 latest captured annual statutory report plus FY25 original/revised and FY24 comparison. No compatible FY27 interim financial assistance report or accepted current assessment readback obtained in this run; absence is blocker not non-applicability or complete evidence. Verify current statutory source correction notices and actual later interim/reconciliation; workforce, accountability, full service and supplier/contract coverage remain incomplete. Continue gap-led research, no certificate inferred."
+    },
+    {
+      "id": "R112-D-C-AUTHORITY-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R76-DEF-F01",
+        "R76-DEF-F02",
+        "R76-DEF-F21",
+        "R76-DEF-F22",
+        "R76-DEF-M05",
+        "R76-DEF-M08",
+        "R76-DEF-P01",
+        "R76-DEF-P02",
+        "R76-DEF-P03",
+        "R76-DEF-P07"
+      ],
+      "source_refs": [],
+      "text": "Exact R106 previous matrix and current retained comparator used for planning; no verified eligible Source reuse. Held prior AOSS and Defra ARA source controls preserved; ONS query workbook not accessed. MMO26/25 and APHA26 prior exact/url matches not fetched; two non-overlapping historical MMO24/APHA24 originals only inspected in source discovery, not retained as candidate scope and no further work here. No independent approval, Source grant, canonical entity change, model/served changes, release, merge, deploy, schedule or certification. Prior register scope and current independent assessment unavailable beyond exact repository pointers."
+    }
+  ]
+}

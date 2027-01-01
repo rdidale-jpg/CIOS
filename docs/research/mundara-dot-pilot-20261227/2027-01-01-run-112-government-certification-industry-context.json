@@ -1,0 +1,680 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R112-UKG-UKGI-shareholder-public-finance",
+  "group_links": [
+    {
+      "group_id": "R112-UKG-G-FY2024-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2024-GIA",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2024-FTE",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2025-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2025-GIA",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2025-FTE",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2026-ACCRUAL",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2026-GIA",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R112-UKG-G-FY2026-FTE",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R112-UKG-C-REMIT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "Printed pp6–7 §§2–4; pp10–19 §§6–22"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Overview / Our mission and objectives; Directors’ report and governance statement"
+        }
+      ],
+      "text": "Framework identifies UKGI as a central government organisation for institutional classification, Cabinet Office NDPB, incorporated company limited by shares; HM Treasury sole shareholder. It acts for sponsor departments in shareholder representation, corporate finance, significant transactions and contingent liabilities advice, rather than itself owning or consolidating the portfolio assets. UKGI FY26 reports corporate governance, corporate finance and FInTAG objectives (transactions capability folded into corporate finance), not an official SIC mapping or CIOS scope approval."
+    },
+    {
+      "id": "R112-UKG-C-FINANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-UKG-G-FY2024-ACCRUAL",
+        "R112-UKG-G-FY2025-ACCRUAL",
+        "R112-UKG-G-FY2026-ACCRUAL",
+        "R112-UKG-G-FY2024-GIA",
+        "R112-UKG-G-FY2025-GIA",
+        "R112-UKG-G-FY2026-GIA"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "§22.1 Statement of comprehensive net expenditure; §23.5 Revenue"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§22.1 Statement of comprehensive net expenditure; §23.5 Revenue"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Financial Statements and Note 5 Revenue"
+        }
+      ],
+      "text": "Standalone accrual cost and internal fee recovery: FY24/25/26 gross operating expense £25.434m/26.722m/22.666m, revenue credits £6.784m/7.398m/5.879m; net operating expense before financing FY24 £18.650m, FY25 £19.324m, FY26 final net operating expense £16.787m; FY24 final statutory expense £18.651m including £0.001m finance expense. Note 5 positive revenue composition (£m in FY24/FY25/FY26): staff recovery 0.229/0.534/0.265; other department revenue 5.175/5.994/5.610; other recharges 1.380/0.870/0.004. Grant-in-aid cash financing £18.125m/18.600m/18.000m is separate, not operating revenue. Internal transactions not independent additive public expenditure or GVA."
+    },
+    {
+      "id": "R112-UKG-C-WORKFORCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R112-UKG-G-FY2024-FTE",
+        "R112-UKG-G-FY2025-FTE",
+        "R112-UKG-G-FY2026-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "§19.2 staff table and FTE note"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§19.4 staff table and FTE note"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Staff numbers and related costs (audited), average FTE note; diversity table 31 March 2026"
+        }
+      ],
+      "text": "FY24/FY25/FY26 annual-average FTE 158/155/158, of which 142/137/146 permanent and fixed-term (including non-executive directors), and 16/18/12 inward secondees. FY26 31 March separate people table reports 152 staff plus 11 non-executive board members (163 total); not mixed with annual FTE. Do not infer whole portfolio staff, unique public-sector employment, pay or productivity."
+    },
+    {
+      "id": "R112-UKG-C-PORTFOLIO",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance, shareholder representation as at 31 March 2026 and Developments across portfolio"
+        }
+      ],
+      "text": "UKGI reported acting as shareholder representative for 24 organisations on behalf of eight departments at 31 March 2026. Population ranges from ministerial departments to private companies (not 24 statutory public bodies); reported portfolio aggregates exceed 126,000 people and £261bn assets, with around £32bn gross income. These are portfolio estimates, not UKGI balance sheet or legal consolidation, not UK GVA or comparable to a financial investment portfolio. No atomic predicate for mixed organisational count or approximate totals."
+    },
+    {
+      "id": "R112-UKG-C-NEIGHBOURS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance / Developments across portfolio, Chair’s foreword and governance hub; Corporate Finance / Case study NatWest"
+        }
+      ],
+      "text": "UKGI reports mandate on NatWest ended May 2025 following government’s final sale, and Octric mandate ended December 2025; DfT Operator Limited NED supplied in FY26; support to departments establishing Great British Energy, National Housing Bank and Great British Railways. Distinct policy sponsors and boards remain accountable. Prior NESO framework D12-GOV-NES02 (UKGI shareholder rep, DESNZ sponsor, Ofgem regulator) and R88-UKG-C03 GIAA internal audit client relationship preserved as contextual pointers, not reissued or duplicate eligible claims. No mandate continuation, company sale price, named new contract or ownership inference."
+    },
+    {
+      "id": "R112-UKG-C-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "Printed pp10–19 §§6–22; pp22–24 §§24–28"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Directors’ report / Governance statement, Board members table, chair foreword; Corporate Governance Hub"
+        }
+      ],
+      "text": "Board and CEO/accounting officer accountable within HM Treasury shareholder and policy-sponsorship roles; reserved matters include key appointments and approvals, framework describes delegated spending and procurement. FY26 Charles Donald resigned and Harry Hampson appointed 29 January 2026; Vindi Banga chaired during FY26. UKGI reports Leeds office opened February 2026 and governance hub transition, specialism team supporting shareholder NEDs. No independent current role-holders or measured hub outcomes proven."
+    },
+    {
+      "id": "R112-UKG-C-FINANCIAL-RISK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "FInTAG / financial assets and liabilities; supporting departments to develop contingent liability proposals; oversight of contingent liabilities and financial transactions"
+        }
+      ],
+      "text": "FInTAG analysts and advisers support departments and ALBs with pricing and structuring guarantees, contingent liabilities, loans and equity. FY26 report describes more than £15bn contingent-liability exposures across 59 proposals and 19 further unlimited-exposure proposals, not actual cash or liability provision. 88% departmental respondent positive feedback, denominator/count not provided here. First Financial Investment Report at Budget 2025 assessed £203bn loans/equity portfolio; scope differs from FY26 GAD summary below. No model score, risk value, unlimited exposure aggregation or invented outcome."
+    },
+    {
+      "id": "R112-UKG-C-GAD-LINK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-gad",
+          "location": "Main body Financial Investment Report 2026 and portfolio growth; GAD secondments"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "FInTAG / monitoring and reporting financial transactions"
+        }
+      ],
+      "text": "GAD 22 December 2026 states actuarial secondments assisted UKGI report. It describes a government financial investment portfolio worth £51.9bn at 31 March 2026 excluding student loans, 54% loans/46% equity, £6.6bn new commitments over the year substantially offset by repayments, sales and valuation changes; £0.3bn growth. This is secondary official summary, not the original report table; retain context only. Not comparable with £203bn inaugural portfolio without full inclusion reconciliation, not actual UKGI assets, revenue, realized profit or UK GVA."
+    },
+    {
+      "id": "R112-UKG-C-TECH",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "How We Manage Our Risk / internal operational and strategic risks; governance and FInTAG"
+        }
+      ],
+      "text": "Reported project/portfolio risk monitoring process and internal staffing, finance, IT, data protection and management risks, escalation to HM Treasury; FInTAG multidisciplinary credit risk, actuarial, data and policy expertise. No current technology supplier/system inventory, contract or independently measured mitigation. Specific audit fee payable to NAO FY26 £70k plus VAT (note 4); statutory assurance relationship, not general supplier award."
+    },
+    {
+      "id": "R112-UKG-C-ACCOUNTING-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§23.4 Note 4 Operational Costs current-year professional services prints 5.741 in £000"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Note 4 Operational Costs comparative FY25 prints 5,741; current 520, £000"
+        }
+      ],
+      "text": "FY25 original HTML professional-services row has punctuation 5.741 under £000; FY26 comparative prints 5,741. Do not convert or silently correct first revision; retain as revalidation/clarification path, independent original and comparative reconciliation needed. Gross operating expense headline is clear. No unsupported extrapolation of FY26 operational decrease or supplier change."
+    },
+    {
+      "id": "R112-UKG-C-POPULATION-HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Corporate Governance portfolio estimates, FInTAG, going concern"
+        },
+        {
+          "source_id": "R112-UKG-S-gad",
+          "location": "GAD summary of Financial Investment Report 2026 excluding student loans"
+        }
+      ],
+      "text": "Independent current assessment unavailable. Exact current full portfolio-by-sponsor census, counterparties and geography/industry overlap, latest applicable FY27 actuals, FInTAG source report and methodology (including inclusion/exclusion student loans), devolved scope, actual UK economic contribution, role-level expenditure consolidation and supplier contract scope remain unresolved. No full Twin or model/readback evidence."
+    },
+    {
+      "id": "R112-UKG-C-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [
+        "R112-UKG-G-FY2024-ACCRUAL",
+        "R112-UKG-G-FY2025-ACCRUAL",
+        "R112-UKG-G-FY2026-ACCRUAL",
+        "R112-UKG-G-FY2024-GIA",
+        "R112-UKG-G-FY2025-GIA",
+        "R112-UKG-G-FY2026-GIA",
+        "R112-UKG-G-FY2024-FTE",
+        "R112-UKG-G-FY2025-FTE",
+        "R112-UKG-G-FY2026-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Overview; Corporate Governance, Corporate Finance, FInTAG; Note 5 Revenue"
+        },
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "Printed pp6–7 and pp10–19"
+        }
+      ],
+      "text": "UKGI is a shared specialised advisory and shareholder-control node, distinct from operating delivery and financial asset ownership. Interdepartmental recharges require elimination if central government expenses aggregated; portfolio totals span sectors and cannot be summed beside individual twins. Financial commitments and exposures are risk and stock/flow concepts, not procurement pipeline, GVA or guaranteed future expenditure. Target actual accountability and scope links before using any commercial or forces model."
+    },
+    {
+      "id": "R112-UKG-C-PRESENTATION",
+      "kind": "presentation",
+      "group_ids": [
+        "R112-UKG-G-FY2024-ACCRUAL",
+        "R112-UKG-G-FY2025-ACCRUAL",
+        "R112-UKG-G-FY2026-ACCRUAL",
+        "R112-UKG-G-FY2024-GIA",
+        "R112-UKG-G-FY2025-GIA",
+        "R112-UKG-G-FY2026-GIA",
+        "R112-UKG-G-FY2024-FTE",
+        "R112-UKG-G-FY2025-FTE",
+        "R112-UKG-G-FY2026-FTE"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R112-UKG-S-ukgi26",
+          "location": "Financial statements, staff costs and numbers, Corporate Governance and FInTAG"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi25",
+          "location": "§22.1 statements"
+        },
+        {
+          "source_id": "R112-UKG-S-ukgi24",
+          "location": "§22.1 statements"
+        },
+        {
+          "source_id": "R112-UKG-S-framework",
+          "location": "§§2–4, 6–22"
+        }
+      ],
+      "text": "Candidate Landscape: distinguish central finance policy/owner, external operators/asset holders and UKGI representative roles, with scope-specific dated edges. Inside: standalone gross expense/revenue credit/net expense bridge and distinct grant-in-aid financing, plus FTE annual-average chart. Forces: dated mandate ending, CEO transition, governance hub and FInTAG oversight, not inferred benefit or buyer intent. Display original title/locator, actual period and caveats, hold professional services conflict; no mosaic area or aggregated portfolio metric."
+    },
+    {
+      "id": "R112-UKG-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [],
+      "text": "Independently verify exact Source owner operation, purpose/audience, original and novelty, entity/role binding; compare current annual/interim originals; establish complete role-by-sponsor census and financial investment report primary source, accounting eliminations, actual controls/outcomes/supplier relationships; preserve R106 archival role, R100 recruitment and earlier GIAA/GAD. Independent model, served view and current accepted certification remain open."
+    }
+  ]
+}
