@@ -1,0 +1,1349 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R113-NG",
+  "group_links": [
+    {
+      "group_id": "R113-NG-G-2023-INCOME",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-BALANCE",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F20",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-GAS-SALES",
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P04"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-WAGES",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F21",
+        "R77-NG-M03",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P05"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-WORKFORCE",
+      "requirement_ids": [
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F21",
+        "R77-NG-M03",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-BILLED-CUSTOMERS",
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-P04"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-GAS-COST",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F21",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-PIPELINE-1",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-PIPELINE-2",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-PIPELINE-3",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-CORPORATE-SERVICES",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2023-NETWORK-PLANT-ADDITIONS",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-INCOME",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-BALANCE",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F20",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-GAS-SALES",
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P04"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-WAGES",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F21",
+        "R77-NG-M03",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P05"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-WORKFORCE",
+      "requirement_ids": [
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F21",
+        "R77-NG-M03",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-BILLED-CUSTOMERS",
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-P04"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-GAS-COST",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F21",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-PIPELINE-1",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-PIPELINE-2",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-PIPELINE-3",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-CORPORATE-SERVICES",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2024-NETWORK-PLANT-ADDITIONS",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-INCOME",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-BALANCE",
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F20",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-GAS-SALES",
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P04"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-WAGES",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F21",
+        "R77-NG-M03",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P05"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-WORKFORCE",
+      "requirement_ids": [
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F21",
+        "R77-NG-M03",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-BILLED-CUSTOMERS",
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-P04"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-GAS-COST",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F21",
+        "R77-NG-M02",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-PIPELINE-1",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-PIPELINE-2",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-PIPELINE-3",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-CORPORATE-SERVICES",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ]
+    },
+    {
+      "group_id": "R113-NG-G-2025-NETWORK-PLANT-ADDITIONS",
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M19",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R113-NG-C-2023-GAS-FLOWS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2023-GAS-SALES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p39 printed p43 account 400 and p51 printed p72 annual sendout"
+        }
+      ],
+      "text": "2023: reported ultimate consumer sales volume 98,802,748 DTH and sales-for-resale 35,351,661 DTH from account 400. Distinct physical sendout schedule shows total throughput 133,475,490 DTH, gas unaccounted for 5,232,082 DTH and 3.92% of throughput (footnote includes unbilled sales). Not all gas sales equal pipeline throughput; no methane emissions or leak quantity inferred. DTH retained as displayed, not unsupported typed energy predicate."
+    },
+    {
+      "id": "R113-NG-C-2023-CORP-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2023-CORPORATE-SERVICES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F22",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p11, printed p5 General Information item 11 Management Fees and Expenses, National Grid Corporate Services annual charge, USD integer ÷ 1,000,000"
+        }
+      ],
+      "text": "2023 General Information lists National Grid Corporate Services shared executive/admin, corporate affairs, customer, environment, finance/accounting/audit/risk/tax/treasury, HR, information technology, legal, materials/procurement and strategy services. Charged amount USD364.574374m in linked original fact, not necessarily direct cash or signed contract value. Verify legal service company identity, allocation basis, scopes, service-level or contractual terms and current state."
+    },
+    {
+      "id": "R113-NG-C-2023-REG-RETURN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p64, printed p82 Return on Average Common Equity, final ratio"
+        }
+      ],
+      "text": "2023 annual regulatory net utility income divided by average hypothetical common equity reported 7.90%. Computed using 53% equity/47% debt regulatory capital ratio and utility-plant share; not shareholder accounting ROE, consolidated profitability or allowed future 2026 return. Predicate not supported by finite factual vocabulary and regulatory basis needs independent validation."
+    },
+    {
+      "id": "R113-NG-C-2024-GAS-FLOWS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2024-GAS-SALES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p39 printed p43 account 400 and p51 printed p72 annual sendout"
+        }
+      ],
+      "text": "2024: reported ultimate consumer sales volume 99,278,873 DTH and sales-for-resale 25,777,005 DTH from account 400. Distinct physical sendout schedule shows total throughput 137,295,781 DTH, gas unaccounted for 4,514,198 DTH and 3.29% of throughput (footnote includes unbilled sales). Not all gas sales equal pipeline throughput; no methane emissions or leak quantity inferred. DTH retained as displayed, not unsupported typed energy predicate."
+    },
+    {
+      "id": "R113-NG-C-2024-CORP-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2024-CORPORATE-SERVICES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F22",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p11, printed p5 General Information item 11 Management Fees and Expenses, National Grid Corporate Services annual charge, USD integer ÷ 1,000,000"
+        }
+      ],
+      "text": "2024 General Information lists National Grid Corporate Services shared executive/admin, corporate affairs, customer, environment, finance/accounting/audit/risk/tax/treasury, HR, information technology, legal, materials/procurement and strategy services. Charged amount USD350.240396m in linked original fact, not necessarily direct cash or signed contract value. Verify legal service company identity, allocation basis, scopes, service-level or contractual terms and current state."
+    },
+    {
+      "id": "R113-NG-C-2024-REG-RETURN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p64, printed p82 Return on Average Common Equity, final ratio"
+        }
+      ],
+      "text": "2024 annual regulatory net utility income divided by average hypothetical common equity reported 8.23%. Computed using 53% equity/47% debt regulatory capital ratio and utility-plant share; not shareholder accounting ROE, consolidated profitability or allowed future 2026 return. Predicate not supported by finite factual vocabulary and regulatory basis needs independent validation."
+    },
+    {
+      "id": "R113-NG-C-2025-GAS-FLOWS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2025-GAS-SALES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p38 printed p43 account 400 and p50 printed p72 annual sendout"
+        }
+      ],
+      "text": "2025: reported ultimate consumer sales volume 95,906,462 DTH and sales-for-resale 14,664,520 DTH from account 400. Distinct physical sendout schedule shows total throughput 146,450,914 DTH, gas unaccounted for 4,831,955 DTH and 3.30% of throughput (footnote includes unbilled sales). Not all gas sales equal pipeline throughput; no methane emissions or leak quantity inferred. DTH retained as displayed, not unsupported typed energy predicate."
+    },
+    {
+      "id": "R113-NG-C-2025-CORP-ROLES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2025-CORPORATE-SERVICES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F08",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F22",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p10, printed p5 General Information item 11 Management Fees and Expenses, National Grid Corporate Services annual charge, USD integer ÷ 1,000,000"
+        }
+      ],
+      "text": "2025 General Information lists National Grid Corporate Services shared executive/admin, corporate affairs, customer, environment, finance/accounting/audit/risk/tax/treasury, HR, information technology, legal, materials/procurement and strategy services. Charged amount USD213.500312m in linked original fact, not necessarily direct cash or signed contract value. Verify legal service company identity, allocation basis, scopes, service-level or contractual terms and current state."
+    },
+    {
+      "id": "R113-NG-C-2025-REG-RETURN",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p63, printed p82 Return on Average Common Equity, final ratio"
+        }
+      ],
+      "text": "2025 annual regulatory net utility income divided by average hypothetical common equity reported 8.16%. Computed using 53% equity/47% debt regulatory capital ratio and utility-plant share; not shareholder accounting ROE, consolidated profitability or allowed future 2026 return. Predicate not supported by finite factual vocabulary and regulatory basis needs independent validation."
+    },
+    {
+      "id": "R113-NG-C-SCOPE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2023-INCOME",
+        "R113-NG-G-2023-BALANCE",
+        "R113-NG-G-2024-INCOME",
+        "R113-NG-G-2024-BALANCE",
+        "R113-NG-G-2025-INCOME",
+        "R113-NG-G-2025-BALANCE"
+      ],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F03",
+        "R77-NG-F08",
+        "R77-NG-M01",
+        "R77-NG-M08",
+        "R77-NG-P01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF p18, printed p3 Introduction footnote 1"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p10, printed p5 General Information"
+        }
+      ],
+      "text": "Boston Gas Company d/b/a National Grid is a Massachusetts regulated gas distribution utility. DPU 26-50 identifies former Colonial Gas as merged into Boston Gas effective 15 March 2020, following DPU 19-69; historic cost labels remain separate where records differ, not a second live legal company. FY25 return reports organization/incorporation 11 December 1903, one common stockholder, 514,184 common shares. Exact current shareholder identity, registration, holding chain/consolidation and license object not independently bound. Preserve existing National Grid subject, no new shell. Foreign economy, not UK GVA."
+    },
+    {
+      "id": "R113-NG-C-LEADERSHIP",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F10",
+        "R77-NG-F13",
+        "R77-NG-F22",
+        "R77-NG-M03",
+        "R77-NG-P01",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p9, printed p4 Principal and salaried officers and Directors"
+        }
+      ],
+      "text": "FY25 legal utility return lists Lisa Wieland president/director, Timothy Moore NE Gas COO/director, Charles McLeod NE CFO/director, Kaitlin Taylor controller, Christina Bostic treasurer and William Malee chief customer officer (appointment 22 May 2025). Roles at reporting date only, partly shared across companies; no present-tense executive identity, purchase authority, private contact or compensation asserted. Confirm current changes and assigned accountability."
+    },
+    {
+      "id": "R113-NG-C-REGULATORY-COSTS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-NG-G-2023-GAS-COST",
+        "R113-NG-G-2023-PIPELINE-1",
+        "R113-NG-G-2023-PIPELINE-2",
+        "R113-NG-G-2023-PIPELINE-3",
+        "R113-NG-G-2024-GAS-COST",
+        "R113-NG-G-2024-PIPELINE-1",
+        "R113-NG-G-2024-PIPELINE-2",
+        "R113-NG-G-2024-PIPELINE-3",
+        "R113-NG-G-2025-GAS-COST",
+        "R113-NG-G-2025-PIPELINE-1",
+        "R113-NG-G-2025-PIPELINE-2",
+        "R113-NG-G-2025-PIPELINE-3"
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F26",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p46 p48a; p47 p48b Purchased Gas schedule"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p46 p48a; p47 p48b Purchased Gas schedule"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p45 p48a; p46 p48b Purchased Gas schedule"
+        }
+      ],
+      "text": "Named pipelines Algonquin Gas Transmission, Tennessee Gas Pipeline and Texas Eastern appear in all 3 annual return Purchased Gas schedules with transportation / capacity costs. Provider labels and mapped flow roles, no legal contract chain, unbundled terms, lifecycle, direct commercial buyer intelligence or supplier concentration conclusion. Commodity, transport/capacity, other charges, unbilled amounts then marketers/deferred adjustments explain why purchased gas cost and expense are distinct; do not sum purchase-cost subtotals. Contract values and terms are held."
+    },
+    {
+      "id": "R113-NG-C-ECONOMICS",
+      "kind": "analysis",
+      "group_ids": [
+        "R113-NG-G-2023-INCOME",
+        "R113-NG-G-2023-BALANCE",
+        "R113-NG-G-2024-INCOME",
+        "R113-NG-G-2024-BALANCE",
+        "R113-NG-G-2025-INCOME",
+        "R113-NG-G-2025-BALANCE"
+      ],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-M19",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF pp3–4 condensed income balance"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF pp3–4 condensed income balance"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF pp2–3 condensed income balance"
+        }
+      ],
+      "text": "Three actual comparable calendar-year regulatory returns show rising revenue and reported net income. Income statements do reconcile total operating revenue minus listed total operating expenses to utility operating income and income before interest to net income. Gross utility plant and separate depreciation reserve are regulatory account presentation, not US GAAP net property or net assets. Asset totals include other debits and liabilities include deferred credits/reserves; avoid UK GAAP, group contribution, or comparison with R107 legal electric utilities before consolidation, price/cost and currency reviews. Latest applicable 2026 interim and standalone GAAP/cash flow evidence not obtained."
+    },
+    {
+      "id": "R113-NG-C-CUSTOMER-BASIS",
+      "kind": "exception",
+      "group_ids": [
+        "R113-NG-G-2023-BILLED-CUSTOMERS",
+        "R113-NG-G-2024-BILLED-CUSTOMERS",
+        "R113-NG-G-2025-BILLED-CUSTOMERS"
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF pp39–40, printed pp43–44"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF pp39–40, printed pp43–44"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF pp38–39, printed pp43–44"
+        }
+      ],
+      "text": "FY23/24 p43 column header calls customer figures monthly averages, yet total 965,241 and 942,025 equals December 31 billed counts on p44. FY25 p43 has no count columns. Structured candidate counts use explicit December 31 p44 only, separate from gas meter inventory and franchise counts; hold average-population comparability, possible duplication and total service/customer census pending primary reconciliation. Do not claim churn/wins or market share."
+    },
+    {
+      "id": "R113-NG-C-PHYSICAL-INVENTORY",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p58 p78 Gas Distribution Services, House Governors and Meters"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p58 p78 same schedule"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p57 p78 same schedule"
+        }
+      ],
+      "text": "Gas services closing 956,858 (2023), 955,071 (2024), 734,490 (2025); FY25 beginning services 728,982 differs from FY24 closing 955,071 without reconciled definition/restatement. Meter closing total 1,116,034 / 1,171,041 / 1,224,512 includes stock/inactive; active on customers’ premises 972,410 / 971,943 / 971,943. Franchise city/town table uses still different meter scope; no count of unique customers or actual 2025 loss implied. Keep as context and hold cross-year gas-services series pending owner reconciliation."
+    },
+    {
+      "id": "R113-NG-C-RATE-ORDER",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F21",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp18,277,553,640–642 (printed pp3,262,538,625–627), Introduction, ROE, Schedule 11, Order"
+        }
+      ],
+      "text": "DPU final order 30 Nov 2026, docket 26-50. Jan16 original requested increase USD341.970315m, revised request USD337.990087m; Schedule 11 illustrative required base distribution revenue increase USD209.637248m, base requirement USD1,263.840691m versus USD1,054.203443m existing base-rate amount shown. DPU ordered new compliant tariffs effective 1 Dec 2026, implementation from 1 Jan 2027 but no billing earlier than seven days after compliant filing except as ordered. DPU allowed 9.20% ROE and 50.11% common equity capital proportion. These are regulatory decisions/design and permitted parameters, not booked revenue, realised ROE or proof of tariff implementation. No exact acceptance/compliance tariff, current charge, collection or actual state captured."
+    },
+    {
+      "id": "R113-NG-C-TECH-LIFECYCLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F09",
+        "R77-NG-F12",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F17",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M13",
+        "R77-NG-M16",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp281,289 (printed pp266,274), section VI.I IT investments and findings"
+        }
+      ],
+      "text": "DPU records CRIS legacy billing platform built in-house in 1970s with updates in 1989/2001, migrated to National Grid USA Customer Service System CSS May 2024. Regulator identifies Project 6434 initial USD35.9m budget and final project cost USD76.233283m; exact cumulative cost start not specified, so contextual, not single-period structured actual. Planned CSS-to-Kraken conversion beginning 2027 through early 2029, not completed, no present contract, term, actual cost or supplier legal identity inferred. DPU concerns include ageing unsupported components, skill attrition, project timing/cost; not proof of actual cyber incident, attack, or vulnerability exploit."
+    },
+    {
+      "id": "R113-NG-C-BILLING-SERVICE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F14",
+        "R77-NG-F17",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M13",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp441–443 (printed pp426–428), section IX.A Customer Billing Issues"
+        }
+      ],
+      "text": "Regulator records company evidence of November 2024 CSS seasonal billing configuration error: wave 1 delayed bills for 16,255 accounts/customers (14,125 residential, 2,130 C&I); January 2025 attempted remediation triggered wave 2 affecting 18,550 (17,234 residential, 1,316 C&I). Reported aggregate 34,805 customers; exact event cohort vs all customer denominator not independently reconciled. Company says permanent wave-2 fix deployed 12 March 2025, all but 13 had bills by 26 April, final 13 by 9 June, prevention release 18 April and update 21 Nov 2025. This is company evidence cited by regulator, not independently verified operational outcome, actual platform telemetry or present quality measure."
+    },
+    {
+      "id": "R113-NG-C-GSEP-AUDIT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F09",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F30",
+        "R77-NG-M05",
+        "R77-NG-M06",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp552–557 (printed pp537–542), ROE discussion and section XIV Management Audit"
+        }
+      ],
+      "text": "DPU final order directs future separate DPU 27-20 audit of GSEP programme, shareholder funded, scope to be determined after comments: preconstruction engineering, estimation/inspection; contractor cost-containment; permitting/scheduling; engineering/design costs; variance reporting/control/corrective action. 2026 order cites earlier finding of average leak-prone pipe replacement cost +63% over five years and >USD4m/mile. These are regulator findings/cited historical evidence and future governance actions; no open procurement, auditor identity, audit completion, exact year scope, actual savings or contract invitation inferred. It declined an IT/billing audit at that time, despite identified deficiencies."
+    },
+    {
+      "id": "R113-NG-C-METERING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F14",
+        "R77-NG-F17",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M20",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp626–628 (printed pp611–613), revenue decoupling and residential AMR opt-out"
+        }
+      ],
+      "text": "DPU allows change from per-customer to total revenue decoupling mechanism and directs compliance tariff effective 1 Dec 2026; permits meter-reading opt-out fee revision subject to calculation truncation and advance written notice allowing customers to retain non-AMR meters without exchange charge on timely election. Exact tariffs/actual fees and customer uptake must be verified; meter stock is not technology deployment percentage, service-control outcome or proof of regulatory implementation."
+    },
+    {
+      "id": "R113-NG-C-FORCES",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F21",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-F29",
+        "R77-NG-M06",
+        "R77-NG-M07",
+        "R77-NG-M10",
+        "R77-NG-M13",
+        "R77-NG-M14",
+        "R77-NG-M16",
+        "R77-NG-M20",
+        "R77-NG-P03",
+        "R77-NG-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp281,289,441–443,553–557,626–642"
+        }
+      ],
+      "text": "Regulated cost recovery links asset capital and operating expenditures to allowable distribution rates; higher reported outturn does not guarantee recovery. DPU decision, customer service failures and required management audit are evidenced distinct forces and mechanisms, not a SWOT rating. Technology lifecycle, rate-affordability and gas transition may change constraints; causal impact, other utility benchmarking, alternatives, cybersecurity outcome and AI exposure need independent evidence before PESTLE/SWOT/models or inferred buyer intent."
+    },
+    {
+      "id": "R113-NG-C-COMPARABLE-INTERIM",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF cover/Form AC-18 and condensed return pp2–5"
+        },
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp18,640–642 Order and Schedule 11"
+        }
+      ],
+      "text": "Latest located comparable legal utility return ends 31 Dec 2025. 2026 reporting-cycle actual interim and current approved earnings, standalone GAAP/cashflow, group consolidation, exact regulatory vs statutory bridge, compliance tariff and subsequent 2026 actual outturn not obtained. DPU decision in November 2026 is not an interim actual. Latest applicable interim remains missing not N/A; no synthetic annualisation or estimated North American/UK contribution."
+    },
+    {
+      "id": "R113-NG-C-SOURCE-RIGHTS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F24",
+        "R77-NG-P01",
+        "R77-NG-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF cover and signed condensed return"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF cover and signed condensed return"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF cover and signed condensed return"
+        },
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF p1 dated final order"
+        }
+      ],
+      "text": "Four exact queryless official DPU-hosted originals double-captured with stable bytes. Private-company filings published by state regulator do not prove an open licence for issuer content, third-party rights or active CIOS Source decision; regulator order also independent rights/operation review required. Public record, lawful reuse and CIOS admission distinct; no raw documents republished, no licence grant or withdrawal invented. Prior held ONS workbook and TPC-004 gates unchanged."
+    },
+    {
+      "id": "R113-NG-C-P6-BOUNDARY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F08",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F29",
+        "R77-NG-M02",
+        "R77-NG-M04",
+        "R77-NG-M08",
+        "R77-NG-M09",
+        "R77-NG-P01",
+        "R77-NG-P02",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF pp6,38–46 gas utility and accounts"
+        },
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF p18 footnote 1"
+        }
+      ],
+      "text": "P6.1 role-chain candidate: US gas utility Boston Gas operates distribution, transports others’ gas, sells commodity/regulated service and receives pipeline/corporate services. Former Colonial Gas historical cost partition not separate current entity. Do not add US operations/turnover/asset values to UK GVA, aggregate upstream supplier cost with buyer turnover, or treat operating-role taxonomy as formal SIC. R107 MECO/NECO electric evidence stays separate; actual group net contributions and geographic overlap held."
+    },
+    {
+      "id": "R113-NG-C-VIEW",
+      "kind": "presentation",
+      "group_ids": [
+        "R113-NG-G-2023-INCOME",
+        "R113-NG-G-2023-BALANCE",
+        "R113-NG-G-2024-INCOME",
+        "R113-NG-G-2024-BALANCE",
+        "R113-NG-G-2025-INCOME",
+        "R113-NG-G-2025-BALANCE",
+        "R113-NG-G-2023-WAGES",
+        "R113-NG-G-2023-WORKFORCE",
+        "R113-NG-G-2024-WAGES",
+        "R113-NG-G-2024-WORKFORCE",
+        "R113-NG-G-2025-WAGES",
+        "R113-NG-G-2025-WORKFORCE",
+        "R113-NG-G-2023-BILLED-CUSTOMERS",
+        "R113-NG-G-2024-BILLED-CUSTOMERS",
+        "R113-NG-G-2025-BILLED-CUSTOMERS",
+        "R113-NG-G-2023-GAS-COST",
+        "R113-NG-G-2023-PIPELINE-1",
+        "R113-NG-G-2023-PIPELINE-2",
+        "R113-NG-G-2023-PIPELINE-3",
+        "R113-NG-G-2024-GAS-COST",
+        "R113-NG-G-2024-PIPELINE-1",
+        "R113-NG-G-2024-PIPELINE-2",
+        "R113-NG-G-2024-PIPELINE-3",
+        "R113-NG-G-2025-GAS-COST",
+        "R113-NG-G-2025-PIPELINE-1",
+        "R113-NG-G-2025-PIPELINE-2",
+        "R113-NG-G-2025-PIPELINE-3",
+        "R113-NG-G-2023-CORPORATE-SERVICES",
+        "R113-NG-G-2024-CORPORATE-SERVICES",
+        "R113-NG-G-2025-CORPORATE-SERVICES"
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F08",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F14",
+        "R77-NG-F18",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-F24",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-M04",
+        "R77-NG-M05",
+        "R77-NG-M13",
+        "R77-NG-M19",
+        "R77-NG-M20",
+        "R77-NG-P02",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF pp3–4,39–47"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF pp3–4,39–47"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF pp2–3,38–46"
+        },
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp281,441–443,553–557,640–642"
+        }
+      ],
+      "text": "P6.2 candidate native Landscape separate CY23/24/25 USD regulatory income and assets, labelled end-year basis; Inside gas commodity/pipeline transport/customer delivery versus affiliate services and billing workflow; Forces timeline May24 CSS migration, Nov24/Jan25 company-reported service failures, Jun25 final complex-account resolution claim, Nov26 rate order and GSEP audit directive with future Kraken dates distinctly conditional. Drill down exact original source+locator and reported vs decision vs candidate caveats; do not graph unresolved gas-service count, customer averages, or implied cause. Independent Source, model and native QA first."
+    },
+    {
+      "id": "R113-NG-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F06",
+        "R77-NG-F10",
+        "R77-NG-F14",
+        "R77-NG-F15",
+        "R77-NG-F16",
+        "R77-NG-F17",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F21",
+        "R77-NG-F22",
+        "R77-NG-F23",
+        "R77-NG-F24",
+        "R77-NG-F25",
+        "R77-NG-F26",
+        "R77-NG-F27",
+        "R77-NG-F28",
+        "R77-NG-F30",
+        "R77-NG-F31",
+        "R77-NG-M13",
+        "R77-NG-M20",
+        "R77-NG-P01",
+        "R77-NG-P03",
+        "R77-NG-P04",
+        "R77-NG-P05",
+        "R77-NG-P06",
+        "R77-NG-P07"
+      ],
+      "source_refs": [],
+      "text": "Independent researchers should first confirm Boston Gas legal and group perimeter and most recent regulatory/GAAP actuals; re-read DPU 26-50 compliance tariff and eventual DPU 27-20 audit actual status; validate corporate service provider and named pipeline legal roles/current contract terms; resolve billing/asset population inconsistencies; obtain platform/control, suppliers, outcome and accountability evidence. No independent current certification assessment available; gap-led remains appropriate."
+    }
+  ]
+}

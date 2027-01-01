@@ -1,0 +1,1348 @@
+{
+  "records": [
+    {
+      "id": "R113-NG-G-2023-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1901.052223"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1127.046939"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "111.423702"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "245.915774"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1600.172249"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million; source label Total Utility Operating Income",
+          "unit": "USD million",
+          "value": "300.879974"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million; source label Total Interest Charges",
+          "unit": "USD million",
+          "value": "90.317471"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "179.508335"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p3, printed condensed p1, Statement of Income, current-year column (b); USD displayed integer; exact ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million; source label Total Assets and Other Debits",
+          "unit": "USD million",
+          "value": "11440.979015"
+        },
+        {
+          "metric": "utility_plant",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million; source label Utility Plant, accounts 101–107 gross including CWIP, separate depreciation reserve",
+          "unit": "USD million",
+          "value": "9529.103391"
+        },
+        {
+          "metric": "utility_plant_depreciation_reserve",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "2713.608767"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "3283.82375"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "2561"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "12.085464"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "285.804883"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p4, printed condensed p2, Balance Sheet, End of Year columns; USD displayed integer; exact ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-GAS-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "residential_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "1255.382604"
+        },
+        {
+          "metric": "commercial_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "218.935633"
+        },
+        {
+          "metric": "industrial_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "183.233815"
+        },
+        {
+          "metric": "public_authority_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "0.745741"
+        },
+        {
+          "metric": "gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "1658.297793"
+        },
+        {
+          "metric": "gas_resale_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "103.684864"
+        },
+        {
+          "metric": "gas_transportation_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "267.522706"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p39, printed p43 Gas Operating Revenues account 400, amount for year column (b); rows 2,4,5,6,9,10,15; USD integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-WAGES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "salaries_and_wages",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas department",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Annual wages including operating expenses, construction and other accounts; not solely opex; exact USD million",
+          "unit": "USD million",
+          "value": "364.294796"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p44, printed p47 summary of O&M expenses line 46, annual USD integer; ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-WORKFORCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "employees",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas department",
+          "period": "2023-12-31",
+          "basis": "Reported closing employees including administrative, operating, maintenance, construction, other and part-time employees; not FTE",
+          "unit": "people",
+          "value": "1348"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p44, printed p47 line 47 total employees, end-of-year displayed people integer"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-BILLED-CUSTOMERS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "customer_count",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – sales to ultimate consumers billed-count subset",
+          "period": "2023-12-31",
+          "basis": "Per Bills Rendered; December 31 column, not total network connections, meter population or average customer count",
+          "unit": "customers",
+          "value": "965241"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p40, printed p44 Sales of Gas to Ultimate Consumers, line 34 total, column (f) December 31 billed count"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-GAS-COST",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_commodity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "356.012689"
+        },
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "228.093926"
+        },
+        {
+          "metric": "purchased_gas_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "546.333893"
+        },
+        {
+          "metric": "purchased_gas_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "575.941559"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p47, printed p48b Purchased Gas, lines 7, 8, 12, 16, USD amount col (e); integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-PIPELINE-1",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Algonquin Gas Transmission supplier role",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "104.540764"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p46, printed p48a Purchased Gas schedule, Algonquin Gas Transmission row 7 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-PIPELINE-2",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Tennessee Gas Pipeline supplier role",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "54.013491"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p46, printed p48a Purchased Gas schedule, Tennessee Gas Pipeline row 19 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-PIPELINE-3",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Texas Eastern supplier role",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "29.07189"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p46, printed p48a Purchased Gas schedule, Texas Eastern row 23 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-CORPORATE-SERVICES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – National Grid Corporate Services",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "DPU General Information item 11, annual charged amount, shared service not direct groupwide procurement or cash spend; USD converted to million",
+          "unit": "USD million",
+          "value": "364.574374"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p11, printed p5 General Information item 11 Management Fees and Expenses, National Grid Corporate Services annual charge, USD integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2023-NETWORK-PLANT-ADDITIONS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "transmission_and_distribution_plant_additions",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – regulatory gas plant accounts",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Account schedule total transmission and distribution plant additions; not total capex, excludes CWIP and retirements; exact USD million",
+          "unit": "USD million",
+          "value": "751.341299"
+        },
+        {
+          "metric": "gas_mains_plant_additions",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – regulatory gas plant accounts",
+          "period": "2023-01-01/2023-12-31",
+          "basis": "Account 367 mains additions, subset of total transmission and distribution plant additions; gross regulatory account changes, not cash capex; exact USD million",
+          "unit": "USD million",
+          "value": "593.700071"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p20, Utility Plant–Gas (continued), account 367 mains row 5 and total transmission/distribution row 14; annual Additions col (c), not net investment; USD exact"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "2085.612723"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1234.162975"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "115.140448"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "270.110935"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1763.458267"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million; source label Total Utility Operating Income",
+          "unit": "USD million",
+          "value": "322.154456"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million; source label Total Interest Charges",
+          "unit": "USD million",
+          "value": "88.177276"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "212.397657"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p3, printed condensed p1, Statement of Income, current-year column (b); USD displayed integer; exact ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million; source label Total Assets and Other Debits",
+          "unit": "USD million",
+          "value": "12391.003832"
+        },
+        {
+          "metric": "utility_plant",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million; source label Utility Plant, accounts 101–107 gross including CWIP, separate depreciation reserve",
+          "unit": "USD million",
+          "value": "10313.6958"
+        },
+        {
+          "metric": "utility_plant_depreciation_reserve",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "2889.173976"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "3498.84214"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "2550"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "8.757473"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "791.417023"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p4, printed condensed p2, Balance Sheet, End of Year columns; USD displayed integer; exact ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-GAS-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "residential_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "1345.32095"
+        },
+        {
+          "metric": "commercial_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "226.571103"
+        },
+        {
+          "metric": "industrial_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "186.08079"
+        },
+        {
+          "metric": "public_authority_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "0.802385"
+        },
+        {
+          "metric": "gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "1758.775228"
+        },
+        {
+          "metric": "gas_resale_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "71.571969"
+        },
+        {
+          "metric": "gas_transportation_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "281.035416"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p39, printed p43 Gas Operating Revenues account 400, amount for year column (b); rows 2,4,5,6,9,10,15; USD integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-WAGES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "salaries_and_wages",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas department",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Annual wages including operating expenses, construction and other accounts; not solely opex; exact USD million",
+          "unit": "USD million",
+          "value": "388.280426"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p44, printed p47 summary of O&M expenses line 46, annual USD integer; ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-WORKFORCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "employees",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas department",
+          "period": "2024-12-31",
+          "basis": "Reported closing employees including administrative, operating, maintenance, construction, other and part-time employees; not FTE",
+          "unit": "people",
+          "value": "1465"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p44, printed p47 line 47 total employees, end-of-year displayed people integer"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-BILLED-CUSTOMERS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "customer_count",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – sales to ultimate consumers billed-count subset",
+          "period": "2024-12-31",
+          "basis": "Per Bills Rendered; December 31 column, not total network connections, meter population or average customer count",
+          "unit": "customers",
+          "value": "942025"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p40, printed p44 Sales of Gas to Ultimate Consumers, line 34 total, column (f) December 31 billed count"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-GAS-COST",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_commodity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "340.436904"
+        },
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "241.572692"
+        },
+        {
+          "metric": "purchased_gas_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "594.820429"
+        },
+        {
+          "metric": "purchased_gas_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "542.968969"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p47, printed p48b Purchased Gas, lines 7, 8, 12, 16, USD amount col (e); integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-PIPELINE-1",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Algonquin Gas Transmission supplier role",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "107.033543"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p46, printed p48a Purchased Gas schedule, Algonquin Gas Transmission row 7 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-PIPELINE-2",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Tennessee Gas Pipeline supplier role",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "52.830563"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p46, printed p48a Purchased Gas schedule, Tennessee Gas Pipeline row 19 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-PIPELINE-3",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Texas Eastern supplier role",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "38.807515"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p46, printed p48a Purchased Gas schedule, Texas Eastern row 23 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-CORPORATE-SERVICES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – National Grid Corporate Services",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "DPU General Information item 11, annual charged amount, shared service not direct groupwide procurement or cash spend; USD converted to million",
+          "unit": "USD million",
+          "value": "350.240396"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p11, printed p5 General Information item 11 Management Fees and Expenses, National Grid Corporate Services annual charge, USD integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2024-NETWORK-PLANT-ADDITIONS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "transmission_and_distribution_plant_additions",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – regulatory gas plant accounts",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Account schedule total transmission and distribution plant additions; not total capex, excludes CWIP and retirements; exact USD million",
+          "unit": "USD million",
+          "value": "780.917309"
+        },
+        {
+          "metric": "gas_mains_plant_additions",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – regulatory gas plant accounts",
+          "period": "2024-01-01/2024-12-31",
+          "basis": "Account 367 mains additions, subset of total transmission and distribution plant additions; gross regulatory account changes, not cash capex; exact USD million",
+          "unit": "USD million",
+          "value": "553.183864"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p20, Utility Plant–Gas (continued), account 367 mains row 5 and total transmission/distribution row 14; annual Additions col (c), not net investment; USD exact"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-INCOME",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "2344.010557"
+        },
+        {
+          "metric": "operation_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1385.442848"
+        },
+        {
+          "metric": "maintenance_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "127.388553"
+        },
+        {
+          "metric": "depreciation_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "292.704891"
+        },
+        {
+          "metric": "total_operating_expenses",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "1975.698661"
+        },
+        {
+          "metric": "net_utility_operating_income",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million; source label Total Utility Operating Income",
+          "unit": "USD million",
+          "value": "368.311896"
+        },
+        {
+          "metric": "net_interest_charges",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million; source label Total Interest Charges",
+          "unit": "USD million",
+          "value": "112.03237"
+        },
+        {
+          "metric": "net_income",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Massachusetts DPU condensed regulatory return, actual calendar-year USD converted exactly to million",
+          "unit": "USD million",
+          "value": "238.717773"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p2, printed condensed p1, Statement of Income, current-year column (b); USD displayed integer; exact ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-BALANCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "total_assets",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million; source label Total Assets and Other Debits",
+          "unit": "USD million",
+          "value": "13206.872666"
+        },
+        {
+          "metric": "utility_plant",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million; source label Utility Plant, accounts 101–107 gross including CWIP, separate depreciation reserve",
+          "unit": "USD million",
+          "value": "11056.194589"
+        },
+        {
+          "metric": "utility_plant_depreciation_reserve",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "3091.780785"
+        },
+        {
+          "metric": "proprietary_capital",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "3955.714659"
+        },
+        {
+          "metric": "long_term_debt",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "3005"
+        },
+        {
+          "metric": "receivables_from_associated_companies",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "14.24902"
+        },
+        {
+          "metric": "payables_to_associated_companies",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU condensed regulatory return, end-of-year regulatory account balance (not US GAAP net assets), reported USD converted exactly to million",
+          "unit": "USD million",
+          "value": "309.38646"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p3, printed condensed p2, Balance Sheet, End of Year columns; USD displayed integer; exact ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-GAS-SALES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "residential_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "1573.390916"
+        },
+        {
+          "metric": "commercial_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "254.54104"
+        },
+        {
+          "metric": "industrial_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "222.844956"
+        },
+        {
+          "metric": "public_authority_gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "0.903315"
+        },
+        {
+          "metric": "gas_sales_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "2051.680227"
+        },
+        {
+          "metric": "gas_resale_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "72.060063"
+        },
+        {
+          "metric": "gas_transportation_revenue",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas operating revenue account 400",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU gas revenue schedule year actual; source categories residential, commercial small, industrial large, public authorities, ultimate consumer subtotal, resale and transport of gas of others; non-additive subtotal; USD million",
+          "unit": "USD million",
+          "value": "315.974761"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p38, printed p43 Gas Operating Revenues account 400, amount for year column (b); rows 2,4,5,6,9,10,15; USD integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-WAGES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "salaries_and_wages",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas department",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Annual wages including operating expenses, construction and other accounts; not solely opex; exact USD million",
+          "unit": "USD million",
+          "value": "413.732055"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p43, printed p47 summary of O&M expenses line 46, annual USD integer; ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-WORKFORCE",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "employees",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – gas department",
+          "period": "2025-12-31",
+          "basis": "Reported closing employees including administrative, operating, maintenance, construction, other and part-time employees; not FTE",
+          "unit": "people",
+          "value": "1496"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p43, printed p47 line 47 total employees, end-of-year displayed people integer"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-BILLED-CUSTOMERS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "customer_count",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – sales to ultimate consumers billed-count subset",
+          "period": "2025-12-31",
+          "basis": "Per Bills Rendered; December 31 column, not total network connections, meter population or average customer count",
+          "unit": "customers",
+          "value": "924942"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p39, printed p44 Sales of Gas to Ultimate Consumers, line 34 total, column (f) December 31 billed count"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-GAS-COST",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_commodity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "534.79309"
+        },
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "245.305625"
+        },
+        {
+          "metric": "purchased_gas_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "801.957973"
+        },
+        {
+          "metric": "purchased_gas_expense",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Purchased Gas accounts 804–806",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU actual cost/expense schedule: commodity, transport/capacity, purchased cost, reconciled expense; overlapping/intermediate subtotals not additive; USD converted to million",
+          "unit": "USD million",
+          "value": "670.261118"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p46, printed p48b Purchased Gas, lines 7, 8, 12, 16, USD amount col (e); integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-PIPELINE-1",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Algonquin Gas Transmission supplier role",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "115.51114"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p45, printed p48a Purchased Gas schedule, Algonquin Gas Transmission row 7 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-PIPELINE-2",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Tennessee Gas Pipeline supplier role",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "49.162999"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p45, printed p48a Purchased Gas schedule, Tennessee Gas Pipeline row 19 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-PIPELINE-3",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "gas_transportation_and_capacity_cost",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – Texas Eastern supplier role",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU Purchased Gas annual actual transportation and capacity costs by provider; not signed contract value, cash settlement, or supplier total revenue; reported USD converted to million",
+          "unit": "USD million",
+          "value": "37.50268"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p45, printed p48a Purchased Gas schedule, Texas Eastern row 23 transportation and capacity charges, col (e), integer USD ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-CORPORATE-SERVICES",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "affiliate_service_company_charges",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – National Grid Corporate Services",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "DPU General Information item 11, annual charged amount, shared service not direct groupwide procurement or cash spend; USD converted to million",
+          "unit": "USD million",
+          "value": "213.500312"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p10, printed p5 General Information item 11 Management Fees and Expenses, National Grid Corporate Services annual charge, USD integer ÷ 1,000,000"
+        }
+      ]
+    },
+    {
+      "id": "R113-NG-G-2025-NETWORK-PLANT-ADDITIONS",
+      "enterprise": "National Grid",
+      "classification": "reported fact",
+      "novelty": "new_candidate",
+      "metrics": [
+        {
+          "metric": "transmission_and_distribution_plant_additions",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – regulatory gas plant accounts",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Account schedule total transmission and distribution plant additions; not total capex, excludes CWIP and retirements; exact USD million",
+          "unit": "USD million",
+          "value": "701.068945"
+        },
+        {
+          "metric": "gas_mains_plant_additions",
+          "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – regulatory gas plant accounts",
+          "period": "2025-01-01/2025-12-31",
+          "basis": "Account 367 mains additions, subset of total transmission and distribution plant additions; gross regulatory account changes, not cash capex; exact USD million",
+          "unit": "USD million",
+          "value": "431.104607"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p19, Utility Plant–Gas (continued), account 367 mains row 5 and total transmission/distribution row 14; annual Additions col (c), not net investment; USD exact"
+        }
+      ]
+    }
+  ]
+}

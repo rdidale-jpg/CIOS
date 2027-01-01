@@ -1,0 +1,570 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R113-UKE-HEE-retrofit",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R113-UKE-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-13",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_1 A8:N8, A19:B21, K19:K21, N19:N21; notes A23 onward"
+        }
+      ],
+      "text": "DESNZ March 2026 accredited official statistics; calendar 2023/24/25 total scheme measures installed 332,659 / 449,026 / 385,041; ECO 270,018 / 335,196 / 271,728; GBIS 4,107 / 54,761 / 67,032. Scope Great Britain with scheme territorial restrictions, installations not unique homes or total UK retrofit. All provisional. Exact printed integers; no supported measure-installation predicate in pinned structured vocabulary."
+    },
+    {
+      "id": "R113-UKE-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-04",
+        "UKE-06",
+        "UKE-11",
+        "UKE-13",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_2 A8:N8, rows 19–21 B,K,N; notes A23:A32"
+        }
+      ],
+      "text": "By 2023/24/25, first-time ECO households 51,570 / 62,236 / 60,541; GBIS household recipients 3,395 / 43,639 / 45,702; scheme total household positions 89,240 / 135,344 / 126,859. Not distinct across schemes; ECO earliest reported installation month, including cross-phase exclusion; other schemes differ. Not commercial customers."
+    },
+    {
+      "id": "R113-UKE-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-17",
+        "UKE-19",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T3_1 A7:O8, M12:O12,M14:O14,M17:O17,M19:O19; ECO measure labels B rows"
+        }
+      ],
+      "text": "ECO actual reported measure categories CY2023/24/25: heat pumps 13,423 / 17,178 / 13,569; solar PV 14,284 / 21,415 / 25,822; heating controls 139,755 / 174,100 / 137,167; solid wall insulation 19,786 / 33,061 / 23,236. Distinct measure counts, not manufacturers’ sales, equipment revenue, capacity, customers or verified efficiency savings."
+    },
+    {
+      "id": "R113-UKE-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-15",
+        "UKE-19",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_8 A6:C6, rows 13–15; note A17"
+        }
+      ],
+      "text": "Flexible Eligibility mechanism reported ECO measures 49,200 / 95,528 / 107,749 for CY2023/24/25; GBIS Flex 8 / 3,361 / 7,360. These are subsets within scheme totals; not counts of eligible households or local authority contracts."
+    },
+    {
+      "id": "R113-UKE-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-16",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T5_1 A7:J7, H18:J20, notes A22:A25"
+        }
+      ],
+      "text": "Supplier-reported estimated ECO delivery/administration/total costs in nominal GBP million: CY2023 £1,482.6m / £33.0m / £1,515.6m; CY2024 £1,868.5m / £32.5m / £1,900.9m; CY2025 £1,429.0m / £33.2m / £1,462.2m. These are rounded estimates based on quarterly submissions, not audited actual expenditure or market GVA. Reporting by installation quarter after April 2017; total can differ from displayed component sums due to rounding."
+    },
+    {
+      "id": "R113-UKE-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-16",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T5_4 A6:M6, M7:M16, notes A17:A20"
+        }
+      ],
+      "text": "GBIS aggregate quarterly estimated costs April 2023–December 2025 in nominal reported pounds million: delivery £366.0m, admin £22.1m, total £388.1m; on-gas delivery £328.0m and off-gas £38.0m, low-income £168.5m and general group £197.4m, Flex £19.1m and Innovation £37.1m. Partitions overlap: Flex and Innovation are of-which lines, low/general and gas status distinct. Delivery purchase costs exclude VAT and may include installer search, installation and marketing costs; admin includes IT, compliance, technical monitoring and support functions. No actual spend, market revenue, contract awards or additive total."
+    },
+    {
+      "id": "R113-UKE-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-11",
+        "UKE-13",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T1_1 A6:C6, A163:C171, notes A173:A176"
+        }
+      ],
+      "text": "November 2026 latest ECO installation monthly data: Jan–Sep 2026 measures 14,880, 11,843, 4,552, 1,936, 2,859, 2,480, 2,710, 2,650, 2,567; first-time households 3,638, 2,771, 1,044, 457, 646, 596, 678, 694, 741. Exact monthly values, provisional; no full-year 2026 close or compliance conclusion."
+    },
+    {
+      "id": "R113-UKE-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-15",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T5_1 A7:J7, H60:J61; notes A63:A69"
+        }
+      ],
+      "text": "November 2026 supplier cost estimates Q1 2026 delivery £148.5m, admin £8.2m, total £156.7m; Q2 £25.0m, £5.8m, £30.9m. Table period ends June 2026 despite delivery-count series extending September. Rounded estimates, no cash payment or audited spend claim."
+    },
+    {
+      "id": "R113-UKE-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T1_1 A151:C162; notes A173:A176"
+        }
+      ],
+      "text": "At latest November 2026 revision, calendar 2025 individual ECO measures and household counts by month are preserved in exact source selectors; January through December rows 151–162. Same-period revision path only, not a second additive history."
+    },
+    {
+      "id": "R113-UKE-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T5_1 A56:J59; notes A63:A69"
+        }
+      ],
+      "text": "Latest November 2026 revision of 2025 cost quarters separately retained: Q1 total £347.5m; Q2 £325.9m; Q3 £408.2m; Q4 £382.7m, all rounded provisional estimated nominal costs. Exact source display and stored values captured; not a second annual series or actual expenditure."
+    },
+    {
+      "id": "R113-UKE-C11",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-15",
+        "UKE-17",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "Printed p24 Technical Information, data in this release"
+        }
+      ],
+      "text": "Publication reports Ofgem gathers ECO and GBIS data from energy companies. NEC Software Solutions UK manages national Green Deal measure lodgement; Energy Savings Trust Scotland manages Scottish lodgement; Green Deal Central Charge Database manages plans; Green Deal ORB administers organisation certification. ICF administered GHGV data collection. Local authorities/local energy hubs administer LAD/HUG funding; registered providers of social housing administer SHDF funding. These are evidenced institutional/data-flow roles, not procurement contracts or present-day incumbency assertions."
+    },
+    {
+      "id": "R113-UKE-C12",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-13",
+        "UKE-19",
+        "UKE-20",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "Printed p24 Technical Information, WH:LG paragraph"
+        }
+      ],
+      "text": "WH:LG allocation early 2025: 74 projects involving 271 English local authorities (more than 97% of eligible authorities) allocated funding according to the report. Exact allocation dates/individual grants not stated in this document; no inference of payment, project completion, full customer count or current delivery. Do not force funded_projects date or denominator."
+    },
+    {
+      "id": "R113-UKE-C13",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-09",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-extension",
+          "location": "Executive summary and Question 1, Government response"
+        }
+      ],
+      "text": "Government 23 Jan 2026 policy response: ECO4 obligation end extended by nine months to 31 December 2026, no increased target or carry-over arrangement; GBIS stated end retained at 31 March 2026. Purpose to allow obligation completion and remediation of non-compliant installations. Not proof of actual successful scheme closure, supplier compliance or remediation outcomes."
+    },
+    {
+      "id": "R113-UKE-C14",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-20",
+        "UKE-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-recovery",
+          "location": "Executive summary; Amending the ECO4 Order: Government response"
+        }
+      ],
+      "text": "Government 9 Feb 2026 response announced ECO4 order amendment to identify barred public grants for measure-level funding; stated that suppliers spent above original impact-assessment expectation and direct DESNZ cost recovery could reduce risk of upward price-cap adjustment if government decides to pay. No actual transfer or future commercial opportunity asserted. Listed excluded grants include SHDF, BUS, LAD, GHGV, HUG, Warm Homes local and social schemes plus Scottish/Welsh schemes; reconcile statute and actual grant decision independently."
+    },
+    {
+      "id": "R113-UKE-C15",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-05",
+        "UKE-15",
+        "UKE-16",
+        "UKE-19",
+        "UKE-21"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-extension",
+          "location": "Executive summary"
+        },
+        {
+          "source_id": "R113-UKE-S-recovery",
+          "location": "Executive summary"
+        }
+      ],
+      "text": "Government reports November 2025 budget decision of no successor supplier obligation and announced additional £1.5bn grant funding for lower-income home upgrades. This is an announced commitment, not actual spending, UK GVA or named supplier procurement."
+    },
+    {
+      "id": "R113-UKE-C16",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-page",
+          "location": "Documents, Details, footer"
+        },
+        {
+          "source_id": "R113-UKE-S-interim-page",
+          "location": "Documents, Details, footer"
+        }
+      ],
+      "text": "DESNZ March 2026 publication landing links the original detailed ODS and PDF; publication date 19 March 2026. November 2026 headline landing links exact original ODS; published 26 November. Both disclose provisional/revisable official statistics and OGL terms. No unsupported XLSX or query-bearing workbook used."
+    },
+    {
+      "id": "R113-UKE-C17",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-16",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_1 B21; T1_2 B21"
+        },
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T1_1 B151:C171"
+        }
+      ],
+      "text": "Summing the November source monthly integer cells B151:B162 and C151:C162 produces 271,057 measures and 60,491 earliest-installation household positions for CY2025; compares to March annual printed 271,728 and 60,541. Difference -671 and -50, respectively, is arithmetic from different publication vintages, not evidence of removal, error, contractor failure or canonical replacement. Revalidation path; do not append or overwrite historical periods. Sum Jan–Sep 2026 B163:B171/C163:C171 = 46,477 / 11,265, not annual or total all schemes."
+    },
+    {
+      "id": "R113-UKE-C18",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-03",
+        "UKE-05",
+        "UKE-07",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "Printed pp17,24; technical sources"
+        },
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T5_1 and T5_4 notes"
+        }
+      ],
+      "text": "Preserve economic partitions: obligated energy supplier administration (D role), building retrofit/installation (typically adjacent construction, classify enterprise activity not scheme), insulation and heating equipment manufacturers (adjacent C roles), local/public programme administration, data systems and accreditation oversight. No approved SIC reclassification or new entity creation. Estimated delivery cost, grants and household measures cannot be summed with supplier revenues or treated as industry GVA."
+    },
+    {
+      "id": "R113-UKE-C19",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-05",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T1_1 A151:C171"
+        },
+        {
+          "source_id": "R113-UKE-S-extension",
+          "location": "Government response"
+        },
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "Printed p17 costs"
+        }
+      ],
+      "text": "Observed activity declined sharply after March 2026 relative to prior monthly cohort; policy extension explicitly focused on obligation completion and remediation. Plausible association, not proof of causation, not prediction of supplier viability or a demand forecast. Do not interpret the reported annual cost decrease as efficiency without volume, mix, quality and cost-basis reconciliation."
+    },
+    {
+      "id": "R113-UKE-C20",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_1, T1_2, T5_1; Further_Info revision policy"
+        },
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T1_1, T5_1"
+        }
+      ],
+      "text": "HOLD: pinned structured predicate list has no accurate measure-installation or household scheme-recipient metric; not equivalent to customer_count, network_connections or funded_projects. Published estimated costs and modelled savings must not be promoted as actual monetary facts. Preserve exact printed integer and cost display selectors in this provenance manifest for appropriate independent route. No manufactured closed groups."
+    },
+    {
+      "id": "R113-UKE-C21",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-15",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "Contents and T1_1/T1_2/T5_1"
+        },
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "Contents; T1_1 and T5_1 notes"
+        },
+        {
+          "source_id": "R113-UKE-S-extension",
+          "location": "Government response"
+        }
+      ],
+      "text": "HOLD revision/currentness: annual T1_1 note A23 [n1] includes wording about unique first-time households, inconsistent with the T1_1 measure-count heading; T1_2 and PDF separately distinguish households from measures, so retain exact heading/value and flag note for publisher confirmation.  exact 2025 annual vs summed November monthly data differ; publication cost estimates revised by suppliers. Reconcile independent latest originals and definitions. As of this run no new actual full-year 2026 ECO/GBIS close, remediation outcomes, successor grant disbursement or actual post-close liability verified. September delivery and June cost periods not synchronised."
+    },
+    {
+      "id": "R113-UKE-C22",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-20",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "Printed p24 Technical Information"
+        }
+      ],
+      "text": "HOLD role/census and rights: data-administrator named roles do not prove complete contract/supplier population or commercial terms. Current independent scope, admission, rights/purpose/audience, canonical binding, accepted model, rendered journey and certification assessment missing. Keep prior R13 distinct GBIS regulator compliance context; no equivalence or duplicate claim established. ONS query-bearing workbook remains held and not accessed."
+    },
+    {
+      "id": "R113-UKE-C23",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-11",
+        "UKE-15",
+        "UKE-16",
+        "UKE-18",
+        "UKE-19",
+        "UKE-22",
+        "UKE-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_1, T1_2, T5_1"
+        },
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "p24 source roles"
+        },
+        {
+          "source_id": "R113-UKE-S-extension",
+          "location": "Government response"
+        }
+      ],
+      "text": "Landscape: two small separate chart panels for 2023–25 reported measures and first-time households with revision/provisional annotations; no dual-axis misleading scale or sum across populations. Inside: dated DESNZ→Ofgem→obligated suppliers→installers/householders and separate local/social housing grant roles, exact role evidence drill-down. Forces: policy date, cost estimates as estimates, quality remediation uncertainty and source revision; no unsupported scores or predictions."
+    },
+    {
+      "id": "R113-UKE-C24",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-14",
+        "UKE-20",
+        "UKE-21",
+        "UKE-22",
+        "UKE-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "Contents; next update and revision policy"
+        },
+        {
+          "source_id": "R113-UKE-S-recovery",
+          "location": "Government response"
+        }
+      ],
+      "text": "Obtain actual final ECO4 obligation assessments/remediation outcomes, 2026 final comparable cost/activity release, source-specific methodology and current grant allocation/disbursement records. Verify independently exact named provider role and current canonical identity; examine supplier-by-supplier actual delivery only where disclosed, no speculative procurement. Independent certification/readback before maintenance priority switch."
+    }
+  ]
+}

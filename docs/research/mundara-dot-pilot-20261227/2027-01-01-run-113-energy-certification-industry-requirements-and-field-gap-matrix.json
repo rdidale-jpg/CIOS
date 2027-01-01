@@ -1,0 +1,1537 @@
+{
+  "run_index": 113,
+  "wave": 7,
+  "slot_local": "2027-01-01T21:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "exact_expected_parent": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no admission, canonical/model/served change, certification, integration or deployment; current trusted assessment unavailable.",
+  "scope": "Existing UK Energy & Utilities ecosystem; obligated supplier / retrofit contractor, equipment, government scheme administration and oversight / data and assurance enabling positions; not UK GVA or complete census",
+  "requirements_crosswalk": {
+    "UKE": [
+      {
+        "requirement_id": "UKE-01",
+        "name": "Geographic/economic perimeter and exclusions",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[0]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R113-UKE-C18"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[0].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-02",
+        "name": "Official classifications and overlap",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[1]"
+        },
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[1].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-03",
+        "name": "Economic size and contribution",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[2]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C08",
+          "R113-UKE-C10",
+          "R113-UKE-C12",
+          "R113-UKE-C15"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C20"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[2].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-04",
+        "name": "Demand and activity time series",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[3]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02",
+          "R113-UKE-C03",
+          "R113-UKE-C04",
+          "R113-UKE-C07",
+          "R113-UKE-C09"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C17"
+        ],
+        "after_held_claim_refs": [
+          "R113-UKE-C20",
+          "R113-UKE-C21"
+        ],
+        "after_other_context_refs": [],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[3].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-05",
+        "name": "Economic mechanisms by major role",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[4]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C08",
+          "R113-UKE-C10",
+          "R113-UKE-C13",
+          "R113-UKE-C14",
+          "R113-UKE-C15"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C19"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R113-UKE-C18"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[4].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-06",
+        "name": "Historical comparable periods",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[5]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02",
+          "R113-UKE-C03",
+          "R113-UKE-C04",
+          "R113-UKE-C05",
+          "R113-UKE-C07",
+          "R113-UKE-C08",
+          "R113-UKE-C09",
+          "R113-UKE-C10"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C17"
+        ],
+        "after_held_claim_refs": [
+          "R113-UKE-C20",
+          "R113-UKE-C21"
+        ],
+        "after_other_context_refs": [],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[5].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-07",
+        "name": "Material participant population and tier approvals",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[6]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C11",
+          "R113-UKE-C12"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18",
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[6].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-08",
+        "name": "Core role profiles",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[7]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C11"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[7].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-09",
+        "name": "Enabling and oversight role profiles",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[8]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C04",
+          "R113-UKE-C11",
+          "R113-UKE-C12",
+          "R113-UKE-C13",
+          "R113-UKE-C14"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18",
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[8].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-10",
+        "name": "Competition and structure",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[9]"
+        },
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[9].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-11",
+        "name": "Role value chains",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[10]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02",
+          "R113-UKE-C03",
+          "R113-UKE-C04",
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C07",
+          "R113-UKE-C11",
+          "R113-UKE-C12",
+          "R113-UKE-C14"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18",
+          "R113-UKE-C23"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[10].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-12",
+        "name": "Dependencies and control points",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[11]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C03",
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C11",
+          "R113-UKE-C13",
+          "R113-UKE-C14"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[11].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-13",
+        "name": "Customers and demand alternatives",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[12]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02",
+          "R113-UKE-C04",
+          "R113-UKE-C07",
+          "R113-UKE-C12"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[12].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-14",
+        "name": "Suppliers and inter-industry dependencies",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[13]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C03",
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C11"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18",
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[13].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-15",
+        "name": "Regulatory landscape and dated obligations",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[14]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C04",
+          "R113-UKE-C07",
+          "R113-UKE-C08",
+          "R113-UKE-C11",
+          "R113-UKE-C13",
+          "R113-UKE-C14",
+          "R113-UKE-C15"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C21"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C23"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[14].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-16",
+        "name": "Economic, societal and environmental forces",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[15]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C13",
+          "R113-UKE-C14",
+          "R113-UKE-C15"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C17",
+          "R113-UKE-C19"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R113-UKE-C23"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[15].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-17",
+        "name": "Technology and competitive disruption",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[16]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C03",
+          "R113-UKE-C11"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[16].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-18",
+        "name": "PESTLE, Five Forces, SWOT synthesis",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[17]"
+        },
+        "after_contextual_candidate_refs": [],
+        "after_inference_claim_refs": [
+          "R113-UKE-C19"
+        ],
+        "after_held_claim_refs": [],
+        "after_other_context_refs": [
+          "R113-UKE-C23"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[17].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-19",
+        "name": "Structural change and programmes",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[18]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C03",
+          "R113-UKE-C04",
+          "R113-UKE-C07",
+          "R113-UKE-C08",
+          "R113-UKE-C12",
+          "R113-UKE-C13",
+          "R113-UKE-C14",
+          "R113-UKE-C15"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C17",
+          "R113-UKE-C19"
+        ],
+        "after_held_claim_refs": [
+          "R113-UKE-C21"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C23"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[18].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-20",
+        "name": "Disclosed contracts, partnerships and commercial questions",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[19]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C06",
+          "R113-UKE-C11",
+          "R113-UKE-C12",
+          "R113-UKE-C14"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[19].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-21",
+        "name": "Scenarios and decision triggers",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[20]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C13",
+          "R113-UKE-C14",
+          "R113-UKE-C15"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C19"
+        ],
+        "after_held_claim_refs": [
+          "R113-UKE-C21"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[20].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-22",
+        "name": "Temporal revision and conflicts",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[21]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02",
+          "R113-UKE-C05",
+          "R113-UKE-C07",
+          "R113-UKE-C08",
+          "R113-UKE-C09",
+          "R113-UKE-C10",
+          "R113-UKE-C13",
+          "R113-UKE-C16"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C17",
+          "R113-UKE-C19"
+        ],
+        "after_held_claim_refs": [
+          "R113-UKE-C20",
+          "R113-UKE-C21"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C23",
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[21].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-23",
+        "name": "Industry user journey and provenance",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[22]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C01",
+          "R113-UKE-C02",
+          "R113-UKE-C03",
+          "R113-UKE-C04",
+          "R113-UKE-C05",
+          "R113-UKE-C06",
+          "R113-UKE-C07",
+          "R113-UKE-C08",
+          "R113-UKE-C09",
+          "R113-UKE-C10",
+          "R113-UKE-C11",
+          "R113-UKE-C12",
+          "R113-UKE-C16"
+        ],
+        "after_inference_claim_refs": [
+          "R113-UKE-C17"
+        ],
+        "after_held_claim_refs": [
+          "R113-UKE-C20",
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C18",
+          "R113-UKE-C23"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[22].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      },
+      {
+        "requirement_id": "UKE-24",
+        "name": "Scope and independent release review",
+        "applicability": "proposed applicable, no approved exclusions",
+        "before": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.requirements_crosswalk.UKE[23]"
+        },
+        "after_contextual_candidate_refs": [
+          "R113-UKE-C16"
+        ],
+        "after_inference_claim_refs": [],
+        "after_held_claim_refs": [
+          "R113-UKE-C20",
+          "R113-UKE-C21",
+          "R113-UKE-C22"
+        ],
+        "after_other_context_refs": [
+          "R113-UKE-C24"
+        ],
+        "after_disposition": "Context-only research evidence / exception; no admitted or certified closure",
+        "remaining_action": {
+          "prior": {
+            "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+            "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+            "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+            "json_pointer": "$.requirements_crosswalk.UKE[23].remaining_action"
+          },
+          "current": "Verify original exact selector/definitions, latest full-year actuals, roles and independent identity, Source/admission, model, served and assessment; see linked context"
+        },
+        "independent_stages": {
+          "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+          "canonical_binding": "open; exact subject, material perimeter and identity",
+          "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+          "model_acceptance": "open; no accepted model or GVA interpretation",
+          "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+          "certification_review": "trusted current assessment absent; independent approval required"
+        }
+      }
+    ]
+  },
+  "industry_before_after_fields": [
+    {
+      "domain": "identity and economic perimeter",
+      "requirement_links": [
+        "UKE-01",
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[0]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C01",
+        "R113-UKE-C02",
+        "R113-UKE-C04",
+        "R113-UKE-C11",
+        "R113-UKE-C12",
+        "R113-UKE-C13",
+        "R113-UKE-C14"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R113-UKE-C22"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[0].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    },
+    {
+      "domain": "multi-period economics and activity",
+      "requirement_links": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-05",
+        "UKE-06",
+        "UKE-22"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[1]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C01",
+        "R113-UKE-C02",
+        "R113-UKE-C03",
+        "R113-UKE-C04",
+        "R113-UKE-C05",
+        "R113-UKE-C06",
+        "R113-UKE-C07",
+        "R113-UKE-C08",
+        "R113-UKE-C09",
+        "R113-UKE-C10",
+        "R113-UKE-C12",
+        "R113-UKE-C13",
+        "R113-UKE-C14",
+        "R113-UKE-C15",
+        "R113-UKE-C16"
+      ],
+      "after_inference_claim_refs": [
+        "R113-UKE-C17",
+        "R113-UKE-C19"
+      ],
+      "after_held_claim_refs": [
+        "R113-UKE-C20",
+        "R113-UKE-C21"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C23",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[1].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    },
+    {
+      "domain": "functions, value chain and service flows",
+      "requirement_links": [
+        "UKE-08",
+        "UKE-09",
+        "UKE-11",
+        "UKE-12",
+        "UKE-13",
+        "UKE-14"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[2]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C01",
+        "R113-UKE-C02",
+        "R113-UKE-C03",
+        "R113-UKE-C04",
+        "R113-UKE-C05",
+        "R113-UKE-C06",
+        "R113-UKE-C07",
+        "R113-UKE-C11",
+        "R113-UKE-C12",
+        "R113-UKE-C13",
+        "R113-UKE-C14"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R113-UKE-C22"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C23",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[2].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    },
+    {
+      "domain": "leadership, regulation and accountability",
+      "requirement_links": [
+        "UKE-07",
+        "UKE-09",
+        "UKE-15",
+        "UKE-24"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[3]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C04",
+        "R113-UKE-C07",
+        "R113-UKE-C08",
+        "R113-UKE-C11",
+        "R113-UKE-C12",
+        "R113-UKE-C13",
+        "R113-UKE-C14",
+        "R113-UKE-C15",
+        "R113-UKE-C16"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R113-UKE-C20",
+        "R113-UKE-C21",
+        "R113-UKE-C22"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C23",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[3].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    },
+    {
+      "domain": "technology and material dependencies",
+      "requirement_links": [
+        "UKE-12",
+        "UKE-14",
+        "UKE-17",
+        "UKE-19"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[4]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C03",
+        "R113-UKE-C04",
+        "R113-UKE-C05",
+        "R113-UKE-C06",
+        "R113-UKE-C07",
+        "R113-UKE-C08",
+        "R113-UKE-C11",
+        "R113-UKE-C12",
+        "R113-UKE-C13",
+        "R113-UKE-C14",
+        "R113-UKE-C15"
+      ],
+      "after_inference_claim_refs": [
+        "R113-UKE-C17",
+        "R113-UKE-C19"
+      ],
+      "after_held_claim_refs": [
+        "R113-UKE-C21",
+        "R113-UKE-C22"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C23",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[4].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    },
+    {
+      "domain": "supplier/customer/contract role and lifecycle",
+      "requirement_links": [
+        "UKE-13",
+        "UKE-14",
+        "UKE-20"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[5]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C01",
+        "R113-UKE-C02",
+        "R113-UKE-C03",
+        "R113-UKE-C04",
+        "R113-UKE-C05",
+        "R113-UKE-C06",
+        "R113-UKE-C07",
+        "R113-UKE-C11",
+        "R113-UKE-C12",
+        "R113-UKE-C14"
+      ],
+      "after_inference_claim_refs": [],
+      "after_held_claim_refs": [
+        "R113-UKE-C22"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[5].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    },
+    {
+      "domain": "dated strategy, forces, mechanisms and outcomes",
+      "requirement_links": [
+        "UKE-15",
+        "UKE-16",
+        "UKE-17",
+        "UKE-18",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "before": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+        "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+        "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+        "json_pointer": "$.industry_before_after_fields[6]"
+      },
+      "after_contextual_candidate_refs": [
+        "R113-UKE-C01",
+        "R113-UKE-C02",
+        "R113-UKE-C03",
+        "R113-UKE-C04",
+        "R113-UKE-C05",
+        "R113-UKE-C06",
+        "R113-UKE-C07",
+        "R113-UKE-C08",
+        "R113-UKE-C09",
+        "R113-UKE-C10",
+        "R113-UKE-C11",
+        "R113-UKE-C12",
+        "R113-UKE-C13",
+        "R113-UKE-C14",
+        "R113-UKE-C15",
+        "R113-UKE-C16"
+      ],
+      "after_inference_claim_refs": [
+        "R113-UKE-C17",
+        "R113-UKE-C19"
+      ],
+      "after_held_claim_refs": [
+        "R113-UKE-C20",
+        "R113-UKE-C21",
+        "R113-UKE-C22"
+      ],
+      "after_other_context_refs": [
+        "R113-UKE-C18",
+        "R113-UKE-C23",
+        "R113-UKE-C24"
+      ],
+      "after": "context/holds only; unchanged independent stage",
+      "native_target": "Landscape/Inside/Forces evidence view; scope, basis and period visible",
+      "graphic_and_drill_down": "Source-specific separate measure and cost estimate charts, role-flow; see C23; no GVA or customer sum.",
+      "remaining_action": {
+        "prior": {
+          "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+          "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+          "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+          "json_pointer": "$.industry_before_after_fields[6].remaining_action"
+        },
+        "current": "Resolve holds C20–22 and obtain C24 evidence"
+      },
+      "stages": {
+        "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+        "canonical_binding": "open; exact subject, material perimeter and identity",
+        "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+        "model_acceptance": "open; no accepted model or GVA interpretation",
+        "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+        "certification_review": "trusted current assessment absent; independent approval required"
+      }
+    }
+  ],
+  "industry_role_census": {
+    "prior_exact": {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-107-energy-certification-requirements-and-field-gap-matrix.json",
+      "ref": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+      "blob": "9b7b74301a4fb85c66c4687ed219df2e69f2ef9e",
+      "json_pointer": "$.industry_role_census"
+    },
+    "new_scope": "GB and England-specific as source; evidenced named roles conditional canonical binding, no new profile name",
+    "context_refs": [
+      "R113-UKE-C01",
+      "R113-UKE-C02",
+      "R113-UKE-C03",
+      "R113-UKE-C04",
+      "R113-UKE-C05",
+      "R113-UKE-C06",
+      "R113-UKE-C07",
+      "R113-UKE-C08",
+      "R113-UKE-C09",
+      "R113-UKE-C10",
+      "R113-UKE-C11",
+      "R113-UKE-C12",
+      "R113-UKE-C13",
+      "R113-UKE-C14",
+      "R113-UKE-C15",
+      "R113-UKE-C16",
+      "R113-UKE-C17",
+      "R113-UKE-C18",
+      "R113-UKE-C19",
+      "R113-UKE-C20",
+      "R113-UKE-C21",
+      "R113-UKE-C22",
+      "R113-UKE-C23",
+      "R113-UKE-C24"
+    ]
+  },
+  "stages": {
+    "source_admission": "open; rights, use purpose, audience, revision, lifecycle/withdrawal",
+    "canonical_binding": "open; exact subject, material perimeter and identity",
+    "independent_original_review": "open; no admitted fact or novelty; independent review of exact values, units, revision and conflicts",
+    "model_acceptance": "open; no accepted model or GVA interpretation",
+    "served_coverage": "unverified/unchanged; independent Landscape/Inside/Forces readback and HUS QA",
+    "certification_review": "trusted current assessment absent; independent approval required"
+  },
+  "counts": {
+    "candidate_groups": 0,
+    "metric_positions": 0,
+    "context_items": 24,
+    "context_kinds": {
+      "fact_requiring_other_route": 16,
+      "analysis": 2,
+      "industry_aggregation": 1,
+      "exception": 3,
+      "presentation": 1,
+      "recommendation": 1
+    },
+    "requirement_rows": 24,
+    "field_domains": 7
+  }
+}

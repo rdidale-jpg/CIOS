@@ -1,0 +1,669 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R113-SSE",
+  "group_links": [
+    {
+      "group_id": "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R113-SSE-G-FOYERS-2018",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F21",
+        "R77-SSE-M09",
+        "R77-SSE-P04"
+      ]
+    },
+    {
+      "group_id": "R113-SSE-G-SLOY-2018",
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F21",
+        "R77-SSE-M09",
+        "R77-SSE-P04"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R113-SSE-C-LEGAL",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F03",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CHID",
+          "location": "Company overview, identity, office, status, SIC, accounts, confirmation statement"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF p5 §2.10 generation licence company number"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF p1 Table 1 authorised person and company number"
+        }
+      ],
+      "text": "SSE Generation Limited company number 02310571, active private company incorporated 31 October 1988. Registry SIC 35110 (production of electricity) and latest accounts made up to 31 March 2026, confirmation statement 16 June 2026. Exact legal licensee at Foyers in Ofgem notice and Sloy permit holder independently corroborated; no inferred SSE plc direct asset liability, UK GVA, complete ownership chain, legal-account consolidation or actual legal accounts. Existing SSE route only; company registry licence and SEPA reuse rights unverified."
+    },
+    {
+      "id": "R113-SSE-C-PLANT-BASE",
+      "kind": "context",
+      "group_ids": [
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F10",
+        "R77-SSE-F21",
+        "R77-SSE-M09",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-DUKES18",
+          "location": "PDF p153 printed p151 Table 5.11 rows Foyers and Sloy"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF p5 §2.10 Foyers two 150 MW turbines and Loch Mhor"
+        }
+      ],
+      "text": "R59-SSE-09 and -11 recorded issuer 152.5 MW Sloy in October 2025 and 300 MW Foyers April 2025. The independent official 2018 table supplies an older installed-capacity benchmark, not fresh current capacity; revalidation candidates. DUKES lists commission years 1950 Sloy and 1974 Foyers. Ofgem describes Foyers two 150 MW reversible turbines, water stored in upper reservoir Loch Mhor, released to generate and replenished by rainfall or pumping; no operating output, availability, energy storage duration, current plant rating or new commissioned project claimed. Keep R59 de-rated auction figures 139 MW and 279 MW, proposed Sloy pumping and Foyers Falls conventional site separate."
+    },
+    {
+      "id": "R113-SSE-C-MARKET-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F04",
+        "R77-SSE-F05",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M03",
+        "R77-SSE-M05",
+        "R77-SSE-M07",
+        "R77-SSE-M13",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF pp3–7 §§2.1–2.13 Balancing Mechanism, TCLC, Foyers and FY2021 system-flagged accepted bid volume"
+        }
+      ],
+      "text": "Under the then Electricity System Operator balancing mechanism, participating generators submit bids to reduce expected generation or increase consumption, and offers to increase generation or reduce consumption for a half-hourly settlement period. Bid/offer prices in GBP/MWh are deviations from Final Physical Notification; system balancing and transmission constraints are distinct but related functions. Foyers can draw grid electricity to pump water or export generation. TCLC restricts excessive benefit through generation reduction during transmission constraints; it is not a generic restriction on power import. Historical operator role labelled ESO; no present corporate/operator identity assumed. System operator settlement costs ultimately recovered through balancing charges. Under the northern transmission export constraints, Ofgem reported Foyers had 219 GWh total system-flagged accepted bid volume in the financial year ending 31 March 2021 (PDF §2.12, pp6–7), and ranked ninth in GB by count of those accepted bids, not by volume. This exact historical accepted-bid volume is neither total actual output/availability nor an identified payment or energy capacity; retained as contextual fact because accepted finite predicate does not represent it. No individual commercial customer, contract, exact price or revenue asserted."
+    },
+    {
+      "id": "R113-SSE-C-CASE-CHRONOLOGY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M13",
+        "R77-SSE-M18",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-OPEN21",
+          "location": "Opening date, closing date, case scope"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF pp1–2 §§1.1–1.8; pp8–9 §§2.15–2.17"
+        }
+      ],
+      "text": "Ofgem investigated Foyers bid pricing after SSE introduced revised prices in May 2020. Opened case 4 October 2021; March 2023 admission of breach; proposed penalty June 2023; final decision 25 July 2023. Required payment by 5 September 2023. Regulator found revised prices during constraints secured an excessive benefit relative to unconstrained operation; no inference of current violation, intentional wrongdoing or complete compliance."
+    },
+    {
+      "id": "R113-SSE-C-SENIOR-ACCOUNTABILITY",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F11",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CASE23",
+          "location": "Findings and Outcome narrative"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF pp16–18 §§4.4–4.12, aggravating/mitigating circumstances"
+        }
+      ],
+      "text": "Ofgem found senior management had revised Foyers pricing strategy by benchmarking other constrained pumped storage facilities, rather than considering site-specific costs and benefits. It found no evidence SSE knowingly/deliberately breached the condition, but senior management ought to have understood the risk. Actual named decision makers, control design, board oversight and current tested implementation not established. This is dated attributed regulator finding, not a present-day blame inference."
+    },
+    {
+      "id": "R113-SSE-C-ENFORCEMENT-STRUCTURE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F21",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF p14 §3.17, pp16–17 §§4.5–4.8, p20 §§4.22–4.24, p2 §§1.7–1.8"
+        },
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "PDF p124 Appendix II SSE row"
+        }
+      ],
+      "text": "Ofgem quantified £5.58m consumer detriment by estimating excess accepted generation-reduction bid payments during May 2020–March 2021 after allowing for uncertainty; this is not separately measured actual cash loss and not the total wider detriment. Penal element £6m before 30% early settlement reduction, £4.2m after it. £9.78m is the total final consequence (estimated detriment component plus penal component), implemented under the decision as £1 statutory penalty and £9,780,000 less £1 voluntary redress. ARA reports these obligations, not parent-company P&L or cash receipt. Do not add these descriptions twice or treat £9.78m as a statutory fine. Estimated detriment, counterfactual price and settlement mechanism retained here, not atomic."
+    },
+    {
+      "id": "R113-SSE-C-PAYMENT",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F21",
+        "R77-SSE-F30",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-PAID24",
+          "location": "Paragraph citing earlier SSE payment of £9.78m to Redress Fund"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF p2 §1.8 payment condition and deadline"
+        },
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "PDF p124 Appendix II agreed redress"
+        }
+      ],
+      "text": "Ofgem press release of 4 March 2024 states SSE had paid £9.78m into the Redress Fund. This establishes reported payment by that publication date, not precise remittance date or original settlement ledger. Final notice and ARA distinguish exact cash obligations (£1 statutory penalty, remainder to redress); press release rounds fund amount. Do not equate report-year decision to audited SSE expense, actual receipt timestamp or claim punctuality."
+    },
+    {
+      "id": "R113-SSE-C-REMEDIATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F09",
+        "R77-SSE-F11",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M03",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CASE23",
+          "location": "Outcome, commitment to new pricing methodology"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF pp1–2 §1.4 and p20 settlement rationale"
+        }
+      ],
+      "text": "SSE admitted breach and committed to a revised methodology for Foyers pricing; early settlement recognised in decision. This is actual reported commitment rather than tested deployed methodology or control effectiveness. Independent review should seek pricing policy control owners, monitoring of accepted bids, audit/assurance outcome, period and implementation confirmation, without assuming failure or success."
+    },
+    {
+      "id": "R113-SSE-C-INDUSTRY-GUIDANCE",
+      "kind": "context",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F29",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M13",
+        "R77-SSE-M18",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-GUIDE24",
+          "location": "PDF p10 §§2.14–2.15 recent compliance work and Foyers case"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF pp3–5 TCLC context"
+        }
+      ],
+      "text": "Ofgem’s 10 June 2024 guidance decision cites Foyers alongside other enforcement cases and identifies a programme of compliance work in response to rising constraint-management costs and potential TCLC concerns. Distinguish general regulatory pressure and firm-specific historical enforcement, check current guidance and enforcement evidence independently. This does not establish specific current breach, new contract or measured causal force."
+    },
+    {
+      "id": "R113-SSE-C-SLOY-APPLICATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CAR26",
+          "location": "Application details, consultation dates, representation extract"
+        }
+      ],
+      "text": "SEPA records receipt on 4 July 2025 of SSE Generation Limited application to vary Sloy CAR/L/1011861; consultation ran 5 March–16 April 2026. Representation extract is linked but final project CAR decision not shown on this consultation page. This advances R59 held water-authorisation route to an exact regulator process, not proof of pumping-project approval, construction, commissioning or complete stakeholder census."
+    },
+    {
+      "id": "R113-SSE-C-SLOY-VARIATION",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F02",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M03",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-EASR26",
+          "location": "Results updated 22 December 2026, grant 21 December 2026, application and consultation"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF pp1–2 Table 1 and p4 Schedule A, §§3.5–3.5.1/Table 3.2"
+        }
+      ],
+      "text": "Distinct EASR consultation APP2026-00000284 ran 9 July–6 August 2026 for variation of CAR/L/1011861/V2/VN05 to improve Kinglas Water ecological health by altering flows associated with the hydro scheme. SEPA granted EAS/P/6103783 VAR01 21 December 2026, published result 22 December. Signed notice Table 1 identifies SSE Generation Limited 02310571, former CAR/L/1011861/V2; effective date explicitly 21 December 2027. From that future date the condition prohibits abstraction at Allt Uaine A6(1) (tributary of Kinglas Water) throughout the year when local flow is below 0.019 m³/second (Table 3.2 printed unit m3/second). This is an issued future-effective regulatory threshold, not measured flow, performance, new storage project authorisation or actual ecological outcome. Notice includes appeal route; no appeal state inferred. Context only, exact source reuse rights held."
+    },
+    {
+      "id": "R113-SSE-C-DEPENDENCY-ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F07",
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F25",
+        "R77-SSE-F26",
+        "R77-SSE-F29",
+        "R77-SSE-M01",
+        "R77-SSE-M02",
+        "R77-SSE-M06",
+        "R77-SSE-M07",
+        "R77-SSE-M10",
+        "R77-SSE-M11",
+        "R77-SSE-M12",
+        "R77-SSE-M13",
+        "R77-SSE-M14",
+        "R77-SSE-M15",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF §§2.1–2.10 and 4.5–4.8 mechanism and detriment"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF p4 future water abstraction condition"
+        }
+      ],
+      "text": "Candidate analytical dependency: existing hydro/stored energy operation depends on physical water and transmission constraints plus balancing price governance and environmental authorisation. Foyers demonstrates one historical commercial/regulatory downside; Sloy future condition adds specific water-operating threshold. A pressure model should keep actual price settlement history, regulatory finding, future effective rule and physical measurements separate; no quantitative PESTLE/SWOT/timing, causal advantage, buyer intent, procurement opportunity, financial forecast or commercial score without independent evidence."
+    },
+    {
+      "id": "R113-SSE-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F03",
+        "R77-SSE-F04",
+        "R77-SSE-F08",
+        "R77-SSE-F25",
+        "R77-SSE-F29",
+        "R77-SSE-M02",
+        "R77-SSE-M08",
+        "R77-SSE-M09",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P02",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-DUKES18",
+          "location": "PDF p153 Table 5.11 station type/region/nameplate"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF pp3–5 generation and system operation roles"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF p1 legal authorised person and p4 environmental operating rule"
+        }
+      ],
+      "text": "P6.1 partition candidate: electricity generation/conventional hydro vs pumped storage distinction, physical network and system-operator/balancing role, legal generation licence and water regulator role; distinguish operating role from Companies House SIC. Nameplate capacities non-additive with de-rated awards, pumping loads and plant output. Settlement/redress costs are transfers/decisions not UK economic GVA or new production. No national numeric partition or canonical industry mutation."
+    },
+    {
+      "id": "R113-SSE-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F03",
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F24",
+        "R77-SSE-F30",
+        "R77-SSE-M03",
+        "R77-SSE-M05",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "PDF p124 source row"
+        },
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF §§1.1–1.8, 2.10, 3.17, 4.22–4.24"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF Table 1, Table 3.2"
+        }
+      ],
+      "text": "Landscape evidence cards: FY23/24 £1 penalty and £9,779,999 agreed redress in one scoped decision; a footnote distinguishes Ofgem estimated detriment and later rounded reported transfer. Separate historical installed MW evidence panel with dates and labels for 2018 vs R59 2025 issuer evidence. Inside: physical pumped storage/grid/water/regulator role flow, label previous ESO and legal licensee, no fictitious volume arrows. Forces: dated 2020 pricing, 2021 investigation, 2023 final redress, 2024 reported payment, 2026 regulatory grant and future effective 2027 milestone in separate Sloy lane; uncertainty/held icons and source links. No chart of forecast or estimated output, no chart stacking payment and its components. Native served review and actual accepted evidence required."
+    },
+    {
+      "id": "R113-SSE-C-HOLD-FINANCE",
+      "kind": "exception",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F13",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CHID",
+          "location": "Last accounts made up to 31 March 2026"
+        },
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "Appendix II decision rather than SSE P&L"
+        }
+      ],
+      "text": "Hold actual SSE Generation Limited annual signed accounts and latest applicable interim, complete legal/group reconciliation, plant-specific operating revenue/margin, cash timing and three comparable periods. Ofgem enforcement amounts cannot complete ordinary economics, expense recognition or actual remittance verification. Carry prior SSE group and Clyde JV reporting gap; no invented N/A."
+    },
+    {
+      "id": "R113-SSE-C-HOLD-OPERATIONS",
+      "kind": "exception",
+      "group_ids": [
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F26",
+        "R77-SSE-F31",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M16",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF §§2.1–2.10 pricing, operation and technology scope"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF p4 future regulatory threshold"
+        }
+      ],
+      "text": "Hold current actual plant generation/pumping/availability, storage capacity/duration, settlement price/flows, balancing agreement and service state, current SSE accountabilities, installed control technology, measured water levels/flows, authorised app/cloud/data/cyber controls, named OEM/service suppliers, signed contracts/SLA, workforce and actual performance. No contract state or relationship from inference."
+    },
+    {
+      "id": "R113-SSE-C-HOLD-PERMITS",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CAR26",
+          "location": "What happens next; representation extract"
+        },
+        {
+          "source_id": "R113-SSE-S-EASR26",
+          "location": "Result and separate variation"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF pp1–4 permit variation, effective date and appeals"
+        }
+      ],
+      "text": "Obtain complete current underlying base permit and all variations, December 2026 notice applicability/effective date and appeal state, exact relationship (if any) between pumping-project CAR consultation and separate ecological EASR variation, signed project consent through clean authorised route, monitoring evidence and delivered outcomes. R59 query-bearing planning source remains held; no query retrieval or bypass. Rights for SEPA material remain held despite public access."
+    },
+    {
+      "id": "R113-SSE-C-RIGHTS-STAGES",
+      "kind": "exception",
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F06",
+        "R77-SSE-F24",
+        "R77-SSE-M13",
+        "R77-SSE-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-OF-RIGHTS",
+          "location": "Website Crown-copyright OGL terms and third-party exceptions"
+        },
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "PDF p4 OGL v3.0"
+        },
+        {
+          "source_id": "R113-SSE-S-DUKES18",
+          "location": "PDF p2 Crown copyright/OGL"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF official notice, rights unconfirmed"
+        },
+        {
+          "source_id": "R113-SSE-S-CHID",
+          "location": "Footer copyright"
+        }
+      ],
+      "text": "Ofgem and BEIS facts have published reuse terms subject to scope/exclusions; no new Source admission, operation grant or downstream audience assumed. SEPA and Companies House contextual originals held for applicable rights/operation review. Exact byte capture matching on two retrievals; no raw documents carried into PR. Missing current independent assessment means only candidate research; no canonical mutation, model acceptance, live served readback, certification or maintenance-mode switch."
+    }
+  ]
+}

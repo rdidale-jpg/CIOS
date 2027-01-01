@@ -1,0 +1,3243 @@
+{
+  "run_index": 113,
+  "wave": 7,
+  "slot_local": "2027-01-01T21:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "research_start_main": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "publication_main_verified": "55ce534a6ba446610ec5ae4e75a9c810c67a6c96",
+  "exact_expected_parent": "f80c74c2fa66b6135fd0ef21afdf92fbdeaf103f",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "sources": [
+    {
+      "source_id": "R113-NG-S-BGC23",
+      "url": "https://www.mass.gov/doc/bgc-2023/download",
+      "sha256": "f5256819fd4d0c2359dda00773b787e56a7847a510c70daa858a3d84d94a09aa",
+      "publisher": "Boston Gas Company, official Massachusetts Department of Public Utilities Annual Return host",
+      "title": "Boston Gas Company annual return for the year ended December 31, 2023",
+      "document_date": "2024-03-28",
+      "document_date_basis": "Signed certification of condensed return PDF p6; date visually checked against scan",
+      "reporting_period": "2023-01-01/2023-12-31",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Two independently completed HTTP 200 PDF GETs, identical complete original bytes, clean queryless exact source URL; raw temporarily retained for verification, not republished",
+      "original_format": "PDF",
+      "original_byte_count": 327315,
+      "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+      "locator": "PDF pp3–6 condensed financial return; p10 officers; p11 item 11; p20 utility plant; pp39–47 gas revenue, billed customers, workforce and purchased gas; p51 sendout; p58 gas services; p64 regulatory ROE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synthesis only. Official public DPU host / required regulatory public filing; specific commercial/automated operation and audience permission not established. No actual CIOS Source admission or grant. Third-party rights and licence check remains open.",
+      "licence_status": "Public regulator-hosted original; no specific open reuse licence verified for exact PDF. State host is not a blanket third-party licence. Independent Source owner required.",
+      "lifecycle": "Current eligibility/withdrawal unknown; exact original revision verified at retrieval; not current eligibility assertion; no expiry fabricated.",
+      "limitation": "Private regulated utility statutory submissions as filed, regulator-hosted; exact date of publication unknown, date is signed certification. No independent statutory US GAAP equivalence, latest 2026 interim/consolidation, currentness or coverage. Reported integer USD values exactly divided by 1,000,000; no raw content republished. Distinguish regulatory hypothetical return, billed vs physical counts, gross account plant and allocation. No inferred open licence; third-party rights and Source owner decision required.",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "topic_comparators": {
+          "historical_artifacts_screened_when_strand_authored": 69,
+          "keywords": [
+            "boston gas",
+            "d.p.u. 26-50",
+            "algonquin gas transmission"
+          ],
+          "hits": [],
+          "qualification": "No keyword hit in available historical observation/context files at capture; independent equivalence and novelty review open."
+        },
+        "disposition": "No exact URL or SHA hit in current-head source comparators. Candidate only."
+      },
+      "strand": "NG",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-NG-S-BGC24",
+      "url": "https://www.mass.gov/doc/boston-gas-ar-2024/download",
+      "sha256": "c9d413fc6c24a93fa765be7538d055a23cfda736e4f310ef68e3d881458f16e7",
+      "publisher": "Boston Gas Company, official Massachusetts Department of Public Utilities Annual Return host",
+      "title": "Boston Gas Company annual return for the year ended December 31, 2024",
+      "document_date": "2025-03-31",
+      "document_date_basis": "Signed certification of condensed return PDF p6; signed date and cover letter match",
+      "reporting_period": "2024-01-01/2024-12-31",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Two independently completed HTTP 200 PDF GETs, identical complete original bytes, clean queryless exact source URL; raw temporarily retained for verification, not republished",
+      "original_format": "PDF",
+      "original_byte_count": 1168087,
+      "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+      "locator": "PDF pp3–6 condensed financial return; p10 officers; p11 item 11; p20 utility plant; pp39–47 gas revenue, billed customers, workforce and purchased gas; p51 sendout; p58 gas services; p64 regulatory ROE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synthesis only. Official public DPU host / required regulatory public filing; specific commercial/automated operation and audience permission not established. No actual CIOS Source admission or grant. Third-party rights and licence check remains open.",
+      "licence_status": "Public regulator-hosted original; no specific open reuse licence verified for exact PDF. State host is not a blanket third-party licence. Independent Source owner required.",
+      "lifecycle": "Current eligibility/withdrawal unknown; exact original revision verified at retrieval; not current eligibility assertion; no expiry fabricated.",
+      "limitation": "Private regulated utility statutory submissions as filed, regulator-hosted; exact date of publication unknown, date is signed certification. No independent statutory US GAAP equivalence, latest 2026 interim/consolidation, currentness or coverage. Reported integer USD values exactly divided by 1,000,000; no raw content republished. Distinguish regulatory hypothetical return, billed vs physical counts, gross account plant and allocation. No inferred open licence; third-party rights and Source owner decision required.",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "topic_comparators": {
+          "historical_artifacts_screened_when_strand_authored": 69,
+          "keywords": [
+            "boston gas",
+            "d.p.u. 26-50",
+            "algonquin gas transmission"
+          ],
+          "hits": [],
+          "qualification": "No keyword hit in available historical observation/context files at capture; independent equivalence and novelty review open."
+        },
+        "disposition": "No exact URL or SHA hit in current-head source comparators. Candidate only."
+      },
+      "strand": "NG",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-NG-S-BGC25",
+      "url": "https://www.mass.gov/doc/boston-gas-ar-2025/download",
+      "sha256": "bfcc7d12379508c04bdd9397f5f9620643eb9f1e70dcaed75e7b79c75cc67017",
+      "publisher": "Boston Gas Company, official Massachusetts Department of Public Utilities Annual Return host",
+      "title": "Boston Gas Company annual return for the year ended December 31, 2025",
+      "document_date": "2026-03-19",
+      "document_date_basis": "Signed certification of condensed return PDF p5; date visually checked against scan",
+      "reporting_period": "2025-01-01/2025-12-31",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Two independently completed HTTP 200 PDF GETs, identical complete original bytes, clean queryless exact source URL; raw temporarily retained for verification, not republished",
+      "original_format": "PDF",
+      "original_byte_count": 1089620,
+      "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US)",
+      "locator": "PDF pp2–5 condensed financial return; p9 officers; p10 item 11; p19 utility plant; pp38–46 gas revenue, billed customers, workforce and purchased gas; p50 sendout; p57 gas services; p63 regulatory ROE",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synthesis only. Official public DPU host / required regulatory public filing; specific commercial/automated operation and audience permission not established. No actual CIOS Source admission or grant. Third-party rights and licence check remains open.",
+      "licence_status": "Public regulator-hosted original; no specific open reuse licence verified for exact PDF. State host is not a blanket third-party licence. Independent Source owner required.",
+      "lifecycle": "Current eligibility/withdrawal unknown; exact original revision verified at retrieval; not current eligibility assertion; no expiry fabricated.",
+      "limitation": "Private regulated utility statutory submissions as filed, regulator-hosted; exact date of publication unknown, date is signed certification. No independent statutory US GAAP equivalence, latest 2026 interim/consolidation, currentness or coverage. Reported integer USD values exactly divided by 1,000,000; no raw content republished. Distinguish regulatory hypothetical return, billed vs physical counts, gross account plant and allocation. No inferred open licence; third-party rights and Source owner decision required.",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "topic_comparators": {
+          "historical_artifacts_screened_when_strand_authored": 69,
+          "keywords": [
+            "boston gas",
+            "d.p.u. 26-50",
+            "algonquin gas transmission"
+          ],
+          "hits": [],
+          "qualification": "No keyword hit in available historical observation/context files at capture; independent equivalence and novelty review open."
+        },
+        "disposition": "No exact URL or SHA hit in current-head source comparators. Candidate only."
+      },
+      "strand": "NG",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-NG-S-DPU2650",
+      "url": "https://www.mass.gov/doc/dpu-26-50-final-order-113026/download",
+      "sha256": "645efc1ca24a0d2f4f1c22602b93bba29c29a8be1a64356e34a0579255f99a43",
+      "publisher": "Massachusetts Department of Public Utilities",
+      "title": "D.P.U. 26-50, final order of November 30, 2026",
+      "document_date": "2026-11-30",
+      "document_date_basis": "Regulator order issue date printed PDF p1",
+      "reporting_period": "Petition 2026-01-16, order 2026-11-30; historical comparatives and stipulated new rates from 2026-12-01, billing implementation 2027-01-01 subject to compliance",
+      "retrieval_date": "2027-01-01",
+      "retrieval_scope": "Two independently completed HTTP 200 PDF GETs, identical complete original bytes, clean queryless exact source URL; raw temporarily retained for verification, not republished",
+      "original_format": "PDF",
+      "original_byte_count": 3101333,
+      "scope": "Boston Gas Company legal regulated gas utility (Massachusetts, US) – DPU 26-50 final rate proceeding",
+      "locator": "PDF p18 printed p3 footnote 1; p277 p262 ROE/capital structure; pp281,289 p266,274 billing platform; pp441–443 p426–428 billing issue; pp552–557 p537–542 audit/ROE; pp626–628 p611–613 AMR/decoupling; pp640–642 p625–627 Schedule 11/order",
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Research factual extraction and original-word synthesis only. Official public DPU host / required regulatory public filing; specific commercial/automated operation and audience permission not established. No actual CIOS Source admission or grant. Third-party rights and licence check remains open.",
+      "licence_status": "Public regulator-hosted original; no specific open reuse licence verified for exact PDF. State host is not a blanket third-party licence. Independent Source owner required.",
+      "lifecycle": "Current eligibility/withdrawal unknown; exact original revision verified at retrieval; not current eligibility assertion; no expiry fabricated.",
+      "limitation": "Final regulator order exact date, no evidence compliant tariff or implementation/billing actually occurred, audit scope/state future. Actual company evidence recited with attributed status; project cumulative date bounds incomplete, tariff/return design not historical actuals. No open licence or independent Source rights/currentness grant inferred; public record and lawful CIOS operation distinct.",
+      "deduplication": {
+        "screen_exact_url_sha_counts": {
+          "pairs.jsonl": [
+            0,
+            0
+          ],
+          "cross.jsonl": [
+            0,
+            0
+          ],
+          "holds.jsonl": [
+            0,
+            0
+          ]
+        },
+        "topic_comparators": {
+          "historical_artifacts_screened_when_strand_authored": 69,
+          "keywords": [
+            "boston gas",
+            "d.p.u. 26-50",
+            "algonquin gas transmission"
+          ],
+          "hits": [],
+          "qualification": "No keyword hit in available historical observation/context files at capture; independent equivalence and novelty review open."
+        },
+        "disposition": "No exact URL or SHA hit in current-head source comparators. Candidate only."
+      },
+      "strand": "NG",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-FINAL23",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/July%202023%20SSE%20Foyers%20TCLC%20-%20Final%20penalty%20notice.pdf",
+      "sha256": "b385019cb6b77bc65d90cacd1a8e0505037a818cfe55aff0ccf83eed783043da",
+      "byte_length": 471764,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/July%202023%20SSE%20Foyers%20TCLC%20-%20Final%20penalty%20notice.pdf",
+      "effective_url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/July%202023%20SSE%20Foyers%20TCLC%20-%20Final%20penalty%20notice.pdf",
+      "publisher": "Gas and Electricity Markets Authority (Ofgem)",
+      "document_title": "Notice of decision to impose a financial penalty pursuant to section 27A(5) of the Electricity Act 1989",
+      "document_date": "2023-07-25",
+      "reporting_period": "May 2020–March 2021 studied bid periods; October 2021–25 July 2023 investigation; final payment due 5 September 2023",
+      "retrieval_date": "2027-01-01",
+      "scope": "SSE Generation Limited licence 02310571, Foyers pumped storage, Balancing Mechanism (BM) and transmission-constraint enforcement",
+      "original_locator": "PDF pp1–2 §§1.1–1.8; pp3–7 §§2.1–2.13; pp8–9 §§2.15–2.17; p14 §3.17; pp16–21 §§4.1–4.24; p22 final decision",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Ofgem Crown copyright information reusable under Open Government Licence except logos and indicated third-party material, https://www.ofgem.gov.uk/c-ofgem-2026 (R113-SSE-S-OF-RIGHTS); regulator facts only, no third-party graphics or full-document replication. Source owner admission/operation/audience unverified.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "The quantified consumer detriment £5.58m is a regulator estimate. £4.2m penal component after settlement discount; £9.78m final liability, implemented as £1 statutory penalty plus £9,780,000 less £1 redress. Not SSE revenue/expense or exact actual payment receipt; wider impact unquantified. No graphics copied.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-CASE23",
+      "url": "https://www.ofgem.gov.uk/enforcement-case/notice-penalty-sse-generation-limited",
+      "sha256": "b438b4c8e21f0ecbfb8c1d376abc4ccbe0ba5662cd74fc701039e10e8d5680f9",
+      "byte_length": 202814,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/enforcement-case/notice-penalty-sse-generation-limited",
+      "effective_url": "https://www.ofgem.gov.uk/enforcement-case/notice-penalty-sse-generation-limited",
+      "publisher": "Ofgem",
+      "document_title": "Notice of penalty to SSE Generation Limited",
+      "document_date": "2023-07-25",
+      "reporting_period": "Final case closure July 2023; conduct in 2020–21",
+      "retrieval_date": "2027-01-01",
+      "scope": "Regulator narrative of SSE Generation Limited, Foyers pumped storage and TCLC",
+      "original_locator": "Case text: Background, Findings, Outcome",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Ofgem Crown copyright information reusable under Open Government Licence except logos and indicated third-party material, https://www.ofgem.gov.uk/c-ofgem-2026 (R113-SSE-S-OF-RIGHTS); regulator facts only, no third-party graphics or full-document replication. Source owner admission/operation/audience unverified.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Commitment to revised pricing methodology, not audited implementation; no proof of intentional breach; no conclusion about present compliance.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-OPEN21",
+      "url": "https://www.ofgem.gov.uk/enforcement-case/investigation-sse-generation-limiteds-compliance-tclc",
+      "sha256": "20278bc2c09eb2646e0d13b1a9c1a2ef84e2a9472e97998e08af85d31e5aea04",
+      "byte_length": 201559,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/enforcement-case/investigation-sse-generation-limiteds-compliance-tclc",
+      "effective_url": "https://www.ofgem.gov.uk/enforcement-case/investigation-sse-generation-limiteds-compliance-tclc",
+      "publisher": "Ofgem",
+      "document_title": "Investigation into SSE Generation Limited’s compliance with TCLC",
+      "document_date": "2021-10-04 (case opened; later closure metadata)",
+      "reporting_period": "2021-10-04/2023-07-25 case dates",
+      "retrieval_date": "2027-01-01",
+      "scope": "SSE Generation Limited, Foyers, electricity generation licence",
+      "original_locator": "Case status, opening/closure dates; company owns and operates Foyers; case summary and links",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Ofgem Crown copyright information reusable under Open Government Licence except logos and indicated third-party material, https://www.ofgem.gov.uk/c-ofgem-2026 (R113-SSE-S-OF-RIGHTS); regulator facts only, no third-party graphics or full-document replication. Source owner admission/operation/audience unverified.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Original case page was updated with closure outcome; not contemporaneous snapshot of opening text. Dated status verified also in signed final notice.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-PAID24",
+      "url": "https://www.ofgem.gov.uk/press-release/ofgem-action-drives-ps553-million-back-energy-customers",
+      "sha256": "399057bad9581ea8aec138109d91ed19904eec0bda60b5f76257058327728151",
+      "byte_length": 205442,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/press-release/ofgem-action-drives-ps553-million-back-energy-customers",
+      "effective_url": "https://www.ofgem.gov.uk/press-release/ofgem-action-drives-ps553-million-back-energy-customers",
+      "publisher": "Ofgem",
+      "document_title": "Ofgem action drives £55.3 million back to energy customers",
+      "document_date": "2024-03-04",
+      "reporting_period": "Prior SSE redress transfer confirmed by 4 March 2024",
+      "retrieval_date": "2027-01-01",
+      "scope": "Ofgem Dorenell case press release, separate earlier SSE Foyers redress paragraph",
+      "original_locator": "Paragraph following Dorenell discussion naming previous SSE payment of £9.78m",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Ofgem Crown copyright information reusable under Open Government Licence except logos and indicated third-party material, https://www.ofgem.gov.uk/c-ofgem-2026 (R113-SSE-S-OF-RIGHTS); regulator facts only, no third-party graphics or full-document replication. Source owner admission/operation/audience unverified.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Rounded reported prior transfer; exact receipt day and ledger unavailable. Distinct Dorenell/other parties not allocated to SSE.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-GUIDE24",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2024-06/TCLC_guidance_decision_10June24.pdf",
+      "sha256": "7db274197122b5999126f82a96bd288b4c1492484c26540f4dfcfb21fff342b8",
+      "byte_length": 255079,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/sites/default/files/2024-06/TCLC_guidance_decision_10June24.pdf",
+      "effective_url": "https://www.ofgem.gov.uk/sites/default/files/2024-06/TCLC_guidance_decision_10June24.pdf",
+      "publisher": "Gas and Electricity Markets Authority (Ofgem)",
+      "document_title": "Update to the Transmission Constraint Licence Condition guidance",
+      "document_date": "2024-06-10",
+      "reporting_period": "10 June 2024 modification decision",
+      "retrieval_date": "2027-01-01",
+      "scope": "Industry-wide generation licensees and TCLC guidance, including Foyers historical precedent",
+      "original_locator": "PDF p2 licence and p10 §§2.14–2.15 Recent compliance work in relation to TCLC",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Ofgem Crown copyright information reusable under Open Government Licence except logos and indicated third-party material, https://www.ofgem.gov.uk/c-ofgem-2026 (R113-SSE-S-OF-RIGHTS); regulator facts only, no third-party graphics or full-document replication. Source owner admission/operation/audience unverified.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Sector-level enforcement policy context, not SSE-specific finding after July 2023; verify current applicability and any superseding guidance before use. See OGL at PDF p2.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-ARA24",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-04/Ofgem-annual-report-and-accounts-2023-2024.pdf",
+      "sha256": "231e55679c3cb7e16ad180942ac1a345856c667f3c53bcdb43fe711ef2fdcd25",
+      "byte_length": 4956465,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/sites/default/files/2025-04/Ofgem-annual-report-and-accounts-2023-2024.pdf",
+      "effective_url": "https://www.ofgem.gov.uk/sites/default/files/2025-04/Ofgem-annual-report-and-accounts-2023-2024.pdf",
+      "publisher": "Office of Gas and Electricity Markets (Ofgem)",
+      "document_title": "Annual Report and Accounts 2023-24 (HC 321)",
+      "document_date": "2025-01-21 (ordered printed)",
+      "reporting_period": "2023-04-01/2024-03-31",
+      "retrieval_date": "2027-01-01",
+      "scope": "Ofgem enforcement report: SSE Generation Limited, formal breach finding of SLC 20A",
+      "original_locator": "PDF/printed p124 Appendix II Enforcement action, SSE Generation Limited row, decision July 2023, outcome column; PDF p3 reporting period and p4 licence",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "PDF p4 expressly OGL v3.0 except otherwise noted; no third-party reproduction, only original regulator-reported figures. Independent Source admission/operation/audience unknown.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "ARA reports penalty imposed and redress agreed, not receipt or SSE financial statement. £9,780,000 (less £1) explicitly printed; exact currency conversion in candidate. Monetary consequence group only, not separate duplicate from July 2023 notice.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-DUKES18",
+      "url": "https://assets.publishing.service.gov.uk/media/5b802069e5274a4a77e83eb8/DUKES_2018.pdf",
+      "sha256": "63c4dbc6a329b43f77317843673b97169b97aaf0eada12dc6390dc98e0e7a4de",
+      "byte_length": 13364051,
+      "double_capture_verified": true,
+      "requested_url": "https://assets.publishing.service.gov.uk/media/5b802069e5274a4a77e83eb8/DUKES_2018.pdf",
+      "effective_url": "https://assets.publishing.service.gov.uk/media/5b802069e5274a4a77e83eb8/DUKES_2018.pdf",
+      "publisher": "Department for Business, Energy and Industrial Strategy",
+      "document_title": "Digest of United Kingdom Energy Statistics 2018",
+      "document_date": "2018 (July edition)",
+      "reporting_period": "Operational stations at end May 2018",
+      "retrieval_date": "2027-01-01",
+      "scope": "SSE listed generating stations Foyers pumped storage and Sloy conventional hydro, Scotland",
+      "original_locator": "PDF p153 printed p151 Table 5.11 Power Stations in the United Kingdom, SSE company block; Foyers and Sloy rows; column Installed Capacity (MW); §5.86 definitions; PDF p2 licensing",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "PDF p2 Crown copyright 2018 and OGL reusable (third-party exceptions); facts only; independent Source owner operation and admission unknown.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Historical maximum rated installed generation MW, neither contracted de-rated capacity nor actual output/availability or current status. No new capacity ascribed. Distinct printed location Scotland; not economic GVA.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-OF-RIGHTS",
+      "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+      "byte_length": 191487,
+      "double_capture_verified": true,
+      "requested_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "effective_url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "publisher": "Ofgem",
+      "document_title": "Copyright and disclaimer",
+      "document_date": "2026 footer; exact policy publication date not shown",
+      "reporting_period": "Website policy retrieved 1 January 2027",
+      "retrieval_date": "2027-01-01",
+      "scope": "Website Crown-copyright content licence, excluding logos and labelled third-party material",
+      "original_locator": "Copyright and disclaimer, permitted reuse and third-party limitation",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Ofgem Crown copyright information reusable under Open Government Licence except logos and indicated third-party material, https://www.ofgem.gov.uk/c-ofgem-2026 (R113-SSE-S-OF-RIGHTS); regulator facts only, no third-party graphics or full-document replication. Source owner admission/operation/audience unverified.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Rights policy evidence, not independent Source admission or confirmation for every third-party item.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-CAR26",
+      "url": "https://consultation.sepa.org.uk/permits/car-l-1011861-sse-generation-limited-sloy-power/",
+      "sha256": "c766a5207dff4e9614ee7f71937a40647119f7e003da93577cec43479ebc9cc9",
+      "byte_length": 36969,
+      "double_capture_verified": true,
+      "requested_url": "https://consultation.sepa.org.uk/permits/car-l-1011861-sse-generation-limited-sloy-power/",
+      "effective_url": "https://consultation.sepa.org.uk/permits/car-l-1011861-sse-generation-limited-sloy-power/",
+      "publisher": "Scottish Environment Protection Agency (SEPA)",
+      "document_title": "CAR/L/1011861 - SSE Generation Limited: Sloy Power Station, Inveruglus, G83 7DP - CAR consultation",
+      "document_date": "2026-03-05 (consultation opened)",
+      "reporting_period": "Application received 2025-07-04; consultation 2026-03-05/2026-04-16",
+      "retrieval_date": "2027-01-01",
+      "scope": "Sloy application to vary existing water environmental CAR authorisation",
+      "original_locator": "Application details, consultation dates, What happens next and representation notice",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Public regulator notice, copyright/licence for reuse not independently verified (rights lead returned HTTP 404); contextual private research only, no Source eligibility or downstream reuse.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Page describes application and consultation; representation extract posted, final decision not shown on this page. Does not itself establish pumping-project authorisation or implementation. Distinct case from later EASR flow variation.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-EASR26",
+      "url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/",
+      "sha256": "76ee1db26fa05477ee14f9996b4444f68a0083ecc3a29bb6e7950cc521c8d318",
+      "byte_length": 31990,
+      "double_capture_verified": true,
+      "requested_url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/",
+      "effective_url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/",
+      "publisher": "Scottish Environment Protection Agency (SEPA)",
+      "document_title": "APP2026-00000284 - SSE Generation Limited: Sloy Power Station - EASR Variation",
+      "document_date": "2026-12-22 (results updated)",
+      "reporting_period": "Consultation 2026-07-09/2026-08-06; grant 2026-12-21",
+      "retrieval_date": "2027-01-01",
+      "scope": "Separate Sloy variation application CAR/L/1011861/V2/VN05 for Kinglas Water ecological flows",
+      "original_locator": "Results updated, grant paragraph; application purpose; consultation dates",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Public regulator notice, copyright/licence for reuse not independently verified (rights lead returned HTTP 404); contextual private research only, no Source eligibility or downstream reuse.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Grant notice is exact separate PDF; authorisation date not effective date or proof implementation. No conflation with preceding CAR project consultation.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-VAR01",
+      "url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/results/eas-p-6103783-var01.pdf",
+      "sha256": "87bf0132fddd6c582f8465ebe925bbbed2f75d7604d26c29771f7051a9342178",
+      "byte_length": 197000,
+      "double_capture_verified": true,
+      "requested_url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/results/eas-p-6103783-var01.pdf",
+      "effective_url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/results/eas-p-6103783-var01.pdf",
+      "publisher": "Scottish Environment Protection Agency (SEPA)",
+      "document_title": "Variation Notice of a Permit, EAS/P/6103783 VAR01",
+      "document_date": "2026-12-21",
+      "reporting_period": "Notice 2026-12-21; effective 2027-12-21",
+      "retrieval_date": "2027-01-01",
+      "scope": "Sloy, authorised person SSE Generation Limited 02310571; former authorisation CAR/L/1011861/V2",
+      "original_locator": "PDF pp1–2 Table 1 permit/authorised person and effective/notice dates; p4 Schedule A §§3.5–3.5.1 and Table 3.2 Hands Off Flow, Allt Uaine A6(1), 0.019 m3/second all year",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Public regulator notice, copyright/licence for reuse not independently verified (rights lead returned HTTP 404); contextual private research only, no Source eligibility or downstream reuse.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Exact issued permit variation, effective future rather than current operation. Flow condition is regulatory threshold not measured discharge, abstraction, performance, planned pumping commissioning or environmental result; full base permit/variation history, appeal state and operational monitoring remain held.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-SSE-S-CHID",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02310571",
+      "sha256": "1708f523cf1d97e2aec335491ee44cb85f3472c80858d859384eede2581c73b3",
+      "byte_length": 37174,
+      "double_capture_verified": true,
+      "requested_url": "https://find-and-update.company-information.service.gov.uk/company/02310571",
+      "effective_url": "https://find-and-update.company-information.service.gov.uk/company/02310571",
+      "publisher": "Companies House",
+      "document_title": "SSE Generation Limited company overview",
+      "document_date": "Live public register (retrieval 2027-01-01)",
+      "reporting_period": "Snapshot retrieved 2027-01-01; annual accounts made up to 31 March 2026",
+      "retrieval_date": "2027-01-01",
+      "scope": "Single legal entity SSE Generation Limited, registration 02310571, distinct from SSE plc and assets",
+      "original_locator": "Company number, company status/type, registered office, incorporation, accounts, confirmation statement and SIC 35110",
+      "status": "candidate_not_admitted",
+      "operation": "Clean direct public GET twice; exact matching source bytes for private research. No Source grant, replication, LINK or served publication authorised.",
+      "rights": "Crown copyright shown on registry page, no direct licence established from captured page; independent source policy/current operation/audience still required.",
+      "lifecycle": "Independent Source owner checks currentness, permitted purpose, rights, audience, withdrawal, and operation; no invented expiry. Maintain historical notice/revision separately from subsequent variation or outcome.",
+      "limitations": "Registry reports existence/active status and latest reporting date; no signed accounts read or current ultimate-control finding. Rights specific to operation unverified; contextual only.",
+      "prior_exact_pair": null,
+      "prior_comparator_match_count": 0,
+      "canonical_binding": "Existing /mundara/uk/energy/sse; SSE Generation Limited and Foyers/Sloy facilities separately scoped. Independent legal, role and materiality binding; no new shell.",
+      "strand": "SSE",
+      "source_status": "candidate_not_admitted",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-annual-page",
+      "url": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-detailed-report-2025",
+      "sha256": "75e5d71f1a4b7f0a5d1764c0ef3ef2ce195aa84faa2c8ed86d3506247d9aad50",
+      "bytes": 76074,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Household Energy Efficiency Statistics, detailed report 2025",
+      "document_date": "2026-03-19",
+      "reporting_period": "2013-01-01 to 2025-12-31",
+      "scope": "Publication listing; GB unless stated",
+      "retrieval_date": "2027-01-01",
+      "locator": "Documents, Details and licence footer",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "GOV.UK OGL v3 footer; response body rights statement where applicable",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Original PDF/ODS linked; XLSX not retrieved. Accredited official statistics provisional.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-detailed-report-2025",
+          "sha256": "75e5d71f1a4b7f0a5d1764c0ef3ef2ce195aa84faa2c8ed86d3506247d9aad50",
+          "bytes": 76074,
+          "retrieval": "2027-01-01T20:59:14.245320+00:00",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "effective": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-detailed-report-2025",
+          "sha256": "75e5d71f1a4b7f0a5d1764c0ef3ef2ce195aa84faa2c8ed86d3506247d9aad50",
+          "bytes": 76074,
+          "retrieval": "2027-01-01T20:59:16.441543+00:00",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "exact_selectors": [],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-annual-report",
+      "url": "https://assets.publishing.service.gov.uk/media/69ba6cf126909a14239612ed/HEE_Stats_Detailed_Release_March_2026.pdf",
+      "sha256": "4f1e6dad6a2a8d03feacb09ed9a324fe6e6a23bd95374ac63eaeff89d100785e",
+      "bytes": 1603189,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Household Energy Efficiency Statistics, detailed March 2026 report",
+      "document_date": "2026-03-19",
+      "reporting_period": "2013-01-01 to 2025-12-31",
+      "scope": "GB scheme administration and household retrofit; some schemes England-specific",
+      "retrieval_date": "2027-01-01",
+      "locator": "Printed pp1–7, 10–12, 17–18, 24, 27; Table/Chart references",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "Printed p27 licence notice; Crown copyright and third-party exceptions",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Rounded headline not substitute for exact ODS. Reported counts are installations or first-time household cohorts, not all properties/customers or unique across schemes. Modelled cost/savings distinct.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://assets.publishing.service.gov.uk/media/69ba6cf126909a14239612ed/HEE_Stats_Detailed_Release_March_2026.pdf",
+          "sha256": "4f1e6dad6a2a8d03feacb09ed9a324fe6e6a23bd95374ac63eaeff89d100785e",
+          "bytes": 1603189,
+          "retrieval": "2027-01-01T20:59:15.135051+00:00",
+          "content_type": "application/pdf"
+        },
+        {
+          "effective": "https://assets.publishing.service.gov.uk/media/69ba6cf126909a14239612ed/HEE_Stats_Detailed_Release_March_2026.pdf",
+          "sha256": "4f1e6dad6a2a8d03feacb09ed9a324fe6e6a23bd95374ac63eaeff89d100785e",
+          "bytes": 1603189,
+          "retrieval": "2027-01-01T20:59:18.047848+00:00",
+          "content_type": "application/pdf"
+        }
+      ],
+      "exact_selectors": [],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-annual-ods",
+      "url": "https://assets.publishing.service.gov.uk/media/69ba6d13635612b767a466bc/Detailed_HEE_tables_March_2026.ods",
+      "sha256": "7ba150a3944f970bd8fb08d3265f1bb4d9a391c7dfce3af9930438227e7d101e",
+      "bytes": 3322449,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Detailed HEE tables March 2026 (ODS)",
+      "document_date": "2026-03-19",
+      "reporting_period": "2013-01-01 to 2025-12-31",
+      "scope": "GB unless otherwise stated; England-only scheme exceptions",
+      "retrieval_date": "2027-01-01",
+      "locator": "Contents A1:E52; Further_Info A2:A4,A13:A17; T1_1,T1_2,T1_8,T3_1,T5_1,T5_4",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "Further_Info A2:A4 in exact ODS; GOV.UK publication page licence footer",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Provisional; display integers preserved; cost rows estimated and rounded nominal GBP m. No unsupported structured predicates or assumed exact dates.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://assets.publishing.service.gov.uk/media/69ba6d13635612b767a466bc/Detailed_HEE_tables_March_2026.ods",
+          "sha256": "7ba150a3944f970bd8fb08d3265f1bb4d9a391c7dfce3af9930438227e7d101e",
+          "bytes": 3322449,
+          "retrieval": "2027-01-01T20:59:15.388979+00:00",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+        },
+        {
+          "effective": "https://assets.publishing.service.gov.uk/media/69ba6d13635612b767a466bc/Detailed_HEE_tables_March_2026.ods",
+          "sha256": "7ba150a3944f970bd8fb08d3265f1bb4d9a391c7dfce3af9930438227e7d101e",
+          "bytes": 3322449,
+          "retrieval": "2027-01-01T20:59:18.095958+00:00",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+        }
+      ],
+      "exact_selectors": [
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "B19",
+          "original_display": "270,018",
+          "original_office_value": "270018",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "K19",
+          "original_display": "4,107",
+          "original_office_value": "4107",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "N19",
+          "original_display": "332,659",
+          "original_office_value": "332659",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "B20",
+          "original_display": "335,196",
+          "original_office_value": "335196",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "K20",
+          "original_display": "54,761",
+          "original_office_value": "54761",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "N20",
+          "original_display": "449,026",
+          "original_office_value": "449026",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "B21",
+          "original_display": "271,728",
+          "original_office_value": "271728",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "K21",
+          "original_display": "67,032",
+          "original_office_value": "67032",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C01",
+          "sheet": "T1_1",
+          "cell": "N21",
+          "original_display": "385,041",
+          "original_office_value": "385041",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB government schemes; ECO/GBIS subsets",
+          "basis": "Installation calendar year; as reported March 2026, provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "B19",
+          "original_display": "51,570",
+          "original_office_value": "51570",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "K19",
+          "original_display": "3,395",
+          "original_office_value": "3395",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "N19",
+          "original_display": "89,240",
+          "original_office_value": "89240",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "B20",
+          "original_display": "62,236",
+          "original_office_value": "62236",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "K20",
+          "original_display": "43,639",
+          "original_office_value": "43639",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "N20",
+          "original_display": "135,344",
+          "original_office_value": "135344",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "B21",
+          "original_display": "60,541",
+          "original_office_value": "60541",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "K21",
+          "original_display": "45,702",
+          "original_office_value": "45702",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C02",
+          "sheet": "T1_2",
+          "cell": "N21",
+          "original_display": "126,859",
+          "original_office_value": "126859",
+          "original_value_type": "float",
+          "original_displayed_unit": "households (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB scheme recipients; scheme-specific geographies",
+          "basis": "Calendar installation year, first-time ECO vs recipient count; aggregate double counting possible",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "M12",
+          "original_display": "13,423",
+          "original_office_value": "13423",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "N12",
+          "original_display": "17,178",
+          "original_office_value": "17178",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "O12",
+          "original_display": "13,569",
+          "original_office_value": "13569",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "M14",
+          "original_display": "14,284",
+          "original_office_value": "14284",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "N14",
+          "original_display": "21,415",
+          "original_office_value": "21415",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "O14",
+          "original_display": "25,822",
+          "original_office_value": "25822",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "M17",
+          "original_display": "139,755",
+          "original_office_value": "139755",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "N17",
+          "original_display": "174,100",
+          "original_office_value": "174100",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "O17",
+          "original_display": "137,167",
+          "original_office_value": "137167",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "M19",
+          "original_display": "19,786",
+          "original_office_value": "19786",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "N19",
+          "original_display": "33,061",
+          "original_office_value": "33061",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C03",
+          "sheet": "T3_1",
+          "cell": "O19",
+          "original_display": "23,236",
+          "original_office_value": "23236",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "ECO Great Britain",
+          "basis": "Calendar installation year, counts by measure category; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C04",
+          "sheet": "T1_8",
+          "cell": "B13",
+          "original_display": "49,200",
+          "original_office_value": "49200",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB ECO and GBIS Flex subsets",
+          "basis": "Installation year, Flex mechanism; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C04",
+          "sheet": "T1_8",
+          "cell": "C13",
+          "original_display": "8",
+          "original_office_value": "8",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB ECO and GBIS Flex subsets",
+          "basis": "Installation year, Flex mechanism; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C04",
+          "sheet": "T1_8",
+          "cell": "B14",
+          "original_display": "95,528",
+          "original_office_value": "95528",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB ECO and GBIS Flex subsets",
+          "basis": "Installation year, Flex mechanism; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C04",
+          "sheet": "T1_8",
+          "cell": "C14",
+          "original_display": "3,361",
+          "original_office_value": "3361",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB ECO and GBIS Flex subsets",
+          "basis": "Installation year, Flex mechanism; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C04",
+          "sheet": "T1_8",
+          "cell": "B15",
+          "original_display": "107,749",
+          "original_office_value": "107749",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB ECO and GBIS Flex subsets",
+          "basis": "Installation year, Flex mechanism; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C04",
+          "sheet": "T1_8",
+          "cell": "C15",
+          "original_display": "7,360",
+          "original_office_value": "7360",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB ECO and GBIS Flex subsets",
+          "basis": "Installation year, Flex mechanism; provisional",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "H18",
+          "original_display": "£1,482.6m",
+          "original_office_value": "1482587593.27",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "I18",
+          "original_display": "£33.0m",
+          "original_office_value": "33041898.25",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "J18",
+          "original_display": "£1,515.6m",
+          "original_office_value": "1515629491.52",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-01-01/2023-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "H19",
+          "original_display": "£1,868.5m",
+          "original_office_value": "1868482621.4400001",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "I19",
+          "original_display": "£32.5m",
+          "original_office_value": "32452845.539999999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "J19",
+          "original_display": "£1,900.9m",
+          "original_office_value": "1900935466.98",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2024-01-01/2024-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "H20",
+          "original_display": "£1,429.0m",
+          "original_office_value": "1429043603.6199999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "I20",
+          "original_display": "£33.2m",
+          "original_office_value": "33159132.020000003",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C05",
+          "sheet": "T5_1",
+          "cell": "J20",
+          "original_display": "£1,462.2m",
+          "original_office_value": "1462202735.6399999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-01-01/2025-12-31",
+          "scope": "GB supplier ECO delivery and administration",
+          "basis": "Estimated nominal costs; no inflation adjustment; March 2026 release",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M7",
+          "original_display": "£366.0m",
+          "original_office_value": "365984426.77999997",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M8",
+          "original_display": "£328.0m",
+          "original_office_value": "328024223",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M9",
+          "original_display": "£38.0m",
+          "original_office_value": "37960203.770000003",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M10",
+          "original_display": "£168.5m",
+          "original_office_value": "168545907.43000001",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M11",
+          "original_display": "£197.4m",
+          "original_office_value": "197438515.47",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M12",
+          "original_display": "£19.1m",
+          "original_office_value": "19103070.739999998",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M13",
+          "original_display": "£37.1m",
+          "original_office_value": "37083408.039999999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M15",
+          "original_display": "£22.1m",
+          "original_office_value": "22135140.030000001",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C06",
+          "sheet": "T5_4",
+          "cell": "M16",
+          "original_display": "£388.1m",
+          "original_office_value": "388119566.81",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2023-04-01/2025-12-31",
+          "scope": "GBIS GB supplier costs and overlapping cohort components",
+          "basis": "Estimated costs, supplier reports; provisional, nominal",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        }
+      ],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-interim-page",
+      "url": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-headline-release-november-2026",
+      "sha256": "166c01ed4dc85ade81fdbbd4a011665bb48701a0eda6480f1a3171893b3b7aa9",
+      "bytes": 71894,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Household Energy Efficiency Statistics, headline release November 2026",
+      "document_date": "2026-11-26",
+      "reporting_period": "2013-01-01 to 2026-09-30; cost series to 2026-06-30",
+      "scope": "GB, ECO and Green Deal",
+      "retrieval_date": "2027-01-01",
+      "locator": "Documents, Details and licence footer",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "GOV.UK OGL v3 footer; response body rights statement where applicable",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Direct linked ODS; XLSX not fetched; provisional.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-headline-release-november-2026",
+          "sha256": "166c01ed4dc85ade81fdbbd4a011665bb48701a0eda6480f1a3171893b3b7aa9",
+          "bytes": 71894,
+          "retrieval": "2027-01-01T20:59:14.241622+00:00",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "effective": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-headline-release-november-2026",
+          "sha256": "166c01ed4dc85ade81fdbbd4a011665bb48701a0eda6480f1a3171893b3b7aa9",
+          "bytes": 71894,
+          "retrieval": "2027-01-01T20:59:16.406308+00:00",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "exact_selectors": [],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-interim-ods",
+      "url": "https://assets.publishing.service.gov.uk/media/6b05c0c2091d49d03c56bf75/Headline_HEE_tables_November_2026.ods",
+      "sha256": "7e98d4481b26fafacc4883683f18bc4760badc3353605835f47b23b93c312b47",
+      "bytes": 492080,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Headline HEE tables November 2026 (ODS)",
+      "document_date": "2026-11-26",
+      "reporting_period": "2013-01-01 to 2026-09-30; cost series to 2026-06-30",
+      "scope": "GB ECO installation-month population, cost by installation quarter",
+      "retrieval_date": "2027-01-01",
+      "locator": "Contents A1:E41; Further_Info A2:A4,A13:A14; T1_1 A151:C172; T5_1 A56:J62 and notes",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "Further_Info A2:A4 in exact ODS; GOV.UK publication page licence footer",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Distinct annual vs latest monthly revision, no 2026 full-year final. Printed costs estimated, not actual spend claims.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://assets.publishing.service.gov.uk/media/6b05c0c2091d49d03c56bf75/Headline_HEE_tables_November_2026.ods",
+          "sha256": "7e98d4481b26fafacc4883683f18bc4760badc3353605835f47b23b93c312b47",
+          "bytes": 492080,
+          "retrieval": "2027-01-01T20:59:14.987647+00:00",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+        },
+        {
+          "effective": "https://assets.publishing.service.gov.uk/media/6b05c0c2091d49d03c56bf75/Headline_HEE_tables_November_2026.ods",
+          "sha256": "7e98d4481b26fafacc4883683f18bc4760badc3353605835f47b23b93c312b47",
+          "bytes": 492080,
+          "retrieval": "2027-01-01T20:59:17.944339+00:00",
+          "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+        }
+      ],
+      "exact_selectors": [
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B163",
+          "original_display": "14,880",
+          "original_office_value": "14880",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-01-01/2026-01-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C163",
+          "original_display": "3,638",
+          "original_office_value": "3638",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-01-01/2026-01-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B164",
+          "original_display": "11,843",
+          "original_office_value": "11843",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-02-01/2026-02-28",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C164",
+          "original_display": "2,771",
+          "original_office_value": "2771",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-02-01/2026-02-28",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B165",
+          "original_display": "4,552",
+          "original_office_value": "4552",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-03-01/2026-03-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C165",
+          "original_display": "1,044",
+          "original_office_value": "1044",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-03-01/2026-03-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B166",
+          "original_display": "1,936",
+          "original_office_value": "1936",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-04-01/2026-04-30",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C166",
+          "original_display": "457",
+          "original_office_value": "457",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-04-01/2026-04-30",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B167",
+          "original_display": "2,859",
+          "original_office_value": "2859",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-05-01/2026-05-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C167",
+          "original_display": "646",
+          "original_office_value": "646",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-05-01/2026-05-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B168",
+          "original_display": "2,480",
+          "original_office_value": "2480",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-06-01/2026-06-30",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C168",
+          "original_display": "596",
+          "original_office_value": "596",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-06-01/2026-06-30",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B169",
+          "original_display": "2,710",
+          "original_office_value": "2710",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-07-01/2026-07-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C169",
+          "original_display": "678",
+          "original_office_value": "678",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-07-01/2026-07-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B170",
+          "original_display": "2,650",
+          "original_office_value": "2650",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-08-01/2026-08-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C170",
+          "original_display": "694",
+          "original_office_value": "694",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-08-01/2026-08-31",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "B171",
+          "original_display": "2,567",
+          "original_office_value": "2567",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2026-09-01/2026-09-30",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C07",
+          "sheet": "T1_1",
+          "cell": "C171",
+          "original_display": "741",
+          "original_office_value": "741",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2026-09-01/2026-09-30",
+          "scope": "GB ECO all successive phases",
+          "basis": "Installation month; late notifications possible; first-time households; November 2026 revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C08",
+          "sheet": "T5_1",
+          "cell": "H60",
+          "original_display": "£148.5m",
+          "original_office_value": "148481619.28",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2026-01-01/2026-03-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, supplier report",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C08",
+          "sheet": "T5_1",
+          "cell": "I60",
+          "original_display": "£8.2m",
+          "original_office_value": "8240378.6799999997",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2026-01-01/2026-03-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, supplier report",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C08",
+          "sheet": "T5_1",
+          "cell": "J60",
+          "original_display": "£156.7m",
+          "original_office_value": "156721997.96000001",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2026-01-01/2026-03-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, supplier report",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C08",
+          "sheet": "T5_1",
+          "cell": "H61",
+          "original_display": "£25.0m",
+          "original_office_value": "25014188.620000001",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2026-04-01/2026-06-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, supplier report",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C08",
+          "sheet": "T5_1",
+          "cell": "I61",
+          "original_display": "£5.8m",
+          "original_office_value": "5836096.8499999996",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2026-04-01/2026-06-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, supplier report",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C08",
+          "sheet": "T5_1",
+          "cell": "J61",
+          "original_display": "£30.9m",
+          "original_office_value": "30850285.469999999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2026-04-01/2026-06-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, supplier report",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B151",
+          "original_display": "19,868",
+          "original_office_value": "19868",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-01-01/2025-01-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C151",
+          "original_display": "4,118",
+          "original_office_value": "4118",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-01-01/2025-01-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B152",
+          "original_display": "21,300",
+          "original_office_value": "21300",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-02-01/2025-02-28",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C152",
+          "original_display": "4,537",
+          "original_office_value": "4537",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-02-01/2025-02-28",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B153",
+          "original_display": "27,338",
+          "original_office_value": "27338",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-03-01/2025-03-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C153",
+          "original_display": "6,273",
+          "original_office_value": "6273",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-03-01/2025-03-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B154",
+          "original_display": "16,918",
+          "original_office_value": "16918",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-04-01/2025-04-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C154",
+          "original_display": "3,682",
+          "original_office_value": "3682",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-04-01/2025-04-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B155",
+          "original_display": "22,275",
+          "original_office_value": "22275",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-05-01/2025-05-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C155",
+          "original_display": "4,788",
+          "original_office_value": "4788",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-05-01/2025-05-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B156",
+          "original_display": "25,612",
+          "original_office_value": "25612",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-06-01/2025-06-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C156",
+          "original_display": "5,392",
+          "original_office_value": "5392",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-06-01/2025-06-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B157",
+          "original_display": "26,142",
+          "original_office_value": "26142",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-07-01/2025-07-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C157",
+          "original_display": "5,693",
+          "original_office_value": "5693",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-07-01/2025-07-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B158",
+          "original_display": "24,945",
+          "original_office_value": "24945",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-08-01/2025-08-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C158",
+          "original_display": "5,490",
+          "original_office_value": "5490",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-08-01/2025-08-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B159",
+          "original_display": "23,475",
+          "original_office_value": "23475",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-09-01/2025-09-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C159",
+          "original_display": "5,412",
+          "original_office_value": "5412",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-09-01/2025-09-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B160",
+          "original_display": "23,971",
+          "original_office_value": "23971",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-10-01/2025-10-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C160",
+          "original_display": "5,614",
+          "original_office_value": "5614",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-10-01/2025-10-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B161",
+          "original_display": "22,355",
+          "original_office_value": "22355",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-11-01/2025-11-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C161",
+          "original_display": "5,346",
+          "original_office_value": "5346",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-11-01/2025-11-30",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "B162",
+          "original_display": "16,858",
+          "original_office_value": "16858",
+          "original_value_type": "float",
+          "original_displayed_unit": "measures installed (integer)",
+          "period": "2025-12-01/2025-12-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C09",
+          "sheet": "T1_1",
+          "cell": "C162",
+          "original_display": "4,146",
+          "original_office_value": "4146",
+          "original_value_type": "float",
+          "original_displayed_unit": "first-time households (integer)",
+          "period": "2025-12-01/2025-12-31",
+          "scope": "GB ECO all phases",
+          "basis": "Latest revised monthly source; same-period comparator",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "H56",
+          "original_display": "£339.7m",
+          "original_office_value": "339684800.94999999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-01-01/2025-03-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "I56",
+          "original_display": "£7.8m",
+          "original_office_value": "7827222.5899999999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-01-01/2025-03-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "J56",
+          "original_display": "£347.5m",
+          "original_office_value": "347512023.53999996",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-01-01/2025-03-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "H57",
+          "original_display": "£317.6m",
+          "original_office_value": "317643240.38",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-04-01/2025-06-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "I57",
+          "original_display": "£8.2m",
+          "original_office_value": "8230741.1900000004",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-04-01/2025-06-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "J57",
+          "original_display": "£325.9m",
+          "original_office_value": "325873981.56999999",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-04-01/2025-06-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "H58",
+          "original_display": "£399.1m",
+          "original_office_value": "399142665.36000001",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-07-01/2025-09-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "I58",
+          "original_display": "£9.0m",
+          "original_office_value": "9027643.9900000002",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-07-01/2025-09-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "J58",
+          "original_display": "£408.2m",
+          "original_office_value": "408170309.35000002",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-07-01/2025-09-30",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "H59",
+          "original_display": "£374.6m",
+          "original_office_value": "374643796.41000003",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-10-01/2025-12-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "I59",
+          "original_display": "£8.1m",
+          "original_office_value": "8081399.25",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-10-01/2025-12-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        },
+        {
+          "context_id": "R113-UKE-C10",
+          "sheet": "T5_1",
+          "cell": "J59",
+          "original_display": "£382.7m",
+          "original_office_value": "382725195.66000003",
+          "original_value_type": "currency",
+          "original_displayed_unit": "GBP million (display rounded 0.1m; stored GBP)",
+          "period": "2025-10-01/2025-12-31",
+          "scope": "GB ECO delivery/admin",
+          "basis": "Estimated nominal cost by installation quarter, latest revision",
+          "disposition": "context_only; independent source/binding and appropriate typed route required"
+        }
+      ],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-extension",
+      "url": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
+      "sha256": "133d14a8aa6f3347f67e2abfbcb4adf6675ce255533ddad2d542985d8cf1e17b",
+      "bytes": 134373,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Extending the ECO4 end date: government response (HTML)",
+      "document_date": "2026-01-23",
+      "reporting_period": "policy decision at publication; ECO4 stated end 2026-12-31; GBIS stated end 2026-03-31",
+      "scope": "GB scheme policy, not supplier performance",
+      "retrieval_date": "2027-01-01",
+      "locator": "Executive summary; Question 1 and Government response; other deadlines",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "GOV.UK OGL v3 footer; response body rights statement where applicable",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Reports planned/announced policy decisions; not independent actual close, completion, spend or future contract.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
+          "sha256": "133d14a8aa6f3347f67e2abfbcb4adf6675ce255533ddad2d542985d8cf1e17b",
+          "bytes": 134373,
+          "retrieval": "2027-01-01T21:00:30.902437+00:00",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "effective": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
+          "sha256": "133d14a8aa6f3347f67e2abfbcb4adf6675ce255533ddad2d542985d8cf1e17b",
+          "bytes": 134373,
+          "retrieval": "2027-01-01T21:00:32.959158+00:00",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "exact_selectors": [],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    },
+    {
+      "source_id": "R113-UKE-S-recovery",
+      "url": "https://www.gov.uk/government/consultations/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding/outcome/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding-government-response",
+      "sha256": "341d5fa7674d1eedd50c45ee069ac3206563e3c302f76a951f709684e113c8d7",
+      "bytes": 78643,
+      "publisher": "Department for Energy Security and Net Zero",
+      "title": "Amending the ECO4 Order to allow cost recovery via grant funding: government response",
+      "document_date": "2026-02-09",
+      "reporting_period": "policy decision at publication",
+      "scope": "GB scheme policy and proposed cost recovery route",
+      "retrieval_date": "2027-01-01",
+      "locator": "Executive summary; Government response to consultation question",
+      "source_status": "candidate_not_admitted",
+      "status": "candidate_not_admitted",
+      "operation": "Bounded reported facts and context from official original; no redistribution, admission or production use authority.",
+      "rights": "OGL v3.0, Crown copyright 2026, excluding logos and third-party exceptions; candidate for independent Source review.",
+      "licence_evidence": "GOV.UK OGL v3 footer; response body rights statement where applicable",
+      "lifecycle": "public source available at capture; not independently admitted, retained or currentness-certified; provisional revisions possible",
+      "limitations": "Policy decision not proof of grant payment, price-cap adjustment, or supplier entitlement. No buyer intent inferred.",
+      "exact_revision_validation": [
+        {
+          "effective": "https://www.gov.uk/government/consultations/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding/outcome/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding-government-response",
+          "sha256": "341d5fa7674d1eedd50c45ee069ac3206563e3c302f76a951f709684e113c8d7",
+          "bytes": 78643,
+          "retrieval": "2027-01-01T21:00:30.763965+00:00",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "effective": "https://www.gov.uk/government/consultations/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding/outcome/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding-government-response",
+          "sha256": "341d5fa7674d1eedd50c45ee069ac3206563e3c302f76a951f709684e113c8d7",
+          "bytes": 78643,
+          "retrieval": "2027-01-01T21:00:33.037402+00:00",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "exact_selectors": [],
+      "strand": "UKE",
+      "comparison_disposition": "No match in exact retained source indexes; not canonical novelty",
+      "raw_original_sha256_reverified": true,
+      "independent_review": "Rights, operation/purpose/audience, lifecycle/source and canonical decision required"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "url": "https://www.mass.gov/doc/bgc-2023/download",
+      "sha256": "f5256819fd4d0c2359dda00773b787e56a7847a510c70daa858a3d84d94a09aa",
+      "source_ids": [
+        "R113-NG-S-BGC23"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.mass.gov/doc/boston-gas-ar-2024/download",
+      "sha256": "c9d413fc6c24a93fa765be7538d055a23cfda736e4f310ef68e3d881458f16e7",
+      "source_ids": [
+        "R113-NG-S-BGC24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.mass.gov/doc/boston-gas-ar-2025/download",
+      "sha256": "bfcc7d12379508c04bdd9397f5f9620643eb9f1e70dcaed75e7b79c75cc67017",
+      "source_ids": [
+        "R113-NG-S-BGC25"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.mass.gov/doc/dpu-26-50-final-order-113026/download",
+      "sha256": "645efc1ca24a0d2f4f1c22602b93bba29c29a8be1a64356e34a0579255f99a43",
+      "source_ids": [
+        "R113-NG-S-DPU2650"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/July%202023%20SSE%20Foyers%20TCLC%20-%20Final%20penalty%20notice.pdf",
+      "sha256": "b385019cb6b77bc65d90cacd1a8e0505037a818cfe55aff0ccf83eed783043da",
+      "source_ids": [
+        "R113-SSE-S-FINAL23"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/enforcement-case/notice-penalty-sse-generation-limited",
+      "sha256": "b438b4c8e21f0ecbfb8c1d376abc4ccbe0ba5662cd74fc701039e10e8d5680f9",
+      "source_ids": [
+        "R113-SSE-S-CASE23"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/enforcement-case/investigation-sse-generation-limiteds-compliance-tclc",
+      "sha256": "20278bc2c09eb2646e0d13b1a9c1a2ef84e2a9472e97998e08af85d31e5aea04",
+      "source_ids": [
+        "R113-SSE-S-OPEN21"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/press-release/ofgem-action-drives-ps553-million-back-energy-customers",
+      "sha256": "399057bad9581ea8aec138109d91ed19904eec0bda60b5f76257058327728151",
+      "source_ids": [
+        "R113-SSE-S-PAID24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2024-06/TCLC_guidance_decision_10June24.pdf",
+      "sha256": "7db274197122b5999126f82a96bd288b4c1492484c26540f4dfcfb21fff342b8",
+      "source_ids": [
+        "R113-SSE-S-GUIDE24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-04/Ofgem-annual-report-and-accounts-2023-2024.pdf",
+      "sha256": "231e55679c3cb7e16ad180942ac1a345856c667f3c53bcdb43fe711ef2fdcd25",
+      "source_ids": [
+        "R113-SSE-S-ARA24"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/5b802069e5274a4a77e83eb8/DUKES_2018.pdf",
+      "sha256": "63c4dbc6a329b43f77317843673b97169b97aaf0eada12dc6390dc98e0e7a4de",
+      "source_ids": [
+        "R113-SSE-S-DUKES18"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+      "source_ids": [
+        "R113-SSE-S-OF-RIGHTS"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://consultation.sepa.org.uk/permits/car-l-1011861-sse-generation-limited-sloy-power/",
+      "sha256": "c766a5207dff4e9614ee7f71937a40647119f7e003da93577cec43479ebc9cc9",
+      "source_ids": [
+        "R113-SSE-S-CAR26"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/",
+      "sha256": "76ee1db26fa05477ee14f9996b4444f68a0083ecc3a29bb6e7950cc521c8d318",
+      "source_ids": [
+        "R113-SSE-S-EASR26"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/results/eas-p-6103783-var01.pdf",
+      "sha256": "87bf0132fddd6c582f8465ebe925bbbed2f75d7604d26c29771f7051a9342178",
+      "source_ids": [
+        "R113-SSE-S-VAR01"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02310571",
+      "sha256": "1708f523cf1d97e2aec335491ee44cb85f3472c80858d859384eede2581c73b3",
+      "source_ids": [
+        "R113-SSE-S-CHID"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-detailed-report-2025",
+      "sha256": "75e5d71f1a4b7f0a5d1764c0ef3ef2ce195aa84faa2c8ed86d3506247d9aad50",
+      "source_ids": [
+        "R113-UKE-S-annual-page"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69ba6cf126909a14239612ed/HEE_Stats_Detailed_Release_March_2026.pdf",
+      "sha256": "4f1e6dad6a2a8d03feacb09ed9a324fe6e6a23bd95374ac63eaeff89d100785e",
+      "source_ids": [
+        "R113-UKE-S-annual-report"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/69ba6d13635612b767a466bc/Detailed_HEE_tables_March_2026.ods",
+      "sha256": "7ba150a3944f970bd8fb08d3265f1bb4d9a391c7dfce3af9930438227e7d101e",
+      "source_ids": [
+        "R113-UKE-S-annual-ods"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-headline-release-november-2026",
+      "sha256": "166c01ed4dc85ade81fdbbd4a011665bb48701a0eda6480f1a3171893b3b7aa9",
+      "source_ids": [
+        "R113-UKE-S-interim-page"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6b05c0c2091d49d03c56bf75/Headline_HEE_tables_November_2026.ods",
+      "sha256": "7e98d4481b26fafacc4883683f18bc4760badc3353605835f47b23b93c312b47",
+      "source_ids": [
+        "R113-UKE-S-interim-ods"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
+      "sha256": "133d14a8aa6f3347f67e2abfbcb4adf6675ce255533ddad2d542985d8cf1e17b",
+      "source_ids": [
+        "R113-UKE-S-extension"
+      ],
+      "status": "candidate_not_admitted"
+    },
+    {
+      "url": "https://www.gov.uk/government/consultations/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding/outcome/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding-government-response",
+      "sha256": "341d5fa7674d1eedd50c45ee069ac3206563e3c302f76a951f709684e113c8d7",
+      "source_ids": [
+        "R113-UKE-S-recovery"
+      ],
+      "status": "candidate_not_admitted"
+    }
+  ],
+  "source_screen": [
+    {
+      "strand": "NG",
+      "source_id": "R113-NG-S-BGC23",
+      "url": "https://www.mass.gov/doc/bgc-2023/download",
+      "sha256": "f5256819fd4d0c2359dda00773b787e56a7847a510c70daa858a3d84d94a09aa",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R113-NG-S-BGC24",
+      "url": "https://www.mass.gov/doc/boston-gas-ar-2024/download",
+      "sha256": "c9d413fc6c24a93fa765be7538d055a23cfda736e4f310ef68e3d881458f16e7",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R113-NG-S-BGC25",
+      "url": "https://www.mass.gov/doc/boston-gas-ar-2025/download",
+      "sha256": "bfcc7d12379508c04bdd9397f5f9620643eb9f1e70dcaed75e7b79c75cc67017",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "NG",
+      "source_id": "R113-NG-S-DPU2650",
+      "url": "https://www.mass.gov/doc/dpu-26-50-final-order-113026/download",
+      "sha256": "645efc1ca24a0d2f4f1c22602b93bba29c29a8be1a64356e34a0579255f99a43",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-FINAL23",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/July%202023%20SSE%20Foyers%20TCLC%20-%20Final%20penalty%20notice.pdf",
+      "sha256": "b385019cb6b77bc65d90cacd1a8e0505037a818cfe55aff0ccf83eed783043da",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-CASE23",
+      "url": "https://www.ofgem.gov.uk/enforcement-case/notice-penalty-sse-generation-limited",
+      "sha256": "b438b4c8e21f0ecbfb8c1d376abc4ccbe0ba5662cd74fc701039e10e8d5680f9",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-OPEN21",
+      "url": "https://www.ofgem.gov.uk/enforcement-case/investigation-sse-generation-limiteds-compliance-tclc",
+      "sha256": "20278bc2c09eb2646e0d13b1a9c1a2ef84e2a9472e97998e08af85d31e5aea04",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-PAID24",
+      "url": "https://www.ofgem.gov.uk/press-release/ofgem-action-drives-ps553-million-back-energy-customers",
+      "sha256": "399057bad9581ea8aec138109d91ed19904eec0bda60b5f76257058327728151",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-GUIDE24",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2024-06/TCLC_guidance_decision_10June24.pdf",
+      "sha256": "7db274197122b5999126f82a96bd288b4c1492484c26540f4dfcfb21fff342b8",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-ARA24",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2025-04/Ofgem-annual-report-and-accounts-2023-2024.pdf",
+      "sha256": "231e55679c3cb7e16ad180942ac1a345856c667f3c53bcdb43fe711ef2fdcd25",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-DUKES18",
+      "url": "https://assets.publishing.service.gov.uk/media/5b802069e5274a4a77e83eb8/DUKES_2018.pdf",
+      "sha256": "63c4dbc6a329b43f77317843673b97169b97aaf0eada12dc6390dc98e0e7a4de",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-OF-RIGHTS",
+      "url": "https://www.ofgem.gov.uk/c-ofgem-2026",
+      "sha256": "816e0ae8ee97d319f459c61b1e6770c6b6e90cf25676685eef7e5e42d6c60ad3",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-CAR26",
+      "url": "https://consultation.sepa.org.uk/permits/car-l-1011861-sse-generation-limited-sloy-power/",
+      "sha256": "c766a5207dff4e9614ee7f71937a40647119f7e003da93577cec43479ebc9cc9",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-EASR26",
+      "url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/",
+      "sha256": "76ee1db26fa05477ee14f9996b4444f68a0083ecc3a29bb6e7950cc521c8d318",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-VAR01",
+      "url": "https://consultation.sepa.org.uk/permits/app2026-00000284-sse-generation-limited-sloy-po/results/eas-p-6103783-var01.pdf",
+      "sha256": "87bf0132fddd6c582f8465ebe925bbbed2f75d7604d26c29771f7051a9342178",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "SSE",
+      "source_id": "R113-SSE-S-CHID",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02310571",
+      "sha256": "1708f523cf1d97e2aec335491ee44cb85f3472c80858d859384eede2581c73b3",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-annual-page",
+      "url": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-detailed-report-2025",
+      "sha256": "75e5d71f1a4b7f0a5d1764c0ef3ef2ce195aa84faa2c8ed86d3506247d9aad50",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-annual-report",
+      "url": "https://assets.publishing.service.gov.uk/media/69ba6cf126909a14239612ed/HEE_Stats_Detailed_Release_March_2026.pdf",
+      "sha256": "4f1e6dad6a2a8d03feacb09ed9a324fe6e6a23bd95374ac63eaeff89d100785e",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-annual-ods",
+      "url": "https://assets.publishing.service.gov.uk/media/69ba6d13635612b767a466bc/Detailed_HEE_tables_March_2026.ods",
+      "sha256": "7ba150a3944f970bd8fb08d3265f1bb4d9a391c7dfce3af9930438227e7d101e",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-interim-page",
+      "url": "https://www.gov.uk/government/statistics/household-energy-efficiency-statistics-headline-release-november-2026",
+      "sha256": "166c01ed4dc85ade81fdbbd4a011665bb48701a0eda6480f1a3171893b3b7aa9",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-interim-ods",
+      "url": "https://assets.publishing.service.gov.uk/media/6b05c0c2091d49d03c56bf75/Headline_HEE_tables_November_2026.ods",
+      "sha256": "7e98d4481b26fafacc4883683f18bc4760badc3353605835f47b23b93c312b47",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-extension",
+      "url": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
+      "sha256": "133d14a8aa6f3347f67e2abfbcb4adf6675ce255533ddad2d542985d8cf1e17b",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    },
+    {
+      "strand": "UKE",
+      "source_id": "R113-UKE-S-recovery",
+      "url": "https://www.gov.uk/government/consultations/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding/outcome/amending-the-eco4-order-to-allow-cost-recovery-via-grant-funding-government-response",
+      "sha256": "341d5fa7674d1eedd50c45ee069ac3206563e3c302f76a951f709684e113c8d7",
+      "exact_bytes_rehashed": true,
+      "prior_matches": [],
+      "qualification": "No match in exact retained source indexes; not canonical novelty"
+    }
+  ],
+  "capture_attempts": [
+    {
+      "strand": "SSE",
+      "kind": "held_metadata",
+      "capture": {
+        "source_id": "R113-SSE-H-SEP-RIGHTS-1",
+        "url": "https://www.sepa.org.uk/access-to-information/copyright/",
+        "sha256": null,
+        "publisher": "Scottish Environment Protection Agency (SEPA)",
+        "document_title": "Attempted copyright policy route",
+        "document_date": "Unverified",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD: copyright/operation licence route unavailable",
+        "operation": "http 404; no guessed licence, no bypass",
+        "lifecycle": "Unknown; no eligibility or expiry inferred",
+        "scope_or_locator": "Applicable reuse rights for regulator/registry contextual material",
+        "next_action": "Source owner find exact current official licence, applicability, purpose, audience, operation and lifecycle; verify rights before any use."
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "held_metadata",
+      "capture": {
+        "source_id": "R113-SSE-H-SEP-RIGHTS-2",
+        "url": "https://www.sepa.org.uk/terms-and-conditions/",
+        "sha256": null,
+        "publisher": "Scottish Environment Protection Agency (SEPA)",
+        "document_title": "Attempted terms route",
+        "document_date": "Unverified",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD: copyright/operation licence route unavailable",
+        "operation": "http 404; no guessed licence, no bypass",
+        "lifecycle": "Unknown; no eligibility or expiry inferred",
+        "scope_or_locator": "Applicable reuse rights for regulator/registry contextual material",
+        "next_action": "Source owner find exact current official licence, applicability, purpose, audience, operation and lifecycle; verify rights before any use."
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "held_metadata",
+      "capture": {
+        "source_id": "R113-SSE-H-CH-RIGHTS",
+        "url": "https://find-and-update.company-information.service.gov.uk/help/terms-and-conditions",
+        "sha256": null,
+        "publisher": "Companies House",
+        "document_title": "Attempted register service terms route",
+        "document_date": "Unverified",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD: copyright/operation licence route unavailable",
+        "operation": "http 404; no guessed licence, no bypass",
+        "lifecycle": "Unknown; no eligibility or expiry inferred",
+        "scope_or_locator": "Applicable reuse rights for regulator/registry contextual material",
+        "next_action": "Source owner find exact current official licence, applicability, purpose, audience, operation and lifecycle; verify rights before any use."
+      }
+    },
+    {
+      "strand": "SSE",
+      "kind": "held_metadata",
+      "capture": {
+        "source_id": "R113-SSE-H-ETS",
+        "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section5/section5.html",
+        "sha256": null,
+        "publisher": "UK ETS Registry",
+        "document_title": "UK ETS compliance report emissions and surrenders 2026 (navigation lead, underlying XLSX)",
+        "document_date": "Unverified report date",
+        "retrieval_date": "2027-01-01",
+        "status": "HOLD: unsupported XLSX source format; no original file retrieved or claim used",
+        "operation": "Public navigation only; underlying XLSX not requested; no bypass or generated digest",
+        "lifecycle": "No Source status or eligibility inferred",
+        "scope_or_locator": "Installation-level actual emissions data lead, not proven Foyers/Sloy applicability",
+        "next_action": "Check separately authorised compatible official result and scope, not forced metric; no XLSX use."
+      }
+    }
+  ],
+  "held_and_missing_worklist": [
+    {
+      "strand": "NG",
+      "id": "R113-NG-C-CUSTOMER-BASIS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "FY23/24 p43 column header calls customer figures monthly averages, yet total 965,241 and 942,025 equals December 31 billed counts on p44. FY25 p43 has no count columns. Structured candidate counts use explicit December 31 p44 only, separate from gas meter inventory and franchise counts; hold average-population comparability, possible duplication and total service/customer census pending primary reconciliation. Do not claim churn/wins or market share.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF pp39–40, printed pp43–44"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF pp39–40, printed pp43–44"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF pp38–39, printed pp43–44"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F21",
+        "R77-NG-M01",
+        "R77-NG-M02",
+        "R77-NG-P04"
+      ],
+      "group_ids": [
+        "R113-NG-G-2023-BILLED-CUSTOMERS",
+        "R113-NG-G-2024-BILLED-CUSTOMERS",
+        "R113-NG-G-2025-BILLED-CUSTOMERS"
+      ]
+    },
+    {
+      "strand": "NG",
+      "id": "R113-NG-C-PHYSICAL-INVENTORY",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Gas services closing 956,858 (2023), 955,071 (2024), 734,490 (2025); FY25 beginning services 728,982 differs from FY24 closing 955,071 without reconciled definition/restatement. Meter closing total 1,116,034 / 1,171,041 / 1,224,512 includes stock/inactive; active on customers’ premises 972,410 / 971,943 / 971,943. Franchise city/town table uses still different meter scope; no count of unique customers or actual 2025 loss implied. Keep as context and hold cross-year gas-services series pending owner reconciliation.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF p58 p78 Gas Distribution Services, House Governors and Meters"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF p58 p78 same schedule"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF p57 p78 same schedule"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F04",
+        "R77-NG-F11",
+        "R77-NG-F12",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M02",
+        "R77-NG-M03",
+        "R77-NG-P04",
+        "R77-NG-P05"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R113-NG-C-COMPARABLE-INTERIM",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Latest located comparable legal utility return ends 31 Dec 2025. 2026 reporting-cycle actual interim and current approved earnings, standalone GAAP/cashflow, group consolidation, exact regulatory vs statutory bridge, compliance tariff and subsequent 2026 actual outturn not obtained. DPU decision in November 2026 is not an interim actual. Latest applicable interim remains missing not N/A; no synthetic annualisation or estimated North American/UK contribution.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF cover/Form AC-18 and condensed return pp2–5"
+        },
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF pp18,640–642 Order and Schedule 11"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F02",
+        "R77-NG-F05",
+        "R77-NG-F06",
+        "R77-NG-F09",
+        "R77-NG-F20",
+        "R77-NG-F21",
+        "R77-NG-M05",
+        "R77-NG-M09",
+        "R77-NG-P02",
+        "R77-NG-P03"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "NG",
+      "id": "R113-NG-C-SOURCE-RIGHTS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Four exact queryless official DPU-hosted originals double-captured with stable bytes. Private-company filings published by state regulator do not prove an open licence for issuer content, third-party rights or active CIOS Source decision; regulator order also independent rights/operation review required. Public record, lawful reuse and CIOS admission distinct; no raw documents republished, no licence grant or withdrawal invented. Prior held ONS workbook and TPC-004 gates unchanged.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-national-grid-context.json",
+        "json_pointer": "$.context_items[22]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-NG-S-BGC23",
+          "location": "PDF cover and signed condensed return"
+        },
+        {
+          "source_id": "R113-NG-S-BGC24",
+          "location": "PDF cover and signed condensed return"
+        },
+        {
+          "source_id": "R113-NG-S-BGC25",
+          "location": "PDF cover and signed condensed return"
+        },
+        {
+          "source_id": "R113-NG-S-DPU2650",
+          "location": "PDF p1 dated final order"
+        }
+      ],
+      "requirement_ids": [
+        "R77-NG-F01",
+        "R77-NG-F02",
+        "R77-NG-F18",
+        "R77-NG-F19",
+        "R77-NG-F24",
+        "R77-NG-P01",
+        "R77-NG-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R113-SSE-C-HOLD-FINANCE",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hold actual SSE Generation Limited annual signed accounts and latest applicable interim, complete legal/group reconciliation, plant-specific operating revenue/margin, cash timing and three comparable periods. Ofgem enforcement amounts cannot complete ordinary economics, expense recognition or actual remittance verification. Carry prior SSE group and Clyde JV reporting gap; no invented N/A.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CHID",
+          "location": "Last accounts made up to 31 March 2026"
+        },
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "Appendix II decision rather than SSE P&L"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F05",
+        "R77-SSE-F06",
+        "R77-SSE-F09",
+        "R77-SSE-F13",
+        "R77-SSE-F21",
+        "R77-SSE-M05",
+        "R77-SSE-M09",
+        "R77-SSE-M13",
+        "R77-SSE-P04",
+        "R77-SSE-P06"
+      ],
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R113-SSE-C-HOLD-OPERATIONS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Hold current actual plant generation/pumping/availability, storage capacity/duration, settlement price/flows, balancing agreement and service state, current SSE accountabilities, installed control technology, measured water levels/flows, authorised app/cloud/data/cyber controls, named OEM/service suppliers, signed contracts/SLA, workforce and actual performance. No contract state or relationship from inference.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-FINAL23",
+          "location": "PDF §§2.1–2.10 pricing, operation and technology scope"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF p4 future regulatory threshold"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F10",
+        "R77-SSE-F11",
+        "R77-SSE-F12",
+        "R77-SSE-F13",
+        "R77-SSE-F14",
+        "R77-SSE-F15",
+        "R77-SSE-F16",
+        "R77-SSE-F17",
+        "R77-SSE-F18",
+        "R77-SSE-F19",
+        "R77-SSE-F21",
+        "R77-SSE-F22",
+        "R77-SSE-F26",
+        "R77-SSE-F31",
+        "R77-SSE-M03",
+        "R77-SSE-M04",
+        "R77-SSE-M13",
+        "R77-SSE-M16",
+        "R77-SSE-M20",
+        "R77-SSE-P03",
+        "R77-SSE-P04",
+        "R77-SSE-P05"
+      ],
+      "group_ids": [
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ]
+    },
+    {
+      "strand": "SSE",
+      "id": "R113-SSE-C-HOLD-PERMITS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Obtain complete current underlying base permit and all variations, December 2026 notice applicability/effective date and appeal state, exact relationship (if any) between pumping-project CAR consultation and separate ecological EASR variation, signed project consent through clean authorised route, monitoring evidence and delivered outcomes. R59 query-bearing planning source remains held; no query retrieval or bypass. Rights for SEPA material remain held despite public access.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-CAR26",
+          "location": "What happens next; representation extract"
+        },
+        {
+          "source_id": "R113-SSE-S-EASR26",
+          "location": "Result and separate variation"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF pp1–4 permit variation, effective date and appeals"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F08",
+        "R77-SSE-F09",
+        "R77-SSE-F20",
+        "R77-SSE-F21",
+        "R77-SSE-F23",
+        "R77-SSE-F24",
+        "R77-SSE-F29",
+        "R77-SSE-F30",
+        "R77-SSE-M06",
+        "R77-SSE-M13",
+        "R77-SSE-M19",
+        "R77-SSE-M20",
+        "R77-SSE-P01",
+        "R77-SSE-P04"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "SSE",
+      "id": "R113-SSE-C-RIGHTS-STAGES",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Ofgem and BEIS facts have published reuse terms subject to scope/exclusions; no new Source admission, operation grant or downstream audience assumed. SEPA and Companies House contextual originals held for applicable rights/operation review. Exact byte capture matching on two retrievals; no raw documents carried into PR. Missing current independent assessment means only candidate research; no canonical mutation, model acceptance, live served readback, certification or maintenance-mode switch.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-sse-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-SSE-S-OF-RIGHTS",
+          "location": "Website Crown-copyright OGL terms and third-party exceptions"
+        },
+        {
+          "source_id": "R113-SSE-S-ARA24",
+          "location": "PDF p4 OGL v3.0"
+        },
+        {
+          "source_id": "R113-SSE-S-DUKES18",
+          "location": "PDF p2 Crown copyright/OGL"
+        },
+        {
+          "source_id": "R113-SSE-S-VAR01",
+          "location": "PDF official notice, rights unconfirmed"
+        },
+        {
+          "source_id": "R113-SSE-S-CHID",
+          "location": "Footer copyright"
+        }
+      ],
+      "requirement_ids": [
+        "R77-SSE-F01",
+        "R77-SSE-F06",
+        "R77-SSE-F24",
+        "R77-SSE-M13",
+        "R77-SSE-P07"
+      ],
+      "group_ids": [
+        "R113-SSE-G-Foyers-FY24-ENFORCEMENT",
+        "R113-SSE-G-FOYERS-2018",
+        "R113-SSE-G-SLOY-2018"
+      ]
+    },
+    {
+      "strand": "UKE",
+      "id": "R113-UKE-C20",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD: pinned structured predicate list has no accurate measure-installation or household scheme-recipient metric; not equivalent to customer_count, network_connections or funded_projects. Published estimated costs and modelled savings must not be promoted as actual monetary facts. Preserve exact printed integer and cost display selectors in this provenance manifest for appropriate independent route. No manufactured closed groups.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "T1_1, T1_2, T5_1; Further_Info revision policy"
+        },
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "T1_1, T5_1"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-03",
+        "UKE-04",
+        "UKE-06",
+        "UKE-22",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R113-UKE-C21",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD revision/currentness: annual T1_1 note A23 [n1] includes wording about unique first-time households, inconsistent with the T1_1 measure-count heading; T1_2 and PDF separately distinguish households from measures, so retain exact heading/value and flag note for publisher confirmation.  exact 2025 annual vs summed November monthly data differ; publication cost estimates revised by suppliers. Reconcile independent latest originals and definitions. As of this run no new actual full-year 2026 ECO/GBIS close, remediation outcomes, successor grant disbursement or actual post-close liability verified. September delivery and June cost periods not synchronised.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[20]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-ods",
+          "location": "Contents and T1_1/T1_2/T5_1"
+        },
+        {
+          "source_id": "R113-UKE-S-interim-ods",
+          "location": "Contents; T1_1 and T5_1 notes"
+        },
+        {
+          "source_id": "R113-UKE-S-extension",
+          "location": "Government response"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-04",
+        "UKE-06",
+        "UKE-15",
+        "UKE-19",
+        "UKE-21",
+        "UKE-22",
+        "UKE-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKE",
+      "id": "R113-UKE-C22",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "HOLD role/census and rights: data-administrator named roles do not prove complete contract/supplier population or commercial terms. Current independent scope, admission, rights/purpose/audience, canonical binding, accepted model, rendered journey and certification assessment missing. Keep prior R13 distinct GBIS regulator compliance context; no equivalence or duplicate claim established. ONS query-bearing workbook remains held and not accessed.",
+      "record": {
+        "artifact": "2027-01-01-run-113-energy-certification-industry-context.json",
+        "json_pointer": "$.context_items[21]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R113-UKE-S-annual-report",
+          "location": "Printed p24 Technical Information"
+        }
+      ],
+      "requirement_ids": [
+        "UKE-02",
+        "UKE-07",
+        "UKE-08",
+        "UKE-09",
+        "UKE-10",
+        "UKE-11",
+        "UKE-12",
+        "UKE-14",
+        "UKE-20",
+        "UKE-23",
+        "UKE-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "strand_artifacts": {
+    "NG": "2027-01-01-run-113-energy-certification-national-grid-source-manifest.json",
+    "SSE": "2027-01-01-run-113-energy-certification-sse-source-manifest.json",
+    "UKE": "2027-01-01-run-113-energy-certification-industry-source-manifest.json"
+  },
+  "cross_capture_revision_holds": {},
+  "governance": {
+    "all": "candidate/not admitted; public originals and source-specific licence evidence not actual CIOS Source decision; independent operation, rights, lifecycle, existing scope and novelty review",
+    "ONS": "existing query-bearing workbook remains held, not accessed/replayed",
+    "TPC-004": "independent live inventory/two-cycle integration gate remains open",
+    "issue_841": "Owner standing commissioning approval is separate; not research Dot direct operational authority or live readback."
+  }
+}
