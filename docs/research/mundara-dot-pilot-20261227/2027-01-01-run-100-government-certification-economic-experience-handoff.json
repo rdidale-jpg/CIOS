@@ -1,0 +1,708 @@
+{
+  "run_index": 100,
+  "wave": 7,
+  "slot_local": "2027-01-01T08:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "current_taxonomy": "Central government institutional and budgetary perimeter distinct from SIC O (includes noncentral government), P and Q (public and private delivery), and other activities. Research agency output and recruitment assurance sit in different roles, fiscal levy receipts are transfers not production, no additive departmental spend, grant or receipts weights. ONS workbook hold remains.",
+    "role_census": {
+      "scope": "Current main static discovery role roster (P5.8–P5.10), historical P7.2 audit only; no actual live, exhaustive institutional or Source eligibility claim. Native Defra public evidence static key separately.",
+      "static_discovery_routes": [
+        {
+          "name": "DWP Digital",
+          "route": "/mundara/uk/central-government/dwp-digital",
+          "role": "Digital delivery and shared services",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 21,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "HMRC",
+          "route": "/mundara/uk/central-government/hmrc",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 23,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "Department for Science, Innovation and Technology",
+          "route": "/mundara/uk/central-government/dsit",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 25,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "Department for Transport",
+          "route": "/mundara/uk/central-government/department-for-transport",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 27,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "National Highways",
+          "route": "/mundara/uk/central-government/national-highways",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 29,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "Cafcass",
+          "route": "/mundara/uk/central-government/cafcass",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 31,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "Acas",
+          "route": "/mundara/uk/central-government/acas",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 33,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "NHS England (disclosed programme)",
+          "route": "/mundara/uk/central-government/nhs-england",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 35,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "NHS Shared Business Services",
+          "route": "/mundara/uk/central-government/nhs-sbs",
+          "role": "Digital delivery and shared services",
+          "actual_current_static_path": "cios/applications/flora/mundara_p58.py",
+          "git_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "line": 37,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "f0081d649ec0c0779a6b881ed7db14f021ce156b",
+          "unchanged": true
+        },
+        {
+          "name": "Department for Work and Pensions",
+          "route": "/mundara/uk/central-government/dwp",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 14,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Home Office",
+          "route": "/mundara/uk/central-government/home-office",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 15,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Ministry of Defence",
+          "route": "/mundara/uk/central-government/ministry-of-defence",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 16,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Ministry of Justice",
+          "route": "/mundara/uk/central-government/ministry-of-justice",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 17,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Department of Health and Social Care",
+          "route": "/mundara/uk/central-government/dhsc",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 18,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Cabinet Office",
+          "route": "/mundara/uk/central-government/cabinet-office",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 19,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Department for Education",
+          "route": "/mundara/uk/central-government/department-for-education",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 20,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Department for Energy Security and Net Zero",
+          "route": "/mundara/uk/central-government/desnz",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 21,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "HM Treasury",
+          "route": "/mundara/uk/central-government/hm-treasury",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 22,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Ministry of Housing, Communities and Local Government",
+          "route": "/mundara/uk/central-government/mhclg",
+          "role": "Departments and policy owners",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 23,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Driver and Vehicle Licensing Agency",
+          "route": "/mundara/uk/central-government/dvla",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 24,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Environment Agency",
+          "route": "/mundara/uk/central-government/environment-agency",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 25,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Rural Payments Agency",
+          "route": "/mundara/uk/central-government/rural-payments-agency",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 26,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Companies House",
+          "route": "/mundara/uk/central-government/companies-house",
+          "role": "Delivery and assurance bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p59.py",
+          "git_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "line": 27,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "e6c381d568df437f16c4b56496748e2292e859dd",
+          "unchanged": true
+        },
+        {
+          "name": "Met Office",
+          "route": "/mundara/uk/central-government/met-office",
+          "role": "Trading funds and public service bodies",
+          "actual_current_static_path": "cios/applications/flora/mundara_p510.py",
+          "git_blob": "43b59f1d5c516f97afaa5ab92a8f0718cb6cdacc",
+          "line": 20,
+          "exact_current_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+          "current_blob": "43b59f1d5c516f97afaa5ab92a8f0718cb6cdacc",
+          "unchanged": true
+        }
+      ],
+      "role_count": {
+        "Digital delivery and shared services": 2,
+        "Departments and policy owners": 13,
+        "Delivery and assurance bodies": 8,
+        "Trading funds and public service bodies": 1
+      },
+      "historical_p72_profiles": [
+        {
+          "profile": "Defra",
+          "route": "/mundara/uk/central-government/defra",
+          "role": "Native reference/provider",
+          "live_depth": "Detailed",
+          "live_evidence_topics": "Economics · Operations · Leadership and people · Strategy and forces"
+        },
+        {
+          "profile": "DWP Digital",
+          "route": "/mundara/uk/central-government/dwp-digital",
+          "role": "Digital delivery and shared services",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Suppliers and relationships"
+        },
+        {
+          "profile": "HMRC",
+          "route": "/mundara/uk/central-government/hmrc",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Economics · Suppliers and relationships"
+        },
+        {
+          "profile": "Department for Science, Innovation and Technology",
+          "route": "/mundara/uk/central-government/dsit",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Suppliers and relationships"
+        },
+        {
+          "profile": "Department for Transport",
+          "route": "/mundara/uk/central-government/department-for-transport",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations · Suppliers and relationships"
+        },
+        {
+          "profile": "National Highways",
+          "route": "/mundara/uk/central-government/national-highways",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Suppliers and relationships"
+        },
+        {
+          "profile": "Cafcass",
+          "route": "/mundara/uk/central-government/cafcass",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Suppliers and relationships"
+        },
+        {
+          "profile": "Acas",
+          "route": "/mundara/uk/central-government/acas",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Suppliers and relationships"
+        },
+        {
+          "profile": "NHS England (disclosed programme)",
+          "route": "/mundara/uk/central-government/nhs-england",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Detailed",
+          "live_evidence_topics": "Operations · Suppliers and relationships · Strategy and forces"
+        },
+        {
+          "profile": "NHS Shared Business Services",
+          "route": "/mundara/uk/central-government/nhs-sbs",
+          "role": "Digital delivery and shared services",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Suppliers and relationships"
+        },
+        {
+          "profile": "Department for Work and Pensions",
+          "route": "/mundara/uk/central-government/dwp",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Strategy and forces"
+        },
+        {
+          "profile": "Home Office",
+          "route": "/mundara/uk/central-government/home-office",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations · Strategy and forces"
+        },
+        {
+          "profile": "Ministry of Defence",
+          "route": "/mundara/uk/central-government/ministry-of-defence",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Economics · Strategy and forces"
+        },
+        {
+          "profile": "Ministry of Justice",
+          "route": "/mundara/uk/central-government/ministry-of-justice",
+          "role": "Departments and policy owners",
+          "live_depth": "Detailed",
+          "live_evidence_topics": "Economics · Operations · Strategy and forces"
+        },
+        {
+          "profile": "Department of Health and Social Care",
+          "route": "/mundara/uk/central-government/dhsc",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations · Strategy and forces"
+        },
+        {
+          "profile": "Cabinet Office",
+          "route": "/mundara/uk/central-government/cabinet-office",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Strategy and forces"
+        },
+        {
+          "profile": "Department for Education",
+          "route": "/mundara/uk/central-government/department-for-education",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Economics · Strategy and forces"
+        },
+        {
+          "profile": "Department for Energy Security and Net Zero",
+          "route": "/mundara/uk/central-government/desnz",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Strategy and forces"
+        },
+        {
+          "profile": "HM Treasury",
+          "route": "/mundara/uk/central-government/hm-treasury",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Economics"
+        },
+        {
+          "profile": "Ministry of Housing, Communities and Local Government",
+          "route": "/mundara/uk/central-government/mhclg",
+          "role": "Departments and policy owners",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations · Strategy and forces"
+        },
+        {
+          "profile": "Driver and Vehicle Licensing Agency",
+          "route": "/mundara/uk/central-government/dvla",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations"
+        },
+        {
+          "profile": "Environment Agency",
+          "route": "/mundara/uk/central-government/environment-agency",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations"
+        },
+        {
+          "profile": "Rural Payments Agency",
+          "route": "/mundara/uk/central-government/rural-payments-agency",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations"
+        },
+        {
+          "profile": "Companies House",
+          "route": "/mundara/uk/central-government/companies-house",
+          "role": "Delivery and assurance bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Economics · Strategy and forces"
+        },
+        {
+          "profile": "Met Office",
+          "route": "/mundara/uk/central-government/met-office",
+          "role": "Trading funds and public service bodies",
+          "live_depth": "Focused",
+          "live_evidence_topics": "Operations"
+        }
+      ],
+      "historical_p72_ref": {
+        "path": "docs/flora-runtime/mundara-p72/profile-audit.csv",
+        "sha": "5fbe8076e0b7580bdc4050331d60982735dbe22c",
+        "ref": "f444defb0bfdf2f47245342ea8f60cf764bcccb2"
+      },
+      "native_reference_candidate": {
+        "subject": "Defra",
+        "route": "/mundara/uk/central-government/defra",
+        "main_public_evidence_key": "defra-2026",
+        "main_path": "cios/applications/flora/mundara_public_evidence.py",
+        "git_blob": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+        "binding": "current static evidence key and historical native route; independent actual canonical identity, Source and served proof open"
+      },
+      "scope_gap": [
+        "Independent regulators, public corporations, devolved/local government interfaces distinct role populations; P5.10 expressly leaves role slots without evidence.",
+        "No duplicate aggregation of public corporate revenue, tax receipts, grants, estate cost, payment flow or public spend.",
+        "GDS enablement role not a new profile; service owner and consuming bodies separate.",
+        "Need live exact inventory and actual source-owner approved role/canonical binding review before certification."
+      ],
+      "qualification": "Historical/current static discovery roster and prior audit, not actual live served or entire economic universe. No new canonical or additional role-level route.",
+      "R100_exact_static_24_rechecked": true,
+      "new_research_role": "Civil Service Commission: statutory independent regulatory oversight of recruitment and complaints, not an additional certified profile or official SIC contribution."
+    },
+    "candidate_source_references": [
+      "R100-UKG-C01",
+      "R100-UKG-C02",
+      "R100-UKG-C03",
+      "R100-UKG-C04",
+      "R100-UKG-C05",
+      "R100-UKG-C06",
+      "R100-UKG-C07",
+      "R100-UKG-C08",
+      "R100-UKG-C09",
+      "R100-UKG-C10",
+      "R100-UKG-C11",
+      "R100-UKG-C12",
+      "R100-UKG-C13",
+      "R100-UKG-C14"
+    ],
+    "next": "Independent taxonomy institutional boundary, legal geography and value-added denominator review."
+  },
+  "P6_2": {
+    "native_targets": "Landscape identity/sponsor/legal scopes; Inside service/fiscal flow and accounting basis; Forces dated measured changes and corresponding uncertainty, original linked evidence. No runtime mutation.",
+    "strand_handoffs": {
+      "DEF": [
+        "2027-01-01-run-100-government-certification-defra-handover.md",
+        "2027-01-01-run-100-government-certification-defra-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-100-government-certification-defra-lint.json",
+        "2027-01-01-run-100-government-certification-defra-summary.json"
+      ],
+      "HMRC": [
+        "2027-01-01-run-100-government-certification-hmrc-summary.json",
+        "2027-01-01-run-100-government-certification-hmrc-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-100-government-certification-hmrc-lint.json",
+        "2027-01-01-run-100-government-certification-hmrc-handover.md"
+      ],
+      "UKG": [
+        "2027-01-01-run-100-government-certification-industry-handover.md",
+        "2027-01-01-run-100-government-certification-industry-requirements-and-field-gap-matrix.json",
+        "2027-01-01-run-100-government-certification-industry-lint.json",
+        "2027-01-01-run-100-government-certification-industry-summary.json"
+      ]
+    },
+    "candidate_visuals": [
+      {
+        "strand": "DEF",
+        "id": "R100-D-C-NATIVE",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-100-government-certification-defra-context.json",
+          "json_pointer": "$.context_items[20]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R100-D-S-FR26",
+            "location": "Notes1–5 pp84–95/PDF88–99, p103/PDF107; pp19–21/PDF23–25"
+          },
+          {
+            "source_id": "R100-D-S-FC26",
+            "location": "Note1.2 pp69–70/PDF72–73"
+          }
+        ],
+        "requirement_ids": [
+          "R76-DEF-F02",
+          "R76-DEF-F05",
+          "R76-DEF-F06",
+          "R76-DEF-F08",
+          "R76-DEF-F10",
+          "R76-DEF-F13",
+          "R76-DEF-F14",
+          "R76-DEF-F18",
+          "R76-DEF-F21",
+          "R76-DEF-M02",
+          "R76-DEF-M03",
+          "R76-DEF-M05",
+          "R76-DEF-M09",
+          "R76-DEF-M13",
+          "R76-DEF-P02",
+          "R76-DEF-P03",
+          "R76-DEF-P04",
+          "R76-DEF-P05",
+          "R76-DEF-P06",
+          "R76-DEF-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "HMRC",
+        "id": "R100-H-C016",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-100-government-certification-hmrc-context.json",
+          "json_pointer": "$.context_items[15]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R100-H-S01",
+            "location": "Headline statistics"
+          },
+          {
+            "source_id": "R100-H-S12",
+            "location": "Receipts_Annually AP23:AP26; Receipts_Monthly AP103:AP110 and AP115:AP122"
+          }
+        ],
+        "requirement_ids": [
+          "R76-HMRC-F05",
+          "R76-HMRC-F06",
+          "R76-HMRC-F21",
+          "R76-HMRC-M05",
+          "R76-HMRC-M09",
+          "R76-HMRC-P02",
+          "R76-HMRC-P07"
+        ],
+        "group_ids": [
+          "R100-H-F001",
+          "R100-H-F002",
+          "R100-H-F003",
+          "R100-H-F006",
+          "R100-H-F007",
+          "R100-H-F008",
+          "R100-H-F009",
+          "R100-H-F010",
+          "R100-H-F011",
+          "R100-H-F012",
+          "R100-H-F013",
+          "R100-H-F014"
+        ]
+      },
+      {
+        "strand": "HMRC",
+        "id": "R100-H-C017",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-100-government-certification-hmrc-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R100-H-S02",
+            "location": "Data sources; When levy due"
+          },
+          {
+            "source_id": "R100-H-S04",
+            "location": "Online return; former-rate credits"
+          },
+          {
+            "source_id": "R100-H-S05",
+            "location": "Registration information"
+          },
+          {
+            "source_id": "R100-H-S07",
+            "location": "Proposals and Monitoring"
+          }
+        ],
+        "requirement_ids": [
+          "R76-HMRC-F08",
+          "R76-HMRC-F10",
+          "R76-HMRC-F11",
+          "R76-HMRC-F12",
+          "R76-HMRC-F14",
+          "R76-HMRC-F16",
+          "R76-HMRC-F20",
+          "R76-HMRC-F24",
+          "R76-HMRC-F29",
+          "R76-HMRC-M01",
+          "R76-HMRC-M02",
+          "R76-HMRC-M03",
+          "R76-HMRC-M04",
+          "R76-HMRC-M19",
+          "R76-HMRC-M20",
+          "R76-HMRC-P03",
+          "R76-HMRC-P05",
+          "R76-HMRC-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKG",
+        "id": "R100-UKG-C12",
+        "kind": "presentation",
+        "classification": "recommendation",
+        "record": {
+          "artifact": "2027-01-01-run-100-government-certification-industry-context.json",
+          "json_pointer": "$.context_items[11]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R100-UKG-S-csc23",
+            "location": "Printed p92 (PDF p91), GFiE footnote"
+          },
+          {
+            "source_id": "R100-UKG-S-csc25",
+            "location": "Printed p100 (PDF p102), Note 2"
+          }
+        ],
+        "requirement_ids": [
+          "UKG-I-03",
+          "UKG-I-05",
+          "UKG-I-06",
+          "UKG-I-07",
+          "UKG-I-09",
+          "UKG-I-11",
+          "UKG-I-12",
+          "UKG-I-22",
+          "UKG-I-23"
+        ],
+        "group_ids": [
+          "R100-UKG-F2023-D",
+          "R100-UKG-F2024-D",
+          "R100-UKG-F2025-D",
+          "R100-UKG-F2023-E",
+          "R100-UKG-F2024-E",
+          "R100-UKG-F2025-E",
+          "R100-UKG-F2023-F",
+          "R100-UKG-F2024-F",
+          "R100-UKG-F2025-F"
+        ]
+      }
+    ],
+    "boundary": "No automatic Source, model, screen, maturity, certification or integration; independent HUS and native QA."
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R100-UKG-industry-gap",
+  "group_links": [
+    {
+      "group_id": "R100-UKG-F2023-A",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2023-B",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2023-C",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2023-D",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2023-E",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2023-F",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2023-G",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-A",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-B",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-C",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-D",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-E",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-F",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2024-G",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-A",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-B",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-C",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-D",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-E",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-F",
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-04",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    },
+    {
+      "group_id": "R100-UKG-F2025-G",
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ]
+    }
+  ],
+  "context_items": [
+    {
+      "id": "R100-UKG-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Title PDF p1; printed pp12–13,18–19 (PDF pp14–15,20–21); Notes 1.1–1.7 pp98–99 (PDF pp100–101)"
+        }
+      ],
+      "text": "CSC statutory independent executive NDPB, Cabinet Office sponsor, created by Constitutional Reform and Governance Act 2010. Report/accounts presented to UK, Scottish and Welsh parliaments. Regulatory scope appointments into Civil Service, not every public worker. FY25 First Commissioner Baroness Gisela Stuart and CEO/Accounting Officer Kate Owen, appointed after open competition. Board focuses statutory regulator functions; AO accountable for all shared-secretariat spend, sits on Joint Oversight Committee overseeing corporate functions. Role candidate, not extra profile or SIC."
+    },
+    {
+      "id": "R100-UKG-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R100-UKG-F2023-D",
+        "R100-UKG-F2024-D",
+        "R100-UKG-F2025-D",
+        "R100-UKG-F2023-E",
+        "R100-UKG-F2024-E",
+        "R100-UKG-F2025-E",
+        "R100-UKG-F2023-F",
+        "R100-UKG-F2024-F",
+        "R100-UKG-F2025-F"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed pp90–92 (PDF pp89–91); Note 2 footnote 11"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp99–100 (PDF pp101–102), policy and Note 2"
+        }
+      ],
+      "text": "Three functional segments share a secretariat: CSC appointments regulator; Commissioner for Public Appointments (CPA/OCPA); Advisory Committee on Business Appointments (ACOBA). Not separate additive entity totals. FY23 CSC includes GFiE programme £0.450m of which £0.030m accrual; transferred to Cabinet Office 1 Apr 2023. Flag scope break. CPA/OCPA label differs; FY24 comparator same."
+    },
+    {
+      "id": "R100-UKG-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R100-UKG-F2023-C",
+        "R100-UKG-F2024-C",
+        "R100-UKG-F2025-C"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed pp88,90–91 (PDF pp87,89–90), cash flow and policy"
+        },
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed pp86,88–89 (PDF pp88,90–91), cash flow and Note 1"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp96–99,101 (PDF pp98–101,103), cash flow footnote 16, Notes 1.4–1.6 and 3"
+        }
+      ],
+      "text": "CSC holds no cash/bank account; Cabinet Office settles liabilities from central account, grants recognised as financing, not sales. Sponsor corporate finance, estates and ICT recharged by FTE or floor space. FY25 cash flow uses notional grant as adjustment; FY24 older reported net operating -£2.340m and financing +£2.340m compared to FY25 comparator zero and £2.340m notional grant. FY25 grant £2.953m. Reporting change not funding collapse; FY24 C revalidation only. Do not chart FY23 cash flows with revised FY24/25."
+    },
+    {
+      "id": "R100-UKG-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-07",
+        "UKG-I-08",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed pp11,13–14 (PDF pp10,12–13), key facts and competitions"
+        },
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed pp11–12 (PDF pp13–14), key facts"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp8–10,19 (PDF pp10–12,21), original visible graphics and Table 1"
+        }
+      ],
+      "text": "FY23 appointments 90,251; fair/open 80,889; exceptions 9,362. FY24 98,328; 91,351; 6,977. Senior competitions chaired 229/235/166 in FY23/24/25; 8,649/11,519/11,744 applicants. FY25 grades SCS1/2/3/4: 1/132/25/8. Publisher suggests election-related pause as possible explanation, not causal proof. FY25 appointment totals held C05. Process measures, not employment stock or GVA."
+    },
+    {
+      "id": "R100-UKG-C05",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-06",
+        "UKG-I-13",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp8,10 (PDF pp10,12), performance visual figures, rendered original"
+        }
+      ],
+      "text": "FY25 conflicts: p8 reported 60,544 appointments; fair/open 56,194 + exceptions 4,498 =60,692 (148 above stated). Below SCS2 p10 reports 60,353; 56,083 +4,461=60,544 (191 above stated). Exact original verified; scope/overlap explanation unavailable. HOLD totals, route mix and derived ratios; seek publisher reconciliation. No guessed correction."
+    },
+    {
+      "id": "R100-UKG-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp20–26 (PDF pp22–28), audit methodology, ratings and breach distinctions"
+        }
+      ],
+      "text": "FY25 revised audit cycle covered every organisation in remit; 39 full and 28 interim audits. Full samples six campaigns/six exceptions, meetings/moderation; six-month follow-up; interim samples two/two. Full audit ratings 13 good,20 fair,6 needs improvement, none intervention. Breaches 234 (99 serious,135 technical,0 fundamental) across 56 organisations; FY23 82 and FY24 71 previously reported (C04 sources). Detection methodology changed; no underlying breach trend inference. HMRC and CCS full audit good rating refers recruitment compliance only, not enterprise score."
+    },
+    {
+      "id": "R100-UKG-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-04",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-19",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed pp11,13 (PDF pp10,12), complaint counts"
+        },
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p11 (PDF p13), complaint counts"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp30,35–38 (PDF pp32,37–40), exception requests, complaints and Table 4"
+        }
+      ],
+      "text": "Recruitment complaints/Code appeals FY23 167/85 (37/16 referred to department); FY24 206/120 (170/117 outside remit); FY25 216/120 (183/120 outside remit). FY25 33 recruitment in remit: 3 ongoing,12 non-response,8 referred back,1 legal proceedings; 9 completed (5 no breach,4 breach). Department first, Commission legal screening. Table 4 DWP, Home Office, Acas, MoJ are named recipient roles with specific procedural findings. Direct exception requests 461 (421 approved as submitted,32 partial,8 none); requests are not appointments."
+    },
+    {
+      "id": "R100-UKG-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [
+        "R100-UKG-F2023-G",
+        "R100-UKG-F2024-G",
+        "R100-UKG-F2025-G"
+      ],
+      "requirement_ids": [
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-14",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed pp93–94 (PDF pp92–93), supplier cost notes"
+        },
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed pp91–92 (PDF pp93–94), supplier cost notes"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp99,102 (PDF pp101,104), Notes 1.6,5"
+        }
+      ],
+      "text": "Cabinet Office finance/estates/ICT; GIAA internal audit £0.028m/£0.028m/£0.019m FY23/24/25; NAO external audit £0.014m/£0.019m/£0.025m, no non-audit fees. GLD plus KC Adam Heppinstall combined legal advice £0.018m/£0.045m FY23/24 (not split); FY25 GLD £0.032m. FY25 annual report production £0.024m and payroll contract £0.003m, suppliers unnamed. Payments not contract valuation or intent; no contract ID, period or terms. FY23 production cost conflict held C09."
+    },
+    {
+      "id": "R100-UKG-C09",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-06",
+        "UKG-I-14",
+        "UKG-I-20",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p94 (PDF p93), professional-services note"
+        },
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p92 (PDF p94), comparative note; correction slip PDF p6, 18 Dec 2024; corrected p34 (PDF p36)"
+        }
+      ],
+      "text": "FY23 annual-report production £0.021m in FY23 original vs £0.022m in FY24 comparative; no explanation, HOLD submeasure. FY24 corrected PDF slip 18 Dec 2024 swaps Fig3/4 titles and labels (female vs ethnic minority candidates) on printed p34. Do not reuse pre-correction labels or infer demographic outcomes."
+    },
+    {
+      "id": "R100-UKG-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-17",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp19,26–27 (PDF pp21,28–29), recruitment service and quarterly survey"
+        }
+      ],
+      "text": "Government Recruitment Service SCS team supplies recruitment logistics, adverts and data handling; CSC coordinates with Cabinet Office senior talent for DG/Perm Sec recruitment. New survey platform planned for 2025/26 compliance year to validate data and improve analysis. No production/go-live proof, vendor or measured benefit."
+    },
+    {
+      "id": "R100-UKG-C11",
+      "kind": "analysis",
+      "group_ids": [
+        "R100-UKG-F2023-A",
+        "R100-UKG-F2024-A",
+        "R100-UKG-F2025-A",
+        "R100-UKG-F2023-D",
+        "R100-UKG-F2024-D",
+        "R100-UKG-F2025-D",
+        "R100-UKG-F2023-E",
+        "R100-UKG-F2024-E",
+        "R100-UKG-F2025-E",
+        "R100-UKG-F2023-F",
+        "R100-UKG-F2024-F",
+        "R100-UKG-F2025-F"
+      ],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-09",
+        "UKG-I-13",
+        "UKG-I-14",
+        "UKG-I-16",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p92 (PDF p91), GFiE scope and segments"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp94,98–100 (PDF pp96,100–102), net expenditure and policies"
+        }
+      ],
+      "text": "Segment reconciliation: FY23 1.839+0.286+0.302=£2.427m; FY24 1.467+0.295+0.486=£2.248m; FY25 1.991+0.320+0.665=£2.976m. Sponsor and shared-service relationships must not be added again as sector output. GFiE transfer, altered audits and funding presentation limit trend inference. Distinct role label recruitment propriety and standards assurance, not official SIC or national accounts partition. No buyer intent, force score or GVA."
+    },
+    {
+      "id": "R100-UKG-C12",
+      "kind": "presentation",
+      "group_ids": [
+        "R100-UKG-F2023-D",
+        "R100-UKG-F2024-D",
+        "R100-UKG-F2025-D",
+        "R100-UKG-F2023-E",
+        "R100-UKG-F2024-E",
+        "R100-UKG-F2025-E",
+        "R100-UKG-F2023-F",
+        "R100-UKG-F2024-F",
+        "R100-UKG-F2025-F"
+      ],
+      "requirement_ids": [
+        "UKG-I-03",
+        "UKG-I-05",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-09",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-22",
+        "UKG-I-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p92 (PDF p91), GFiE footnote"
+        },
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p100 (PDF p102), Note 2"
+        }
+      ],
+      "text": "Landscape institutional diagram: regulator, CPA/ACOBA shared support, sponsor and regulated bodies; distinct delivery. Inside/Evidence stacked net expenditure segment bars FY23–FY25 with GFiE transfer note and exact candidate source drill-down. Forces methodology change and planned survey labelled reported mechanisms only, not causal model. Withhold FY25 appointment composition and cross-basis cash-flow graphs."
+    },
+    {
+      "id": "R100-UKG-C13",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-01",
+        "UKG-I-02",
+        "UKG-I-03",
+        "UKG-I-06",
+        "UKG-I-07",
+        "UKG-I-10",
+        "UKG-I-13",
+        "UKG-I-15",
+        "UKG-I-16",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-19",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-22",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [],
+      "text": "FY2025/26 official annual report URL attempted returned 404; Commission recruitment and operational transparency routes 403; no bypass. Latest FY26/interim or current regulated population unknown. No conclusion report does not exist. Current statutory census, SIC crosswalk, lifecycle and accepted scope unresolved; ONS query-bearing workbook remains held."
+    },
+    {
+      "id": "R100-UKG-C14",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKG-I-07",
+        "UKG-I-10",
+        "UKG-I-11",
+        "UKG-I-12",
+        "UKG-I-15",
+        "UKG-I-17",
+        "UKG-I-18",
+        "UKG-I-20",
+        "UKG-I-21",
+        "UKG-I-23",
+        "UKG-I-24"
+      ],
+      "source_refs": [],
+      "text": "Review exact institutional census, statutory currentness, FY26 original, survey deployment and supplier agreements. Resolve publisher totals and production-cost comparatives and corrected diversity lineage. Independent Source rights/purpose/audience/lifecycle, canonical role ID, model and served UX stages distinct. No Integration Dot or release."
+    }
+  ]
+}

@@ -11066,7 +11066,130 @@
       "qualification": "Pinned proposed authoring shapes valid, independent claim/Source/model/served/certification review pending, no unique profile added; existing 104/68 unchanged.",
       "next": "1 January 08:00 Government; Aviation returns 13:00."
     },
-    "deep_partial_candidates_after_run_99": 68
+    "deep_partial_candidates_after_run_99": 68,
+    "wave7_run100": {
+      "run_index": 100,
+      "wave": 7,
+      "slot_local": "2027-01-01T08:00:00+00:00",
+      "retrieval_date": "2027-01-01",
+      "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_expected_parent": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+      "factual_groups": 71,
+      "new_candidate_groups": 53,
+      "revalidation_candidate_groups": 18,
+      "typed_metric_positions": 325,
+      "contextual_items": 57,
+      "reported_fact_context_items": 25,
+      "held_exception_items": 13,
+      "context_kinds": {
+        "fact_requiring_other_route": 25,
+        "analysis": 6,
+        "exception": 13,
+        "industry_aggregation": 2,
+        "presentation": 4,
+        "context": 4,
+        "hypothesis": 1,
+        "recommendation": 2
+      },
+      "exact_source_revisions": 17,
+      "prior_url_or_digest_matches": 1,
+      "no_prior_url_or_digest_matches": 16,
+      "retained_government_pairs_screened": 1163,
+      "comparator_positions_overlapping": {
+        "pairs": 1163,
+        "cross": 12414,
+        "holds": 19480
+      },
+      "prior_retained_observation_positions": 976,
+      "prior_retained_typed_pointer_positions": 5441,
+      "prior_retained_requirement_trace_positions": 2145,
+      "registry_pair_matches": 84,
+      "static_binding_pointers_rechecked": 37,
+      "static_discovery_roles_rechecked": 24,
+      "P70_rows_screened": 346,
+      "P70_exact_document_matches": 66,
+      "eligible_new_exact_retained_claim_reuse": 0,
+      "held_capture_metadata_positions": 6,
+      "existing_profiles_revisited": 2,
+      "partial_profiles_strengthened": 2,
+      "industry_role_level_enrichment_candidates": 1,
+      "industry_role_research_enriched": true,
+      "new_unique_profiles": 0,
+      "new_role_level_profiles": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 15,
+      "field_domains": 21,
+      "context_only_missions": 0,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "counts_by_mission": {
+        "DEF": {
+          "enterprise": "Department for Environment, Food and Rural Affairs",
+          "factual_groups": 36,
+          "new_candidate_groups": 28,
+          "revalidation_candidate_groups": 8,
+          "metric_positions": 205,
+          "context_items": 22,
+          "reported_fact_context_items": 10,
+          "exception_items": 6,
+          "exact_sources": 4,
+          "files": [
+            "2027-01-01-run-100-government-certification-defra-handover.md",
+            "2027-01-01-run-100-government-certification-defra-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-100-government-certification-defra-lint.json",
+            "2027-01-01-run-100-government-certification-defra-summary.json"
+          ]
+        },
+        "HMRC": {
+          "enterprise": "HM Revenue & Customs",
+          "factual_groups": 14,
+          "new_candidate_groups": 5,
+          "revalidation_candidate_groups": 9,
+          "metric_positions": 24,
+          "context_items": 21,
+          "reported_fact_context_items": 7,
+          "exception_items": 4,
+          "exact_sources": 10,
+          "files": [
+            "2027-01-01-run-100-government-certification-hmrc-summary.json",
+            "2027-01-01-run-100-government-certification-hmrc-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-100-government-certification-hmrc-lint.json",
+            "2027-01-01-run-100-government-certification-hmrc-handover.md"
+          ]
+        },
+        "UKG": {
+          "enterprise": "UK Central Government",
+          "factual_groups": 21,
+          "new_candidate_groups": 20,
+          "revalidation_candidate_groups": 1,
+          "metric_positions": 96,
+          "context_items": 14,
+          "reported_fact_context_items": 8,
+          "exception_items": 3,
+          "exact_sources": 3,
+          "files": [
+            "2027-01-01-run-100-government-certification-industry-handover.md",
+            "2027-01-01-run-100-government-certification-industry-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-100-government-certification-industry-lint.json",
+            "2027-01-01-run-100-government-certification-industry-summary.json"
+          ]
+        }
+      },
+      "source_manifest": "2027-01-01-run-100-government-certification-source-manifest.json",
+      "retained_inventory": "2027-01-01-run-100-government-certification-retained-inventory.json",
+      "handover": "2027-01-01-run-100-government-certification-handover.md",
+      "requirements_matrix": "2027-01-01-run-100-government-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-01-run-100-government-certification-candidate-delta-index.json",
+      "comparative_history_worklist": "2027-01-01-run-100-government-certification-comparative-history-worklist.json",
+      "authoring_qa": "2027-01-01-run-100-government-certification-authoring-qa.json",
+      "qualification": "Pinned authoring shapes valid, independent claim/Source/model/served/certification review pending; no unique profile added; inherited 104/68 unchanged.",
+      "next": "1 January 09:00 Energy & Utilities; Government returns 14:00."
+    },
+    "deep_partial_candidates_after_run_100": 68
   },
   "waves": [
     {
@@ -25998,9 +26121,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 99,
+  "run_index": 100,
   "latest_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
-  "branch_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+  "branch_expected_parent": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
   "run_history": [
     {
       "run_index": 1,
@@ -27347,6 +27470,21 @@
       "prior_run_status": "06:00 completed at 2027-01-01T06:13:03.658589Z; current sole exposed active at preflight",
       "capture_ledger": "2027-01-01-run-99-aviation-certification-source-manifest.json",
       "allocation_index": 79
+    },
+    {
+      "run_index": 100,
+      "date": "2027-01-01",
+      "wave": 7,
+      "kind": "08:00 Government certification-led Defra/HMRC and separate industry evidence; atomic handoff",
+      "status": "candidate research delivered review pending upon verified exact ref lease; three authoring shapes valid not reviewed",
+      "main_verified": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "expected_parent": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "07:00 completed at 2027-01-01T07:17:21.048540Z; current sole exposed active at preflight",
+      "capture_ledger": "2027-01-01-run-100-government-certification-source-manifest.json",
+      "allocation_index": 80
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -28115,9 +28253,18 @@
         "allocated_sector": "Commercial Aviation",
         "research_run_index": 99,
         "research_delivery": "delivered candidate review pending upon verified exact PR lease; 3 pinned authoring shapes valid",
-        "scheduler_status_at_recording": "in_progress (current execution; scheduler completion not assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2027-01-01T07:17:21.048540Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "easyJet and British Airways plus distinct aviation industry obligations; no certificate"
+      },
+      {
+        "scheduled_for": "2027-01-01T08:00:00+00:00",
+        "allocated_sector": "Central Government",
+        "research_run_index": 100,
+        "research_delivery": "delivered candidate review pending upon verified exact PR lease; 3 pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress (current execution; scheduler completion not assumed)",
+        "collision": "none exposed at preflight; exact lease required",
+        "retained_candidate_depth": "Defra and HMRC plus distinct Central Government industry obligations; no certificate"
       }
     ],
     "table": [
@@ -28148,12 +28295,12 @@
       {
         "industry": "Central Government",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 13,
-        "candidate_delivered_in_slot": 13,
+        "planned_due_as_of_current_slot": 14,
+        "candidate_delivered_in_slot": 14,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 7
+        "future_planned": 6
       },
       {
         "industry": "Energy & Utilities",

@@ -1,0 +1,570 @@
+{
+  "run_index": 100,
+  "wave": "7 (certification-led gap closure; six-industry rotation)",
+  "slot_local": "2027-01-01T08:00:00+00:00 Europe/London",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "c6e8fb590f2fcf068a0f0ed33fc89e834434d312",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; #829 proposed calibration, not independent approval or new Source authority.",
+  "sources": [
+    {
+      "source_id": "R100-UKG-S-csc23",
+      "url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+      "sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b",
+      "original_url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+      "original_sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b",
+      "publisher": "Civil Service Commission (Cabinet Office GOV.UK publication)",
+      "original_title": "Civil Service Commission Annual Report and Accounts 2022/2023",
+      "document_date": "2023-11-09",
+      "document_date_basis": "Accounting Officer signed statement of financial position printed p87; report ordered printed 2023-11-20.",
+      "publication_date": "2023-11-20",
+      "landing_url": "https://www.gov.uk/government/publications/civil-service-commission-annual-report-and-accounts-202223",
+      "reporting_period": "2022-04-01/2023-03-31; previous fiscal comparative within source",
+      "location": "Precise printed and PDF page locators in records/context.",
+      "rights": "Crown copyright 2023, OGL v3.0 except otherwise stated; third-party rights excluded. No CIOS owner operation/rights/purpose/audience inferred. Facts and paraphrase only, no raw publication.",
+      "limitations": "CSC standalone account including three operating segments. Not GVA or sector total. GFiE transfer, cash reporting break, FY25 appointment discrepancy and FY24 corrections held as linked.",
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T08:05:26.100366+00:00",
+      "retrieval_time_basis": "Complete HTTP bytes written locally; London GMT Jan 1.",
+      "bytes": 3274184,
+      "http_status": 200,
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Ordinary exact public original GET and research extraction; no operation extension",
+      "lifecycle": "No exact URL or digest hit in current screens. FY24 corrected PDF. Current owner eligibility/withdrawal not independently established.",
+      "retained_match_count": 0,
+      "exact_pair_refs": [],
+      "current_main_lifecycle": "unverified; no URL or digest hit in available screens",
+      "raw_sha256_rehashed_local": true,
+      "raw_original_not_persisted": true,
+      "exact_prior_pair_refs": [],
+      "held_prior_refs": [],
+      "original_evidence_status": "exact original response",
+      "strand": "UKG",
+      "linked_candidate_and_context_ids": [
+        "R100-UKG-F2023-A",
+        "R100-UKG-F2023-B",
+        "R100-UKG-F2023-C",
+        "R100-UKG-F2023-D",
+        "R100-UKG-F2023-E",
+        "R100-UKG-F2023-F",
+        "R100-UKG-F2023-G",
+        "R100-UKG-C02",
+        "R100-UKG-C03",
+        "R100-UKG-C04",
+        "R100-UKG-C07",
+        "R100-UKG-C08",
+        "R100-UKG-C09",
+        "R100-UKG-C11",
+        "R100-UKG-C12"
+      ],
+      "binding_candidate": "Existing UKG industry role; CSC/shared-secretariat perimeter exact canonical binding independent; no new shell.",
+      "independent_source_admission": "open; no owner admission"
+    },
+    {
+      "source_id": "R100-UKG-S-csc24",
+      "url": "https://assets.publishing.service.gov.uk/media/67978b76fe1eabe7d7a22c9f/CSC_ARA_2023-24_FINAL+CorrSlip_WEB.pdf",
+      "sha256": "cffec31eef7f32460c95193a82fa45c9e9eb0125b76894d2fbd6106281b79f96",
+      "original_url": "https://assets.publishing.service.gov.uk/media/67978b76fe1eabe7d7a22c9f/CSC_ARA_2023-24_FINAL+CorrSlip_WEB.pdf",
+      "original_sha256": "cffec31eef7f32460c95193a82fa45c9e9eb0125b76894d2fbd6106281b79f96",
+      "publisher": "Civil Service Commission (Cabinet Office GOV.UK publication)",
+      "original_title": "Civil Service Commission Annual Report and Accounts 2023/2024 with correction slip",
+      "document_date": "2024-12-18",
+      "document_date_basis": "Correction slip PDF p6 dated 18 December 2024; report ordered printed 12 Dec 2024, AO signed p85 3 Dec 2024.",
+      "publication_date": "2024-12-12",
+      "landing_url": "https://www.gov.uk/government/publications/civil-service-commission-annual-report-and-accounts-202324",
+      "reporting_period": "2023-04-01/2024-03-31; previous fiscal comparative within source",
+      "location": "Precise printed and PDF page locators in records/context.",
+      "rights": "Crown copyright 2024, OGL v3.0 except otherwise stated; third-party rights excluded. No CIOS owner operation/rights/purpose/audience inferred. Facts and paraphrase only, no raw publication.",
+      "limitations": "CSC standalone account including three operating segments. Not GVA or sector total. GFiE transfer, cash reporting break, FY25 appointment discrepancy and FY24 corrections held as linked.",
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T08:05:25.045471+00:00",
+      "retrieval_time_basis": "Complete HTTP bytes written locally; London GMT Jan 1.",
+      "bytes": 1668380,
+      "http_status": 200,
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Ordinary exact public original GET and research extraction; no operation extension",
+      "lifecycle": "No exact URL or digest hit in current screens. FY24 corrected PDF. Current owner eligibility/withdrawal not independently established.",
+      "retained_match_count": 0,
+      "exact_pair_refs": [],
+      "current_main_lifecycle": "unverified; no URL or digest hit in available screens",
+      "raw_sha256_rehashed_local": true,
+      "raw_original_not_persisted": true,
+      "exact_prior_pair_refs": [],
+      "held_prior_refs": [],
+      "original_evidence_status": "exact original response",
+      "strand": "UKG",
+      "linked_candidate_and_context_ids": [
+        "R100-UKG-F2024-A",
+        "R100-UKG-F2024-B",
+        "R100-UKG-F2024-D",
+        "R100-UKG-F2024-E",
+        "R100-UKG-F2024-F",
+        "R100-UKG-F2024-G",
+        "R100-UKG-C03",
+        "R100-UKG-C04",
+        "R100-UKG-C07",
+        "R100-UKG-C08",
+        "R100-UKG-C09"
+      ],
+      "binding_candidate": "Existing UKG industry role; CSC/shared-secretariat perimeter exact canonical binding independent; no new shell.",
+      "independent_source_admission": "open; no owner admission"
+    },
+    {
+      "source_id": "R100-UKG-S-csc25",
+      "url": "https://assets.publishing.service.gov.uk/media/69272e352a37784b16ecf5a0/36.24_CSC_ARA_2024-25_FINAL_WEB.pdf",
+      "sha256": "e72f5bad33b2e19b00adc4174f7923ca6bcf41101aa1a5b240a404b489260510",
+      "original_url": "https://assets.publishing.service.gov.uk/media/69272e352a37784b16ecf5a0/36.24_CSC_ARA_2024-25_FINAL_WEB.pdf",
+      "original_sha256": "e72f5bad33b2e19b00adc4174f7923ca6bcf41101aa1a5b240a404b489260510",
+      "publisher": "Civil Service Commission (Cabinet Office GOV.UK publication)",
+      "original_title": "Civil Service Commission Annual Report and Accounts 2024/2025",
+      "document_date": "2025-11-19",
+      "document_date_basis": "Accounting Officer signed statement of financial position printed p95; report ordered printed 2025-11-27.",
+      "publication_date": "2025-11-27",
+      "landing_url": "https://www.gov.uk/government/publications/civil-service-commission-annual-report-and-accounts-2024-to-2025",
+      "reporting_period": "2024-04-01/2025-03-31; previous fiscal comparative within source",
+      "location": "Precise printed and PDF page locators in records/context.",
+      "rights": "Crown copyright 2025, OGL v3.0 except otherwise stated; third-party rights excluded. No CIOS owner operation/rights/purpose/audience inferred. Facts and paraphrase only, no raw publication.",
+      "limitations": "CSC standalone account including three operating segments. Not GVA or sector total. GFiE transfer, cash reporting break, FY25 appointment discrepancy and FY24 corrections held as linked.",
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "retrieval_date": "2027-01-01",
+      "retrieved_at": "2027-01-01T08:05:25.621546+00:00",
+      "retrieval_time_basis": "Complete HTTP bytes written locally; London GMT Jan 1.",
+      "bytes": 1515544,
+      "http_status": 200,
+      "source_status": "candidate_not_admitted",
+      "source_operation": "Ordinary exact public original GET and research extraction; no operation extension",
+      "lifecycle": "No exact URL or digest hit in current screens. FY24 corrected PDF. Current owner eligibility/withdrawal not independently established.",
+      "retained_match_count": 0,
+      "exact_pair_refs": [],
+      "current_main_lifecycle": "unverified; no URL or digest hit in available screens",
+      "raw_sha256_rehashed_local": true,
+      "raw_original_not_persisted": true,
+      "exact_prior_pair_refs": [],
+      "held_prior_refs": [],
+      "original_evidence_status": "exact original response",
+      "strand": "UKG",
+      "linked_candidate_and_context_ids": [
+        "R100-UKG-F2024-C",
+        "R100-UKG-F2025-A",
+        "R100-UKG-F2025-B",
+        "R100-UKG-F2025-C",
+        "R100-UKG-F2025-D",
+        "R100-UKG-F2025-E",
+        "R100-UKG-F2025-F",
+        "R100-UKG-F2025-G",
+        "R100-UKG-C01",
+        "R100-UKG-C02",
+        "R100-UKG-C03",
+        "R100-UKG-C04",
+        "R100-UKG-C05",
+        "R100-UKG-C06",
+        "R100-UKG-C07",
+        "R100-UKG-C08",
+        "R100-UKG-C10",
+        "R100-UKG-C11",
+        "R100-UKG-C12"
+      ],
+      "binding_candidate": "Existing UKG industry role; CSC/shared-secretariat perimeter exact canonical binding independent; no new shell.",
+      "independent_source_admission": "open; no owner admission"
+    }
+  ],
+  "deduplicated_exact_revision_pairs": [
+    {
+      "source_id": "R100-UKG-S-csc23",
+      "url": "https://assets.publishing.service.gov.uk/media/655751d7d03a8d001207fb23/15.101_CSC_ARA_2022-23_FINAL_161123_WEB__1_.pdf",
+      "sha256": "8ef46b0c96f86c6abeb0ee9d7c73e83543af858b663dc6f340f24d7597af543b"
+    },
+    {
+      "source_id": "R100-UKG-S-csc24",
+      "url": "https://assets.publishing.service.gov.uk/media/67978b76fe1eabe7d7a22c9f/CSC_ARA_2023-24_FINAL+CorrSlip_WEB.pdf",
+      "sha256": "cffec31eef7f32460c95193a82fa45c9e9eb0125b76894d2fbd6106281b79f96"
+    },
+    {
+      "source_id": "R100-UKG-S-csc25",
+      "url": "https://assets.publishing.service.gov.uk/media/69272e352a37784b16ecf5a0/36.24_CSC_ARA_2024-25_FINAL_WEB.pdf",
+      "sha256": "e72f5bad33b2e19b00adc4174f7923ca6bcf41101aa1a5b240a404b489260510"
+    }
+  ],
+  "capture_attempts": {
+    "method": "Normal public original GET; no query/alternate route; exact PDF SHA-256, print/PDF locators; image pages rendered and reviewed.",
+    "screens": {
+      "R100-UKG-S-csc23": {
+        "pairs": {
+          "rows": 1163,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        },
+        "cross": {
+          "rows": 12414,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        },
+        "holds": {
+          "rows": 19480,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        }
+      },
+      "R100-UKG-S-csc24": {
+        "pairs": {
+          "rows": 1163,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        },
+        "cross": {
+          "rows": 12414,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        },
+        "holds": {
+          "rows": 19480,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        }
+      },
+      "R100-UKG-S-csc25": {
+        "pairs": {
+          "rows": 1163,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        },
+        "cross": {
+          "rows": 12414,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        },
+        "holds": {
+          "rows": 19480,
+          "url_matches": 0,
+          "digest_matches": 0,
+          "csc_role_term_matches": 0
+        }
+      }
+    },
+    "failed_or_unused": [
+      {
+        "url": "https://www.gov.uk/government/publications/civil-service-commission-annual-report-and-accounts-2025-to-2026",
+        "outcome": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://civilservicecommission.independent.gov.uk/recruitment-principles/",
+        "outcome": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.gov.uk/government/organisations/civil-service-commission",
+        "outcome": "HTTP 200 HTML; not used as factual source"
+      },
+      {
+        "url": "https://civilservicecommission.independent.gov.uk/wp-content/uploads/2025/11/Civil-Service-Commission-Operational-transparency-note-November-2025.pdf",
+        "outcome": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  "held_and_missing_worklist": [
+    {
+      "id": "R100-UKG-C05",
+      "issue": "FY25 conflicts: p8 reported 60,544 appointments; fair/open 56,194 + exceptions 4,498 =60,692 (148 above stated). Below SCS2 p10 reports 60,353; 56,083 +4,461=60,544 (191 above stated). Exact original verified; scope/overlap explanation unavailable. HOLD totals, route mix and derived ratios; seek publisher reconciliation. No guessed correction."
+    },
+    {
+      "id": "R100-UKG-C09",
+      "issue": "FY23 annual-report production £0.021m in FY23 original vs £0.022m in FY24 comparative; no explanation, HOLD submeasure. FY24 corrected PDF slip 18 Dec 2024 swaps Fig3/4 titles and labels (female vs ethnic minority candidates) on printed p34. Do not reuse pre-correction labels or infer demographic outcomes."
+    },
+    {
+      "id": "R100-UKG-C13",
+      "issue": "FY2025/26 official annual report URL attempted returned 404; Commission recruitment and operational transparency routes 403; no bypass. Latest FY26/interim or current regulated population unknown. No conclusion report does not exist. Current statutory census, SIC crosswalk, lifecycle and accepted scope unresolved; ONS query-bearing workbook remains held."
+    }
+  ],
+  "source_manifest_counts": {
+    "exact_pairs": 3,
+    "eligible_retained": 0,
+    "new_candidate_exact_originals": 3,
+    "source_admissions": 0
+  },
+  "group_locator_and_limitations": [
+    {
+      "group_id": "R100-UKG-F2023-A",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p86 (PDF p85): Statement of comprehensive net expenditure; current-year column"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "Three shared secretariat segments; FY23 core includes GFiE transferred 1 April 2023. Net expenditure is neither revenue nor GVA.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2023-B",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p87 (PDF p86): Statement of financial position; current-year column; Printed p94 (PDF p93): Note trade and other payables"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "Balance at 31 March; liabilities positive magnitude; equity negative as printed. Note breakdown included in total.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2023-C",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p88 (PDF p87): Statement of cash flows, current-year column; Note 1.4 printed p90 (PDF p89)"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "CSC has no bank account/cash. Cabinet Office settles. Older flow presentation, not comparable to FY25 restated cash flows. Grant is within financing.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2023-D",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p92 (PDF p91): Note 2 operating segments; current-year CSC column"
+        }
+      ],
+      "scope": "CSC core regulatory segment (including GFiE in FY2022/23 only per Note 2)",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2023-E",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p92 (PDF p91): Note 2 operating segments; current-year OCPA/CPA column"
+        }
+      ],
+      "scope": "Office of Commissioner for Public Appointments (OCPA / CPA), CSC-accounted shared-secretariat operating segment",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2023-F",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p92 (PDF p91): Note 2 operating segments; current-year ACOBA column"
+        }
+      ],
+      "scope": "Advisory Committee on Business Appointments (ACOBA), CSC-accounted shared-secretariat operating segment",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2023-G",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc23",
+          "location": "Printed p93 (PDF p92): Notes staff, Commissioner and other expenditure, current-year column"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2022-04-01/2023-03-31",
+      "limitations": "Subcategories included in overall costs. FY23 negative other staff cost release of training accrual (printed p94/PDF p93). Supplier cost classes, not contract valuation or GVA.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-A",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p84 (PDF p86): Statement of comprehensive net expenditure; current-year column"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Three shared secretariat segments; FY23 core includes GFiE transferred 1 April 2023. Net expenditure is neither revenue nor GVA.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-B",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p85 (PDF p87): Statement of financial position; current-year column; Printed p92 (PDF p94): Note trade and other payables"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Balance at 31 March; liabilities positive magnitude; equity negative as printed. Note breakdown included in total.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-C",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp96–97,101 (PDF pp98–99,103): cash flow, equity, Note 3 notional grant-in-aid; FY2023/24 comparator"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "FY25 presents notional grant as operating adjustment; dashes denote no independent cash or financing flows. FY24 comparator changes earlier £(2.340)m operating / £2.340m financing presentation; same grant via equity. No duplicate append; revalidation only.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-D",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p90 (PDF p92): Note 2 operating segments; current-year CSC column"
+        }
+      ],
+      "scope": "CSC core regulatory segment (including GFiE in FY2022/23 only per Note 2)",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-E",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p90 (PDF p92): Note 2 operating segments; current-year OCPA/CPA column"
+        }
+      ],
+      "scope": "Office of Commissioner for Public Appointments (OCPA / CPA), CSC-accounted shared-secretariat operating segment",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-F",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p90 (PDF p92): Note 2 operating segments; current-year ACOBA column"
+        }
+      ],
+      "scope": "Advisory Committee on Business Appointments (ACOBA), CSC-accounted shared-secretariat operating segment",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2024-G",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc24",
+          "location": "Printed p91 (PDF p93): Notes staff, Commissioner and other expenditure, current-year column"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2023-04-01/2024-03-31",
+      "limitations": "Subcategories included in overall costs. FY23 negative other staff cost release of training accrual (printed p94/PDF p93). Supplier cost classes, not contract valuation or GVA.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-A",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p94 (PDF p96): Statement of comprehensive net expenditure; current-year column"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Three shared secretariat segments; FY23 core includes GFiE transferred 1 April 2023. Net expenditure is neither revenue nor GVA.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-B",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p95 (PDF p97): Statement of financial position; current-year column; Printed p103 (PDF p105): Note trade and other payables"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Balance at 31 March; liabilities positive magnitude; equity negative as printed. Note breakdown included in total.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-C",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed pp96–97,101 (PDF pp98–99,103): cash flow, equity, Note 3 notional grant-in-aid; FY2024/25 current year"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "FY25 presents notional grant as operating adjustment; dashes denote no independent cash or financing flows. FY24 comparator changes earlier £(2.340)m operating / £2.340m financing presentation; same grant via equity. No duplicate append; revalidation only.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-D",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p100 (PDF p102): Note 2 operating segments; current-year CSC column"
+        }
+      ],
+      "scope": "CSC core regulatory segment (including GFiE in FY2022/23 only per Note 2)",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-E",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p100 (PDF p102): Note 2 operating segments; current-year OCPA/CPA column"
+        }
+      ],
+      "scope": "Office of Commissioner for Public Appointments (OCPA / CPA), CSC-accounted shared-secretariat operating segment",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-F",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p100 (PDF p102): Note 2 operating segments; current-year ACOBA column"
+        }
+      ],
+      "scope": "Advisory Committee on Business Appointments (ACOBA), CSC-accounted shared-secretariat operating segment",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Functional segment nested in CSC total, not separate legal entity accounts. FY23 CSC includes £0.450m GFiE and £0.030m related accrual; transfer 1 April 2023. CPA/OCPA label bridge; no SIC claim.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    },
+    {
+      "group_id": "R100-UKG-F2025-G",
+      "source_refs": [
+        {
+          "source_id": "R100-UKG-S-csc25",
+          "location": "Printed p101–102 (PDF p103–104): Notes staff, Commissioner and other expenditure, current-year column"
+        }
+      ],
+      "scope": "Civil Service Commission (CSC), independent executive NDPB; standalone accounts including shared secretariat for CSC, CPA/OCPA and ACOBA",
+      "period": "2024-04-01/2025-03-31",
+      "limitations": "Subcategories included in overall costs. FY23 negative other staff cost release of training accrual (printed p94/PDF p93). Supplier cost classes, not contract valuation or GVA.",
+      "basis": "Original GBP thousands divided exactly by 1,000; accounting sign and scope preserved."
+    }
+  ],
+  "governance": "No original files, protected prose, Source lifecycle, Integration Dot, production or certification changes. ONS query workbook hold retained."
+}
