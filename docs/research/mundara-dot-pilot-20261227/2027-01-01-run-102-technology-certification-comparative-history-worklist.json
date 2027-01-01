@@ -1,0 +1,71 @@
+{
+  "run_index": 102,
+  "wave": 7,
+  "slot_local": "2027-01-01T10:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+  "exact_expected_parent": "d2363c44a6beeea4acc898fd149be49842d763d3",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+  "proposed_floor_only": "Latest applicable interim plus three comparable annual periods; #829 calibration only",
+  "strands": {
+    "ARM": {
+      "scope": "Existing Arm global IP design/licensing route; SoftBank parent, Arm issuer, Ampere and Graphcore parent AI Computing entities distinct. Parent consolidation and intercompany licensing/accounting boundaries, related-party roles and ownership changes; no consolidated parent economics attributed to Arm or UK GVA.",
+      "current_candidate_groups": [],
+      "remaining": "Reconcile exact issuer vs SoftBank parent related-party terms, group consolidation/eliminations, ownership and Ampere and Graphcore legal entity/segment mapping; latest interim and three comparable periods at approved Arm scope, independent contract and supplier/customer evidence, Source rights and currentness.",
+      "prior_exact_history": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-requirements-and-field-gap-matrix.json",
+        "blob": "5dc8527d29590174ccd72226307169096bc75127",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "json_pointer": "$.comparative_history_worklist"
+      }
+    },
+    "MS": {
+      "scope": "Existing Microsoft worldwide group route; Search and news advertising vs advertising platform DSP/SSP product roles, global reporting segment, UK CMA search market scope and named customer case boundaries. Distinguish announced migration vs actual service operation, revenue vs spend or campaign effects; no UK allocation inferred.",
+      "current_candidate_groups": [
+        "R102-MS-G-Q3FY24",
+        "R102-MS-G-Y9FY24",
+        "R102-MS-G-Q3FY25",
+        "R102-MS-G-Y9FY25",
+        "R102-MS-G-Q3FY26",
+        "R102-MS-G-Y9FY26"
+      ],
+      "remaining": "Reconcile exact ad revenues by scope/period/basis and recasts, commercial agreements and migration milestones with independent originals; obtain comparable historical and latest interim metrics and UK legal accounts; distinguish geographical concentration, regulator decisions, named customer cases and actual service outcomes. No buyer intent.",
+      "prior_exact_history": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-requirements-and-field-gap-matrix.json",
+        "blob": "5dc8527d29590174ccd72226307169096bc75127",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "json_pointer": "$.comparative_history_worklist"
+      }
+    },
+    "UKT": {
+      "scope": "UK Technology ecosystem; robotics adoption and R&D hubs, technology hardware/software supplier/integrator and adopter roles. Programme funding and projections distinct from actual installations, production, economic contribution and wider Digital Sector GVA. Patent Box tax relief relates to qualifying IP profits across sectors, not tech industry revenue or GVA.",
+      "current_candidate_groups": [
+        "R102-UKT-PB-FY2021",
+        "R102-UKT-PB-FY2022",
+        "R102-UKT-PB-FY2023",
+        "R102-UKT-PB-FY2024",
+        "R102-UKT-PB-C-FY2024",
+        "R102-UKT-PB-G-FY2024",
+        "R102-UKT-PB-J-FY2024",
+        "R102-UKT-PB-M-FY2024"
+      ],
+      "remaining": "Independently bind material role and population census, exact government grant vs allocated/awarded spend, operating adoption and outcomes, comparable latest interim/three annual periods where applicable, correct UK vs global and sector measure. No calculated GVA or SIC assignment without approved basis.",
+      "prior_exact_history": {
+        "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-96-technology-certification-requirements-and-field-gap-matrix.json",
+        "blob": "5dc8527d29590174ccd72226307169096bc75127",
+        "ref": "d2363c44a6beeea4acc898fd149be49842d763d3",
+        "json_pointer": "$.comparative_history_worklist"
+      }
+    }
+  },
+  "stages": {
+    "source_admission": "open; separate Source-owner original/revision, permitted operations, purpose, audience, rights and lifecycle",
+    "canonical_binding": "open; exact existing object IDs and approved material scope",
+    "independent_original_review": "open; independently verify source, claims and novelty including conflicts and metric basis",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native view and experience QA",
+    "certification_review": "open; independent authority, complete material obligations and current proof; no seal"
+  }
+}

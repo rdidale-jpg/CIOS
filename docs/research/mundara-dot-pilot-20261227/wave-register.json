@@ -11304,7 +11304,122 @@
       "qualification": "Three shape-validated prospective research missions, independent review pending; existing partial depth, separate industry obligations, no eligible reuse or accepted closure. 104 unique research-enriched and 68 deep partial candidate counts unchanged.",
       "next": "1 January 10:00 Technology; Energy returns 15:00. Original hard stop 2 January 22:00 unchanged."
     },
-    "deep_partial_candidates_after_run_101": 68
+    "deep_partial_candidates_after_run_101": 68,
+    "wave7_run102": {
+      "run_index": 102,
+      "wave": 7,
+      "slot_local": "2027-01-01T10:00:00+00:00",
+      "retrieval_date": "2027-01-01",
+      "main": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+      "exact_expected_parent": "d2363c44a6beeea4acc898fd149be49842d763d3",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research-only; no Source admission, eligible claim extension, canonical/model/served change, certification, integration, release or deployment.",
+      "factual_groups": 14,
+      "new_candidate_groups": 9,
+      "revalidation_candidate_groups": 5,
+      "typed_metric_positions": 18,
+      "contextual_items": 63,
+      "reported_fact_context_items": 39,
+      "held_exception_items": 8,
+      "context_kinds": {
+        "fact_requiring_other_route": 39,
+        "exception": 8,
+        "analysis": 5,
+        "hypothesis": 2,
+        "presentation": 3,
+        "industry_aggregation": 3,
+        "recommendation": 3
+      },
+      "exact_source_revisions": 41,
+      "raw_source_revisions_rehashed": 41,
+      "exact_original_url_and_digest_no_prior_match": 41,
+      "retained_source_revisions_screened": 1167,
+      "retained_group_pointers_inherited": 886,
+      "R96_groups_re_read": 4,
+      "retained_typed_pointers_inherited": 2138,
+      "R96_typed_pointers_re_read": 4,
+      "retained_requirement_traces_inherited": 2240,
+      "R96_group_requirement_id_positions_re_read": 36,
+      "comparator_pointer_positions_overlapping": {
+        "pairs": 1167,
+        "cross": 20506,
+        "holds": 34180
+      },
+      "eligible_retained_claim_reuse": 0,
+      "existing_profiles_revisited": 2,
+      "partial_context_depth_strengthened": 2,
+      "role_level_only_new_profiles": 0,
+      "additional_industry_role_enrichments": 1,
+      "new_unique_profiles": 0,
+      "accepted_new_claims": 0,
+      "new_source_admissions": 0,
+      "new_rendered_coverage": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 15,
+      "field_domains": 14,
+      "industry_field_domains": 7,
+      "total_planning_rows_not_denominator": 155,
+      "counts_by_mission": {
+        "ARM": {
+          "subject": "Arm Holdings",
+          "groups": 0,
+          "new_candidate": 0,
+          "revalidation_candidate": 0,
+          "metric_positions": 0,
+          "context_items": 23,
+          "reported_fact_context": 14,
+          "held_context": 4,
+          "exact_source_revisions": 12,
+          "strand_artifacts": {
+            "2027-01-01-run-102-technology-certification-arm-requirements-and-field-gap-matrix.json": "2027-01-01-run-102-technology-certification-arm-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-102-technology-certification-arm-handover.md": "2027-01-01-run-102-technology-certification-arm-handover.md",
+            "2027-01-01-run-102-technology-certification-arm-summary.json": "2027-01-01-run-102-technology-certification-arm-summary.json"
+          }
+        },
+        "MS": {
+          "subject": "Microsoft",
+          "groups": 6,
+          "new_candidate": 6,
+          "revalidation_candidate": 0,
+          "metric_positions": 6,
+          "context_items": 21,
+          "reported_fact_context": 14,
+          "held_context": 1,
+          "exact_source_revisions": 16,
+          "strand_artifacts": {
+            "2027-01-01-run-102-technology-certification-microsoft-requirements-and-field-gap-matrix.json": "2027-01-01-run-102-technology-certification-microsoft-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-102-technology-certification-microsoft-summary.json": "2027-01-01-run-102-technology-certification-microsoft-summary.json",
+            "2027-01-01-run-102-technology-certification-microsoft-handover.md": "2027-01-01-run-102-technology-certification-microsoft-handover.md"
+          }
+        },
+        "UKT": {
+          "subject": "UK Technology",
+          "groups": 8,
+          "new_candidate": 3,
+          "revalidation_candidate": 5,
+          "metric_positions": 12,
+          "context_items": 19,
+          "reported_fact_context": 11,
+          "held_context": 3,
+          "exact_source_revisions": 13,
+          "strand_artifacts": {
+            "2027-01-01-run-102-technology-certification-industry-summary.json": "2027-01-01-run-102-technology-certification-industry-summary.json",
+            "2027-01-01-run-102-technology-certification-industry-handover.md": "2027-01-01-run-102-technology-certification-industry-handover.md",
+            "2027-01-01-run-102-technology-certification-industry-requirements-and-field-gap-matrix.json": "2027-01-01-run-102-technology-certification-industry-requirements-and-field-gap-matrix.json"
+          }
+        }
+      },
+      "source_manifest": "2027-01-01-run-102-technology-certification-source-manifest.json",
+      "retained_inventory": "2027-01-01-run-102-technology-certification-retained-inventory.json",
+      "handover": "2027-01-01-run-102-technology-certification-handover.md",
+      "requirements_matrix": "2027-01-01-run-102-technology-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-01-run-102-technology-certification-candidate-delta-index.json",
+      "authoring_qa": "2027-01-01-run-102-technology-certification-authoring-qa.json",
+      "qualification": "Three shape-validated prospective research missions, independent review pending; existing partial depth, separate industry obligations, no eligible reuse or accepted closure. 104 unique research-enriched and 68 deep partial candidate counts unchanged.",
+      "next": "1 January 11:00 Telecommunications; Technology returns 16:00. Original hard stop 2 January 22:00 unchanged."
+    },
+    "deep_partial_candidates_after_run_102": 68
   },
   "waves": [
     {
@@ -26232,13 +26347,13 @@
       ]
     }
   ],
-  "next_wave": "Wave 7 — 1 January 10:00 Technology; preserve hourly rotation and original stop.",
+  "next_wave": "Wave 7 — 1 January 11:00 Telecommunications; preserve hourly rotation and original stop.",
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 101,
-  "latest_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
-  "branch_expected_parent": "4addf4a3b894dc3acf4937b3cde2a641826c1044",
+  "run_index": 102,
+  "latest_verified_main": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+  "branch_expected_parent": "d2363c44a6beeea4acc898fd149be49842d763d3",
   "run_history": [
     {
       "run_index": 1,
@@ -27615,6 +27730,21 @@
       "prior_run_status": "08:00 completed 2027-01-01T08:16:34.578268Z; current sole exposed active at preflight",
       "capture_ledger": "2027-01-01-run-101-energy-certification-source-manifest.json",
       "allocation_index": 81
+    },
+    {
+      "run_index": 102,
+      "date": "2027-01-01",
+      "wave": 7,
+      "kind": "10:00 Technology certification-led depth: Arm parent and affiliate perimeter, Microsoft advertising, distinct UK robotics adoption and IP fiscal roles; atomic research handoff",
+      "status": "candidate research delivered review pending upon verified exact ref lease; 3 authoring shapes valid not independently reviewed",
+      "main_verified": "8c9a3f16ef30ab97ad5614e8558b3efd7676edf8",
+      "expected_parent": "d2363c44a6beeea4acc898fd149be49842d763d3",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "09:00 completed 2027-01-01T09:12:54.903326Z; current sole exposed active at preflight",
+      "capture_ledger": "2027-01-01-run-102-technology-certification-source-manifest.json",
+      "allocation_index": 82
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -28401,9 +28531,18 @@
         "allocated_sector": "Energy & Utilities",
         "research_run_index": 101,
         "research_delivery": "delivered candidate review pending upon verified exact PR lease; three pinned authoring shapes valid",
-        "scheduler_status_at_recording": "in_progress (current execution; scheduler completion not assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2027-01-01T09:12:54.903326Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "National Grid and SSE plus distinct Energy industry obligations; no certificate"
+      },
+      {
+        "scheduled_for": "2027-01-01T10:00:00+00:00",
+        "allocated_sector": "Technology",
+        "research_run_index": 102,
+        "research_delivery": "delivered candidate review pending upon verified exact PR lease; three pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress (current execution; scheduler completion not assumed)",
+        "collision": "none exposed at preflight; exact lease required",
+        "retained_candidate_depth": "Arm and Microsoft plus distinct Technology industry obligations; no certificate"
       }
     ],
     "table": [
@@ -28454,12 +28593,12 @@
       {
         "industry": "Technology",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 13,
-        "candidate_delivered_in_slot": 13,
+        "planned_due_as_of_current_slot": 14,
+        "candidate_delivered_in_slot": 14,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 7
+        "future_planned": 6
       },
       {
         "industry": "Telecommunications",
