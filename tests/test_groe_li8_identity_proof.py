@@ -181,10 +181,11 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     from tools.research import groe_industry_owner_evolution as industry
     from tools.research import groe_managed_activation_owner_evolution as managed
     from tools.research import groe_reviewer_isolation_owner_evolution as isolation
+    from tools.research import groe_renewable_portfolio_owner_evolution as renewable
     from hashlib import sha256
     prior= subprocess.check_output(["git","show",commissioning.APPROVED_HEAD+":"+path]).decode()
     assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",prior)==[pins[0],commissioning.REVIEWER,commissioning.REVIEWER,pins[2]]
-    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],isolation.REVIEWER,isolation.REVIEWER,pins[2]]
+    assert re.findall(r"groe-li7-review.yml@([a-f0-9]{40})",current)==[pins[0],renewable.REVIEWER,renewable.REVIEWER,pins[2]]
     historical=prior.replace(commissioning.REVIEWER,portfolio.REVIEWER)
     assert sha256(historical.encode()).hexdigest()==portfolio.PINS[path]
     joint_bytes=historical.replace(portfolio.REVIEWER,joint.REVIEWER)
@@ -195,8 +196,11 @@ def test_caller_push_only_identity_path_and_immutable_pin():
     managed_bytes=industry_bytes.replace(industry.REVIEWER,managed.REVIEWER)
     assert managed_bytes==subprocess.check_output(["git","show",isolation.BASE+":"+path]).decode()
     assert sha256(managed_bytes.encode()).hexdigest()==managed.PINS[path]
-    assert current==managed_bytes.replace(managed.REVIEWER,isolation.REVIEWER)
-    assert sha256(current.encode()).hexdigest()==isolation.PINS[path]
+    isolation_bytes=managed_bytes.replace(managed.REVIEWER,isolation.REVIEWER)
+    assert isolation_bytes==subprocess.check_output(["git","show",renewable.BASE+":"+path]).decode()
+    assert sha256(isolation_bytes.encode()).hexdigest()==isolation.PINS[path]
+    assert current==isolation_bytes.replace(isolation.REVIEWER,renewable.REVIEWER)
+    assert sha256(current.encode()).hexdigest()==renewable.PINS[path]
 
 def test_manual_event_is_bound_and_cannot_deliver(identity,monkeypatch):
     ctx,token,jwks,now=identity

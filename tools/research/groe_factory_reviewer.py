@@ -27,6 +27,7 @@ from cios.applications.flora import integration_attestation as att, integration_
 from cios.applications.flora.memory import structured_facts as vocabulary
 from . import groe_factory_delivery as factory, groe_factory_inventory as inv, groe_factory_verify as ver
 from . import groe_li7_reviewer as transport, groe_factory_normalise as normalise
+from . import groe_factory_series as series
 
 CHECKPOINT = "cf9dee44799ca6852ea03cca62307b4ecbb2dbbe"
 SCHEMA = "groe-portfolio-review-v1"
@@ -151,8 +152,28 @@ def catalogue(config):
     return policies,bindings
 
 
-def plan_for(group,row,policies,bindings):
-    """Construct an exhaustive semantic plan without trusting candidate metadata."""
+def atomic_binding_index(bindings):
+    """Match an independently approved original binding by its exact raw axes.
+
+    Normalised aliases already checked by catalogue() can be reused for an
+    atomic whole group without a hand-authored group-digest coverage assertion.
+    Conflicting alias mappings are deliberately retained as ambiguity (HOLD).
+    """
+    index={}
+    for (signature,pair),b in bindings.items():
+        norm=_money(b) or _structured(b)
+        raw=tuple(norm.candidate_axes) if norm is not None else tuple(signature[2:])
+        index.setdefault(((*signature[:2],*raw),pair),[]).append(b)
+    return index
+
+
+def plan_for(group,row,policies,bindings,*,atomic_index=None):
+    """Construct an exhaustive semantic plan without trusting candidate metadata.
+
+    Exactly the atomic handoff shape is eligible. Each atom must bind uniquely
+    to an independently approved original rule, including normalised aliases.
+    Legacy prose/qualifiers still require an explicit lossless group review.
+    """
     keys(row,ROWS)
     check(group.lane=="independent_review" and row["id"]==group.id and row["enterprise"]==group.subject
           and inv.canonical_digest(row)==group.digest and isinstance(row["classification"],str)
@@ -161,30 +182,37 @@ def plan_for(group,row,policies,bindings):
     for ref in row["source_refs"]:
         keys(ref,("source_id","location"));text(ref["source_id"]);text(ref["location"])
     check(type(row["metrics"]) is list and 0<len(row["metrics"])<=20)
-    rules=[]; sources=[]; selectors=[]; lanes=set(); refs=set()
+    index=atomic_binding_index(bindings) if atomic_index is None else atomic_index
+    rules=[]; sources=[]; selectors=[]; raw_values=[]; lanes=set(); refs=set()
     for i,m in enumerate(row["metrics"]):
         keys(m,METRIC_KEYS)
         axis=tuple(text(m[k]) for k in AXES)
-        field,scope,period,basis,unit=axis
         signature=(group.sector,group.subject,*axis)
-        eligible=[bindings[signature,p] for p in group.pairs if (signature,p) in bindings]
+        eligible=[b for pair in group.pairs for b in index.get((signature,pair),())]
         check(len(eligible)==1)
-        b=eligible[0];check(not {"money_normalization","structured_normalization"}&b.keys());pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
+        b=eligible[0];pair=(b["url"],b["sha256"]);refs.add(b["review_ref"])
+        field,scope,period,basis,unit=(b[k] for k in ("field","scope","period","basis","unit"))
         lane="monetary" if unit in factory.prep.CURRENCIES else "structured"
         check((lane=="monetary" and b["kind"]=="decimal") or
               (field in vocabulary.PREDICATES and vocabulary.PREDICATES[field][1:]==(b["kind"],unit)))
         lanes.add(lane)
-        rules.append(ver.Rule(field,group.subject,scope,period,basis,unit,b["kind"],pair,b["format"],
-                         _selector(b["selector"]),tuple((_selector(s),v) for s,v in b["context"]),("metrics",i,"value")))
+        rule=ver.Rule(field,group.subject,scope,period,basis,unit,b["kind"],pair,b["format"],
+                     _selector(b["selector"]),tuple((_selector(s),v) for s,v in b["context"]),
+                     ("metrics",i,"value"),_money(b),_structured(b))
+        selected=tuple(("metrics",i,k) for k in AXES)
+        # Only exact pre-approved aliases, not similarity or a candidate
+        # canonical-key hint. Values and all context are still checked against
+        # exact original bytes in factory.prepare.
+        ver.candidate_axes_match(row,selected,rule,b["label"],axis)
+        rules.append(rule)
         sources.append(factory.SourceBinding(pair,b["publisher"],b["published"],b["retrieved"],b["locator"],b["label"]))
-        selectors.append(tuple(("metrics",i,k) for k in AXES))
-    # One complete group, one lane. A shared review reference is a catalogue
-    # version, not a candidate assertion or a per-batch owner signature.
+        selectors.append(selected);raw_values.append(axis)
     check(bool(lanes) and len(refs)==1 and {r.source for r in rules}==set(group.pairs))
     lane="mixed" if len(lanes)==2 else next(iter(lanes));p=policies.get((group.sector,group.subject,lane));check(p is not None)
     semantic=ver.Plan(group.digest,group.id,next(iter(refs)),tuple(rules),tuple(r.candidate_pointer for r in rules))
     return factory.GroupPlan(semantic,tuple(sources),p["scope"],p["policy_id"],tuple(map(tuple,p["allowed_axes"])),
-                 p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,p["max_groups_per_cycle"])
+                 p["max_atoms"],p["confidence"],p["valid_until"],tuple(selectors),p["version"],lane,p["max_groups_per_cycle"],
+                 tuple(raw_values))
 
 
 def legacy_catalogue(config):
@@ -361,9 +389,12 @@ def submit(packet):
 def public_catalogue(config):
     """Public semantic rules only; the reviewer never receives private scope."""
     from cios.applications.flora import integration_subject_binding as subject
-    keys(config,("schema","policies","bindings","legacy_reviews"))
+    keys(config,("schema","policies","bindings","legacy_reviews")+(("series_rules",) if "series_rules" in config else ()))
+    if "series_rules" in config:
+        import sys
+        series.validate(config["series_rules"],reviewer=sys.modules[__name__])
     check(config["schema"]==PUBLIC_SCHEMA and type(config["policies"]) is list)
-    converted=deepcopy(config);converted["schema"]=LEGACY_SCHEMA; markers={}
+    converted=deepcopy(config);converted.pop("series_rules",None);converted["schema"]=LEGACY_SCHEMA; markers={}
     for p in converted["policies"]:
         m=subject.marker(p)
         scope,pid=subject.public_scope(m)
@@ -378,6 +409,9 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
     check(mode in ("dry","proposal","deliver") and type(budget) is int and 1<=budget<=10
           and type(window) is int and 0<=window<=1000000
           and (rotation is None or type(rotation) is int and 0<=rotation<=10**9))
+    import sys
+    module=sys.modules[__name__]
+    series_rules=config.get("series_rules",[]) if config.get("schema")==PUBLIC_SCHEMA else []
     if config.get("schema")==PUBLIC_SCHEMA:
         config,markers=public_catalogue(config)
         if submit_reviewed is not None:
@@ -387,31 +421,64 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
                 packet["review"][MARKER]=markers[packet["review"]["policy_id"]]
                 return original_submit(packet)
     policies,bindings,legacy=legacy_catalogue(config)
+    atomic_index=atomic_binding_index(bindings)
     allowed={pair for _,pair in bindings}
-    reader=read_original or (lambda u,h:_original(u,h,allowed))
-    plans={};outcomes=Counter();sectors={s:Counter() for s in inv.SECTORS}
+    upstream=read_original or (lambda u,h:_original(u,h,allowed))
+    cache={}
+    def reader(u,h):
+        return cache[(u,h)] if (u,h) in cache else upstream(u,h)
+    plans={};potential={};outcomes=Counter();sectors={s:Counter() for s in inv.SECTORS}
+    def policy_id(g):
+        return plans[g.digest].policy_id if g.digest in plans else potential[g.digest][1]
+    def compiled(g):
+        if g.digest in plans:return plans[g.digest]
+        pending,pid=potential[g.digest]
+        # The candidate pair is usable for acquisition only after exact
+        # independent template match. It is not Source authority.
+        allowed.update((b["url"],b["sha256"]) for b,_,_ in pending)
+        bindings_=series.materialise(pending,upstream,cache,reviewer=module)
+        row,_=rows[g.digest]
+        plan=plan_for(g,row,policies,bindings_)
+        check(plan.policy_id==pid)
+        return plan
     for g in groups:
         if g.lane!="independent_review" or g.digest not in rows:continue
         if stable_origins is not None and g.digest not in stable_origins:continue
         try:
             row,blob=rows[g.digest]
             plans[g.digest]=(legacy_plan_for(g,row,blob,legacy[g.digest],policies,bindings)
-                             if g.digest in legacy else plan_for(g,row,policies,bindings))
+                             if g.digest in legacy else plan_for(g,row,policies,bindings,atomic_index=atomic_index))
         except (ver.ReviewHold,KeyError,ValueError,TypeError,AttributeError):
-            continue
+            if series_rules and g.digest not in legacy:
+                try:
+                    potential[g.digest]=series.match(g,rows[g.digest][0],series_rules,policies,atomic_index,reviewer=module)
+                except (ver.ReviewHold,KeyError,ValueError,TypeError,AttributeError):
+                    pass
+    eligible=set(plans)|set(potential)
     if mode=="deliver":
         check(submit_reviewed is not None)
         # Bound expensive original reads even when every group fails review.
         # A trusted dispatcher can select later fair windows without changing
         # identity, scope, priority or eligibility. No retry cursor is stored
         # here; receipt/reconciliation remains a deployment prerequisite.
-        ordered=[g for g in inv.fair_queue(groups) if g.digest in plans]
+        ordered=[g for g in inv.fair_queue(groups) if g.digest in eligible]
         if rotation is not None:
             window=rotation % max(1,(len(ordered)+budget-1)//budget)
         picked=ordered[window*budget:(window+1)*budget]
         selected={g.digest for g in picked}
-        result=factory.cycle([g for g in groups if g.digest not in plans or g.digest in selected],
-                             rows,plans,reader,submit_reviewed,checkpoint=checkpoint,budget=budget,stable_origins=stable_origins)
+        failed=set()
+        for g in picked:
+            if g.digest in potential:
+                try:plans[g.digest]=compiled(g)
+                except (OSError,ValueError,KeyError,TypeError,AttributeError,RuntimeError):
+                    failed.add(g.digest)
+        result=factory.cycle([g for g in groups if (g.digest not in eligible or g.digest in selected)
+                             and g.digest not in failed],rows,plans,reader,submit_reviewed,
+                             checkpoint=checkpoint,budget=budget,stable_origins=stable_origins)
+        for g in picked:
+            if g.digest in failed:
+                for counter in (result["outcomes"],result["sectors"][g.sector]):
+                    counter["independent_review_hold"]=counter.get("independent_review_hold",0)+1
         for g in ordered:
             if g.digest not in selected:
                 for counter in (result["outcomes"],result["sectors"][g.sector]):
@@ -424,28 +491,29 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
     designated={p["policy_id"]:p["proposal_group"] for p in policies.values()}
     selected=None
     if mode=="proposal" and rotation is not None:
-        ordered=[g for g in inv.fair_queue(groups) if g.digest in plans
-                 and designated[plans[g.digest].policy_id]==g.digest]
+        ordered=[g for g in inv.fair_queue(groups) if g.digest in eligible
+                 and designated[policy_id(g)]==g.digest]
         window=rotation % max(1,(len(ordered)+budget-1)//budget)
         selected={g.digest for g in ordered[window*budget:(window+1)*budget]}
     for g in inv.fair_queue(groups):
         def count(reason):
             outcomes[reason]+=1;sectors[g.sector][reason]+=1
-        p=plans.get(g.digest)
         if g.lane!="independent_review":count("held_or_revalidation");continue
         if stable_origins is not None and g.digest not in stable_origins:count("research_run_hold");continue
-        if p is None:count("no_independent_semantic_plan");continue
-        if mode=="proposal" and (designated[p.policy_id]!=g.digest or p.policy_id in proposed):
+        if g.digest not in eligible:count("no_independent_semantic_plan");continue
+        pid=policy_id(g)
+        if mode=="proposal" and (designated[pid]!=g.digest or pid in proposed):
             count("not_designated_proof");continue
         if selected is not None and g.digest not in selected:
             count("deferred_cycle_capacity");continue
         if attempted>=budget:count("deferred_cycle_capacity");continue
         attempted+=1
         try:
+            p=compiled(g)
             row,blob=rows[g.digest]
             origin=checkpoint if stable_origins is None else stable_origins[g.digest]
             packet=factory.prepare(g,row,p,reader,checkpoint=origin,blob=blob)
-        except (ver.ReviewHold,KeyError):
+        except (OSError,ValueError,KeyError,TypeError,AttributeError,RuntimeError):
             count("independent_review_hold");continue
         if mode=="dry":
             count("verified_unsigned");continue
