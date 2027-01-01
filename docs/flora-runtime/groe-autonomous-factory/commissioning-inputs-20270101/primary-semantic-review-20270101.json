@@ -1,0 +1,1754 @@
+{
+  "schema": "groe-commissioning-primary-text-semantic-review-v1",
+  "review_date": "2027-01-01",
+  "base_live_main": "8d727a5ba31befe4f972c92c7870ce4889c7d487",
+  "worklist_commit": "04b91b5956bde09003d56670f4642deaaf0dcd73",
+  "status": "independent_primary_source_semantic_review_only_not_production_catalogue",
+  "method": "Compare all candidate measures, periods, scopes, units and sign/scale against primary publisher PDF text retrieved during this review. Prior exact SHA256s are references from the worklist, not recomputed from current web-crawled text. No native IDs, policy grants, rights, canonical novelty or delivery inferred.",
+  "summary": {
+    "groups": 19,
+    "measures": 97,
+    "sectors": [
+      "government",
+      "telecommunications"
+    ],
+    "production_admitted": 0,
+    "required_before_production": [
+      "Fetch exact original PDF bytes and compare SHA256",
+      "Derive and validate exact PDF row or bounded box selectors and source context with deployed verifier",
+      "Source owner effective decision for allowed operations",
+      "Match exact authorised existing native target and confirm canonical novelty/non-conflict",
+      "Sign proposal and activate through existing owner-reviewed native flow",
+      "Prove scheduled append and idempotent replay"
+    ]
+  },
+  "reviews": [
+    {
+      "group_id": "R88-DEF-STOCK-2022",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p64, Statement of Financial Position, year-end 2022 column"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        65
+      ],
+      "web_text_lines": "2700–2739",
+      "source_column": "2021-22 / 31 March 2022 as applicable",
+      "scope_period_basis_check": "Balance sheet at March year end, £000; bracketed liabilities negative, dash nil; current and non-current sections separately. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "property_plant_equipment",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "39.062",
+          "source_display_numeric": 39062,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "right_of_use_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0",
+          "source_display_numeric": 0,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "investments",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.15",
+          "source_display_numeric": 150,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_noncurrent_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "39.212",
+          "source_display_numeric": 39212,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "trade_and_other_receivables_contract_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "8.934",
+          "source_display_numeric": 8934,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "cash_and_cash_equivalents",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "4.881",
+          "source_display_numeric": 4881,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_current_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "13.815",
+          "source_display_numeric": 13815,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "53.027",
+          "source_display_numeric": 53027,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "trade_and_other_payables_contract_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-10.271",
+          "source_display_numeric": -10271,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "current_lease_liability",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0",
+          "source_display_numeric": 0,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "current_provisions",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.221",
+          "source_display_numeric": -221,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_current_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-10.492",
+          "source_display_numeric": -10492,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "noncurrent_provisions",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.4",
+          "source_display_numeric": -400,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "noncurrent_lease_liability",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0",
+          "source_display_numeric": 0,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_noncurrent_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.4",
+          "source_display_numeric": -400,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "assets_less_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "42.135",
+          "source_display_numeric": 42135,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "general_fund",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "36.303",
+          "source_display_numeric": 36303,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "revaluation_reserve",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "5.832",
+          "source_display_numeric": 5832,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-STOCK-2023",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p64, Statement of Financial Position, year-end 2023 column"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        65
+      ],
+      "web_text_lines": "2700–2739",
+      "source_column": "2022-23 / 31 March 2023 as applicable",
+      "scope_period_basis_check": "Balance sheet at March year end, £000; bracketed liabilities negative, dash nil; current and non-current sections separately. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "property_plant_equipment",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "39.516",
+          "source_display_numeric": 39516,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "right_of_use_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.12",
+          "source_display_numeric": 120,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "investments",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.15",
+          "source_display_numeric": 150,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_noncurrent_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "39.786",
+          "source_display_numeric": 39786,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "trade_and_other_receivables_contract_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "7.081",
+          "source_display_numeric": 7081,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "cash_and_cash_equivalents",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "3.036",
+          "source_display_numeric": 3036,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_current_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "10.117",
+          "source_display_numeric": 10117,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_assets",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "49.903",
+          "source_display_numeric": 49903,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "trade_and_other_payables_contract_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-10.315",
+          "source_display_numeric": -10315,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "current_lease_liability",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.099",
+          "source_display_numeric": -99,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "current_provisions",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0",
+          "source_display_numeric": 0,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_current_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-10.414",
+          "source_display_numeric": -10414,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "noncurrent_provisions",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.406",
+          "source_display_numeric": -406,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "noncurrent_lease_liability",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.022",
+          "source_display_numeric": -22,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_noncurrent_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.428",
+          "source_display_numeric": -428,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "assets_less_liabilities",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "39.061",
+          "source_display_numeric": 39061,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "general_fund",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "32.714",
+          "source_display_numeric": 32714,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "revaluation_reserve",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of financial position at period end; signed liability amounts; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "6.347",
+          "source_display_numeric": 6347,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-CASH-2022",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p65, Statement of Cash Flows, year ended March 2022 column"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        66
+      ],
+      "web_text_lines": "2745–2767",
+      "source_column": "2021-22 / 31 March 2022 as applicable",
+      "scope_period_basis_check": "Annual signed cash flows, £000; dash nil; opening and closing cash are point-in-time amounts. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "noncash_adjustments",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "7.561",
+          "source_display_numeric": 7561,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "receivables_movement",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "2.256",
+          "source_display_numeric": 2256,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "payables_movement",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.3",
+          "source_display_numeric": 300,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "other_payables_adjustment",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.377",
+          "source_display_numeric": 377,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "use_of_provisions",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.009",
+          "source_display_numeric": -9,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_operating_cash_flow",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-28.584",
+          "source_display_numeric": -28584,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "purchase_property_plant_equipment",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-4.396",
+          "source_display_numeric": -4396,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_investing_cash_flow",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-4.396",
+          "source_display_numeric": -4396,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "lease_liability_payments",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0",
+          "source_display_numeric": 0,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "agency_funding",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "34.9",
+          "source_display_numeric": 34900,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_financing_cash_flow",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "34.9",
+          "source_display_numeric": 34900,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_cash_movement",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "1.92",
+          "source_display_numeric": 1920,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "opening_cash",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "2.961",
+          "source_display_numeric": 2961,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "closing_cash",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "4.881",
+          "source_display_numeric": 4881,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-CASH-2023",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p65, Statement of Cash Flows, year ended March 2023 column"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        66
+      ],
+      "web_text_lines": "2745–2767",
+      "source_column": "2022-23 / 31 March 2023 as applicable",
+      "scope_period_basis_check": "Annual signed cash flows, £000; dash nil; opening and closing cash are point-in-time amounts. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "noncash_adjustments",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "9.214",
+          "source_display_numeric": 9214,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "receivables_movement",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "1.853",
+          "source_display_numeric": 1853,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "payables_movement",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.044",
+          "source_display_numeric": 44,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "other_payables_adjustment",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.05",
+          "source_display_numeric": 50,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "use_of_provisions",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.222",
+          "source_display_numeric": -222,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_operating_cash_flow",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-36.66",
+          "source_display_numeric": -36660,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "purchase_property_plant_equipment",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-2.182",
+          "source_display_numeric": -2182,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_investing_cash_flow",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-2.182",
+          "source_display_numeric": -2182,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "lease_liability_payments",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.103",
+          "source_display_numeric": -103,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "agency_funding",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "37.1",
+          "source_display_numeric": 37100,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_financing_cash_flow",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "36.997",
+          "source_display_numeric": 36997,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_cash_movement",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-1.845",
+          "source_display_numeric": -1845,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "opening_cash",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "4.881",
+          "source_display_numeric": 4881,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "closing_cash",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statutory cash flow signed inflows/outflows; original GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "3.036",
+          "source_display_numeric": 3036,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-ACCRUAL-2022",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p63 Statement of Comprehensive Net Expenditure, FY ending March 2022"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        64
+      ],
+      "web_text_lines": "2678–2698",
+      "source_column": "2021-22 / 31 March 2022 as applicable",
+      "scope_period_basis_check": "Annual net expenditure accounts; income displayed as credit, transformed to positive magnitudes for first three fields only; revaluation credit retained signed; £000. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "operating_income",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "21.663",
+          "source_display_numeric": -21663,
+          "source_display_unit": "GBP thousand",
+          "normalization": "negate credit and divide by 1000",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "contract_customer_income",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "21.001",
+          "source_display_numeric": -21001,
+          "source_display_unit": "GBP thousand",
+          "normalization": "negate credit and divide by 1000",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "other_operating_income",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "0.662",
+          "source_display_numeric": -662,
+          "source_display_unit": "GBP thousand",
+          "normalization": "negate credit and divide by 1000",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "staff_costs",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "29.261",
+          "source_display_numeric": 29261,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "other_costs",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "23.91",
+          "source_display_numeric": 23910,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "noncash_items",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "7.561",
+          "source_display_numeric": 7561,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "operating_expenditure",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "60.732",
+          "source_display_numeric": 60732,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_operating_expenditure",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "39.069",
+          "source_display_numeric": 39069,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "ppe_revaluation_net_loss_gain",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-2.903",
+          "source_display_numeric": -2903,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_comprehensive_net_expenditure",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "36.166",
+          "source_display_numeric": 36166,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-ACCRUAL-2023",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p63 Statement of Comprehensive Net Expenditure, FY ending March 2023"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        64
+      ],
+      "web_text_lines": "2678–2698",
+      "source_column": "2022-23 / 31 March 2023 as applicable",
+      "scope_period_basis_check": "Annual net expenditure accounts; income displayed as credit, transformed to positive magnitudes for first three fields only; revaluation credit retained signed; £000. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "operating_income",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "22.508",
+          "source_display_numeric": -22508,
+          "source_display_unit": "GBP thousand",
+          "normalization": "negate credit and divide by 1000",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "contract_customer_income",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "20.896",
+          "source_display_numeric": -20896,
+          "source_display_unit": "GBP thousand",
+          "normalization": "negate credit and divide by 1000",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "other_operating_income",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "1.612",
+          "source_display_numeric": -1612,
+          "source_display_unit": "GBP thousand",
+          "normalization": "negate credit and divide by 1000",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "staff_costs",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "33.724",
+          "source_display_numeric": 33724,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "other_costs",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "27.169",
+          "source_display_numeric": 27169,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "noncash_items",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "9.214",
+          "source_display_numeric": 9214,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "operating_expenditure",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "70.107",
+          "source_display_numeric": 70107,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "net_operating_expenditure",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "47.599",
+          "source_display_numeric": 47599,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "ppe_revaluation_net_loss_gain",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "-0.668",
+          "source_display_numeric": -668,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        },
+        {
+          "field": "total_comprehensive_net_expenditure",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "Statement of comprehensive net expenditure; operating receipts positive, costs/expenditure as reported; GBP thousand converted exactly",
+          "unit": "GBP million",
+          "research_value": "46.931",
+          "source_display_numeric": 46931,
+          "source_display_unit": "GBP thousand",
+          "normalization": "divide by 1000; preserve sign",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-FTE-2022",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p49 Staff Report, People Numbers (totals audited), FY2021/22"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        50
+      ],
+      "web_text_lines": "2199–2216",
+      "source_column": "2021-22 / 31 March 2022 as applicable",
+      "scope_period_basis_check": "Audited total annual average FTEs, not point-in-time headcount. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "workforce_fte",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2021-04-01/2022-03-31",
+          "basis": "reported period average",
+          "unit": "FTE",
+          "research_value": "597",
+          "source_display_numeric": 597,
+          "source_display_unit": "FTE",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R88-DEF-FTE-2023",
+      "sector": "government",
+      "subject": "Department for Environment, Food and Rural Affairs",
+      "original_run_commit": "c7861a01d67cec02216277c476cfd350472563ff",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-observations.json",
+      "observation_blob_sha": "e324c9dcb9b4a6608cdf299d4215a251d76554f2",
+      "source_dependencies": [
+        {
+          "source_id": "R88-DEF-S-c23",
+          "url": "https://assets.publishing.service.gov.uk/media/649d589906179b000c3f7501/Cefas_Final_ARA_22-23_28.06.2023.pdf",
+          "sha256": "fd66920da0ad1cf37977e74241d2f9dff14eff867b32a6a5fdf16f7b103cff40",
+          "locator": "Printed p49 Staff Report, People Numbers (totals audited), FY2022/23"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        50
+      ],
+      "web_text_lines": "2199–2216",
+      "source_column": "2022-23 / 31 March 2023 as applicable",
+      "scope_period_basis_check": "Audited total annual average FTEs, not point-in-time headcount. Cefas standalone executive agency; not Defra consolidated.",
+      "metrics": [
+        {
+          "field": "workforce_fte",
+          "scope": "Centre for Environment, Fisheries and Aquaculture Science (Cefas), executive agency standalone reporting entity",
+          "period": "2022-04-01/2023-03-31",
+          "basis": "reported period average",
+          "unit": "FTE",
+          "research_value": "630",
+          "source_display_numeric": 630,
+          "source_display_unit": "FTE",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F001",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF pp.2–3, Table 1 Gift Aid column and Table 2a Total column, tax year ending April 2024; p.37 notes 1.3, 1.5, 2.1–2.2"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        2,
+        3,
+        37
+      ],
+      "web_text_lines": "62–64; 99–101; 1583–1590; 1613–1614",
+      "source_column": "Gift Aid / Total",
+      "scope_period_basis_check": "Direct HMRC payment during tax year, basic rate; recipient totals in tables 1 and 2a agree. Rounded to £10m.",
+      "metrics": [
+        {
+          "field": "gift_aid_basic_rate_payments",
+          "scope": "HMRC UK tax administration; basic-rate Gift Aid direct payments to charities and community amateur sports clubs",
+          "period": "2023-04-06/2024-04-05",
+          "basis": "Reported administrative cash paid to all receiving organisations in payment tax year; publication rounding to GBP 10 million, not donor year or operational revenue",
+          "unit": "GBP million",
+          "research_value": "1600",
+          "source_display_numeric": 1600,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F002",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF pp.2–3, Table 1 Gift Aid column and Table 2a Total column, tax year ending April 2025; p.37 notes 1.3, 1.5, 2.1–2.2"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        2,
+        3,
+        37
+      ],
+      "web_text_lines": "62–64; 99–101; 1583–1590; 1613–1614",
+      "source_column": "Gift Aid / Total",
+      "scope_period_basis_check": "Direct HMRC payment during tax year, basic rate; recipient totals in tables 1 and 2a agree. Rounded to £10m.",
+      "metrics": [
+        {
+          "field": "gift_aid_basic_rate_payments",
+          "scope": "HMRC UK tax administration; basic-rate Gift Aid direct payments to charities and community amateur sports clubs",
+          "period": "2024-04-06/2025-04-05",
+          "basis": "Reported administrative cash paid to all receiving organisations in payment tax year; publication rounding to GBP 10 million, not donor year or operational revenue",
+          "unit": "GBP million",
+          "research_value": "1710",
+          "source_display_numeric": 1710,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F003",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF pp.2–3, Table 1 Gift Aid column and Table 2a Total column, tax year ending April 2026; p.37 notes 1.3, 1.5, 2.1–2.2"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        2,
+        3,
+        37
+      ],
+      "web_text_lines": "62–64; 99–101; 1583–1590; 1613–1614",
+      "source_column": "Gift Aid / Total",
+      "scope_period_basis_check": "Direct HMRC payment during tax year, basic rate; recipient totals in tables 1 and 2a agree. Rounded to £10m.",
+      "metrics": [
+        {
+          "field": "gift_aid_basic_rate_payments",
+          "scope": "HMRC UK tax administration; basic-rate Gift Aid direct payments to charities and community amateur sports clubs",
+          "period": "2025-04-06/2026-04-05",
+          "basis": "Reported administrative cash paid to all receiving organisations in payment tax year; publication rounding to GBP 10 million, not donor year or operational revenue",
+          "unit": "GBP million",
+          "research_value": "1880",
+          "source_display_numeric": 1880,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F004",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF p.2 Table 1, Gift Aid Small Donation Scheme column, tax year ending April 2024; p.37 notes 1.3–1.4"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        2,
+        37
+      ],
+      "web_text_lines": "62–64; 1583–1587",
+      "source_column": "Small Donations Scheme",
+      "scope_period_basis_check": "Payment-year direct administration spending, not tax relief totals.",
+      "metrics": [
+        {
+          "field": "gift_aid_small_donations_scheme_payments",
+          "scope": "HMRC UK tax administration; Gift Aid Small Donations Scheme direct payments to eligible charities and community amateur sports clubs",
+          "period": "2023-04-06/2024-04-05",
+          "basis": "Reported payments in payment tax year, published GBP million; separate government expenditure scheme, not tax relief total or operational expenditure",
+          "unit": "GBP million",
+          "research_value": "30",
+          "source_display_numeric": 30,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F005",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF p.2 Table 1, Gift Aid Small Donation Scheme column, tax year ending April 2025; p.37 notes 1.3–1.4"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        2,
+        37
+      ],
+      "web_text_lines": "62–64; 1583–1587",
+      "source_column": "Small Donations Scheme",
+      "scope_period_basis_check": "Payment-year direct administration spending, not tax relief totals.",
+      "metrics": [
+        {
+          "field": "gift_aid_small_donations_scheme_payments",
+          "scope": "HMRC UK tax administration; Gift Aid Small Donations Scheme direct payments to eligible charities and community amateur sports clubs",
+          "period": "2024-04-06/2025-04-05",
+          "basis": "Reported payments in payment tax year, published GBP million; separate government expenditure scheme, not tax relief total or operational expenditure",
+          "unit": "GBP million",
+          "research_value": "40",
+          "source_display_numeric": 40,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F006",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF p.2 Table 1, Gift Aid Small Donation Scheme column, tax year ending April 2026; p.37 notes 1.3–1.4"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        2,
+        37
+      ],
+      "web_text_lines": "62–64; 1583–1587",
+      "source_column": "Small Donations Scheme",
+      "scope_period_basis_check": "Payment-year direct administration spending, not tax relief totals.",
+      "metrics": [
+        {
+          "field": "gift_aid_small_donations_scheme_payments",
+          "scope": "HMRC UK tax administration; Gift Aid Small Donations Scheme direct payments to eligible charities and community amateur sports clubs",
+          "period": "2025-04-06/2026-04-05",
+          "basis": "Reported payments in payment tax year, published GBP million; separate government expenditure scheme, not tax relief total or operational expenditure",
+          "unit": "GBP million",
+          "research_value": "40",
+          "source_display_numeric": 40,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F007",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF p.3 Table 2a Over £1 million column, tax year ending April 2024; p.37 notes 2.1–2.2"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        3,
+        37
+      ],
+      "web_text_lines": "99–101; 1613–1614",
+      "source_column": "Over £1 million per organisation",
+      "scope_period_basis_check": "Payment year; organisations receiving over £1m per organisation; excluding zero payments; rounded to £10m.",
+      "metrics": [
+        {
+          "field": "gift_aid_basic_rate_payments",
+          "scope": "HMRC UK tax administration; charities and community amateur sports clubs receiving over GBP 1 million basic-rate Gift Aid per organisation in payment tax year",
+          "period": "2023-04-06/2024-04-05",
+          "basis": "Reported administrative cash payments to the stated annual recipient-size band, excluding zero payments; publication rounding to GBP 10 million",
+          "unit": "GBP million",
+          "research_value": "790",
+          "source_display_numeric": 790,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F008",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF p.3 Table 2a Over £1 million column, tax year ending April 2025; p.37 notes 2.1–2.2"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        3,
+        37
+      ],
+      "web_text_lines": "99–101; 1613–1614",
+      "source_column": "Over £1 million per organisation",
+      "scope_period_basis_check": "Payment year; organisations receiving over £1m per organisation; excluding zero payments; rounded to £10m.",
+      "metrics": [
+        {
+          "field": "gift_aid_basic_rate_payments",
+          "scope": "HMRC UK tax administration; charities and community amateur sports clubs receiving over GBP 1 million basic-rate Gift Aid per organisation in payment tax year",
+          "period": "2024-04-06/2025-04-05",
+          "basis": "Reported administrative cash payments to the stated annual recipient-size band, excluding zero payments; publication rounding to GBP 10 million",
+          "unit": "GBP million",
+          "research_value": "850",
+          "source_display_numeric": 850,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R94-HMRC-F009",
+      "sector": "government",
+      "subject": "HM Revenue & Customs",
+      "original_run_commit": "4fae2a0e1f58860772ed1c42d6362de235e02cc5",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-94-government-certification-hmrc-observations.json",
+      "observation_blob_sha": "b601b8c3d5426b93bdf0849c27b2a29c939adafb",
+      "source_dependencies": [
+        {
+          "source_id": "R94-HMRC-S01",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2c0e06c39255c595b507e9/2026_Charity_Tax_Reliefs_Statistics_tables.pdf",
+          "sha256": "0e61d9be00ae5a65a92fe2201722136ead012c03d351e4bfead4be5e7b77c027",
+          "locator": "PDF p.3 Table 2a Over £1 million column, tax year ending April 2026; p.37 notes 2.1–2.2"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        3,
+        37
+      ],
+      "web_text_lines": "99–101; 1613–1614",
+      "source_column": "Over £1 million per organisation",
+      "scope_period_basis_check": "Payment year; organisations receiving over £1m per organisation; excluding zero payments; rounded to £10m.",
+      "metrics": [
+        {
+          "field": "gift_aid_basic_rate_payments",
+          "scope": "HMRC UK tax administration; charities and community amateur sports clubs receiving over GBP 1 million basic-rate Gift Aid per organisation in payment tax year",
+          "period": "2025-04-06/2026-04-05",
+          "basis": "Reported administrative cash payments to the stated annual recipient-size band, excluding zero payments; publication rounding to GBP 10 million",
+          "unit": "GBP million",
+          "research_value": "980",
+          "source_display_numeric": 980,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R91-UKTEL-ECDP-FY24",
+      "sector": "telecommunications",
+      "subject": "UK Telecommunications",
+      "original_run_commit": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-industry-observations.json",
+      "observation_blob_sha": "427d4cc357fa30bd2cef02b252c2fd77eef2035b",
+      "source_dependencies": [
+        {
+          "source_id": "R91-UKTEL-S-orr24-fin",
+          "url": "https://www.orr.gov.uk/media/26170/download",
+          "sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684",
+          "locator": "PDF p25 Table 2.2 East Coast Digital row, 2023-24 Actual"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        25
+      ],
+      "web_text_lines": "598–624",
+      "source_column": "2023-24 Actual",
+      "scope_period_basis_check": "Scheme-level actual expenditure in cash prices; CP6 includes FY24. No claim of telecom-only spend or supplier revenue.",
+      "metrics": [
+        {
+          "field": "rail_enhancement_programme_expenditure",
+          "scope": "Network Rail; East Coast Digital enhancement scheme (ORR FY24 label)",
+          "period": "2023-04-01/2024-03-31",
+          "basis": "Actual scheme expenditure, regulatory cash prices, not telecom-only",
+          "unit": "GBP million",
+          "research_value": "284",
+          "source_display_numeric": 284,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    },
+    {
+      "group_id": "R91-UKTEL-ECDP-CP6",
+      "sector": "telecommunications",
+      "subject": "UK Telecommunications",
+      "original_run_commit": "3aeaf827c7ef0fa7ec929706f221c4a532f2325c",
+      "observation_file": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-industry-observations.json",
+      "observation_blob_sha": "427d4cc357fa30bd2cef02b252c2fd77eef2035b",
+      "source_dependencies": [
+        {
+          "source_id": "R91-UKTEL-S-orr24-fin",
+          "url": "https://www.orr.gov.uk/media/26170/download",
+          "sha256": "68af97afcc6b431b4661f0a30f20e5b877ccf7c62b4801bcb5b0018554459684",
+          "locator": "PDF p25 Table 2.2 East Coast Digital row, CP6 Actual"
+        }
+      ],
+      "source_pdf_pages_one_based": [
+        25
+      ],
+      "web_text_lines": "598–624",
+      "source_column": "CP6 Actual",
+      "scope_period_basis_check": "Scheme-level actual expenditure in cash prices; CP6 includes FY24. No claim of telecom-only spend or supplier revenue.",
+      "metrics": [
+        {
+          "field": "rail_enhancement_programme_expenditure",
+          "scope": "Network Rail; East Coast Digital enhancement scheme (ORR FY24 label)",
+          "period": "2019-04-01/2024-03-31",
+          "basis": "Actual cumulative CP6 scheme expenditure, regulatory cash prices; includes FY24",
+          "unit": "GBP million",
+          "research_value": "591",
+          "source_display_numeric": 591,
+          "source_display_unit": "GBP million",
+          "normalization": "identity",
+          "comparison": "exact_numeric_match"
+        }
+      ],
+      "semantic_disposition": "all_metrics_match_primary_source_text",
+      "prior_exact_recapture_match": true,
+      "current_original_byte_hash_verified": false,
+      "exact_machine_selector_and_context_verified": false,
+      "production_admission": false
+    }
+  ]
+}
