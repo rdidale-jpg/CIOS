@@ -1,0 +1,560 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R105-BA",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R105-BA-C01",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-P01",
+        "R75-BA-M01",
+        "R75-BA-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Company overview: title, company number, status, type, incorporation, previous names"
+        }
+      ],
+      "text": "Gatwick Ground Services Limited (GGS, candidate company number 10390742) is listed as active and incorporated 22 September 2016, originally BA Number Three Limited, renamed by 18 October 2016. Distinct nested legal entity from British Airways Plc and airport operator; no new canonical entity requested. Register data are company filed, not independently verified by Companies House, and do not establish group financial consolidation, licence or all operating locations."
+    },
+    {
+      "id": "R105-BA-C02",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F22",
+        "R75-BA-P01",
+        "R75-BA-M01",
+        "R75-BA-M03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "Active British Airways Plc PSC; notification and nature of control"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries, Gatwick Ground Services (GGS)"
+        }
+      ],
+      "text": "The register lists BA Plc as sole active PSC notified 22 September 2016, with share/vote control at least 75% and director appointment/removal powers. Registry renders BA number 1777777; candidate normalized identity 01777777 must be independently bound. Undated BA careers separately describes GGS as wholly owned. The two statements are compatible, but the control band cannot independently validate exactly 100%, effective dates, beneficial chain or accounting consolidation; hold exact legal ownership until authorized evidence. Distinguish dated registry notification from undated corporate characterization."
+    },
+    {
+      "id": "R105-BA-C03",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-P02",
+        "R75-BA-M05",
+        "R75-BA-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "FY23/24/25 AA/PARENT_ACC/GUARANTEE2/AGREEMENT2 rows with filing dates and page counts"
+        },
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Accounts and confirmation statement fields"
+        }
+      ],
+      "text": "GGS accounts filing existence: FY ended 2023-12-31 subsidiary AA filed 2024-10-21 (22 pages), FY2024-12-31 AA 2025-08-18 (22), FY2025-12-31 AA 2026-10-08 (24), all described as audit-exempt subsidiary accounts. Parent consolidated documents accompany each year; FY23 parent entries on 2024-10-21 and 2024-11-07 (122/123 pages) require revision reconciliation, FY24 126 pages, FY25 134. Guarantee and agreement/exemption-related entries appear for all three periods. Last GGS accounts date 2025-12-31; next made-up date 2026-12-31, filing due 2027-09-30 as stated by register. These are document metadata only, not amounts, opinions, audited GGS results, BA financial scope, or a basis to subtract group balances."
+    },
+    {
+      "id": "R105-BA-C04",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F13",
+        "R75-BA-F22",
+        "R75-BA-F30",
+        "R75-BA-M03",
+        "R75-BA-M13",
+        "R75-BA-P01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSOFFICERS",
+          "location": "Active Director entries with appointment dates"
+        },
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "Appointment and termination filing rows 2025–26"
+        }
+      ],
+      "text": "As retrieved, GGS active legal directors are Sarah Elizabeth Bennett, Francesca Sarah Bonner Coupe and Andrew Christopher Quigley (appointed 2024-08-05), Karen Anne Hilton (2025-11-12), Julian Carl Welham (2025-12-23), Tobias James Odell (2026-03-04). The register also shows director exits in 2025–26, including Mark James Gower on 2026-02-09 and Malachy Joseph Murphy on 2026-03-04. These are company-filed legal-board appointments, not verified BA executive accountability or operational role assignment. No personal identifiers, addresses, birth details or inferred leadership remit retained."
+    },
+    {
+      "id": "R105-BA-C05",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F21",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries: Gatwick Ground Services (GGS)"
+        },
+        {
+          "source_id": "R105-BA-S-GGSCAREER",
+          "location": "Airport Customer Services; location information for Gatwick Ground Services"
+        }
+      ],
+      "text": "BA describes GGS as providing its Gatwick turnaround and ground-services operations across terminal-facing service, boarding gate, ramp, baggage and aircraft cleaning. Careers page identifies Gatwick South Terminal for GGS and airport customer roles around check-in, departure, boarding, arrivals and connections. BA brands page says GGS handles more than 50,000 movements annually, but gives no year, definition or underlying count. Keep this threshold as undated descriptive context, not an exact dated metric or BA flights, passenger throughput, SLA proof, UK revenue or industry partition denominator. Do not assume all Gatwick or IAG handling is GGS."
+    },
+    {
+      "id": "R105-BA-C06",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F16",
+        "R75-BA-F21",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries: CallBA"
+        },
+        {
+          "source_id": "R105-BA-S-GGSCAREER",
+          "location": "Contact Centres and customer services descriptions"
+        }
+      ],
+      "text": "A separate BA-reported CallBA contact-centre operation in Gurugram near Delhi serves BA customers globally. Its undated brands page reports 1,400 staff and describes cloud telephony, call-flow tools and BA.com live chat; the customer-services careers page describes bookings and itinerary changes in contact-centre roles. These are reported architecture and role clues, not a dated workforce measure, measured service performance, named platform vendor, cloud provider/region or verified current architecture. Distinguish offshore delivery population from UK employment; exact legal entity, accountabilities, lifecycle and data governance remain open."
+    },
+    {
+      "id": "R105-BA-C07",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Newsroom lead paragraphs 1–3: Newark award, scope and 4-city relationship"
+        }
+      ],
+      "text": "On 2024-07-15 dnata announced BA awarded it a multi-year Newark inflight-catering contract for BA services from EWR to LHR. Intended output was 150,000 meals per year for twice-daily services; this figure is a supplier-stated expected capacity/volume, not observed delivered meals. The release identifies BA relationship locations as Boston, Houston, Nashville and Newark. Service/counterparty roles are supported at announcement, not exact contract signatories or current delivery/renewal. No contract values, exclusivity, pricing, volume actuals or contract expiry reported."
+    },
+    {
+      "id": "R105-BA-C08",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F08",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F29",
+        "R75-BA-M02",
+        "R75-BA-M04",
+        "R75-BA-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Paragraphs 4–5: named NA catering CEO; US all-customer FY2023–24 scope"
+        }
+      ],
+      "text": "The release identifies Peter DeVito as then CEO of dnata Catering North America. dnata reported USA catering and retail for 40 airlines at 12 airports, more than 1,000 hospitality workers and more than 9.8 million meals uplifted during FY2023–24, with growth above 9% year on year. All-customer supplier scope is adjacent ecosystem context, not BA-only spend, staff, traffic or UK production. Date/basis of exact FY start/end and audited comparator not established; no conversion to exact values or BA allocation."
+    },
+    {
+      "id": "R105-BA-C09",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "2022-08-12 article: British Airways award at Islamabad and planned commencement"
+        }
+      ],
+      "text": "Menzies Aviation reported BA awarded Menzies-RAS passenger, ramp and cargo service work at Islamabad (ISB), with operations scheduled to commence 2022-10-12. The joint venture followed Menzies’ investment in Royal Airport Services and formation in early 2021. This is dated supplier-side award context, not a verified service start, current 2027 contract, named legal contracting parties, exclusivity, amount or independent performance. Separate customer-facing ground, aircraft-side ramp and cargo roles without inferring full-station outsourcing."
+    },
+    {
+      "id": "R105-BA-C10",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F08",
+        "R75-BA-F09",
+        "R75-BA-F11",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F20",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F30",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Article: partnership integration, training and learning management system paragraphs"
+        }
+      ],
+      "text": "The supplier describes regional integration of Menzies–RAS processes and systems following partnership formation. It reports more than 2,100 staff completed safety/compliance refresher training averaging 32 hours per worker, and team leaders completed over 525 hours of elective development through its learning management system. Named executive voice was Charles Wyley, then EVP MEAA. All figures and methods apply to the supplier regional programme, not BA-dedicated personnel, BA technology deployment, training compliance outcomes, or causal measured improvement. No platform vendor or assurance outcome named."
+    },
+    {
+      "id": "R105-BA-C11",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-P01",
+        "R75-BA-M01",
+        "R75-BA-M03",
+        "R75-BA-M04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Our subsidiaries: British Airways Holidays and GGS"
+        },
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "Nature of control"
+        },
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Nature of business (SIC)"
+        }
+      ],
+      "text": "Perimeter conflict/qualification: BA undated careers page includes BA Holidays among subsidiaries, while prior retained R99-C09 FY25 IAG Modern Slavery disclosure lists BA Holidays under IAG Loyalty; older group career text is not evidence to reverse that dated statutory perimeter. Corporate GGS wholly owned description vs PSC control band ≥75% is compatible but not legal proof of exact equity. Official declared GGS SIC is 70100 (head-office activity), whereas issuer names operating ground roles. No change to legal/economic identity or industry aggregation on the strength of operating labels; review exact dated share records, activity classification and currentness."
+    },
+    {
+      "id": "R105-BA-C12",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-P02",
+        "R75-BA-P06",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "Filing history AA 2026-10-08 and prior FY23–25 labels"
+        }
+      ],
+      "text": "GGS FY25 subsidiary original link returned HTTP 301; no redirect or equivalent path requested; accounts content and SHA unavailable. Two BA-hosted GGS gender-pay PDF locators returned HTTP 200 HTML challenge, not PDF; no factual extraction or digest admitted from challenge; Power Stow GGS equipment URL returned HTTP 404; no alternate route, no claim. Preserve holdings in full manifest, do not replay them. FY23–25 financial amounts and latest applicable interim, employer GPG series and specific GGS equipment vendor all remain open. Earlier BA legal FY25/interim, query-bearing Cityflyer/Euroflyer and BA payment-practice holds carry forward unchanged."
+    },
+    {
+      "id": "R105-BA-C13",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F03",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F25",
+        "R75-BA-F26",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M07",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "GGS described BA turnaround/ground roles at Gatwick"
+        },
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "Control bands and director rights"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Newark BA contract award"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Islamabad BA contract award"
+        }
+      ],
+      "text": "Research inference: captive GGS services at Gatwick and separately announced external handling/catering at international stations demonstrate heterogeneous delivery boundaries. Distinguish legal subsidiary, controlled operation, outsourced work package, non-equivalent catering and cargo service roles, announced versus contracted/active state, and geography. The records cannot identify the complete material providers, same-period own-versus-external movement denominator, comparative unit costs, ownership-adjusted economics or control effectiveness. Prior R99-C15/C16 IAG 2024/25 definition and denominator contradictions remain held; these sources do not resolve them. No asserted bargaining power, pricing opportunity, PESTLE force or supplier concentration."
+    },
+    {
+      "id": "R105-BA-C14",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F18",
+        "R75-BA-F25",
+        "R75-BA-F29",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M05",
+        "R75-BA-M08",
+        "R75-BA-M09"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Nature of business (SIC)"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "GGS service roles and CallBA location"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "USA catering service geography"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "ISB BA scope"
+        }
+      ],
+      "text": "P6.1 research handoff: distinguish airline legal operating/performance scope, UK ground-services role, airport proprietor/infrastructure, MRO, captive and independent service roles, offshore contact-centre, and international station suppliers. GGS stated SIC 70100 is not a role-derived airport SIC. Do not add its revenue to BA or industry until intercompany eliminations, unit residence/geographic basis and statutory classification are resolved. DNATA USA and Menzies Pakistan service scopes can inform ecosystem coverage but are not UK GVA. No proposed national accounts partition, contribution value or workbook hold change."
+    },
+    {
+      "id": "R105-BA-C15",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F03",
+        "R75-BA-F04",
+        "R75-BA-F08",
+        "R75-BA-F10",
+        "R75-BA-F11",
+        "R75-BA-F12",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F22",
+        "R75-BA-F29",
+        "R75-BA-P01",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P06",
+        "R75-BA-M01",
+        "R75-BA-M02",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSREG",
+          "location": "Company identity/SIC"
+        },
+        {
+          "source_id": "R105-BA-S-GGSPSC",
+          "location": "BA PSC band"
+        },
+        {
+          "source_id": "R105-BA-S-GGSOFFICERS",
+          "location": "Active directors"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "GGS/CallBA roles"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Newark award"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Islamabad award"
+        }
+      ],
+      "text": "P6.2 research-only native explanation: Landscape legal-perimeter card (GGS company number; active BA PSC band; corporate wholly-owned assertion separately qualified; declared SIC vs functions). Inside a station × work-package matrix: Gatwick captive GGS roles (undated report), Newark catering and Islamabad handling (dated award, planned/unknown delivery state), and Gurugram contact-centre role. Each cell needs party/scope/date/state and original-locator drill-down. Show GGS directors as legal roles, not operating RACI. Explicit no Sankey widths, FY trend, labour/throughput proportional chart, ownership pie, geographic output, or contract/GVA value visual because denominators and legal/current coverage missing. Native evidence review only; not served or rendered."
+    },
+    {
+      "id": "R105-BA-C16",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R75-BA-F01",
+        "R75-BA-F02",
+        "R75-BA-F05",
+        "R75-BA-F06",
+        "R75-BA-F10",
+        "R75-BA-F13",
+        "R75-BA-F14",
+        "R75-BA-F15",
+        "R75-BA-F16",
+        "R75-BA-F17",
+        "R75-BA-F18",
+        "R75-BA-F19",
+        "R75-BA-F21",
+        "R75-BA-F22",
+        "R75-BA-F23",
+        "R75-BA-F24",
+        "R75-BA-F26",
+        "R75-BA-F30",
+        "R75-BA-F31",
+        "R75-BA-P01",
+        "R75-BA-P02",
+        "R75-BA-P03",
+        "R75-BA-P04",
+        "R75-BA-P05",
+        "R75-BA-P06",
+        "R75-BA-P07",
+        "R75-BA-M03",
+        "R75-BA-M04",
+        "R75-BA-M05",
+        "R75-BA-M09",
+        "R75-BA-M13",
+        "R75-BA-M19",
+        "R75-BA-M20"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R105-BA-S-GGSFILING",
+          "location": "Filed accounts series metadata"
+        },
+        {
+          "source_id": "R105-BA-S-GGSOFFICERS",
+          "location": "Director appointment records"
+        },
+        {
+          "source_id": "R105-BA-S-GGSBRANDS",
+          "location": "Reported captive/technology roles"
+        },
+        {
+          "source_id": "R105-BA-S-DNATA",
+          "location": "Contract award"
+        },
+        {
+          "source_id": "R105-BA-S-MENZIES",
+          "location": "Contract award"
+        }
+      ],
+      "text": "Next independent actions: confirm canonical BA–GGS legal binding, share register and dated consolidated parent/scope reconciliation; obtain independently permitted exact FY23–25 legal statements and latest applicable interim (or evidence of absence); confirm authority over operations versus legal directors. Obtain named material BA station contracts and parties, effective/end/renewal states, scope by location, work packages/SLA actual outcomes, unit economics and own/external denominator bridge. Check CallBA entity, data controller/processors, named stack, security and current lifecycle; resolve prior IAG handling contradiction, source rights/purpose/audience/currentness and assessment readback. Do not repeat blocked paths or infer NA; no certification-directed promotion absent independent accepted current assessment."
+    }
+  ]
+}
