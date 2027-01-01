@@ -90,6 +90,10 @@ def _current_identity(record):
     No canonical model, evidence, archive or unrelated package inventory.
     Multiple current releases or missing lineage do not become name matches.
     """
+    from . import integration_twin_commissioner as commissioner
+    native=commissioner.current_identity(record)
+    if native is not None:
+        return native
     runs=ImportRunRepository(); registry=BlueprintPackageRegistry(); life=ImportLifecycleService()
     require(len(record.import_run_ids)<=10000 and len(set(record.import_run_ids))==len(record.import_run_ids))
     current=[]

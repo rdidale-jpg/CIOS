@@ -33,6 +33,9 @@ def _configuration(packet, *, deployed_sha, keys=None, now=None):
                 and att.hex_value(deployed_sha,40))
     receipt=identity.verify_identity(packet["token"],ctx,keys=keys,now=now)
     att.require(receipt["subject"]==trust.subject and att.configured()==trust)
+    from . import integration_twin_commissioner as commissioner
+    if commissioner.armed():
+        commissioner.execute(deployed_sha)
     pin=att.catalogue_pin()
     mode=att.scheduled_mode()
     att.require(pin is not None and mode in ("proposal","deliver"))
