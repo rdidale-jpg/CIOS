@@ -29,7 +29,8 @@ def test_exact_operator_successor():
         if path not in operator.CHANGES: assert digest==renewable.PINS[path]
     assert operator.native_predecessor(operator.APP_PATH,reviewed(operator.APP_PATH))==git('show',operator.BASE+':'+operator.APP_PATH)
     assert operator.REVIEWER==renewable.REVIEWER
-    assert li8.active_pins(ROOT)==syntax.PINS
+    from tools.research import groe_twin_commissioner_evolution as tc
+    assert li8.active_pins(ROOT)==tc.PINS
     li8.assert_exact_successor(ROOT)
 
 @pytest.fixture

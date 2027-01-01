@@ -6,6 +6,7 @@ import pytest
 from tools.research import groe_on_demand_syntax_evolution as sx
 from tools.research import groe_on_demand_owner_evolution as od
 from tools.research import groe_li8_owner_evolution as li8
+from tools.research import groe_twin_commissioner_evolution as tc
 ROOT=Path(__file__).resolve().parents[1]
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 def parents(sha):return [line[7:].decode() for line in git('cat-file','-p',sha).split(b'\n\n',1)[0].splitlines() if line.startswith(b'parent ')]
@@ -17,19 +18,19 @@ def test_exact_syntax_repair_history():
     assert parents(sx.CANDIDATE)==[sx.REVIEWER]
     assert set(git('diff','--name-only',sx.BASE,sx.CANDIDATE).decode().splitlines())==set(sx.CHANGES)|{sx.NEW_MARKER}
     for path,h in sx.PINS.items():
-        raw=(ROOT/path).read_bytes()
+        raw=tc.predecessor(path,(ROOT/path).read_bytes())
         assert sha256(raw).hexdigest()==h
         assert raw==git('show',sx.CANDIDATE+':'+path)
         assert sx.predecessor(path,raw)==git('show',sx.BASE+':'+path)
         assert sha256(sx.predecessor(path,raw)).hexdigest()==od.PINS[path]
-    assert li8.active_pins(ROOT)==sx.PINS
+    assert li8.active_pins(ROOT)==tc.PINS
     li8.assert_exact_successor(ROOT)
 
 @pytest.fixture
 def exact(tmp_path):
     for path in sx.PINS:
         target=tmp_path/path;target.parent.mkdir(parents=True,exist_ok=True)
-        target.write_bytes((ROOT/path).read_bytes())
+        target.write_bytes(tc.predecessor(path,(ROOT/path).read_bytes()))
     return tmp_path
 
 @pytest.mark.parametrize('path',sx.PINS)
@@ -52,7 +53,7 @@ def test_only_yaml_scalar_form_and_immutable_ref_change():
     import yaml
     for path,job in (('.github/workflows/groe-li7-dispatch.yml','on-demand-portfolio'),
                      ('.github/workflows/groe-li7-review.yml','review')):
-        raw=(ROOT/path).read_bytes()
+        raw=tc.predecessor(path,(ROOT/path).read_bytes())
         before=sx.predecessor(path,raw)
         condition=next(line.strip()[4:].decode() for line in before.splitlines()
                        if b'if: ' in line and b'Groe operator request: ' in line)

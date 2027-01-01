@@ -53,7 +53,8 @@ def test_exact_industry_owner_and_current_cut():
         if path not in industry.CHANGES:
             assert sha256(data).hexdigest()==joint.PINS[path]
     assert industry.present(ROOT) and joint.present(ROOT)
-    assert li8.active_pins(ROOT)==syntax.PINS
+    from tools.research import groe_twin_commissioner_evolution as tc
+    assert li8.active_pins(ROOT)==tc.PINS
     li8.assert_exact_successor(ROOT)
     # A non-executable public catalogue draft is not a live catalogue.
     assert not (ROOT/"tools/research/groe_public_review_catalogue.json").exists()

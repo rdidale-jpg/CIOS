@@ -57,6 +57,8 @@ def present(root):
         for p,h in CHANGES.items())
 
 def predecessor(path,raw):
+    from . import groe_twin_commissioner_evolution as commissioner
+    raw=commissioner.predecessor(path,raw)
     if path not in CHANGES or sha256(raw).hexdigest()!=CHANGES[path]:
         return raw
     lines=raw.splitlines(keepends=True)
