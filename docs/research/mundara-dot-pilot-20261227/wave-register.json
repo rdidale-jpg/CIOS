@@ -10949,7 +10949,124 @@
       "qualification": "Three pinned research candidate shapes, independent review pending. No accepted gate closure or new profile. Existing 104/68 unchanged.",
       "next": "1 January 07:00 Aviation; Banking returns 12:00. Hard stop unchanged."
     },
-    "deep_partial_candidates_after_run_98": 68
+    "deep_partial_candidates_after_run_98": 68,
+    "wave7_run99": {
+      "run_index": 99,
+      "wave": 7,
+      "slot_local": "2027-01-01T07:00:00+00:00",
+      "retrieval_date": "2027-01-01",
+      "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "exact_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research only; all candidate and context layers subject to independent review. No Source admission, permission expansion, canonical/model/served mutation, certification, integration, release or deployment.",
+      "factual_groups": 43,
+      "new_candidate_groups": 38,
+      "revalidation_candidate_groups": 5,
+      "typed_metric_positions": 197,
+      "contextual_items": 64,
+      "reported_fact_context_items": 43,
+      "held_exception_items": 8,
+      "context_kinds": {
+        "fact_requiring_other_route": 43,
+        "exception": 8,
+        "analysis": 3,
+        "industry_aggregation": 3,
+        "presentation": 3,
+        "recommendation": 3,
+        "context": 1
+      },
+      "exact_source_revisions": 24,
+      "prior_url_or_digest_matches": 2,
+      "no_prior_url_or_digest_matches": 22,
+      "retained_aviation_pairs_screened": 859,
+      "comparator_positions_overlapping": {
+        "pairs": 859,
+        "cross": 9866,
+        "holds": 14781
+      },
+      "prior_retained_observation_positions": 718,
+      "prior_retained_typed_pointer_positions": 2615,
+      "prior_retained_requirement_trace_positions": 2130,
+      "registry_pair_matches": 21,
+      "static_binding_pointers_rechecked": 13,
+      "P70_rows_screened": 346,
+      "P70_exact_document_matches": 52,
+      "eligible_new_exact_retained_claim_reuse": 0,
+      "held_capture_metadata_positions": 21,
+      "existing_profiles_revisited": 2,
+      "partial_profiles_strengthened": 2,
+      "industry_role_research_enriched": true,
+      "new_unique_profiles": 0,
+      "new_role_level_profiles": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 15,
+      "field_domains": 21,
+      "context_only_missions": 1,
+      "new_source_admissions": 0,
+      "accepted_new_claims": 0,
+      "new_rendered_coverage": 0,
+      "counts_by_mission": {
+        "EZJ": {
+          "enterprise": "easyJet plc",
+          "factual_groups": 39,
+          "new_candidate_groups": 34,
+          "revalidation_candidate_groups": 5,
+          "metric_positions": 190,
+          "context_items": 17,
+          "reported_fact_context_items": 10,
+          "exception_items": 3,
+          "exact_sources": 4,
+          "files": [
+            "2027-01-01-run-99-aviation-certification-easyjet-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-99-aviation-certification-easyjet-handover.md",
+            "2027-01-01-run-99-aviation-certification-easyjet-summary.json"
+          ]
+        },
+        "BA": {
+          "enterprise": "British Airways Plc",
+          "factual_groups": 0,
+          "new_candidate_groups": 0,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 0,
+          "context_items": 28,
+          "reported_fact_context_items": 21,
+          "exception_items": 2,
+          "exact_sources": 11,
+          "files": [
+            "2027-01-01-run-99-aviation-certification-british-airways-handover.md",
+            "2027-01-01-run-99-aviation-certification-british-airways-summary.json",
+            "2027-01-01-run-99-aviation-certification-british-airways-requirements-and-field-gap-matrix.json"
+          ]
+        },
+        "UKA": {
+          "enterprise": "UK Commercial Aviation",
+          "factual_groups": 4,
+          "new_candidate_groups": 4,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 7,
+          "context_items": 19,
+          "reported_fact_context_items": 12,
+          "exception_items": 3,
+          "exact_sources": 9,
+          "files": [
+            "2027-01-01-run-99-aviation-certification-industry-handover.md",
+            "2027-01-01-run-99-aviation-certification-industry-summary.json",
+            "2027-01-01-run-99-aviation-certification-industry-requirements-and-field-gap-matrix.json"
+          ]
+        }
+      },
+      "source_manifest": "2027-01-01-run-99-aviation-certification-source-manifest.json",
+      "retained_inventory": "2027-01-01-run-99-aviation-certification-retained-inventory.json",
+      "handover": "2027-01-01-run-99-aviation-certification-handover.md",
+      "requirements_matrix": "2027-01-01-run-99-aviation-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-01-run-99-aviation-certification-candidate-delta-index.json",
+      "comparative_history_worklist": "2027-01-01-run-99-aviation-certification-comparative-history-worklist.json",
+      "authoring_qa": "2027-01-01-run-99-aviation-certification-authoring-qa.json",
+      "qualification": "Pinned proposed authoring shapes valid, independent claim/Source/model/served/certification review pending, no unique profile added; existing 104/68 unchanged.",
+      "next": "1 January 08:00 Government; Aviation returns 13:00."
+    },
+    "deep_partial_candidates_after_run_99": 68
   },
   "waves": [
     {
@@ -25881,9 +25998,9 @@
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 98,
+  "run_index": 99,
   "latest_verified_main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
-  "branch_expected_parent": "369c107328d929f87b54e06462b434cf61c15a22",
+  "branch_expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
   "run_history": [
     {
       "run_index": 1,
@@ -27215,6 +27332,21 @@
       "prior_run_status": "05:00 completed 2027-01-01T05:11:05.888667Z; current sole exposed active at preflight",
       "capture_ledger": "2027-01-01-run-98-banking-certification-source-manifest.json",
       "allocation_index": 78
+    },
+    {
+      "run_index": 99,
+      "date": "2027-01-01",
+      "wave": 7,
+      "kind": "07:00 Aviation certification-led easyJet/BA and distinct industry evidence; atomic handoff",
+      "status": "candidate research delivered review pending upon verified exact ref lease; three authoring shapes valid not reviewed",
+      "main_verified": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+      "expected_parent": "1ea9a3280e547c7e89ec86575599c97e7a399949",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "06:00 completed at 2027-01-01T06:13:03.658589Z; current sole exposed active at preflight",
+      "capture_ledger": "2027-01-01-run-99-aviation-certification-source-manifest.json",
+      "allocation_index": 79
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -27974,9 +28106,18 @@
         "allocated_sector": "Banking/wider Financial Services",
         "research_run_index": 98,
         "research_delivery": "delivered candidate review pending upon verified exact PR lease; 3 pinned authoring shapes valid",
-        "scheduler_status_at_recording": "in_progress (current execution; scheduler completion not assumed)",
+        "scheduler_status_at_recording": "completed subsequently; scheduler completion 2027-01-01T06:13:03.658589Z",
         "collision": "none exposed at preflight; exact lease required",
         "retained_candidate_depth": "Lloyds and NatWest plus separate industry obligations; no certificate"
+      },
+      {
+        "scheduled_for": "2027-01-01T07:00:00+00:00",
+        "allocated_sector": "Commercial Aviation",
+        "research_run_index": 99,
+        "research_delivery": "delivered candidate review pending upon verified exact PR lease; 3 pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress (current execution; scheduler completion not assumed)",
+        "collision": "none exposed at preflight; exact lease required",
+        "retained_candidate_depth": "easyJet and British Airways plus distinct aviation industry obligations; no certificate"
       }
     ],
     "table": [
@@ -27996,12 +28137,12 @@
       {
         "industry": "Commercial Aviation",
         "planned_window": 20,
-        "planned_due_as_of_current_slot": 13,
-        "candidate_delivered_in_slot": 13,
+        "planned_due_as_of_current_slot": 14,
+        "candidate_delivered_in_slot": 14,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
-        "future_planned": 7,
+        "future_planned": 6,
         "context_only_delivery_in_slot": 1
       },
       {
