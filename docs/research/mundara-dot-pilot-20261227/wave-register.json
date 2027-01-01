@@ -12114,7 +12114,140 @@
       "qualification": "Independent review pending; research-only no certified completion; existing profile count unchanged",
       "next": "17:00 Telecommunications; Technology returns 22:00"
     },
-    "deep_partial_candidates_after_run_108": 68
+    "deep_partial_candidates_after_run_108": 68,
+    "wave7_run109": {
+      "run_index": 109,
+      "wave": 7,
+      "slot_local": "2027-01-01T17:00:00+00:00",
+      "retrieval_date": "2027-01-01",
+      "main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+      "research_start_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+      "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+      "exact_expected_parent": "051265a333983d2c1dd756bad2ee8f7b04c3a4e2",
+      "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+      "factual_groups": 1,
+      "new_candidate_groups": 1,
+      "revalidation_candidate_groups": 0,
+      "metric_positions": 1,
+      "context_items": 58,
+      "reported_fact_context_items": 33,
+      "held_exception_items": 10,
+      "context_kinds": {
+        "fact_requiring_other_route": 33,
+        "analysis": 6,
+        "industry_aggregation": 3,
+        "presentation": 3,
+        "exception": 10,
+        "recommendation": 3
+      },
+      "exact_source_revisions": 26,
+      "distinct_source_urls": 25,
+      "cross_capture_revision_stability_holds": 1,
+      "source_aliases": 26,
+      "source_no_exact_url_or_digest_match": 26,
+      "source_prior_url_or_digest_matches": 0,
+      "retained_source_pairs_screened": 1115,
+      "retained_source_pointer_positions_overlapping": {
+        "pairs": 1115,
+        "cross": 32843,
+        "holds": 37003
+      },
+      "retained_historical_artifacts": {
+        "observation_files": 55,
+        "observation_positions": 925,
+        "context_files": 9,
+        "context_positions": 188
+      },
+      "retained_historical_typed_axes": 2495,
+      "eligible_retained_claim_reuse": 0,
+      "existing_partial_profiles_strengthened": 2,
+      "additional_industry_role_enrichments": 1,
+      "new_unique_profiles": 0,
+      "role_only_new_profiles": 0,
+      "requirement_anchors": 140,
+      "assurance_positions": 15,
+      "enterprise_field_domains": 14,
+      "industry_field_domains": 7,
+      "counts_by_mission": {
+        "V3": {
+          "enterprise": "VodafoneThree",
+          "factual_groups": 0,
+          "new_candidate_groups": 0,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 0,
+          "context_items": 20,
+          "reported_fact_context_items": 14,
+          "exception_items": 2,
+          "exact_sources": 7,
+          "files": [
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-atomic-index-source-manifest.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-handover.md",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-lint.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-mission.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-observations.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-source-manifest.json",
+            "2027-01-01-run-109-telecommunications-certification-vodafonethree-summary.json"
+          ]
+        },
+        "CITY": {
+          "enterprise": "CityFibre",
+          "factual_groups": 0,
+          "new_candidate_groups": 0,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 0,
+          "context_items": 19,
+          "reported_fact_context_items": 10,
+          "exception_items": 4,
+          "exact_sources": 11,
+          "files": [
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-atomic-index-source-manifest.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-handover.md",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-lint.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-mission.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-observations.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-source-manifest.json",
+            "2027-01-01-run-109-telecommunications-certification-cityfibre-summary.json"
+          ]
+        },
+        "UKTEL": {
+          "enterprise": "UK Telecommunications",
+          "factual_groups": 1,
+          "new_candidate_groups": 1,
+          "revalidation_candidate_groups": 0,
+          "metric_positions": 1,
+          "context_items": 19,
+          "reported_fact_context_items": 9,
+          "exception_items": 4,
+          "exact_sources": 8,
+          "files": [
+            "2027-01-01-run-109-telecommunications-certification-industry-atomic-index-source-manifest.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-handover.md",
+            "2027-01-01-run-109-telecommunications-certification-industry-lint.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-mission.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-observations.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-requirements-and-field-gap-matrix.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-source-manifest.json",
+            "2027-01-01-run-109-telecommunications-certification-industry-summary.json"
+          ]
+        }
+      },
+      "handover": "2027-01-01-run-109-telecommunications-certification-handover.md",
+      "source_manifest": "2027-01-01-run-109-telecommunications-certification-source-manifest.json",
+      "retained_inventory": "2027-01-01-run-109-telecommunications-certification-retained-inventory.json",
+      "requirements_matrix": "2027-01-01-run-109-telecommunications-certification-requirements-and-field-gap-matrix.json",
+      "candidate_delta": "2027-01-01-run-109-telecommunications-certification-candidate-delta-index.json",
+      "authoring_qa": "2027-01-01-run-109-telecommunications-certification-authoring-qa.json",
+      "qualification": "Three prospective pinned authoring shape-validated candidate handoffs; independent review pending. No certified/accepted coverage inferred. Prior unique research/deep-partial counts retained without adding names.",
+      "next": "1 January 18:00 Banking official open source priority; Telecom returns 23:00; ongoing hourly, no fixed end."
+    },
+    "deep_partial_candidates_after_run_109": 68
   },
   "waves": [
     {
@@ -27042,13 +27175,13 @@
       ]
     }
   ],
-  "next_wave": "Wave 7 ongoing — 1 January 17:00 Telecommunications; hourly sector rotation, no fixed end.",
+  "next_wave": "Wave 7 ongoing — 1 January 18:00 Banking/wider Financial Services (official Source priority); hourly rotation, no fixed end.",
   "authority": "Research only. No automatic Source admission, runtime writes, merge or deployment.",
   "previous_schedule": "2026-12-28 to 2027-01-02 daily 06:00 Europe/London",
   "initial_manual_commit": "cfe9a6a0a94396ca4db4addd48f51f09d6c13ee7",
-  "run_index": 108,
+  "run_index": 109,
   "latest_verified_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
-  "branch_expected_parent": "3273cadf02e48b62b7b53000117dbf6e263c870d",
+  "branch_expected_parent": "051265a333983d2c1dd756bad2ee8f7b04c3a4e2",
   "run_history": [
     {
       "run_index": 1,
@@ -28537,6 +28670,22 @@
       "capture_ledger": "2027-01-01-run-108-technology-certification-source-manifest.json",
       "allocation_index": 88,
       "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
+    },
+    {
+      "run_index": 109,
+      "date": "2027-01-01",
+      "wave": 7,
+      "kind": "17:00 Telecommunications certification-led depth VodafoneThree, CityFibre and industry route",
+      "status": "candidate research delivered upon verified exact lease; 3 pinned shape validations; independent review pending",
+      "main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+      "expected_parent": "051265a333983d2c1dd756bad2ee8f7b04c3a4e2",
+      "calibration_planning_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+      "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+      "changed_scope": "docs/research/mundara-dot-pilot-20261227/ only",
+      "prior_run_status": "16:00 completed 2027-01-01T16:17:26.214211Z; sole exposed current at preflight",
+      "capture_ledger": "2027-01-01-run-109-telecommunications-certification-source-manifest.json",
+      "allocation_index": 89,
+      "ongoing_owner_direction": "1 Jan ongoing hourly, no fixed end or total opportunity cap"
     }
   ],
   "previous_schedule_before_hourly_acceleration": "Owner-revised 27 Dec 2026 10:00–2 Jan 2027 22:00 Europe/London, every 2 hours subject to actual execution; up to 79 scheduled opportunities after initial manual run, original stop unchanged; initial passes then gap closure, final reconciliation on 2 Jan after last substantive run.",
@@ -29820,6 +29969,83 @@
             ]
           }
         }
+      },
+      {
+        "scheduled_for": "2027-01-01T17:00:00+00:00",
+        "allocated_sector": "Telecommunications",
+        "research_run_index": 109,
+        "research_delivery": "candidate research delivery upon verified exact lease; independent review pending; 3 pinned authoring shapes valid",
+        "scheduler_status_at_recording": "in_progress; current scheduler completion not assumed",
+        "collision": "none exposed at preflight; exact expected-head lease required",
+        "current_certification_assessment": "Trusted accepted independent current readback unavailable; gap-led; no certification inference",
+        "counts_by_mission": {
+          "V3": {
+            "enterprise": "VodafoneThree",
+            "factual_groups": 0,
+            "new_candidate_groups": 0,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 0,
+            "context_items": 20,
+            "reported_fact_context_items": 14,
+            "exception_items": 2,
+            "exact_sources": 7,
+            "files": [
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-atomic-index-source-manifest.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-handover.md",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-lint.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-mission.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-observations.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-source-manifest.json",
+              "2027-01-01-run-109-telecommunications-certification-vodafonethree-summary.json"
+            ]
+          },
+          "CITY": {
+            "enterprise": "CityFibre",
+            "factual_groups": 0,
+            "new_candidate_groups": 0,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 0,
+            "context_items": 19,
+            "reported_fact_context_items": 10,
+            "exception_items": 4,
+            "exact_sources": 11,
+            "files": [
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-atomic-index-source-manifest.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-handover.md",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-lint.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-mission.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-observations.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-source-manifest.json",
+              "2027-01-01-run-109-telecommunications-certification-cityfibre-summary.json"
+            ]
+          },
+          "UKTEL": {
+            "enterprise": "UK Telecommunications",
+            "factual_groups": 1,
+            "new_candidate_groups": 1,
+            "revalidation_candidate_groups": 0,
+            "metric_positions": 1,
+            "context_items": 19,
+            "reported_fact_context_items": 9,
+            "exception_items": 4,
+            "exact_sources": 8,
+            "files": [
+              "2027-01-01-run-109-telecommunications-certification-industry-atomic-index-source-manifest.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-handover.md",
+              "2027-01-01-run-109-telecommunications-certification-industry-lint.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-mission.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-observations.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-requirements-and-field-gap-matrix.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-source-manifest.json",
+              "2027-01-01-run-109-telecommunications-certification-industry-summary.json"
+            ]
+          }
+        }
       }
     ],
     "table": [
@@ -29869,8 +30095,8 @@
       },
       {
         "industry": "Telecommunications",
-        "planned_due_as_of_current_slot": 14,
-        "candidate_delivered_in_slot": 14,
+        "planned_due_as_of_current_slot": 15,
+        "candidate_delivered_in_slot": 15,
         "blocked": 0,
         "missed_or_skipped": 0,
         "unknown_actual_due": 0,
@@ -29903,6 +30129,12 @@
         "scheduled_for": "2027-01-01T15:00:00+00:00",
         "scheduler_status": "completed",
         "completed_at": "2027-01-01T15:23:44.316658Z"
+      },
+      {
+        "run_index": 108,
+        "scheduled_for": "2027-01-01T16:00:00+00:00",
+        "scheduler_status": "completed",
+        "completed_at": "2027-01-01T16:17:26.214211Z"
       }
     ]
   }

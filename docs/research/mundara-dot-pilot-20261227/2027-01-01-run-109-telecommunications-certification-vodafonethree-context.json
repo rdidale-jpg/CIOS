@@ -1,0 +1,738 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R109-V3",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R109-V3-C-FORD_FUNDING",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F20",
+        "R73-V3-F23",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FORDANN",
+          "location": "HTML 5GEM – 5G Enabled Manufacture, government funding and project narrative"
+        },
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML Table 3-1, §3.2, §3.6"
+        }
+      ],
+      "text": "The 20 February 2020 government announcement described a Ford/Vodafone consortium to test industrial connectivity at Ford Dunton and TWI Cambridge, and stated government funding GBP 1,942,275 (original displayed GBP integer). Evaluation Table 3-1 (17 Dec 2026 revision) attributes GBP 2.03m DCMS grant funding and April 2020 start to the 5GEM project, led by Ford. Grant basis/revision changed or differs, not established which; no summing and no operator revenue or expenditure. Table lists 8 additional partners whereas §3.6 refers to 8 organisations involved; preserve unresolved population definitions."
+    },
+    {
+      "id": "R109-V3-C-FORD_NETWORK",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F18",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FORDANN",
+          "location": "HTML 5GEM narrative, intended two networks and consortium roles"
+        },
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.1–3.4"
+        }
+      ],
+      "text": "The 2020 announcement intended two private networks; the 2026 evaluation reports Vodafone built one multi-site private 5G network serving two project locations, with Ericsson supplying 5G equipment. Private SIMs and a linked IP-VPN enabled cross-site tests. These are historical deployment and direct project-supplier roles, not a current enterprise estate, all Vodafone equipment or a current contract. Ford and TWI were the use-case locations; VFE, ATS, TM Forum, HSSMI and Lancaster University had associated consortium roles, not all direct customers or suppliers. Exact legal Vodafone supplier party not established from the generic name."
+    },
+    {
+      "id": "R109-V3-C-FORD_USE_CASE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.3–3.5, industrial use cases and activities/outputs"
+        }
+      ],
+      "text": "The evaluator reports that Ford piloted wireless collection of available welding machine data via 5G to Atlas Cloud to test replacement of wired factory information infrastructure; a proof of concept was achieved. Augmented-reality maintenance tested HoloLens2 and PTC Vuforia, with interview-described better reliability than local Wi-Fi but no measurement window/denominator. TWI/Vacuum Furnace Engineering heat-treatment monitoring was a separate intended use case; the excerpt does not establish actual performance for it. No general claim of cybersecurity, live scale, operator SLA, integration ownership or quantified productivity savings."
+    },
+    {
+      "id": "R109-V3-C-FORD_OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.1,3.6–3.8, partner impacts and contributing factors"
+        }
+      ],
+      "text": "Evaluation of project documents and two interviews (Ford and HSSMI) describes Ford carrying trial learning into other pilots and HSSMI reporting additional work and related revenue exceeding GBP 100,000, with exact period/attribution/amount absent. Collaboration and knowledge transfer were reported; funding was seen as lowering experimentation barriers. This is partner-reported additionality and a threshold relating to HSSMI, not Vodafone revenue or independent operator outcome, or confirmation of full commercial roll-out."
+    },
+    {
+      "id": "R109-V3-C-WM_ROLE_FLOW",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.2,19.4–19.7"
+        }
+      ],
+      "text": "The commissioned evaluation describes regional TfWM Road Sensor Network procurement: VivaCity appointed to design/deploy with Vaisala and Vodafone, wider team WSP and Siemens, Earthsense air-monitor supplier. Camera analysis took place at the edge and processed outputs travelled by 5G to VivaCity cloud and were distributed through API. Transport signals were enhanced remotely through firmware changes. Distinguish buyer/coordinating body, prime, connectivity project partner, sensor engineering and data service; no direct Vodafone contract/contract value or merchant access inferred. The architecture supports an operating role, not a telecom security certification."
+    },
+    {
+      "id": "R109-V3-C-WM_ESTATE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F07",
+        "R73-V3-F12",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M09",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.7,19.9–19.12"
+        }
+      ],
+      "text": "The evaluation gives approximately 300 camera sensors plus 60 air-quality sensors originally, and about 650 sensors subsequently including additional local-authority purchases. TfWM reports the network became an embedded capability for modelling, monitoring and a transport-network digital twin. The timing of the later snapshot and exact count denominator are not supplied; these are multi-provider regional devices, not network subscribers or Vodafone’s installed inventory. The evaluator identifies local-authority shared standards and collaboration as further outcomes."
+    },
+    {
+      "id": "R109-V3-C-WM_BUYER_OUTCOMES",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.11,19.14,19.18"
+        }
+      ],
+      "text": "The evaluation reports VivaCity’s contract approximately GBP 3m and TfWM 50% matching funding for the Road Sensor Network; these are project/prime contract and grant contributions, not a Vodafone payment. At one Coventry site evaluation reports an 88.5% fall in near misses following junction changes informed by analytics, but gives neither observation dates nor denominator or controls for this result. Other transport/welfare benefits uncertain; no causal Vodafone impact or extrapolation. Preserve reported metric basis and caveat in context."
+    },
+    {
+      "id": "R109-V3-C-WM_LIMITS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F25",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M16",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.17–19.22"
+        }
+      ],
+      "text": "The evaluation reports differing interview accounts of whether this transport programme accelerated mobile-operator investment versus a separate WM5G barrier-removal initiative. Some applications were sufficiently served by 4G; early 5G lacked capabilities needed for all proposed use cases. Its assessment attributes learning and innovation to the combination of funding, end-user engagement and sensor/edge capabilities, not connectivity alone. Preserve the disagreement and absence of operator-specific realisation measures, rather than assert a deployment benefit."
+    },
+    {
+      "id": "R109-V3-C-FLEX_CONSORTIUM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M08",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G heading, funding, project dates and partner line"
+        }
+      ],
+      "text": "DSIT’s Flex-5G summary describes AWTG Limited, Lime Microsystems Limited, University of Surrey, Vodafone Limited, Commscope Solutions UK Limited and Viavi Solutions UK Limited as consortium partners for Dec 2021–Feb 2024. The disclosed DSIT funding is approximately GBP 4.7m at project level, not awarded operator share. Unlike generic brand announcements, this specific source names Vodafone Limited for the historical consortium, not proof that its projects now legally bind the merged group or other counterparties."
+    },
+    {
+      "id": "R109-V3-C-FLEX_TEST",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G project prototype and testing paragraphs"
+        }
+      ],
+      "text": "DSIT reports Open RAN prototype work using modular radio design, programmable chipsets, software-defined radio, commodity compute, control interfaces, management applications and Massive MIMO. It reports multi-site prototype interoperation with traditional networks and private/public scenario trials. This supports dated research-and-development capability and dependency roles; no measured realised production cost, energy saving, scale, security control assurance or vendor-specific component allocation supplied. AI management described in prototype does not establish AI-native entrant competition."
+    },
+    {
+      "id": "R109-V3-C-HARWELL_PROC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p1 recommendation and §§1–3"
+        },
+        {
+          "source_id": "R109-V3-S-HARWELL",
+          "location": "HTML opening paragraphs: dated selection and future build"
+        },
+        {
+          "source_id": "R109-V3-S-ECH",
+          "location": "HTML headings Suppliers / AWTG; Suppliers / Vodafone; respective body paragraphs name East West Rail and Harwell Science Campus."
+        }
+      ],
+      "text": "The 16 July 2024 Oxfordshire officer report recommended two managed private-network contracts after open procurement; preferred bidders not known at drafting. On 14 Jan 2025 the council announced selection of Vodafone for building/managing the Harwell standalone mobile private network, on behalf of ECH. ECH supplier page separately identifies AWTG for East West Rail, so distinguish those awards/project roles. Harwell buyer announcement is not executed contract evidence or proof that the network is operational, post-merger contracting identity or current service acceptance."
+    },
+    {
+      "id": "R109-V3-C-HARWELL_USERS",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F12",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-HARWELL",
+          "location": "HTML dated stakeholder statements and proposed capability notes"
+        },
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p5 §13(a), intended campus use and planned service billing"
+        }
+      ],
+      "text": "Buyer announcement names council Leader Liz Leffman, Vodafone UK Head of Small, Medium and Enterprise Business Claire Harris, UKRI-STFC Director Innovation Clusters and Harwell Campus Dr Barbara Ghinelli and ESA Head of Space for 5G/6G Antonio Franchi as dated attributed stakeholders. The report proposed campus tenants and research use cases, including terrestrial/non-terrestrial research. Oxfordshire is the named selecting buyer; UKRI-STFC, ESA and ARC stakeholder/beneficiary roles do not establish direct customer contracts. Dated offices not current leadership, personal contact or widened attribution."
+    },
+    {
+      "id": "R109-V3-C-HARWELL_ECON",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p1 rec; p2 §§4–5; p5 §13(a); p6 §§16–18"
+        }
+      ],
+      "text": "The council’s 16 July 2024 officer report proposed combined managed-network contract ceiling GBP 3.8m equal to grant award, capital programme allocation GBP 3.2m (GBP 1.6m per build), grant awards GBP 0.6m; annual service-management costs estimated GBP 0.15m per build, anticipated GBP 0.9m gainshare draw for minimum three operating years. Up to seven years was conditional on collecting user revenue. Distinct proposed amount, allocation, estimated cost and contingency; not actual awarded value, spend by Vodafone, margin or user tariff. Post-first-year billing pathway was a plan involving STFC and ARC."
+    },
+    {
+      "id": "R109-V3-C-HARWELL_BUDGET",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-OXOUT",
+          "location": "PDF p13 §57, 5GIR programme expenditure"
+        }
+      ],
+      "text": "The June 2025 council capital outturn records rounded ECH 5GIR programme expenditure GBP 1.2m in 2024-04-01/2025-03-31 after GBP 3.8m grant award, across regional programme including Harwell and East West Rail builds. Source does not allocate outturn by project/provider, give invoice, operator costs/revenue, UK value added or earned service fees. Distinguish actual spend and planned envelopes: do not add or infer variance per Vodafone."
+    },
+    {
+      "id": "R109-V3-C-MODEL_ANALYSIS",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.4–3.8, 19.17–19.22"
+        },
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G prototype and testing"
+        },
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF pp2,5–6, conditional billing and budgets"
+        }
+      ],
+      "text": "Distinct candidate mechanism for Inside/Forces: publicly co-funded private wireless experiments may lower integration uncertainty and enable customer workflow learning, while modular interface trials test alternative RAN supplier combinations. A buyer-funded campus plan may shift economics towards recurring multi-tenant managed service if user uptake is validated, but uptake/contract data are absent. WM evaluation warns that 5G is not always uniquely necessary. These are proposed explanatory mechanisms, not scored Forces, Porter/SWOT conclusions, buyer intent, commercial opportunity or achieved economic effect."
+    },
+    {
+      "id": "R109-V3-C-INDUSTRY",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F25",
+        "R73-V3-F29",
+        "R73-V3-M05",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3 and 19"
+        },
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G roles"
+        },
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p6 §§16–18"
+        },
+        {
+          "source_id": "R109-V3-S-OXOUT",
+          "location": "PDF p13 §57"
+        }
+      ],
+      "text": "P6.1 research candidate boundary: private managed connectivity, radio/infrastructure equipment, software/edge data, project R&D, prime systems integration and end-user industrial or transport services distinct economic roles. Project grant, buyer spend, equipment supply and revenue earned represent different flows and overlapping recipients; do not count each as gross telecom output or UK GVA, equate financing with value added or allocate partner grant total to one operator. Official SIC classification separate from these functions; ONS workbook stays held."
+    },
+    {
+      "id": "R109-V3-C-NATIVE",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.3–3.6,19.7–19.14,19.17–19.22"
+        },
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G prototype"
+        },
+        {
+          "source_id": "R109-V3-S-HARWELL",
+          "location": "HTML opening buyer selection"
+        },
+        {
+          "source_id": "R109-V3-S-OXOUT",
+          "location": "PDF p13 §57"
+        }
+      ],
+      "text": "Propose Landscape role-labelled cards for Ford manufacturer use-case host, TfWM transport orchestrator/VivaCity prime/Vodafone partner, Flex-5G consortium, Oxfordshire selecting buyer/Vodafone Harwell supplier vs AWTG separate rail supplier. Inside: four date-labelled lanes distinguishing planned, built/proof-of-concept, prototype tested, operational third-party capability and awarded/planned. Illustrate generic service flow data collection → edge/cloud → customer decision, not detailed network topology. Outcomes and funding in separately scoped evidence panels, not Vodafone economics chart. Forces drill-down to corroborated mechanisms/counterevidence, no score or causal claim; ensure independent native design/experience review before serving."
+    },
+    {
+      "id": "R109-V3-C-SOURCE_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML main text and original capture bytes; cross-strand SHA reconciliation in detailed source manifest"
+        }
+      ],
+      "text": "Current source eligibility cannot be inferred from open access or OGL. GOV.UK general OGL wording and third-party exception preserved; council/programme rights not verified. Public procurement/award instrument search and candidate Plymouth public pages returned HTTP403 for exact originals; do not assert award, precise service terms, supplier role or technical outcome there. Programme-overview government original also has a retained URL match (prior R85); do not recapture or treat prior candidate as eligible. Collect authorized contract records independently; no reconstructed clauses or raw restricted content. Cross-strand Future RAN case-study clean URL raw bytes differed (two exact capture digests in detailed manifest), though normalized main text matches. Retain related contextual research under revision-stability HOLD; no atomic group uses this original. Independent immutable revision and source rights review required."
+    },
+    {
+      "id": "R109-V3-C-COMPLETENESS_HOLD",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Full UK combined operator perimeter, current legal contracting parties/novations, actual attributable revenue/margin/cost/ARPU and comparable interim plus three annual periods, end-user signed contract/renewal dates and supplier payment/benefits, current inventory, staff, service acceptance, outcome baselines and risk assurance unresolved. Keep pre-merger Vodafone Limited, Vodafone UK brand, VodafoneThree consolidated subject and wider joint ownership/financial disclosures separate. No actual assessment readback, no trusted current certificate and no automatic Source or canonical binding. Independent admission, model, served and certification remain open."
+    },
+    {
+      "id": "R109-V3-C-NEXT",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "source_refs": [],
+      "text": "Review Harwell executed award/acceptance and current supplier/legal entity plus customer-side outturn/renewal and tenant uptake where authorized; verify Ford/VivaCity actual contract endpoints and revised grant/partner-count basis; seek Flex-5G closure report/role matrix and reproducible performance baselines via exact original and Source review. Obtain current operator legal and reporting-period controls; assess actual UK interim and three comparable annual periods without mixing merger scopes, group revenue or partner activity. Keep all exact-source/claim, novelty, binding, model and native QA stages independent; no inferred scores or release."
+    }
+  ]
+}

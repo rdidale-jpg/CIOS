@@ -1,0 +1,2779 @@
+{
+  "run_index": 109,
+  "wave": 7,
+  "slot_local": "2027-01-01T17:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "research_start_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "exact_expected_parent": "051265a333983d2c1dd756bad2ee8f7b04c3a4e2",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "group_records": [
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-F-ONE-AWARDED-20230914",
+      "enterprise": "UK Telecommunications",
+      "novelty": "new_candidate",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "Opening GOV.UK summary bullet: funding awarded, exact displayed integer 19 projects (unit projects); third paragraph: 19 successful ONE projects; heading Published 14 September 2023"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "metrics": 1
+    }
+  ],
+  "metric_pointers": [
+    {
+      "strand": "UKTEL",
+      "enterprise": "UK Telecommunications",
+      "group_id": "R109-UKTEL-F-ONE-AWARDED-20230914",
+      "metric_pointer": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-observations.json",
+        "json_pointer": "$.records[0].metrics[0]"
+      },
+      "metric": "funded_projects",
+      "scope": "UK Open Networks Ecosystem (ONE) competition, 14 September 2023 announced grant-award cohort",
+      "period": "2023-09-14",
+      "basis": "grant-funded projects announced as awards on 14 September 2023; initial award event count, not cash paid or projects completed",
+      "unit": "projects",
+      "value": "19"
+    }
+  ],
+  "context_records": [
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-FORD_FUNDING",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The 20 February 2020 government announcement described a Ford/Vodafone consortium to test industrial connectivity at Ford Dunton and TWI Cambridge, and stated government funding GBP 1,942,275 (original displayed GBP integer). Evaluation Table 3-1 (17 Dec 2026 revision) attributes GBP 2.03m DCMS grant funding and April 2020 start to the 5GEM project, led by Ford. Grant basis/revision changed or differs, not established which; no summing and no operator revenue or expenditure. Table lists 8 additional partners whereas §3.6 refers to 8 organisations involved; preserve unresolved population definitions.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FORDANN",
+          "location": "HTML 5GEM – 5G Enabled Manufacture, government funding and project narrative"
+        },
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML Table 3-1, §3.2, §3.6"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F20",
+        "R73-V3-F23",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-FORD_NETWORK",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The 2020 announcement intended two private networks; the 2026 evaluation reports Vodafone built one multi-site private 5G network serving two project locations, with Ericsson supplying 5G equipment. Private SIMs and a linked IP-VPN enabled cross-site tests. These are historical deployment and direct project-supplier roles, not a current enterprise estate, all Vodafone equipment or a current contract. Ford and TWI were the use-case locations; VFE, ATS, TM Forum, HSSMI and Lancaster University had associated consortium roles, not all direct customers or suppliers. Exact legal Vodafone supplier party not established from the generic name.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FORDANN",
+          "location": "HTML 5GEM narrative, intended two networks and consortium roles"
+        },
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.1–3.4"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F18",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-FORD_USE_CASE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The evaluator reports that Ford piloted wireless collection of available welding machine data via 5G to Atlas Cloud to test replacement of wired factory information infrastructure; a proof of concept was achieved. Augmented-reality maintenance tested HoloLens2 and PTC Vuforia, with interview-described better reliability than local Wi-Fi but no measurement window/denominator. TWI/Vacuum Furnace Engineering heat-treatment monitoring was a separate intended use case; the excerpt does not establish actual performance for it. No general claim of cybersecurity, live scale, operator SLA, integration ownership or quantified productivity savings.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.3–3.5, industrial use cases and activities/outputs"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-FORD_OUTCOMES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Evaluation of project documents and two interviews (Ford and HSSMI) describes Ford carrying trial learning into other pilots and HSSMI reporting additional work and related revenue exceeding GBP 100,000, with exact period/attribution/amount absent. Collaboration and knowledge transfer were reported; funding was seen as lowering experimentation barriers. This is partner-reported additionality and a threshold relating to HSSMI, not Vodafone revenue or independent operator outcome, or confirmation of full commercial roll-out.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.1,3.6–3.8, partner impacts and contributing factors"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-WM_ROLE_FLOW",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The commissioned evaluation describes regional TfWM Road Sensor Network procurement: VivaCity appointed to design/deploy with Vaisala and Vodafone, wider team WSP and Siemens, Earthsense air-monitor supplier. Camera analysis took place at the edge and processed outputs travelled by 5G to VivaCity cloud and were distributed through API. Transport signals were enhanced remotely through firmware changes. Distinguish buyer/coordinating body, prime, connectivity project partner, sensor engineering and data service; no direct Vodafone contract/contract value or merchant access inferred. The architecture supports an operating role, not a telecom security certification.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.2,19.4–19.7"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F12",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-WM_ESTATE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The evaluation gives approximately 300 camera sensors plus 60 air-quality sensors originally, and about 650 sensors subsequently including additional local-authority purchases. TfWM reports the network became an embedded capability for modelling, monitoring and a transport-network digital twin. The timing of the later snapshot and exact count denominator are not supplied; these are multi-provider regional devices, not network subscribers or Vodafone’s installed inventory. The evaluator identifies local-authority shared standards and collaboration as further outcomes.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.7,19.9–19.12"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F07",
+        "R73-V3-F12",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M03",
+        "R73-V3-M09",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-WM_BUYER_OUTCOMES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The evaluation reports VivaCity’s contract approximately GBP 3m and TfWM 50% matching funding for the Road Sensor Network; these are project/prime contract and grant contributions, not a Vodafone payment. At one Coventry site evaluation reports an 88.5% fall in near misses following junction changes informed by analytics, but gives neither observation dates nor denominator or controls for this result. Other transport/welfare benefits uncertain; no causal Vodafone impact or extrapolation. Preserve reported metric basis and caveat in context.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.11,19.14,19.18"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-WM_LIMITS",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The evaluation reports differing interview accounts of whether this transport programme accelerated mobile-operator investment versus a separate WM5G barrier-removal initiative. Some applications were sufficiently served by 4G; early 5G lacked capabilities needed for all proposed use cases. Its assessment attributes learning and innovation to the combination of funding, end-user engagement and sensor/edge capabilities, not connectivity alone. Preserve the disagreement and absence of operator-specific realisation measures, rather than assert a deployment benefit.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§19.17–19.22"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F25",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M16",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-FLEX_CONSORTIUM",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "DSIT’s Flex-5G summary describes AWTG Limited, Lime Microsystems Limited, University of Surrey, Vodafone Limited, Commscope Solutions UK Limited and Viavi Solutions UK Limited as consortium partners for Dec 2021–Feb 2024. The disclosed DSIT funding is approximately GBP 4.7m at project level, not awarded operator share. Unlike generic brand announcements, this specific source names Vodafone Limited for the historical consortium, not proof that its projects now legally bind the merged group or other counterparties.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G heading, funding, project dates and partner line"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F18",
+        "R73-V3-F20",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M08",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-FLEX_TEST",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "DSIT reports Open RAN prototype work using modular radio design, programmable chipsets, software-defined radio, commodity compute, control interfaces, management applications and Massive MIMO. It reports multi-site prototype interoperation with traditional networks and private/public scenario trials. This supports dated research-and-development capability and dependency roles; no measured realised production cost, energy saving, scale, security control assurance or vendor-specific component allocation supplied. AI management described in prototype does not establish AI-native entrant competition.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G project prototype and testing paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M13",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-HARWELL_PROC",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The 16 July 2024 Oxfordshire officer report recommended two managed private-network contracts after open procurement; preferred bidders not known at drafting. On 14 Jan 2025 the council announced selection of Vodafone for building/managing the Harwell standalone mobile private network, on behalf of ECH. ECH supplier page separately identifies AWTG for East West Rail, so distinguish those awards/project roles. Harwell buyer announcement is not executed contract evidence or proof that the network is operational, post-merger contracting identity or current service acceptance.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p1 recommendation and §§1–3"
+        },
+        {
+          "source_id": "R109-V3-S-HARWELL",
+          "location": "HTML opening paragraphs: dated selection and future build"
+        },
+        {
+          "source_id": "R109-V3-S-ECH",
+          "location": "HTML headings Suppliers / AWTG; Suppliers / Vodafone; respective body paragraphs name East West Rail and Harwell Science Campus."
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F02",
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-HARWELL_USERS",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Buyer announcement names council Leader Liz Leffman, Vodafone UK Head of Small, Medium and Enterprise Business Claire Harris, UKRI-STFC Director Innovation Clusters and Harwell Campus Dr Barbara Ghinelli and ESA Head of Space for 5G/6G Antonio Franchi as dated attributed stakeholders. The report proposed campus tenants and research use cases, including terrestrial/non-terrestrial research. Oxfordshire is the named selecting buyer; UKRI-STFC, ESA and ARC stakeholder/beneficiary roles do not establish direct customer contracts. Dated offices not current leadership, personal contact or widened attribution.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-HARWELL",
+          "location": "HTML dated stakeholder statements and proposed capability notes"
+        },
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p5 §13(a), intended campus use and planned service billing"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F09",
+        "R73-V3-F12",
+        "R73-V3-F13",
+        "R73-V3-F20",
+        "R73-V3-F22",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-HARWELL_ECON",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The council’s 16 July 2024 officer report proposed combined managed-network contract ceiling GBP 3.8m equal to grant award, capital programme allocation GBP 3.2m (GBP 1.6m per build), grant awards GBP 0.6m; annual service-management costs estimated GBP 0.15m per build, anticipated GBP 0.9m gainshare draw for minimum three operating years. Up to seven years was conditional on collecting user revenue. Distinct proposed amount, allocation, estimated cost and contingency; not actual awarded value, spend by Vodafone, margin or user tariff. Post-first-year billing pathway was a plan involving STFC and ARC.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p1 rec; p2 §§4–5; p5 §13(a); p6 §§16–18"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F26",
+        "R73-V3-F29",
+        "R73-V3-F31",
+        "R73-V3-M01",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-HARWELL_BUDGET",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The June 2025 council capital outturn records rounded ECH 5GIR programme expenditure GBP 1.2m in 2024-04-01/2025-03-31 after GBP 3.8m grant award, across regional programme including Harwell and East West Rail builds. Source does not allocate outturn by project/provider, give invoice, operator costs/revenue, UK value added or earned service fees. Distinguish actual spend and planned envelopes: do not add or infer variance per Vodafone.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-OXOUT",
+          "location": "PDF p13 §57, 5GIR programme expenditure"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P02",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-MODEL_ANALYSIS",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Distinct candidate mechanism for Inside/Forces: publicly co-funded private wireless experiments may lower integration uncertainty and enable customer workflow learning, while modular interface trials test alternative RAN supplier combinations. A buyer-funded campus plan may shift economics towards recurring multi-tenant managed service if user uptake is validated, but uptake/contract data are absent. WM evaluation warns that 5G is not always uniquely necessary. These are proposed explanatory mechanisms, not scored Forces, Porter/SWOT conclusions, buyer intent, commercial opportunity or achieved economic effect.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.4–3.8, 19.17–19.22"
+        },
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G prototype and testing"
+        },
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF pp2,5–6, conditional billing and budgets"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F07",
+        "R73-V3-F09",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F26",
+        "R73-V3-F27",
+        "R73-V3-F29",
+        "R73-V3-M01",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M06",
+        "R73-V3-M07",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M14",
+        "R73-V3-M16",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-INDUSTRY",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "P6.1 research candidate boundary: private managed connectivity, radio/infrastructure equipment, software/edge data, project R&D, prime systems integration and end-user industrial or transport services distinct economic roles. Project grant, buyer spend, equipment supply and revenue earned represent different flows and overlapping recipients; do not count each as gross telecom output or UK GVA, equate financing with value added or allocate partner grant total to one operator. Official SIC classification separate from these functions; ONS workbook stays held.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3 and 19"
+        },
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G roles"
+        },
+        {
+          "source_id": "R109-V3-S-OXDEC",
+          "location": "PDF p6 §§16–18"
+        },
+        {
+          "source_id": "R109-V3-S-OXOUT",
+          "location": "PDF p13 §57"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F03",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F23",
+        "R73-V3-F24",
+        "R73-V3-F25",
+        "R73-V3-F29",
+        "R73-V3-M05",
+        "R73-V3-M08",
+        "R73-V3-M09",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P06"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-NATIVE",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Propose Landscape role-labelled cards for Ford manufacturer use-case host, TfWM transport orchestrator/VivaCity prime/Vodafone partner, Flex-5G consortium, Oxfordshire selecting buyer/Vodafone Harwell supplier vs AWTG separate rail supplier. Inside: four date-labelled lanes distinguishing planned, built/proof-of-concept, prototype tested, operational third-party capability and awarded/planned. Illustrate generic service flow data collection → edge/cloud → customer decision, not detailed network topology. Outcomes and funding in separately scoped evidence panels, not Vodafone economics chart. Forces drill-down to corroborated mechanisms/counterevidence, no score or causal claim; ensure independent native design/experience review before serving.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-ANNEX",
+          "location": "HTML §§3.3–3.6,19.7–19.14,19.17–19.22"
+        },
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML Flex-5G prototype"
+        },
+        {
+          "source_id": "R109-V3-S-HARWELL",
+          "location": "HTML opening buyer selection"
+        },
+        {
+          "source_id": "R109-V3-S-OXOUT",
+          "location": "PDF p13 §57"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F04",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F11",
+        "R73-V3-F14",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F24",
+        "R73-V3-F29",
+        "R73-V3-F30",
+        "R73-V3-F31",
+        "R73-V3-M02",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-SOURCE_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current source eligibility cannot be inferred from open access or OGL. GOV.UK general OGL wording and third-party exception preserved; council/programme rights not verified. Public procurement/award instrument search and candidate Plymouth public pages returned HTTP403 for exact originals; do not assert award, precise service terms, supplier role or technical outcome there. Programme-overview government original also has a retained URL match (prior R85); do not recapture or treat prior candidate as eligible. Collect authorized contract records independently; no reconstructed clauses or raw restricted content. Cross-strand Future RAN case-study clean URL raw bytes differed (two exact capture digests in detailed manifest), though normalized main text matches. Retain related contextual research under revision-stability HOLD; no atomic group uses this original. Independent immutable revision and source rights review required.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML main text and original capture bytes; cross-strand SHA reconciliation in detailed source manifest"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-COMPLETENESS_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Full UK combined operator perimeter, current legal contracting parties/novations, actual attributable revenue/margin/cost/ARPU and comparable interim plus three annual periods, end-user signed contract/renewal dates and supplier payment/benefits, current inventory, staff, service acceptance, outcome baselines and risk assurance unresolved. Keep pre-merger Vodafone Limited, Vodafone UK brand, VodafoneThree consolidated subject and wider joint ownership/financial disclosures separate. No actual assessment readback, no trusted current certificate and no automatic Source or canonical binding. Independent admission, model, served and certification remain open.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Review Harwell executed award/acceptance and current supplier/legal entity plus customer-side outturn/renewal and tenant uptake where authorized; verify Ford/VivaCity actual contract endpoints and revised grant/partner-count basis; seek Flex-5G closure report/role matrix and reproducible performance baselines via exact original and Source review. Obtain current operator legal and reporting-period controls; assess actual UK interim and three comparable annual periods without mixing merger scopes, group revenue or partner activity. Keep all exact-source/claim, novelty, binding, model and native QA stages independent; no inferred scores or release.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[19]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F10",
+        "R73-V3-F13",
+        "R73-V3-F14",
+        "R73-V3-F15",
+        "R73-V3-F16",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F24",
+        "R73-V3-F31",
+        "R73-V3-M03",
+        "R73-V3-M04",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M19",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P03",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-METRO-HISTORY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Ofcom’s updated 2025-03-14 public decision summary for CityFibre Metro Networks Limited reports consultation opened 2011-11-03, closed 2011-12-05, no representations, and inclusion in the register from at least 2012-01-17. It also says an audit could not locate the original direction; it therefore made a forward-looking direction to clarify legal powers. This is a specific regulator record-history issue, not a finding of unlawful operation, historical invalidity or noncompliance. Prior DOT11-CF-11 performance bond and R91 Metro registrant/streetworks claims remain distinct. Signed direction PDF routed via query-bearing link remains HOLD.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-METRO",
+          "location": "Published/closed/updated and 3 substantive paragraphs"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F24",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-REGISTER",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Regulator register last updated 2026-12-15 lists separately CityFibre Metro Networks Limited, Connect InfraCo Limited and Fibrenation Limited. The name-based directional index revised same day lists the named decisions under 2011, 2022 and 2019 respectively. Listing demonstrates the named Code operator roles, not that every related group entity has the same powers. Distinguish date of proposal/index categorisation from direction effective date and subsequent transfer/ownership. No absence/winding-up or exhaustive group grant population inferred.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "Published/last updated; C rows Metro and Connect InfraCo; F row Fibrenation Limited"
+        },
+        {
+          "source_id": "R109-CF-S-DIRECTIONS",
+          "location": "2011 Metro, 2019 FibreNation and 2022 Connect InfraCo decision-index entries"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-M08",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-CONNECT-HISTORY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Ofcom’s Connect InfraCo page reports a proposal on 2022-07-22 and consultation closed 2022-08-22; it labels the consultation closed with statement published and lists a final-direction document. The 2026-12-15 register names this operator. Prior DOT11-CF-20 and R55-CITY-06 already capture the 2025 acquisition and accounting, so no recapture of consideration/coverage. This is distinct pre-acquisition regulatory history, not a transfer of all legal powers to CityFibre group. Page gives a 2023-10-04 file-list date, not the legal date of direction. Exact signed direction terms held.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-CONNECT",
+          "location": "Heading, consultation dates/status and final direction document title"
+        },
+        {
+          "source_id": "R109-CF-S-DIRECTIONS",
+          "location": "2022 Connect InfraCo entry"
+        },
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "C: Connect InfraCo Limited"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F24",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-P07",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-CONNECT-IDENTITY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Connect InfraCo Limited is displayed as active private company 12859450, incorporated 2020-09-04, last accounts made up 2025-03-31, confirmation statement 2026-09-03. It has self-reported registered SIC 62090 (other IT service activities). This differs from the operator role evidenced by Ofcom and retained CFIH consolidation classification as network provision; do not infer that the filing SIC fully represents its economic activity, actual FTTP revenue or classification. Next accounts due 2027-03-31 in current snapshot; no FY26 accounts read. Earlier exact Connect corporate PSC pair RP-3b7c30c354daf76d9e94ff already held/candidate; not re-fetched or promoted.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-CONNECTCO",
+          "location": "Company number/status/type, incorporated on, accounts, confirmation statement and SIC"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F06",
+        "R55-CITY-F24",
+        "R55-CITY-P01",
+        "R55-CITY-M01",
+        "R55-CITY-M08",
+        "R55-CITY-M09"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-FIBRE-IDENTITY",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "FibreNation Ltd 11441177 displayed active private company, incorporated 2018-06-29, last accounts made up 2025-12-31, last statement dated 2026-06-28 and registered SIC 61900. Previous name Acorn Telecom Limited from 2018-06-29 to 2018-11-01. This ties the current register name to the pre-acquisition legal registrant candidate separately from consolidated FY25 statements and R11 performance bond. Same-name official listings support candidate identity reconciliation; not proof of actual usage or separate network footprint.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-FIBRECO",
+          "location": "Company number, status, incorporated on, accounts, confirmation statement, SIC, prior name"
+        },
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "F: Fibrenation Limited"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F24",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-M01",
+        "R55-CITY-M08",
+        "R55-CITY-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-FIBRE-CONTROL",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Corporate PSC record for FibreNation displays CityFibre Infrastructure Holdings Ltd (08772997) active, notified 2020-03-27, share and vote threshold at least 75% and director appointment/removal right; prior TalkTalk Communications Ltd corporate PSC notified 2018-06-29 and ceased 2020-03-27. This is distinct dated control-transition and threshold evidence, not legal exact 100% proof or ultimate owners. R49-CITY-07 FY25 consolidated 100% holdings remains separately retained candidate; different scope and classification, no forced reconciliation.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-FIBREPSC",
+          "location": "Active CFIH corporate PSC, registration 08772997, notified date and nature of control; ceased TalkTalk corporate PSC"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F22",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P07",
+        "R55-CITY-M01",
+        "R55-CITY-M08",
+        "R55-CITY-M19"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-CODE-FRAMEWORK",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Ofcom’s 2024-06-27 guide describes the operator framework under Schedule 3A Communications Act 2003: qualified rights facilitating installation/maintenance of networks, accompanying conditions/restrictions under section 109, and section 110 enforcement. A statutory route is distinct from conferred rights in a specific agreement and commercial use of that route. This links the legal-operator role to a regulated capability/restriction, not certification of compliance, actual land use, permissions, or blanket powers.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-CODE",
+          "location": "Operator rights, obligations and Ofcom enforcement sections"
+        },
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "C and F named legal operators"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F10",
+        "R55-CITY-F11",
+        "R55-CITY-F17",
+        "R55-CITY-F21",
+        "R55-CITY-F24",
+        "R55-CITY-P05",
+        "R55-CITY-M03",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-UTILITY-A",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "National Grid Electricity Transmission plc’s Norwich to Tilbury examination submission (Issue A, Deadline 1, 2026-02-26) identifies CityFibre as a utility stakeholder and seeks engagement to verify potential asset/rights interactions and mitigation. 2026-02-02 positions record NGET’s preliminary assessment and request for CityFibre feedback; no agreed matter is populated, and signatures are blank. Document is draft despite boilerplate about agreement. No customer, supplier, actual affected assets, contract award, agreement or impact stated. Retain exact historical submission only.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-NGETA",
+          "location": "EN020027 Issue A, printed pp1–3 §§1–6.1; pp4–6 §§6.2–7"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-UTILITY-B",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "NGET’s tracked Issue B submitted 2026-05-12 at Deadline 4 adds an explicit unresolved-issues summary for interface verification, mitigation and land/rights. It anticipated resolution likely by Deadline 7, not proof of resolution. NGET’s updated position (tracked to 2026-04-13) did not anticipate direct interference, but required CityFibre confirmation and potential mitigation discussion; no agreed item shown and signatures still blank. Later examination result, precise legal endpoint, actual impact, agreed protection/costs/liability and outcomes remain unknown. Do not read tracked boilerplate as concluded agreement or publish infrastructure location details.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "Revision history; printed pp1–2 §3; printed pp4–6 table rows 7.1–7.3; p7 signature blocks"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-BDUK-QUALIFIED",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "BDUK’s October 2024 list names CityFibre Ltd an appointed supplier in the dynamic purchasing system used to procure local Project Gigabit subsidy contracts. The stated consequence is qualification to bid, not bid made, executed contract, ongoing eligibility, contract value or current buying intent. Keep separate from prior BDUK programme award and rollout claims, exact legal ID and current approved supplier list held.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-BDUK",
+          "location": "List introduction about DPS route and supplier qualifications; Appointed suppliers list October 2024: CityFibre Ltd"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F26",
+        "R55-CITY-F31",
+        "R55-CITY-P03",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M02",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-LEGAL-SCOPE",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Candidate legal role model: named operator → regulatory direction/register → applicable capability/conditions; group/PSC/consolidation remains separate from actual service flows and licence terms. Distinct self-reported SIC and functional telecom network activity are not contradictory by themselves. An audit gap in the regulator’s historic record does not imply actual breach. Preserve register snapshots and currentness independently.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-METRO",
+          "location": "Decision history for named applicant"
+        },
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "C/F rows"
+        },
+        {
+          "source_id": "R109-CF-S-FIBREPSC",
+          "location": "Corporate PSC notices"
+        },
+        {
+          "source_id": "R109-CF-S-CONNECTCO",
+          "location": "Registered SIC"
+        },
+        {
+          "source_id": "R109-CF-S-CODE",
+          "location": "General rights and obligations"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F03",
+        "R55-CITY-F10",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-P07",
+        "R55-CITY-M01",
+        "R55-CITY-M03",
+        "R55-CITY-M08",
+        "R55-CITY-M13",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-UTILITY-PRESSURE",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Candidate inter-utility mechanism: coordination with a proposed transmission infrastructure project may require verification of potentially affected telecom infrastructure and agreed mitigations. This remains a conditional dependency/uncertainty, not evidenced disruption, expense, strategy outcome, strength/weakness score or PESTLE/SWOT force. Named NGET is project interface stakeholder, not a proven CityFibre supplier/customer.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-NGETA",
+          "location": "§4 stakeholder interests and discussion rows"
+        },
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "§3 and rows 7.1–7.3"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F17",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F23",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P07",
+        "R55-CITY-M04",
+        "R55-CITY-M06",
+        "R55-CITY-M13",
+        "R55-CITY-M14",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-DIRECTIONS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Underlying signed final direction texts and grant dates/scope (including Metro forward-looking direction, FibreNation and Connect InfraCo) are not captured at clean non-held exact revisions. Query-bearing linked directions remain unrequested. Need independent Source rights, law/currentness and document binding before any legal-specific claims; no grant inference based on missing historical documents or index years. No live assessment/certificate readback.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-METRO",
+          "location": "Direction listing"
+        },
+        {
+          "source_id": "R109-CF-S-CONNECT",
+          "location": "Final direction listing"
+        },
+        {
+          "source_id": "R109-CF-S-DIRECTIONS",
+          "location": "Decision index"
+        },
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "Named operator rows"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F24",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-UTILITY",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Need later exact clean original signed agreement or examination disposition, legal party, actual risk/mitigation, liability/cost arrangements, responsibility and implementation outcomes. Tracked unsigned draft cannot support concluded relationship, spend, operational impact or confirmed dependency. No location-specific asset material recorded.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "Unresolved rows and signatures"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M04",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-PROCUREMENT",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Need dated current BDUK supplier eligibility, actual bid/award and signed scope where evidenced. Separate held Find-a-Tender route 061071-2025 returned HTTP 403 during discovery; no alternative endpoint/retry or contents used. Existing procurement gap remains not N/A; no supplier intention invented.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-BDUK",
+          "location": "October 2024 list qualification paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F26",
+        "R55-CITY-F31",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-ACTUALS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Live register dates are not annual or interim financial results; no canonical closed actual metrics in this bounded legal/role mission. Preserve prior latest applicable interim and three comparable annual periods gap, CFIH/operating/registrant accounting and earlier held Source lifecycle. Underlying signed accounts, instruments and query-bearing ONS remain held/not requested. Missing evidence is not N/A. No eligibility or certificate readback.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-CONNECTCO",
+          "location": "Accounts and confirmation statement metadata"
+        },
+        {
+          "source_id": "R109-CF-S-FIBRECO",
+          "location": "Accounts and confirmation statement metadata"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F09",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F15",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-PRESENT",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "Proposed Landscape legal-role diagram separates CityFibre group candidate, named Code operators, dates and corporate-PSC edges. Inside role/status panel illustrates statutory authority vs procurement qualification vs NGET draft utility interface, with dates, source drill-through and unresolved markers. Forces may show the conditional utility mechanism only with caveats and independent acceptance. No quantitative graph for non-comparable legal/registry facts, no network map or actual approval/compliance colour. No rendered change.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "Named operators"
+        },
+        {
+          "source_id": "R109-CF-S-METRO",
+          "location": "Audit/clarifying decision"
+        },
+        {
+          "source_id": "R109-CF-S-FIBREPSC",
+          "location": "Control notifications"
+        },
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "Unresolved-issues summary and signatures"
+        },
+        {
+          "source_id": "R109-CF-S-BDUK",
+          "location": "DPS supplier list"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F19",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M08",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-INDUSTRY",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "P6.1/P6.2 handoff: role populations include infrastructure operation under Code, wholesale network, retail access (not assumed for every operator), public programme procurement-qualified supplier, legal group ownership and cross-utility stakeholder. Named operators do not measure all enterprise census, GVA or UK market shares; statutory SIC differs from operating role, separation prevents double counting acquisition, legal group, project funding and actual production. No industry statistical partition estimate; no ONS workbook use or implementation mutation.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "Code operators C/F"
+        },
+        {
+          "source_id": "R109-CF-S-CONNECTCO",
+          "location": "SIC 62090"
+        },
+        {
+          "source_id": "R109-CF-S-FIBRECO",
+          "location": "SIC 61900"
+        },
+        {
+          "source_id": "R109-CF-S-BDUK",
+          "location": "Procurement eligibility"
+        },
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "Project stakeholder interfaces"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F03",
+        "R55-CITY-F08",
+        "R55-CITY-F24",
+        "R55-CITY-F25",
+        "R55-CITY-F29",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P03",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-M02",
+        "R55-CITY-M08",
+        "R55-CITY-M09",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Independent reviewer to validate current permissions and exact original legal entity and lifecycle, confirm canonical bindings without widening group perimeter, compare retained R11/R49/R55/R91/R97/R103 candidates, review current direction terms and actual legal/contract/performance evidence. Obtain current annual and interim comparables, leadership, supplier/customer responsibilities, technology and resilience as still applicable. Review rights and purpose/audience, source/admission, model, served and current independent certification separately. No update to production, model or publication.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "Named operators"
+        },
+        {
+          "source_id": "R109-CF-S-METRO",
+          "location": "Clarifying decision"
+        },
+        {
+          "source_id": "R109-CF-S-FIBREPSC",
+          "location": "Corporate PSC control"
+        },
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "Unsigned tracked draft"
+        },
+        {
+          "source_id": "R109-CF-S-BDUK",
+          "location": "October 2024 supplier list"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F06",
+        "R55-CITY-F08",
+        "R55-CITY-F10",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-F24",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-F31",
+        "R55-CITY-P01",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M02",
+        "R55-CITY-M03",
+        "R55-CITY-M04",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-PROGRAMME-PERIMETER",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "DSIT describes a time-limited UK network-R&D intervention to diversify radio-access supply, accelerate interface interoperability and help de-risk operator adoption. The updated 1 April 2026 account says the programme ran until March 2026; the 12 September 2024 evaluation then expected March 2025. The 2020 strategy goal is diversification for resilience/security/competition, not a statutory procurement mandate. Programme scope includes component makers, software/compute vendors, integrators, universities, operator and infrastructure/service partners, public R&D funder, neutral testing facilities and certain international R&D. No claim of full global supply chain, actual industrial GVA or current mandatory network architecture.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[0]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "About the fund; Accelerating maturity; International outreach"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary; introduction"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-15",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-AWARD-COHORT",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "On 14 September 2023 government announced grants for 19 successful ONE projects. The dated 9 May 2025 awards register still lists 19 named projects, while the 1 April 2026 case-study page lists 20 project headings including MarK, absent from the 2025 list. MarK is described as ONE-funded and reports that some trials did not progress. Do not treat 19 as the closed cohort or the 20 narrative entries as a revised award count without the authoritative cohort reconciliation. Scope of historical fact group is deliberately limited to 14 September announcement.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[1]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "Opening award announcement and Notes to editors"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "19 project H2 headings and Funding amount / Dates blocks"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "Intro and 20 H3 project cases incl MarK"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ]
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-ONE-GRANT-RECONCILIATION",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Separate amount bases: initial guidance describes an offer up to £80m; 14 September 2023 announcement headline is £88m; sum of the 19 displayed funding amounts in revised 9 May 2025 project schedule is £91.8855846m (simple arithmetic on published figures, one rounded £2.26m input, not precision to pence); April 2026 case study describes approximately £80.5m award funding and contains different project cohort. No confirmed revisions, match-funding treatment or disbursement values. Do not overwrite a historical amount or assume the difference is underspend, loss, private contribution or grant clawback; seek original award and final audited accounts/adjustment bridge. Avoid additive GVA or enterprise revenue attribution.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[2]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Accelerating maturity / ONE up-to offer"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "£88 million headline and Notes to editors"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "All 19 H2 headings, each Funding amount block: MoDE to Sunderland; ECO-TAP printed £2.26 million"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "Intro; DSIT funding amount blocks; MarK case"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ]
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-FRANC-SELECTION-CHANGE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "2024 initial evaluator reports 15 projects selected, with 60 project-change requests across 14 projects observed in the 2023 evaluation. October 2022 award-page update explicitly removed Scalable Optical Fronthaul for 5G OpenRAN from programme. Revised award list has 14 headings; 2026 close account says 14 applicants funded and all 14 concluded. Selected vs retained/funded vs concluded populations differ and date bases are not exact day-level for historic award event; no new closed count forced. Conclusion does not independently certify project success. Track removal lifecycle, not a supplier withdrawal or current insolvency; reconcile event dates and membership with programme management.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[3]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "Updates to this page, 13 October 2022; list of 14 H2 project entries"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Table 2.1 FRANC, 15 selected and 60 change requests across 14 projects"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "Opening case-study account: 14 successful applicants and all 14 projects now concluded"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-FRANC-FUNDING",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Sum of 14 listed revised 2022 displayed project funding amounts is £36.383342m, arithmetic only, not published programme total. Government summary describes £36m awarded and case study describes roughly £36m DSIT and roughly £36m private match. Project-level numbers vary by revision, e.g. Proteus award list £3.718751m vs April 2026 case around £3.3m. Exact cash disbursement, permitted cost shares, private funding actuals and timing remain unknown. No double count or difference inferred as grant recovery; no additive amount alongside overlapping overall programme. No new atomic metric.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[4]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "All 14 H2 project sections, Funding blocks; October 2022 revision"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "FRANC competition description, award funding"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "Opening account: government and private funding; project case terms"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-PROGRAMME-BOUNDARY-ECONOMICS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "The £250m R&D fund description and 2024 evaluation £295.5m capital programme (with additional £27m resource budget in footnote) differ by scope/date and must not be added. The evaluator also lists £50m plus £249.5m capital announcements, which sum £299.5m rather than stated £295.5m; no automatic correction. Actual funding authorisation, cumulative disbursement, partner-funded costs and scope bridge require original Treasury/department accounts and fund records. Neither announcement nor capital budget is annual economic output/GVA.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "About the fund, £250 million description; SONIC commitment"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary, £295.5 million and 11 interventions; notes on capital/resource budgets"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "Notes to editors on £250 million strategy"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-TESTING-AND-ASSURANCE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "UKTIN formed in 2022 as an industry-academia-government connector. SONIC Labs, established 2021, is reported jointly operated by Digital Catapult/Ofcom as neutral multi-vendor testing and interoperability facility; 2023 evaluation counted three operating indoor/lab environments, 19 vendors across four cohorts for SONIC-2 and outdoor testing planned, not all sites completed. UK Telecoms Lab opened in 2023 in Solihull, operated by National Physical Laboratory, as independent security, resilience and interoperability test capacity. NeutrORAN in partnership with NEC tested rural shared infrastructure at Cefn Du and Menai Science Park in North Wales. None proves supplier purchase volumes, current facilities capacity, national rollout or certification of vendor products.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[6]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Evolving innovation ecosystem: UKTIN; Developing facilities: SONIC Labs, UKTL, NeutrORAN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "§3.2.2 / Box 3.1 SONIC, executive summary evidence window"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-EVALUATION-LIMITS",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The commissioned 2024 evaluation draws on September–December 2023 evidence, 38 project lead/partner interviews, five unsuccessful bidder interviews, 36 officials, 15 industry representatives including three of four major MNOs, plus 10 of 20 surveyed vendor/integrator organisations. Technology readiness and early process evidence, not representative market sample or investment return. Early grants encountered GFA and collaboration/IP sign-off delays, technical test constraints and programme staffing turnover; some organisations worked at risk, and test facility awareness/capacity limited interaction. The report said definitive economic value-for-money and wider adoption conclusions were premature; anticipated interim 2026/27 and final 2029/30 reviews not verified as published. No causal score or prediction.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[7]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary methodology; Table 2.1; §3.2.2 and Box 3.1; conclusions and future considerations"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-05",
+        "UKTEL-10",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-RAN-HARDWARE-MECHANISM",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Different roles are evidenced in R&D rather than a sole T1 vendor: ORanGaN brought Inex Microtechnology, Custom Interconnect, Viper RF and Compound Semiconductor Applications Catapult into design, wafer fabrication, packaging and testing of radio components; Secure 5G links Lime Microsystems/Slipstream hardware with Arqit security and Catapult testing. BoB consortium Telet/cellXica/AccelerComm reported a UK-designed working small-cell platform at TRL6. AURA partners Parallel Wireless UK, BT plc and Compound Semiconductor Centre reported prototypes of two active-antenna designs, five of each fabricated/tested; around 30% power improvement is a bounded prototype comparison, not actual network-level energy consumption. Proteus developed hardware-portable software DU, demonstrated prototype in live environment. Project involvement is not commercial supply, volume production or nationwide dependency.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[8]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "ORanGaN; Secure 5G; Best of British RAN Development; Proteus; Open RAN Advanced Radio Tester"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "5G SWaP+C; Project AURA"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-CLOUD-RIC-AND-CORE",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The case studies distinguish cloud/compute infrastructure, DU and hardware acceleration, RAN Intelligent Controller, test and private/public interconnection. In early carrier-grade platform Microsoft UK/Intel/Capgemini/Edinburgh partners demonstrated Linux/Kubernetes far-edge orchestration with cyber and telemetry functions. ARI-5G names TIP as lead, Accelleran RIC platform, Amdocs/VIAVI use-case applications, Attocore 5G core and BT test facility. Later ARIANE tested multi-vendor RIC application interaction and security interfaces; PerceptRAN (Metaswitch, Edinburgh, Capgemini) reported RIC/AI platform, cloud emulation and testbed. Dorset DONE lab-to-live environment tested Arm-based and other compute combinations; partner lists change by award vs case. Role-based cross-industry dependencies, not a commercial contract map or dependency prevalence.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[9]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "Towards AI Powered and Secure Carrier-Grade Open RAN Platform; ARI-5G; UK 5G DU-Volution; 5G DRIVE"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "ARIANE; PerceptRAN; ECO-TAP; DONE"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-VERTICAL-DEMAND-INTERFACES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "Demand/use-case interfaces: MoDE consortium VMO2, Mavenir, VMware and Surrey used temporary Twickenham system for live match traffic; this is a test beside existing service, not permanent deployment or unique subscriber volume. ONE4HDD DTG/Ateme/VMO2/Imaginary Pictures/Surrey trialled portable cell, satellite backhaul and multicast at UK events; over 10,000 attendees is venue population, not network customer count. BEACH Dense Air and West Sussex Council tested shared 4G/5G small-cell deployment on public assets; CORE Cambridge deployment connected local-authority street assets, fibre and cloud core. FoFORAN AMRC/BAE Systems/aql/Safenetics/Dassault/Productive Machines tested factory connectivity, robotics, data and machining use cases. 5G DRIVE lab/live work interlinked private/public systems using SEPP/N32 and reported 30 rural radio units. These are scoped project and demonstration relationships, not named paying customers/contracts or market share.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[10]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "5G MoDE; 5G ONE4HDD; BEACH; CORE; FoFORAN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "5G DRIVE"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-NEUTRAL-HOST-AND-RESEARCH-ROLES",
+      "classification": "reported fact",
+      "kind": "fact_requiring_other_route",
+      "text": "The ONE WORD consortium included Telet, Neutral Host Networks CIC, IQ Mobile, Radisys UK, cellXica, Virtuser, Antevia, regional councils and Lancaster University; controlled multi-vendor end-to-end prototype, not a national wholesale service. Sunderland prototype combined venue/public authority, Boldyn and software infrastructure; MarK reported working prototypes even though some demonstrations did not proceed. Future network research winner list identifies Bristol REASON (including major equipment vendors, BT, BBC and SMEs), Surrey TUDOR (terrestrial and airborne/satellite research including OneWeb and NPL) and York/Sheffield YO-RAN (including AQL, Cellnex, Radio Design and Slipstream). These FONRC winner-stage plans are distinct from actual trial outputs. Distinguish regional neutral-host roles, equipment suppliers, hosted services, academia, venues and asset holders; no presumed existing canonical entities.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[11]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "ONE WORD; ON-SIDE; REACH; Sunderland; MarK"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FONRC",
+          "location": "REASON / TUDOR / YO-RAN; partners and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "FONRC winners; NeutrORAN"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-PARTNER-AND-COHORT-CONFLICTS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact partner perimeter changes across lifecycle. DU-Volution case reports ADVA merged with Adtran early 2023, CommAgility left early 2023, Parallel Wireless joined mid-2023; retain historical identities and separate current corporate/legal binding. ECORAN 2022 winners page lists University of Leeds and Ultracell but 2026 case page lists King’s College London and Ultracell; resolve via grant agreement/final report, not assume transfer. DONE award list includes Vodafone and Illuminate not on case list. BEACH award/case partner lists differ; ARIANE 2025 lists non-funded Adtran while case list omits it. ONE 20 narrative entries vs 19 award listing remain explicit unresolved membership. Do not treat non-funded participants as grant recipients or absent participant as withdrawal without original state.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "UK 5G DU-Volution; ECORAN partner names; award revision notes"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "DU-Volution; ECORAN project case and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "DONE, BEACH and ARIANE funding and partner list; 19 headings"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "DONE, BEACH, ARIANE and added MarK; 20 headings"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-FUNDING-AND-ROLE-SCHEDULE",
+      "classification": "industry_aggregation",
+      "kind": "industry_aggregation",
+      "text": "P6.1/P6.2 non-additive role/dependency partition: (1) telecom operators and shared/neutral-host operators; (2) signal hardware and radio components; (3) software DU/RIC/core, compute, cloud and cyber; (4) test/integration/assurance; (5) research/standards coordination; (6) property/assets and venue/manufacturing/private network users; (7) public strategic funding/regulatory oversight. Role evidence occurs at consortium and prototype layers, not mutually exclusive legal enterprises, market-share positions, supply contracts or SIC establishments. Semiconductor manufacture and cloud/IT/software can lie in Technology rather than Telecommunications SIC; council assets and venue operators belong to other industries. UK R&D grant transfer is not additive to supplier/recipient output nor GVA. No automatic official industry renaming, workbook access or production partition.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Programme goals and interventions; UKTIN / SONIC / UKTL"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "MoDE, BEACH, CORE, FoFORAN, ONE WORD and AURA"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "ORanGaN, ARI-5G, 5G DRIVE, Proteus"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FONRC",
+          "location": "REASON / TUDOR / YO-RAN partners"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-18",
+        "UKTEL-20",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-OUTCOME-CURRENTNESS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Demonstrator metrics are not whole sector KPIs: threshold, approximate energy/latency/availability and pilot traffic, emergency call lower bounds, TRL readiness measures and uncertain revisions retained as contextual only. No independently reviewed actual mass adoption, geographic/cost/quality comparator, lifetime operating costs, commercial repeatability, distinct supplier market-share or operator actual dependency shares; no full 3 annual plus latest interim uniform national financial series captured in this mission. Need latest official market data and intervention-specific audited outcome/accounting series, original project closure reports and independent current assessment. No non-applicability assumed.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Impact and economic evaluation limitations"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "AURA, SCONDA, REACH, MarK"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "BoB, 5G DRIVE, ORanGaN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Programme concluded March 2026"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-10",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-PRESENTATION",
+      "classification": "presentation proposal",
+      "kind": "presentation",
+      "text": "After independent acceptance, Landscape: explicit award-event marker (19 projects, Sep 2023) and separate project lifecycle paths for grant/partner/test/case/market uptake, no falsely quantitative Sankey or stitched curve. Inside: role-layer map from components through DU/RIC/core, integration/test, operator and venue/private networks. Use icons/lines labelled consortium/testing relationship; no signed contracts/implied suppliers. Forces: dated 2020 strategy, 2023 interim evaluation evidence, 2024 publication and 2026 closure context; show actual and ambition separately, no score or forecasts. Drill down to original revision, project section, actual vs proposed outcome, funding-basis and population conflicts. No native graphic or view served by this research.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Intervention roles"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "19 award cohort"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "Award list and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "20 case entries, project outcomes"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Box 3.1 and methodology limitations"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ]
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-INFERENCE",
+      "classification": "analysis",
+      "kind": "analysis",
+      "text": "Independent-testable inference: moving from integrated RAN hardware/software to multi-vendor components may expand choice but shifts integration, interoperability, system-security, testing and support/accountability burdens. Available evidence documents technical capability and test-environment frictions, not causal competitive effects. Investigate total cost of ownership, failure/incident responsibility, procurement terms, deployment lead times, performance benchmarks and real operator supplier shares before a model or PESTLE/Five Forces judgement.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[16]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Process and impact evaluation; Box 3.1"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "ARI-5G/DU and hardware role evidence"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "ARIANE, DONE and ONE WORD outcomes"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-HELD-EVIDENCE-AND-NEXT",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Source-owner/currentness/rights, independent theme-level novelty, exact canonical role/enterprise and industry scope binding, actual funding/contract/lifecycle and comparative statistics, official classification partition, analytical evidence and native readback all remain open. The prior query-bearing ONS workbook remains held; an exploratory alternative VAT ODS showed linked external content, not followed/replayed or used, and not the named ONS workbook. No new Source alias or fact from that exploratory ODS. No current accepted independent certification/assessment readback. No research-raised certificate or promotion; obtain original approved Source operation/purpose/audience and accepted reviewer readbacks for each stage. Cross-strand Future RAN case-study clean URL raw bytes differed (two exact capture digests in detailed manifest), though normalized main text matches. Retain related contextual research under revision-stability HOLD; no atomic group uses this original. Independent immutable revision and source rights review required.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "HTML main text and original capture bytes; cross-strand SHA reconciliation in detailed source manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-NEXT",
+      "classification": "recommendation",
+      "kind": "recommendation",
+      "text": "Next independent researcher: reconcile 15 selected vs 14 revised FRANC grants and 19 ONE original award vs 20 named 2026 cases using exact grant programme ledger and dates; reconcile 2022/25 award amounts vs 2026 reported grant values and audited payments; obtain unresolved technology test metrics/reporting bases and current supplier/customer/contract lifecycle evidence; locate published interim/final independent evaluation and actual market penetration/competition series with complete denominator and periods; validate three annual plus current interim industry economics separately, approved role population, legal identity and SIC overlap; retain earlier USO and other gaps unchanged. Independent Source, canonical, model, served and certification reviews remain separate.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": [
+        "R109-UKTEL-F-ONE-AWARDED-20230914"
+      ]
+    }
+  ],
+  "hold_exception_pointers": [
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-SOURCE_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Current source eligibility cannot be inferred from open access or OGL. GOV.UK general OGL wording and third-party exception preserved; council/programme rights not verified. Public procurement/award instrument search and candidate Plymouth public pages returned HTTP403 for exact originals; do not assert award, precise service terms, supplier role or technical outcome there. Programme-overview government original also has a retained URL match (prior R85); do not recapture or treat prior candidate as eligible. Collect authorized contract records independently; no reconstructed clauses or raw restricted content. Cross-strand Future RAN case-study clean URL raw bytes differed (two exact capture digests in detailed manifest), though normalized main text matches. Retain related contextual research under revision-stability HOLD; no atomic group uses this original. Independent immutable revision and source rights review required.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-V3-S-FLEX",
+          "location": "HTML main text and original capture bytes; cross-strand SHA reconciliation in detailed source manifest"
+        }
+      ],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F08",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F20",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M04",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P04",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "V3",
+      "id": "R109-V3-C-COMPLETENESS_HOLD",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Full UK combined operator perimeter, current legal contracting parties/novations, actual attributable revenue/margin/cost/ARPU and comparable interim plus three annual periods, end-user signed contract/renewal dates and supplier payment/benefits, current inventory, staff, service acceptance, outcome baselines and risk assurance unresolved. Keep pre-merger Vodafone Limited, Vodafone UK brand, VodafoneThree consolidated subject and wider joint ownership/financial disclosures separate. No actual assessment readback, no trusted current certificate and no automatic Source or canonical binding. Independent admission, model, served and certification remain open.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+        "json_pointer": "$.context_items[18]"
+      },
+      "source_refs": [],
+      "requirement_ids": [
+        "R73-V3-F01",
+        "R73-V3-F02",
+        "R73-V3-F05",
+        "R73-V3-F06",
+        "R73-V3-F08",
+        "R73-V3-F13",
+        "R73-V3-F17",
+        "R73-V3-F18",
+        "R73-V3-F19",
+        "R73-V3-F21",
+        "R73-V3-F22",
+        "R73-V3-F31",
+        "R73-V3-M05",
+        "R73-V3-M09",
+        "R73-V3-M13",
+        "R73-V3-M20",
+        "R73-V3-P01",
+        "R73-V3-P02",
+        "R73-V3-P05",
+        "R73-V3-P06",
+        "R73-V3-P07"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-DIRECTIONS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Underlying signed final direction texts and grant dates/scope (including Metro forward-looking direction, FibreNation and Connect InfraCo) are not captured at clean non-held exact revisions. Query-bearing linked directions remain unrequested. Need independent Source rights, law/currentness and document binding before any legal-specific claims; no grant inference based on missing historical documents or index years. No live assessment/certificate readback.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-METRO",
+          "location": "Direction listing"
+        },
+        {
+          "source_id": "R109-CF-S-CONNECT",
+          "location": "Final direction listing"
+        },
+        {
+          "source_id": "R109-CF-S-DIRECTIONS",
+          "location": "Decision index"
+        },
+        {
+          "source_id": "R109-CF-S-REGISTER",
+          "location": "Named operator rows"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F01",
+        "R55-CITY-F02",
+        "R55-CITY-F24",
+        "R55-CITY-F30",
+        "R55-CITY-P01",
+        "R55-CITY-P05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-UTILITY",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Need later exact clean original signed agreement or examination disposition, legal party, actual risk/mitigation, liability/cost arrangements, responsibility and implementation outcomes. Tracked unsigned draft cannot support concluded relationship, spend, operational impact or confirmed dependency. No location-specific asset material recorded.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[13]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-NGETB",
+          "location": "Unresolved rows and signatures"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F08",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F20",
+        "R55-CITY-F21",
+        "R55-CITY-F29",
+        "R55-CITY-F30",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M04",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-PROCUREMENT",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Need dated current BDUK supplier eligibility, actual bid/award and signed scope where evidenced. Separate held Find-a-Tender route 061071-2025 returned HTTP 403 during discovery; no alternative endpoint/retry or contents used. Existing procurement gap remains not N/A; no supplier intention invented.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-BDUK",
+          "location": "October 2024 list qualification paragraph"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F04",
+        "R55-CITY-F08",
+        "R55-CITY-F19",
+        "R55-CITY-F26",
+        "R55-CITY-F31",
+        "R55-CITY-P06",
+        "R55-CITY-M01",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "CITY",
+      "id": "R109-CF-C-HELD-ACTUALS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Live register dates are not annual or interim financial results; no canonical closed actual metrics in this bounded legal/role mission. Preserve prior latest applicable interim and three comparable annual periods gap, CFIH/operating/registrant accounting and earlier held Source lifecycle. Underlying signed accounts, instruments and query-bearing ONS remain held/not requested. Missing evidence is not N/A. No eligibility or certificate readback.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+        "json_pointer": "$.context_items[15]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-CF-S-CONNECTCO",
+          "location": "Accounts and confirmation statement metadata"
+        },
+        {
+          "source_id": "R109-CF-S-FIBRECO",
+          "location": "Accounts and confirmation statement metadata"
+        }
+      ],
+      "requirement_ids": [
+        "R55-CITY-F05",
+        "R55-CITY-F06",
+        "R55-CITY-F09",
+        "R55-CITY-F13",
+        "R55-CITY-F14",
+        "R55-CITY-F15",
+        "R55-CITY-F16",
+        "R55-CITY-F17",
+        "R55-CITY-F18",
+        "R55-CITY-F19",
+        "R55-CITY-F21",
+        "R55-CITY-F22",
+        "R55-CITY-P02",
+        "R55-CITY-P03",
+        "R55-CITY-P04",
+        "R55-CITY-P05",
+        "R55-CITY-P06",
+        "R55-CITY-P07",
+        "R55-CITY-M05",
+        "R55-CITY-M13",
+        "R55-CITY-M19",
+        "R55-CITY-M20"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-PROGRAMME-BOUNDARY-ECONOMICS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "The £250m R&D fund description and 2024 evaluation £295.5m capital programme (with additional £27m resource budget in footnote) differ by scope/date and must not be added. The evaluator also lists £50m plus £249.5m capital announcements, which sum £299.5m rather than stated £295.5m; no automatic correction. Actual funding authorisation, cumulative disbursement, partner-funded costs and scope bridge require original Treasury/department accounts and fund records. Neither announcement nor capital budget is annual economic output/GVA.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[5]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "About the fund, £250 million description; SONIC commitment"
+        },
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Executive summary, £295.5 million and 11 interventions; notes on capital/resource budgets"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+          "location": "Notes to editors on £250 million strategy"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-09",
+        "UKTEL-16",
+        "UKTEL-19",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-PARTNER-AND-COHORT-CONFLICTS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Exact partner perimeter changes across lifecycle. DU-Volution case reports ADVA merged with Adtran early 2023, CommAgility left early 2023, Parallel Wireless joined mid-2023; retain historical identities and separate current corporate/legal binding. ECORAN 2022 winners page lists University of Leeds and Ultracell but 2026 case page lists King’s College London and Ultracell; resolve via grant agreement/final report, not assume transfer. DONE award list includes Vodafone and Illuminate not on case list. BEACH award/case partner lists differ; ARIANE 2025 lists non-funded Adtran while case list omits it. ONE 20 narrative entries vs 19 award listing remain explicit unresolved membership. Do not treat non-funded participants as grant recipients or absent participant as withdrawal without original state.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[12]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-AWARDS",
+          "location": "UK 5G DU-Volution; ECORAN partner names; award revision notes"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "DU-Volution; ECORAN project case and dates"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-AWARDS",
+          "location": "DONE, BEACH and ARIANE funding and partner list; 19 headings"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "DONE, BEACH, ARIANE and added MarK; 20 headings"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-07",
+        "UKTEL-09",
+        "UKTEL-12",
+        "UKTEL-14",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-OUTCOME-CURRENTNESS",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Demonstrator metrics are not whole sector KPIs: threshold, approximate energy/latency/availability and pilot traffic, emergency call lower bounds, TRL readiness measures and uncertain revisions retained as contextual only. No independently reviewed actual mass adoption, geographic/cost/quality comparator, lifetime operating costs, commercial repeatability, distinct supplier market-share or operator actual dependency shares; no full 3 annual plus latest interim uniform national financial series captured in this mission. Need latest official market data and intervention-specific audited outcome/accounting series, original project closure reports and independent current assessment. No non-applicability assumed.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[14]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-EVALUATION",
+          "location": "Impact and economic evaluation limitations"
+        },
+        {
+          "source_id": "R109-UKTEL-S-ONE-CASE",
+          "location": "AURA, SCONDA, REACH, MarK"
+        },
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "BoB, 5G DRIVE, ORanGaN"
+        },
+        {
+          "source_id": "R109-UKTEL-S-PROGRAMME",
+          "location": "Programme concluded March 2026"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-10",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-16",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    },
+    {
+      "strand": "UKTEL",
+      "id": "R109-UKTEL-C-HELD-EVIDENCE-AND-NEXT",
+      "classification": "exception",
+      "kind": "exception",
+      "text": "Source-owner/currentness/rights, independent theme-level novelty, exact canonical role/enterprise and industry scope binding, actual funding/contract/lifecycle and comparative statistics, official classification partition, analytical evidence and native readback all remain open. The prior query-bearing ONS workbook remains held; an exploratory alternative VAT ODS showed linked external content, not followed/replayed or used, and not the named ONS workbook. No new Source alias or fact from that exploratory ODS. No current accepted independent certification/assessment readback. No research-raised certificate or promotion; obtain original approved Source operation/purpose/audience and accepted reviewer readbacks for each stage. Cross-strand Future RAN case-study clean URL raw bytes differed (two exact capture digests in detailed manifest), though normalized main text matches. Retain related contextual research under revision-stability HOLD; no atomic group uses this original. Independent immutable revision and source rights review required.",
+      "record": {
+        "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+        "json_pointer": "$.context_items[17]"
+      },
+      "source_refs": [
+        {
+          "source_id": "R109-UKTEL-S-FRANC-CASE",
+          "location": "HTML main text and original capture bytes; cross-strand SHA reconciliation in detailed source manifest"
+        }
+      ],
+      "requirement_ids": [
+        "UKTEL-01",
+        "UKTEL-02",
+        "UKTEL-03",
+        "UKTEL-04",
+        "UKTEL-05",
+        "UKTEL-06",
+        "UKTEL-07",
+        "UKTEL-08",
+        "UKTEL-09",
+        "UKTEL-10",
+        "UKTEL-11",
+        "UKTEL-12",
+        "UKTEL-13",
+        "UKTEL-14",
+        "UKTEL-15",
+        "UKTEL-16",
+        "UKTEL-17",
+        "UKTEL-18",
+        "UKTEL-19",
+        "UKTEL-20",
+        "UKTEL-21",
+        "UKTEL-22",
+        "UKTEL-23",
+        "UKTEL-24"
+      ],
+      "group_ids": []
+    }
+  ],
+  "historical_exact_metric_axis_matches": [],
+  "deduplication": "Unique group, metric axes and source aliases across the run; original pair dedup with aliases preserved; historical typed exact axis matches require revalidation. Semantic novelty independent.",
+  "independent_stages": {
+    "source_admission": "open; verify independent Source owner identity, exact revision, permitted operation, purpose/audience, rights, lifecycle and withdrawal",
+    "canonical_binding": "open; independent verification against existing Twin/material scope/reporting object, not guessed IDs",
+    "independent_original_review": "open; exact original locator, values, units, period, reporting basis, conflicts, novelty and material caveats",
+    "model_acceptance": "open; independent factual and analytical reconciliation",
+    "served_coverage": "unchanged/unverified; independent native experience readback and QA",
+    "certification_review": "trusted accepted current assessment not exposed; independent certification authority, complete material requirements and proof required"
+  }
+}

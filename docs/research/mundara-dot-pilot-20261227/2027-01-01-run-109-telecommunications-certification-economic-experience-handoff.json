@@ -1,0 +1,197 @@
+{
+  "run_index": 109,
+  "wave": 7,
+  "slot_local": "2027-01-01T17:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "research_start_main": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "publication_main_verified": "587da04a984f09dc8cb8da56143728599a1c36d6",
+  "exact_expected_parent": "051265a333983d2c1dd756bad2ee8f7b04c3a4e2",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authoring_contract_pin": "225f07e34e24678ae56e9c7644655ecc4eb9b558",
+  "authority": "Research only: no Source admission, permission, canonical/model/served mutation, certification, integration, release or deployment.",
+  "P6_1": {
+    "host": "Telecommunications J61 within J; official statistical SIC perimeter distinct from cross-sector telecom ecosystem roles. VodafoneThree and CityFibre existing routes cross-sector; not new role shells. No additive UK GVA candidate. Distinguish UK activity, finance/stock, regulatory obligation and actual outcomes; no global turnover as UK GVA.",
+    "linked_industry_matrix": "2027-01-01-run-109-telecommunications-certification-industry-requirements-and-field-gap-matrix.json",
+    "enterprise_scope": {
+      "V3": "Existing VodafoneThree route; combined operation after June 2025, distinct legal reporting and distribution/service roles; operating/regulatory evidence cannot be attributed to all legal entities or UK GVA.",
+      "CITY": "Existing CityFibre route; infrastructure group, named legal entities and their own security, financing, lender/trustee and wholesale operating roles. Legal charge registration not new borrowing, outstanding balances, group revenue or current contractual performance.",
+      "UKTEL": "UK Telecommunications ecosystem and official J61 host in J, distinct network operators, wholesale networks, retail/MVNO, infrastructure and supporting ecosystem roles; no global/enterprise turnover attributed to UK GVA."
+    },
+    "held_ONS": "No change."
+  },
+  "P6_2": {
+    "existing_routes": {
+      "V3": "/mundara/uk/technology/vodafonethree",
+      "CITY": "/mundara/uk/technology/cityfibre",
+      "UKTEL": "/mundara/uk/telecommunications"
+    },
+    "native_explanation_candidates": [
+      {
+        "strand": "V3",
+        "id": "R109-V3-C-NATIVE",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Propose Landscape role-labelled cards for Ford manufacturer use-case host, TfWM transport orchestrator/VivaCity prime/Vodafone partner, Flex-5G consortium, Oxfordshire selecting buyer/Vodafone Harwell supplier vs AWTG separate rail supplier. Inside: four date-labelled lanes distinguishing planned, built/proof-of-concept, prototype tested, operational third-party capability and awarded/planned. Illustrate generic service flow data collection → edge/cloud → customer decision, not detailed network topology. Outcomes and funding in separately scoped evidence panels, not Vodafone economics chart. Forces drill-down to corroborated mechanisms/counterevidence, no score or causal claim; ensure independent native design/experience review before serving.",
+        "record": {
+          "artifact": "2027-01-01-run-109-telecommunications-certification-vodafonethree-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R109-V3-S-ANNEX",
+            "location": "HTML §§3.3–3.6,19.7–19.14,19.17–19.22"
+          },
+          {
+            "source_id": "R109-V3-S-FLEX",
+            "location": "HTML Flex-5G prototype"
+          },
+          {
+            "source_id": "R109-V3-S-HARWELL",
+            "location": "HTML opening buyer selection"
+          },
+          {
+            "source_id": "R109-V3-S-OXOUT",
+            "location": "PDF p13 §57"
+          }
+        ],
+        "requirement_ids": [
+          "R73-V3-F04",
+          "R73-V3-F08",
+          "R73-V3-F10",
+          "R73-V3-F11",
+          "R73-V3-F14",
+          "R73-V3-F18",
+          "R73-V3-F19",
+          "R73-V3-F20",
+          "R73-V3-F21",
+          "R73-V3-F24",
+          "R73-V3-F29",
+          "R73-V3-F30",
+          "R73-V3-F31",
+          "R73-V3-M02",
+          "R73-V3-M03",
+          "R73-V3-M04",
+          "R73-V3-M09",
+          "R73-V3-M19",
+          "R73-V3-M20",
+          "R73-V3-P03",
+          "R73-V3-P04",
+          "R73-V3-P06",
+          "R73-V3-P07"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "CITY",
+        "id": "R109-CF-C-PRESENT",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "Proposed Landscape legal-role diagram separates CityFibre group candidate, named Code operators, dates and corporate-PSC edges. Inside role/status panel illustrates statutory authority vs procurement qualification vs NGET draft utility interface, with dates, source drill-through and unresolved markers. Forces may show the conditional utility mechanism only with caveats and independent acceptance. No quantitative graph for non-comparable legal/registry facts, no network map or actual approval/compliance colour. No rendered change.",
+        "record": {
+          "artifact": "2027-01-01-run-109-telecommunications-certification-cityfibre-context.json",
+          "json_pointer": "$.context_items[16]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R109-CF-S-REGISTER",
+            "location": "Named operators"
+          },
+          {
+            "source_id": "R109-CF-S-METRO",
+            "location": "Audit/clarifying decision"
+          },
+          {
+            "source_id": "R109-CF-S-FIBREPSC",
+            "location": "Control notifications"
+          },
+          {
+            "source_id": "R109-CF-S-NGETB",
+            "location": "Unresolved-issues summary and signatures"
+          },
+          {
+            "source_id": "R109-CF-S-BDUK",
+            "location": "DPS supplier list"
+          }
+        ],
+        "requirement_ids": [
+          "R55-CITY-F01",
+          "R55-CITY-F02",
+          "R55-CITY-F08",
+          "R55-CITY-F10",
+          "R55-CITY-F19",
+          "R55-CITY-F24",
+          "R55-CITY-F29",
+          "R55-CITY-F30",
+          "R55-CITY-F31",
+          "R55-CITY-P01",
+          "R55-CITY-P05",
+          "R55-CITY-P06",
+          "R55-CITY-M02",
+          "R55-CITY-M03",
+          "R55-CITY-M08",
+          "R55-CITY-M13",
+          "R55-CITY-M19",
+          "R55-CITY-M20"
+        ],
+        "group_ids": []
+      },
+      {
+        "strand": "UKTEL",
+        "id": "R109-UKTEL-C-PRESENTATION",
+        "classification": "presentation proposal",
+        "kind": "presentation",
+        "text": "After independent acceptance, Landscape: explicit award-event marker (19 projects, Sep 2023) and separate project lifecycle paths for grant/partner/test/case/market uptake, no falsely quantitative Sankey or stitched curve. Inside: role-layer map from components through DU/RIC/core, integration/test, operator and venue/private networks. Use icons/lines labelled consortium/testing relationship; no signed contracts/implied suppliers. Forces: dated 2020 strategy, 2023 interim evaluation evidence, 2024 publication and 2026 closure context; show actual and ambition separately, no score or forecasts. Drill down to original revision, project section, actual vs proposed outcome, funding-basis and population conflicts. No native graphic or view served by this research.",
+        "record": {
+          "artifact": "2027-01-01-run-109-telecommunications-certification-industry-context.json",
+          "json_pointer": "$.context_items[15]"
+        },
+        "source_refs": [
+          {
+            "source_id": "R109-UKTEL-S-PROGRAMME",
+            "location": "Intervention roles"
+          },
+          {
+            "source_id": "R109-UKTEL-S-ONE-ANNOUNCEMENT",
+            "location": "19 award cohort"
+          },
+          {
+            "source_id": "R109-UKTEL-S-ONE-AWARDS",
+            "location": "Award list and dates"
+          },
+          {
+            "source_id": "R109-UKTEL-S-ONE-CASE",
+            "location": "20 case entries, project outcomes"
+          },
+          {
+            "source_id": "R109-UKTEL-S-EVALUATION",
+            "location": "Box 3.1 and methodology limitations"
+          }
+        ],
+        "requirement_ids": [
+          "UKTEL-04",
+          "UKTEL-05",
+          "UKTEL-09",
+          "UKTEL-10",
+          "UKTEL-11",
+          "UKTEL-12",
+          "UKTEL-13",
+          "UKTEL-14",
+          "UKTEL-16",
+          "UKTEL-17",
+          "UKTEL-19",
+          "UKTEL-20",
+          "UKTEL-22",
+          "UKTEL-23",
+          "UKTEL-24"
+        ],
+        "group_ids": [
+          "R109-UKTEL-F-ONE-AWARDED-20230914"
+        ]
+      }
+    ],
+    "field_matrix": "2027-01-01-run-109-telecommunications-certification-requirements-and-field-gap-matrix.json",
+    "qualification": "Candidate wording/graphic only; Human Understanding Standard, precise source drilldown, distinct period/scopes and no unsupported ranking/contract intentions."
+  },
+  "handoff_only": true
+}
