@@ -2182,6 +2182,8 @@ def run(host: str | None = None, port: int | None = None) -> None:
         run_if_armed(storage, pilot_requested=auto_status.requested)
     from cios.applications.flora.research_intelligence.source_delivery import run_if_armed as deliver_sources
     deliver_sources(storage, pilot_requested=auto_status.requested)
+    from cios.applications.flora.integration_operator_commission import run_if_armed as commission_portfolio
+    commission_portfolio(storage, pilot_requested=auto_status.requested)
     FloraWebHandler.storage_status = storage
     if not storage.get("ready"):
         print({"event": "flora_storage_unavailable", "data_root": storage.get("data_root"), "storage_mode": storage.get("storage_mode"), "error": storage.get("error"), "diagnostics": storage.get("diagnostics", {})}, flush=True)
