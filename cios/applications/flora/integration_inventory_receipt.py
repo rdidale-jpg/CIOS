@@ -183,7 +183,7 @@ def recover(packet, *, deployed_sha, keys=None, now=None):
     now=time.time() if now is None else now
     plan,pin,recipient=approval(deployed_sha,now=now)
     ctx=identity.ScheduledConfigurationContext(**packet['context'])
-    require(ctx.reviewer_sha==REVIEWER and ctx.main_sha==deployed_sha)
+    require(att.managed_event(ctx.event) and ctx.reviewer_sha==REVIEWER and ctx.main_sha==deployed_sha)
     receipt=identity.verify_identity(packet['token'],ctx,keys=keys,now=now)
     require(receipt['subject']==SUBJECT)
     # Authenticated scope is fixed by config, not by request. No request field

@@ -55,11 +55,11 @@ class Context:
 
 @dataclass(frozen=True)
 class ScheduledConfigurationContext(Context):
-    """A distinct read-only configuration audience for the scheduled workload."""
+    """A distinct read-only configuration audience for managed workloads."""
     event: str = "schedule"
 
     def validate(self):
-        att.require(self.event=="schedule" and att.hex_value(self.reviewer_sha,40)
+        att.require(self.event in att.MANAGED_EVENTS and att.hex_value(self.reviewer_sha,40)
                     and att.hex_value(self.main_sha,40)
                     and all(isinstance(x,str) and x.isascii() and x.isdigit()
                             and 0<len(x)<=24 for x in (self.run_id,self.run_attempt)))
@@ -90,6 +90,8 @@ def verify_identity(token, context, *, keys=None, now=None):
     check(set(header)<={"alg","kid","typ","x5t","x5t#S256"}
           and header.get("alg")=="RS256" and header.get("typ","JWT")=="JWT"
           and isinstance(header.get("kid"),str) and 0<len(header["kid"])<=256, "token_header")
+    if context.event==att.ON_DEMAND_EVENT:
+        check(claims.get("actor_id")==att.OWNER_ID, "operator_actor")
     expected={"iss":att.ISSUER,"aud":context.audience(),"repository":att.REPO,
               "repository_id":att.REPO_ID,"repository_owner_id":att.OWNER_ID,
               "ref":"refs/heads/main","ref_type":"branch","event_name":context.event,

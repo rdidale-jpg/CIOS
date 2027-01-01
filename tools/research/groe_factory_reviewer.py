@@ -531,6 +531,31 @@ def run(groups,rows,config,*,checkpoint,mode="dry",budget=10,window=0,read_origi
             "attempted":attempted,"authority":"independent review only; existing server decides"}
 
 
+def managed_event():
+    """Validate the actual GitHub payload; do not execute comment content.
+
+    The immutable reviewer checks the same narrow caller predicate before
+    requesting a token. The server independently checks the signed actor,
+    event, exact reviewer/commit, pins and finite existing authority.
+    """
+    event=os.environ.get("GITHUB_EVENT_NAME")
+    check(event in att.MANAGED_EVENTS)
+    if event==att.ON_DEMAND_EVENT:
+        check(os.environ.get("GITHUB_ACTOR_ID")==att.OWNER_ID)
+        with open(os.environ["GITHUB_EVENT_PATH"],"rb") as f:
+            raw=f.read(1048577)
+        check(0<len(raw)<=1048576)
+        payload=att._json(raw)
+        repo=payload["repository"]; issue=payload["issue"]; comment=payload["comment"]
+        check(payload["action"]=="created" and str(repo["id"])==att.REPO_ID
+              and repo["full_name"]==att.REPO and str(repo["owner"]["id"])==att.OWNER_ID
+              and issue["number"]==att.ON_DEMAND_ISSUE and not issue.get("pull_request")
+              and str(payload["sender"]["id"])==att.OWNER_ID
+              and str(comment["user"]["id"])==att.OWNER_ID
+              and comment["author_association"]=="OWNER" and comment["body"]==att.ON_DEMAND_COMMAND)
+    return event
+
+
 def managed_schedule_configuration(*, request_token=None, opener=None, reviewer_sha=None):
     """Exact read-only phase and public-data pin from the configured live Groe.
 
@@ -540,14 +565,14 @@ def managed_schedule_configuration(*, request_token=None, opener=None, reviewer_
     from dataclasses import asdict
     from cios.applications.flora.integration_workload_identity import ScheduledConfigurationContext
     from .groe_factory_identity import HANDSHAKE_URL
-    check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"
-          and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
+    event=managed_event()
+    check(os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
           and os.environ.get("GITHUB_REPOSITORY")==att.REPO
           and os.environ.get("GITHUB_REF")=="refs/heads/main")
     if reviewer_sha is None:
         reviewer_sha=subprocess.check_output(["git","rev-parse","HEAD"],timeout=10).decode("ascii").strip()
     ctx=ScheduledConfigurationContext(reviewer_sha,os.environ["GITHUB_SHA"],
-                       os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"])
+                       os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],event)
     token=(request_token or transport.request_token)(ctx.audience())
     body=att.canonical({"token":token,"context":asdict(ctx),"purpose":"portfolio_configuration"})
     client=opener or build_opener(att._NoRedirect())
@@ -603,7 +628,7 @@ def scheduled_configuration(raw):
 def main():
     try:
         mode=os.environ.get("LI8_MODE","dry")
-        check(mode in ("dry","proposal","deliver","scheduled"))
+        check(mode in ("dry","proposal","deliver","scheduled","on_demand"))
         checkpoint=CHECKPOINT
         origins=None
         rotation=None
@@ -617,15 +642,24 @@ def main():
             raw=PUBLIC_CONFIG.read_text(encoding="utf-8")
             public_config=json.loads(raw,object_pairs_hook=ver.unique_keys)
             check(public_config["catalogue"]["schema"]==PUBLIC_SCHEMA)
-            if mode!="scheduled":
+            if mode not in ("scheduled","on_demand"):
                 raw=json.dumps(public_config["catalogue"])
         # Only the separately reviewed scheduled reusable workflow selects
         # this mode. No schedule/push impersonation or caller branch input.
-        if mode=="scheduled":
-            check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"
+        operational_event=None
+        if mode in ("scheduled","on_demand"):
+            operational_event=managed_event()
+            check(operational_event==("schedule" if mode=="scheduled" else att.ON_DEMAND_EVENT)
                   and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
                   and os.environ.get("GITHUB_REF")=="refs/heads/main")
             mode,config,catalogue_pin=managed_schedule_configuration()
+            if operational_event==att.ON_DEMAND_EVENT and config is None:
+                # The independently armed inventory operation also returns
+                # DENIED by design. Never fall back to a legacy catalogue or
+                # perform expensive research after a denied on-demand readback.
+                print(json.dumps({"status":"managed_configuration_unavailable",
+                                  "promoted_groups":0,"canonical_mutations":0}))
+                return
             if config is not None:
                 # Prefer the independently configured live commitment even if
                 # a historical operator catalogue remains in the job config.
@@ -656,7 +690,7 @@ def main():
             return
         check(len(raw)<=2000000)
         if mode!="dry":
-            check(os.environ.get("GITHUB_EVENT_NAME")==("schedule" if rotation is not None else "workflow_dispatch")
+            check(os.environ.get("GITHUB_EVENT_NAME")==(operational_event if rotation is not None else "workflow_dispatch")
                   and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID
                   and os.environ.get("GITHUB_REF")=="refs/heads/main")
         def submit_managed(packet):

@@ -27,6 +27,11 @@ WORKFLOW_ENV = 'FLORA_LI7_REVIEW_WORKFLOW_SHA'
 SUBJECT_ENV = 'FLORA_LI7_REVIEW_SUBJECT'
 SOURCE_ENV = 'FLORA_LI7_SOURCE_AUTHORITY_SHA256'
 SCHEDULE_ENV = 'FLORA_GROE_PORTFOLIO_SCHEDULE_MODE'
+ON_DEMAND_ENV = 'FLORA_GROE_PORTFOLIO_ON_DEMAND'
+ON_DEMAND_EVENT = 'issue_comment'
+ON_DEMAND_ISSUE = 841
+ON_DEMAND_COMMAND = 'Groe operator request: execute one bounded governed cycle.'
+MANAGED_EVENTS = ('schedule', ON_DEMAND_EVENT)
 CATALOGUE_COMMIT_ENV = 'FLORA_GROE_PUBLIC_REVIEW_CATALOGUE_COMMIT'
 CATALOGUE_SHA_ENV = 'FLORA_GROE_PUBLIC_REVIEW_CATALOGUE_SHA256'
 CATALOGUE_BINDING = 'portfolio_catalogue'
@@ -71,6 +76,17 @@ def scheduled_mode():
         from . import integration_operator_commission as commission
         return commission.effective_mode(mode)
     return mode
+
+
+def on_demand_enabled():
+    value=os.getenv(ON_DEMAND_ENV,'disabled')
+    require(value in ('disabled','enabled'))
+    return value=='enabled'
+
+
+def managed_event(event):
+    # Distinct genuine GitHub event, never a fabricated schedule claim.
+    return event=='schedule' or (event==ON_DEMAND_EVENT and on_demand_enabled())
 
 
 def catalogue_pin():
@@ -173,8 +189,8 @@ class Verified:
 
     def check(self, purpose, payload):
         require(time.time() < self.expires and configured()==self.trust)
-        if self.event=='schedule':
-            require(scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled'
+        if self.event in MANAGED_EVENTS:
+            require(managed_event(self.event) and scheduled_mode()==self.scheduled_authority and self.scheduled_authority!='disabled'
                     and catalogue_pin()==self.catalogue)
         if self.local_binding_guard is not None:
             self.local_binding_guard(purpose)
@@ -204,7 +220,15 @@ def verify(token, review, queue, offer, *, keys=None, now=None):
     event=claims.get('event_name')
     scheduled='disabled'
     catalogue=None
-    if event=='schedule':
+    if event in MANAGED_EVENTS:
+        require(managed_event(event))
+        if event==ON_DEMAND_EVENT:
+            # A public comment is not authority. Accept only the signed
+            # authenticated owner/operator trigger into the exact managed
+            # commission; never the legacy manual or unpinned paths.
+            from . import integration_operator_commission as commission
+            require(claims.get('actor_id')==OWNER_ID and commission.armed()
+                    and catalogue_pin() is not None)
         scheduled=scheduled_mode()
         require('fact_lane' in review and ((scheduled=='proposal' and offer is not None)
                 or (scheduled=='deliver' and offer is None)))
