@@ -1,0 +1,421 @@
+{
+  "schema": "groe-atomic-research-handoff-v1",
+  "mission_id": "R93-UKA-industry-gap",
+  "group_links": [],
+  "context_items": [
+    {
+      "id": "R93-UKA-C-ROLE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIBROLE",
+          "location": "Who we are; Our responsibilities"
+        },
+        {
+          "source_id": "R93-UKA-S-AIBPROTOCOL",
+          "location": "Introduction; Investigations and reports; Functional accountability"
+        }
+      ],
+      "text": "AAIB is a functionally independent DfT branch whose investigation remit covers civil aircraft accidents and serious incidents in the UK, Crown Dependencies and Overseas Territories, alongside overseas assistance. Its Chief Inspector reports directly to the Secretary of State on air safety matters. The DfT protocol distinguishes accident investigation from regulation and prosecution: the AAIB makes preventive recommendations, while the CAA is the separate safety regulator. This is an enabling oversight role, not a commercial air carrier, airport, MRO provider or SIC enterprise. Exact canonical cross-sector binding remains to be reviewed; no new Twin/name shell proposed."
+    },
+    {
+      "id": "R93-UKA-C-GOV-FINANCE",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AIBPROTOCOL",
+          "location": "Governance; Finance; Administrative support"
+        }
+      ],
+      "text": "Under the 21 May 2020 published protocol, each investigation branch chief inspector is a budget holder. DfT funds expected investigation work annually; resource allocation may shift within agreed expenditure and business-plan limits as reactive priorities change. Exceptional investigation complexity can prompt a contingency funding request. Most procurement is branch-managed within government/DfT policies, with DfT procurement support as needed; DfT also provides administrative support in accommodation, HR and IT. Administrative oversight does not control investigations. No AAIB spend, procurement supplier, contract amount, value-added estimate or commercial customer inferred; obtain later applicable protocol/branch plan, actual accounting perimeter and spend before any economic binding."
+    },
+    {
+      "id": "R93-UKA-C-ORG-LEAD",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-07",
+        "UKA-09",
+        "UKA-12",
+        "UKA-19",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed p. i, Chief Inspector foreword"
+        },
+        {
+          "source_id": "R93-UKA-S-AAIBROLE",
+          "location": "Who we are"
+        }
+      ],
+      "text": "The 2025 review records Robert Balls taking over as Chief Inspector in January 2026 from Crispin Orr. The public About page describes six inspector teams, each led by a principal inspector and involving specialist operations, engineering and flight-data-recorder investigators. These are capability/leadership facts at stated dates, not headcount or workforce series; current role status and organisation chart to revalidate independently."
+    },
+    {
+      "id": "R93-UKA-C-AAIB-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB23",
+          "location": "Printed pp. i–ii, Chief Inspector foreword; p. 85, Safety Actions overview"
+        }
+      ],
+      "text": "Period 2023-01-01/2023-12-31, AAIB whole-branch civil/mixed remit: 790 occurrence notifications; 25 new field investigations; 80 new correspondence investigations; support to 48 new overseas investigations of UK interest; 40 formal safety recommendations; 99 significant proactive safety actions following investigation. Units counts of each distinct activity, not counts of unique accidents or CAT-only output. No comparable report-completion denominator captured; not addable to CAA MORs."
+    },
+    {
+      "id": "R93-UKA-C-AAIB-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB24",
+          "location": "Printed pp. i–ii, foreword; p. 04 operational statistics; p. 06 publications"
+        }
+      ],
+      "text": "Period 2024-01-01/2024-12-31, AAIB whole-branch: 762 notifications; 0 formal, 20 field, 57 correspondence and 149 record-only investigations (new activity); 53 new overseas investigations with UK interest separately supported. Published 261 reports (36 field, 65 correspondence, 160 record-only). Issued 20 safety recommendations and reported 103 significant proactive safety actions. Separately, AAIB started investigations into 32 commercial air transport events. Distinct input, start, report and safety-action cohorts, not an efficiency or closure rate; CAT event starts are a subset, not an extra whole-branch total."
+    },
+    {
+      "id": "R93-UKA-C-AAIB-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed pp. i–ii; p. 04 and 06 operational statistics/publications"
+        }
+      ],
+      "text": "Period 2025-01-01/2025-12-31, AAIB whole-branch: 783 notifications; 1 formal, 23 field, 56 correspondence and 131 record-only investigations (new activity); support to 45 new overseas investigations with UK interest. Published 198 final reports (16 field, 49 correspondence, 133 record-only). Issued 9 safety recommendations; exact 2025 proactive safety-action value held in conflict item. Separately, investigations were opened into 16 commercial air transport events. No incident severity, causal finding, trend or harm inference. Starts vs publications are different cohorts and period bases; no rate or productivity derived."
+    },
+    {
+      "id": "R93-UKA-C-ACTION-CONFLICT",
+      "kind": "exception",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-06",
+        "UKA-16",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed pp. ii, 05, 06, 75"
+        },
+        {
+          "source_id": "R93-UKA-S-AAIB25LAND",
+          "location": "Announcement, paragraph about recommendations and proactive safety actions"
+        },
+        {
+          "source_id": "R93-UKA-S-AAIB24",
+          "location": "Printed p. ii and p. 06"
+        }
+      ],
+      "text": "Hold: for 2025, AAIB original PDF foreword, publications graphic and Safety Actions overview report 96 safety actions; its p.05 time-series chart and the dated announcement instead report 97. The foreword also describes an increase versus prior year even though the 2024 PDF reports 103. Do not pick a value or direction, silently revalidate an earlier atom, chart an action trend or compute a safety-quality proxy. Both annual forewords also report exactly 69 updates on earlier recommendations and closure of 29; repetition is not treated as an error but seek dated action register before closing those atoms. Independent reviewer must obtain publisher correction/version or explicit denominator reconciliation."
+    },
+    {
+      "id": "R93-UKA-C-MOR-2023",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-MORTABLE",
+          "location": "Year / Number of MORs table; row 2023"
+        },
+        {
+          "source_id": "R93-UKA-S-MORGUIDE",
+          "location": "UK Mandatory Occurrence Reporting; Confidentiality; Requesting MOR information"
+        }
+      ],
+      "text": "Period 2023-01-01/2023-12-31: CAA public table reports 47,491 receipts of mandatory occurrence reports across the UK scheme. Report count, not a count of distinct accidents, verified events, unique incidents or commercial aviation-only occurrences. Raw occurrence information has safety-purpose restrictions; this public aggregate candidate is held from admission until independent Source-owner approval explicitly distinguishes aggregate publication rights/purpose from underlying protected information. No MOR case access requested."
+    },
+    {
+      "id": "R93-UKA-C-MOR-2024",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-MORTABLE",
+          "location": "Year / Number of MORs table; row 2024"
+        },
+        {
+          "source_id": "R93-UKA-S-MORGUIDE",
+          "location": "UK Mandatory Occurrence Reporting; Confidentiality; Requesting MOR information"
+        }
+      ],
+      "text": "Period 2024-01-01/2024-12-31: CAA public table reports 59,750 receipts of mandatory occurrence reports across the UK scheme. Report count, not a count of distinct accidents, verified events, unique incidents or commercial aviation-only occurrences. Raw occurrence information has safety-purpose restrictions; this public aggregate candidate is held from admission until independent Source-owner approval explicitly distinguishes aggregate publication rights/purpose from underlying protected information. No MOR case access requested."
+    },
+    {
+      "id": "R93-UKA-C-MOR-2025",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-MORTABLE",
+          "location": "Year / Number of MORs table; row 2025"
+        },
+        {
+          "source_id": "R93-UKA-S-MORGUIDE",
+          "location": "UK Mandatory Occurrence Reporting; Confidentiality; Requesting MOR information"
+        }
+      ],
+      "text": "Period 2025-01-01/2025-12-31: CAA public table reports 62,215 receipts of mandatory occurrence reports across the UK scheme. Report count, not a count of distinct accidents, verified events, unique incidents or commercial aviation-only occurrences. Raw occurrence information has safety-purpose restrictions; this public aggregate candidate is held from admission until independent Source-owner approval explicitly distinguishes aggregate publication rights/purpose from underlying protected information. No MOR case access requested."
+    },
+    {
+      "id": "R93-UKA-C-REPORTING-MECHANISM",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-MORGUIDE",
+          "location": "UK Mandatory Occurrence Reporting; Voluntary Occurrence Reporting; Confidentiality; How reports are made"
+        }
+      ],
+      "text": "The regulator's guidance distinguishes mandatory and voluntary occurrence reporting, with certain Annex 1 aircraft generally on the voluntary route. It describes protected reporting and common triage, analysis and occurrence-information handling. For named conditions involving UK/EASA approvals, submissions are required to both authorities; this is a potential cross-authority duplication boundary. The ECCAIRS2 web platform and compatible E5x exchange format support submission, but E5x requires CAA approval; the guidance notes a portal URL change without an effective date. No inferred operator vendor, commercial contract, software procurement or raw occurrence-data relationship; confirm legal text and current guidance independently."
+    },
+    {
+      "id": "R93-UKA-C-SAFETY-FEEDBACK",
+      "kind": "analysis",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-18",
+        "UKA-21",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed p. 75, Safety Actions overview; p. ii"
+        },
+        {
+          "source_id": "R93-UKA-S-AIBPROTOCOL",
+          "location": "Investigations and reports"
+        },
+        {
+          "source_id": "R93-UKA-S-MORGUIDE",
+          "location": "The value of occurrence reporting"
+        }
+      ],
+      "text": "Evidence-backed interpretation: separate monitoring/reporting (CAA) from independent investigations (AAIB) and operator/regulator responses. AAIB engages relevant organisations on preventive action during investigation; formal recommendations can be raised where unresolved and require formal responses. That is a safety-learning feedback mechanism, not an enforcement chain or proven causation from report counts to occurrence rates. More reporting can reflect reporting practice and scope as well as exposure; denominator and deduplicated event identity missing. No safety ranking, unsupported PESTLE score or commercial opportunity."
+    },
+    {
+      "id": "R93-UKA-C-AI-POC",
+      "kind": "fact_requiring_other_route",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-12",
+        "UKA-16",
+        "UKA-17",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed pp. 12–13, Using Artificial Intelligence to Support Accident Investigation"
+        }
+      ],
+      "text": "AAIB's 2025 review describes an isolated in-house proof-of-concept using Whisper speech recognition for protected recording transcription; a Recorded Data Inspector always reviews generated output before investigative evidence use. Early results suggest approximately 50% less time to prepare a verified transcript, contingent on recording quality, for this trial task. It also records additional workload from longer recording capacity. This is qualified proof-of-concept evidence, not audited production productivity, deployment status, model accuracy, AI supplier contract or spend. Data disclosure restrictions and human review are material process dependencies; no recording/tool operational detail or protected source material supplied."
+    },
+    {
+      "id": "R93-UKA-C-GVA-EXCLUDE",
+      "kind": "industry_aggregation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-05",
+        "UKA-07",
+        "UKA-09",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIBROLE",
+          "location": "Who we are; Our responsibilities"
+        },
+        {
+          "source_id": "R93-UKA-S-AIBPROTOCOL",
+          "location": "Introduction; Governance; Finance"
+        },
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed pp. i and 04"
+        },
+        {
+          "source_id": "R93-UKA-S-MORTABLE",
+          "location": "Description and all-report table"
+        }
+      ],
+      "text": "P6.1 research handoff: reinforce the distinction between commercial aircraft/airport operational production and the public-sector safety oversight ecosystem. AAIB role is cross-sector/public administration or enabling governance, not proof of a SIC allocation; CAA regulatory/reporting activity is likewise a role overlay. Mixed aviation jurisdiction/type counts and government funding arrangements cannot establish UK domestic output, gross value added, payroll, jobs or official SIC partitions. No addition to ONS held workbook or numerical economic mosaic. Need unheld exact official classification and independent entity/activity crosswalk, actual domestic value-added source and overlap removal."
+    },
+    {
+      "id": "R93-UKA-C-PRESENT",
+      "kind": "presentation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-04",
+        "UKA-06",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-17",
+        "UKA-22",
+        "UKA-23"
+      ],
+      "source_refs": [
+        {
+          "source_id": "R93-UKA-S-AAIB23",
+          "location": "Printed pp. i–ii"
+        },
+        {
+          "source_id": "R93-UKA-S-AAIB24",
+          "location": "Printed pp. i–ii, 04, 06"
+        },
+        {
+          "source_id": "R93-UKA-S-AAIB25",
+          "location": "Printed pp. i–ii, 04–06, 12–13, 75"
+        },
+        {
+          "source_id": "R93-UKA-S-MORTABLE",
+          "location": "Year / Number of MORs table"
+        },
+        {
+          "source_id": "R93-UKA-S-MORGUIDE",
+          "location": "Confidentiality; The value of occurrence reporting"
+        },
+        {
+          "source_id": "R93-UKA-S-AIBPROTOCOL",
+          "location": "Investigations and reports; Functional accountability"
+        }
+      ],
+      "text": "After independent admission/model/served review only: Landscape governance lane with DfT administrative funding, AAIB independent investigation, CAA safety regulation/reporting, and industry response role as explicitly labelled edges. Inside evidence drill-down: two separate panels, AAIB notifications (2023 790, 2024 762, 2025 783) and CAA MOR receipts (47,491, 59,750, 62,215 respectively), counts in distinct units and scales, with separate start vs publication rows. Never stack/add panels or label as a UK accident rate. Forces evidence note on verified preliminary AI trial & safeguards, not an inferred opportunity. Hold conflicted safety action metric from graphic; no chart or UI publication commissioned."
+    },
+    {
+      "id": "R93-UKA-C-REMAINING",
+      "kind": "recommendation",
+      "group_ids": [],
+      "requirement_ids": [
+        "UKA-01",
+        "UKA-02",
+        "UKA-03",
+        "UKA-04",
+        "UKA-05",
+        "UKA-06",
+        "UKA-07",
+        "UKA-09",
+        "UKA-11",
+        "UKA-12",
+        "UKA-15",
+        "UKA-16",
+        "UKA-17",
+        "UKA-18",
+        "UKA-19",
+        "UKA-21",
+        "UKA-22",
+        "UKA-23",
+        "UKA-24"
+      ],
+      "source_refs": [],
+      "text": "Latest comparable annual floor met for notifications and MOR reports only, subject to exact revision and selection limits. 2026 interim/full-year comparable, unique incident ID/exposure denominator, CAT UK-only cohort reconciliation, verified current governance/legal responsibilities, branch budget/spend, complete organisation census and source rights are missing/held, not N/A. Seek official 2026 aggregate source release when applicable (no individual MOR or investigation data), official publisher clarification for actions 96/97 and dated closure records, AAIB remit/departmental classification and spend; independently resolve exact binding with Government/DfT. Source-owner review public aggregates versus underlying restricted data; then model and served provenance stages, independent researcher/architect review. No claim gate marked passed."
+    }
+  ]
+}

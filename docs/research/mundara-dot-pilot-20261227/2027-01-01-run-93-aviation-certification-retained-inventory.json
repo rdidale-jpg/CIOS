@@ -1,0 +1,1246 @@
+{
+  "run_index": 93,
+  "wave": 7,
+  "slot_local": "2027-01-01T01:00:00+00:00",
+  "retrieval_date": "2027-01-01",
+  "main": "417c4d60812ef3996d703458e938af9dd8fdf0fc",
+  "exact_expected_parent": "6b62c6d5142d88793fb301cba0d8fb42d385f42b",
+  "proposed_calibration_only": "04b4a1768890c6d960af77c7a19c9c919ec271ce",
+  "authority": "Research only; no Source admission, canonical/model/served changes, certification, integration, publication or release.",
+  "counts": {
+    "retained_aviation_pairs": 837,
+    "current_bundled_static_pairs": 21,
+    "not_listed_in_current_static_register": 816,
+    "retained_groups": 718,
+    "retained_typed_pointers": 2615,
+    "retained_requirement_traces_locally_materialized": 2130,
+    "cross_sector_revision_comparators": 1718,
+    "hold_no_repeat_comparators": 6772,
+    "distinct_hold_locator_urls": 4820,
+    "new_original_source_pairs": 22,
+    "exact_candidate_matches": 0,
+    "eligible_retained_claim_reuse": 0,
+    "static_binding_pointers_rechecked": 13,
+    "calibration_axes_exact_existing_candidate_pointers": 56,
+    "calibration_axes_unmatched_in_sample": 28
+  },
+  "retained_index_lineage": "R87 exact immutable index plus R87–92 original manifests, typed and requirement pointer additions; earlier historical exact trace artifacts preserved unchanged. Retained pointers are historical review positions, not atomic denominator or current eligibility.",
+  "shards": [
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-01.json",
+      "kind": "retained-exact-revision-pairs",
+      "count": 420,
+      "offset": 0
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-exact-revision-pairs-02.json",
+      "kind": "retained-exact-revision-pairs",
+      "count": 417,
+      "offset": 420
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-observation-pointers-01.json",
+      "kind": "retained-observation-pointers",
+      "count": 718,
+      "offset": 0
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-typed-pointers-01.json",
+      "kind": "retained-typed-pointers",
+      "count": 1000,
+      "offset": 0
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-typed-pointers-02.json",
+      "kind": "retained-typed-pointers",
+      "count": 1000,
+      "offset": 1000
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-typed-pointers-03.json",
+      "kind": "retained-typed-pointers",
+      "count": 615,
+      "offset": 2000
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-requirement-pointers-01.json",
+      "kind": "retained-requirement-pointers",
+      "count": 1000,
+      "offset": 0
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-requirement-pointers-02.json",
+      "kind": "retained-requirement-pointers",
+      "count": 1000,
+      "offset": 1000
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-retained-requirement-pointers-03.json",
+      "kind": "retained-requirement-pointers",
+      "count": 130,
+      "offset": 2000
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-01.json",
+      "kind": "cross-sector-review-pointers",
+      "count": 900,
+      "offset": 0
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-cross-sector-review-pointers-02.json",
+      "kind": "cross-sector-review-pointers",
+      "count": 818,
+      "offset": 900
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-01.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 0
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-02.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 850
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-03.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 1700
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-04.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 2550
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-05.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 3400
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-06.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 4250
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-07.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 850,
+      "offset": 5100
+    },
+    {
+      "path": "2027-01-01-run-93-aviation-certification-held-no-repeat-pointers-08.json",
+      "kind": "held-no-repeat-pointers",
+      "count": 822,
+      "offset": 5950
+    }
+  ],
+  "prior_inventory": {
+    "path": "2026-12-31-run-87-aviation-certification-retained-inventory.json",
+    "ref": "6b62c6d5142d88793fb301cba0d8fb42d385f42b",
+    "exact_pair_count": 824,
+    "exact_group_count": 686,
+    "typed_pointer_count": 2471,
+    "requirement_trace_count": 1990,
+    "unresolved_prior_group_pair_refs": 43
+  },
+  "prior_inventory_labels_corrected_in_this_append_only_pointer_set": [
+    {
+      "file": "2026-12-30-run-58-government-certification-source-manifest.json",
+      "prior": "$.exact_revision_pairs",
+      "actual": "$.deduplicated_exact_revision_pairs",
+      "count": 46
+    },
+    {
+      "file": "2026-12-30-run-59-energy-certification-source-manifest.json",
+      "prior": "$.exact_revision_pairs",
+      "actual": "$.deduplicated_exact_revision_pairs",
+      "count": 72
+    },
+    {
+      "file": "2026-12-30-run-60-technology-certification-source-manifest.json",
+      "prior": "$.exact_revision_pairs",
+      "actual": "$.deduplicated_exact_revision_pairs",
+      "count": 50
+    },
+    {
+      "file": "2026-12-30-run-61-telecommunications-certification-source-manifest.json",
+      "prior": "$.exact_revision_pairs",
+      "actual": "$.deduplicated_exact_revision_pairs",
+      "count": 50
+    },
+    {
+      "file": "2026-12-30-run-62-banking-certification-source-manifest.json",
+      "prior": "$.exact_revision_pairs",
+      "actual": "$.deduplicated_exact_revision_pairs",
+      "count": 53
+    }
+  ],
+  "hold_scope_note": "6,772 is materialized pointer-position union, not a count of withdrawn Sources. 5,842 earlier positions were materialized from R75/R81 set paths; R87 recorded 6,505 comparator positions using a differently scoped earlier union. Do not assume exact historic continuity or subtract as a withdrawal count. Historic exact records remain unchanged. Literal query/fragment-bearing locators omitted from current pointer shards; exact prior pointers and digest retain review path.",
+  "exact_repository_source_ledger": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-08-aviation-depth-source-manifest.json",
+      "sha": "eb901c69a098c330c552324525317534eaeeea19",
+      "chars": 75652,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-09-banking-aviation-depth-source-manifest.json",
+      "sha": "f52cdd36f49913fb7bdd43c16e33b05e1a7ab283",
+      "chars": 102400,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-28-run-10-aviation-depth-source-manifest.json",
+      "sha": "c876189b3f4eefe55397b400e9847f7935d8688e",
+      "chars": 438778,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-21-aviation-certification-source-manifest.json",
+      "sha": "62dbc79ba5e074f5faa3b745fc05525e42b38143",
+      "chars": 216075,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-27-aviation-certification-source-manifest.json",
+      "sha": "1feafd498bc3a176a8063e4755f596331c3c5fcf",
+      "chars": 216551,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-33-aviation-certification-source-manifest.json",
+      "sha": "e860364038f6d825ba24d3efb2ea5ea8f1c3a4ab",
+      "chars": 169569,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-29-run-39-aviation-certification-source-manifest.json",
+      "sha": "65ee78ddb0d994e66ba36bf50252e7c07b0a515c",
+      "chars": 189582,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-45-aviation-certification-source-manifest.json",
+      "sha": "3d39d1b95990ca114b431a07be8cc69d638a23b5",
+      "chars": 174972,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-exact-revision-pairs-01.json",
+      "sha": "15ea81f94760b8429ecf43e0afc176f8e8274c82",
+      "chars": 897300,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-exact-revision-pairs-02.json",
+      "sha": "c5bb39c8c0e86c83b7b43f00fd00b28364c92d38",
+      "chars": 899630,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-exact-revision-pairs-03.json",
+      "sha": "701abd501be5ab7461e8936bd89f66de10f53ad2",
+      "chars": 899587,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-exact-revision-pairs-04.json",
+      "sha": "462f94f082bf4905f3f0c3e260be68314720878e",
+      "chars": 174199,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-inventory.json",
+      "sha": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+      "chars": 1638778,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-R27-typed-metric-pointer-index-01.json",
+      "sha": "a233bcc2f389b2c3b2e20d6e3d889d8b44ca84c4",
+      "chars": 899079,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-R27-typed-metric-pointer-index-02.json",
+      "sha": "ebc6055a3a6d87d75080644e2c6813c67821c41c",
+      "chars": 113150,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-R33-typed-metric-pointer-index-01.json",
+      "sha": "cfc9abf54a45890902019d00ffa612d4c80cccdb",
+      "chars": 360233,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run27-requirement-pointers-01.json",
+      "sha": "a19d1783f9a616a5c481b060b4a635572cb06640",
+      "chars": 346235,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run33-requirement-pointers-01.json",
+      "sha": "f5544fc987a8c0dd92c4872e8ee3cd597cd62ba3",
+      "chars": 301740,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run39-requirement-pointers-01.json",
+      "sha": "6b14dd1f1772c49f5477730fb3d15199083716fd",
+      "chars": 491101,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run45-requirement-pointers-01.json",
+      "sha": "f498014c8a3221398772fd49eb9aba7a04c4c002",
+      "chars": 608545,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-group-index-01.json",
+      "sha": "c5aa33116058d84bbab144b66a25efd309e3108d",
+      "chars": 898162,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-group-index-02.json",
+      "sha": "df6e905f9f393caffd8f4b52a4976f558c7f1d07",
+      "chars": 181945,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-source-manifest.json",
+      "sha": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "chars": 131275,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-deduplicated-delta.json",
+      "sha": "e8595d8eed834e74f013f3a38d7fb8da460a6b04",
+      "chars": 210032,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-retained-inventory.json",
+      "sha": "b9f1ae8ce6ac8c15f8523bb214b5b88ec817f312",
+      "chars": 970496,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-source-manifest.json",
+      "sha": "3e24e1a480a2a35cb81de4443bf625df3cb59413",
+      "chars": 181379,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-63-aviation-certification-deduplicated-delta.json",
+      "sha": "ce6b0034b3448adbbf3bb08ef85dc92447be90b2",
+      "chars": 266656,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-63-aviation-certification-retained-inventory.json",
+      "sha": "80c038c692f5d2e943fa93736f52b895c8cc5ec4",
+      "chars": 579372,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-63-aviation-certification-source-manifest.json",
+      "sha": "37718c3a4b6c2d6597cf9b102b99d0cae41802c8",
+      "chars": 198561,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-69-aviation-certification-deduplicated-delta.json",
+      "sha": "048e5e4d4ccaffe248f9dee04fd9aa984f5474c3",
+      "chars": 288739,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-69-aviation-certification-retained-inventory.json",
+      "sha": "a7645d293374232aeff4197e157294f0dde9a9d9",
+      "chars": 861384,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-69-aviation-certification-source-manifest.json",
+      "sha": "d5e532e8b2cb7a93799e2f3e2ea29403a408673c",
+      "chars": 259945,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-75-aviation-certification-deduplicated-delta.json",
+      "sha": "844380996b3561bf118e37e1e7b701a959f30820",
+      "chars": 378252,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-75-aviation-certification-retained-inventory.json",
+      "sha": "3dc002814b401ae968057fed12b813227964842c",
+      "chars": 946114,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-75-aviation-certification-source-manifest.json",
+      "sha": "4ad6dbdccf6c9ca9032979cd3362e36703d9a116",
+      "chars": 325043,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-81-aviation-certification-deduplicated-delta.json",
+      "sha": "fafb6938d7a0e8f0006911c40a60b61dd4b28ea5",
+      "chars": 168412,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-81-aviation-certification-retained-inventory.json",
+      "sha": "cd973fe7242209c1073abaa11546ca46db8d129c",
+      "chars": 531729,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-81-aviation-certification-source-manifest.json",
+      "sha": "ba7029f5c2f0e9c66af8c6f7ee4835e69d4533ab",
+      "chars": 79582,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-british-airways-atomic-index-source-manifest.json",
+      "sha": "c056c2a3c0f2566071a992302a7672068b1b0e36",
+      "chars": 635,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-easyjet-atomic-index-source-manifest.json",
+      "sha": "ace8787dfa4369db025fc028144bec5075e01b9a",
+      "chars": 1143,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-industry-atomic-index-source-manifest.json",
+      "sha": "5356f67c7c33262686d8833d0af068f76ed4d352",
+      "chars": 1169,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-87-aviation-certification-source-manifest.json",
+      "sha": "b761e21148e82ef229e17acd6b83fe7a164207af",
+      "chars": 53485,
+      "verified": "prior exact read"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-defra-atomic-index-source-manifest.json",
+      "sha": "b1815634c72354d2610dea998c6e4d94bf2b9a17",
+      "chars": 1257,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-hmrc-atomic-index-source-manifest.json",
+      "sha": "3920f15866444ddd44ad3cdeea89935fbb788e68",
+      "chars": 2945,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-industry-atomic-index-source-manifest.json",
+      "sha": "6774d491426c8f3a169a465695b1625c7bb06cf5",
+      "chars": 2079,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-88-government-certification-source-manifest.json",
+      "sha": "42421897443bccc81c4d48f53ecea0f53042d472",
+      "chars": 102604,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-industry-atomic-index-source-manifest.json",
+      "sha": "8272b1ddd807c34bf0700152717f4df26c998854",
+      "chars": 2329,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-national-grid-atomic-index-source-manifest.json",
+      "sha": "db59b5321fd5e76e2fdb07d451dcd8cf8986286e",
+      "chars": 3968,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-source-manifest.json",
+      "sha": "e2813830455d7260123e767dd2515b02ffe5f0ae",
+      "chars": 211484,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-89-energy-certification-sse-atomic-index-source-manifest.json",
+      "sha": "7b77907d55429f232749177b85a20b341368a57f",
+      "chars": 6488,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-arm-atomic-index-source-manifest.json",
+      "sha": "b0b71871a64222fc0dc2bb82162a6f0a0e13f165",
+      "chars": 4020,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-industry-atomic-index-source-manifest.json",
+      "sha": "99b2b10554ac6424ceec457f4bbfd25712b72f7b",
+      "chars": 5491,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-microsoft-atomic-index-source-manifest.json",
+      "sha": "2356316db86c6262cca4bab9c23038e74f49a29f",
+      "chars": 6022,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-90-technology-certification-source-manifest.json",
+      "sha": "858925c12eb7add958e05acdba38e192fdb71efd",
+      "chars": 247334,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-cityfibre-atomic-index-source-manifest.json",
+      "sha": "da3f23a9ec2bfc65e3988b87de274310d65c4bf5",
+      "chars": 4163,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-industry-atomic-index-source-manifest.json",
+      "sha": "91f8f4aab4b2b505c37e248723f8362719dc32b3",
+      "chars": 3208,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-source-manifest.json",
+      "sha": "2c974c002fda35289b305b7cbc1cafb6181890e9",
+      "chars": 230131,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-91-telecommunications-certification-vodafonethree-atomic-index-source-manifest.json",
+      "sha": "ac1f185031dbb4c04191ff1aee505223d86b2d3c",
+      "chars": 1954,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-industry-atomic-index-source-manifest.json",
+      "sha": "de86b70d09543fdabc60aebccf7258d115fb4efd",
+      "chars": 20,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-lloyds-atomic-index-source-manifest.json",
+      "sha": "70cefb9f317b9562c49a60ca953535fd7be897f0",
+      "chars": 723,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-natwest-atomic-index-source-manifest.json",
+      "sha": "49fe4e795ea88589967fe83507fb98b00ff44756",
+      "chars": 318,
+      "verified": "exact blob"
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-source-manifest.json",
+      "sha": "47d908d7b399da6d63ee1639c9818e3c890465ec",
+      "chars": 32127,
+      "verified": "exact blob"
+    }
+  ],
+  "prior_pointer_file_ledger": [
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-49-telecommunications-certification-source-manifest.json",
+      "sha": "3bdca9efcf3a229294fe4b8f42758ebca44cec03",
+      "chars": 197916,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-50-banking-certification-source-manifest.json",
+      "sha": "9e1068aabddc8c881b3bba6b453ee73bb4cf8199",
+      "chars": 177665,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-inventory.json",
+      "sha": "425e60c5b4b247ec3bb6cb9c0c512d99c59c82bb",
+      "chars": 1638778,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-source-manifest.json",
+      "sha": "d4456c421f64e0ce12cba00a6babe25f187b9267",
+      "chars": 131275,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-retained-incomplete-source-locators-01.json",
+      "sha": "68483714f7c4e88ba7d6b38b825b9a453e641f94",
+      "chars": 388135,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-retained-inventory.json",
+      "sha": "2c6a074f2179172f3959de7346405a7782a3a938",
+      "chars": 1107684,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-source-manifest.json",
+      "sha": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+      "chars": 124306,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-retained-inventory.json",
+      "sha": "3bc523e0f4f7222de79acf373e39425bb5f8c2e0",
+      "chars": 1823847,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-source-manifest.json",
+      "sha": "9dfcdb21b69fad0bf161a0a99142ec9fda0da7e0",
+      "chars": 182398,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-retained-inventory.json",
+      "sha": "47eebc6004772e58cd2bd66cb9bfc6a82d0adaf6",
+      "chars": 2994717,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-source-manifest.json",
+      "sha": "677a82441dd1831180f41c38efd63cd8e9068eed",
+      "chars": 170719,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-retained-inventory.json",
+      "sha": "c480405338103170428e0e096d88084f49fc7f50",
+      "chars": 2794546,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-source-manifest.json",
+      "sha": "2a01d4fb1b6b77d02373cd76fbe3f4bc8d6e5725",
+      "chars": 170676,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-retained-inventory.json",
+      "sha": "33632d9bb3f22ec7d31ae16c6033e0ca79afc727",
+      "chars": 2554337,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-source-manifest.json",
+      "sha": "a26b472eeef0f95eebd61397167e17ff810d59d1",
+      "chars": 140308,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-source-manifest.json",
+      "sha": "3e24e1a480a2a35cb81de4443bf625df3cb59413",
+      "chars": 181379,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-source-manifest.json",
+      "sha": "577164eb72d1f0447fdb3843abd9e0ba877b7d5b",
+      "chars": 221468,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-59-energy-certification-source-manifest.json",
+      "sha": "97c8c83944cc660d0984b9564bc99d8b4a929082",
+      "chars": 335179,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-source-manifest.json",
+      "sha": "32080c66a2dd42355616af51f12183845372cbdd",
+      "chars": 306869,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-61-telecommunications-certification-source-manifest.json",
+      "sha": "d4c6896560f2cbe614efccbcfaa3a3325b4447b0",
+      "chars": 332228,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-source-manifest.json",
+      "sha": "32835bcd26fa194a96a167cc39530b75fab9a074",
+      "chars": 288743,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-63-aviation-certification-source-manifest.json",
+      "sha": "37718c3a4b6c2d6597cf9b102b99d0cae41802c8",
+      "chars": 198561,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-64-government-certification-source-manifest.json",
+      "sha": "e37001e20271550884c477102075ace2e59b5ad2",
+      "chars": 306808,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-65-energy-certification-source-manifest.json",
+      "sha": "bf2c77702cb0ab43e055aed3e70fdebe0ba07fea",
+      "chars": 296639,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-66-technology-certification-source-manifest.json",
+      "sha": "7c8cbaf2fd285fc8791f2561185d64fad8ec5daf",
+      "chars": 453357,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-67-telecommunications-certification-source-manifest.json",
+      "sha": "76f23382c5cb752c63e4beac7f18808fdd7b3b9c",
+      "chars": 264277,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-68-banking-certification-source-manifest.json",
+      "sha": "f301cff7b3fc4101d6d24c5038efbad599e249cb",
+      "chars": 236268,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-69-aviation-certification-source-manifest.json",
+      "sha": "d5e532e8b2cb7a93799e2f3e2ea29403a408673c",
+      "chars": 259945,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-70-government-certification-source-manifest.json",
+      "sha": "27658ff3685cec130a7a423d534af2408f70e298",
+      "chars": 263312,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-71-energy-certification-source-manifest.json",
+      "sha": "8012b787e3998946706b18bfa83084006100d053",
+      "chars": 454959,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-72-technology-certification-source-manifest.json",
+      "sha": "1f6f9dd8720d3c790a4808d1bcf61e5dca8ef374",
+      "chars": 1667990,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-73-telecommunications-certification-source-manifest.json",
+      "sha": "f46e69bb90af67b42a5138e84e777efed2781351",
+      "chars": 507697,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-74-banking-certification-source-manifest.json",
+      "sha": "24619a1cffc7460a63744841cac2551e7062c7a8",
+      "chars": 266970,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-deduplicated-delta.json",
+      "sha": "7e4caba5a82cc0c7064c93104e2838d123e45ebe",
+      "chars": 263883,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-group-index-01.json",
+      "sha": "c5aa33116058d84bbab144b66a25efd309e3108d",
+      "chars": 898162,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-group-index-02.json",
+      "sha": "df6e905f9f393caffd8f4b52a4976f558c7f1d07",
+      "chars": 181945,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-deduplicated-delta.json",
+      "sha": "e8595d8eed834e74f013f3a38d7fb8da460a6b04",
+      "chars": 210032,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-63-aviation-certification-deduplicated-delta.json",
+      "sha": "ce6b0034b3448adbbf3bb08ef85dc92447be90b2",
+      "chars": 266656,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-69-aviation-certification-deduplicated-delta.json",
+      "sha": "048e5e4d4ccaffe248f9dee04fd9aa984f5474c3",
+      "chars": 288739,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-R27-typed-metric-pointer-index-01.json",
+      "sha": "a233bcc2f389b2c3b2e20d6e3d889d8b44ca84c4",
+      "chars": 899079,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-R27-typed-metric-pointer-index-02.json",
+      "sha": "ebc6055a3a6d87d75080644e2c6813c67821c41c",
+      "chars": 113150,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-R33-typed-metric-pointer-index-01.json",
+      "sha": "cfc9abf54a45890902019d00ffa612d4c80cccdb",
+      "chars": 360233,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-requirements-and-field-gap-matrix.json",
+      "sha": "1f0db038d36d9048c970f01f6ec4035217d396f6",
+      "chars": 985732,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run27-requirement-pointers-01.json",
+      "sha": "a19d1783f9a616a5c481b060b4a635572cb06640",
+      "chars": 346235,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run33-requirement-pointers-01.json",
+      "sha": "f5544fc987a8c0dd92c4872e8ee3cd597cd62ba3",
+      "chars": 301740,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run39-requirement-pointers-01.json",
+      "sha": "6b14dd1f1772c49f5477730fb3d15199083716fd",
+      "chars": 491101,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-51-aviation-certification-retained-prior-Run45-requirement-pointers-01.json",
+      "sha": "f498014c8a3221398772fd49eb9aba7a04c4c002",
+      "chars": 608545,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-57-aviation-certification-requirements-and-field-gap-matrix.json",
+      "sha": "3cdfb37811e4ce729b7afc2744fb4d0deba64c75",
+      "chars": 907293,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-63-aviation-certification-requirements-and-field-gap-matrix.json",
+      "sha": "328874a82fec08011f36517180eec9347a67a450",
+      "chars": 888061,
+      "ok": true
+    },
+    {
+      "p": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-69-aviation-certification-requirements-and-field-gap-matrix.json",
+      "sha": "07559ffc71a30b08e85bcd94f1364be554aeca26",
+      "chars": 924041,
+      "ok": true
+    }
+  ],
+  "additional_cross_sector_ledger": [
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-76-government-certification-source-manifest.json",
+      "sha": "e7af43ad1b951ba784f170dcce86cc27b566f51a",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-77-energy-certification-source-manifest.json",
+      "sha": "58a4d3f70dcb41ddd30110bda0710725aaf8818c",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-78-technology-certification-source-manifest.json",
+      "sha": "a21881f903e348bc28af9784455132d5edb568d7",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-79-telecommunications-certification-source-manifest.json",
+      "sha": "3723a3c8efa9f5cf424bcaf60e04a5aa5722e20c",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-80-banking-certification-source-manifest.json",
+      "sha": "6ac95865911ee04fe967b1341a0186ecf08e8aad",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-82-government-certification-source-manifest.json",
+      "sha": "895a4258a8bec9fb21525a6a842113e01d99a499",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-83-energy-certification-source-manifest.json",
+      "sha": "1111285e6a0abd8ed504ab36cfbd16b47e76ae33",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-84-technology-certification-source-manifest.json",
+      "sha": "28946e9fe57c2c5e19ac9760ed30deaa4fdc9e69",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-85-telecommunications-certification-source-manifest.json",
+      "sha": "6511747aebe5b0df2c7db2697b63e1c57901fa9f",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-31-run-86-banking-certification-source-manifest.json",
+      "sha": "e431df105f5aabf428fb58a535ad82f0fa3c03db",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-01.json",
+      "sha": "99384c459f5435271548abbe577a4bf2e534ec08",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-02.json",
+      "sha": "8db5715dafef3cfd1985be6fdf3ad93c3bd6018e",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-cross-sector-pointers-03.json",
+      "sha": "d3965d98ec1a80f9d19d3a2c4b5951d1ee64f074",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-01.json",
+      "sha": "4e4ba7591271fcb867e2a1799998e477e81bdb8f",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-02.json",
+      "sha": "ffc8665e3172b6911b3982041363e8e79278161b",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-03.json",
+      "sha": "8095bc656ce99f928227e4c71a1fc0025298a473",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-04.json",
+      "sha": "d28973335f5ec9bb4770fd1f3dceb73eb40b64ec",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-05.json",
+      "sha": "52925ee1852c224a11c0ba129f71edf61b11f014",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-no-repeat-pointers-06.json",
+      "sha": "a2f2c27682fffdaeb84a15bb32c4341317579da1",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-revision-pairs-01.json",
+      "sha": "76b18da325bfc0f1c161c2471c0c78019fcb73c5",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2027-01-01-run-92-banking-certification-retained-revision-pairs-02.json",
+      "sha": "e41bbb4f79fea5d4365164f78cda6a6094297295",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-52-government-certification-source-manifest.json",
+      "sha": "ef7778b1d4a0384f790efafccdfe25bd243246be",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-53-energy-certification-source-manifest.json",
+      "sha": "9dfcdb21b69fad0bf161a0a99142ec9fda0da7e0",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-54-technology-certification-source-manifest.json",
+      "sha": "677a82441dd1831180f41c38efd63cd8e9068eed",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-55-telecommunications-certification-source-manifest.json",
+      "sha": "2a01d4fb1b6b77d02373cd76fbe3f4bc8d6e5725",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-56-banking-certification-source-manifest.json",
+      "sha": "a26b472eeef0f95eebd61397167e17ff810d59d1",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-58-government-certification-source-manifest.json",
+      "sha": "577164eb72d1f0447fdb3843abd9e0ba877b7d5b",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-59-energy-certification-source-manifest.json",
+      "sha": "97c8c83944cc660d0984b9564bc99d8b4a929082",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-60-technology-certification-source-manifest.json",
+      "sha": "32080c66a2dd42355616af51f12183845372cbdd",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-61-telecommunications-certification-source-manifest.json",
+      "sha": "d4c6896560f2cbe614efccbcfaa3a3325b4447b0",
+      "verified": true
+    },
+    {
+      "path": "docs/research/mundara-dot-pilot-20261227/2026-12-30-run-62-banking-certification-source-manifest.json",
+      "sha": "32835bcd26fa194a96a167cc39530b75fab9a074",
+      "verified": true
+    }
+  ],
+  "current_main_bundled_baseline": [
+    {
+      "path": "cios/applications/flora/mundara_public_evidence.py",
+      "sha": "b75d47871f2862ba0412cc08930402e7fbafb95b",
+      "chars": 33838
+    },
+    {
+      "path": "docs/architecture/enterprise-twin-production/technology-commercial-intelligence.md",
+      "sha": "d4e4ae25eec70adecf9c529172f5922a081bf0bf",
+      "chars": 9387
+    },
+    {
+      "path": "docs/flora-runtime/mundara-p58/README.md",
+      "sha": "9b0fb12ead9258d838eecdc21d246fb89bc1bdc7",
+      "chars": 4285
+    },
+    {
+      "path": "docs/flora-runtime/public-facts-policy/README.md",
+      "sha": "3216af1465f556f8c703bcd2c98898886df4e6af",
+      "chars": 18330
+    },
+    {
+      "path": "enterprise-knowledge/aviation/Industry-Twin.md",
+      "sha": "b37a9be7d9c257b804f837e1b2d459c50ffd435e",
+      "chars": 1200
+    },
+    {
+      "path": "enterprise-knowledge/aviation/MANIFEST.yaml",
+      "sha": "cb4bc57e16beed6a6c4a86fc8f07fcf24eb7242e",
+      "chars": 248
+    },
+    {
+      "path": "enterprise-knowledge/aviation/easyJet-Enterprise-Twin.md",
+      "sha": "a6b363815ab4296666374acbc799fea33fbd8f70",
+      "chars": 1393
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Assessment-Overlay.json",
+      "sha": "c4c573067cca24a535dd9002143a83c511ab3205",
+      "chars": 107065
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Living-Map.json",
+      "sha": "f4467ee41f2e41cdfcc99a106ff80dc581e7aac7",
+      "chars": 8477
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Research-Cycle-v2-Source.json",
+      "sha": "d2c987652c8334f12d9241a4c69cd4a099abfe7f",
+      "chars": 1597
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Understanding-Review.json",
+      "sha": "bae677bcca2161d7e60c8c676895a82cc19cabb7",
+      "chars": 44467
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/Visual-Profile.json",
+      "sha": "c8329c1325ca25d41a980b93b6bd705c786c6e18",
+      "chars": 18805
+    },
+    {
+      "path": "enterprise-knowledge/aviation/research-model/source-snapshots/V3-EJ-H126.txt",
+      "sha": "03387e2c2cb9c03b971e80fe50eeee720db906a2",
+      "chars": 225
+    }
+  ],
+  "benchmark_reconciliation": "2027-01-01-run-93-aviation-certification-easyjet-retained-benchmark-comparison.json",
+  "new_capture_screen": [
+    {
+      "source_id": "R93-EZJ-S-CAP3078",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3174",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3121",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3195",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3238",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3286",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3234",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-EZJ-S-CAP3313",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-BA-S-loyalty",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-BA-S-club-intro",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-BA-S-club-update",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-BA-S-holidays-avios",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-BA-S-holidays-amex",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-BA-S-holidays-pay",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-AAIB23",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-AAIB24",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-AAIB25",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-AAIB25LAND",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-MORTABLE",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-MORGUIDE",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-AAIBROLE",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    },
+    {
+      "source_id": "R93-UKA-S-AIBPROTOCOL",
+      "aviation_exact_or_literal_or_digest_matches": 0,
+      "cross_sector_matches": 0,
+      "hold_no_repeat_matches": 0,
+      "disposition": "not found in materialized comparators; candidate novelty still independently unverified"
+    }
+  ],
+  "eligible_retained_claims_reused": 0,
+  "unresolved_prior_group_pair_refs": 43,
+  "remaining": "Independently confirm exact original source rev and purpose/audience/current lifecycle for all candidate reuse, especially 43 earlier unresolved group references. Existing admitted claims are not inferred by this research; no historical removal, Source extension, admission, or new canonical binding."
+}
