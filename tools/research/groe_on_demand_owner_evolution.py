@@ -4,7 +4,6 @@ Prior inventory and operator contracts remain independently pinned.
 """
 from hashlib import sha256
 from pathlib import Path
-import subprocess
 from . import groe_inventory_receipt_evolution as inventory
 
 BASE='652b5470c7cd117a928e24c27e1ea4dc527e1292'
@@ -24,6 +23,85 @@ CHANGES={'.github/workflows/groe-li7-dispatch.yml': '90237ce4c58e57a7e451b4ffa13
  'cios/applications/flora/integration_workload_identity.py': '6c675f7b4a47ce2a5a1011924a2574fd5d45a90717408724d68aef5d2525f04a',
  'tools/research/groe_factory_reviewer.py': 'a81bc2a64f88fc117bd43d6f3a538f8468462720f25d6d2ea05150a4acac5493'}
 PINS={**inventory.PINS,**CHANGES}
+# Exact reverse edits: independent of checkout depth; historical real Git
+# objects and both complete tree hashes are also verified by hosted tests.
+REVERSE_EDITS={'.github/workflows/groe-li7-dispatch.yml': [(12, 14, []),
+                                             (69,
+                                              70,
+                                              [b'    uses: rdidale-jpg/CIOS/.github/workflows/groe-li7-review.yml@bcd2955'
+                                               b'cebcd50e3203a76c9b5ab9e2dd4dc780b\n']),
+                                             (74, 85, [])],
+ '.github/workflows/groe-li7-review.yml': [(29,
+                                            30,
+                                            [b"    if: github.repository_id == '1283098632' && github.repository == 'rdidal"
+                                             b"e-jpg/CIOS' && github.ref == 'refs/heads/main' && (github.event_name == 'wor"
+                                             b"kflow_dispatch' || (github.event_name == 'schedule' && inputs.portfolio && !"
+                                             b'inputs.deliver && !inputs.proposal)) && !inputs.identity_proof\n']),
+                                           (61,
+                                            65,
+                                            [b"          assert claims['event_name']==os.environ['GITHUB_EVENT_NAME'] and c"
+                                             b"laims['event_name'] in ('workflow_dispatch','schedule') and claims['runner_e"
+                                             b"nvironment']=='github-hosted'\n"]),
+                                           (124, 128, [])],
+ 'cios/applications/flora/integration_attestation.py': [(29, 35, []),
+                                                        (79, 90, []),
+                                                        (192,
+                                                         194,
+                                                         [b"        if self.event=='schedule':\n",
+                                                          b'            require(scheduled_mode()==self.scheduled_authority a'
+                                                          b"nd self.scheduled_authority!='disabled'\n"]),
+                                                        (223, 233, [b"    if event=='schedule':\n"])],
+ 'cios/applications/flora/integration_inventory_receipt.py': [(38,
+                                                               39,
+                                                               [b"REVIEWER='bcd2955cebcd50e3203a76c9b5ab9e2dd4dc780b'\n"]),
+                                                              (185,
+                                                               186,
+                                                               [b'    require(ctx.reviewer_sha==REVIEWER and ctx.main_sha='
+                                                                b'=deployed_sha)\n'])],
+ 'cios/applications/flora/integration_operator_commission.py': [(284,
+                                                                 285,
+                                                                 [b"    require(state['mode'] in ('proposal','deliver') and "
+                                                                  b"verified.event=='schedule'\n"]),
+                                                                (310,
+                                                                 311,
+                                                                 [b"    require(verified is not None and verified.event=='sc"
+                                                                  b"hedule'\n"]),
+                                                                (349,
+                                                                 350,
+                                                                 [b"            and b['verified'] is not None and b['verifie"
+                                                                  b"d'].event=='schedule'\n"])],
+ 'cios/applications/flora/integration_workload_handshake.py': [(22, 24, [])],
+ 'cios/applications/flora/integration_workload_identity.py': [(57,
+                                                               58,
+                                                               [b'    """A distinct read-only configuration audience for t'
+                                                                b'he scheduled workload."""\n']),
+                                                              (61,
+                                                               62,
+                                                               [b'        att.require(self.event=="schedule" and att.hex_v'
+                                                                b'alue(self.reviewer_sha,40)\n']),
+                                                              (92, 94, [])],
+ 'tools/research/groe_factory_reviewer.py': [(533, 558, []),
+                                             (567,
+                                              569,
+                                              [b'    check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"\n',
+                                               b'          and os.environ.get("GITHUB_REPOSITORY_ID")==att.REPO_ID\n']),
+                                             (574,
+                                              575,
+                                              [b'                       os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RU'
+                                               b'N_ATTEMPT"])\n']),
+                                             (630,
+                                              631,
+                                              [b'        check(mode in ("dry","proposal","deliver","scheduled"))\n']),
+                                             (644, 645, [b'            if mode!="scheduled":\n']),
+                                             (648,
+                                              652,
+                                              [b'        if mode=="scheduled":\n',
+                                               b'            check(os.environ.get("GITHUB_EVENT_NAME")=="schedule"\n']),
+                                             (655, 662, []),
+                                             (692,
+                                              693,
+                                              [b'            check(os.environ.get("GITHUB_EVENT_NAME")==("schedule" if ro'
+                                               b'tation is not None else "workflow_dispatch")\n'])]}
 
 def present(root):
     root=Path(root)
@@ -35,10 +113,12 @@ def present(root):
 def predecessor(path, raw):
     if path not in CHANGES or sha256(raw).hexdigest()!=CHANGES[path]:
         return raw
-    # Use the exact immutable predecessor tree (independently verified in CI).
-    # No current branch/ref or unpinned file can provide predecessor bytes.
-    prior=subprocess.check_output(['git','show',BASE_TREE+':'+path],
-                                  cwd=Path(__file__).resolve().parents[2])
+    # Reverse only the exact reviewed bytes; an unreviewed input is never
+    # accepted, and the output must match the historical independent pin.
+    lines=raw.splitlines(keepends=True)
+    for start,end,old in reversed(REVERSE_EDITS[path]):
+        lines[start:end]=old
+    prior=b''.join(lines)
     assert sha256(prior).hexdigest()==inventory.PINS[path]
     return prior
 
